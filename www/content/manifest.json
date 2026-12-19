@@ -1,0 +1,50 @@
+{
+  "info": "Índice del contenido. Para añadir una isla nueva: crea su JSON en content/islands/, añádela aquí con una posición en el mapa (viewBox 1000x1000) y sube contentVersion. El progreso se guarda por id de nivel, así que nunca cambies los id existentes.",
+  "appVersion": "1.0.0",
+  "contentVersion": "2026.12.1",
+  "mascots": "content/mascots.json",
+  "avatar": "content/avatar.json",
+  "treasure": "content/treasure.json",
+  "treasureIsland": {
+    "x": 500,
+    "y": 505
+  },
+  "islands": [
+    {
+      "id": "lengua",
+      "file": "content/islands/lengua.json",
+      "art": "book",
+      "map": {
+        "x": 245,
+        "y": 225
+      }
+    },
+    {
+      "id": "mates",
+      "file": "content/islands/mates.json",
+      "art": "numbers",
+      "map": {
+        "x": 755,
+        "y": 225
+      }
+    },
+    {
+      "id": "ciencias",
+      "file": "content/islands/ciencias.json",
+      "art": "jungle",
+      "map": {
+        "x": 245,
+        "y": 765
+      }
+    },
+    {
+      "id": "ingles",
+      "file": "content/islands/ingles.json",
+      "art": "tower",
+      "map": {
+        "x": 755,
+        "y": 765
+      }
+    }
+  ]
+}

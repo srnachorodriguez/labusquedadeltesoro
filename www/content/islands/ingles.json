@@ -1,0 +1,6687 @@
+{
+ "id": "ingles",
+ "name": "Isla del Inglés",
+ "short": "Inglés",
+ "emoji": "🇬🇧",
+ "color": "#8e44ad",
+ "description": "Vocabulary, phrases and stories with British English pronunciation. ¡Escucha y repite!",
+ "lang": "en",
+ "zones": [
+  {
+   "id": "voc1",
+   "name": "Puerto de los Colores y Números",
+   "emoji": "🎨",
+   "description": "Colours and numbers."
+  },
+  {
+   "id": "voc2",
+   "name": "Selva de los Animales",
+   "emoji": "🐒",
+   "description": "Pets, farm and wild animals."
+  },
+  {
+   "id": "voc3",
+   "name": "Casa de la Familia",
+   "emoji": "🏡",
+   "description": "My family and my body."
+  },
+  {
+   "id": "voc4",
+   "name": "Mercado del Cole y la Comida",
+   "emoji": "🍎",
+   "description": "School, toys, house and food."
+  },
+  {
+   "id": "voc5",
+   "name": "Mirador del Tiempo y la Ropa",
+   "emoji": "🌦️",
+   "description": "Clothes, weather and days."
+  },
+  {
+   "id": "fra",
+   "name": "Plaza de las Frases",
+   "emoji": "💬",
+   "description": "Hello, feelings and I can."
+  },
+  {
+   "id": "red",
+   "name": "Biblioteca Inglesa",
+   "emoji": "📚",
+   "description": "Read short stories in English."
+  }
+ ],
+ "levels": [
+  {
+   "id": "ing-col-1",
+   "zone": "voc1",
+   "title": "Colours",
+   "emoji": "🎨",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Colours",
+    "emoji": "📘",
+    "text": "Los colores en inglés: red (rojo), blue (azul), yellow (amarillo), green (verde), orange (naranja), pink (rosa), purple (morado), black (negro), white (blanco), brown (marrón)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "red",
+     "listen": true,
+     "a": "🔴",
+     "o": [
+      "🟣",
+      "🟢"
+     ],
+     "e": "red = rojo 🔴"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "red",
+     "show": "red",
+     "a": "rojo",
+     "o": [
+      "morado",
+      "verde"
+     ],
+     "e": "red significa «rojo»."
+    },
+    {
+     "q": "¿Cómo se dice «rojo» en inglés?",
+     "pic": "🔴",
+     "a": "red",
+     "o": [
+      "purple",
+      "green"
+     ],
+     "e": "«rojo» en inglés es «red».",
+     "sayAfter": "red",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "blue",
+     "listen": true,
+     "a": "🔵",
+     "o": [
+      "⚫",
+      "🔴"
+     ],
+     "e": "blue = azul 🔵"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "blue",
+     "show": "blue",
+     "a": "azul",
+     "o": [
+      "negro",
+      "rojo"
+     ],
+     "e": "blue significa «azul»."
+    },
+    {
+     "q": "¿Cómo se dice «azul» en inglés?",
+     "pic": "🔵",
+     "a": "blue",
+     "o": [
+      "black",
+      "red"
+     ],
+     "e": "«azul» en inglés es «blue».",
+     "sayAfter": "blue",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "yellow",
+     "listen": true,
+     "a": "🟡",
+     "o": [
+      "🔵",
+      "🟤"
+     ],
+     "e": "yellow = amarillo 🟡"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "yellow",
+     "show": "yellow",
+     "a": "amarillo",
+     "o": [
+      "azul",
+      "marrón"
+     ],
+     "e": "yellow significa «amarillo»."
+    },
+    {
+     "q": "¿Cómo se dice «amarillo» en inglés?",
+     "pic": "🟡",
+     "a": "yellow",
+     "o": [
+      "blue",
+      "brown"
+     ],
+     "e": "«amarillo» en inglés es «yellow».",
+     "sayAfter": "yellow",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "green",
+     "listen": true,
+     "a": "🟢",
+     "o": [
+      "🟣",
+      "🔴"
+     ],
+     "e": "green = verde 🟢"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "green",
+     "show": "green",
+     "a": "verde",
+     "o": [
+      "morado",
+      "rojo"
+     ],
+     "e": "green significa «verde»."
+    },
+    {
+     "q": "¿Cómo se dice «verde» en inglés?",
+     "pic": "🟢",
+     "a": "green",
+     "o": [
+      "purple",
+      "red"
+     ],
+     "e": "«verde» en inglés es «green».",
+     "sayAfter": "green",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "orange",
+     "listen": true,
+     "a": "🟠",
+     "o": [
+      "🟤",
+      "🟢"
+     ],
+     "e": "orange = naranja 🟠"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "orange",
+     "show": "orange",
+     "a": "naranja",
+     "o": [
+      "marrón",
+      "verde"
+     ],
+     "e": "orange significa «naranja»."
+    },
+    {
+     "q": "¿Cómo se dice «naranja» en inglés?",
+     "pic": "🟠",
+     "a": "orange",
+     "o": [
+      "brown",
+      "green"
+     ],
+     "e": "«naranja» en inglés es «orange».",
+     "sayAfter": "orange",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "pink",
+     "listen": true,
+     "a": "🩷",
+     "o": [
+      "🔴",
+      "🔵"
+     ],
+     "e": "pink = rosa 🩷"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "pink",
+     "show": "pink",
+     "a": "rosa",
+     "o": [
+      "rojo",
+      "azul"
+     ],
+     "e": "pink significa «rosa»."
+    },
+    {
+     "q": "¿Cómo se dice «rosa» en inglés?",
+     "pic": "🩷",
+     "a": "pink",
+     "o": [
+      "red",
+      "blue"
+     ],
+     "e": "«rosa» en inglés es «pink».",
+     "sayAfter": "pink",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "purple",
+     "listen": true,
+     "a": "🟣",
+     "o": [
+      "⚫",
+      "🟤"
+     ],
+     "e": "purple = morado 🟣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "purple",
+     "show": "purple",
+     "a": "morado",
+     "o": [
+      "negro",
+      "marrón"
+     ],
+     "e": "purple significa «morado»."
+    },
+    {
+     "q": "¿Cómo se dice «morado» en inglés?",
+     "pic": "🟣",
+     "a": "purple",
+     "o": [
+      "black",
+      "brown"
+     ],
+     "e": "«morado» en inglés es «purple».",
+     "sayAfter": "purple",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "black",
+     "listen": true,
+     "a": "⚫",
+     "o": [
+      "🔵",
+      "🟢"
+     ],
+     "e": "black = negro ⚫"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "black",
+     "show": "black",
+     "a": "negro",
+     "o": [
+      "azul",
+      "verde"
+     ],
+     "e": "black significa «negro»."
+    },
+    {
+     "q": "¿Cómo se dice «negro» en inglés?",
+     "pic": "⚫",
+     "a": "black",
+     "o": [
+      "blue",
+      "green"
+     ],
+     "e": "«negro» en inglés es «black».",
+     "sayAfter": "black",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "white",
+     "listen": true,
+     "a": "⚪",
+     "o": [
+      "🔵",
+      "🟣"
+     ],
+     "e": "white = blanco ⚪"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "white",
+     "show": "white",
+     "a": "blanco",
+     "o": [
+      "azul",
+      "morado"
+     ],
+     "e": "white significa «blanco»."
+    },
+    {
+     "q": "¿Cómo se dice «blanco» en inglés?",
+     "pic": "⚪",
+     "a": "white",
+     "o": [
+      "blue",
+      "purple"
+     ],
+     "e": "«blanco» en inglés es «white».",
+     "sayAfter": "white",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "brown",
+     "listen": true,
+     "a": "🟤",
+     "o": [
+      "🔴",
+      "🔵"
+     ],
+     "e": "brown = marrón 🟤"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "brown",
+     "show": "brown",
+     "a": "marrón",
+     "o": [
+      "rojo",
+      "azul"
+     ],
+     "e": "brown significa «marrón»."
+    },
+    {
+     "q": "¿Cómo se dice «marrón» en inglés?",
+     "pic": "🟤",
+     "a": "brown",
+     "o": [
+      "red",
+      "blue"
+     ],
+     "e": "«marrón» en inglés es «brown».",
+     "sayAfter": "brown",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "green",
+       "🟢"
+      ],
+      [
+       "red",
+       "🔴"
+      ],
+      [
+       "purple",
+       "🟣"
+      ],
+      [
+       "white",
+       "⚪"
+      ]
+     ],
+     "e": "green = verde, red = rojo, purple = morado, white = blanco"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "green",
+       "verde"
+      ],
+      [
+       "red",
+       "rojo"
+      ],
+      [
+       "yellow",
+       "amarillo"
+      ],
+      [
+       "black",
+       "negro"
+      ]
+     ],
+     "e": "green = verde, red = rojo, yellow = amarillo, black = negro"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "purple",
+       "morado"
+      ],
+      [
+       "yellow",
+       "amarillo"
+      ],
+      [
+       "blue",
+       "azul"
+      ],
+      [
+       "orange",
+       "naranja"
+      ]
+     ],
+     "e": "purple = morado, yellow = amarillo, blue = azul, orange = naranja"
+    },
+    {
+     "q": "¿De qué color es el sol?",
+     "en": "The sun is…",
+     "a": "yellow",
+     "o": [
+      "blue",
+      "black"
+     ],
+     "pic": "☀️",
+     "e": "The sun is yellow: el sol es amarillo.",
+     "sayAfter": "The sun is yellow.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿De qué color es la hierba?",
+     "en": "The grass is…",
+     "a": "green",
+     "o": [
+      "red",
+      "pink"
+     ],
+     "pic": "🌿",
+     "e": "The grass is green.",
+     "sayAfter": "The grass is green.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿De qué color es el mar?",
+     "en": "The sea is…",
+     "a": "blue",
+     "o": [
+      "brown",
+      "orange"
+     ],
+     "pic": "🌊",
+     "e": "The sea is blue.",
+     "sayAfter": "The sea is blue.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿De qué color es una fresa?",
+     "en": "A strawberry is…",
+     "a": "red",
+     "o": [
+      "purple",
+      "white"
+     ],
+     "pic": "🍓",
+     "e": "A strawberry is red.",
+     "sayAfter": "A strawberry is red.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-num-1",
+   "zone": "voc1",
+   "title": "Numbers 1-10",
+   "emoji": "🔢",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Numbers 1-10",
+    "emoji": "📘",
+    "text": "Los números: one (1), two (2), three (3), four (4), five (5), six (6), seven (7), eight (8), nine (9), ten (10)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "one",
+     "listen": true,
+     "a": "1️⃣",
+     "o": [
+      "6️⃣",
+      "4️⃣"
+     ],
+     "e": "one = uno 1️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "one",
+     "show": "one",
+     "a": "uno",
+     "o": [
+      "seis",
+      "cuatro"
+     ],
+     "e": "one significa «uno»."
+    },
+    {
+     "q": "¿Cómo se dice «uno» en inglés?",
+     "pic": "1️⃣",
+     "a": "one",
+     "o": [
+      "six",
+      "four"
+     ],
+     "e": "«uno» en inglés es «one».",
+     "sayAfter": "one",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "two",
+     "listen": true,
+     "a": "2️⃣",
+     "o": [
+      "3️⃣",
+      "5️⃣"
+     ],
+     "e": "two = dos 2️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "two",
+     "show": "two",
+     "a": "dos",
+     "o": [
+      "tres",
+      "cinco"
+     ],
+     "e": "two significa «dos»."
+    },
+    {
+     "q": "¿Cómo se dice «dos» en inglés?",
+     "pic": "2️⃣",
+     "a": "two",
+     "o": [
+      "three",
+      "five"
+     ],
+     "e": "«dos» en inglés es «two».",
+     "sayAfter": "two",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "three",
+     "listen": true,
+     "a": "3️⃣",
+     "o": [
+      "7️⃣",
+      "2️⃣"
+     ],
+     "e": "three = tres 3️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "three",
+     "show": "three",
+     "a": "tres",
+     "o": [
+      "siete",
+      "dos"
+     ],
+     "e": "three significa «tres»."
+    },
+    {
+     "q": "¿Cómo se dice «tres» en inglés?",
+     "pic": "3️⃣",
+     "a": "three",
+     "o": [
+      "seven",
+      "two"
+     ],
+     "e": "«tres» en inglés es «three».",
+     "sayAfter": "three",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "four",
+     "listen": true,
+     "a": "4️⃣",
+     "o": [
+      "🔟",
+      "2️⃣"
+     ],
+     "e": "four = cuatro 4️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "four",
+     "show": "four",
+     "a": "cuatro",
+     "o": [
+      "diez",
+      "dos"
+     ],
+     "e": "four significa «cuatro»."
+    },
+    {
+     "q": "¿Cómo se dice «cuatro» en inglés?",
+     "pic": "4️⃣",
+     "a": "four",
+     "o": [
+      "ten",
+      "two"
+     ],
+     "e": "«cuatro» en inglés es «four».",
+     "sayAfter": "four",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "five",
+     "listen": true,
+     "a": "5️⃣",
+     "o": [
+      "1️⃣",
+      "4️⃣"
+     ],
+     "e": "five = cinco 5️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "five",
+     "show": "five",
+     "a": "cinco",
+     "o": [
+      "uno",
+      "cuatro"
+     ],
+     "e": "five significa «cinco»."
+    },
+    {
+     "q": "¿Cómo se dice «cinco» en inglés?",
+     "pic": "5️⃣",
+     "a": "five",
+     "o": [
+      "one",
+      "four"
+     ],
+     "e": "«cinco» en inglés es «five».",
+     "sayAfter": "five",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "six",
+     "listen": true,
+     "a": "6️⃣",
+     "o": [
+      "9️⃣",
+      "8️⃣"
+     ],
+     "e": "six = seis 6️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "six",
+     "show": "six",
+     "a": "seis",
+     "o": [
+      "nueve",
+      "ocho"
+     ],
+     "e": "six significa «seis»."
+    },
+    {
+     "q": "¿Cómo se dice «seis» en inglés?",
+     "pic": "6️⃣",
+     "a": "six",
+     "o": [
+      "nine",
+      "eight"
+     ],
+     "e": "«seis» en inglés es «six».",
+     "sayAfter": "six",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "seven",
+     "listen": true,
+     "a": "7️⃣",
+     "o": [
+      "6️⃣",
+      "9️⃣"
+     ],
+     "e": "seven = siete 7️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "seven",
+     "show": "seven",
+     "a": "siete",
+     "o": [
+      "seis",
+      "nueve"
+     ],
+     "e": "seven significa «siete»."
+    },
+    {
+     "q": "¿Cómo se dice «siete» en inglés?",
+     "pic": "7️⃣",
+     "a": "seven",
+     "o": [
+      "six",
+      "nine"
+     ],
+     "e": "«siete» en inglés es «seven».",
+     "sayAfter": "seven",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "eight",
+     "listen": true,
+     "a": "8️⃣",
+     "o": [
+      "9️⃣",
+      "6️⃣"
+     ],
+     "e": "eight = ocho 8️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "eight",
+     "show": "eight",
+     "a": "ocho",
+     "o": [
+      "nueve",
+      "seis"
+     ],
+     "e": "eight significa «ocho»."
+    },
+    {
+     "q": "¿Cómo se dice «ocho» en inglés?",
+     "pic": "8️⃣",
+     "a": "eight",
+     "o": [
+      "nine",
+      "six"
+     ],
+     "e": "«ocho» en inglés es «eight».",
+     "sayAfter": "eight",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "nine",
+     "listen": true,
+     "a": "9️⃣",
+     "o": [
+      "5️⃣",
+      "4️⃣"
+     ],
+     "e": "nine = nueve 9️⃣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "nine",
+     "show": "nine",
+     "a": "nueve",
+     "o": [
+      "cinco",
+      "cuatro"
+     ],
+     "e": "nine significa «nueve»."
+    },
+    {
+     "q": "¿Cómo se dice «nueve» en inglés?",
+     "pic": "9️⃣",
+     "a": "nine",
+     "o": [
+      "five",
+      "four"
+     ],
+     "e": "«nueve» en inglés es «nine».",
+     "sayAfter": "nine",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "ten",
+     "listen": true,
+     "a": "🔟",
+     "o": [
+      "3️⃣",
+      "4️⃣"
+     ],
+     "e": "ten = diez 🔟"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "ten",
+     "show": "ten",
+     "a": "diez",
+     "o": [
+      "tres",
+      "cuatro"
+     ],
+     "e": "ten significa «diez»."
+    },
+    {
+     "q": "¿Cómo se dice «diez» en inglés?",
+     "pic": "🔟",
+     "a": "ten",
+     "o": [
+      "three",
+      "four"
+     ],
+     "e": "«diez» en inglés es «ten».",
+     "sayAfter": "ten",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "two",
+       "2️⃣"
+      ],
+      [
+       "five",
+       "5️⃣"
+      ],
+      [
+       "eight",
+       "8️⃣"
+      ],
+      [
+       "three",
+       "3️⃣"
+      ]
+     ],
+     "e": "two = dos, five = cinco, eight = ocho, three = tres"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "eight",
+       "ocho"
+      ],
+      [
+       "five",
+       "cinco"
+      ],
+      [
+       "two",
+       "dos"
+      ],
+      [
+       "one",
+       "uno"
+      ]
+     ],
+     "e": "eight = ocho, five = cinco, two = dos, one = uno"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "nine",
+       "nueve"
+      ],
+      [
+       "seven",
+       "siete"
+      ],
+      [
+       "three",
+       "tres"
+      ],
+      [
+       "ten",
+       "diez"
+      ]
+     ],
+     "e": "nine = nueve, seven = siete, three = tres, ten = diez"
+    },
+    {
+     "q": "¿Cuánto es «two plus three»?",
+     "en": "Two plus three",
+     "a": "five",
+     "o": [
+      "four",
+      "six"
+     ],
+     "e": "Two plus three is five: 2 + 3 = 5.",
+     "sayAfter": "Two plus three is five.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cuánto es «five plus five»?",
+     "en": "Five plus five",
+     "a": "ten",
+     "o": [
+      "nine",
+      "eight"
+     ],
+     "e": "5 + 5 = 10: ten.",
+     "sayAfter": "Five plus five is ten.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cuántas patas tiene un perro?",
+     "en": "How many legs?",
+     "a": "four",
+     "o": [
+      "two",
+      "six"
+     ],
+     "pic": "🐕",
+     "e": "A dog has four legs.",
+     "sayAfter": "A dog has four legs.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena los números en inglés",
+     "a": [
+      "one",
+      "two",
+      "three",
+      "four"
+     ],
+     "sep": ", ",
+     "e": "One, two, three, four.",
+     "sayAfter": "One, two, three, four.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-num-2",
+   "zone": "voc1",
+   "title": "Numbers 11-20",
+   "emoji": "🎯",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Numbers 11-20",
+    "emoji": "📘",
+    "text": "Del 11 al 20: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.\nFíjate: muchos terminan en -teen."
+   },
+   "items": [
+    {
+     "q": "¿Qué significa?",
+     "en": "eleven",
+     "show": "eleven",
+     "a": "once",
+     "o": [
+      "diecisiete",
+      "catorce"
+     ],
+     "e": "eleven significa «once»."
+    },
+    {
+     "q": "¿Cómo se dice «once» en inglés?",
+     "a": "eleven",
+     "o": [
+      "seventeen",
+      "fourteen"
+     ],
+     "e": "«once» en inglés es «eleven».",
+     "sayAfter": "eleven",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "twelve",
+     "show": "twelve",
+     "a": "doce",
+     "o": [
+      "diecinueve",
+      "dieciocho"
+     ],
+     "e": "twelve significa «doce»."
+    },
+    {
+     "q": "¿Cómo se dice «doce» en inglés?",
+     "a": "twelve",
+     "o": [
+      "nineteen",
+      "eighteen"
+     ],
+     "e": "«doce» en inglés es «twelve».",
+     "sayAfter": "twelve",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "thirteen",
+     "show": "thirteen",
+     "a": "trece",
+     "o": [
+      "once",
+      "doce"
+     ],
+     "e": "thirteen significa «trece»."
+    },
+    {
+     "q": "¿Cómo se dice «trece» en inglés?",
+     "a": "thirteen",
+     "o": [
+      "eleven",
+      "twelve"
+     ],
+     "e": "«trece» en inglés es «thirteen».",
+     "sayAfter": "thirteen",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "fourteen",
+     "show": "fourteen",
+     "a": "catorce",
+     "o": [
+      "veinte",
+      "diecisiete"
+     ],
+     "e": "fourteen significa «catorce»."
+    },
+    {
+     "q": "¿Cómo se dice «catorce» en inglés?",
+     "a": "fourteen",
+     "o": [
+      "twenty",
+      "seventeen"
+     ],
+     "e": "«catorce» en inglés es «fourteen».",
+     "sayAfter": "fourteen",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "fifteen",
+     "show": "fifteen",
+     "a": "quince",
+     "o": [
+      "diecisiete",
+      "veinte"
+     ],
+     "e": "fifteen significa «quince»."
+    },
+    {
+     "q": "¿Cómo se dice «quince» en inglés?",
+     "a": "fifteen",
+     "o": [
+      "seventeen",
+      "twenty"
+     ],
+     "e": "«quince» en inglés es «fifteen».",
+     "sayAfter": "fifteen",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "sixteen",
+     "show": "sixteen",
+     "a": "dieciséis",
+     "o": [
+      "diecinueve",
+      "veinte"
+     ],
+     "e": "sixteen significa «dieciséis»."
+    },
+    {
+     "q": "¿Cómo se dice «dieciséis» en inglés?",
+     "a": "sixteen",
+     "o": [
+      "nineteen",
+      "twenty"
+     ],
+     "e": "«dieciséis» en inglés es «sixteen».",
+     "sayAfter": "sixteen",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "seventeen",
+     "show": "seventeen",
+     "a": "diecisiete",
+     "o": [
+      "doce",
+      "veinte"
+     ],
+     "e": "seventeen significa «diecisiete»."
+    },
+    {
+     "q": "¿Cómo se dice «diecisiete» en inglés?",
+     "a": "seventeen",
+     "o": [
+      "twelve",
+      "twenty"
+     ],
+     "e": "«diecisiete» en inglés es «seventeen».",
+     "sayAfter": "seventeen",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "eighteen",
+     "show": "eighteen",
+     "a": "dieciocho",
+     "o": [
+      "quince",
+      "diecinueve"
+     ],
+     "e": "eighteen significa «dieciocho»."
+    },
+    {
+     "q": "¿Cómo se dice «dieciocho» en inglés?",
+     "a": "eighteen",
+     "o": [
+      "fifteen",
+      "nineteen"
+     ],
+     "e": "«dieciocho» en inglés es «eighteen».",
+     "sayAfter": "eighteen",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "nineteen",
+     "show": "nineteen",
+     "a": "diecinueve",
+     "o": [
+      "doce",
+      "once"
+     ],
+     "e": "nineteen significa «diecinueve»."
+    },
+    {
+     "q": "¿Cómo se dice «diecinueve» en inglés?",
+     "a": "nineteen",
+     "o": [
+      "twelve",
+      "eleven"
+     ],
+     "e": "«diecinueve» en inglés es «nineteen».",
+     "sayAfter": "nineteen",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "twenty",
+     "show": "twenty",
+     "a": "veinte",
+     "o": [
+      "quince",
+      "dieciocho"
+     ],
+     "e": "twenty significa «veinte»."
+    },
+    {
+     "q": "¿Cómo se dice «veinte» en inglés?",
+     "a": "twenty",
+     "o": [
+      "fifteen",
+      "eighteen"
+     ],
+     "e": "«veinte» en inglés es «twenty».",
+     "sayAfter": "twenty",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "fifteen",
+       "quince"
+      ],
+      [
+       "seventeen",
+       "diecisiete"
+      ],
+      [
+       "sixteen",
+       "dieciséis"
+      ],
+      [
+       "eleven",
+       "once"
+      ]
+     ],
+     "e": "fifteen = quince, seventeen = diecisiete, sixteen = dieciséis, eleven = once"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "eighteen",
+       "dieciocho"
+      ],
+      [
+       "sixteen",
+       "dieciséis"
+      ],
+      [
+       "thirteen",
+       "trece"
+      ],
+      [
+       "fifteen",
+       "quince"
+      ]
+     ],
+     "e": "eighteen = dieciocho, sixteen = dieciséis, thirteen = trece, fifteen = quince"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "twelve",
+       "doce"
+      ],
+      [
+       "eighteen",
+       "dieciocho"
+      ],
+      [
+       "eleven",
+       "once"
+      ],
+      [
+       "twenty",
+       "veinte"
+      ]
+     ],
+     "e": "twelve = doce, eighteen = dieciocho, eleven = once, twenty = veinte"
+    },
+    {
+     "q": "¿Cuánto es «ten plus ten»?",
+     "en": "Ten plus ten",
+     "a": "twenty",
+     "o": [
+      "twelve",
+      "eleven"
+     ],
+     "e": "10 + 10 = 20: twenty.",
+     "sayAfter": "Ten plus ten is twenty.",
+     "sayLang": "en"
+    },
+    {
+     "q": "How old are you? Tengo 7 años:",
+     "en": "How old are you?",
+     "a": "I'm seven.",
+     "o": [
+      "I'm seventeen.",
+      "I'm eleven."
+     ],
+     "wide": true,
+     "e": "I'm seven = tengo siete años.",
+     "sayAfter": "I'm seven.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-ani-1",
+   "zone": "voc2",
+   "title": "Pets and farm animals",
+   "emoji": "🐶",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Pets and farm animals",
+    "emoji": "📘",
+    "text": "Mascotas y animales de granja: dog (perro), cat (gato), fish (pez), bird (pájaro), rabbit (conejo), cow (vaca), horse (caballo), pig (cerdo), sheep (oveja), duck (pato), hen (gallina)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "dog",
+     "listen": true,
+     "a": "🐶",
+     "o": [
+      "🐄",
+      "🐦"
+     ],
+     "e": "dog = perro 🐶"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "dog",
+     "show": "dog",
+     "a": "perro",
+     "o": [
+      "vaca",
+      "pájaro"
+     ],
+     "e": "dog significa «perro»."
+    },
+    {
+     "q": "¿Cómo se dice «perro» en inglés?",
+     "pic": "🐶",
+     "a": "dog",
+     "o": [
+      "cow",
+      "bird"
+     ],
+     "e": "«perro» en inglés es «dog».",
+     "sayAfter": "dog",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "cat",
+     "listen": true,
+     "a": "🐱",
+     "o": [
+      "🐰",
+      "🐷"
+     ],
+     "e": "cat = gato 🐱"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "cat",
+     "show": "cat",
+     "a": "gato",
+     "o": [
+      "conejo",
+      "cerdo"
+     ],
+     "e": "cat significa «gato»."
+    },
+    {
+     "q": "¿Cómo se dice «gato» en inglés?",
+     "pic": "🐱",
+     "a": "cat",
+     "o": [
+      "rabbit",
+      "pig"
+     ],
+     "e": "«gato» en inglés es «cat».",
+     "sayAfter": "cat",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "fish",
+     "listen": true,
+     "a": "🐟",
+     "o": [
+      "🐷",
+      "🐑"
+     ],
+     "e": "fish = pez 🐟"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "fish",
+     "show": "fish",
+     "a": "pez",
+     "o": [
+      "cerdo",
+      "oveja"
+     ],
+     "e": "fish significa «pez»."
+    },
+    {
+     "q": "¿Cómo se dice «pez» en inglés?",
+     "pic": "🐟",
+     "a": "fish",
+     "o": [
+      "pig",
+      "sheep"
+     ],
+     "e": "«pez» en inglés es «fish».",
+     "sayAfter": "fish",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "bird",
+     "listen": true,
+     "a": "🐦",
+     "o": [
+      "🐱",
+      "🐟"
+     ],
+     "e": "bird = pájaro 🐦"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bird",
+     "show": "bird",
+     "a": "pájaro",
+     "o": [
+      "gato",
+      "pez"
+     ],
+     "e": "bird significa «pájaro»."
+    },
+    {
+     "q": "¿Cómo se dice «pájaro» en inglés?",
+     "pic": "🐦",
+     "a": "bird",
+     "o": [
+      "cat",
+      "fish"
+     ],
+     "e": "«pájaro» en inglés es «bird».",
+     "sayAfter": "bird",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "rabbit",
+     "listen": true,
+     "a": "🐰",
+     "o": [
+      "🐑",
+      "🐷"
+     ],
+     "e": "rabbit = conejo 🐰"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "rabbit",
+     "show": "rabbit",
+     "a": "conejo",
+     "o": [
+      "oveja",
+      "cerdo"
+     ],
+     "e": "rabbit significa «conejo»."
+    },
+    {
+     "q": "¿Cómo se dice «conejo» en inglés?",
+     "pic": "🐰",
+     "a": "rabbit",
+     "o": [
+      "sheep",
+      "pig"
+     ],
+     "e": "«conejo» en inglés es «rabbit».",
+     "sayAfter": "rabbit",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "cow",
+     "listen": true,
+     "a": "🐄",
+     "o": [
+      "🦆",
+      "🐰"
+     ],
+     "e": "cow = vaca 🐄"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "cow",
+     "show": "cow",
+     "a": "vaca",
+     "o": [
+      "pato",
+      "conejo"
+     ],
+     "e": "cow significa «vaca»."
+    },
+    {
+     "q": "¿Cómo se dice «vaca» en inglés?",
+     "pic": "🐄",
+     "a": "cow",
+     "o": [
+      "duck",
+      "rabbit"
+     ],
+     "e": "«vaca» en inglés es «cow».",
+     "sayAfter": "cow",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "horse",
+     "listen": true,
+     "a": "🐴",
+     "o": [
+      "🐟",
+      "🐷"
+     ],
+     "e": "horse = caballo 🐴"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "horse",
+     "show": "horse",
+     "a": "caballo",
+     "o": [
+      "pez",
+      "cerdo"
+     ],
+     "e": "horse significa «caballo»."
+    },
+    {
+     "q": "¿Cómo se dice «caballo» en inglés?",
+     "pic": "🐴",
+     "a": "horse",
+     "o": [
+      "fish",
+      "pig"
+     ],
+     "e": "«caballo» en inglés es «horse».",
+     "sayAfter": "horse",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "pig",
+     "listen": true,
+     "a": "🐷",
+     "o": [
+      "🦆",
+      "🐰"
+     ],
+     "e": "pig = cerdo 🐷"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "pig",
+     "show": "pig",
+     "a": "cerdo",
+     "o": [
+      "pato",
+      "conejo"
+     ],
+     "e": "pig significa «cerdo»."
+    },
+    {
+     "q": "¿Cómo se dice «cerdo» en inglés?",
+     "pic": "🐷",
+     "a": "pig",
+     "o": [
+      "duck",
+      "rabbit"
+     ],
+     "e": "«cerdo» en inglés es «pig».",
+     "sayAfter": "pig",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "sheep",
+     "listen": true,
+     "a": "🐑",
+     "o": [
+      "🐴",
+      "🐄"
+     ],
+     "e": "sheep = oveja 🐑"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "sheep",
+     "show": "sheep",
+     "a": "oveja",
+     "o": [
+      "caballo",
+      "vaca"
+     ],
+     "e": "sheep significa «oveja»."
+    },
+    {
+     "q": "¿Cómo se dice «oveja» en inglés?",
+     "pic": "🐑",
+     "a": "sheep",
+     "o": [
+      "horse",
+      "cow"
+     ],
+     "e": "«oveja» en inglés es «sheep».",
+     "sayAfter": "sheep",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "duck",
+     "listen": true,
+     "a": "🦆",
+     "o": [
+      "🐴",
+      "🐦"
+     ],
+     "e": "duck = pato 🦆"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "duck",
+     "show": "duck",
+     "a": "pato",
+     "o": [
+      "caballo",
+      "pájaro"
+     ],
+     "e": "duck significa «pato»."
+    },
+    {
+     "q": "¿Cómo se dice «pato» en inglés?",
+     "pic": "🦆",
+     "a": "duck",
+     "o": [
+      "horse",
+      "bird"
+     ],
+     "e": "«pato» en inglés es «duck».",
+     "sayAfter": "duck",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "hen",
+     "listen": true,
+     "a": "🐔",
+     "o": [
+      "🐟",
+      "🐱"
+     ],
+     "e": "hen = gallina 🐔"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "hen",
+     "show": "hen",
+     "a": "gallina",
+     "o": [
+      "pez",
+      "gato"
+     ],
+     "e": "hen significa «gallina»."
+    },
+    {
+     "q": "¿Cómo se dice «gallina» en inglés?",
+     "pic": "🐔",
+     "a": "hen",
+     "o": [
+      "fish",
+      "cat"
+     ],
+     "e": "«gallina» en inglés es «hen».",
+     "sayAfter": "hen",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "fish",
+       "🐟"
+      ],
+      [
+       "hen",
+       "🐔"
+      ],
+      [
+       "bird",
+       "🐦"
+      ],
+      [
+       "sheep",
+       "🐑"
+      ]
+     ],
+     "e": "fish = pez, hen = gallina, bird = pájaro, sheep = oveja"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "dog",
+       "perro"
+      ],
+      [
+       "pig",
+       "cerdo"
+      ],
+      [
+       "fish",
+       "pez"
+      ],
+      [
+       "rabbit",
+       "conejo"
+      ]
+     ],
+     "e": "dog = perro, pig = cerdo, fish = pez, rabbit = conejo"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "rabbit",
+       "conejo"
+      ],
+      [
+       "dog",
+       "perro"
+      ],
+      [
+       "fish",
+       "pez"
+      ],
+      [
+       "horse",
+       "caballo"
+      ]
+     ],
+     "e": "rabbit = conejo, dog = perro, fish = pez, horse = caballo"
+    },
+    {
+     "q": "¿Qué animal dice «moo»?",
+     "en": "Moo!",
+     "a": "cow",
+     "o": [
+      "dog",
+      "duck"
+     ],
+     "e": "The cow says moo.",
+     "sayAfter": "The cow says moo.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué animal dice «woof»?",
+     "en": "Woof woof!",
+     "a": "dog",
+     "o": [
+      "cat",
+      "pig"
+     ],
+     "e": "The dog says woof.",
+     "sayAfter": "The dog says woof.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué animal dice «quack»?",
+     "en": "Quack quack!",
+     "a": "duck",
+     "o": [
+      "horse",
+      "sheep"
+     ],
+     "e": "The duck says quack.",
+     "sayAfter": "The duck says quack.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué animal dice «miaow»?",
+     "en": "Miaow!",
+     "a": "cat",
+     "o": [
+      "cow",
+      "hen"
+     ],
+     "e": "The cat says miaow.",
+     "sayAfter": "The cat says miaow.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-ani-2",
+   "zone": "voc2",
+   "title": "Wild animals",
+   "emoji": "🦁",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Wild animals",
+    "emoji": "📘",
+    "text": "Animales salvajes: lion (león), elephant (elefante), monkey (mono), giraffe (jirafa), tiger (tigre), snake (serpiente), bear (oso), crocodile (cocodrilo), dolphin (delfín), shark (tiburón), parrot (loro)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "lion",
+     "listen": true,
+     "a": "🦁",
+     "o": [
+      "🦈",
+      "🐻"
+     ],
+     "e": "lion = león 🦁"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "lion",
+     "show": "lion",
+     "a": "león",
+     "o": [
+      "tiburón",
+      "oso"
+     ],
+     "e": "lion significa «león»."
+    },
+    {
+     "q": "¿Cómo se dice «león» en inglés?",
+     "pic": "🦁",
+     "a": "lion",
+     "o": [
+      "shark",
+      "bear"
+     ],
+     "e": "«león» en inglés es «lion».",
+     "sayAfter": "lion",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "elephant",
+     "listen": true,
+     "a": "🐘",
+     "o": [
+      "🦜",
+      "🐻"
+     ],
+     "e": "elephant = elefante 🐘"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "elephant",
+     "show": "elephant",
+     "a": "elefante",
+     "o": [
+      "loro",
+      "oso"
+     ],
+     "e": "elephant significa «elefante»."
+    },
+    {
+     "q": "¿Cómo se dice «elefante» en inglés?",
+     "pic": "🐘",
+     "a": "elephant",
+     "o": [
+      "parrot",
+      "bear"
+     ],
+     "e": "«elefante» en inglés es «elephant».",
+     "sayAfter": "elephant",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "monkey",
+     "listen": true,
+     "a": "🐒",
+     "o": [
+      "🦒",
+      "🦈"
+     ],
+     "e": "monkey = mono 🐒"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "monkey",
+     "show": "monkey",
+     "a": "mono",
+     "o": [
+      "jirafa",
+      "tiburón"
+     ],
+     "e": "monkey significa «mono»."
+    },
+    {
+     "q": "¿Cómo se dice «mono» en inglés?",
+     "pic": "🐒",
+     "a": "monkey",
+     "o": [
+      "giraffe",
+      "shark"
+     ],
+     "e": "«mono» en inglés es «monkey».",
+     "sayAfter": "monkey",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "giraffe",
+     "listen": true,
+     "a": "🦒",
+     "o": [
+      "🦜",
+      "🦁"
+     ],
+     "e": "giraffe = jirafa 🦒"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "giraffe",
+     "show": "giraffe",
+     "a": "jirafa",
+     "o": [
+      "loro",
+      "león"
+     ],
+     "e": "giraffe significa «jirafa»."
+    },
+    {
+     "q": "¿Cómo se dice «jirafa» en inglés?",
+     "pic": "🦒",
+     "a": "giraffe",
+     "o": [
+      "parrot",
+      "lion"
+     ],
+     "e": "«jirafa» en inglés es «giraffe».",
+     "sayAfter": "giraffe",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "tiger",
+     "listen": true,
+     "a": "🐯",
+     "o": [
+      "🐬",
+      "🦈"
+     ],
+     "e": "tiger = tigre 🐯"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "tiger",
+     "show": "tiger",
+     "a": "tigre",
+     "o": [
+      "delfín",
+      "tiburón"
+     ],
+     "e": "tiger significa «tigre»."
+    },
+    {
+     "q": "¿Cómo se dice «tigre» en inglés?",
+     "pic": "🐯",
+     "a": "tiger",
+     "o": [
+      "dolphin",
+      "shark"
+     ],
+     "e": "«tigre» en inglés es «tiger».",
+     "sayAfter": "tiger",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "snake",
+     "listen": true,
+     "a": "🐍",
+     "o": [
+      "🐊",
+      "🦜"
+     ],
+     "e": "snake = serpiente 🐍"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "snake",
+     "show": "snake",
+     "a": "serpiente",
+     "o": [
+      "cocodrilo",
+      "loro"
+     ],
+     "e": "snake significa «serpiente»."
+    },
+    {
+     "q": "¿Cómo se dice «serpiente» en inglés?",
+     "pic": "🐍",
+     "a": "snake",
+     "o": [
+      "crocodile",
+      "parrot"
+     ],
+     "e": "«serpiente» en inglés es «snake».",
+     "sayAfter": "snake",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "bear",
+     "listen": true,
+     "a": "🐻",
+     "o": [
+      "🐊",
+      "🦜"
+     ],
+     "e": "bear = oso 🐻"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bear",
+     "show": "bear",
+     "a": "oso",
+     "o": [
+      "cocodrilo",
+      "loro"
+     ],
+     "e": "bear significa «oso»."
+    },
+    {
+     "q": "¿Cómo se dice «oso» en inglés?",
+     "pic": "🐻",
+     "a": "bear",
+     "o": [
+      "crocodile",
+      "parrot"
+     ],
+     "e": "«oso» en inglés es «bear».",
+     "sayAfter": "bear",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "crocodile",
+     "listen": true,
+     "a": "🐊",
+     "o": [
+      "🐘",
+      "🐬"
+     ],
+     "e": "crocodile = cocodrilo 🐊"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "crocodile",
+     "show": "crocodile",
+     "a": "cocodrilo",
+     "o": [
+      "elefante",
+      "delfín"
+     ],
+     "e": "crocodile significa «cocodrilo»."
+    },
+    {
+     "q": "¿Cómo se dice «cocodrilo» en inglés?",
+     "pic": "🐊",
+     "a": "crocodile",
+     "o": [
+      "elephant",
+      "dolphin"
+     ],
+     "e": "«cocodrilo» en inglés es «crocodile».",
+     "sayAfter": "crocodile",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "dolphin",
+     "listen": true,
+     "a": "🐬",
+     "o": [
+      "🐻",
+      "🦁"
+     ],
+     "e": "dolphin = delfín 🐬"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "dolphin",
+     "show": "dolphin",
+     "a": "delfín",
+     "o": [
+      "oso",
+      "león"
+     ],
+     "e": "dolphin significa «delfín»."
+    },
+    {
+     "q": "¿Cómo se dice «delfín» en inglés?",
+     "pic": "🐬",
+     "a": "dolphin",
+     "o": [
+      "bear",
+      "lion"
+     ],
+     "e": "«delfín» en inglés es «dolphin».",
+     "sayAfter": "dolphin",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "shark",
+     "listen": true,
+     "a": "🦈",
+     "o": [
+      "🦒",
+      "🐘"
+     ],
+     "e": "shark = tiburón 🦈"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "shark",
+     "show": "shark",
+     "a": "tiburón",
+     "o": [
+      "jirafa",
+      "elefante"
+     ],
+     "e": "shark significa «tiburón»."
+    },
+    {
+     "q": "¿Cómo se dice «tiburón» en inglés?",
+     "pic": "🦈",
+     "a": "shark",
+     "o": [
+      "giraffe",
+      "elephant"
+     ],
+     "e": "«tiburón» en inglés es «shark».",
+     "sayAfter": "shark",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "parrot",
+     "listen": true,
+     "a": "🦜",
+     "o": [
+      "🦒",
+      "🐊"
+     ],
+     "e": "parrot = loro 🦜"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "parrot",
+     "show": "parrot",
+     "a": "loro",
+     "o": [
+      "jirafa",
+      "cocodrilo"
+     ],
+     "e": "parrot significa «loro»."
+    },
+    {
+     "q": "¿Cómo se dice «loro» en inglés?",
+     "pic": "🦜",
+     "a": "parrot",
+     "o": [
+      "giraffe",
+      "crocodile"
+     ],
+     "e": "«loro» en inglés es «parrot».",
+     "sayAfter": "parrot",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "monkey",
+       "🐒"
+      ],
+      [
+       "elephant",
+       "🐘"
+      ],
+      [
+       "snake",
+       "🐍"
+      ],
+      [
+       "lion",
+       "🦁"
+      ]
+     ],
+     "e": "monkey = mono, elephant = elefante, snake = serpiente, lion = león"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "elephant",
+       "elefante"
+      ],
+      [
+       "lion",
+       "león"
+      ],
+      [
+       "monkey",
+       "mono"
+      ],
+      [
+       "parrot",
+       "loro"
+      ]
+     ],
+     "e": "elephant = elefante, lion = león, monkey = mono, parrot = loro"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "snake",
+       "serpiente"
+      ],
+      [
+       "shark",
+       "tiburón"
+      ],
+      [
+       "lion",
+       "león"
+      ],
+      [
+       "elephant",
+       "elefante"
+      ]
+     ],
+     "e": "snake = serpiente, shark = tiburón, lion = león, elephant = elefante"
+    },
+    {
+     "q": "¿Qué animal es muy grande y tiene trompa?",
+     "en": "It is big and grey.",
+     "a": "elephant",
+     "o": [
+      "monkey",
+      "snake"
+     ],
+     "e": "The elephant is big and grey.",
+     "sayAfter": "The elephant is big and grey.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué animal tiene el cuello muy largo?",
+     "en": "It has got a long neck.",
+     "a": "giraffe",
+     "o": [
+      "bear",
+      "shark"
+     ],
+     "e": "The giraffe has got a long neck.",
+     "sayAfter": "The giraffe has got a long neck.",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "¿Verdadero o falso? «A fish can fly.»",
+     "en": "A fish can fly.",
+     "a": false,
+     "e": "False! A fish can swim: un pez sabe nadar.",
+     "sayAfter": "A fish can swim.",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "¿Verdadero o falso? «A bird can fly.»",
+     "en": "A bird can fly.",
+     "a": true,
+     "e": "True! Un pájaro sabe volar.",
+     "sayAfter": "A bird can fly.",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "¿Verdadero o falso? «A monkey can climb.»",
+     "en": "A monkey can climb.",
+     "a": true,
+     "e": "True! Un mono sabe trepar.",
+     "sayAfter": "A monkey can climb.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-fam-1",
+   "zone": "voc3",
+   "title": "My family",
+   "emoji": "👨‍👩‍👧‍👦",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "My family",
+    "emoji": "📘",
+    "text": "La familia: mum (mamá), dad (papá), brother (hermano), sister (hermana), grandma (abuela), grandpa (abuelo), baby (bebé), family (familia).\nThis is my mum = Esta es mi mamá."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "mum",
+     "listen": true,
+     "a": "👩",
+     "o": [
+      "👪",
+      "👦"
+     ],
+     "e": "mum = mamá 👩"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "mum",
+     "show": "mum",
+     "a": "mamá",
+     "o": [
+      "familia",
+      "hermano"
+     ],
+     "e": "mum significa «mamá»."
+    },
+    {
+     "q": "¿Cómo se dice «mamá» en inglés?",
+     "pic": "👩",
+     "a": "mum",
+     "o": [
+      "family",
+      "brother"
+     ],
+     "e": "«mamá» en inglés es «mum».",
+     "sayAfter": "mum",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "dad",
+     "listen": true,
+     "a": "👨",
+     "o": [
+      "👴",
+      "👵"
+     ],
+     "e": "dad = papá 👨"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "dad",
+     "show": "dad",
+     "a": "papá",
+     "o": [
+      "abuelo",
+      "abuela"
+     ],
+     "e": "dad significa «papá»."
+    },
+    {
+     "q": "¿Cómo se dice «papá» en inglés?",
+     "pic": "👨",
+     "a": "dad",
+     "o": [
+      "grandpa",
+      "grandma"
+     ],
+     "e": "«papá» en inglés es «dad».",
+     "sayAfter": "dad",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "brother",
+     "listen": true,
+     "a": "👦",
+     "o": [
+      "👨",
+      "👶"
+     ],
+     "e": "brother = hermano 👦"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "brother",
+     "show": "brother",
+     "a": "hermano",
+     "o": [
+      "papá",
+      "bebé"
+     ],
+     "e": "brother significa «hermano»."
+    },
+    {
+     "q": "¿Cómo se dice «hermano» en inglés?",
+     "pic": "👦",
+     "a": "brother",
+     "o": [
+      "dad",
+      "baby"
+     ],
+     "e": "«hermano» en inglés es «brother».",
+     "sayAfter": "brother",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "sister",
+     "listen": true,
+     "a": "👧",
+     "o": [
+      "👦",
+      "👪"
+     ],
+     "e": "sister = hermana 👧"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "sister",
+     "show": "sister",
+     "a": "hermana",
+     "o": [
+      "hermano",
+      "familia"
+     ],
+     "e": "sister significa «hermana»."
+    },
+    {
+     "q": "¿Cómo se dice «hermana» en inglés?",
+     "pic": "👧",
+     "a": "sister",
+     "o": [
+      "brother",
+      "family"
+     ],
+     "e": "«hermana» en inglés es «sister».",
+     "sayAfter": "sister",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "grandma",
+     "listen": true,
+     "a": "👵",
+     "o": [
+      "👴",
+      "👦"
+     ],
+     "e": "grandma = abuela 👵"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "grandma",
+     "show": "grandma",
+     "a": "abuela",
+     "o": [
+      "abuelo",
+      "hermano"
+     ],
+     "e": "grandma significa «abuela»."
+    },
+    {
+     "q": "¿Cómo se dice «abuela» en inglés?",
+     "pic": "👵",
+     "a": "grandma",
+     "o": [
+      "grandpa",
+      "brother"
+     ],
+     "e": "«abuela» en inglés es «grandma».",
+     "sayAfter": "grandma",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "grandpa",
+     "listen": true,
+     "a": "👴",
+     "o": [
+      "👧",
+      "👩"
+     ],
+     "e": "grandpa = abuelo 👴"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "grandpa",
+     "show": "grandpa",
+     "a": "abuelo",
+     "o": [
+      "hermana",
+      "mamá"
+     ],
+     "e": "grandpa significa «abuelo»."
+    },
+    {
+     "q": "¿Cómo se dice «abuelo» en inglés?",
+     "pic": "👴",
+     "a": "grandpa",
+     "o": [
+      "sister",
+      "mum"
+     ],
+     "e": "«abuelo» en inglés es «grandpa».",
+     "sayAfter": "grandpa",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "baby",
+     "listen": true,
+     "a": "👶",
+     "o": [
+      "👩",
+      "👧"
+     ],
+     "e": "baby = bebé 👶"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "baby",
+     "show": "baby",
+     "a": "bebé",
+     "o": [
+      "mamá",
+      "hermana"
+     ],
+     "e": "baby significa «bebé»."
+    },
+    {
+     "q": "¿Cómo se dice «bebé» en inglés?",
+     "pic": "👶",
+     "a": "baby",
+     "o": [
+      "mum",
+      "sister"
+     ],
+     "e": "«bebé» en inglés es «baby».",
+     "sayAfter": "baby",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "family",
+     "listen": true,
+     "a": "👪",
+     "o": [
+      "👧",
+      "👶"
+     ],
+     "e": "family = familia 👪"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "family",
+     "show": "family",
+     "a": "familia",
+     "o": [
+      "hermana",
+      "bebé"
+     ],
+     "e": "family significa «familia»."
+    },
+    {
+     "q": "¿Cómo se dice «familia» en inglés?",
+     "pic": "👪",
+     "a": "family",
+     "o": [
+      "sister",
+      "baby"
+     ],
+     "e": "«familia» en inglés es «family».",
+     "sayAfter": "family",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "family",
+       "👪"
+      ],
+      [
+       "brother",
+       "👦"
+      ],
+      [
+       "mum",
+       "👩"
+      ],
+      [
+       "dad",
+       "👨"
+      ]
+     ],
+     "e": "family = familia, brother = hermano, mum = mamá, dad = papá"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "dad",
+       "papá"
+      ],
+      [
+       "grandpa",
+       "abuelo"
+      ],
+      [
+       "brother",
+       "hermano"
+      ],
+      [
+       "baby",
+       "bebé"
+      ]
+     ],
+     "e": "dad = papá, grandpa = abuelo, brother = hermano, baby = bebé"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "family",
+       "familia"
+      ],
+      [
+       "baby",
+       "bebé"
+      ],
+      [
+       "grandpa",
+       "abuelo"
+      ],
+      [
+       "dad",
+       "papá"
+      ]
+     ],
+     "e": "family = familia, baby = bebé, grandpa = abuelo, dad = papá"
+    },
+    {
+     "q": "¿Qué significa «This is my sister»?",
+     "en": "This is my sister.",
+     "a": "Esta es mi hermana.",
+     "o": [
+      "Este es mi hermano.",
+      "Esta es mi abuela."
+     ],
+     "wide": true,
+     "e": "Sister = hermana."
+    },
+    {
+     "q": "¿Qué significa «I love my grandpa»?",
+     "en": "I love my grandpa.",
+     "a": "Quiero a mi abuelo.",
+     "o": [
+      "Quiero a mi perro.",
+      "Veo a mi papá."
+     ],
+     "wide": true,
+     "e": "Grandpa = abuelo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase: «Este es mi papá»",
+     "a": [
+      "This",
+      "is",
+      "my",
+      "dad."
+     ],
+     "sep": " ",
+     "e": "This is my dad.",
+     "sayAfter": "This is my dad.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-bod-1",
+   "zone": "voc3",
+   "title": "My body",
+   "emoji": "🖐️",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "My body",
+    "emoji": "📘",
+    "text": "El cuerpo: head (cabeza), eyes (ojos), ears (orejas), nose (nariz), mouth (boca), hair (pelo), hands (manos), arms (brazos), legs (piernas), feet (pies).\nTouch your nose! = ¡Tócate la nariz!"
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "head",
+     "listen": true,
+     "a": "🗣️",
+     "o": [
+      "🦷",
+      "👀"
+     ],
+     "e": "head = cabeza 🗣️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "head",
+     "show": "head",
+     "a": "cabeza",
+     "o": [
+      "dientes",
+      "ojos"
+     ],
+     "e": "head significa «cabeza»."
+    },
+    {
+     "q": "¿Cómo se dice «cabeza» en inglés?",
+     "pic": "🗣️",
+     "a": "head",
+     "o": [
+      "teeth",
+      "eyes"
+     ],
+     "e": "«cabeza» en inglés es «head».",
+     "sayAfter": "head",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "eyes",
+     "listen": true,
+     "a": "👀",
+     "o": [
+      "👄",
+      "🙌"
+     ],
+     "e": "eyes = ojos 👀"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "eyes",
+     "show": "eyes",
+     "a": "ojos",
+     "o": [
+      "boca",
+      "manos"
+     ],
+     "e": "eyes significa «ojos»."
+    },
+    {
+     "q": "¿Cómo se dice «ojos» en inglés?",
+     "pic": "👀",
+     "a": "eyes",
+     "o": [
+      "mouth",
+      "hands"
+     ],
+     "e": "«ojos» en inglés es «eyes».",
+     "sayAfter": "eyes",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "ears",
+     "listen": true,
+     "a": "👂",
+     "o": [
+      "👃",
+      "🗣️"
+     ],
+     "e": "ears = orejas 👂"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "ears",
+     "show": "ears",
+     "a": "orejas",
+     "o": [
+      "nariz",
+      "cabeza"
+     ],
+     "e": "ears significa «orejas»."
+    },
+    {
+     "q": "¿Cómo se dice «orejas» en inglés?",
+     "pic": "👂",
+     "a": "ears",
+     "o": [
+      "nose",
+      "head"
+     ],
+     "e": "«orejas» en inglés es «ears».",
+     "sayAfter": "ears",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "nose",
+     "listen": true,
+     "a": "👃",
+     "o": [
+      "🦷",
+      "💇"
+     ],
+     "e": "nose = nariz 👃"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "nose",
+     "show": "nose",
+     "a": "nariz",
+     "o": [
+      "dientes",
+      "pelo"
+     ],
+     "e": "nose significa «nariz»."
+    },
+    {
+     "q": "¿Cómo se dice «nariz» en inglés?",
+     "pic": "👃",
+     "a": "nose",
+     "o": [
+      "teeth",
+      "hair"
+     ],
+     "e": "«nariz» en inglés es «nose».",
+     "sayAfter": "nose",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "mouth",
+     "listen": true,
+     "a": "👄",
+     "o": [
+      "👀",
+      "💇"
+     ],
+     "e": "mouth = boca 👄"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "mouth",
+     "show": "mouth",
+     "a": "boca",
+     "o": [
+      "ojos",
+      "pelo"
+     ],
+     "e": "mouth significa «boca»."
+    },
+    {
+     "q": "¿Cómo se dice «boca» en inglés?",
+     "pic": "👄",
+     "a": "mouth",
+     "o": [
+      "eyes",
+      "hair"
+     ],
+     "e": "«boca» en inglés es «mouth».",
+     "sayAfter": "mouth",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "hair",
+     "listen": true,
+     "a": "💇",
+     "o": [
+      "🦷",
+      "🙌"
+     ],
+     "e": "hair = pelo 💇"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "hair",
+     "show": "hair",
+     "a": "pelo",
+     "o": [
+      "dientes",
+      "manos"
+     ],
+     "e": "hair significa «pelo»."
+    },
+    {
+     "q": "¿Cómo se dice «pelo» en inglés?",
+     "pic": "💇",
+     "a": "hair",
+     "o": [
+      "teeth",
+      "hands"
+     ],
+     "e": "«pelo» en inglés es «hair».",
+     "sayAfter": "hair",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "hands",
+     "listen": true,
+     "a": "🙌",
+     "o": [
+      "👂",
+      "💇"
+     ],
+     "e": "hands = manos 🙌"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "hands",
+     "show": "hands",
+     "a": "manos",
+     "o": [
+      "orejas",
+      "pelo"
+     ],
+     "e": "hands significa «manos»."
+    },
+    {
+     "q": "¿Cómo se dice «manos» en inglés?",
+     "pic": "🙌",
+     "a": "hands",
+     "o": [
+      "ears",
+      "hair"
+     ],
+     "e": "«manos» en inglés es «hands».",
+     "sayAfter": "hands",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "legs",
+     "listen": true,
+     "a": "🦵",
+     "o": [
+      "👃",
+      "💇"
+     ],
+     "e": "legs = piernas 🦵"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "legs",
+     "show": "legs",
+     "a": "piernas",
+     "o": [
+      "nariz",
+      "pelo"
+     ],
+     "e": "legs significa «piernas»."
+    },
+    {
+     "q": "¿Cómo se dice «piernas» en inglés?",
+     "pic": "🦵",
+     "a": "legs",
+     "o": [
+      "nose",
+      "hair"
+     ],
+     "e": "«piernas» en inglés es «legs».",
+     "sayAfter": "legs",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "feet",
+     "listen": true,
+     "a": "🦶",
+     "o": [
+      "👃",
+      "🦷"
+     ],
+     "e": "feet = pies 🦶"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "feet",
+     "show": "feet",
+     "a": "pies",
+     "o": [
+      "nariz",
+      "dientes"
+     ],
+     "e": "feet significa «pies»."
+    },
+    {
+     "q": "¿Cómo se dice «pies» en inglés?",
+     "pic": "🦶",
+     "a": "feet",
+     "o": [
+      "nose",
+      "teeth"
+     ],
+     "e": "«pies» en inglés es «feet».",
+     "sayAfter": "feet",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "teeth",
+     "listen": true,
+     "a": "🦷",
+     "o": [
+      "👃",
+      "🙌"
+     ],
+     "e": "teeth = dientes 🦷"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "teeth",
+     "show": "teeth",
+     "a": "dientes",
+     "o": [
+      "nariz",
+      "manos"
+     ],
+     "e": "teeth significa «dientes»."
+    },
+    {
+     "q": "¿Cómo se dice «dientes» en inglés?",
+     "pic": "🦷",
+     "a": "teeth",
+     "o": [
+      "nose",
+      "hands"
+     ],
+     "e": "«dientes» en inglés es «teeth».",
+     "sayAfter": "teeth",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "nose",
+       "👃"
+      ],
+      [
+       "teeth",
+       "🦷"
+      ],
+      [
+       "legs",
+       "🦵"
+      ],
+      [
+       "ears",
+       "👂"
+      ]
+     ],
+     "e": "nose = nariz, teeth = dientes, legs = piernas, ears = orejas"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "head",
+       "cabeza"
+      ],
+      [
+       "teeth",
+       "dientes"
+      ],
+      [
+       "mouth",
+       "boca"
+      ],
+      [
+       "nose",
+       "nariz"
+      ]
+     ],
+     "e": "head = cabeza, teeth = dientes, mouth = boca, nose = nariz"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "mouth",
+       "boca"
+      ],
+      [
+       "nose",
+       "nariz"
+      ],
+      [
+       "hair",
+       "pelo"
+      ],
+      [
+       "feet",
+       "pies"
+      ]
+     ],
+     "e": "mouth = boca, nose = nariz, hair = pelo, feet = pies"
+    },
+    {
+     "q": "¿Con qué ves? I see with my…",
+     "en": "I see with my…",
+     "a": "eyes",
+     "o": [
+      "ears",
+      "feet"
+     ],
+     "e": "I see with my eyes.",
+     "sayAfter": "I see with my eyes.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Con qué oyes? I hear with my…",
+     "en": "I hear with my…",
+     "a": "ears",
+     "o": [
+      "nose",
+      "hands"
+     ],
+     "e": "I hear with my ears.",
+     "sayAfter": "I hear with my ears.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «Touch your head»?",
+     "en": "Touch your head!",
+     "a": "Tócate la cabeza",
+     "o": [
+      "Mueve los pies",
+      "Abre la boca"
+     ],
+     "wide": true,
+     "e": "Touch = toca, head = cabeza."
+    }
+   ]
+  },
+  {
+   "id": "ing-sch-1",
+   "zone": "voc4",
+   "title": "At school",
+   "emoji": "🎒",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "At school",
+    "emoji": "📘",
+    "text": "El colegio: pencil (lápiz), pen (bolígrafo), rubber (goma), book (libro), bag (mochila), ruler (regla), chair (silla), desk (pupitre), teacher (maestro/a), crayon (cera)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "pencil",
+     "listen": true,
+     "a": "✏️",
+     "o": [
+      "🪑",
+      "🖍️"
+     ],
+     "e": "pencil = lápiz ✏️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "pencil",
+     "show": "pencil",
+     "a": "lápiz",
+     "o": [
+      "silla",
+      "cera"
+     ],
+     "e": "pencil significa «lápiz»."
+    },
+    {
+     "q": "¿Cómo se dice «lápiz» en inglés?",
+     "pic": "✏️",
+     "a": "pencil",
+     "o": [
+      "chair",
+      "crayon"
+     ],
+     "e": "«lápiz» en inglés es «pencil».",
+     "sayAfter": "pencil",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "pen",
+     "listen": true,
+     "a": "🖊️",
+     "o": [
+      "🧽",
+      "🎒"
+     ],
+     "e": "pen = bolígrafo 🖊️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "pen",
+     "show": "pen",
+     "a": "bolígrafo",
+     "o": [
+      "goma",
+      "mochila"
+     ],
+     "e": "pen significa «bolígrafo»."
+    },
+    {
+     "q": "¿Cómo se dice «bolígrafo» en inglés?",
+     "pic": "🖊️",
+     "a": "pen",
+     "o": [
+      "rubber",
+      "bag"
+     ],
+     "e": "«bolígrafo» en inglés es «pen».",
+     "sayAfter": "pen",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "rubber",
+     "listen": true,
+     "a": "🧽",
+     "o": [
+      "🖊️",
+      "🎒"
+     ],
+     "e": "rubber = goma 🧽"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "rubber",
+     "show": "rubber",
+     "a": "goma",
+     "o": [
+      "bolígrafo",
+      "mochila"
+     ],
+     "e": "rubber significa «goma»."
+    },
+    {
+     "q": "¿Cómo se dice «goma» en inglés?",
+     "pic": "🧽",
+     "a": "rubber",
+     "o": [
+      "pen",
+      "bag"
+     ],
+     "e": "«goma» en inglés es «rubber».",
+     "sayAfter": "rubber",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "book",
+     "listen": true,
+     "a": "📕",
+     "o": [
+      "🧑‍🏫",
+      "🎒"
+     ],
+     "e": "book = libro 📕"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "book",
+     "show": "book",
+     "a": "libro",
+     "o": [
+      "maestro",
+      "mochila"
+     ],
+     "e": "book significa «libro»."
+    },
+    {
+     "q": "¿Cómo se dice «libro» en inglés?",
+     "pic": "📕",
+     "a": "book",
+     "o": [
+      "teacher",
+      "bag"
+     ],
+     "e": "«libro» en inglés es «book».",
+     "sayAfter": "book",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "bag",
+     "listen": true,
+     "a": "🎒",
+     "o": [
+      "🪑",
+      "📕"
+     ],
+     "e": "bag = mochila 🎒"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bag",
+     "show": "bag",
+     "a": "mochila",
+     "o": [
+      "silla",
+      "libro"
+     ],
+     "e": "bag significa «mochila»."
+    },
+    {
+     "q": "¿Cómo se dice «mochila» en inglés?",
+     "pic": "🎒",
+     "a": "bag",
+     "o": [
+      "chair",
+      "book"
+     ],
+     "e": "«mochila» en inglés es «bag».",
+     "sayAfter": "bag",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "ruler",
+     "listen": true,
+     "a": "📏",
+     "o": [
+      "🧑‍🏫",
+      "✏️"
+     ],
+     "e": "ruler = regla 📏"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "ruler",
+     "show": "ruler",
+     "a": "regla",
+     "o": [
+      "maestro",
+      "lápiz"
+     ],
+     "e": "ruler significa «regla»."
+    },
+    {
+     "q": "¿Cómo se dice «regla» en inglés?",
+     "pic": "📏",
+     "a": "ruler",
+     "o": [
+      "teacher",
+      "pencil"
+     ],
+     "e": "«regla» en inglés es «ruler».",
+     "sayAfter": "ruler",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "chair",
+     "listen": true,
+     "a": "🪑",
+     "o": [
+      "🧑‍🏫",
+      "📏"
+     ],
+     "e": "chair = silla 🪑"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "chair",
+     "show": "chair",
+     "a": "silla",
+     "o": [
+      "maestro",
+      "regla"
+     ],
+     "e": "chair significa «silla»."
+    },
+    {
+     "q": "¿Cómo se dice «silla» en inglés?",
+     "pic": "🪑",
+     "a": "chair",
+     "o": [
+      "teacher",
+      "ruler"
+     ],
+     "e": "«silla» en inglés es «chair».",
+     "sayAfter": "chair",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "scissors",
+     "listen": true,
+     "a": "✂️",
+     "o": [
+      "🖊️",
+      "🖍️"
+     ],
+     "e": "scissors = tijeras ✂️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "scissors",
+     "show": "scissors",
+     "a": "tijeras",
+     "o": [
+      "bolígrafo",
+      "cera"
+     ],
+     "e": "scissors significa «tijeras»."
+    },
+    {
+     "q": "¿Cómo se dice «tijeras» en inglés?",
+     "pic": "✂️",
+     "a": "scissors",
+     "o": [
+      "pen",
+      "crayon"
+     ],
+     "e": "«tijeras» en inglés es «scissors».",
+     "sayAfter": "scissors",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "teacher",
+     "listen": true,
+     "a": "🧑‍🏫",
+     "o": [
+      "🪑",
+      "📕"
+     ],
+     "e": "teacher = maestro 🧑‍🏫"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "teacher",
+     "show": "teacher",
+     "a": "maestro",
+     "o": [
+      "silla",
+      "libro"
+     ],
+     "e": "teacher significa «maestro»."
+    },
+    {
+     "q": "¿Cómo se dice «maestro» en inglés?",
+     "pic": "🧑‍🏫",
+     "a": "teacher",
+     "o": [
+      "chair",
+      "book"
+     ],
+     "e": "«maestro» en inglés es «teacher».",
+     "sayAfter": "teacher",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "crayon",
+     "listen": true,
+     "a": "🖍️",
+     "o": [
+      "✂️",
+      "🧽"
+     ],
+     "e": "crayon = cera 🖍️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "crayon",
+     "show": "crayon",
+     "a": "cera",
+     "o": [
+      "tijeras",
+      "goma"
+     ],
+     "e": "crayon significa «cera»."
+    },
+    {
+     "q": "¿Cómo se dice «cera» en inglés?",
+     "pic": "🖍️",
+     "a": "crayon",
+     "o": [
+      "scissors",
+      "rubber"
+     ],
+     "e": "«cera» en inglés es «crayon».",
+     "sayAfter": "crayon",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "chair",
+       "🪑"
+      ],
+      [
+       "ruler",
+       "📏"
+      ],
+      [
+       "pen",
+       "🖊️"
+      ],
+      [
+       "crayon",
+       "🖍️"
+      ]
+     ],
+     "e": "chair = silla, ruler = regla, pen = bolígrafo, crayon = cera"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "chair",
+       "silla"
+      ],
+      [
+       "scissors",
+       "tijeras"
+      ],
+      [
+       "crayon",
+       "cera"
+      ],
+      [
+       "ruler",
+       "regla"
+      ]
+     ],
+     "e": "chair = silla, scissors = tijeras, crayon = cera, ruler = regla"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "pen",
+       "bolígrafo"
+      ],
+      [
+       "rubber",
+       "goma"
+      ],
+      [
+       "teacher",
+       "maestro"
+      ],
+      [
+       "crayon",
+       "cera"
+      ]
+     ],
+     "e": "pen = bolígrafo, rubber = goma, teacher = maestro, crayon = cera"
+    },
+    {
+     "q": "¿Qué significa «Open your book»?",
+     "en": "Open your book.",
+     "a": "Abre tu libro",
+     "o": [
+      "Cierra la puerta",
+      "Coge tu lápiz"
+     ],
+     "wide": true,
+     "e": "Open = abre, book = libro."
+    },
+    {
+     "q": "¿Qué significa «Sit down, please»?",
+     "en": "Sit down, please.",
+     "a": "Siéntate, por favor",
+     "o": [
+      "Levántate",
+      "Escucha"
+     ],
+     "wide": true,
+     "e": "Sit down = siéntate."
+    },
+    {
+     "q": "¿Qué significa «Stand up»?",
+     "en": "Stand up!",
+     "a": "Levántate",
+     "o": [
+      "Siéntate",
+      "Corre"
+     ],
+     "e": "Stand up = levántate."
+    },
+    {
+     "q": "¿Qué significa «Be quiet»?",
+     "en": "Be quiet, please.",
+     "a": "Silencio, por favor",
+     "o": [
+      "Canta",
+      "Pinta"
+     ],
+     "wide": true,
+     "e": "Be quiet = guarda silencio."
+    }
+   ]
+  },
+  {
+   "id": "ing-foo-1",
+   "zone": "voc4",
+   "title": "Food and drinks",
+   "emoji": "🍕",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Food and drinks",
+    "emoji": "📘",
+    "text": "Comida y bebida: apple (manzana), banana (plátano), orange (naranja), bread (pan), milk (leche), water (agua), cheese (queso), egg (huevo), chicken (pollo), ice cream (helado), pizza.\nI like apples = Me gustan las manzanas."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "apple",
+     "listen": true,
+     "a": "🍎",
+     "o": [
+      "🍌",
+      "🥛"
+     ],
+     "e": "apple = manzana 🍎"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "apple",
+     "show": "apple",
+     "a": "manzana",
+     "o": [
+      "plátano",
+      "leche"
+     ],
+     "e": "apple significa «manzana»."
+    },
+    {
+     "q": "¿Cómo se dice «manzana» en inglés?",
+     "pic": "🍎",
+     "a": "apple",
+     "o": [
+      "banana",
+      "milk"
+     ],
+     "e": "«manzana» en inglés es «apple».",
+     "sayAfter": "apple",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "banana",
+     "listen": true,
+     "a": "🍌",
+     "o": [
+      "🍓",
+      "🍦"
+     ],
+     "e": "banana = plátano 🍌"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "banana",
+     "show": "banana",
+     "a": "plátano",
+     "o": [
+      "fresa",
+      "helado"
+     ],
+     "e": "banana significa «plátano»."
+    },
+    {
+     "q": "¿Cómo se dice «plátano» en inglés?",
+     "pic": "🍌",
+     "a": "banana",
+     "o": [
+      "strawberry",
+      "ice cream"
+     ],
+     "e": "«plátano» en inglés es «banana».",
+     "sayAfter": "banana",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "bread",
+     "listen": true,
+     "a": "🍞",
+     "o": [
+      "🥛",
+      "🍦"
+     ],
+     "e": "bread = pan 🍞"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bread",
+     "show": "bread",
+     "a": "pan",
+     "o": [
+      "leche",
+      "helado"
+     ],
+     "e": "bread significa «pan»."
+    },
+    {
+     "q": "¿Cómo se dice «pan» en inglés?",
+     "pic": "🍞",
+     "a": "bread",
+     "o": [
+      "milk",
+      "ice cream"
+     ],
+     "e": "«pan» en inglés es «bread».",
+     "sayAfter": "bread",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "milk",
+     "listen": true,
+     "a": "🥛",
+     "o": [
+      "🥚",
+      "🍞"
+     ],
+     "e": "milk = leche 🥛"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "milk",
+     "show": "milk",
+     "a": "leche",
+     "o": [
+      "huevo",
+      "pan"
+     ],
+     "e": "milk significa «leche»."
+    },
+    {
+     "q": "¿Cómo se dice «leche» en inglés?",
+     "pic": "🥛",
+     "a": "milk",
+     "o": [
+      "egg",
+      "bread"
+     ],
+     "e": "«leche» en inglés es «milk».",
+     "sayAfter": "milk",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "water",
+     "listen": true,
+     "a": "💧",
+     "o": [
+      "🥕",
+      "🍓"
+     ],
+     "e": "water = agua 💧"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "water",
+     "show": "water",
+     "a": "agua",
+     "o": [
+      "zanahoria",
+      "fresa"
+     ],
+     "e": "water significa «agua»."
+    },
+    {
+     "q": "¿Cómo se dice «agua» en inglés?",
+     "pic": "💧",
+     "a": "water",
+     "o": [
+      "carrot",
+      "strawberry"
+     ],
+     "e": "«agua» en inglés es «water».",
+     "sayAfter": "water",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "cheese",
+     "listen": true,
+     "a": "🧀",
+     "o": [
+      "🍞",
+      "🍎"
+     ],
+     "e": "cheese = queso 🧀"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "cheese",
+     "show": "cheese",
+     "a": "queso",
+     "o": [
+      "pan",
+      "manzana"
+     ],
+     "e": "cheese significa «queso»."
+    },
+    {
+     "q": "¿Cómo se dice «queso» en inglés?",
+     "pic": "🧀",
+     "a": "cheese",
+     "o": [
+      "bread",
+      "apple"
+     ],
+     "e": "«queso» en inglés es «cheese».",
+     "sayAfter": "cheese",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "egg",
+     "listen": true,
+     "a": "🥚",
+     "o": [
+      "🍎",
+      "🍌"
+     ],
+     "e": "egg = huevo 🥚"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "egg",
+     "show": "egg",
+     "a": "huevo",
+     "o": [
+      "manzana",
+      "plátano"
+     ],
+     "e": "egg significa «huevo»."
+    },
+    {
+     "q": "¿Cómo se dice «huevo» en inglés?",
+     "pic": "🥚",
+     "a": "egg",
+     "o": [
+      "apple",
+      "banana"
+     ],
+     "e": "«huevo» en inglés es «egg».",
+     "sayAfter": "egg",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "chicken",
+     "listen": true,
+     "a": "🍗",
+     "o": [
+      "🥕",
+      "🍞"
+     ],
+     "e": "chicken = pollo 🍗"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "chicken",
+     "show": "chicken",
+     "a": "pollo",
+     "o": [
+      "zanahoria",
+      "pan"
+     ],
+     "e": "chicken significa «pollo»."
+    },
+    {
+     "q": "¿Cómo se dice «pollo» en inglés?",
+     "pic": "🍗",
+     "a": "chicken",
+     "o": [
+      "carrot",
+      "bread"
+     ],
+     "e": "«pollo» en inglés es «chicken».",
+     "sayAfter": "chicken",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "ice cream",
+     "listen": true,
+     "a": "🍦",
+     "o": [
+      "🥚",
+      "🥛"
+     ],
+     "e": "ice cream = helado 🍦"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "ice cream",
+     "show": "ice cream",
+     "a": "helado",
+     "o": [
+      "huevo",
+      "leche"
+     ],
+     "e": "ice cream significa «helado»."
+    },
+    {
+     "q": "¿Cómo se dice «helado» en inglés?",
+     "pic": "🍦",
+     "a": "ice cream",
+     "o": [
+      "egg",
+      "milk"
+     ],
+     "e": "«helado» en inglés es «ice cream».",
+     "sayAfter": "ice cream",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "carrot",
+     "listen": true,
+     "a": "🥕",
+     "o": [
+      "🥛",
+      "🍎"
+     ],
+     "e": "carrot = zanahoria 🥕"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "carrot",
+     "show": "carrot",
+     "a": "zanahoria",
+     "o": [
+      "leche",
+      "manzana"
+     ],
+     "e": "carrot significa «zanahoria»."
+    },
+    {
+     "q": "¿Cómo se dice «zanahoria» en inglés?",
+     "pic": "🥕",
+     "a": "carrot",
+     "o": [
+      "milk",
+      "apple"
+     ],
+     "e": "«zanahoria» en inglés es «carrot».",
+     "sayAfter": "carrot",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "strawberry",
+     "listen": true,
+     "a": "🍓",
+     "o": [
+      "💧",
+      "🥛"
+     ],
+     "e": "strawberry = fresa 🍓"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "strawberry",
+     "show": "strawberry",
+     "a": "fresa",
+     "o": [
+      "agua",
+      "leche"
+     ],
+     "e": "strawberry significa «fresa»."
+    },
+    {
+     "q": "¿Cómo se dice «fresa» en inglés?",
+     "pic": "🍓",
+     "a": "strawberry",
+     "o": [
+      "water",
+      "milk"
+     ],
+     "e": "«fresa» en inglés es «strawberry».",
+     "sayAfter": "strawberry",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "water",
+       "💧"
+      ],
+      [
+       "ice cream",
+       "🍦"
+      ],
+      [
+       "milk",
+       "🥛"
+      ],
+      [
+       "cheese",
+       "🧀"
+      ]
+     ],
+     "e": "water = agua, ice cream = helado, milk = leche, cheese = queso"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "water",
+       "agua"
+      ],
+      [
+       "ice cream",
+       "helado"
+      ],
+      [
+       "egg",
+       "huevo"
+      ],
+      [
+       "bread",
+       "pan"
+      ]
+     ],
+     "e": "water = agua, ice cream = helado, egg = huevo, bread = pan"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "apple",
+       "manzana"
+      ],
+      [
+       "cheese",
+       "queso"
+      ],
+      [
+       "chicken",
+       "pollo"
+      ],
+      [
+       "egg",
+       "huevo"
+      ]
+     ],
+     "e": "apple = manzana, cheese = queso, chicken = pollo, egg = huevo"
+    },
+    {
+     "q": "¿Qué significa «I like pizza»?",
+     "en": "I like pizza.",
+     "a": "Me gusta la pizza",
+     "o": [
+      "No me gusta la pizza",
+      "Quiero agua"
+     ],
+     "wide": true,
+     "e": "I like = me gusta."
+    },
+    {
+     "q": "¿Qué significa «I don't like milk»?",
+     "en": "I don't like milk.",
+     "a": "No me gusta la leche",
+     "o": [
+      "Me gusta la leche",
+      "Bebo agua"
+     ],
+     "wide": true,
+     "e": "I don't like = no me gusta."
+    },
+    {
+     "q": "¿Qué es más sano? «Healthy food»",
+     "en": "Healthy food",
+     "a": "apple",
+     "o": [
+      "sweets",
+      "crisps"
+     ],
+     "e": "An apple is healthy: sana.",
+     "sayAfter": "An apple is healthy.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Me gustan los plátanos»",
+     "a": [
+      "I",
+      "like",
+      "bananas."
+     ],
+     "sep": " ",
+     "e": "I like bananas.",
+     "sayAfter": "I like bananas.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-clo-1",
+   "zone": "voc5",
+   "title": "Clothes",
+   "emoji": "👕",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Clothes",
+    "emoji": "📘",
+    "text": "La ropa: T-shirt (camiseta), trousers (pantalones), skirt (falda), dress (vestido), shoes (zapatos), socks (calcetines), hat (sombrero), coat (abrigo), jumper (jersey), cap (gorra)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "T-shirt",
+     "listen": true,
+     "a": "👕",
+     "o": [
+      "🧤",
+      "👗"
+     ],
+     "e": "T-shirt = camiseta 👕"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "T-shirt",
+     "show": "T-shirt",
+     "a": "camiseta",
+     "o": [
+      "guantes",
+      "vestido"
+     ],
+     "e": "T-shirt significa «camiseta»."
+    },
+    {
+     "q": "¿Cómo se dice «camiseta» en inglés?",
+     "pic": "👕",
+     "a": "T-shirt",
+     "o": [
+      "gloves",
+      "dress"
+     ],
+     "e": "«camiseta» en inglés es «T-shirt».",
+     "sayAfter": "T-shirt",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "trousers",
+     "listen": true,
+     "a": "👖",
+     "o": [
+      "🧤",
+      "👗"
+     ],
+     "e": "trousers = pantalones 👖"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "trousers",
+     "show": "trousers",
+     "a": "pantalones",
+     "o": [
+      "guantes",
+      "vestido"
+     ],
+     "e": "trousers significa «pantalones»."
+    },
+    {
+     "q": "¿Cómo se dice «pantalones» en inglés?",
+     "pic": "👖",
+     "a": "trousers",
+     "o": [
+      "gloves",
+      "dress"
+     ],
+     "e": "«pantalones» en inglés es «trousers».",
+     "sayAfter": "trousers",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "skirt",
+     "listen": true,
+     "a": "🩳",
+     "o": [
+      "🧤",
+      "🧣"
+     ],
+     "e": "skirt = falda 🩳"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "skirt",
+     "show": "skirt",
+     "a": "falda",
+     "o": [
+      "guantes",
+      "bufanda"
+     ],
+     "e": "skirt significa «falda»."
+    },
+    {
+     "q": "¿Cómo se dice «falda» en inglés?",
+     "pic": "🩳",
+     "a": "skirt",
+     "o": [
+      "gloves",
+      "scarf"
+     ],
+     "e": "«falda» en inglés es «skirt».",
+     "sayAfter": "skirt",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "dress",
+     "listen": true,
+     "a": "👗",
+     "o": [
+      "👕",
+      "🧢"
+     ],
+     "e": "dress = vestido 👗"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "dress",
+     "show": "dress",
+     "a": "vestido",
+     "o": [
+      "camiseta",
+      "gorra"
+     ],
+     "e": "dress significa «vestido»."
+    },
+    {
+     "q": "¿Cómo se dice «vestido» en inglés?",
+     "pic": "👗",
+     "a": "dress",
+     "o": [
+      "T-shirt",
+      "cap"
+     ],
+     "e": "«vestido» en inglés es «dress».",
+     "sayAfter": "dress",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "shoes",
+     "listen": true,
+     "a": "👟",
+     "o": [
+      "🩳",
+      "👕"
+     ],
+     "e": "shoes = zapatos 👟"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "shoes",
+     "show": "shoes",
+     "a": "zapatos",
+     "o": [
+      "falda",
+      "camiseta"
+     ],
+     "e": "shoes significa «zapatos»."
+    },
+    {
+     "q": "¿Cómo se dice «zapatos» en inglés?",
+     "pic": "👟",
+     "a": "shoes",
+     "o": [
+      "skirt",
+      "T-shirt"
+     ],
+     "e": "«zapatos» en inglés es «shoes».",
+     "sayAfter": "shoes",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "socks",
+     "listen": true,
+     "a": "🧦",
+     "o": [
+      "🩳",
+      "🧣"
+     ],
+     "e": "socks = calcetines 🧦"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "socks",
+     "show": "socks",
+     "a": "calcetines",
+     "o": [
+      "falda",
+      "bufanda"
+     ],
+     "e": "socks significa «calcetines»."
+    },
+    {
+     "q": "¿Cómo se dice «calcetines» en inglés?",
+     "pic": "🧦",
+     "a": "socks",
+     "o": [
+      "skirt",
+      "scarf"
+     ],
+     "e": "«calcetines» en inglés es «socks».",
+     "sayAfter": "socks",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "hat",
+     "listen": true,
+     "a": "🎩",
+     "o": [
+      "🩳",
+      "🧢"
+     ],
+     "e": "hat = sombrero 🎩"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "hat",
+     "show": "hat",
+     "a": "sombrero",
+     "o": [
+      "falda",
+      "gorra"
+     ],
+     "e": "hat significa «sombrero»."
+    },
+    {
+     "q": "¿Cómo se dice «sombrero» en inglés?",
+     "pic": "🎩",
+     "a": "hat",
+     "o": [
+      "skirt",
+      "cap"
+     ],
+     "e": "«sombrero» en inglés es «hat».",
+     "sayAfter": "hat",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "coat",
+     "listen": true,
+     "a": "🧥",
+     "o": [
+      "🧣",
+      "👖"
+     ],
+     "e": "coat = abrigo 🧥"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "coat",
+     "show": "coat",
+     "a": "abrigo",
+     "o": [
+      "bufanda",
+      "pantalones"
+     ],
+     "e": "coat significa «abrigo»."
+    },
+    {
+     "q": "¿Cómo se dice «abrigo» en inglés?",
+     "pic": "🧥",
+     "a": "coat",
+     "o": [
+      "scarf",
+      "trousers"
+     ],
+     "e": "«abrigo» en inglés es «coat».",
+     "sayAfter": "coat",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "cap",
+     "listen": true,
+     "a": "🧢",
+     "o": [
+      "🧤",
+      "👕"
+     ],
+     "e": "cap = gorra 🧢"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "cap",
+     "show": "cap",
+     "a": "gorra",
+     "o": [
+      "guantes",
+      "camiseta"
+     ],
+     "e": "cap significa «gorra»."
+    },
+    {
+     "q": "¿Cómo se dice «gorra» en inglés?",
+     "pic": "🧢",
+     "a": "cap",
+     "o": [
+      "gloves",
+      "T-shirt"
+     ],
+     "e": "«gorra» en inglés es «cap».",
+     "sayAfter": "cap",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "gloves",
+     "listen": true,
+     "a": "🧤",
+     "o": [
+      "🧦",
+      "🧢"
+     ],
+     "e": "gloves = guantes 🧤"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "gloves",
+     "show": "gloves",
+     "a": "guantes",
+     "o": [
+      "calcetines",
+      "gorra"
+     ],
+     "e": "gloves significa «guantes»."
+    },
+    {
+     "q": "¿Cómo se dice «guantes» en inglés?",
+     "pic": "🧤",
+     "a": "gloves",
+     "o": [
+      "socks",
+      "cap"
+     ],
+     "e": "«guantes» en inglés es «gloves».",
+     "sayAfter": "gloves",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "scarf",
+     "listen": true,
+     "a": "🧣",
+     "o": [
+      "🧢",
+      "🧤"
+     ],
+     "e": "scarf = bufanda 🧣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "scarf",
+     "show": "scarf",
+     "a": "bufanda",
+     "o": [
+      "gorra",
+      "guantes"
+     ],
+     "e": "scarf significa «bufanda»."
+    },
+    {
+     "q": "¿Cómo se dice «bufanda» en inglés?",
+     "pic": "🧣",
+     "a": "scarf",
+     "o": [
+      "cap",
+      "gloves"
+     ],
+     "e": "«bufanda» en inglés es «scarf».",
+     "sayAfter": "scarf",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "coat",
+       "🧥"
+      ],
+      [
+       "trousers",
+       "👖"
+      ],
+      [
+       "cap",
+       "🧢"
+      ],
+      [
+       "T-shirt",
+       "👕"
+      ]
+     ],
+     "e": "coat = abrigo, trousers = pantalones, cap = gorra, T-shirt = camiseta"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "dress",
+       "vestido"
+      ],
+      [
+       "scarf",
+       "bufanda"
+      ],
+      [
+       "shoes",
+       "zapatos"
+      ],
+      [
+       "T-shirt",
+       "camiseta"
+      ]
+     ],
+     "e": "dress = vestido, scarf = bufanda, shoes = zapatos, T-shirt = camiseta"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "trousers",
+       "pantalones"
+      ],
+      [
+       "cap",
+       "gorra"
+      ],
+      [
+       "coat",
+       "abrigo"
+      ],
+      [
+       "T-shirt",
+       "camiseta"
+      ]
+     ],
+     "e": "trousers = pantalones, cap = gorra, coat = abrigo, T-shirt = camiseta"
+    },
+    {
+     "q": "¿Qué te pones cuando hace frío? It's cold!",
+     "en": "It's cold! Put on your…",
+     "a": "coat",
+     "o": [
+      "cap",
+      "T-shirt"
+     ],
+     "e": "It's cold: put on your coat.",
+     "sayAfter": "Put on your coat.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «a red dress»?",
+     "en": "a red dress",
+     "a": "un vestido rojo",
+     "o": [
+      "un sombrero rojo",
+      "un vestido azul"
+     ],
+     "wide": true,
+     "e": "En inglés el color va delante: red dress = vestido rojo."
+    },
+    {
+     "q": "¿Cómo se dice «zapatos azules»?",
+     "a": "blue shoes",
+     "o": [
+      "shoes blue",
+      "blue socks"
+     ],
+     "e": "El color va delante: blue shoes.",
+     "sayAfter": "blue shoes",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-wea-1",
+   "zone": "voc5",
+   "title": "The weather",
+   "emoji": "🌦️",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "The weather",
+    "emoji": "📘",
+    "text": "El tiempo: sunny (soleado), rainy (lluvioso), cloudy (nublado), windy (ventoso), snowy (nevado), hot (calor), cold (frío).\nWhat's the weather like? = ¿Qué tiempo hace?\nIt's sunny = Hace sol."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "sunny",
+     "listen": true,
+     "a": "☀️",
+     "o": [
+      "☁️",
+      "❄️"
+     ],
+     "e": "sunny = soleado ☀️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "sunny",
+     "show": "sunny",
+     "a": "soleado",
+     "o": [
+      "nublado",
+      "nevado"
+     ],
+     "e": "sunny significa «soleado»."
+    },
+    {
+     "q": "¿Cómo se dice «soleado» en inglés?",
+     "pic": "☀️",
+     "a": "sunny",
+     "o": [
+      "cloudy",
+      "snowy"
+     ],
+     "e": "«soleado» en inglés es «sunny».",
+     "sayAfter": "sunny",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "rainy",
+     "listen": true,
+     "a": "🌧️",
+     "o": [
+      "🥶",
+      "🥵"
+     ],
+     "e": "rainy = lluvioso 🌧️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "rainy",
+     "show": "rainy",
+     "a": "lluvioso",
+     "o": [
+      "frío",
+      "calor"
+     ],
+     "e": "rainy significa «lluvioso»."
+    },
+    {
+     "q": "¿Cómo se dice «lluvioso» en inglés?",
+     "pic": "🌧️",
+     "a": "rainy",
+     "o": [
+      "cold",
+      "hot"
+     ],
+     "e": "«lluvioso» en inglés es «rainy».",
+     "sayAfter": "rainy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "cloudy",
+     "listen": true,
+     "a": "☁️",
+     "o": [
+      "❄️",
+      "🥶"
+     ],
+     "e": "cloudy = nublado ☁️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "cloudy",
+     "show": "cloudy",
+     "a": "nublado",
+     "o": [
+      "nevado",
+      "frío"
+     ],
+     "e": "cloudy significa «nublado»."
+    },
+    {
+     "q": "¿Cómo se dice «nublado» en inglés?",
+     "pic": "☁️",
+     "a": "cloudy",
+     "o": [
+      "snowy",
+      "cold"
+     ],
+     "e": "«nublado» en inglés es «cloudy».",
+     "sayAfter": "cloudy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "windy",
+     "listen": true,
+     "a": "🌬️",
+     "o": [
+      "🥵",
+      "❄️"
+     ],
+     "e": "windy = ventoso 🌬️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "windy",
+     "show": "windy",
+     "a": "ventoso",
+     "o": [
+      "calor",
+      "nevado"
+     ],
+     "e": "windy significa «ventoso»."
+    },
+    {
+     "q": "¿Cómo se dice «ventoso» en inglés?",
+     "pic": "🌬️",
+     "a": "windy",
+     "o": [
+      "hot",
+      "snowy"
+     ],
+     "e": "«ventoso» en inglés es «windy».",
+     "sayAfter": "windy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "snowy",
+     "listen": true,
+     "a": "❄️",
+     "o": [
+      "⛈️",
+      "🥵"
+     ],
+     "e": "snowy = nevado ❄️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "snowy",
+     "show": "snowy",
+     "a": "nevado",
+     "o": [
+      "tormenta",
+      "calor"
+     ],
+     "e": "snowy significa «nevado»."
+    },
+    {
+     "q": "¿Cómo se dice «nevado» en inglés?",
+     "pic": "❄️",
+     "a": "snowy",
+     "o": [
+      "storm",
+      "hot"
+     ],
+     "e": "«nevado» en inglés es «snowy».",
+     "sayAfter": "snowy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "hot",
+     "listen": true,
+     "a": "🥵",
+     "o": [
+      "🌬️",
+      "🥶"
+     ],
+     "e": "hot = calor 🥵"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "hot",
+     "show": "hot",
+     "a": "calor",
+     "o": [
+      "ventoso",
+      "frío"
+     ],
+     "e": "hot significa «calor»."
+    },
+    {
+     "q": "¿Cómo se dice «calor» en inglés?",
+     "pic": "🥵",
+     "a": "hot",
+     "o": [
+      "windy",
+      "cold"
+     ],
+     "e": "«calor» en inglés es «hot».",
+     "sayAfter": "hot",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "cold",
+     "listen": true,
+     "a": "🥶",
+     "o": [
+      "❄️",
+      "⛈️"
+     ],
+     "e": "cold = frío 🥶"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "cold",
+     "show": "cold",
+     "a": "frío",
+     "o": [
+      "nevado",
+      "tormenta"
+     ],
+     "e": "cold significa «frío»."
+    },
+    {
+     "q": "¿Cómo se dice «frío» en inglés?",
+     "pic": "🥶",
+     "a": "cold",
+     "o": [
+      "snowy",
+      "storm"
+     ],
+     "e": "«frío» en inglés es «cold».",
+     "sayAfter": "cold",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "rainbow",
+     "listen": true,
+     "a": "🌈",
+     "o": [
+      "🌬️",
+      "🥶"
+     ],
+     "e": "rainbow = arcoíris 🌈"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "rainbow",
+     "show": "rainbow",
+     "a": "arcoíris",
+     "o": [
+      "ventoso",
+      "frío"
+     ],
+     "e": "rainbow significa «arcoíris»."
+    },
+    {
+     "q": "¿Cómo se dice «arcoíris» en inglés?",
+     "pic": "🌈",
+     "a": "rainbow",
+     "o": [
+      "windy",
+      "cold"
+     ],
+     "e": "«arcoíris» en inglés es «rainbow».",
+     "sayAfter": "rainbow",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "storm",
+     "listen": true,
+     "a": "⛈️",
+     "o": [
+      "🌈",
+      "🌧️"
+     ],
+     "e": "storm = tormenta ⛈️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "storm",
+     "show": "storm",
+     "a": "tormenta",
+     "o": [
+      "arcoíris",
+      "lluvioso"
+     ],
+     "e": "storm significa «tormenta»."
+    },
+    {
+     "q": "¿Cómo se dice «tormenta» en inglés?",
+     "pic": "⛈️",
+     "a": "storm",
+     "o": [
+      "rainbow",
+      "rainy"
+     ],
+     "e": "«tormenta» en inglés es «storm».",
+     "sayAfter": "storm",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "cold",
+       "🥶"
+      ],
+      [
+       "rainy",
+       "🌧️"
+      ],
+      [
+       "windy",
+       "🌬️"
+      ],
+      [
+       "storm",
+       "⛈️"
+      ]
+     ],
+     "e": "cold = frío, rainy = lluvioso, windy = ventoso, storm = tormenta"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "hot",
+       "calor"
+      ],
+      [
+       "rainy",
+       "lluvioso"
+      ],
+      [
+       "storm",
+       "tormenta"
+      ],
+      [
+       "rainbow",
+       "arcoíris"
+      ]
+     ],
+     "e": "hot = calor, rainy = lluvioso, storm = tormenta, rainbow = arcoíris"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "cold",
+       "frío"
+      ],
+      [
+       "rainy",
+       "lluvioso"
+      ],
+      [
+       "rainbow",
+       "arcoíris"
+      ],
+      [
+       "hot",
+       "calor"
+      ]
+     ],
+     "e": "cold = frío, rainy = lluvioso, rainbow = arcoíris, hot = calor"
+    },
+    {
+     "q": "¿Qué significa «It's raining»?",
+     "en": "It's raining.",
+     "a": "Está lloviendo",
+     "o": [
+      "Hace sol",
+      "Está nevando"
+     ],
+     "wide": true,
+     "e": "Rain = lluvia. It's raining = está lloviendo."
+    },
+    {
+     "q": "What's the weather like?",
+     "en": "What's the weather like?",
+     "pic": "☀️",
+     "a": "It's sunny.",
+     "o": [
+      "It's snowy.",
+      "It's rainy."
+     ],
+     "wide": true,
+     "e": "It's sunny: hace sol.",
+     "sayAfter": "It's sunny.",
+     "sayLang": "en"
+    },
+    {
+     "q": "What's the weather like?",
+     "en": "What's the weather like?",
+     "pic": "❄️",
+     "a": "It's snowy.",
+     "o": [
+      "It's hot.",
+      "It's sunny."
+     ],
+     "wide": true,
+     "e": "It's snowy: está nevando.",
+     "sayAfter": "It's snowy.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "ing-day-1",
+   "zone": "voc5",
+   "title": "Days of the week",
+   "emoji": "📅",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Days of the week",
+    "emoji": "📘",
+    "text": "Los días: Monday (lunes), Tuesday (martes), Wednesday (miércoles), Thursday (jueves), Friday (viernes), Saturday (sábado), Sunday (domingo).\n¡En inglés los días se escriben con mayúscula!"
+   },
+   "items": [
+    {
+     "q": "¿Qué significa?",
+     "en": "Monday",
+     "show": "Monday",
+     "a": "lunes",
+     "o": [
+      "jueves",
+      "martes"
+     ],
+     "e": "Monday significa «lunes»."
+    },
+    {
+     "q": "¿Cómo se dice «lunes» en inglés?",
+     "a": "Monday",
+     "o": [
+      "Thursday",
+      "Tuesday"
+     ],
+     "e": "«lunes» en inglés es «Monday».",
+     "sayAfter": "Monday",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "Tuesday",
+     "show": "Tuesday",
+     "a": "martes",
+     "o": [
+      "miércoles",
+      "jueves"
+     ],
+     "e": "Tuesday significa «martes»."
+    },
+    {
+     "q": "¿Cómo se dice «martes» en inglés?",
+     "a": "Tuesday",
+     "o": [
+      "Wednesday",
+      "Thursday"
+     ],
+     "e": "«martes» en inglés es «Tuesday».",
+     "sayAfter": "Tuesday",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "Wednesday",
+     "show": "Wednesday",
+     "a": "miércoles",
+     "o": [
+      "martes",
+      "jueves"
+     ],
+     "e": "Wednesday significa «miércoles»."
+    },
+    {
+     "q": "¿Cómo se dice «miércoles» en inglés?",
+     "a": "Wednesday",
+     "o": [
+      "Tuesday",
+      "Thursday"
+     ],
+     "e": "«miércoles» en inglés es «Wednesday».",
+     "sayAfter": "Wednesday",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "Thursday",
+     "show": "Thursday",
+     "a": "jueves",
+     "o": [
+      "martes",
+      "viernes"
+     ],
+     "e": "Thursday significa «jueves»."
+    },
+    {
+     "q": "¿Cómo se dice «jueves» en inglés?",
+     "a": "Thursday",
+     "o": [
+      "Tuesday",
+      "Friday"
+     ],
+     "e": "«jueves» en inglés es «Thursday».",
+     "sayAfter": "Thursday",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "Friday",
+     "show": "Friday",
+     "a": "viernes",
+     "o": [
+      "martes",
+      "lunes"
+     ],
+     "e": "Friday significa «viernes»."
+    },
+    {
+     "q": "¿Cómo se dice «viernes» en inglés?",
+     "a": "Friday",
+     "o": [
+      "Tuesday",
+      "Monday"
+     ],
+     "e": "«viernes» en inglés es «Friday».",
+     "sayAfter": "Friday",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "Saturday",
+     "show": "Saturday",
+     "a": "sábado",
+     "o": [
+      "jueves",
+      "domingo"
+     ],
+     "e": "Saturday significa «sábado»."
+    },
+    {
+     "q": "¿Cómo se dice «sábado» en inglés?",
+     "a": "Saturday",
+     "o": [
+      "Thursday",
+      "Sunday"
+     ],
+     "e": "«sábado» en inglés es «Saturday».",
+     "sayAfter": "Saturday",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "Sunday",
+     "show": "Sunday",
+     "a": "domingo",
+     "o": [
+      "martes",
+      "sábado"
+     ],
+     "e": "Sunday significa «domingo»."
+    },
+    {
+     "q": "¿Cómo se dice «domingo» en inglés?",
+     "a": "Sunday",
+     "o": [
+      "Tuesday",
+      "Saturday"
+     ],
+     "e": "«domingo» en inglés es «Sunday».",
+     "sayAfter": "Sunday",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "Tuesday",
+       "martes"
+      ],
+      [
+       "Saturday",
+       "sábado"
+      ],
+      [
+       "Thursday",
+       "jueves"
+      ],
+      [
+       "Friday",
+       "viernes"
+      ]
+     ],
+     "e": "Tuesday = martes, Saturday = sábado, Thursday = jueves, Friday = viernes"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "Wednesday",
+       "miércoles"
+      ],
+      [
+       "Thursday",
+       "jueves"
+      ],
+      [
+       "Tuesday",
+       "martes"
+      ],
+      [
+       "Sunday",
+       "domingo"
+      ]
+     ],
+     "e": "Wednesday = miércoles, Thursday = jueves, Tuesday = martes, Sunday = domingo"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "Wednesday",
+       "miércoles"
+      ],
+      [
+       "Monday",
+       "lunes"
+      ],
+      [
+       "Sunday",
+       "domingo"
+      ],
+      [
+       "Saturday",
+       "sábado"
+      ]
+     ],
+     "e": "Wednesday = miércoles, Monday = lunes, Sunday = domingo, Saturday = sábado"
+    },
+    {
+     "t": "order",
+     "q": "Ordena los días en inglés",
+     "a": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+     ],
+     "sep": ", ",
+     "e": "Monday, Tuesday, Wednesday, Thursday.",
+     "sayAfter": "Monday, Tuesday, Wednesday, Thursday.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué día va después de Friday?",
+     "en": "After Friday comes…",
+     "a": "Saturday",
+     "o": [
+      "Monday",
+      "Thursday"
+     ],
+     "e": "Friday, Saturday, Sunday.",
+     "sayAfter": "Saturday",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cuáles son los días del fin de semana?",
+     "en": "The weekend",
+     "a": "Saturday and Sunday",
+     "o": [
+      "Monday and Tuesday",
+      "Friday and Monday"
+     ],
+     "wide": true,
+     "e": "The weekend: Saturday and Sunday.",
+     "sayAfter": "Saturday and Sunday",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "En inglés, los días de la semana se escriben con mayúscula.",
+     "a": true,
+     "e": "Sí: Monday, Tuesday…"
+    }
+   ]
+  },
+  {
+   "id": "ing-toy-1",
+   "zone": "voc4",
+   "title": "Toys and my house",
+   "emoji": "🧸",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Toys and my house",
+    "emoji": "📘",
+    "text": "Juguetes: ball (pelota), doll (muñeca), kite (cometa), teddy bear (osito), car (coche), train (tren), robot.\nLa casa: house (casa), bedroom (dormitorio), kitchen (cocina), bathroom (baño), garden (jardín)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "ball",
+     "listen": true,
+     "a": "⚽",
+     "o": [
+      "🏠",
+      "🛏️"
+     ],
+     "e": "ball = pelota ⚽"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "ball",
+     "show": "ball",
+     "a": "pelota",
+     "o": [
+      "casa",
+      "cama"
+     ],
+     "e": "ball significa «pelota»."
+    },
+    {
+     "q": "¿Cómo se dice «pelota» en inglés?",
+     "pic": "⚽",
+     "a": "ball",
+     "o": [
+      "house",
+      "bed"
+     ],
+     "e": "«pelota» en inglés es «ball».",
+     "sayAfter": "ball",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "doll",
+     "listen": true,
+     "a": "🪆",
+     "o": [
+      "🛁",
+      "🌷"
+     ],
+     "e": "doll = muñeca 🪆"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "doll",
+     "show": "doll",
+     "a": "muñeca",
+     "o": [
+      "baño",
+      "jardín"
+     ],
+     "e": "doll significa «muñeca»."
+    },
+    {
+     "q": "¿Cómo se dice «muñeca» en inglés?",
+     "pic": "🪆",
+     "a": "doll",
+     "o": [
+      "bathroom",
+      "garden"
+     ],
+     "e": "«muñeca» en inglés es «doll».",
+     "sayAfter": "doll",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "kite",
+     "listen": true,
+     "a": "🪁",
+     "o": [
+      "⚽",
+      "🍳"
+     ],
+     "e": "kite = cometa 🪁"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "kite",
+     "show": "kite",
+     "a": "cometa",
+     "o": [
+      "pelota",
+      "cocina"
+     ],
+     "e": "kite significa «cometa»."
+    },
+    {
+     "q": "¿Cómo se dice «cometa» en inglés?",
+     "pic": "🪁",
+     "a": "kite",
+     "o": [
+      "ball",
+      "kitchen"
+     ],
+     "e": "«cometa» en inglés es «kite».",
+     "sayAfter": "kite",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "teddy bear",
+     "listen": true,
+     "a": "🧸",
+     "o": [
+      "🏠",
+      "🛏️"
+     ],
+     "e": "teddy bear = osito de peluche 🧸"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "teddy bear",
+     "show": "teddy bear",
+     "a": "osito de peluche",
+     "o": [
+      "casa",
+      "cama"
+     ],
+     "e": "teddy bear significa «osito de peluche»."
+    },
+    {
+     "q": "¿Cómo se dice «osito de peluche» en inglés?",
+     "pic": "🧸",
+     "a": "teddy bear",
+     "o": [
+      "house",
+      "bed"
+     ],
+     "e": "«osito de peluche» en inglés es «teddy bear».",
+     "sayAfter": "teddy bear",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "car",
+     "listen": true,
+     "a": "🚗",
+     "o": [
+      "🌷",
+      "🚂"
+     ],
+     "e": "car = coche 🚗"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "car",
+     "show": "car",
+     "a": "coche",
+     "o": [
+      "jardín",
+      "tren"
+     ],
+     "e": "car significa «coche»."
+    },
+    {
+     "q": "¿Cómo se dice «coche» en inglés?",
+     "pic": "🚗",
+     "a": "car",
+     "o": [
+      "garden",
+      "train"
+     ],
+     "e": "«coche» en inglés es «car».",
+     "sayAfter": "car",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "train",
+     "listen": true,
+     "a": "🚂",
+     "o": [
+      "🛏️",
+      "🪆"
+     ],
+     "e": "train = tren 🚂"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "train",
+     "show": "train",
+     "a": "tren",
+     "o": [
+      "cama",
+      "muñeca"
+     ],
+     "e": "train significa «tren»."
+    },
+    {
+     "q": "¿Cómo se dice «tren» en inglés?",
+     "pic": "🚂",
+     "a": "train",
+     "o": [
+      "bed",
+      "doll"
+     ],
+     "e": "«tren» en inglés es «train».",
+     "sayAfter": "train",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "house",
+     "listen": true,
+     "a": "🏠",
+     "o": [
+      "🪆",
+      "🧸"
+     ],
+     "e": "house = casa 🏠"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "house",
+     "show": "house",
+     "a": "casa",
+     "o": [
+      "muñeca",
+      "osito de peluche"
+     ],
+     "e": "house significa «casa»."
+    },
+    {
+     "q": "¿Cómo se dice «casa» en inglés?",
+     "pic": "🏠",
+     "a": "house",
+     "o": [
+      "doll",
+      "teddy bear"
+     ],
+     "e": "«casa» en inglés es «house».",
+     "sayAfter": "house",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "kitchen",
+     "listen": true,
+     "a": "🍳",
+     "o": [
+      "🪆",
+      "🌷"
+     ],
+     "e": "kitchen = cocina 🍳"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "kitchen",
+     "show": "kitchen",
+     "a": "cocina",
+     "o": [
+      "muñeca",
+      "jardín"
+     ],
+     "e": "kitchen significa «cocina»."
+    },
+    {
+     "q": "¿Cómo se dice «cocina» en inglés?",
+     "pic": "🍳",
+     "a": "kitchen",
+     "o": [
+      "doll",
+      "garden"
+     ],
+     "e": "«cocina» en inglés es «kitchen».",
+     "sayAfter": "kitchen",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "bathroom",
+     "listen": true,
+     "a": "🛁",
+     "o": [
+      "🚗",
+      "🌷"
+     ],
+     "e": "bathroom = baño 🛁"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bathroom",
+     "show": "bathroom",
+     "a": "baño",
+     "o": [
+      "coche",
+      "jardín"
+     ],
+     "e": "bathroom significa «baño»."
+    },
+    {
+     "q": "¿Cómo se dice «baño» en inglés?",
+     "pic": "🛁",
+     "a": "bathroom",
+     "o": [
+      "car",
+      "garden"
+     ],
+     "e": "«baño» en inglés es «bathroom».",
+     "sayAfter": "bathroom",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "bed",
+     "listen": true,
+     "a": "🛏️",
+     "o": [
+      "⚽",
+      "🪁"
+     ],
+     "e": "bed = cama 🛏️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bed",
+     "show": "bed",
+     "a": "cama",
+     "o": [
+      "pelota",
+      "cometa"
+     ],
+     "e": "bed significa «cama»."
+    },
+    {
+     "q": "¿Cómo se dice «cama» en inglés?",
+     "pic": "🛏️",
+     "a": "bed",
+     "o": [
+      "ball",
+      "kite"
+     ],
+     "e": "«cama» en inglés es «bed».",
+     "sayAfter": "bed",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "garden",
+     "listen": true,
+     "a": "🌷",
+     "o": [
+      "🚗",
+      "🪁"
+     ],
+     "e": "garden = jardín 🌷"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "garden",
+     "show": "garden",
+     "a": "jardín",
+     "o": [
+      "coche",
+      "cometa"
+     ],
+     "e": "garden significa «jardín»."
+    },
+    {
+     "q": "¿Cómo se dice «jardín» en inglés?",
+     "pic": "🌷",
+     "a": "garden",
+     "o": [
+      "car",
+      "kite"
+     ],
+     "e": "«jardín» en inglés es «garden».",
+     "sayAfter": "garden",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "house",
+       "🏠"
+      ],
+      [
+       "car",
+       "🚗"
+      ],
+      [
+       "garden",
+       "🌷"
+      ],
+      [
+       "kite",
+       "🪁"
+      ]
+     ],
+     "e": "house = casa, car = coche, garden = jardín, kite = cometa"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "bathroom",
+       "baño"
+      ],
+      [
+       "garden",
+       "jardín"
+      ],
+      [
+       "kitchen",
+       "cocina"
+      ],
+      [
+       "train",
+       "tren"
+      ]
+     ],
+     "e": "bathroom = baño, garden = jardín, kitchen = cocina, train = tren"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "doll",
+       "muñeca"
+      ],
+      [
+       "car",
+       "coche"
+      ],
+      [
+       "ball",
+       "pelota"
+      ],
+      [
+       "kite",
+       "cometa"
+      ]
+     ],
+     "e": "doll = muñeca, car = coche, ball = pelota, kite = cometa"
+    },
+    {
+     "q": "¿Dónde cocinamos? We cook in the…",
+     "en": "We cook in the…",
+     "a": "kitchen",
+     "o": [
+      "bedroom",
+      "garden"
+     ],
+     "e": "We cook in the kitchen.",
+     "sayAfter": "We cook in the kitchen.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Dónde dormimos? We sleep in the…",
+     "en": "We sleep in the…",
+     "a": "bedroom",
+     "o": [
+      "kitchen",
+      "bathroom"
+     ],
+     "e": "We sleep in the bedroom.",
+     "sayAfter": "We sleep in the bedroom.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «Where is the ball?»",
+     "en": "Where is the ball?",
+     "a": "¿Dónde está la pelota?",
+     "o": [
+      "¿De qué color es la pelota?",
+      "¿Tienes una pelota?"
+     ],
+     "wide": true,
+     "e": "Where = dónde."
+    }
+   ]
+  },
+  {
+   "id": "ing-hel-1",
+   "zone": "fra",
+   "title": "Hello! Greetings",
+   "emoji": "👋",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Hello! Greetings",
+    "emoji": "📘",
+    "text": "Saludos: Hello! / Hi! (¡Hola!), Goodbye! / Bye! (¡Adiós!), Good morning (Buenos días), Good night (Buenas noches), Please (Por favor), Thank you (Gracias).\nWhat's your name? – My name is Aitana.\nHow are you? – I'm fine, thank you."
+   },
+   "items": [
+    {
+     "q": "¿Cómo se saluda en inglés?",
+     "a": "Hello!",
+     "o": [
+      "Goodbye!",
+      "Thank you!"
+     ],
+     "e": "Hello = hola.",
+     "sayAfter": "Hello!",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «adiós»?",
+     "a": "Goodbye!",
+     "o": [
+      "Hello!",
+      "Please!"
+     ],
+     "e": "Goodbye = adiós.",
+     "sayAfter": "Goodbye!",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «gracias»?",
+     "a": "Thank you",
+     "o": [
+      "Please",
+      "Sorry"
+     ],
+     "e": "Thank you = gracias.",
+     "sayAfter": "Thank you",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «por favor»?",
+     "a": "Please",
+     "o": [
+      "Thank you",
+      "Hello"
+     ],
+     "e": "Please = por favor.",
+     "sayAfter": "Please",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «buenos días»?",
+     "a": "Good morning",
+     "o": [
+      "Good night",
+      "Goodbye"
+     ],
+     "e": "Good morning = buenos días.",
+     "sayAfter": "Good morning",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «buenas noches»?",
+     "a": "Good night",
+     "o": [
+      "Good morning",
+      "Good afternoon"
+     ],
+     "e": "Good night = buenas noches.",
+     "sayAfter": "Good night",
+     "sayLang": "en"
+    },
+    {
+     "q": "Te preguntan «What's your name?». ¿Qué respondes?",
+     "en": "What's your name?",
+     "a": "My name is Aitana.",
+     "o": [
+      "I'm seven.",
+      "I'm fine."
+     ],
+     "wide": true,
+     "e": "What's your name? = ¿Cómo te llamas?",
+     "sayAfter": "My name is Aitana.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Te preguntan «How are you?». ¿Qué respondes?",
+     "en": "How are you?",
+     "a": "I'm fine, thank you.",
+     "o": [
+      "My name is Tom.",
+      "I'm eight."
+     ],
+     "wide": true,
+     "e": "How are you? = ¿Cómo estás?",
+     "sayAfter": "I'm fine, thank you.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Te preguntan «How old are you?». ¿Qué respondes?",
+     "en": "How old are you?",
+     "a": "I'm eight.",
+     "o": [
+      "My name is Lola.",
+      "I'm fine."
+     ],
+     "wide": true,
+     "e": "How old are you? = ¿Cuántos años tienes?",
+     "sayAfter": "I'm eight.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Te preguntan «Where are you from?». ¿Qué respondes?",
+     "en": "Where are you from?",
+     "a": "I'm from Spain.",
+     "o": [
+      "I'm seven.",
+      "I like pizza."
+     ],
+     "wide": true,
+     "e": "Where are you from? = ¿De dónde eres?",
+     "sayAfter": "I'm from Spain.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase: «Me llamo Tom»",
+     "a": [
+      "My",
+      "name",
+      "is",
+      "Tom."
+     ],
+     "sep": " ",
+     "e": "My name is Tom.",
+     "sayAfter": "My name is Tom.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la pregunta: «¿Cómo estás?»",
+     "a": [
+      "How",
+      "are",
+      "you?"
+     ],
+     "sep": " ",
+     "e": "How are you?",
+     "sayAfter": "How are you?",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase: «Tengo siete años»",
+     "a": [
+      "I'm",
+      "seven",
+      "years",
+      "old."
+     ],
+     "sep": " ",
+     "e": "I'm seven years old.",
+     "sayAfter": "I'm seven years old.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada saludo con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "Hello",
+       "Hola"
+      ],
+      [
+       "Goodbye",
+       "Adiós"
+      ],
+      [
+       "Thank you",
+       "Gracias"
+      ],
+      [
+       "Please",
+       "Por favor"
+      ]
+     ],
+     "e": "Las palabras mágicas en inglés."
+    }
+   ]
+  },
+  {
+   "id": "ing-hel-2",
+   "zone": "fra",
+   "title": "Feelings",
+   "emoji": "😊",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Feelings",
+    "emoji": "📘",
+    "text": "Sentimientos: happy (contento), sad (triste), angry (enfadado), tired (cansado), hungry (con hambre), scared (asustado).\nI'm happy = Estoy contento.\nAre you OK? = ¿Estás bien?"
+   },
+   "items": [
+    {
+     "q": "¿Cómo se siente?",
+     "pic": "😀",
+     "en": "How do you feel?",
+     "a": "happy",
+     "o": [
+      "sad",
+      "angry"
+     ],
+     "e": "Happy = contento.",
+     "sayAfter": "I'm happy.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se siente?",
+     "pic": "😢",
+     "en": "How do you feel?",
+     "a": "sad",
+     "o": [
+      "happy",
+      "hungry"
+     ],
+     "e": "Sad = triste.",
+     "sayAfter": "I'm sad.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se siente?",
+     "pic": "😠",
+     "en": "How do you feel?",
+     "a": "angry",
+     "o": [
+      "tired",
+      "happy"
+     ],
+     "e": "Angry = enfadado.",
+     "sayAfter": "I'm angry.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se siente?",
+     "pic": "😴",
+     "en": "How do you feel?",
+     "a": "tired",
+     "o": [
+      "scared",
+      "happy"
+     ],
+     "e": "Tired = cansado.",
+     "sayAfter": "I'm tired.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se siente?",
+     "pic": "😱",
+     "en": "How do you feel?",
+     "a": "scared",
+     "o": [
+      "sad",
+      "hungry"
+     ],
+     "e": "Scared = asustado.",
+     "sayAfter": "I'm scared.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se siente?",
+     "pic": "🤤",
+     "en": "How do you feel?",
+     "a": "hungry",
+     "o": [
+      "angry",
+      "tired"
+     ],
+     "e": "Hungry = con hambre.",
+     "sayAfter": "I'm hungry.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «I'm happy»?",
+     "en": "I'm happy.",
+     "a": "Estoy contento",
+     "o": [
+      "Estoy cansado",
+      "Tengo hambre"
+     ],
+     "wide": true,
+     "e": "I'm happy = estoy contento."
+    },
+    {
+     "q": "¿Qué significa «Are you OK?»",
+     "en": "Are you OK?",
+     "a": "¿Estás bien?",
+     "o": [
+      "¿Cómo te llamas?",
+      "¿Dónde vives?"
+     ],
+     "wide": true,
+     "e": "Are you OK? = ¿Estás bien?"
+    },
+    {
+     "t": "match",
+     "q": "Une cada sentimiento",
+     "enSide": "L",
+     "p": [
+      [
+       "happy",
+       "😀"
+      ],
+      [
+       "sad",
+       "😢"
+      ],
+      [
+       "tired",
+       "😴"
+      ],
+      [
+       "angry",
+       "😠"
+      ]
+     ],
+     "e": "Happy, sad, tired, angry."
+    },
+    {
+     "t": "tf",
+     "q": "«Tired» significa «cansado».",
+     "en": "tired",
+     "a": true,
+     "e": "Sí: tired = cansado."
+    }
+   ]
+  },
+  {
+   "id": "ing-can-1",
+   "zone": "fra",
+   "title": "I can… / I have got…",
+   "emoji": "💪",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "I can… / I have got…",
+    "emoji": "📘",
+    "text": "I can = sé / puedo: I can swim (sé nadar), I can jump (sé saltar), I can run (sé correr), I can sing (sé cantar).\nI have got = tengo: I have got a dog (tengo un perro)."
+   },
+   "items": [
+    {
+     "q": "¿Qué significa «I can swim»?",
+     "en": "I can swim.",
+     "a": "Sé nadar",
+     "o": [
+      "Sé saltar",
+      "Sé cantar"
+     ],
+     "pic": "🏊",
+     "e": "Swim = nadar."
+    },
+    {
+     "q": "¿Qué significa «I can jump»?",
+     "en": "I can jump.",
+     "a": "Sé saltar",
+     "o": [
+      "Sé correr",
+      "Sé bailar"
+     ],
+     "e": "Jump = saltar."
+    },
+    {
+     "q": "¿Qué significa «I can dance»?",
+     "en": "I can dance.",
+     "a": "Sé bailar",
+     "o": [
+      "Sé leer",
+      "Sé volar"
+     ],
+     "pic": "💃",
+     "e": "Dance = bailar."
+    },
+    {
+     "q": "¿Qué significa «I can't fly»?",
+     "en": "I can't fly.",
+     "a": "No sé volar",
+     "o": [
+      "Sé volar",
+      "Sé nadar"
+     ],
+     "e": "Can't = no puedo, no sé."
+    },
+    {
+     "q": "¿Qué significa «I have got a cat»?",
+     "en": "I have got a cat.",
+     "a": "Tengo un gato",
+     "o": [
+      "Quiero un gato",
+      "Veo un gato"
+     ],
+     "wide": true,
+     "e": "I have got = tengo."
+    },
+    {
+     "q": "¿Cómo se dice «sé correr»?",
+     "a": "I can run.",
+     "o": [
+      "I can read.",
+      "I have got a run."
+     ],
+     "e": "Run = correr.",
+     "sayAfter": "I can run.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «tengo una pelota»?",
+     "a": "I have got a ball.",
+     "o": [
+      "I can ball.",
+      "I like a ball."
+     ],
+     "wide": true,
+     "e": "I have got a ball.",
+     "sayAfter": "I have got a ball.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Sé cantar»",
+     "a": [
+      "I",
+      "can",
+      "sing."
+     ],
+     "sep": " ",
+     "e": "I can sing.",
+     "sayAfter": "I can sing.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Tengo un perro»",
+     "a": [
+      "I",
+      "have",
+      "got",
+      "a",
+      "dog."
+     ],
+     "sep": " ",
+     "e": "I have got a dog.",
+     "sayAfter": "I have got a dog.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada acción",
+     "enSide": "L",
+     "p": [
+      [
+       "swim",
+       "nadar"
+      ],
+      [
+       "run",
+       "correr"
+      ],
+      [
+       "sing",
+       "cantar"
+      ],
+      [
+       "read",
+       "leer"
+      ]
+     ],
+     "e": "Verbos de acción en inglés."
+    }
+   ]
+  },
+  {
+   "id": "ing-red-1",
+   "zone": "red",
+   "title": "Meet Tom",
+   "emoji": "👦",
+   "count": 7,
+   "reading": {
+    "kind": "lectura",
+    "lang": "en",
+    "title": "Meet Tom",
+    "emoji": "👦",
+    "text": "Hello! My name is Tom. I'm seven years old. I'm from London. I have got a sister. Her name is Lucy. I have got a dog. His name is Max. Max is brown and white. I like pizza and apples. I can swim and I can ride a bike.",
+    "es": "¡Hola! Me llamo Tom. Tengo siete años. Soy de Londres. Tengo una hermana. Se llama Lucy. Tengo un perro. Se llama Max. Max es marrón y blanco. Me gustan la pizza y las manzanas. Sé nadar y sé montar en bici."
+   },
+   "items": [
+    {
+     "q": "¿Cuántos años tiene Tom?",
+     "a": "siete",
+     "o": [
+      "ocho",
+      "diez"
+     ],
+     "e": "I'm seven years old."
+    },
+    {
+     "q": "¿De dónde es Tom?",
+     "a": "de Londres",
+     "o": [
+      "de Sevilla",
+      "de Nueva York"
+     ],
+     "e": "I'm from London."
+    },
+    {
+     "q": "¿Cómo se llama su hermana?",
+     "a": "Lucy",
+     "o": [
+      "Max",
+      "Lola"
+     ],
+     "e": "Her name is Lucy."
+    },
+    {
+     "q": "¿Qué animal tiene Tom?",
+     "a": "🐶",
+     "o": [
+      "🐱",
+      "🐟"
+     ],
+     "e": "I have got a dog."
+    },
+    {
+     "q": "¿De qué color es Max?",
+     "a": "marrón y blanco",
+     "o": [
+      "negro",
+      "gris y negro"
+     ],
+     "wide": true,
+     "e": "Max is brown and white."
+    },
+    {
+     "q": "¿Qué le gusta comer a Tom?",
+     "a": "pizza y manzanas",
+     "o": [
+      "pescado y arroz",
+      "helado y queso"
+     ],
+     "wide": true,
+     "e": "I like pizza and apples."
+    },
+    {
+     "t": "tf",
+     "q": "Tom sabe nadar.",
+     "a": true,
+     "e": "I can swim."
+    }
+   ]
+  },
+  {
+   "id": "ing-red-2",
+   "zone": "red",
+   "title": "My school bag",
+   "emoji": "🎒",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "lang": "en",
+    "title": "My school bag",
+    "emoji": "🎒",
+    "text": "This is my school bag. It is blue. In my bag I have got a red pencil case. In my pencil case there are three pencils, a rubber and a ruler. I have got two books: an English book and a maths book. I have got an apple for break time. Yummy!",
+    "es": "Esta es mi mochila. Es azul. En mi mochila tengo un estuche rojo. En mi estuche hay tres lápices, una goma y una regla. Tengo dos libros: un libro de inglés y uno de mates. Tengo una manzana para el recreo. ¡Qué rica!"
+   },
+   "items": [
+    {
+     "q": "¿De qué color es la mochila?",
+     "a": "azul",
+     "o": [
+      "roja",
+      "verde"
+     ],
+     "e": "It is blue."
+    },
+    {
+     "q": "¿De qué color es el estuche?",
+     "a": "rojo",
+     "o": [
+      "azul",
+      "amarillo"
+     ],
+     "e": "A red pencil case."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos lápices hay en el estuche?",
+     "a": 3,
+     "e": "There are three pencils."
+    },
+    {
+     "q": "¿Qué libros lleva?",
+     "a": "inglés y mates",
+     "o": [
+      "lengua y música",
+      "ciencias y plástica"
+     ],
+     "wide": true,
+     "e": "An English book and a maths book."
+    },
+    {
+     "q": "¿Qué lleva para el recreo?",
+     "a": "🍎",
+     "o": [
+      "🍌",
+      "🍪"
+     ],
+     "e": "An apple for break time."
+    },
+    {
+     "t": "tf",
+     "q": "En el estuche hay una regla.",
+     "a": true,
+     "e": "A rubber and a ruler."
+    }
+   ]
+  },
+  {
+   "id": "ing-red-3",
+   "zone": "red",
+   "title": "The pirate parrot",
+   "emoji": "🦜",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "lang": "en",
+    "title": "The pirate parrot",
+    "emoji": "🦜",
+    "text": "Captain Rosie has got a parrot. The parrot is green, red and yellow. Its name is Coco. Coco can talk! Every morning Coco says: Good morning, Captain! Coco likes bananas and nuts. Coco can't swim, but it can fly very high. Captain Rosie and Coco are best friends.",
+    "es": "La capitana Rosie tiene un loro. El loro es verde, rojo y amarillo. Se llama Coco. ¡Coco sabe hablar! Cada mañana Coco dice: ¡Buenos días, capitana! A Coco le gustan los plátanos y las nueces. Coco no sabe nadar, pero sabe volar muy alto. La capitana Rosie y Coco son mejores amigos."
+   },
+   "items": [
+    {
+     "q": "¿Qué animal tiene la capitana Rosie?",
+     "a": "🦜",
+     "o": [
+      "🐒",
+      "🐙"
+     ],
+     "e": "Captain Rosie has got a parrot."
+    },
+    {
+     "q": "¿Cómo se llama el loro?",
+     "a": "Coco",
+     "o": [
+      "Rosie",
+      "Max"
+     ],
+     "e": "Its name is Coco."
+    },
+    {
+     "q": "¿Qué dice Coco cada mañana?",
+     "a": "Good morning, Captain!",
+     "o": [
+      "Good night!",
+      "Goodbye, Captain!"
+     ],
+     "wide": true,
+     "e": "Every morning Coco says: Good morning, Captain!",
+     "sayAfter": "Good morning, Captain!",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué le gusta comer a Coco?",
+     "a": "plátanos y nueces",
+     "o": [
+      "pescado",
+      "pizza"
+     ],
+     "wide": true,
+     "e": "Coco likes bananas and nuts."
+    },
+    {
+     "q": "¿Qué NO sabe hacer Coco?",
+     "a": "nadar",
+     "o": [
+      "volar",
+      "hablar"
+     ],
+     "e": "Coco can't swim."
+    },
+    {
+     "t": "tf",
+     "q": "Rosie y Coco son mejores amigos.",
+     "a": true,
+     "e": "They are best friends."
+    }
+   ]
+  },
+  {
+   "id": "ing-red-4",
+   "zone": "red",
+   "title": "A sunny day at the beach",
+   "emoji": "🏖️",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "lang": "en",
+    "title": "A sunny day at the beach",
+    "emoji": "🏖️",
+    "text": "Today is Saturday. It's sunny and hot. Anna and her family go to the beach. Anna wears a yellow hat and blue sunglasses. Her brother Sam plays with a red ball. Mum reads a book and Dad swims in the sea. They eat sandwiches and drink lots of water. What a happy day!",
+    "es": "Hoy es sábado. Hace sol y calor. Anna y su familia van a la playa. Anna lleva un sombrero amarillo y gafas de sol azules. Su hermano Sam juega con una pelota roja. Mamá lee un libro y papá nada en el mar. Comen bocadillos y beben mucha agua. ¡Qué día tan feliz!"
+   },
+   "items": [
+    {
+     "q": "¿Qué día es?",
+     "a": "sábado",
+     "o": [
+      "lunes",
+      "domingo"
+     ],
+     "e": "Today is Saturday."
+    },
+    {
+     "q": "¿Qué tiempo hace?",
+     "a": "sol y calor",
+     "o": [
+      "lluvia y frío",
+      "nieve"
+     ],
+     "wide": true,
+     "e": "It's sunny and hot."
+    },
+    {
+     "q": "¿De qué color es el sombrero de Anna?",
+     "a": "amarillo",
+     "o": [
+      "azul",
+      "rojo"
+     ],
+     "e": "A yellow hat."
+    },
+    {
+     "q": "¿Con qué juega Sam?",
+     "a": "con una pelota roja",
+     "o": [
+      "con una cometa",
+      "con un barco"
+     ],
+     "wide": true,
+     "e": "Sam plays with a red ball."
+    },
+    {
+     "q": "¿Qué hace papá?",
+     "a": "nada en el mar",
+     "o": [
+      "lee un libro",
+      "duerme"
+     ],
+     "wide": true,
+     "e": "Dad swims in the sea."
+    },
+    {
+     "q": "¿Qué beben?",
+     "a": "💧",
+     "o": [
+      "🥤",
+      "🥛"
+     ],
+     "e": "They drink lots of water."
+    }
+   ]
+  }
+ ]
+}

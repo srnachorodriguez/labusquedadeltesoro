@@ -1,0 +1,316 @@
+{
+  "id": "mates",
+  "name": "Isla de los Números",
+  "short": "Matemáticas",
+  "emoji": "🔢",
+  "color": "#1f6fd1",
+  "description": "Números hasta el 999, sumas y restas con llevadas, las tablas, problemas, el reloj, el dinero, las medidas y las figuras.",
+  "zones": [
+    { "id": "num", "name": "Bahía de los Números", "emoji": "🔢", "description": "Unidades, decenas y centenas hasta el 999." },
+    { "id": "cal", "name": "Cala de las Cuentas", "emoji": "➕", "description": "Sumas y restas, con y sin llevadas." },
+    { "id": "mul", "name": "Arrecife de las Tablas", "emoji": "✖️", "description": "Multiplicar es sumar muchas veces lo mismo." },
+    { "id": "pro", "name": "Cueva de los Problemas", "emoji": "🧩", "description": "Lee, piensa y calcula como un capitán." },
+    { "id": "med", "name": "Puerto de las Medidas", "emoji": "⏰", "description": "El reloj, el dinero, el calendario y las medidas." },
+    { "id": "geo", "name": "Faro de las Formas", "emoji": "🔺", "description": "Figuras planas, cuerpos y posiciones." }
+  ],
+  "levels": [
+    {
+      "id": "mat-num-1", "zone": "num", "title": "Números hasta el 99", "emoji": "🔟",
+      "reading": { "kind": "ficha", "title": "Decenas y unidades", "emoji": "📘", "text": "Una decena son 10 unidades.\nEl número 47 tiene 4 decenas y 7 unidades.\nLos números pares terminan en 0, 2, 4, 6 u 8.\nLos impares terminan en 1, 3, 5, 7 o 9." },
+      "gen": [
+        { "g": "neighbor", "n": 4, "min": 10, "max": 98 },
+        { "g": "compare", "n": 4, "min": 10, "max": 99 },
+        { "g": "evenodd", "n": 3, "max": 99 },
+        { "g": "seq", "n": 3, "steps": [2, 5, 10], "max": 60, "round": true },
+        { "g": "words", "n": 3, "min": 20, "max": 99 }
+      ]
+    },
+    {
+      "id": "mat-num-2", "zone": "num", "title": "Las centenas: hasta el 999", "emoji": "💯",
+      "reading": { "kind": "ficha", "title": "¿Qué es una centena?", "emoji": "📘", "text": "Una centena son 100 unidades, o lo que es lo mismo, 10 decenas.\nEl número 352 tiene 3 centenas, 5 decenas y 2 unidades.\nSe lee: trescientos cincuenta y dos.\nC = centenas · D = decenas · U = unidades." },
+      "gen": [
+        { "g": "place", "n": 8, "min": 100, "max": 999 },
+        { "g": "words", "n": 6, "min": 100, "max": 999 }
+      ]
+    },
+    {
+      "id": "mat-num-3", "zone": "num", "title": "Comparar y ordenar", "emoji": "⚖️",
+      "reading": { "kind": "ficha", "title": "Mayor que y menor que", "emoji": "📘", "text": "El signo > significa «mayor que»: 50 > 30.\nEl signo < significa «menor que»: 12 < 40.\nEl pico del signo siempre apunta al número más pequeño, como un cocodrilo que quiere comerse al más grande.\nPara comparar, mira primero las centenas, luego las decenas y por último las unidades." },
+      "gen": [
+        { "g": "compare", "n": 6, "min": 100, "max": 999 },
+        { "g": "sortnums", "n": 3, "min": 100, "max": 999 },
+        { "g": "neighbor", "n": 4, "min": 100, "max": 998 },
+        { "g": "round10", "n": 3, "min": 11, "max": 99 }
+      ]
+    },
+    {
+      "id": "mat-num-4", "zone": "num", "title": "Series, dobles y mitades", "emoji": "🪜",
+      "gen": [
+        { "g": "seq", "n": 5, "steps": [2, 5, 10, 100], "min": 0, "max": 500, "round": true, "down": true },
+        { "g": "double", "n": 5, "max": 50 },
+        { "g": "evenodd", "n": 3, "min": 100, "max": 999 }
+      ],
+      "items": [
+        { "q": "¿Qué número es la mitad de 100?", "a": "50", "o": ["20", "10"], "e": "50 + 50 = 100." },
+        { "q": "¿Cuántas decenas hay en 100?", "a": "10", "o": ["100", "1"], "e": "100 = 10 decenas." },
+        { "q": "Una docena son…", "a": "12", "o": ["10", "6"], "e": "Una docena son 12, como una docena de huevos." },
+        { "q": "Media docena son…", "a": "6", "o": ["5", "12"], "e": "La mitad de 12 es 6." }
+      ]
+    },
+    {
+      "id": "mat-cal-1", "zone": "cal", "title": "Sumas sin llevar", "emoji": "➕",
+      "reading": { "kind": "ficha", "title": "Cómo sumar en columna", "emoji": "📘", "text": "Coloca las unidades debajo de las unidades y las decenas debajo de las decenas.\nEmpieza siempre por la derecha: primero sumas las unidades y después las decenas.\n  34\n+ 25\n----\n  59" },
+      "gen": [
+        { "g": "add", "n": 8, "min": 10, "max": 70, "carry": false },
+        { "g": "add", "n": 4, "min": 100, "max": 600, "min2": 10, "max2": 300, "carry": false },
+        { "g": "missing", "n": 3, "ops": ["+"], "min": 10, "max": 40 }
+      ]
+    },
+    {
+      "id": "mat-cal-2", "zone": "cal", "title": "Sumas llevando", "emoji": "🎒",
+      "reading": { "kind": "ficha", "title": "Sumar llevando", "emoji": "📘", "text": "Si al sumar las unidades te sale 10 o más, escribes las unidades y «te llevas una» decena.\n  38\n+ 25\n----\n  63\n8 + 5 = 13: escribo 3 y me llevo 1.\n3 + 2 + 1 = 6." },
+      "gen": [
+        { "g": "add", "n": 8, "min": 15, "max": 79, "carry": true },
+        { "g": "add", "n": 5, "min": 100, "max": 700, "min2": 20, "max2": 250, "carry": true, "limit": 999 }
+      ]
+    },
+    {
+      "id": "mat-cal-3", "zone": "cal", "title": "Restas sin llevar", "emoji": "➖",
+      "reading": { "kind": "ficha", "title": "Cómo restar en columna", "emoji": "📘", "text": "El número grande va arriba y el pequeño abajo.\nEmpieza por las unidades y luego resta las decenas.\n  87\n− 35\n----\n  52\nPara comprobar una resta, suma el resultado y el número de abajo: 52 + 35 = 87." },
+      "gen": [
+        { "g": "sub", "n": 8, "min": 30, "max": 99, "carry": false },
+        { "g": "sub", "n": 4, "min": 300, "max": 999, "min2": 100, "max2": 300, "carry": false },
+        { "g": "missing", "n": 3, "ops": ["-"], "min": 10, "max": 40 }
+      ]
+    },
+    {
+      "id": "mat-cal-4", "zone": "cal", "title": "Restas llevando", "emoji": "🧗",
+      "reading": { "kind": "ficha", "title": "Restar llevando", "emoji": "📘", "text": "Si arriba hay menos unidades que abajo, pides prestada una decena: el número de arriba gana 10 unidades.\n  52\n− 27\n----\n  25\n2 menos 7 no se puede: 12 − 7 = 5 y me llevo 1.\n2 + 1 = 3, y 5 − 3 = 2." },
+      "gen": [
+        { "g": "sub", "n": 9, "min": 30, "max": 99, "carry": true },
+        { "g": "sub", "n": 4, "min": 200, "max": 999, "min2": 20, "max2": 190, "carry": true }
+      ]
+    },
+    {
+      "id": "mat-cal-5", "zone": "cal", "title": "Cálculo mental", "emoji": "🧠",
+      "gen": [
+        { "g": "add", "n": 4, "min": 10, "max": 90, "min2": 10, "max2": 10 },
+        { "g": "sub", "n": 4, "min": 20, "max": 99, "min2": 10, "max2": 10 },
+        { "g": "missing", "n": 4, "min": 10, "max": 50 }
+      ],
+      "items": [
+        { "t": "num", "q": "¿Cuánto es?", "show": "40 + 30", "a": 70, "e": "4 decenas + 3 decenas = 7 decenas = 70." },
+        { "t": "num", "q": "¿Cuánto es?", "show": "200 + 300", "a": 500, "e": "2 centenas + 3 centenas = 5 centenas." },
+        { "t": "num", "q": "¿Cuánto es?", "show": "90 − 40", "a": 50, "e": "9 decenas − 4 decenas = 5 decenas." },
+        { "t": "num", "q": "¿Cuánto es?", "show": "600 − 200", "a": 400, "e": "6 centenas − 2 centenas = 4 centenas." },
+        { "t": "num", "q": "¿Cuánto es?", "show": "25 + 25", "a": 50, "e": "El doble de 25 es 50." },
+        { "t": "num", "q": "¿Cuánto es?", "show": "99 + 1", "a": 100, "e": "Después del 99 viene el 100." },
+        { "t": "num", "q": "¿Cuánto le falta a 70 para llegar a 100?", "a": 30, "e": "70 + 30 = 100." },
+        { "t": "num", "q": "¿Cuánto le falta a 45 para llegar a 50?", "a": 5, "e": "45 + 5 = 50." }
+      ]
+    },
+    {
+      "id": "mat-mul-1", "zone": "mul", "title": "Multiplicar es sumar", "emoji": "🍎",
+      "reading": { "kind": "ficha", "title": "¿Qué es multiplicar?", "emoji": "📘", "text": "Multiplicar es sumar el mismo número varias veces.\n3 + 3 + 3 + 3 = 4 × 3 = 12.\nEl signo × se lee «por».\nSi tienes 4 platos con 3 manzanas cada uno, tienes 4 × 3 = 12 manzanas." },
+      "gen": [
+        { "g": "mulsum", "n": 5, "tables": [2, 3, 4, 5] },
+        { "g": "emojimul", "n": 6, "tables": [2, 3, 4, 5] },
+        { "g": "mul", "n": 3, "tables": [2], "to": 6 }
+      ]
+    },
+    {
+      "id": "mat-mul-2", "zone": "mul", "title": "Tablas del 2, del 5 y del 10", "emoji": "✋",
+      "reading": { "kind": "ficha", "title": "Trucos de las tablas", "emoji": "📘", "text": "Tabla del 2: es el doble. 2 × 7 = 7 + 7 = 14.\nTabla del 10: añade un 0. 10 × 6 = 60.\nTabla del 5: los resultados terminan en 0 o en 5. 5 × 3 = 15.\nEl orden no cambia el resultado: 2 × 5 = 5 × 2 = 10." },
+      "gen": [ { "g": "mul", "n": 14, "tables": [2, 5, 10] } ]
+    },
+    {
+      "id": "mat-mul-3", "zone": "mul", "title": "Tablas del 3 y del 4", "emoji": "🍀",
+      "reading": { "kind": "ficha", "title": "Tabla del 3 y del 4", "emoji": "📘", "text": "Tabla del 3: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30.\nTabla del 4: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40.\nTruco: la tabla del 4 es el doble de la tabla del 2. 4 × 6 = 12 + 12 = 24." },
+      "gen": [ { "g": "mul", "n": 14, "tables": [3, 4] } ]
+    },
+    {
+      "id": "mat-mul-4", "zone": "mul", "title": "Tablas del 6 y del 7", "emoji": "🐙",
+      "gen": [ { "g": "mul", "n": 14, "tables": [6, 7] } ]
+    },
+    {
+      "id": "mat-mul-5", "zone": "mul", "title": "Tablas del 8 y del 9", "emoji": "🕷️",
+      "reading": { "kind": "ficha", "title": "El truco de la tabla del 9", "emoji": "📘", "text": "En la tabla del 9, las cifras del resultado siempre suman 9:\n9 × 2 = 18 (1 + 8 = 9)\n9 × 3 = 27 (2 + 7 = 9)\n9 × 4 = 36 (3 + 6 = 9)\nY la tabla del 8 es el doble de la del 4." },
+      "gen": [ { "g": "mul", "n": 14, "tables": [8, 9] } ]
+    },
+    {
+      "id": "mat-mul-6", "zone": "mul", "title": "Gran reto de las tablas", "emoji": "🏆",
+      "count": 10,
+      "gen": [ { "g": "mul", "n": 16, "tables": [2, 3, 4, 5, 6, 7, 8, 9, 10] } ]
+    },
+    {
+      "id": "mat-pro-1", "zone": "pro", "title": "Problemas de sumar", "emoji": "🧩",
+      "reading": { "kind": "ficha", "title": "Cómo resolver un problema", "emoji": "📘", "text": "1. Lee el problema despacio.\n2. Busca los datos: los números importantes.\n3. Piensa la pregunta: ¿juntamos, añadimos o quitamos?\n4. Haz la operación.\n5. Comprueba que la respuesta tiene sentido.\nPalabras de sumar: en total, juntos, más, añade, recibe, compra." },
+      "gen": [
+        { "g": "problem", "n": 12, "templates": [
+          { "q": "En el barco hay {a} piratas y suben {b} más. ¿Cuántos piratas hay ahora?", "pic": "🏴‍☠️", "v": { "a": [12, 48], "b": [5, 39] }, "r": "a+b", "e": "{a} + {b} = {r} piratas." },
+          { "q": "Lucía tiene {a} cromos y su abuela le regala {b}. ¿Cuántos cromos tiene en total?", "pic": "🃏", "v": { "a": [15, 60], "b": [10, 35] }, "r": "a+b", "e": "{a} + {b} = {r} cromos." },
+          { "q": "Un loro dice {a} palabras por la mañana y {b} por la tarde. ¿Cuántas palabras dice en todo el día?", "pic": "🦜", "v": { "a": [20, 70], "b": [12, 29] }, "r": "a+b", "e": "{a} + {b} = {r} palabras." },
+          { "q": "En un cofre hay {a} monedas de oro y en otro hay {b}. ¿Cuántas monedas hay entre los dos?", "pic": "💰", "v": { "a": [100, 400], "b": [50, 300] }, "r": "a+b", "e": "{a} + {b} = {r} monedas." },
+          { "q": "En el huerto del cole hay {a} lechugas y {b} tomateras. ¿Cuántas plantas hay en total?", "pic": "🥬", "v": { "a": [18, 45], "b": [14, 38] }, "r": "a+b", "e": "{a} + {b} = {r} plantas." },
+          { "q": "Mario ha leído {a} páginas el lunes y {b} el martes. ¿Cuántas páginas ha leído?", "pic": "📖", "v": { "a": [12, 35], "b": [15, 40] }, "r": "a+b", "e": "{a} + {b} = {r} páginas." },
+          { "q": "Un autobús lleva {a} viajeros. En la parada suben {b}. ¿Cuántos viajeros lleva ahora?", "pic": "🚌", "v": { "a": [20, 40], "b": [6, 19] }, "r": "a+b", "e": "{a} + {b} = {r} viajeros." },
+          { "q": "En la clase de 2.º A hay {a} alumnos y en 2.º B hay {b}. ¿Cuántos alumnos hay en 2.º?", "pic": "🏫", "v": { "a": [20, 26], "b": [19, 25] }, "r": "a+b", "e": "{a} + {b} = {r} alumnos." }
+        ] }
+      ]
+    },
+    {
+      "id": "mat-pro-2", "zone": "pro", "title": "Problemas de restar", "emoji": "🔍",
+      "reading": { "kind": "ficha", "title": "Palabras de restar", "emoji": "📘", "text": "Cuando en un problema algo se va, se pierde, se gasta, se come o se regala, normalmente hay que restar.\nTambién restamos para saber cuánto falta o cuántos más tiene uno que otro.\nPalabras de restar: quedan, pierde, gasta, regala, se van, faltan." },
+      "gen": [
+        { "g": "problem", "n": 12, "templates": [
+          { "q": "Un pirata tenía {a} monedas y gastó {b}. ¿Cuántas monedas le quedan?", "pic": "🪙", "v": { "a": [50, 99], "b": [12, 45] }, "r": "a-b", "e": "{a} − {b} = {r} monedas." },
+          { "q": "En el árbol había {a} pájaros y se fueron volando {b}. ¿Cuántos quedan?", "pic": "🐦", "v": { "a": [30, 60], "b": [8, 25] }, "r": "a-b", "e": "{a} − {b} = {r} pájaros." },
+          { "q": "Ana tiene {a} caramelos y regala {b} a sus amigos. ¿Cuántos caramelos le quedan?", "pic": "🍬", "v": { "a": [40, 80], "b": [11, 35] }, "r": "a-b", "e": "{a} − {b} = {r} caramelos." },
+          { "q": "Un libro tiene {a} páginas. Pedro ya ha leído {b}. ¿Cuántas páginas le faltan?", "pic": "📚", "v": { "a": [80, 150], "b": [25, 70] }, "r": "a-b", "e": "{a} − {b} = {r} páginas." },
+          { "q": "Hugo mide {a} centímetros y su hermana mide {b}. ¿Cuántos centímetros más mide Hugo?", "pic": "📏", "v": { "a": [120, 135], "b": [95, 115] }, "r": "a-b", "e": "{a} − {b} = {r} centímetros." },
+          { "q": "En una caja hay {a} lápices. Se rompen {b}. ¿Cuántos lápices quedan bien?", "pic": "✏️", "v": { "a": [24, 60], "b": [5, 19] }, "r": "a-b", "e": "{a} − {b} = {r} lápices." },
+          { "q": "El barco necesita {a} barriles de agua y ya tiene {b}. ¿Cuántos le faltan?", "pic": "🛢️", "v": { "a": [60, 99], "b": [20, 55] }, "r": "a-b", "e": "{a} − {b} = {r} barriles." },
+          { "q": "En el parque había {a} niños. A la hora de comer se fueron {b}. ¿Cuántos quedaron?", "pic": "🛝", "v": { "a": [35, 70], "b": [12, 30] }, "r": "a-b", "e": "{a} − {b} = {r} niños." }
+        ] }
+      ]
+    },
+    {
+      "id": "mat-pro-3", "zone": "pro", "title": "Problemas de multiplicar", "emoji": "🧮",
+      "gen": [
+        { "g": "problem", "n": 12, "templates": [
+          { "q": "Hay {a} cofres y cada cofre tiene {b} diamantes. ¿Cuántos diamantes hay?", "pic": "💎", "v": { "a": [2, 5], "b": [2, 10] }, "r": "a*b", "e": "{a} × {b} = {r} diamantes." },
+          { "q": "Una araña tiene 8 patas. ¿Cuántas patas tienen {a} arañas?", "pic": "🕷️", "v": { "a": [2, 5] }, "r": "a*8", "e": "{a} × 8 = {r} patas." },
+          { "q": "Un coche tiene 4 ruedas. ¿Cuántas ruedas tienen {a} coches?", "pic": "🚗", "v": { "a": [2, 9] }, "r": "a*4", "e": "{a} × 4 = {r} ruedas." },
+          { "q": "Cada caja tiene {b} lápices de colores. ¿Cuántos lápices hay en {a} cajas?", "pic": "🖍️", "v": { "a": [2, 5], "b": [3, 10] }, "r": "a*b", "e": "{a} × {b} = {r} lápices." },
+          { "q": "Una mano tiene 5 dedos. ¿Cuántos dedos hay en {a} manos?", "pic": "✋", "v": { "a": [2, 10] }, "r": "a*5", "e": "{a} × 5 = {r} dedos." },
+          { "q": "Cada pirata lleva {b} monedas. Si hay {a} piratas, ¿cuántas monedas llevan entre todos?", "pic": "🏴‍☠️", "v": { "a": [2, 6], "b": [2, 9] }, "r": "a*b", "e": "{a} × {b} = {r} monedas." },
+          { "q": "Una semana tiene 7 días. ¿Cuántos días hay en {a} semanas?", "pic": "📅", "v": { "a": [2, 4] }, "r": "a*7", "e": "{a} × 7 = {r} días." },
+          { "q": "Un pulpo tiene 8 brazos. ¿Cuántos brazos tienen {a} pulpos?", "pic": "🐙", "v": { "a": [2, 4] }, "r": "a*8", "e": "{a} × 8 = {r} brazos." }
+        ] }
+      ]
+    },
+    {
+      "id": "mat-pro-4", "zone": "pro", "title": "Problemas de dos pasos", "emoji": "🗝️",
+      "gen": [
+        { "g": "problem", "n": 12, "templates": [
+          { "q": "Tenía {a} cromos, me regalaron {b} y luego perdí {c}. ¿Cuántos cromos tengo?", "pic": "🃏", "v": { "a": [20, 40], "b": [10, 25], "c": [5, 15] }, "r": "a+b-c", "e": "Primero sumamos {a} + {b} y después restamos {c}: quedan {r} cromos." },
+          { "q": "En el barco hay {a} piratas. Bajan {b} y suben {c}. ¿Cuántos piratas hay ahora?", "pic": "⛵", "v": { "a": [30, 50], "b": [5, 15], "c": [4, 12] }, "r": "a-b+c", "e": "Primero restamos {b} y luego sumamos {c}. Quedan {r} piratas." },
+          { "q": "Compro un libro de {a} euros y un cuento de {b} euros. Pago con 50 euros. ¿Cuánto me devuelven?", "pic": "💶", "v": { "a": [10, 20], "b": [5, 15] }, "r": "50-a-b", "e": "{a} + {b} es lo que gasto. 50 menos eso = {r} euros." },
+          { "q": "Hay {a} cajas con 5 manzanas cada una y además {b} manzanas sueltas. ¿Cuántas manzanas hay?", "pic": "🍎", "v": { "a": [2, 6], "b": [1, 9] }, "r": "a*5+b", "e": "{a} × 5 y luego sumamos {b}: {r} manzanas." },
+          { "q": "Marta tiene {a} euros, Luis tiene {b} euros más que Marta. ¿Cuántos euros tienen entre los dos?", "pic": "👫", "v": { "a": [10, 30], "b": [2, 10] }, "r": "a+a+b", "e": "Luis tiene {a} + {b}. Entre los dos: {r} euros." }
+        ] }
+      ],
+      "count": 8
+    },
+    {
+      "id": "mat-med-1", "zone": "med", "title": "El reloj", "emoji": "⏰",
+      "reading": { "kind": "ficha", "title": "Cómo leer el reloj", "emoji": "📘", "text": "La aguja corta marca las horas. La aguja larga marca los minutos.\nSi la larga está en el 12: en punto.\nSi la larga está en el 6: y media.\nSi la larga está en el 3: y cuarto.\nSi la larga está en el 9: menos cuarto.\nUna hora tiene 60 minutos y un día tiene 24 horas." },
+      "gen": [
+        { "g": "clock", "n": 8, "modes": ["oclock", "half", "quarter", "quarterto"] },
+        { "g": "digital", "n": 3 }
+      ],
+      "items": [
+        { "q": "¿Cuántos minutos tiene una hora?", "a": "60", "o": ["100", "30"], "e": "Una hora tiene 60 minutos." },
+        { "q": "¿Cuántas horas tiene un día?", "a": "24", "o": ["12", "60"], "e": "Un día completo tiene 24 horas." },
+        { "q": "Media hora son…", "a": "30 minutos", "o": ["50 minutos", "15 minutos"], "e": "La mitad de 60 es 30." },
+        { "q": "Un cuarto de hora son…", "a": "15 minutos", "o": ["25 minutos", "4 minutos"], "e": "60 entre 4 son 15 minutos." }
+      ]
+    },
+    {
+      "id": "mat-med-2", "zone": "med", "title": "Monedas y billetes", "emoji": "💶",
+      "reading": { "kind": "ficha", "title": "El euro", "emoji": "📘", "text": "Nuestra moneda es el euro (€).\nUn euro tiene 100 céntimos.\nHay monedas de 1, 2, 5, 10, 20 y 50 céntimos, y de 1 y 2 euros.\nHay billetes de 5, 10, 20, 50, 100, 200 y 500 euros.\nDos monedas de 50 céntimos son 1 euro." },
+      "gen": [
+        { "g": "coins", "n": 8, "values": [200, 100, 50, 20, 10, 5, 2, 1] },
+        { "g": "change", "n": 4 }
+      ],
+      "items": [
+        { "q": "¿Cuántos céntimos tiene un euro?", "a": "100", "o": ["10", "50"], "e": "1 euro = 100 céntimos." },
+        { "q": "¿Cuántas monedas de 50 céntimos necesitas para tener 1 euro?", "a": "2", "o": ["5", "4"], "e": "50 + 50 = 100 céntimos = 1 euro." },
+        { "q": "¿Cuántos billetes de 5 euros son 20 euros?", "a": "4", "o": ["2", "5"], "e": "5 + 5 + 5 + 5 = 20." },
+        { "q": "¿Qué vale más?", "a": "Un billete de 10 €", "o": ["Una moneda de 2 €", "Tres monedas de 1 €"], "e": "10 euros es más que 2 o 3 euros.", "wide": true }
+      ]
+    },
+    {
+      "id": "mat-med-3", "zone": "med", "title": "Longitud, masa y capacidad", "emoji": "📏",
+      "reading": { "kind": "ficha", "title": "Medir cosas", "emoji": "📘", "text": "La longitud se mide en metros (m) y centímetros (cm). 1 metro = 100 centímetros.\nLa masa (lo que pesa algo) se mide en kilos (kg). Medio kilo = 500 gramos.\nLa capacidad (lo que cabe dentro) se mide en litros (l). Medio litro es la mitad de un litro.\nPara medir usamos la regla, la cinta métrica, la balanza y las jarras medidoras." },
+      "items": [
+        { "q": "¿Con qué medimos lo que pesa una sandía?", "a": "Con una balanza", "o": ["Con una regla", "Con un reloj"], "pic": "🍉", "e": "La balanza mide la masa (el peso)." },
+        { "q": "¿Con qué medimos lo largo que es un lápiz?", "a": "Con una regla", "o": ["Con una balanza", "Con un termómetro"], "pic": "✏️", "e": "La regla mide longitudes cortas en centímetros." },
+        { "q": "¿Cuántos centímetros tiene un metro?", "a": "100", "o": ["10", "1000"], "e": "1 metro = 100 centímetros." },
+        { "q": "La leche de un cartón se mide en…", "a": "litros", "o": ["metros", "kilos"], "pic": "🥛", "e": "Los líquidos se miden en litros." },
+        { "q": "Las patatas en la frutería se miden en…", "a": "kilos", "o": ["litros", "metros"], "pic": "🥔", "e": "Lo que pesa algo se mide en kilos." },
+        { "q": "La altura de la puerta de clase es de unos…", "a": "2 metros", "o": ["2 centímetros", "20 metros"], "pic": "🚪", "e": "Una puerta mide unos 2 metros: más que una persona adulta." },
+        { "q": "¿Qué pesa más?", "a": "Un elefante", "o": ["Un gato", "Una pluma"], "pic": "🐘", "e": "Un elefante pesa miles de kilos." },
+        { "q": "¿Qué recipiente tiene más capacidad?", "a": "Una bañera", "o": ["Un vaso", "Una cuchara"], "pic": "🛁", "e": "En una bañera caben muchísimos litros de agua." },
+        { "q": "Medio litro es…", "a": "la mitad de un litro", "o": ["dos litros", "un metro"], "e": "Medio = la mitad." },
+        { "q": "¿Cuántos medios litros hay en un litro?", "a": "2", "o": ["4", "10"], "e": "Dos mitades forman uno entero." },
+        { "q": "Un kilo de plumas pesa…", "a": "lo mismo que un kilo de hierro", "o": ["menos que un kilo de hierro", "más que un kilo de hierro"], "wide": true, "e": "¡Un kilo es un kilo! Pesan lo mismo, aunque las plumas ocupan más." },
+        { "q": "El largo del campo de fútbol se mide en…", "a": "metros", "o": ["centímetros", "litros"], "pic": "⚽", "e": "Las distancias grandes se miden en metros." },
+        { "t": "tf", "q": "Un litro de agua cabe en una botella grande.", "a": true, "pic": "🧴", "e": "Sí, las botellas grandes de agua suelen tener 1 litro o más." },
+        { "t": "tf", "q": "Un lápiz mide unos 3 metros.", "a": false, "e": "No, un lápiz mide unos 15 o 20 centímetros." },
+        { "t": "tf", "q": "Medio kilo son 500 gramos.", "a": true, "e": "Un kilo son 1000 gramos, y la mitad es 500." },
+        { "t": "match", "q": "Une cada cosa con su unidad de medida", "p": [["Agua de la piscina", "litros"], ["Largo de la cuerda", "metros"], ["Peso del melón", "kilos"]], "e": "Litros para líquidos, metros para longitudes y kilos para el peso." },
+        { "t": "num", "q": "Una cinta mide 50 cm y otra 30 cm. ¿Cuántos centímetros miden juntas?", "a": 80, "e": "50 + 30 = 80 cm." },
+        { "t": "num", "q": "Tengo una botella de 2 litros y bebo 1 litro. ¿Cuántos litros quedan?", "a": 1, "e": "2 − 1 = 1 litro." }
+      ]
+    },
+    {
+      "id": "mat-med-4", "zone": "med", "title": "Días, semanas y meses", "emoji": "📅",
+      "reading": { "kind": "ficha", "title": "El calendario", "emoji": "📘", "text": "Una semana tiene 7 días: lunes, martes, miércoles, jueves, viernes, sábado y domingo.\nUn año tiene 12 meses: enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre y diciembre.\nUn año tiene 365 días y 4 estaciones: primavera, verano, otoño e invierno." },
+      "items": [
+        { "q": "¿Cuántos días tiene una semana?", "a": "7", "o": ["5", "10"], "e": "Lunes, martes, miércoles, jueves, viernes, sábado y domingo." },
+        { "q": "¿Qué día va después del martes?", "a": "miércoles", "o": ["lunes", "jueves"], "e": "Lunes, martes, miércoles…" },
+        { "q": "¿Qué día va antes del domingo?", "a": "sábado", "o": ["lunes", "viernes"], "e": "…viernes, sábado y domingo." },
+        { "q": "¿Cuántos meses tiene un año?", "a": "12", "o": ["10", "7"], "e": "De enero a diciembre hay 12 meses." },
+        { "q": "¿Cuál es el primer mes del año?", "a": "enero", "o": ["marzo", "diciembre"], "e": "El año empieza el 1 de enero." },
+        { "q": "¿Qué mes va después de junio?", "a": "julio", "o": ["mayo", "agosto"], "e": "Junio, julio, agosto…" },
+        { "q": "¿En qué estación hace más calor?", "a": "verano", "o": ["invierno", "otoño"], "pic": "☀️", "e": "En verano hace calor y los días son largos." },
+        { "q": "¿En qué estación se caen las hojas de muchos árboles?", "a": "otoño", "o": ["primavera", "verano"], "pic": "🍂", "e": "En otoño las hojas se vuelven marrones y caen." },
+        { "q": "Si hoy es viernes, ¿qué día será mañana?", "a": "sábado", "o": ["jueves", "domingo"], "e": "Después del viernes viene el sábado." },
+        { "q": "Si hoy es lunes, ¿qué día fue ayer?", "a": "domingo", "o": ["martes", "sábado"], "e": "Antes del lunes va el domingo." },
+        { "q": "¿Cuántas estaciones tiene el año?", "a": "4", "o": ["2", "12"], "e": "Primavera, verano, otoño e invierno." },
+        { "q": "¿Qué días no hay cole normalmente?", "a": "sábado y domingo", "o": ["lunes y martes", "jueves y viernes"], "e": "El sábado y el domingo forman el fin de semana." },
+        { "t": "order", "q": "Ordena los días de la semana", "a": ["lunes", "martes", "miércoles", "jueves"], "sep": " ", "e": "Lunes, martes, miércoles, jueves." },
+        { "t": "order", "q": "Ordena las estaciones empezando por la primavera", "a": ["primavera", "verano", "otoño", "invierno"], "sep": " ", "e": "Primavera, verano, otoño e invierno." },
+        { "t": "order", "q": "Ordena los meses", "a": ["marzo", "abril", "mayo", "junio"], "sep": " ", "e": "Marzo, abril, mayo y junio." },
+        { "t": "num", "q": "¿Cuántos días hay en 2 semanas?", "a": 14, "e": "7 + 7 = 14 días." },
+        { "t": "tf", "q": "Diciembre es el último mes del año.", "a": true, "e": "Sí, después de diciembre empieza otro año en enero." },
+        { "t": "tf", "q": "Febrero va después de marzo.", "a": false, "e": "No: enero, febrero, marzo." }
+      ]
+    },
+    {
+      "id": "mat-geo-1", "zone": "geo", "title": "Figuras planas", "emoji": "🔺",
+      "reading": { "kind": "ficha", "title": "Las figuras planas", "emoji": "📘", "text": "Las figuras planas son planas como un papel.\nTriángulo: 3 lados. Cuadrado: 4 lados iguales. Rectángulo: 4 lados, iguales de dos en dos.\nPentágono: 5 lados. Hexágono: 6 lados.\nEl círculo es redondo y no tiene lados.\nLos lados son líneas rectas y los vértices son las esquinas." },
+      "gen": [ { "g": "shape", "n": 10 } ],
+      "items": [
+        { "q": "¿Qué figura tiene 3 lados?", "a": "triángulo", "o": ["cuadrado", "círculo"], "e": "Tri- significa tres." },
+        { "q": "¿Qué figura tiene 4 lados iguales?", "a": "cuadrado", "o": ["rectángulo", "triángulo"], "e": "El cuadrado tiene los 4 lados iguales." },
+        { "q": "¿Qué forma tiene una rueda?", "a": "círculo", "o": ["cuadrado", "triángulo"], "pic": "🛞", "e": "Las ruedas son redondas: círculos." },
+        { "q": "¿Qué forma tiene la pantalla de una tele?", "a": "rectángulo", "o": ["círculo", "triángulo"], "pic": "📺", "e": "La tele es un rectángulo: dos lados largos y dos cortos." },
+        { "q": "Las esquinas de una figura se llaman…", "a": "vértices", "o": ["lados", "círculos"], "e": "Los vértices son los puntos donde se juntan los lados." },
+        { "t": "num", "q": "¿Cuántos vértices tiene un triángulo?", "a": 3, "e": "El triángulo tiene 3 lados y 3 vértices." }
+      ]
+    },
+    {
+      "id": "mat-geo-2", "zone": "geo", "title": "Cuerpos, líneas y posiciones", "emoji": "🧊",
+      "reading": { "kind": "ficha", "title": "Cuerpos y posiciones", "emoji": "📘", "text": "Los cuerpos geométricos no son planos: ocupan espacio.\nEl cubo es como un dado. La esfera es como un balón. El cilindro es como una lata. El cono es como un cucurucho de helado.\nLas líneas pueden ser rectas o curvas.\nPara situar cosas usamos: delante, detrás, encima, debajo, dentro, fuera, a la derecha y a la izquierda." },
+      "items": [
+        { "q": "¿Qué cuerpo geométrico parece un balón?", "a": "esfera", "o": ["cubo", "cono"], "pic": "⚽", "e": "La esfera es redonda por todos lados." },
+        { "q": "¿Qué cuerpo geométrico parece un dado?", "a": "cubo", "o": ["esfera", "cilindro"], "pic": "🎲", "e": "El cubo tiene 6 caras cuadradas." },
+        { "q": "¿Qué cuerpo geométrico parece una lata?", "a": "cilindro", "o": ["cubo", "cono"], "pic": "🥫", "e": "El cilindro tiene dos círculos y una parte curva." },
+        { "q": "¿Qué cuerpo geométrico parece un cucurucho?", "a": "cono", "o": ["esfera", "cubo"], "pic": "🍦", "e": "El cono tiene una base redonda y termina en punta." },
+        { "q": "¿Qué cuerpo puede rodar?", "a": "la esfera", "o": ["el cubo", "la caja"], "e": "Las cosas redondas, como la esfera, ruedan." },
+        { "t": "num", "q": "¿Cuántas caras tiene un cubo?", "a": 6, "pic": "🎲", "e": "Un dado tiene 6 caras: del 1 al 6." },
+        { "q": "El gato está ___ de la caja: no se le ve.", "t": "fill", "show": "El gato está ___ de la caja.", "a": "dentro", "o": ["encima", "delante"], "pic": "📦", "e": "Si está dentro, la caja lo tapa." },
+        { "q": "Las nubes están ___ de nosotros.", "t": "fill", "show": "Las nubes están ___ de nosotros.", "a": "encima", "o": ["debajo", "dentro"], "pic": "☁️", "e": "Las nubes están en el cielo, encima." },
+        { "q": "Las raíces del árbol están ___ de la tierra.", "t": "fill", "show": "Las raíces están ___ de la tierra.", "a": "debajo", "o": ["encima", "fuera"], "pic": "🌳", "e": "Las raíces crecen bajo tierra." },
+        { "q": "¿Con qué mano escribes casi siempre? Muchos niños escriben con la mano…", "a": "derecha", "o": ["arriba", "dentro"], "e": "La mayoría escribe con la derecha, ¡pero también hay zurdos que escriben con la izquierda!" },
+        { "q": "¿Qué tipo de línea tiene el borde de una regla?", "a": "recta", "o": ["curva", "redonda"], "pic": "📏", "e": "El borde de la regla es una línea recta." },
+        { "q": "¿Qué tipo de línea forma un arcoíris?", "a": "curva", "o": ["recta", "cuadrada"], "pic": "🌈", "e": "El arcoíris forma una línea curva." },
+        { "t": "tf", "q": "Un cuadrado es un cuerpo geométrico.", "a": false, "e": "No: el cuadrado es una figura plana. El cubo es el cuerpo." },
+        { "t": "tf", "q": "Una pelota de tenis tiene forma de esfera.", "a": true, "e": "Sí, es redonda por todos lados." },
+        { "t": "match", "q": "Une cada objeto con su forma", "p": [["🎲 Dado", "cubo"], ["⚽ Balón", "esfera"], ["🥫 Lata", "cilindro"], ["🍦 Cucurucho", "cono"]], "e": "Dado-cubo, balón-esfera, lata-cilindro, cucurucho-cono." }
+      ]
+    }
+  ]
+}
