@@ -78,6 +78,16 @@ npx cap sync android
 npx cap open android     # en Android Studio: Build → Build APK(s)
 ```
 
+### En Windows con el Android SDK: compilar e instalar en el móvil
+
+Con el móvil conectado por USB y la **Depuración USB** activada (Ajustes → Información del teléfono → pulsa 7 veces en "Número de compilación" → Opciones de desarrollador → Depuración USB):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\instalar-android.ps1
+```
+
+El script busca solo Node 24, el Android SDK (`ANDROID_HOME` o `%LOCALAPPDATA%\Android\Sdk`) y un JDK 21 (el de Android Studio vale), valida el contenido, hace `cap sync`, compila con Gradle, deja una copia en `dist\el-tesoro-pirata-debug.apk`, la instala con `adb` y abre la app. Opciones: `-SoloCompilar`, `-Limpio`, `-Dispositivo <serial>`, `-SinAbrir`.
+
 ## La voz
 
 - La app usa el **motor de voz del propio Android** (funciona sin internet si el dispositivo tiene descargadas las voces de **español** e **inglés (Reino Unido)**). En *Zona de padres → Voces del dispositivo* se ve si están instaladas y hay un botón para instalarlas.
