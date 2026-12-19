@@ -1,34 +1,123 @@
 {
   "info": "Mascotas elegibles (SVG viewBox 0 0 120 140) y frases de ánimo. {name} se sustituye por el nombre del niño o niña.",
   "mascots": [
-    { "id": "loro", "name": "Plumas", "species": "loro",
-      "svg": "<ellipse cx='60' cy='134' rx='34' ry='5' fill='rgba(0,0,0,.2)'/><path d='M52 116L42 138L58 126L68 138L68 116Z' fill='#1f6fd1'/><ellipse cx='60' cy='88' rx='30' ry='36' fill='#2fb35a'/><ellipse cx='64' cy='96' rx='17' ry='24' fill='#ffd94a'/><path d='M34 76Q22 104 44 122Q54 100 46 76Z' fill='#1f6fd1'/><circle cx='62' cy='44' r='28' fill='#ff5b47'/><path d='M42 32Q60 16 82 30Q64 24 42 32Z' fill='#ff8a78'/><circle cx='70' cy='40' r='10' fill='#fff'/><circle cx='72' cy='41' r='5' fill='#1b2a38'/><circle cx='74' cy='39' r='1.8' fill='#fff'/><path d='M84 44Q106 46 98 68Q92 58 82 58Z' fill='#ffcf3f'/><path d='M82 58Q90 60 93 67Q84 67 80 61Z' fill='#c99a1a'/><path d='M52 122h8M64 122h8' stroke='#c97a2a' stroke-width='5' stroke-linecap='round'/><path d='M40 22Q62 4 84 20L80 28Q62 18 44 30Z' fill='#2b2b38'/>" },
-    { "id": "pulpo", "name": "Tinta", "species": "pulpo",
-      "svg": "<ellipse cx='60' cy='134' rx='36' ry='5' fill='rgba(0,0,0,.2)'/><g fill='#b56be0'><path d='M30 90Q14 112 22 132Q30 118 40 100Z'/><path d='M44 98Q36 122 46 136Q52 118 54 102Z'/><path d='M66 102Q68 122 76 136Q84 120 76 98Z'/><path d='M80 100Q92 118 98 132Q106 112 90 90Z'/></g><ellipse cx='60' cy='66' rx='38' ry='42' fill='#c77dff'/><ellipse cx='48' cy='40' rx='10' ry='7' fill='#e2b6ff'/><circle cx='46' cy='66' r='10' fill='#fff'/><circle cx='74' cy='66' r='10' fill='#fff'/><circle cx='48' cy='68' r='5' fill='#1b2a38'/><circle cx='76' cy='68' r='5' fill='#1b2a38'/><path d='M50 86Q60 94 70 86' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><circle cx='36' cy='80' r='5' fill='#ff8ac0' opacity='.6'/><circle cx='84' cy='80' r='5' fill='#ff8ac0' opacity='.6'/><path d='M28 40Q60 6 92 40Q60 26 28 40Z' fill='#e63b2e'/><g fill='#fff'><circle cx='50' cy='30' r='3'/><circle cx='66' cy='26' r='3'/><circle cx='78' cy='32' r='2.5'/></g>" },
-    { "id": "tortuga", "name": "Concha", "species": "tortuga",
-      "svg": "<ellipse cx='60' cy='134' rx='42' ry='5' fill='rgba(0,0,0,.2)'/><ellipse cx='30' cy='124' rx='12' ry='8' fill='#7cc576'/><ellipse cx='90' cy='124' rx='12' ry='8' fill='#7cc576'/><path d='M14 116Q16 70 60 66Q104 70 106 116Z' fill='#2e9e4f'/><path d='M40 80L60 72L80 80L84 100L60 110L36 100Z' fill='#45bd66' stroke='#237f3f' stroke-width='3'/><path d='M14 116H106' stroke='#237f3f' stroke-width='5' stroke-linecap='round'/><circle cx='62' cy='44' r='26' fill='#7cc576'/><circle cx='54' cy='40' r='8' fill='#fff'/><circle cx='72' cy='40' r='8' fill='#fff'/><circle cx='55' cy='41' r='4' fill='#1b2a38'/><circle cx='73' cy='41' r='4' fill='#1b2a38'/><path d='M52 54Q62 62 72 54' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><path d='M38 26Q62 2 86 26Q62 18 38 26Z' fill='#1f6fd1'/><path d='M84 24L98 18L94 30Z' fill='#1f6fd1'/>" },
-    { "id": "cangrejo", "name": "Pinzas", "species": "cangrejo",
-      "svg": "<ellipse cx='60' cy='134' rx='42' ry='5' fill='rgba(0,0,0,.2)'/><g stroke='#d8452f' stroke-width='6' stroke-linecap='round'><path d='M26 104L10 120M30 112L18 130M94 104L110 120M90 112L102 130'/><path d='M34 86L18 60M86 86L102 60'/></g><path d='M4 48Q10 30 24 40L18 52Q30 46 30 58Q16 66 4 48Z' fill='#ff5b47'/><path d='M116 48Q110 30 96 40L102 52Q90 46 90 58Q104 66 116 48Z' fill='#ff5b47'/><ellipse cx='60' cy='98' rx='38' ry='26' fill='#ff6b57'/><path d='M50 74V56M70 74V56' stroke='#d8452f' stroke-width='5'/><circle cx='50' cy='52' r='9' fill='#fff'/><circle cx='70' cy='52' r='9' fill='#fff'/><circle cx='51' cy='53' r='4.5' fill='#1b2a38'/><circle cx='71' cy='53' r='4.5' fill='#1b2a38'/><path d='M48 104Q60 114 72 104' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><path d='M38 40Q60 28 82 40L80 46Q60 38 40 46Z' fill='#2b2b38'/>" },
-    { "id": "mono", "name": "Coco", "species": "mono",
-      "svg": "<ellipse cx='60' cy='134' rx='34' ry='5' fill='rgba(0,0,0,.2)'/><path d='M88 112Q116 110 110 84Q106 72 98 80' stroke='#8a5a2b' stroke-width='6' fill='none' stroke-linecap='round'/><ellipse cx='60' cy='104' rx='28' ry='28' fill='#a0622d'/><ellipse cx='60' cy='110' rx='17' ry='18' fill='#f0c896'/><circle cx='26' cy='52' r='12' fill='#a0622d'/><circle cx='94' cy='52' r='12' fill='#a0622d'/><circle cx='26' cy='52' r='6' fill='#f0c896'/><circle cx='94' cy='52' r='6' fill='#f0c896'/><circle cx='60' cy='52' r='32' fill='#a0622d'/><path d='M36 56Q36 36 60 38Q84 36 84 56Q84 78 60 80Q36 78 36 56Z' fill='#f0c896'/><circle cx='50' cy='52' r='6' fill='#1b2a38'/><circle cx='70' cy='52' r='6' fill='#1b2a38'/><circle cx='52' cy='50' r='2' fill='#fff'/><circle cx='72' cy='50' r='2' fill='#fff'/><path d='M48 66Q60 76 72 66' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><path d='M30 30Q60 4 90 30Q60 22 30 30Z' fill='#e63b2e'/><path d='M88 28L104 22L98 36Z' fill='#e63b2e'/>" },
-    { "id": "ballena", "name": "Burbuja", "species": "ballena",
-      "svg": "<ellipse cx='60' cy='134' rx='44' ry='5' fill='rgba(0,0,0,.2)'/><path d='M100 84Q118 66 116 52Q106 64 96 66Z' fill='#3d8fe0'/><path d='M10 90Q10 46 58 46Q104 46 104 92Q104 124 58 124Q10 124 10 90Z' fill='#4aa3f0'/><path d='M14 98Q58 128 102 98Q100 122 58 122Q16 122 14 98Z' fill='#d8efff'/><circle cx='40' cy='80' r='8' fill='#fff'/><circle cx='41' cy='81' r='4.5' fill='#1b2a38'/><path d='M30 98Q40 106 52 98' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><circle cx='26' cy='92' r='5' fill='#ff8ac0' opacity='.6'/><path d='M58 46Q54 30 46 24M58 46Q60 28 70 22M58 46Q58 30 58 18' stroke='#9fd8ff' stroke-width='4' fill='none' stroke-linecap='round'/><circle cx='46' cy='22' r='4' fill='#9fd8ff'/><circle cx='70' cy='20' r='4' fill='#9fd8ff'/><circle cx='58' cy='15' r='4' fill='#9fd8ff'/>" },
-    { "id": "gato", "name": "Bigotes", "species": "gato",
-      "svg": "<ellipse cx='60' cy='134' rx='34' ry='5' fill='rgba(0,0,0,.2)'/><path d='M84 118Q112 116 106 90' stroke='#f39c3a' stroke-width='9' fill='none' stroke-linecap='round'/><ellipse cx='60' cy='104' rx='28' ry='28' fill='#f39c3a'/><ellipse cx='60' cy='110' rx='16' ry='18' fill='#ffe2bd'/><path d='M30 44L34 14L54 30Z' fill='#f39c3a'/><path d='M90 44L86 14L66 30Z' fill='#f39c3a'/><circle cx='60' cy='54' r='32' fill='#f39c3a'/><path d='M48 26L56 38M60 24V38M72 26L64 38' stroke='#d77a1a' stroke-width='4' stroke-linecap='round'/><ellipse cx='48' cy='54' rx='6' ry='8' fill='#1b2a38'/><ellipse cx='72' cy='54' rx='6' ry='8' fill='#1b2a38'/><circle cx='50' cy='51' r='2.2' fill='#fff'/><circle cx='74' cy='51' r='2.2' fill='#fff'/><path d='M57 64L60 68L63 64Z' fill='#ff7a8a'/><path d='M54 72Q60 76 60 68Q60 76 66 72' stroke='#1b2a38' stroke-width='3' fill='none' stroke-linecap='round'/><path d='M40 66L20 62M40 70L20 72M80 66L100 62M80 70L100 72' stroke='#1b2a38' stroke-width='2'/><path d='M66 46L90 60' stroke='#1b2a38' stroke-width='3'/><ellipse cx='72' cy='54' rx='10' ry='10' fill='#1b2a38'/>" }
+    {
+      "id": "loro",
+      "name": "Plumas",
+      "species": "loro",
+      "svg": "<ellipse cx='60' cy='134' rx='34' ry='5' fill='rgba(0,0,0,.2)'/><path d='M52 116L42 138L58 126L68 138L68 116Z' fill='#1f6fd1'/><ellipse cx='60' cy='88' rx='30' ry='36' fill='#2fb35a'/><ellipse cx='64' cy='96' rx='17' ry='24' fill='#ffd94a'/><path d='M34 76Q22 104 44 122Q54 100 46 76Z' fill='#1f6fd1'/><circle cx='62' cy='44' r='28' fill='#ff5b47'/><path d='M42 32Q60 16 82 30Q64 24 42 32Z' fill='#ff8a78'/><circle cx='70' cy='40' r='10' fill='#fff'/><circle cx='72' cy='41' r='5' fill='#1b2a38'/><circle cx='74' cy='39' r='1.8' fill='#fff'/><path d='M84 44Q106 46 98 68Q92 58 82 58Z' fill='#ffcf3f'/><path d='M82 58Q90 60 93 67Q84 67 80 61Z' fill='#c99a1a'/><path d='M52 122h8M64 122h8' stroke='#c97a2a' stroke-width='5' stroke-linecap='round'/><path d='M40 22Q62 4 84 20L80 28Q62 18 44 30Z' fill='#2b2b38'/>",
+      "img": "img/mascots/loro.webp"
+    },
+    {
+      "id": "pulpo",
+      "name": "Tinta",
+      "species": "pulpo",
+      "svg": "<ellipse cx='60' cy='134' rx='36' ry='5' fill='rgba(0,0,0,.2)'/><g fill='#b56be0'><path d='M30 90Q14 112 22 132Q30 118 40 100Z'/><path d='M44 98Q36 122 46 136Q52 118 54 102Z'/><path d='M66 102Q68 122 76 136Q84 120 76 98Z'/><path d='M80 100Q92 118 98 132Q106 112 90 90Z'/></g><ellipse cx='60' cy='66' rx='38' ry='42' fill='#c77dff'/><ellipse cx='48' cy='40' rx='10' ry='7' fill='#e2b6ff'/><circle cx='46' cy='66' r='10' fill='#fff'/><circle cx='74' cy='66' r='10' fill='#fff'/><circle cx='48' cy='68' r='5' fill='#1b2a38'/><circle cx='76' cy='68' r='5' fill='#1b2a38'/><path d='M50 86Q60 94 70 86' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><circle cx='36' cy='80' r='5' fill='#ff8ac0' opacity='.6'/><circle cx='84' cy='80' r='5' fill='#ff8ac0' opacity='.6'/><path d='M28 40Q60 6 92 40Q60 26 28 40Z' fill='#e63b2e'/><g fill='#fff'><circle cx='50' cy='30' r='3'/><circle cx='66' cy='26' r='3'/><circle cx='78' cy='32' r='2.5'/></g>",
+      "img": "img/mascots/pulpo.webp"
+    },
+    {
+      "id": "tortuga",
+      "name": "Concha",
+      "species": "tortuga",
+      "svg": "<ellipse cx='60' cy='134' rx='42' ry='5' fill='rgba(0,0,0,.2)'/><ellipse cx='30' cy='124' rx='12' ry='8' fill='#7cc576'/><ellipse cx='90' cy='124' rx='12' ry='8' fill='#7cc576'/><path d='M14 116Q16 70 60 66Q104 70 106 116Z' fill='#2e9e4f'/><path d='M40 80L60 72L80 80L84 100L60 110L36 100Z' fill='#45bd66' stroke='#237f3f' stroke-width='3'/><path d='M14 116H106' stroke='#237f3f' stroke-width='5' stroke-linecap='round'/><circle cx='62' cy='44' r='26' fill='#7cc576'/><circle cx='54' cy='40' r='8' fill='#fff'/><circle cx='72' cy='40' r='8' fill='#fff'/><circle cx='55' cy='41' r='4' fill='#1b2a38'/><circle cx='73' cy='41' r='4' fill='#1b2a38'/><path d='M52 54Q62 62 72 54' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><path d='M38 26Q62 2 86 26Q62 18 38 26Z' fill='#1f6fd1'/><path d='M84 24L98 18L94 30Z' fill='#1f6fd1'/>",
+      "img": "img/mascots/tortuga.webp"
+    },
+    {
+      "id": "cangrejo",
+      "name": "Pinzas",
+      "species": "cangrejo",
+      "svg": "<ellipse cx='60' cy='134' rx='42' ry='5' fill='rgba(0,0,0,.2)'/><g stroke='#d8452f' stroke-width='6' stroke-linecap='round'><path d='M26 104L10 120M30 112L18 130M94 104L110 120M90 112L102 130'/><path d='M34 86L18 60M86 86L102 60'/></g><path d='M4 48Q10 30 24 40L18 52Q30 46 30 58Q16 66 4 48Z' fill='#ff5b47'/><path d='M116 48Q110 30 96 40L102 52Q90 46 90 58Q104 66 116 48Z' fill='#ff5b47'/><ellipse cx='60' cy='98' rx='38' ry='26' fill='#ff6b57'/><path d='M50 74V56M70 74V56' stroke='#d8452f' stroke-width='5'/><circle cx='50' cy='52' r='9' fill='#fff'/><circle cx='70' cy='52' r='9' fill='#fff'/><circle cx='51' cy='53' r='4.5' fill='#1b2a38'/><circle cx='71' cy='53' r='4.5' fill='#1b2a38'/><path d='M48 104Q60 114 72 104' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><path d='M38 40Q60 28 82 40L80 46Q60 38 40 46Z' fill='#2b2b38'/>",
+      "img": "img/mascots/cangrejo.webp"
+    },
+    {
+      "id": "mono",
+      "name": "Coco",
+      "species": "mono",
+      "svg": "<ellipse cx='60' cy='134' rx='34' ry='5' fill='rgba(0,0,0,.2)'/><path d='M88 112Q116 110 110 84Q106 72 98 80' stroke='#8a5a2b' stroke-width='6' fill='none' stroke-linecap='round'/><ellipse cx='60' cy='104' rx='28' ry='28' fill='#a0622d'/><ellipse cx='60' cy='110' rx='17' ry='18' fill='#f0c896'/><circle cx='26' cy='52' r='12' fill='#a0622d'/><circle cx='94' cy='52' r='12' fill='#a0622d'/><circle cx='26' cy='52' r='6' fill='#f0c896'/><circle cx='94' cy='52' r='6' fill='#f0c896'/><circle cx='60' cy='52' r='32' fill='#a0622d'/><path d='M36 56Q36 36 60 38Q84 36 84 56Q84 78 60 80Q36 78 36 56Z' fill='#f0c896'/><circle cx='50' cy='52' r='6' fill='#1b2a38'/><circle cx='70' cy='52' r='6' fill='#1b2a38'/><circle cx='52' cy='50' r='2' fill='#fff'/><circle cx='72' cy='50' r='2' fill='#fff'/><path d='M48 66Q60 76 72 66' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><path d='M30 30Q60 4 90 30Q60 22 30 30Z' fill='#e63b2e'/><path d='M88 28L104 22L98 36Z' fill='#e63b2e'/>",
+      "img": "img/mascots/mono.webp"
+    },
+    {
+      "id": "ballena",
+      "name": "Burbuja",
+      "species": "ballena",
+      "svg": "<ellipse cx='60' cy='134' rx='44' ry='5' fill='rgba(0,0,0,.2)'/><path d='M100 84Q118 66 116 52Q106 64 96 66Z' fill='#3d8fe0'/><path d='M10 90Q10 46 58 46Q104 46 104 92Q104 124 58 124Q10 124 10 90Z' fill='#4aa3f0'/><path d='M14 98Q58 128 102 98Q100 122 58 122Q16 122 14 98Z' fill='#d8efff'/><circle cx='40' cy='80' r='8' fill='#fff'/><circle cx='41' cy='81' r='4.5' fill='#1b2a38'/><path d='M30 98Q40 106 52 98' stroke='#1b2a38' stroke-width='3.5' fill='none' stroke-linecap='round'/><circle cx='26' cy='92' r='5' fill='#ff8ac0' opacity='.6'/><path d='M58 46Q54 30 46 24M58 46Q60 28 70 22M58 46Q58 30 58 18' stroke='#9fd8ff' stroke-width='4' fill='none' stroke-linecap='round'/><circle cx='46' cy='22' r='4' fill='#9fd8ff'/><circle cx='70' cy='20' r='4' fill='#9fd8ff'/><circle cx='58' cy='15' r='4' fill='#9fd8ff'/>",
+      "img": "img/mascots/ballena.webp"
+    },
+    {
+      "id": "gato",
+      "name": "Bigotes",
+      "species": "gato",
+      "svg": "<ellipse cx='60' cy='134' rx='34' ry='5' fill='rgba(0,0,0,.2)'/><path d='M84 118Q112 116 106 90' stroke='#f39c3a' stroke-width='9' fill='none' stroke-linecap='round'/><ellipse cx='60' cy='104' rx='28' ry='28' fill='#f39c3a'/><ellipse cx='60' cy='110' rx='16' ry='18' fill='#ffe2bd'/><path d='M30 44L34 14L54 30Z' fill='#f39c3a'/><path d='M90 44L86 14L66 30Z' fill='#f39c3a'/><circle cx='60' cy='54' r='32' fill='#f39c3a'/><path d='M48 26L56 38M60 24V38M72 26L64 38' stroke='#d77a1a' stroke-width='4' stroke-linecap='round'/><ellipse cx='48' cy='54' rx='6' ry='8' fill='#1b2a38'/><ellipse cx='72' cy='54' rx='6' ry='8' fill='#1b2a38'/><circle cx='50' cy='51' r='2.2' fill='#fff'/><circle cx='74' cy='51' r='2.2' fill='#fff'/><path d='M57 64L60 68L63 64Z' fill='#ff7a8a'/><path d='M54 72Q60 76 60 68Q60 76 66 72' stroke='#1b2a38' stroke-width='3' fill='none' stroke-linecap='round'/><path d='M40 66L20 62M40 70L20 72M80 66L100 62M80 70L100 72' stroke='#1b2a38' stroke-width='2'/><path d='M66 46L90 60' stroke='#1b2a38' stroke-width='3'/><ellipse cx='72' cy='54' rx='10' ry='10' fill='#1b2a38'/>",
+      "img": "img/mascots/gato.webp"
+    },
+    {"id": "delfin", "name": "Aleta", "species": "delfín", "svg": "<ellipse cx=\"60\" cy=\"80\" rx=\"30\" ry=\"44\" fill=\"#8fb8d8\"/><ellipse cx=\"60\" cy=\"92\" rx=\"18\" ry=\"28\" fill=\"#eef6fb\"/><circle cx=\"50\" cy=\"62\" r=\"5\" fill=\"#222\"/><circle cx=\"70\" cy=\"62\" r=\"5\" fill=\"#222\"/><path d=\"M48 78q12 10 24 0\" stroke=\"#222\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/>", "img": "img/mascots/delfin.webp"}
   ],
   "phrases": {
-    "hello": ["¡Hola, {name}! ¿Listo para la aventura?", "¡Ahoy, {name}! El mar nos espera.", "¡Qué alegría verte, {name}!"],
-    "start": ["¡Vamos allá!", "¡Leva anclas!", "¡A por el tesoro!", "¡Tú puedes!"],
-    "ok": ["¡Muy bien!", "¡Genial!", "¡Fantástico!", "¡Así se hace!", "¡Eres un crack!", "¡Correcto!", "¡Bravo!", "¡Lo has clavado!", "¡Estupendo!", "¡Bien hecho, grumete!"],
-    "ko": ["¡Casi! Mira la explicación.", "No pasa nada, así se aprende.", "¡Uy! La próxima la aciertas.", "Tranquilo, vamos a verlo juntos.", "Equivocarse también es aprender."],
-    "streak": ["¡Tres seguidas! ¡Qué racha!", "¡Imparable!", "¡Vas como un cohete!"],
-    "read": ["Lee con calma. Si quieres, pulsa el altavoz.", "Primero leemos y luego jugamos.", "Lee despacio, como un buen capitán."],
-    "win": ["¡Nivel conquistado!", "¡Bandera plantada!", "¡Otra zona para tu mapa!"],
-    "perfect": ["¡Tres estrellas! ¡Perfecto!", "¡Sin fallos! ¡Eres increíble!"],
-    "almost": ["¡Casi lo tienes! Vuelve a intentarlo.", "Un poquito más y lo consigues."],
-    "trophy": ["¡Has ganado una pieza del tesoro!", "¡Mira qué tesoro has conseguido!"],
-    "medal": ["¡Has conquistado toda la isla! ¡Medalla especial!"],
-    "rest": ["¡Hora de descansar, grumete! Mañana seguimos."],
-    "unlock": ["¡Nueva pieza para tu pirata!"]
+    "hello": [
+      "¡Hola, {name}! ¿Listo para la aventura?",
+      "¡Ahoy, {name}! El mar nos espera.",
+      "¡Qué alegría verte, {name}!"
+    ],
+    "start": [
+      "¡Vamos allá!",
+      "¡Leva anclas!",
+      "¡A por el tesoro!",
+      "¡Tú puedes!"
+    ],
+    "ok": [
+      "¡Muy bien!",
+      "¡Genial!",
+      "¡Fantástico!",
+      "¡Así se hace!",
+      "¡Eres un crack!",
+      "¡Correcto!",
+      "¡Bravo!",
+      "¡Lo has clavado!",
+      "¡Estupendo!",
+      "¡Bien hecho, grumete!"
+    ],
+    "ko": [
+      "¡Casi! Mira la explicación.",
+      "No pasa nada, así se aprende.",
+      "¡Uy! La próxima la aciertas.",
+      "Tranquilo, vamos a verlo juntos.",
+      "Equivocarse también es aprender."
+    ],
+    "streak": [
+      "¡Tres seguidas! ¡Qué racha!",
+      "¡Imparable!",
+      "¡Vas como un cohete!"
+    ],
+    "read": [
+      "Lee con calma. Si quieres, pulsa el altavoz.",
+      "Primero leemos y luego jugamos.",
+      "Lee despacio, como un buen capitán."
+    ],
+    "win": [
+      "¡Nivel conquistado!",
+      "¡Bandera plantada!",
+      "¡Otra zona para tu mapa!"
+    ],
+    "perfect": [
+      "¡Tres estrellas! ¡Perfecto!",
+      "¡Sin fallos! ¡Eres increíble!"
+    ],
+    "almost": [
+      "¡Casi lo tienes! Vuelve a intentarlo.",
+      "Un poquito más y lo consigues."
+    ],
+    "trophy": [
+      "¡Has ganado una pieza del tesoro!",
+      "¡Mira qué tesoro has conseguido!"
+    ],
+    "medal": [
+      "¡Has conquistado toda la isla! ¡Medalla especial!"
+    ],
+    "rest": [
+      "¡Hora de descansar, grumete! Mañana seguimos."
+    ],
+    "unlock": [
+      "¡Nueva pieza para tu pirata!"
+    ]
   }
 }

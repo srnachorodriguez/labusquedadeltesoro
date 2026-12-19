@@ -1,201 +1,286 @@
-// Mapa ilustrado: islas, rutas, olas, nubes, banderas y el barco pirata que navega.
+// Mapa: imagen ilustrada de fondo (content/manifest.json → map.layouts) y, encima, una capa SVG animada
+// con carteles, banderas de conquista, nubes, gaviotas, destellos y el barco pirata que navega.
 import { C, islandStats } from './content.js';
 import { save, persist } from './store.js';
 import { sfx } from './audio.js';
 import { esc } from './util.js';
 
 const NS = 'http://www.w3.org/2000/svg';
-const TREASURE = 'tesoro';
+export const TREASURE = 'tesoro';
 
-const base = (sand = '#ffd96e') => `
-  <ellipse cx="0" cy="34" rx="178" ry="74" fill="#9fe3f7" opacity=".5"/>
-  <ellipse cx="0" cy="26" rx="150" ry="54" fill="#e3ac3c"/>
-  <ellipse cx="0" cy="18" rx="146" ry="48" fill="${sand}"/>`;
-const palm = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">
-  <path d="M0 0Q-10 -58 14 -108" stroke="#8a5a2b" stroke-width="13" fill="none" stroke-linecap="round"/>
-  <path d="M14 -108Q-22 -128 -54 -98Q-20 -114 14 -108Z" fill="#2fa84f"/><path d="M14 -108Q54 -130 80 -100Q46 -116 14 -108Z" fill="#2fa84f"/>
-  <path d="M14 -108Q0 -144 -30 -148Q2 -132 14 -108Z" fill="#3fc163"/><path d="M14 -108Q36 -144 66 -144Q34 -130 14 -108Z" fill="#3fc163"/>
-  <circle cx="10" cy="-100" r="7" fill="#7a4a20"/><circle cx="22" cy="-98" r="7" fill="#7a4a20"/></g>`;
-
-const ART = {
-  book: () => base() + palm(-95, 20, .8) + `
-    <path d="M-40 10L-40 -70Q0 -60 6 -50Q12 -60 60 -70L60 10Q12 0 6 10Q0 0 -40 10Z" fill="#fff" stroke="#c9b48a" stroke-width="4"/>
-    <path d="M6 -50V10" stroke="#c9b48a" stroke-width="4"/>
-    <path d="M-30 -48H-6M-30 -34H-4M-30 -20H-8M16 -48H48M16 -34H44M16 -20H46" stroke="#9db4c8" stroke-width="4" stroke-linecap="round"/>
-    <text x="-18" y="-52" font-family="Fredoka" font-weight="700" font-size="22" fill="#ff5b47">A</text>
-    <text x="26" y="-52" font-family="Fredoka" font-weight="700" font-size="22" fill="#1f6fd1">b</text>
-    <g transform="translate(88 0) rotate(20)"><rect x="-8" y="-80" width="16" height="70" rx="3" fill="#ffd23f"/><path d="M-8 -10L0 8L8 -10Z" fill="#f3c99a"/><path d="M-3 -1L0 8L3 -1Z" fill="#1b2a38"/><rect x="-8" y="-88" width="16" height="12" rx="3" fill="#ff8a9a"/></g>`,
-  numbers: () => base() + `
-    <path d="M-120 20Q-110 -40 -60 -60Q-20 -90 30 -70Q90 -60 120 20Z" fill="#a7a7b8"/>
-    <path d="M-60 -60Q-20 -90 30 -70Q10 -60 -20 -40Z" fill="#c7c7d6"/>
-    <rect x="-70" y="-30" width="44" height="44" rx="8" fill="#ff5b47"/><text x="-48" y="2" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="30" fill="#fff">1</text>
-    <rect x="-22" y="-56" width="44" height="44" rx="8" fill="#1f6fd1"/><text x="0" y="-24" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="30" fill="#fff">2</text>
-    <rect x="26" y="-30" width="44" height="44" rx="8" fill="#1f9e55"/><text x="48" y="2" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="30" fill="#fff">3</text>
-    <text x="-6" y="-72" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="34" fill="#ffd23f" class="spark">+</text>
-    <text x="90" y="-30" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="30" fill="#fff" class="spark">×</text>` + palm(110, 22, .6),
-  jungle: () => base() + `
-    <path d="M-110 20L-50 -90Q-26 -102 -2 -90L58 20Z" fill="#8a5a3c"/>
-    <path d="M-30 -96Q-14 -98 -2 -90L58 20L-20 20Z" fill="#6c432c"/>
-    <path d="M-50 -90Q-26 -102 -2 -90L-12 -70Q-20 -80 -26 -62Q-34 -80 -42 -72Z" fill="#ff5b47"/>
-    <circle cx="-26" cy="-122" r="14" fill="#fff" opacity=".7" class="shine"/><circle cx="-10" cy="-148" r="18" fill="#fff" opacity=".5" class="shine"/>
-    <circle cx="70" cy="-20" r="34" fill="#237f3f"/><circle cx="62" cy="-30" r="15" fill="#33a857"/>
-    <circle cx="110" cy="0" r="26" fill="#2a9a4c"/><circle cx="-110" cy="-6" r="24" fill="#2a9a4c"/>
-    <circle cx="-122" cy="8" r="6" fill="#ff8ac0"/><circle cx="96" cy="14" r="6" fill="#ffd23f"/>
-    <path d="M30 6Q36 -4 44 6Q52 -4 58 6" stroke="#1b2a38" stroke-width="3" fill="none"/>`,
-  tower: () => base() + `
-    <rect x="-30" y="-120" width="60" height="140" fill="#d9a85b"/><rect x="-30" y="-120" width="60" height="140" fill="none" stroke="#a8783a" stroke-width="4"/>
-    <path d="M-36 -120L0 -170L36 -120Z" fill="#5d6d7e"/><path d="M0 -170V-186" stroke="#5d6d7e" stroke-width="4"/>
-    <circle cx="0" cy="-88" r="22" fill="#fff" stroke="#a8783a" stroke-width="4"/><path d="M0 -88V-102M0 -88L10 -82" stroke="#1b2a38" stroke-width="3" stroke-linecap="round"/>
-    <rect x="-16" y="-50" width="12" height="20" rx="6" fill="#7a5524"/><rect x="4" y="-50" width="12" height="20" rx="6" fill="#7a5524"/>
-    <g transform="translate(58 -10)"><rect x="0" y="-20" width="60" height="34" rx="6" fill="#e63b2e"/><rect x="6" y="-14" width="12" height="10" fill="#bfe9ff"/><rect x="24" y="-14" width="12" height="10" fill="#bfe9ff"/><rect x="42" y="-14" width="12" height="10" fill="#bfe9ff"/><circle cx="12" cy="16" r="6" fill="#1b2a38"/><circle cx="48" cy="16" r="6" fill="#1b2a38"/></g>
-    <g transform="translate(-118 -40)"><path d="M0 0V60" stroke="#8a5a2b" stroke-width="5"/><g class="flagw"><rect x="2" y="0" width="46" height="30" fill="#1f3a93"/><path d="M2 0L48 30M48 0L2 30" stroke="#fff" stroke-width="6"/><path d="M2 0L48 30M48 0L2 30" stroke="#e63b2e" stroke-width="2"/><path d="M25 0V30M2 15H48" stroke="#fff" stroke-width="9"/><path d="M25 0V30M2 15H48" stroke="#e63b2e" stroke-width="5"/></g></g>`,
-  treasure: () => base('#ffe08a') + palm(-80, 16, .75) + `
-    <path d="M20 -8L60 22M60 -8L20 22" stroke="#e63b2e" stroke-width="8" stroke-linecap="round"/>
-    <g transform="translate(-20 -40)">
-      <ellipse cx="0" cy="-4" rx="56" ry="26" fill="#ffe27a" class="shine" opacity=".6"/>
-      <rect x="-40" y="-10" width="80" height="44" rx="8" fill="#a0622d"/><rect x="-40" y="-10" width="80" height="10" fill="#7a4a20"/>
-      <path d="M-40 -10Q0 -54 40 -10Z" fill="#c07a3a"/><rect x="-6" y="0" width="12" height="16" rx="3" fill="#f2c14e"/>
-      <circle cx="-22" cy="-16" r="8" fill="#f2c14e"/><circle cx="0" cy="-22" r="8" fill="#ffd23f"/><circle cx="20" cy="-16" r="8" fill="#f2c14e"/>
-      <path d="M-10 -34l3 6 6 1-5 4 1 6-5-3-5 3 1-6-5-4 6-1z" fill="#fff" class="spark"/>
-    </g>`,
-  generic: isl => base() + palm(-40, 16, .8) + `<text x="40" y="-20" text-anchor="middle" font-size="70">${esc(isl.emoji || '🏝️')}</text>`
+// Geometría local de cada isla (antes de aplicar su escala s)
+const LOCAL = {
+  label: { y: 150, w: 300, h: 100 },
+  hit: { x: -230, y: -260, w: 460, h: 460 },
+  dock: { dx: 300, dy: 120 },
+  medal: { y: -230 },
+  flags: [[-150, -30], [150, -20], [-95, 60], [105, 70], [0, 95], [-170, 30]]
 };
 
-const SHIP = `<g class="bob">
-  <path d="M-46 0H46L34 26H-34Z" fill="#8a4b22" stroke="#5c3015" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M-40 8H40" stroke="#c47a3c" stroke-width="4"/>
-  <circle cx="-18" cy="14" r="4" fill="#3b2410"/><circle cx="0" cy="14" r="4" fill="#3b2410"/><circle cx="18" cy="14" r="4" fill="#3b2410"/>
-  <path d="M0 0V-76" stroke="#5c3015" stroke-width="5"/>
-  <path d="M4 -70Q40 -48 4 -12Z" fill="#fff8e6" stroke="#d8c8a0" stroke-width="2"/>
-  <path d="M-4 -60Q-30 -42 -4 -16Z" fill="#fff" stroke="#d8c8a0" stroke-width="2"/>
-  <g transform="translate(0 -76)"><path d="M0 0H26L20 7L26 14H0Z" fill="#1b2a38" class="flagw"/><circle cx="10" cy="7" r="3" fill="#fff"/></g>
-</g>`;
+function shipMarkup() {
+  const w = layout.shipWidth || 200, hgt = w * (C.manifest.map.shipRatio || 1);
+  if (!C.manifest.map.ship) return '';
+  return `<g class="bob"><ellipse cx="0" cy="-4" rx="${w * .42}" ry="${w * .07}" fill="#063d6b" opacity=".3"/>
+    <image href="${esc(C.manifest.map.ship)}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
+}
 
-let svgEl, shipEl, shipPos = null, sailing = false, bubbleG;
+let labels = [];
+let svgEl, shipEl, shipPos = null, sailing = false, wakeG, layout, onOpenCb, roObs, lastKind;
+
+function pickLayout(box) {
+  const L = C.manifest.map.layouts;
+  const r = box.clientWidth / Math.max(1, box.clientHeight);
+  return r >= 1.05 && L.horizontal ? L.horizontal : L.vertical || Object.values(L)[0];
+}
+const place = id => layout.islands[id];
+const center = () => place(TREASURE) || { x: layout.w / 2, y: layout.h / 2, s: 1 };
 
 function anchor(id) {
-  if (id === TREASURE) { const t = C.manifest.treasureIsland; return { x: t.x + 150, y: t.y + 70 }; }
-  const isl = C.byId[id]; if (!isl) return anchor(TREASURE);
-  const t = C.manifest.treasureIsland, x = isl.map.x, y = isl.map.y;
-  // punto de atraque: hacia el centro del mapa, en el agua
-  return { x: x + (t.x > x ? 200 : -200), y: y + 95 };
+  const p = place(id) || center();
+  if (p.dock) return { x: p.x + p.dock[0], y: p.y + p.dock[1] };
+  const c = center();
+  const side = id === TREASURE ? 1 : (c.x >= p.x ? 1 : -1);
+  return { x: p.x + side * LOCAL.dock.dx * p.s, y: p.y + LOCAL.dock.dy * p.s };
+}
+function labelPos(p) {
+  return p.label ? { x: p.x + p.label[0], y: p.y + p.label[1] } : { x: p.x, y: p.y + LOCAL.label.y * p.s };
 }
 
-function cloud(cls, y, s) {
-  return `<g class="cloud ${cls}" transform="translate(0 ${y})"><g transform="scale(${s})" fill="#fff" opacity=".85"><ellipse cx="60" cy="30" rx="50" ry="22"/><ellipse cx="100" cy="22" rx="38" ry="26"/><ellipse cx="135" cy="34" rx="34" ry="18"/></g></g>`;
+function cloud(i, y, s) {
+  const dur = 70 + i * 23, delay = -i * 31;
+  return `<g class="cloud" style="animation-duration:${dur}s;animation-delay:${delay}s" transform="translate(0 ${y})">
+    <g transform="translate(40 ${110 * s}) scale(${s})" fill="#062a55" opacity=".12"><ellipse cx="60" cy="30" rx="60" ry="20"/><ellipse cx="120" cy="30" rx="50" ry="16"/></g>
+    <g transform="scale(${s})"><ellipse cx="60" cy="34" rx="56" ry="24" fill="#fff"/><ellipse cx="104" cy="22" rx="44" ry="32" fill="#fff"/><ellipse cx="146" cy="38" rx="40" ry="20" fill="#fff"/><ellipse cx="100" cy="44" rx="80" ry="14" fill="#e3f2ff"/></g></g>`;
 }
 
-function islandGroup(isl, isTreasure) {
+function gull(x, y, s, d) {
+  return `<g class="gull" style="animation-delay:${d}s" transform="translate(${x} ${y}) scale(${s})"><path class="wing" d="M-22 0Q-11 -12 0 0Q11 -12 22 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
+}
+
+function ribbon(id, label, sub, done, aria) {
+  const { w, h } = LOCAL.label;
+  const hw = w / 2, k = layout.labelScale || 1;
+  const pos = labelPos(place(id));
+  return `<g class="plq${done ? ' done' : ''}${id === TREASURE ? ' tr' : ''}" data-id="${esc(id)}" role="button" tabindex="-1" aria-hidden="true" transform="translate(${pos.x} ${pos.y}) scale(${k}) translate(0 ${-h / 2})">
+    <path d="M${-hw - 26} 8L${-hw + 6} 8L${-hw + 6} ${h - 6}L${-hw - 26} ${h - 6}L${-hw - 12} ${(h + 2) / 2}Z" class="rb-end"/>
+    <path d="M${hw + 26} 8L${hw - 6} 8L${hw - 6} ${h - 6}L${hw + 26} ${h - 6}L${hw + 12} ${(h + 2) / 2}Z" class="rb-end"/>
+    <rect x="${-hw}" y="0" width="${w}" height="${h}" rx="20" class="rb"/>
+    <rect x="${-hw + 7}" y="7" width="${w - 14}" height="${h - 14}" rx="14" class="rb-in"/>
+    <text x="0" y="45" text-anchor="middle" class="plt">${esc(label)}</text>
+    <text x="0" y="80" text-anchor="middle" class="pls">${esc(sub)}</text></g>`;
+}
+
+function islandGroup(id) {
+  const isTreasure = id === TREASURE;
+  const isl = isTreasure ? null : C.byId[id];
+  const p = place(id);
+  if (!p || (!isTreasure && !isl)) return '';
   const st = isTreasure ? null : islandStats(isl, save.progress);
-  const done = st && st.won === st.total && st.total > 0;
-  const zones = isTreasure ? [] : isl.zones;
-  const flagSpots = [[-120, -10], [120, -6], [-70, 30], [80, 34], [0, 40], [-140, 20]];
+  const done = !!st && st.won === st.total && st.total > 0;
   let flags = '';
   if (!isTreasure) {
-    zones.forEach((z, i) => {
+    isl.zones.forEach((z, i) => {
       const lv = isl.levels.filter(l => l.zone === z.id);
-      const zdone = lv.length && lv.every(l => save.progress[l.id]?.stars);
-      const any = lv.some(l => save.progress[l.id]?.stars);
-      if (!any) return;
-      const [fx, fy] = flagSpots[i % flagSpots.length];
-      flags += `<g transform="translate(${fx} ${fy})"><path d="M0 0V-44" stroke="#5c3015" stroke-width="4"/><path class="flagw" d="M2 -44H30L24 -36L30 -28H2Z" fill="${zdone ? '#f2c14e' : isl.color}"/></g>`;
+      if (!lv.some(l => save.progress[l.id]?.stars)) return;
+      const zdone = lv.every(l => save.progress[l.id]?.stars);
+      const [fx, fy] = LOCAL.flags[i % LOCAL.flags.length];
+      flags += `<g class="cflag" transform="translate(${fx} ${fy})"><path d="M0 4V-70" stroke="#4a2a12" stroke-width="6" stroke-linecap="round"/><circle cy="-72" r="5" fill="#ffcf3a"/><path class="flagw" d="M3 -68H48L38 -55L48 -42H3Z" fill="${zdone ? '#ffcf3a' : esc(isl.color)}" stroke="#4a2a12" stroke-width="2.5"/></g>`;
     });
-    if (done) flags += `<g transform="translate(0 -150)"><circle r="34" fill="#fff3b0" class="shine"/><text y="16" text-anchor="middle" font-size="46">${esc(C.treasure.medals[isl.id]?.emoji || '🏅')}</text></g>
-      <g class="spark"><path d="M-150 -100l4 8 8 2-8 3-4 8-3-8-8-3 8-2z" fill="#fff"/></g><g class="spark" style="animation-delay:-1.2s"><path d="M150 -80l4 8 8 2-8 3-4 8-3-8-8-3 8-2z" fill="#fff"/></g>`;
+    if (done) flags += `<g transform="translate(0 ${LOCAL.medal.y})"><circle r="70" fill="url(#mglow)" class="shine"/><circle r="40" fill="#fff6c8" stroke="#e0a400" stroke-width="5"/><text y="17" text-anchor="middle" font-size="48">${esc(C.treasure.medals[id]?.emoji || '🏅')}</text></g>`;
   }
-  const label = isTreasure ? 'Isla del Tesoro' : isl.short || isl.name;
-  const sub = isTreasure ? `${Object.values(save.progress).filter(p => p.won).length} piezas` : `🏆 ${st.won}/${st.total}`;
-  const art = (ART[isTreasure ? 'treasure' : isl.art] || ART.generic)(isl);
-  const aria = isTreasure ? 'Isla del Tesoro: tus trofeos y medallas' : `${isl.name}: ${st.won} de ${st.total} niveles conquistados`;
-  const { x, y } = isTreasure ? C.manifest.treasureIsland : isl.map;
-  const scale = isTreasure ? .9 : 1.2;
-  return `<g class="isle${done ? ' done' : ''}" data-id="${isTreasure ? TREASURE : esc(isl.id)}" tabindex="0" role="button" aria-label="${esc(aria)}" transform="translate(${x} ${y}) scale(${scale})">
-    <rect class="hit" x="-180" y="-190" width="360" height="330"/>
-    <g class="art">${art}${flags}</g>
-    <rect x="-125" y="70" width="250" height="78" rx="22" class="plq"/>
-    <text x="0" y="104" text-anchor="middle" class="plt">${esc(label)}</text>
-    <text x="0" y="136" text-anchor="middle" class="pls">${esc(sub)}</text>
-  </g>`;
+  const pieces = Object.values(save.progress).filter(x => x.won).length;
+  const label = isTreasure ? 'Isla del Tesoro' : (isl.short || isl.name);
+  const sub = isTreasure ? `🪙 ${pieces} ${pieces === 1 ? 'pieza' : 'piezas'}` : `🏆 ${st.won}/${st.total}`;
+  const aria = isTreasure ? 'Isla del Tesoro: tus trofeos, medallas y amigos' : `${isl.name}: ${st.won} de ${st.total} niveles conquistados`;
+  const { hit } = LOCAL;
+  labels.push(ribbon(id, label, sub, done));
+  return `<g class="isle${done ? ' done' : ''}${isTreasure ? ' tr' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="${esc(aria)}" transform="translate(${p.x} ${p.y}) scale(${p.s})">
+    <rect class="hit" x="${hit.x}" y="${hit.y}" width="${hit.w}" height="${hit.h}" rx="60"/>
+    <ellipse class="here-ring" cx="0" cy="40" rx="250" ry="170"/>
+    ${flags}</g>`;
 }
 
 export function renderMap(container, onOpen) {
-  const t = C.manifest.treasureIsland;
-  const routes = C.islands.map(i => { const a = anchor(i.id), b = anchor(TREASURE); return `M${a.x} ${a.y}Q${(a.x + b.x) / 2} ${(a.y + b.y) / 2 + 60} ${b.x} ${b.y}`; }).join('');
-  let waves = '';
-  const W = [[80, 90], [420, 60], [700, 140], [880, 70], [60, 480], [930, 470], [380, 920], [640, 950], [150, 940], [860, 930], [500, 360], [300, 640], [700, 640], [480, 720]];
-  for (const [x, y] of W) waves += `<path class="wave" d="M${x} ${y}q16-12 32 0t32 0"/>`;
-  container.innerHTML = `<svg id="mapsvg" viewBox="0 0 1000 1000" role="group" aria-label="Mapa de las islas">
-    <defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sea3)"/><stop offset="1" stop-color="var(--sea2)"/></linearGradient>
-    <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
-    <rect width="1000" height="1000" fill="url(#sg)"/>
-    <circle cx="${t.x}" cy="${t.y}" r="260" fill="url(#glow)"/>
-    <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".4">${waves}</g>
-    <path d="${routes}" fill="none" stroke="#ffd56b" stroke-width="6" stroke-dasharray="4 16" stroke-linecap="round" opacity=".9"/>
-    <g opacity=".9"><path d="M905 560q10-30 30-20q-8 20-30 20z" fill="#2c5f8a"/><path d="M80 600l10 4l4 10l4-10l10-4l-10-4l-4-10l-4 10z" fill="#ff9b7a"/></g>
-    ${islandGroup(null, true)}
-    ${C.islands.map(i => islandGroup(i, false)).join('')}
-    <g id="bubbles"></g>
-    <g id="ship">${SHIP}</g>
-    ${cloud('c1', 40, 1)}${cloud('c2', 300, .7)}${cloud('c3', 820, .9)}
-    <g class="spark" transform="translate(560 120)"><path d="M0 -10l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fff"/></g>
+  onOpenCb = onOpen;
+  layout = pickLayout(container);
+  lastKind = layout.image;
+  const { w: W, h: H } = layout;
+  const ids = [TREASURE, ...C.islands.map(i => i.id)].filter(place);
+  let glints = '';
+  for (let i = 0; i < 14; i++) {
+    const x = (i * 397 % 1000) / 1000 * W, y = (i * 613 % 1000) / 1000 * H;
+    glints += `<path class="glint" style="animation-delay:${-(i * .73) % 5}s" d="M${x} ${y}q14 -9 28 0t28 0" />`;
+  }
+  const sc = W / 1200;
+  labels = [];
+  const isles = ids.map(islandGroup).join('');
+  const debug = /[?&]mapa\b/.test(location.search);
+  const dbg = debug ? ids.map(id => { const a = anchor(id); return `<g opacity=".55" transform="translate(${a.x} ${a.y})">${shipMarkup()}</g><circle cx="${a.x}" cy="${a.y}" r="10" fill="red"/>`; }).join('') : '';
+  container.innerHTML = `<svg id="mapsvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Mapa de las islas">
+    <defs>
+      <linearGradient id="hullG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8743c"/><stop offset="1" stop-color="#6e3d17"/></linearGradient>
+      <linearGradient id="sailG" x1="0" x2="1"><stop offset="0" stop-color="#fffdf3"/><stop offset=".7" stop-color="#f6ead0"/><stop offset="1" stop-color="#e2d0a6"/></linearGradient>
+      <radialGradient id="mglow"><stop offset="0" stop-color="#fff3a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="${W}" height="${H}" fill="#1f9ad8"/>
+    <image href="${esc(layout.image)}" width="${W}" height="${H}" preserveAspectRatio="none"/>
+    <g class="glints">${glints}</g>
+    ${isles}
+    <g id="wake"></g>
+    ${dbg}
+    <g id="ship">${shipMarkup()}</g>
+    <g class="labels">${labels.join('')}</g>
+    <g class="gulls">${gull(W * .3, H * .18, 1.2 * sc, 0)}${gull(W * .36, H * .2, .9 * sc, -.4)}${gull(W * .72, H * .56, 1 * sc, -.8)}</g>
+    <g class="clouds">${cloud(0, H * .08, 1.2 * sc)}${cloud(1, H * .42, .9 * sc)}${cloud(2, H * .78, 1.1 * sc)}</g>
   </svg>`;
   svgEl = container.querySelector('svg');
+  svgEl.style.setProperty('--W', `${W}px`);
   shipEl = svgEl.querySelector('#ship');
-  bubbleG = svgEl.querySelector('#bubbles');
-  if (!C.byId[save.ship] && save.ship !== TREASURE) save.ship = TREASURE;
+  wakeG = svgEl.querySelector('#wake');
+  if (!place(save.ship)) save.ship = TREASURE;
   shipPos = anchor(save.ship);
-  placeShip(shipPos.x, shipPos.y, 1);
-  svgEl.querySelectorAll('.isle').forEach(g => {
+  placeShip(shipPos.x, shipPos.y, shipDir(save.ship));
+  if (debug) svgEl.classList.add('debug');
+  svgEl.querySelectorAll('.isle, .plq').forEach(g => {
     if (g.dataset.id === save.ship) g.classList.add('here');
-    const go = () => travel(g.dataset.id, onOpen);
+    const go = () => travel(g.dataset.id);
     g.addEventListener('click', go);
     g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   });
+  roObs?.disconnect();
+  roObs = new ResizeObserver(() => { if (!sailing && container.isConnected && pickLayout(container).image !== lastKind) renderMap(container, onOpenCb); });
+  roObs.observe(container);
 }
 
+const shipScale = () => (layout.shipWidth || 200) / 130;
+function shipDir(id) { const p = place(id) || center(); return anchor(id).x >= p.x ? -1 : 1; }
 function placeShip(x, y, dir) {
   shipEl.setAttribute('transform', `translate(${x} ${y}) scale(${dir} 1)`);
 }
 
-function bubble(x, y) {
-  const c = document.createElementNS(NS, 'circle');
-  c.setAttribute('cx', x); c.setAttribute('cy', y + 20); c.setAttribute('r', 4 + Math.random() * 4);
-  c.setAttribute('fill', '#fff'); c.setAttribute('opacity', '.8');
-  c.setAttribute('class', 'bubble-p'); c.style.transformOrigin = `${x}px ${y + 20}px`;
-  bubbleG.append(c);
-  setTimeout(() => c.remove(), 1400);
+function wake(x, y) {
+  const s = shipScale();
+  const c = document.createElementNS(NS, 'ellipse');
+  c.setAttribute('cx', x); c.setAttribute('cy', y - 4 * s);
+  c.setAttribute('rx', 10 * s); c.setAttribute('ry', 5 * s);
+  c.setAttribute('class', 'wake-p');
+  wakeG.append(c);
+  setTimeout(() => c.remove(), 1500);
 }
 
-function travel(id, onOpen) {
+// ---------- Rutas por el mar ----------
+// manifest → map.layouts.*.water: rejilla de casillas donde cabe el casco (la genera tools/map-water.py).
+const waterCache = new WeakMap();
+function water() {
+  const w = layout.water;
+  if (!w) return null;
+  if (waterCache.has(w)) return waterCache.get(w);
+  const bytes = Uint8Array.from(atob(w.bits), c => c.charCodeAt(0));
+  const free = new Uint8Array(w.cols * w.rows);
+  for (let i = 0; i < free.length; i++) free[i] = (bytes[i >> 3] >> (7 - (i & 7))) & 1;
+  const g = { cell: w.cell, cols: w.cols, rows: w.rows, free };
+  waterCache.set(w, g);
+  return g;
+}
+
+function seaRoute(a, b) {
+  const g = water();
+  if (!g) return [a, b];
+  const { cell, cols, rows, free } = g;
+  const idx = p => Math.min(rows - 1, Math.max(0, Math.floor(p.y / cell))) * cols + Math.min(cols - 1, Math.max(0, Math.floor(p.x / cell)));
+  const ctr = i => ({ x: (i % cols + .5) * cell, y: (Math.floor(i / cols) + .5) * cell });
+  const nearest = p => {   // casilla navegable más cercana (el atraque está en la playa, fuera de la rejilla)
+    const s = idx(p);
+    if (free[s]) return s;
+    let best = -1, bd = Infinity;
+    for (let i = 0; i < free.length; i++) if (free[i]) { const c = ctr(i), d = (c.x - p.x) ** 2 + (c.y - p.y) ** 2; if (d < bd) { bd = d; best = i; } }
+    return best;
+  };
+  const s = nearest(a), t = nearest(b);
+  if (s < 0 || t < 0) return [a, b];
+  // A* con 8 vecinos
+  const cost = new Float32Array(free.length).fill(Infinity), came = new Int32Array(free.length).fill(-1);
+  const heap = [[0, s]];
+  const push = it => { heap.push(it); let i = heap.length - 1; while (i) { const j = (i - 1) >> 1; if (heap[j][0] <= heap[i][0]) break; [heap[i], heap[j]] = [heap[j], heap[i]]; i = j; } };
+  const pop = () => { const top = heap[0], last = heap.pop(); if (heap.length) { heap[0] = last; let i = 0; for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[i], heap[m]] = [heap[m], heap[i]]; i = m; } } return top; };
+  const tc = t % cols, tr = Math.floor(t / cols);
+  cost[s] = 0;
+  while (heap.length) {
+    const [, cur] = pop();
+    if (cur === t) break;
+    const c = cur % cols, r = Math.floor(cur / cols);
+    for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) {
+      if (!dr && !dc) continue;
+      const nr = r + dr, nc = c + dc;
+      if (nr < 0 || nc < 0 || nr >= rows || nc >= cols) continue;
+      const n = nr * cols + nc;
+      if (!free[n] || (dr && dc && (!free[r * cols + nc] || !free[nr * cols + c]))) continue;
+      const nc2 = cost[cur] + (dr && dc ? 1.4142 : 1);
+      if (nc2 < cost[n]) { cost[n] = nc2; came[n] = cur; push([nc2 + Math.hypot(nr - tr, nc - tc), n]); }
+    }
+  }
+  if (s !== t && came[t] < 0) return [a, b];
+  const cells = [];
+  for (let i = t; i >= 0; i = i === s ? -1 : came[i]) cells.push(i);
+  cells.reverse();
+  // Tensar la cuerda: quedarse con los puntos que se ven en línea recta por el agua
+  const pts = cells.map(ctr);
+  const clear = (p, q) => {
+    const n = Math.ceil(Math.hypot(q.x - p.x, q.y - p.y) / (cell / 3));
+    for (let k = 1; k < n; k++) if (!free[idx({ x: p.x + (q.x - p.x) * k / n, y: p.y + (q.y - p.y) * k / n })]) return false;
+    return true;
+  };
+  const out = [pts[0]];
+  for (let i = 0; i < pts.length - 1;) {
+    let j = pts.length - 1;
+    while (j > i + 1 && !clear(pts[i], pts[j])) j--;
+    out.push(pts[j]); i = j;
+  }
+  return [a, ...out, b];
+}
+
+// Curva suave que pasa por todos los puntos (Catmull-Rom)
+function smoothPath(pts) {
+  if (pts.length < 3) return `M${pts[0].x} ${pts[0].y}L${pts[pts.length - 1].x} ${pts[pts.length - 1].y}`;
+  let d = `M${pts[0].x} ${pts[0].y}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+    const c1 = { x: p1.x + (p2.x - p0.x) / 6, y: p1.y + (p2.y - p0.y) / 6 };
+    const c2 = { x: p2.x - (p3.x - p1.x) / 6, y: p2.y - (p3.y - p1.y) / 6 };
+    d += `C${c1.x.toFixed(1)} ${c1.y.toFixed(1)} ${c2.x.toFixed(1)} ${c2.y.toFixed(1)} ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+  }
+  return d;
+}
+
+function travel(id) {
   if (sailing) return;
   sfx('tap');
-  if (id === save.ship) return onOpen(id);
+  if (id === save.ship) return onOpenCb(id);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const a = shipPos, b = anchor(id);
   const finish = () => {
     sailing = false; shipPos = b; save.ship = id; persist();
+    placeShip(b.x, b.y, shipDir(id));
     svgEl.querySelectorAll('.isle').forEach(g => g.classList.toggle('here', g.dataset.id === id));
-    onOpen(id);
+    onOpenCb(id);
   };
-  if (reduce) { placeShip(b.x, b.y, b.x >= a.x ? 1 : -1); return finish(); }
+  if (reduce) return finish();
   sailing = true; sfx('sail');
-  const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
-  const dx = b.x - a.x, dy = b.y - a.y, len = Math.hypot(dx, dy) || 1;
-  const cx = mx - dy / len * 90, cy = my + dx / len * 90; // curva suave
   const path = document.createElementNS(NS, 'path');
-  path.setAttribute('d', `M${a.x} ${a.y}Q${cx} ${cy} ${b.x} ${b.y}`);
+  path.setAttribute('d', smoothPath(seaRoute(a, b)));
   const total = path.getTotalLength();
-  const dur = Math.min(2200, 900 + total * 1.6);
+  const dur = Math.min(4200, 900 + total * 1.1 * 1200 / layout.w);
   const t0 = performance.now();
-  let lastB = 0;
+  let lastW = 0;
   const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
   const step = now => {
     const t = Math.min(1, (now - t0) / dur);
-    const p = path.getPointAtLength(total * ease(t));
-    const q = path.getPointAtLength(Math.min(total, total * ease(t) + 2));
-    placeShip(p.x, p.y, q.x >= p.x ? 1 : -1);
-    if (now - lastB > 70) { bubble(p.x - (q.x >= p.x ? 40 : -40), p.y); lastB = now; }
-    if (t < 1) requestAnimationFrame(step); else setTimeout(finish, 200);
+    const d = total * ease(t);
+    const p = path.getPointAtLength(d), q = path.getPointAtLength(Math.min(total, d + 2));
+    const dir = q.x >= p.x ? 1 : -1;
+    placeShip(p.x, p.y, dir);
+    if (now - lastW > 60) { wake(p.x - dir * (layout.shipWidth || 200) * .42, p.y); lastW = now; }
+    if (t < 1) requestAnimationFrame(step); else setTimeout(finish, 180);
   };
   requestAnimationFrame(step);
 }

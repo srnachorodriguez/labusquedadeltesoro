@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 // Comprueba que el contenido es correcto antes de compilar: npm run validate
 import { readFileSync } from 'node:fs';
 const read = p => JSON.parse(readFileSync(new URL('../www/' + p, import.meta.url)));
@@ -49,7 +50,27 @@ for (const ref of m.islands) {
 }
 for (const p of treasure.pieces) if (!p.id || !p.emoji) errors.push(`tesoro: pieza incompleta ${JSON.stringify(p)}`);
 if (!mascots.mascots.length) errors.push('mascotas: lista vacía');
-for (const k of ['skin', 'hair', 'hairColor', 'face', 'hat', 'outfit', 'cloth', 'acc']) if (!avatar.default[k]) errors.push(`avatar: falta ${k} por defecto`);
+// Piratas: lista, valores por defecto e imágenes existentes (el código de tesoro admite 16 piratas, 8 marcos y 4 compañeros)
+const limits = { pirates: 16, frames: 8, pets: 4 };
+for (const [k, max] of Object.entries(limits)) {
+  const list = avatar[k] || [];
+  if (!list.length) errors.push(`avatar: lista ${k} vacía`);
+  if (list.length > max) errors.push(`avatar: ${k} tiene más de ${max} elementos (no caben en el código de tesoro)`);
+  for (const it of list) for (const f of ['img', 'face']) if (it[f] && !existsSync(new URL(`../www/${it[f]}`, import.meta.url))) errors.push(`avatar ${it.id}: no existe www/${it[f]}`);
+}
+for (const [k, list] of [['pirate', 'pirates'], ['frame', 'frames'], ['pet', 'pets']]) if (!(avatar[list] || []).some(x => x.id === avatar.default[k])) errors.push(`avatar: el ${k} por defecto no existe`);
+// Mapa: cada isla (y la del tesoro) tiene posición en cada imagen, y la imagen existe
+for (const [name, L] of Object.entries(m.map?.layouts || {})) {
+  if (!existsSync(new URL(`../www/${L.image}`, import.meta.url))) errors.push(`mapa ${name}: no existe www/${L.image}`);
+  for (const id of ['tesoro', ...m.islands.map(i => i.id)]) {
+    const p = L.islands?.[id];
+    if (!p || ![p.x, p.y, p.s].every(Number.isFinite)) errors.push(`mapa ${name}: falta la posición (x, y, s) de ${id}`);
+    else if (p.x < 0 || p.y < 0 || p.x > L.w || p.y > L.h) errors.push(`mapa ${name}: ${id} queda fuera de la imagen`);
+  }
+}
+if (!m.map?.layouts) errors.push('manifest: falta map.layouts');
+for (const f of [m.map?.ship, m.treasureBg, ...m.islands.map(i => i.bg), ...mascots.mascots.map(x => x.img)].filter(Boolean))
+  if (!existsSync(new URL(`../www/${f}`, import.meta.url))) errors.push(`falta la imagen www/${f}`);
 warns.forEach(x => console.warn('⚠️ ', x));
 if (errors.length) { errors.forEach(x => console.error('❌', x)); console.error(`\n${errors.length} errores.`); process.exit(1); }
 console.log(`✅ Contenido ${m.contentVersion}: ${m.islands.length} islas, ${nLevels} niveles, ${nItems} preguntas escritas, ${nReadings} lecturas y fichas (más los ejercicios generados de Matemáticas).`);

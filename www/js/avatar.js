@@ -1,34 +1,29 @@
-// Dibuja el pirata del niño a partir de avatar.json y comprueba piezas bloqueadas.
+// Pirata del niño (galería de ilustraciones de avatar.json), premios y mascotas.
 import { C } from './content.js';
 import { save } from './store.js';
 
-function shade(hex, f) {
-  const n = parseInt(hex.slice(1), 16);
-  const ch = s => Math.max(0, Math.min(255, Math.round(((n >> s) & 255) * f)));
-  return '#' + [16, 8, 0].map(s => ch(s).toString(16).padStart(2, '0')).join('');
-}
-const color = (kind, id) => (C.avatar.colors[kind].find(c => c.id === id) || C.avatar.colors[kind][0]).c;
-const part = (layer, id) => C.avatar.layers[layer].find(p => p.id === id) || C.avatar.layers[layer][0];
+const pick = (list, id) => C.avatar[list].find(x => x.id === id) || C.avatar[list][0];
+export const avatarCfg = (cfg = save.profile?.avatar) => {
+  const c = { ...C.avatar.default, ...(cfg || {}) };
+  return { pirate: pick('pirates', c.pirate).id, frame: pick('frames', c.frame).id, pet: pick('pets', c.pet).id };
+};
+const esc = s => String(s).replace(/"/g, '&quot;');
 
-export function avatarSvg(cfg = save.profile?.avatar, { bg = false } = {}) {
-  cfg = { ...C.avatar.default, ...(cfg || {}) };
-  const skin = color('skin', cfg.skin), hair = color('hair', cfg.hairColor), cloth = color('cloth', cfg.cloth);
-  const map = { skin, skinD: shade(skin, .85), hair, hairD: shade(hair, .8), cloth, clothD: shade(cloth, .75) };
-  const fill = s => (s || '').replace(/\{(\w+)\}/g, (_, k) => map[k] || '#000');
-  const hr = part('hair', cfg.hair);
-  const svg = [
-    bg ? `<circle cx="100" cy="100" r="100" fill="#9fdcff"/>` : '',
-    fill(hr.back),
-    fill(part('outfit', cfg.outfit).svg),
-    `<rect x="88" y="128" width="24" height="26" rx="8" fill="${map.skinD}"/>`,
-    `<circle cx="52" cy="96" r="10" fill="${skin}"/><circle cx="148" cy="96" r="10" fill="${skin}"/>`,
-    `<circle cx="100" cy="92" r="48" fill="${skin}"/>`,
-    fill(part('face', cfg.face).svg),
-    fill(hr.front),
-    fill(part('hat', cfg.hat).svg),
-    fill(part('acc', cfg.acc).svg)
-  ].join('');
-  return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${svg}</svg>`;
+/** Retrato redondo (cara + marco de premio + compañero). Ocupa todo su contenedor. */
+export function avatarSvg(cfg, { pet = true } = {}) {
+  const c = avatarCfg(cfg);
+  const p = pick('pirates', c.pirate), f = pick('frames', c.frame), q = pick('pets', c.pet);
+  return `<span class="pav${f.img ? ' framed' : ''}"><img class="pav-face" src="${esc(p.face)}" alt="" draggable="false">` +
+    (f.img ? `<img class="pav-frame" src="${esc(f.img)}" alt="" draggable="false">` : '') +
+    (pet && q.img ? `<img class="pav-pet pet-${q.id}" src="${esc(q.img)}" alt="" draggable="false">` : '') + '</span>';
+}
+
+/** Pirata de cuerpo entero con su compañero al lado. */
+export function pirateFull(cfg) {
+  const c = avatarCfg(cfg);
+  const p = pick('pirates', c.pirate), q = pick('pets', c.pet);
+  return `<span class="pfull"><img class="pf-body" src="${esc(p.img)}" alt="" draggable="false">` +
+    (q.img ? `<img class="pf-pet pet-${q.id}" src="${esc(q.img)}" alt="" draggable="false">` : '') + '</span>';
 }
 
 export function trophiesCount() { return Object.values(save.progress).filter(p => p.won).length; }
@@ -45,11 +40,11 @@ export function lockReason(item) {
   return null;
 }
 
-/** Piezas que se acaban de desbloquear y aún no se han anunciado */
+/** Premios que se acaban de desbloquear y aún no se han anunciado */
 export function newUnlocks() {
   const out = [];
-  for (const [layer, items] of Object.entries(C.avatar.layers)) {
-    for (const it of items) {
+  for (const layer of ['frames', 'pets']) {
+    for (const it of C.avatar[layer]) {
       if (!it.unlock) continue;
       const key = `${layer}:${it.id}`;
       if (!lockReason(it) && !save.seenUnlocks.includes(key)) { save.seenUnlocks.push(key); out.push(it); }
@@ -62,7 +57,9 @@ export function mascot(id = save.profile?.mascot?.id) {
   return C.mascots.find(m => m.id === id) || C.mascots[0];
 }
 export function mascotSvg(id) {
-  return `<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${mascot(id).svg}</svg>`;
+  const m = mascot(id);
+  if (m.img) return `<img src="${m.img}" alt="" draggable="false">`;
+  return `<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${m.svg}</svg>`;
 }
 export const mascotName = () => save.profile?.mascot?.name || mascot().name;
 

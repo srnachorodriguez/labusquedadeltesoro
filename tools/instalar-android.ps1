@@ -1,5 +1,5 @@
 <#
-  El tesoro pirata - compilar e instalar en un movil Android (Windows / PowerShell)
+  La Busqueda del Tesoro - compilar e instalar en un movil Android (Windows / PowerShell)
 
   Uso (desde la carpeta del proyecto):
     powershell -ExecutionPolicy Bypass -File tools\instalar-android.ps1
@@ -9,6 +9,8 @@
     -Limpio         Hace "gradlew clean" antes de compilar.
     -Dispositivo X  Serial del dispositivo (si hay varios conectados; ver "adb devices").
     -SinAbrir       No abre la app al terminar de instalar.
+    -ConservarDatos No borra la partida guardada. Sin esta opcion, cada instalacion
+                    desinstala la app anterior y borra sus datos para probar desde cero.
 
   Requisitos:
     - Node.js 24 o superior (https://nodejs.org)
@@ -21,7 +23,8 @@ param(
   [switch]$SoloCompilar,
   [switch]$Limpio,
   [string]$Dispositivo = "",
-  [switch]$SinAbrir
+  [switch]$SinAbrir,
+  [switch]$ConservarDatos
 )
 
 $ErrorActionPreference = "Stop"
@@ -86,8 +89,9 @@ $env:Path = "$jdk\bin;$env:Path"
 Ok "$jdk (Java $(VersionJava $jdk))"
 
 # ---------------------------------------------------------------- Dependencias y contenido
-if (-not (Test-Path "node_modules\@capacitor\cli")) {
-  Paso "Instalando dependencias (npm ci, solo la primera vez)"
+$marca = "node_modules\.package-lock.json"
+if (-not (Test-Path $marca) -or (Get-Item $marca).LastWriteTime -lt (Get-Item "package-lock.json").LastWriteTime) {
+  Paso "Instalando dependencias (npm ci, la primera vez o si han cambiado)"
   Ejecutar "npm.cmd" @("ci")
 }
 
@@ -112,9 +116,9 @@ try {
 $apk = "android\app\build\outputs\apk\debug\app-debug.apk"
 if (-not (Test-Path $apk)) { Fallo "No se ha generado $apk" }
 New-Item -ItemType Directory -Force -Path "dist" | Out-Null
-Copy-Item $apk "dist\el-tesoro-pirata-debug.apk" -Force
+Copy-Item $apk "dist\la-busqueda-del-tesoro-debug.apk" -Force
 $mb = [math]::Round((Get-Item $apk).Length / 1MB, 1)
-Ok "APK listo: dist\el-tesoro-pirata-debug.apk ($mb MB)"
+Ok "APK listo: dist\la-busqueda-del-tesoro-debug.apk ($mb MB)"
 
 if ($SoloCompilar) { exit 0 }
 
@@ -140,7 +144,18 @@ if ($Dispositivo) {
 $modelo = (& $adb -s $serial shell getprop ro.product.model).Trim()
 Ok "$modelo ($serial)"
 
-Paso "Instalando El tesoro pirata"
+if (-not $ConservarDatos) {
+  Paso "Borrando la instalacion anterior y sus datos (para probar desde cero)"
+  $previa = & $adb -s $serial shell pm list packages $AppId 2>&1
+  if ("$previa" -match [regex]::Escape("package:$AppId")) {
+    & $adb -s $serial uninstall $AppId | Out-Null
+    Ok "App anterior desinstalada (partida, ajustes y amigos borrados)"
+  } else {
+    Ok "No habia ninguna instalacion anterior"
+  }
+}
+
+Paso "Instalando La Busqueda del Tesoro"
 $salida = & $adb -s $serial install -r -d $apk 2>&1
 Write-Host $salida
 if ("$salida" -match "INSTALL_FAILED_UPDATE_INCOMPATIBLE") {
@@ -154,6 +169,11 @@ if ("$salida" -match "INSTALL_FAILED_UPDATE_INCOMPATIBLE") {
 }
 if ("$salida" -notmatch "Success") { Fallo "adb no ha podido instalar el APK." }
 Ok "Instalada"
+if (-not $ConservarDatos) {
+  # Por si Android restaura una copia de seguridad antigua al reinstalar
+  & $adb -s $serial shell pm clear $AppId | Out-Null
+  Ok "Datos de la app limpios: empezara desde la bienvenida"
+}
 
 if (-not $SinAbrir) {
   & $adb -s $serial shell monkey -p $AppId -c android.intent.category.LAUNCHER 1 | Out-Null

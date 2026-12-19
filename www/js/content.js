@@ -15,7 +15,7 @@ export async function loadContent() {
   C.manifest = m;
   const [mascots, avatar, treasure, ...islands] = await Promise.all([
     json(m.mascots), json(m.avatar), json(m.treasure),
-    ...m.islands.map(i => json(i.file).then(d => ({ ...d, map: i.map, art: i.art })).catch(e => { console.error(e); return null; }))
+    ...m.islands.map(i => json(i.file).then(d => ({ ...d, bg: i.bg })).catch(e => { console.error(e); return null; }))
   ]);
   C.mascots = mascots.mascots;
   C.mascotPhrases = mascots.phrases;

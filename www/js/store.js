@@ -13,11 +13,13 @@ const DEFAULT = () => ({
   profile: null, // { name, title, avatar:{...}, mascot:{ id, name } }
   progress: {},  // levelId -> { stars, best, plays, piece, won }
   medals: {},    // islandId -> fecha
-  settings: { voice: true, rate: 1, sfx: true, music: false, theme: 'light', limit: 0, readQuestions: true },
+  settings: { voice: true, rate: 1, sfx: true, music: true, theme: 'light', limit: 0, pin: null },
   stats: { misses: {}, playtime: {}, answered: 0, correct: 0 },
-  friends: [],   // { nick, code, data, added }
+  friends: [],   // { nick, code, data, added, id? }  id = el del QR del amigo
+  myId: null,    // identificador de este móvil para el QR del tesoro
   ship: 'tesoro',
-  seenUnlocks: []
+  seenUnlocks: [],
+  tutorialSeen: false
 });
 
 export let save = DEFAULT();

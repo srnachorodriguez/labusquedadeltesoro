@@ -7,6 +7,7 @@ import { vibrate } from './platform.js';
 import { confetti, sparkleAt } from './fx.js';
 import { mascotSvg, phrase, newUnlocks } from './avatar.js';
 import { euros } from './numwords.js';
+import { ICON } from './icons.js';
 
 export const STAR_RULES = [[0.85, 3], [0.7, 2], [0.6, 1]];
 const starsFor = pct => (STAR_RULES.find(([p]) => pct >= p) || [0, 0])[1];
@@ -17,12 +18,12 @@ export function playLevel(screen, level, nav) {
   stop();
   const isl = C.byId[level.island];
   S = { level, isl, nav, qs: buildRound(level), i: 0, ok: 0, results: [], streak: 0 };
-  screen.replaceChildren();
-  const voiceBtn = h('button', { class: 'ghost', 'aria-label': 'Activar o desactivar la voz', on: { click: () => { save.settings.voice = !save.settings.voice; persist(); voiceBtn.textContent = save.settings.voice ? '🔊' : '🔇'; if (!save.settings.voice) stop(); } } }, save.settings.voice ? '🔊' : '🔇');
+  screen.querySelectorAll(':scope > :not(.scr-bg)').forEach(e => e.remove());
+  const voiceBtn = h('button', { class: 'ghost round', 'aria-label': 'Activar o desactivar la voz', svg: save.settings.voice ? ICON.sound : ICON.mute, on: { click: () => { save.settings.voice = !save.settings.voice; persist(); voiceBtn.innerHTML = save.settings.voice ? ICON.sound : ICON.mute; if (!save.settings.voice) stop(); } } });
   S.dots = h('div', { class: 'dots', 'aria-hidden': 'true' });
-  const readBtn = level.reading ? h('button', { class: 'ghost', on: { click: () => showReading(true) } }, '📜 Texto') : null;
+  const readBtn = level.reading ? h('button', { class: 'ghost round', 'aria-label': 'Volver a leer el texto', svg: ICON.scroll, on: { click: () => showReading(true) } }) : null;
   const bar = h('div', { class: 'bar' },
-    h('button', { class: 'ghost', on: { click: () => { stop(); nav.island(isl.id); } } }, '‹ Isla'),
+    h('button', { class: 'ghost round backbtn', 'aria-label': 'Volver a la isla', svg: ICON.back, on: { click: () => { stop(); nav.island(isl.id); } } }),
     h('span', { class: 'ttl' }, `${level.emoji || ''} ${level.title}`), readBtn, voiceBtn, S.dots);
   S.card = h('div', { class: 'card qcard', 'aria-live': 'polite' });
   S.bubble = h('div', { class: 'bubble' }, phrase('start'));
@@ -56,7 +57,7 @@ function showReading(again) {
   wrap.append(
     h('div', { class: 'ask' }, h('h2', {}, `${r.emoji || '📜'} ${r.title}`), spkBtn(parts, lang === 'en')),
     h('p', { class: 'reading' + (lang === 'en' ? ' en' : '') }, r.text),
-    r.es ? h('details', { class: 'small' }, h('summary', {}, '¿Qué significa? (en español)'), h('p', {}, r.es)) : null,
+    r.es ? h('details', { class: 'small' }, h('summary', {}, '¿Qué significa? (en español)'), h('p', {}, r.es)) : '',
     h('button', { class: 'pri big-btn', on: { click: () => { stop(); if (again) { modal?.remove(); } else question(); } } }, again ? 'Volver a la pregunta' : (r.kind === 'ficha' ? '¡Entendido! A jugar ›' : '¡Ya lo he leído! ›'))
   );
   let modal = null;
@@ -68,7 +69,7 @@ function showReading(again) {
     S.card.replaceWith(wrap); S.card = wrap;
     say('read', r.kind === 'ficha' ? 'Lee la ficha del tesoro y luego a jugar.' : phrase('read'));
   }
-  if (save.settings.voice && !again && save.settings.readQuestions) speak(parts);
+  if (save.settings.voice && !again) speak(parts);
 }
 
 // ---------- Preguntas ----------
@@ -79,10 +80,8 @@ function question() {
   const card = h('div', { class: 'card qcard', 'aria-live': 'polite' });
   S.card.replaceWith(card); S.card = card;
   S.answered = false;
-  const voice = [[q.q, 'es']];
-  if (q.en) voice.push([q.en, 'en']);
-  if (q.say) voice.push([q.say, q.sayLang || 'es']);
-  card.append(h('div', { class: 'ask' }, h('h2', {}, q.q), spkBtn(voice, !!q.en && !!q.listen)));
+  // Las preguntas se leen en pantalla; solo las de escuchar en inglés tienen audio.
+  card.append(h('div', { class: 'ask' }, h('h2', {}, q.q), q.listen ? spkBtn([[q.en, 'en']], true) : null));
   if (q.pic) card.append(h('div', { class: 'pic', 'aria-hidden': 'true' }, q.pic));
   if (q.picSvg) card.append(h('div', { class: 'pic', svg: q.picSvg }));
   if (q.show && !q.listen) {
@@ -95,12 +94,12 @@ function question() {
     card.append(show);
   }
   if (q.en && !q.listen && !q.show) card.append(h('div', { class: 'show en' }, q.en));
-  if (q.listen) card.append(h('button', { class: 'gold big-btn', on: { click: () => speak(q.en, 'en', true) } }, '🔊 Escuchar otra vez'));
+  if (q.listen) card.append(h('button', { class: 'gold big-btn', on: { click: () => speak(q.en, 'en', true) } }, h('span', { class: 'ic', svg: ICON.sound }), 'Escuchar otra vez'));
   S.tip = h('p', { class: 'tip', hidden: true });
   S.next = h('button', { class: 'pri big-btn', hidden: true, on: { click: nextQ } }, S.i + 1 < S.qs.length ? 'Siguiente ›' : 'Ver resultado ›');
   const body = (RENDER[q.t] || RENDER.mc)(q);
   card.append(body, S.tip, S.next);
-  if (save.settings.readQuestions) speak(voice);
+  if (q.listen) speak(q.en, 'en', true);
 }
 
 function finish(correct, q, shown) {
@@ -124,7 +123,7 @@ function finish(correct, q, shown) {
     say('ko');
     S.tip.className = 'tip bad';
     S.tip.textContent = (shown ? `La respuesta es: ${shown}. ` : '') + (q.e || '');
-    if (save.settings.voice) speak(S.tip.textContent);
+    if (save.settings.voice) speak(S.bubble.textContent);
   }
   S.tip.hidden = false; S.next.hidden = false;
   drawDots();
@@ -293,11 +292,11 @@ function end() {
   const unlocks = newUnlocks();
   persist(true);
 
-  const card = h('div', { class: 'card', role: 'dialog', 'aria-labelledby': 'etitle' });
+  const card = h('div', { class: 'card endcard', role: 'dialog', 'aria-labelledby': 'etitle' });
   const modal = h('div', { class: 'modal' }, card);
   const big = h('div', { class: 'bigstars', 'aria-label': `${stars} estrellas` });
-  for (let k = 0; k < 3; k++) big.append(h('span', { style: k < stars ? '' : 'color:rgba(128,128,128,.35)' }, '★'));
-  card.append(h('h2', { id: 'etitle' }, stars === 3 ? '¡Perfecto!' : stars ? '¡Nivel conquistado!' : '¡Casi lo tienes!'), big,
+  for (let k = 0; k < 3; k++) big.append(h('span', { class: k < stars ? '' : 'off' }, '★'));
+  card.append(h('h2', { id: 'etitle', class: 'banner' }, stars === 3 ? '¡Perfecto!' : stars ? '¡Nivel conquistado!' : '¡Casi lo tienes!'), big,
     h('p', {}, `Has acertado ${S.ok} de ${S.qs.length}.`));
   if (stars && res.first) {
     card.append(h('div', { class: 'trophy-big' }, piece.emoji), h('p', {}, h('b', {}, `¡Nueva pieza del tesoro: ${piece.name}!`)));
@@ -310,11 +309,11 @@ function end() {
     const m = C.treasure.medals[isl.id] || { emoji: '🏅', name: 'Medalla de la isla' };
     card.append(h('div', { class: 'trophy-big' }, m.emoji), h('p', {}, h('b', {}, `¡Has conquistado ${isl.name}! ${m.name}`)));
   }
-  for (const u of unlocks) card.append(h('p', { class: 'tip good' }, `🎁 ¡Nueva pieza para tu pirata: ${u.name}!`));
+  for (const u of unlocks) card.append(h('p', { class: 'tip good' }, `🎁 ¡Nuevo premio para tu pirata: ${u.name}! Póntelo tocando tu retrato en el mapa.`));
   const next = isl.levels[level.index + 1];
   const row = h('div', { class: 'erow' },
-    h('button', { on: { click: () => { modal.remove(); playLevel(S.nav.screen(), level, S.nav); } } }, '↻ Repetir'),
-    stars && next ? h('button', { class: 'pri', on: { click: () => { modal.remove(); playLevel(S.nav.screen(), next, S.nav); } } }, 'Siguiente nivel ›') : null,
+    h('button', { on: { click: () => { modal.remove(); playLevel(S.nav.screen(level), level, S.nav); } } }, h('span', { class: 'ic', svg: ICON.retry }), 'Repetir'),
+    stars && next ? h('button', { class: 'pri', on: { click: () => { modal.remove(); playLevel(S.nav.screen(next), next, S.nav); } } }, 'Siguiente nivel ›') : null,
     h('button', { class: stars && next ? '' : 'pri', on: { click: () => { modal.remove(); S.nav.island(isl.id); } } }, 'Volver a la isla'));
   card.append(row);
   document.body.append(modal);

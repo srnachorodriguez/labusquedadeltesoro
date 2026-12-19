@@ -8,7 +8,9 @@ export const native = {
   prefs: isNative ? registerPlugin('Preferences') : null,
   tts: isNative ? registerPlugin('TextToSpeech') : null,
   haptics: isNative ? registerPlugin('Haptics') : null,
-  app: isNative ? registerPlugin('App') : null
+  app: isNative ? registerPlugin('App') : null,
+  share: isNative ? registerPlugin('Share') : null,
+  clipboard: isNative ? registerPlugin('Clipboard') : null
 };
 
 export function vibrate(kind = 'light') {

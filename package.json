@@ -2,7 +2,7 @@
   "name": "el-tesoro-pirata",
   "version": "1.0.0",
   "private": true,
-  "description": "El tesoro pirata: app educativa para 2.º de Primaria (Andalucía, LOMLOE)",
+  "description": "La Búsqueda del Tesoro (2º Primaria): app educativa para 2.º de Primaria (Andalucía, LOMLOE)",
   "type": "module",
   "scripts": {
     "validate": "node tools/validate-content.mjs",
@@ -18,9 +18,11 @@
     "@capacitor-community/text-to-speech": "^9.0.0",
     "@capacitor/android": "^9.2.0",
     "@capacitor/app": "^9.0.2",
+    "@capacitor/clipboard": "^9.0.2",
     "@capacitor/core": "^9.2.0",
     "@capacitor/haptics": "^9.0.0",
-    "@capacitor/preferences": "^9.0.2"
+    "@capacitor/preferences": "^9.0.2",
+    "@capacitor/share": "^9.0.2"
   },
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",

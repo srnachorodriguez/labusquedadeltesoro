@@ -1,4 +1,4 @@
-# El tesoro pirata ⛵🏴‍☠️
+# La Búsqueda del Tesoro (2º Primaria) ⛵🏴‍☠️
 
 App educativa para Android dirigida a niños y niñas de **2.º de Primaria (7-8 años)**, basada en el currículo de Andalucía (LOMLOE). El niño navega en un barco pirata por un mapa de islas, conquista niveles, gana piezas del tesoro y medallas, y compara su tesoro con sus amigos mediante códigos.
 
@@ -15,7 +15,7 @@ Desarrollada por **Nacho Rodríguez, alias «el papá de Aitana»**.
 
 En total: **92 niveles, más de 1.200 preguntas escritas, 85 fichas y lecturas**, y ejercicios de Matemáticas generados sin fin (cada partida es distinta). Cada partida toma 8-10 preguntas al azar del banco del nivel.
 
-**Mecánicas:** lectura o ficha antes de jugar (con botón de escuchar), 8 tipos de ejercicio (opción múltiple, completar, verdadero/falso, ordenar sílabas/palabras, relacionar, teclado numérico, reloj analógico y monedas), 1-3 estrellas, pieza del tesoro por nivel (bronce, plata u oro según las estrellas), bandera en el nivel conquistado, banderas en las islas, medalla al completar una isla, piezas de pirata desbloqueables, 7 mascotas con nombre editable, creador de pirata con 8 capas, zona de padres con progreso, ajustes y límite de tiempo diario, modos claro/suave/oscuro y códigos de tesoro para comparar con amigos sin servidor.
+**Mecánicas:** lectura o ficha antes de jugar (con botón de escuchar), 8 tipos de ejercicio (opción múltiple, completar, verdadero/falso, ordenar sílabas/palabras, relacionar, teclado numérico, reloj analógico y monedas), 1-3 estrellas, pieza del tesoro por nivel (bronce, plata u oro según las estrellas), bandera en el nivel conquistado, banderas en las islas, medalla al completar una isla, galería de 10 piratas ilustrados con premios desbloqueables (marcos por medalla y compañeros por trofeos), 7 mascotas con nombre editable, zona de padres con progreso, ajustes y límite de tiempo diario, modos claro/suave/oscuro y códigos de tesoro con QR para comparar con amigos sin servidor (al volver a escanear el QR de un amigo se actualiza su tesoro; la cámara solo se usa para leer el QR y nada sale del móvil).
 
 ## Estructura
 
@@ -35,7 +35,7 @@ www/                     ← la app (HTML + CSS + JS sin empaquetador)
   content/               ← TODO el contenido, en JSON
     manifest.json        índice + contentVersion
     islands/*.json       una isla por archivo
-    avatar.json          piezas del pirata (SVG)
+    avatar.json          galería de piratas, marcos y compañeros
     mascots.json         mascotas y frases de ánimo
     treasure.json        piezas del tesoro y medallas
   audio/                 locuciones de ElevenLabs (opcional) + clips.json
@@ -58,7 +58,7 @@ npm run serve      # abre http://localhost:5173
 
 1. Sube esta carpeta a un repositorio (privado) de GitHub en la rama `main`.
 2. Cada vez que subas un cambio se ejecuta **Actions → Generar APK**. También puedes lanzarlo a mano con *Run workflow*.
-3. Cuando termine, descarga el artefacto **el-tesoro-pirata-apk**: dentro está `el-tesoro-pirata-debug.apk`.
+3. Cuando termine, descarga el artefacto **la-busqueda-del-tesoro-apk**: dentro está `la-busqueda-del-tesoro-debug.apk`.
 4. Pásalo al móvil o tablet e instálalo (Android pedirá permitir «instalar apps de origen desconocido»).
 
 Para un APK firmado (para Google Play o para actualizar sin desinstalar en varios dispositivos), crea un keystore y añade estos *secrets* al repositorio: `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD`.
@@ -86,19 +86,40 @@ Con el móvil conectado por USB y la **Depuración USB** activada (Ajustes → I
 powershell -ExecutionPolicy Bypass -File tools\instalar-android.ps1
 ```
 
-El script busca solo Node 24, el Android SDK (`ANDROID_HOME` o `%LOCALAPPDATA%\Android\Sdk`) y un JDK 21 (el de Android Studio vale), valida el contenido, hace `cap sync`, compila con Gradle, deja una copia en `dist\el-tesoro-pirata-debug.apk`, la instala con `adb` y abre la app. Opciones: `-SoloCompilar`, `-Limpio`, `-Dispositivo <serial>`, `-SinAbrir`.
+El script busca solo Node 24, el Android SDK (`ANDROID_HOME` o `%LOCALAPPDATA%\Android\Sdk`) y un JDK 21 (el de Android Studio vale), valida el contenido, hace `cap sync`, compila con Gradle, deja una copia en `dist\la-busqueda-del-tesoro-debug.apk`, la instala con `adb` y abre la app. Cada instalación **desinstala la versión anterior y borra sus datos**, para probar siempre desde la bienvenida. Opciones: `-ConservarDatos` (mantiene la partida), `-SoloCompilar`, `-Limpio`, `-Dispositivo <serial>`, `-SinAbrir`.
+
+## El mapa y las ilustraciones
+
+Las ilustraciones están en `www/img/` (hechas con Gemini a partir de los prompts del proyecto):
+
+- `img/map/mapa-vertical.webp` (móvil) y `mapa-horizontal.webp` (tablet en horizontal): fondo del mapa. Encima, la app dibuja una capa animada con los carteles de cada isla y su progreso, banderas de conquista, medallas, nubes, gaviotas, destellos del agua y el barco (`img/map/barco.webp`), que navega de isla en isla dejando estela.
+- `img/mascots/*.webp`: las 7 mascotas (en `content/mascots.json`, campo `img`; si falta, se usa el dibujo SVG).
+- `img/piratas/*.webp`: los 10 piratas elegibles (cuerpo entero) y su retrato redondo (`*-cara.webp`). `img/premios/`: marcos que se ganan con cada medalla y los compañeros de hombro (lorito con 10 trofeos, monito con 20). Todo se declara en `content/avatar.json`.
+- `img/islands/*.webp`: fondos de cada isla (pantalla de niveles y preguntas) y del cofre (`manifest.json` → `bg` de cada isla y `treasureBg`).
+
+Las posiciones sobre cada mapa están en `content/manifest.json` → `map.layouts`, en píxeles de la imagen: `x`, `y` (centro de la isla), `s` (tamaño de la zona táctil), `label` (desplazamiento del cartel) y `dock` (punto donde atraca el barco). Para ajustarlas, abre la app en el navegador con `?mapa` al final de la dirección: se ven las zonas táctiles y un barco fantasma en cada puerto. `npm run validate` comprueba que todas las islas tienen posición y que las imágenes existen.
+
+El barco navega siempre por el mar: `python tools/map-water.py` detecta el agua de cada mapa, guarda en el manifiesto una rejilla de casillas navegables (`water`) y calcula el punto de la playa donde atraca en cada isla (`dock`). La app busca la ruta más corta por esa rejilla y la suaviza. Con `--preview` deja en `dist/rutas-*.png` todas las rutas dibujadas. Necesita Python con `pillow numpy scipy`; solo hay que ejecutarlo si cambias un mapa o mueves una isla.
+
+Para cambiar una ilustración, sustituye el archivo por otro con el mismo nombre (mejor en WebP) y, si es un mapa, ajusta las posiciones y vuelve a ejecutar `tools/map-water.py`.
 
 ## La voz
 
 - La app usa el **motor de voz del propio Android** (funciona sin internet si el dispositivo tiene descargadas las voces de **español** e **inglés (Reino Unido)**). En *Zona de padres → Voces del dispositivo* se ve si están instaladas y hay un botón para instalarlas.
-- **Opcional, ElevenLabs:** genera locuciones con una voz más expresiva para las frases de las mascotas, las fichas y las lecturas (unos 26.000 caracteres; con `--all` también todas las preguntas, unos 92.000).
+- **ElevenLabs (voces fijas):** las preguntas no se leen en voz alta, se leen en pantalla. Todo lo demás que dice la app se genera una vez con ElevenLabs: frases de las mascotas, saludos, presentación, tutorial, fichas, lecturas y las palabras en inglés de los ejercicios de escuchar y relacionar (unos 28.500 caracteres).
 
-```bash
-ELEVENLABS_API_KEY=tu_clave node tools/elevenlabs.mjs --voice ID_VOZ_ES --voice-en ID_VOZ_EN --dry   # cuenta caracteres
-ELEVENLABS_API_KEY=tu_clave node tools/elevenlabs.mjs --voice ID_VOZ_ES --voice-en ID_VOZ_EN         # genera
+En PowerShell, desde la carpeta del proyecto:
+
+```powershell
+$env:ELEVENLABS_API_KEY = "tu_clave"            # ElevenLabs → Developers → API Keys
+node tools/elevenlabs.mjs --dry                   # solo cuenta caracteres, no gasta nada
+node tools/elevenlabs.mjs --voice ID_VOZ_ES --voice-en ID_VOZ_EN --nombre Aitana
+.\tools\instalar-android.ps1                     # compila e instala con los audios
 ```
 
-Los MP3 quedan en `www/audio/` y se incluyen en el siguiente APK. Lo que no tenga audio lo lee la voz del dispositivo. Volver a ejecutarlo solo genera lo que falta.
+- `ID_VOZ_ES` / `ID_VOZ_EN`: en *Voices*, abre la voz y copia su *Voice ID*. Para inglés conviene una voz británica.
+- `--nombre Aitana` genera también las 3 frases que dicen el nombre del niño o niña.
+- Los MP3 quedan en `www/audio/` y van dentro del APK, así que suenan sin internet. Lo que no tenga audio lo lee la voz del dispositivo. Volver a ejecutarlo solo genera lo que falta; si cambias un texto, solo se genera ese.
 
 ## Añadir o cambiar contenido
 

@@ -10,4 +10,4 @@ createServer(async (req, res) => {
   if (p.endsWith('/')) p += 'index.html';
   try { const data = await readFile(join(root, p)); res.writeHead(200, { 'Content-Type': types[extname(p)] || 'application/octet-stream' }); res.end(data); }
   catch { res.writeHead(404); res.end('No encontrado'); }
-}).listen(port, () => console.log(`El tesoro pirata en http://localhost:${port}`));
+}).listen(port, () => console.log(`La Búsqueda del Tesoro en http://localhost:${port}`));

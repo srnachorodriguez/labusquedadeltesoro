@@ -125,20 +125,74 @@ const SFX = {
 };
 export function sfx(name) { if (save.settings.sfx) try { SFX[name]?.(); } catch {} }
 
-// ---------- Música de fondo opcional (canción marinera sencilla) ----------
-let musicTimer = null, musicGain = null;
-const SONG = [[392, 1], [523, 1], [523, .5], [587, .5], [659, 1], [659, 1], [587, 1], [523, 1], [440, 1], [392, 1], [440, 1], [523, 1], [587, 2], [0, 1], [392, 1], [523, 1], [523, .5], [587, .5], [659, 1], [784, 1], [659, 1], [587, 1], [523, 1], [587, 1], [494, 1], [523, 2], [0, 2]];
+// ---------- Música de fondo: olas del mar tranquilas (generadas, sin archivos) ----------
+// Ruido marrón filtrado que sube y baja como el oleaje, en dos capas (izquierda/derecha) que se alternan,
+// con espuma suave en la cresta y, de vez en cuando, una nota larga y suave de fondo.
+let musicTimer = null, musicGain = null, sea = null;
+const PAD = [196, 220, 262, 294, 330, 392];   // pentatónica grave y tranquila
+function noiseBuffer(c, secs = 6) {
+  const b = c.createBuffer(2, c.sampleRate * secs, c.sampleRate);
+  for (let ch = 0; ch < 2; ch++) {
+    const d = b.getChannelData(ch); let last = 0;
+    for (let i = 0; i < d.length; i++) { last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02; d[i] = last * 3.5; }
+    const fade = c.sampleRate * 0.05;   // que el bucle no chasquee
+    for (let i = 0; i < fade; i++) { const k = i / fade; d[i] *= k; d[d.length - 1 - i] *= k; }
+  }
+  return b;
+}
+function seaLayers(c) {
+  const buf = noiseBuffer(c), white = c.createBuffer(1, c.sampleRate * 3, c.sampleRate), wd = white.getChannelData(0);
+  for (let i = 0; i < wd.length; i++) wd[i] = Math.random() * 2 - 1;
+  return [-0.45, 0.45].map(panV => {
+    const src = c.createBufferSource(); src.buffer = buf; src.loop = true; src.loopStart = Math.random();
+    const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 300; lp.Q.value = 0.4;
+    const g = c.createGain(); g.gain.value = 0.0001;
+    const foam = c.createBufferSource(); foam.buffer = white; foam.loop = true;
+    const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 2600; bp.Q.value = 0.6;
+    const fg = c.createGain(); fg.gain.value = 0.0001;
+    const pan = c.createStereoPanner ? c.createStereoPanner() : c.createGain();
+    if (pan.pan) pan.pan.value = panV;
+    src.connect(lp); lp.connect(g); g.connect(pan);
+    foam.connect(bp); bp.connect(fg); fg.connect(pan);
+    pan.connect(musicGain);
+    src.start(); foam.start();
+    return { lp, g, fg };
+  });
+}
+function wave(c, L) {
+  const t = c.currentTime + 0.05, rise = 2.6 + Math.random() * 1.6, fall = 4 + Math.random() * 2.5, peak = 0.55 + Math.random() * 0.35;
+  L.g.gain.cancelScheduledValues(t); L.lp.frequency.cancelScheduledValues(t); L.fg.gain.cancelScheduledValues(t);
+  L.g.gain.setTargetAtTime(peak, t, rise / 3);
+  L.g.gain.setTargetAtTime(0.06, t + rise, fall / 3);
+  L.lp.frequency.setTargetAtTime(900 + Math.random() * 500, t, rise / 3);
+  L.lp.frequency.setTargetAtTime(350, t + rise, fall / 3);
+  L.fg.gain.setTargetAtTime(0.05 * peak, t + rise * 0.8, 0.5);
+  L.fg.gain.setTargetAtTime(0.0001, t + rise + 0.6, fall / 4);
+  return rise + fall * 0.55;   // la siguiente ola empieza antes de que se retire esta
+}
+function padNote(c) {
+  const f = PAD[Math.floor(Math.random() * PAD.length)], t = c.currentTime + 0.1, len = 7;
+  for (const [mul, vol] of [[1, 0.05], [2, 0.012]]) {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = 'sine'; o.frequency.value = f * mul;
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 2.5); g.gain.linearRampToValueAtTime(0, t + len);
+    o.connect(g); g.connect(musicGain); o.start(t); o.stop(t + len + 0.1);
+  }
+}
 export function music(on = save.settings.music) {
   clearTimeout(musicTimer);
-  if (!on) { if (musicGain) musicGain.gain.value = 0; return; }
-  const c = ac(); if (!c) return;
-  if (!musicGain) { musicGain = c.createGain(); musicGain.connect(master); }
-  musicGain.gain.value = 0.18;
-  const beat = 0.32;
+  const c = on ? ac() : ctx;
+  if (!c) return;
+  if (!musicGain) { musicGain = c.createGain(); musicGain.gain.value = 0; musicGain.connect(master); }
+  musicGain.gain.cancelScheduledValues(c.currentTime);
+  musicGain.gain.setTargetAtTime(on ? 0.8 : 0, c.currentTime, on ? 1.2 : 0.3);
+  if (!on) return;
+  if (!sea) sea = seaLayers(c);
+  let i = 0;
   const loop = () => {
-    let t = 0;
-    for (const [f, d] of SONG) { if (f) { tone(f, t, d * beat * 0.95, 'triangle', 0.25, musicGain); tone(f / 2, t, d * beat * 0.6, 'sine', 0.12, musicGain); } t += d * beat; }
-    musicTimer = setTimeout(loop, t * 1000 + 600);
+    const next = wave(c, sea[i++ % 2]);
+    if (Math.random() < 0.35) padNote(c);
+    musicTimer = setTimeout(loop, next * 1000);
   };
   loop();
 }
