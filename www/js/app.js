@@ -2,7 +2,7 @@
 import { h, $, starsEl, rand, today, hash, SPEAKER_SVG } from './util.js';
 import { C, loadContent, islandStats, globalStats, isUnlocked, zoneOf } from './content.js';
 import { save, load, persist, resetAll, tickPlaytime, playedTodayMin } from './store.js';
-import { speak, stop, sfx, music, loadClips, langStatus, openTtsInstall } from './audio.js';
+import { speak, stop, sfx, music, audioRunning, loadClips, langStatus, openTtsInstall } from './audio.js';
 import { native } from './platform.js';
 import { renderMap } from './map.js';
 import { playLevel } from './game.js';
@@ -669,7 +669,12 @@ async function boot() {
   else if (limitReached()) restScreen();
   else { home(); setTimeout(() => save.tutorialSeen ? speak(phrase('hello')) : tutorial(), 700); }
   // Música: los navegadores exigen un toque antes de sonar
-  addEventListener('pointerdown', () => music(), { once: true });
+  // En pantallas táctiles el primer toque válido es al levantar el dedo: se reintenta hasta que suene
+  const startMusic = () => {
+    if (audioRunning() || !save.settings.music) return ['pointerup', 'touchend', 'click', 'keydown'].forEach(ev => removeEventListener(ev, startMusic, true));
+    music();
+  };
+  ['pointerup', 'touchend', 'click', 'keydown'].forEach(ev => addEventListener(ev, startMusic, true));
   setInterval(() => {
     if (document.hidden || !save.profile || currentName === 'rest' || currentName === 'parents') return;
     tickPlaytime(30);

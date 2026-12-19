@@ -163,10 +163,10 @@ function wave(c, L) {
   const t = c.currentTime + 0.05, rise = 2.6 + Math.random() * 1.6, fall = 4 + Math.random() * 2.5, peak = 0.55 + Math.random() * 0.35;
   L.g.gain.cancelScheduledValues(t); L.lp.frequency.cancelScheduledValues(t); L.fg.gain.cancelScheduledValues(t);
   L.g.gain.setTargetAtTime(peak, t, rise / 3);
-  L.g.gain.setTargetAtTime(0.06, t + rise, fall / 3);
-  L.lp.frequency.setTargetAtTime(900 + Math.random() * 500, t, rise / 3);
-  L.lp.frequency.setTargetAtTime(350, t + rise, fall / 3);
-  L.fg.gain.setTargetAtTime(0.05 * peak, t + rise * 0.8, 0.5);
+  L.g.gain.setTargetAtTime(0.14, t + rise, fall / 3);
+  L.lp.frequency.setTargetAtTime(1300 + Math.random() * 700, t, rise / 3);
+  L.lp.frequency.setTargetAtTime(520, t + rise, fall / 3);
+  L.fg.gain.setTargetAtTime(0.1 * peak, t + rise * 0.8, 0.5);
   L.fg.gain.setTargetAtTime(0.0001, t + rise + 0.6, fall / 4);
   return rise + fall * 0.55;   // la siguiente ola empieza antes de que se retire esta
 }
@@ -179,13 +179,14 @@ function padNote(c) {
     o.connect(g); g.connect(musicGain); o.start(t); o.stop(t + len + 0.1);
   }
 }
+export const audioRunning = () => ctx?.state === 'running';
 export function music(on = save.settings.music) {
   clearTimeout(musicTimer);
   const c = on ? ac() : ctx;
   if (!c) return;
   if (!musicGain) { musicGain = c.createGain(); musicGain.gain.value = 0; musicGain.connect(master); }
   musicGain.gain.cancelScheduledValues(c.currentTime);
-  musicGain.gain.setTargetAtTime(on ? 0.8 : 0, c.currentTime, on ? 1.2 : 0.3);
+  musicGain.gain.setTargetAtTime(on ? 1.7 : 0, c.currentTime, on ? 1.2 : 0.3);
   if (!on) return;
   if (!sea) sea = seaLayers(c);
   let i = 0;
