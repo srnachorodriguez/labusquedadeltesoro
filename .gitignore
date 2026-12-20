@@ -10,3 +10,6 @@ dist/
 *.keystore
 .env
 __pycache__/
+
+# Firma propia (la clave vive en Documentos, fuera del proyecto)
+android/keystore.properties

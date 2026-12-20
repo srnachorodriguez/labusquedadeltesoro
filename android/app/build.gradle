@@ -7,6 +7,11 @@ def junitVersion = rootProject.ext.junitVersion
 def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
+// Firma propia: tools/instalar-android.ps1 crea la clave y android/keystore.properties (no se sube a git)
+def firmaFile = rootProject.file('keystore.properties')
+def firma = new Properties()
+if (firmaFile.exists()) { firmaFile.withInputStream { firma.load(it) } }
+
 android {
     namespace = "es.eltesoropirata.app"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -22,9 +27,20 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        release {
+            if (firmaFile.exists()) {
+                storeFile file(firma['storeFile'])
+                storePassword firma['storePassword']
+                keyAlias firma['keyAlias']
+                keyPassword firma['keyPassword']
+            }
+        }
+    }
     buildTypes {
         release {
-            minifyEnabled true
+            if (firmaFile.exists()) { signingConfig signingConfigs.release }
+            minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }

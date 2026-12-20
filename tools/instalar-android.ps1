@@ -12,6 +12,11 @@
     -ConservarDatos No borra la partida guardada. Sin esta opcion, cada instalacion
                     desinstala la app anterior y borra sus datos para probar desde cero.
 
+  Firma:
+    La primera vez crea tu clave propia en Documentos\La Busqueda del Tesoro - clave
+    (con la contrasena en un .txt al lado). GUARDA UNA COPIA DE ESA CARPETA: sin ella
+    no se pueden publicar actualizaciones que se instalen encima de la version anterior.
+
   Requisitos:
     - Node.js 24 o superior (https://nodejs.org)
     - Android SDK (Android Studio lo instala en %LOCALAPPDATA%\Android\Sdk)
@@ -105,20 +110,57 @@ Ejecutar "npx.cmd" @("cap", "sync", "android")
 $sdkEscapado = $sdk.Replace("\", "\\").Replace(":", "\:")
 Set-Content -Path "android\local.properties" -Value "sdk.dir=$sdkEscapado" -Encoding ASCII
 
+# ---------------------------------------------------------------- Clave propia para firmar
+$props = "android\keystore.properties"
+if (-not (Test-Path $props)) {
+  Paso "Creando tu clave propia para firmar la app (solo la primera vez)"
+  $docs = [Environment]::GetFolderPath("MyDocuments"); if (-not $docs) { $docs = $HOME }
+  $carpetaClave = Join-Path $docs "La Busqueda del Tesoro - clave"
+  $clave = Join-Path $carpetaClave "la-busqueda-del-tesoro.keystore"
+  $txt = Join-Path $carpetaClave "CONTRASENA - no borrar.txt"
+  New-Item -ItemType Directory -Force -Path $carpetaClave | Out-Null
+  if (Test-Path $clave) {
+    if (-not (Test-Path $txt)) { Fallo "Existe $clave pero no su contrasena ($txt). Recupera ese archivo de tu copia de seguridad." }
+    $pass = ((Get-Content $txt | Where-Object { $_ -match '^Contrasena: ' }) -replace '^Contrasena: ', '').Trim()
+    Ok "Uso la clave que ya tenias en $carpetaClave"
+  } else {
+    $abc = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789'.ToCharArray()
+    $bytes = New-Object byte[] 24
+    [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
+    $pass = -join ($bytes | ForEach-Object { $abc[$_ % $abc.Length] })
+    $keytool = Join-Path $jdk "bin\keytool.exe"
+    & $keytool -genkeypair -keystore $clave -storetype PKCS12 -alias tesoro -keyalg RSA -keysize 2048 -validity 10000 `
+      -storepass $pass -keypass $pass -dname "CN=La Busqueda del Tesoro, O=Nacho Rodriguez, C=ES" 2>&1 | Out-Null
+    if (-not (Test-Path $clave)) { Fallo "keytool no ha podido crear la clave." }
+    Set-Content -Path $txt -Encoding UTF8 -Value @(
+      "Clave de firma de La Busqueda del Tesoro",
+      "Archivo: la-busqueda-del-tesoro.keystore   Alias: tesoro",
+      "Contrasena: $pass",
+      "",
+      "GUARDA UNA COPIA DE ESTA CARPETA (USB, nube...). Si se pierde, las nuevas versiones",
+      "no se podran instalar encima de las anteriores y las familias perderian su progreso.")
+    Ok "Clave creada en $carpetaClave"
+    Write-Host "    IMPORTANTE: guarda una copia de esa carpeta en un sitio seguro." -ForegroundColor Yellow
+  }
+  # Properties de Java: barras normales y caracteres no ASCII como \uXXXX (por si la carpeta lleva tildes)
+  $ruta = -join ($clave.Replace("\", "/").ToCharArray() | ForEach-Object { if ([int]$_ -gt 127) { '\u{0:x4}' -f [int]$_ } else { $_ } })
+  Set-Content -Path $props -Encoding ASCII -Value @("storeFile=$ruta", "storePassword=$pass", "keyAlias=tesoro", "keyPassword=$pass")
+}
+
 # ---------------------------------------------------------------- Compilar
-Paso "Compilando el APK (la primera vez tarda varios minutos)"
+Paso "Compilando el APK firmado (la primera vez tarda varios minutos)"
 Push-Location android
 try {
   if ($Limpio) { Ejecutar ".\gradlew.bat" @("clean") }
-  Ejecutar ".\gradlew.bat" @("assembleDebug")
+  Ejecutar ".\gradlew.bat" @("assembleRelease")
 } finally { Pop-Location }
 
-$apk = "android\app\build\outputs\apk\debug\app-debug.apk"
+$apk = "android\app\build\outputs\apk\release\app-release.apk"
 if (-not (Test-Path $apk)) { Fallo "No se ha generado $apk" }
 New-Item -ItemType Directory -Force -Path "dist" | Out-Null
-Copy-Item $apk "dist\la-busqueda-del-tesoro-debug.apk" -Force
+Copy-Item $apk "dist\la-busqueda-del-tesoro.apk" -Force
 $mb = [math]::Round((Get-Item $apk).Length / 1MB, 1)
-Ok "APK listo: dist\la-busqueda-del-tesoro-debug.apk ($mb MB)"
+Ok "APK listo: dist\la-busqueda-del-tesoro.apk ($mb MB)"
 # Copia para la web de descarga (carpeta docs): súbela con la web cuando quieras publicar esta versión
 Copy-Item $apk "docs\la-busqueda-del-tesoro.apk" -Force
 

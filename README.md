@@ -86,7 +86,7 @@ Con el móvil conectado por USB y la **Depuración USB** activada (Ajustes → I
 powershell -ExecutionPolicy Bypass -File tools\instalar-android.ps1
 ```
 
-El script busca solo Node 24, el Android SDK (`ANDROID_HOME` o `%LOCALAPPDATA%\Android\Sdk`) y un JDK 21 (el de Android Studio vale), valida el contenido, hace `cap sync`, compila con Gradle, deja una copia en `dist\la-busqueda-del-tesoro-debug.apk`, la instala con `adb` y abre la app. Cada instalación **desinstala la versión anterior y borra sus datos**, para probar siempre desde la bienvenida. Opciones: `-ConservarDatos` (mantiene la partida), `-SoloCompilar`, `-Limpio`, `-Dispositivo <serial>`, `-SinAbrir`.
+El script busca solo Node 24, el Android SDK (`ANDROID_HOME` o `%LOCALAPPDATA%\Android\Sdk`) y un JDK 21 (el de Android Studio vale), valida el contenido, hace `cap sync`, compila con Gradle una versión firmada con tu clave propia, deja una copia en `dist\la-busqueda-del-tesoro.apk` y otra en `docs\` (para la web), la instala con `adb` y abre la app. Cada instalación **desinstala la versión anterior y borra sus datos**, para probar siempre desde la bienvenida. La primera vez crea la clave en `Documentos\La Busqueda del Tesoro - clave` con su contraseña al lado: **guarda una copia de esa carpeta**, porque sin ella las nuevas versiones no se instalan encima de las anteriores. Opciones: `-ConservarDatos` (mantiene la partida), `-SoloCompilar`, `-Limpio`, `-Dispositivo <serial>`, `-SinAbrir`.
 
 ## El mapa y las ilustraciones
 
