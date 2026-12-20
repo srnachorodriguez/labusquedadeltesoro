@@ -51,7 +51,7 @@
       </div>
       <div class="qr">
         <div class="box" id="qr" role="img" aria-label="Código QR para abrir esta página en el móvil"></div>
-        ¿Estás en el ordenador? Escanea con el móvil.
+        <p>¿Estás en el ordenador?<br>Escanea con el móvil.</p>
       </div>
     </div>
   </section>
@@ -63,7 +63,7 @@
         <div class="feat"><span class="e">📚</span><div><h3>Lengua</h3><p>Ortografía, gramática, vocabulario y lecturas cortas con preguntas.</p></div></div>
         <div class="feat"><span class="e">🔢</span><div><h3>Matemáticas</h3><p>Números hasta el 999, sumas y restas, problemas, medidas y geometría.</p></div></div>
         <div class="feat"><span class="e">🌋</span><div><h3>Naturaleza</h3><p>Seres vivos, el cuerpo, el agua, el paisaje y la vida en sociedad.</p></div></div>
-        <div class="feat"><span class="e">🇬🇧</span><div><h3>Inglés</h3><p>Vocabulario y frases con voz británica: escucha y repite.</p></div></div>
+        <div class="feat"><span class="e flag"><svg viewBox="0 0 60 30" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><clipPath id="ukc"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0 60,30M60,0 0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 60,30M60,0 0,30" clip-path="url(#ukc)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></svg></span><div><h3>Inglés</h3><p>Vocabulario y frases con voz británica: escucha y repite.</p></div></div>
         <div class="feat"><span class="e">🏴‍☠️</span><div><h3>Tu propio pirata</h3><p>12 piratas, marcos, mascotas y un cofre que se llena de tesoros.</p></div></div>
         <div class="feat"><span class="e">🤝</span><div><h3>Amigos sin internet</h3><p>Compara tu tesoro con amigos escaneando su QR o con un mensaje.</p></div></div>
         <div class="feat"><span class="e">🔒</span><div><h3>Zona de padres</h3><p>Progreso, fallos frecuentes, límite de tiempo diario y PIN.</p></div></div>
@@ -74,11 +74,20 @@
 
   <section class="wrap">
     <h2 class="center" style="color:#fff;text-shadow:0 3px 0 var(--deep)">🏝️ Así es por dentro</h2>
-    <div class="shots">
+    <div class="carousel">
+    <button class="nav prev" type="button" aria-label="Capturas anteriores">‹</button>
+    <div class="shots" id="shots">
       <figure><img src="img/captura-home.webp" alt="" width="520" height="1125"><figcaption>Navega entre las islas</figcaption></figure>
       <figure><img src="img/captura-isl.webp" alt="" width="520" height="1125"><figcaption>Cada isla, su camino</figcaption></figure>
       <figure><img src="img/captura-play.webp" alt="" width="520" height="1125"><figcaption>Preguntas a su ritmo</figcaption></figure>
+      <figure><img src="img/captura-ingles.webp" alt="" width="520" height="1125" loading="lazy"><figcaption>Inglés: escucha y elige</figcaption></figure>
+      <figure><img src="img/captura-nivel.webp" alt="" width="520" height="1125" loading="lazy"><figcaption>¡Nivel superado!</figcaption></figure>
       <figure><img src="img/captura-tre.webp" alt="" width="520" height="1125"><figcaption>Medallas y tesoros</figcaption></figure>
+      <figure><img src="img/captura-pirata.webp" alt="" width="520" height="1125" loading="lazy"><figcaption>Elige tu pirata</figcaption></figure>
+      <figure><img src="img/captura-amigos.webp" alt="" width="520" height="1125" loading="lazy"><figcaption>Duelo con amigos</figcaption></figure>
+      <figure><img src="img/captura-padres.webp" alt="" width="520" height="1125" loading="lazy"><figcaption>Zona de padres</figcaption></figure>
+    </div>
+    <button class="nav next" type="button" aria-label="Más capturas">›</button>
     </div>
   </section>
 
@@ -172,7 +181,6 @@
         <h2>Contacto</h2>
         <p>¿Has encontrado un error en una pregunta, tienes una idea para la app o problemas para instalarla? Escríbenos, nos encanta leer a las familias y a los profes.</p>
         <a class="btn gold" href="mailto:labusquedadeltesoro2primaria@gmail.com?subject=La%20B%C3%BAsqueda%20del%20Tesoro">✉️ Escribir un correo</a>
-        <p class="mail">labusquedadeltesoro2primaria@gmail.com</p>
       </div>
     </div>
   </section>
@@ -199,6 +207,11 @@
   const VERSION = '1.0.0';
 
   import qrcode from './js/qrcode.js';
+  const shots = document.getElementById('shots');
+  const navs = document.querySelectorAll('.carousel .nav');
+  const upd = () => { navs[0].disabled = shots.scrollLeft < 8; navs[1].disabled = shots.scrollLeft + shots.clientWidth > shots.scrollWidth - 8; };
+  navs.forEach((b, k) => b.addEventListener('click', () => shots.scrollBy({ left: (k ? 1 : -1) * shots.clientWidth * 0.8, behavior: 'smooth' })));
+  shots.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
   document.getElementById('apk').href = APK_URL;
   document.querySelectorAll('#paypal2').forEach(a => { a.href = PAYPAL_URL; });
   document.querySelectorAll('#ver, .ver').forEach(e => { e.textContent = VERSION; });
