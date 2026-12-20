@@ -13,7 +13,8 @@
                     desinstala la app anterior y borra sus datos para probar desde cero.
 
   Firma:
-    La primera vez crea tu clave propia en Documentos\La Busqueda del Tesoro - clave
+    La primera vez crea tu clave propia en la carpeta "La Busqueda del Tesoro - clave",
+    al lado de la carpeta del proyecto
     (con la contrasena en un .txt al lado). GUARDA UNA COPIA DE ESA CARPETA: sin ella
     no se pueden publicar actualizaciones que se instalen encima de la version anterior.
 
@@ -114,11 +115,12 @@ Set-Content -Path "android\local.properties" -Value "sdk.dir=$sdkEscapado" -Enco
 $props = "android\keystore.properties"
 if (-not (Test-Path $props)) {
   Paso "Creando tu clave propia para firmar la app (solo la primera vez)"
-  $docs = [Environment]::GetFolderPath("MyDocuments"); if (-not $docs) { $docs = $HOME }
-  $carpetaClave = Join-Path $docs "La Busqueda del Tesoro - clave"
+  # Junto a la carpeta del proyecto (fuera de git). En Documentos, Windows a veces bloquea la escritura.
+  $carpetaClave = Join-Path (Split-Path (Get-Location).Path -Parent) "La Busqueda del Tesoro - clave"
   $clave = Join-Path $carpetaClave "la-busqueda-del-tesoro.keystore"
   $txt = Join-Path $carpetaClave "CONTRASENA - no borrar.txt"
   New-Item -ItemType Directory -Force -Path $carpetaClave | Out-Null
+  if (-not (Test-Path $carpetaClave)) { Fallo "No he podido crear la carpeta $carpetaClave" }
   if ((Test-Path $clave) -and -not (Test-Path $txt)) {
     # Clave a medio crear (sin contrasena guardada): no sirve, se aparta y se crea otra
     Rename-Item $clave ("la-busqueda-del-tesoro.sin-contrasena-" + (Get-Date -Format "yyyyMMdd-HHmmss") + ".keystore")
