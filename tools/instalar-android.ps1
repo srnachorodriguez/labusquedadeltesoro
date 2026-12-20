@@ -119,6 +119,8 @@ New-Item -ItemType Directory -Force -Path "dist" | Out-Null
 Copy-Item $apk "dist\la-busqueda-del-tesoro-debug.apk" -Force
 $mb = [math]::Round((Get-Item $apk).Length / 1MB, 1)
 Ok "APK listo: dist\la-busqueda-del-tesoro-debug.apk ($mb MB)"
+# Copia para la web de descarga (carpeta docs): súbela con la web cuando quieras publicar esta versión
+Copy-Item $apk "docs\la-busqueda-del-tesoro.apk" -Force
 
 if ($SoloCompilar) { exit 0 }
 

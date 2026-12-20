@@ -204,7 +204,7 @@
     "paypal": "https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES"
   },
   "friends": {
-    "info": "Dirección web de la página amigo.html (carpeta web-amigos). Si está vacía, el enlace compartido usa labusqueda://, que solo se puede pegar en la app.",
+    "info": "Dirección de la página amigo.html de la web (carpeta docs, publicada con GitHub Pages), por ejemplo https://USUARIO.github.io/REPO/amigo.html. Si está vacía, el enlace compartido usa labusqueda://, que WhatsApp no deja tocar.",
     "linkBase": ""
   }
 }
