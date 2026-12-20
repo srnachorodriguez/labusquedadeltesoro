@@ -134,11 +134,15 @@ if (-not (Test-Path $props)) {
     $keytool = Join-Path $jdk "bin\keytool.exe"
     # keytool escribe sus avisos por la salida de error: que PowerShell no los tome por un fallo
     $antes = $ErrorActionPreference; $ErrorActionPreference = "Continue"
-    & $keytool -genkeypair -keystore $clave -storetype PKCS12 -alias tesoro -keyalg RSA -keysize 2048 -validity 10000 `
-      -storepass $pass -keypass $pass -dname "CN=La Busqueda del Tesoro, O=Nacho Rodriguez, C=ES" 2>$null | Out-Null
+    if (-not (Test-Path $keytool)) { Fallo "No encuentro keytool en $keytool" }
+    $salida = & $keytool -genkeypair -keystore $clave -storetype PKCS12 -alias tesoro -keyalg RSA -keysize 2048 -validity 10000 `
+      -storepass $pass -dname "CN=La Busqueda del Tesoro, O=Nacho Rodriguez, C=ES" -noprompt 2>&1 | ForEach-Object { "$_" }
     $codigo = $LASTEXITCODE
     $ErrorActionPreference = $antes
-    if ($codigo -ne 0 -or -not (Test-Path $clave)) { Fallo "keytool no ha podido crear la clave." }
+    if ($codigo -ne 0 -or -not (Test-Path $clave)) {
+      $salida | ForEach-Object { Write-Host "    $_" -ForegroundColor Yellow }
+      Fallo "keytool no ha podido crear la clave (codigo $codigo) en $clave"
+    }
     Set-Content -Path $txt -Encoding UTF8 -Value @(
       "Clave de firma de La Busqueda del Tesoro",
       "Archivo: la-busqueda-del-tesoro.keystore   Alias: tesoro",
