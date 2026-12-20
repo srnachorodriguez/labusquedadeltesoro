@@ -154,3 +154,14 @@ footer{padding:0 0 40px;scroll-margin-top:96px}
 .faqh:first-of-type{margin-top:8px}
 @media (prefers-reduced-motion:reduce){.credits .heart{animation:none}}
 .center{text-align:center}
+
+/* Android, iPhone o las dos opciones en el ordenador */
+.dlbtns{display:flex;flex-wrap:wrap;gap:12px}
+.btn.ios{background:linear-gradient(#3a3a42,#16161a);color:#fff;border-color:#000;box-shadow:0 5px 0 #000}
+.btn.ios svg{width:26px;height:26px}
+.note.warn{background:#fff3cd;border-radius:14px;padding:10px 14px}
+html[data-os="ios"] #apk,html[data-os="ios"] [data-os="android"],html[data-os="ios"] #instalar{display:none}
+html[data-os="android"] #ios,html[data-os="android"] [data-os="ios"],html[data-os="android"] #iphone{display:none}
+.mock .sbar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:10px 6px 14px;background:#f2f2f5;border-top:1px solid #ddd;font-size:18px}
+.mock .sbar .share{border-radius:10px;padding:0 8px}
+@media (max-width:640px){.dlbtns{justify-content:center}}

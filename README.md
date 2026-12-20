@@ -99,6 +99,21 @@ Todas las versiones se firman con la **misma clave propia** (carpeta `La Busqued
 
 La carpeta `docs/` es la web pública, publicada con GitHub Pages desde la rama `main` en **https://labusquedadeltesoro.com** (con HTTPS). Tiene la portada con capturas y descarga del APK, la guía de instalación, preguntas frecuentes, el donativo, la política de privacidad (`privacidad.html`) y `amigo.html`, la página que abren los enlaces de «Compartir mi tesoro» por WhatsApp. Al compartir la web se muestra una vista previa con el mapa de islas (`img/compartir-islas.jpg`). El script de Windows copia cada APK nuevo a `docs/la-busqueda-del-tesoro.apk`; para publicarlo basta con subir el cambio a GitHub. Más detalles en `docs/LEEME.md`.
 
+## Versión para iPhone y iPad (web instalable)
+
+En iPhone la app no se instala desde la App Store: es una **web instalable** que se abre en Safari desde `https://labusquedadeltesoro.com/jugar/`, se añade a la pantalla de inicio y funciona como una app, a pantalla completa y sin internet. Es la misma app de `www/`, sin cambios: en el navegador, la voz usa la del sistema y el guardado usa el almacenamiento del navegador.
+
+```bash
+npm run web         # valida el contenido y genera docs/jugar/ (copia de www/ + manifiesto + iconos + service worker)
+npm run serve:web   # sirve docs/ en http://localhost:8080: la web de descarga y /jugar/
+```
+
+- `tools/build-web.mjs` copia `www/` a `docs/jugar/`, añade `manifest.webmanifest`, los iconos de `web/icons/` y un `sw.js` que guarda los ~23 MB de la app en el dispositivo la primera vez. Cada vez que se genera, el service worker lleva una huella nueva y los iPhone se actualizan solos al abrir la app con internet.
+- Hay que volver a ejecutar `npm run web` siempre que cambie algo de `www/` (contenido, audios, imágenes) y subir `docs/jugar/` con el resto de la web.
+- La web de descarga (`docs/index.html`) detecta el sistema: en Android muestra el APK, en iPhone el botón «Jugar en iPhone o iPad» y la guía de tres pasos, y en el ordenador las dos opciones con el QR.
+- En iPhone, el enlace de amigo (`amigo.html`) copia la invitación para pegarla en la app, porque una app de la pantalla de inicio no se puede abrir desde un enlace.
+- Para probar desde un iPhone en la misma wifi vale la dirección «En la wifi» que muestra `npm run serve:web`, pero sin HTTPS el modo sin internet y la cámara no funcionan. Para probarlo todo, abre un túnel con HTTPS, por ejemplo `cloudflared tunnel --url http://localhost:8080`, y usa en el iPhone la dirección `https://…trycloudflare.com` que muestra.
+
 ## El mapa y las ilustraciones
 
 Las ilustraciones están en `www/img/` (hechas con Gemini a partir de los prompts del proyecto):

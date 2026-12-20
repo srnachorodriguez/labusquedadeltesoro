@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>La Búsqueda del Tesoro (2º Primaria) · App educativa gratis para Android</title>
-<meta name="description" content="App educativa pirata para niños y niñas de 2º de Primaria: Lengua, Matemáticas, Naturaleza e Inglés del currículo de Andalucía. Gratis, sin anuncios y sin internet.">
+<title>La Búsqueda del Tesoro (2º Primaria) · App educativa gratis para Android y iPhone</title>
+<meta name="description" content="App educativa pirata para niños y niñas de 2º de Primaria: Lengua, Matemáticas, Naturaleza e Inglés del currículo de Andalucía. Gratis, sin anuncios y sin internet. Para Android y iPhone.">
 <meta property="og:title" content="La Búsqueda del Tesoro (2º Primaria)">
 <meta property="og:description" content="Aprende jugando con piratas: Lengua, Matemáticas, Naturaleza e Inglés. Gratis y sin anuncios.">
 <meta property="og:image" content="https://labusquedadeltesoro.com/img/compartir-islas.jpg">
@@ -52,17 +52,25 @@
     <div class="card dl">
       <div>
         <h2>⚓ Descargar la app</h2>
-        <p>Gratis, sin anuncios y sin compras. Funciona sin internet una vez instalada.</p>
+        <p>Gratis, sin anuncios y sin compras. Funciona sin internet una vez instalada. Para <b>Android</b> y para <b>iPhone y iPad</b>.</p>
+        <div class="dlbtns">
         <a class="btn pri big" id="apk" href="#" download>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22a11.4 11.4 0 0 0-9.84 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
           Descargar para Android
         </a>
-        <div class="meta"><span class="pill">Versión <span id="ver">1.0.0</span></span><span class="pill">Unos 35 MB</span><span class="pill">Android 8 o superior</span></div>
-        <p class="note">📱 Descárgala desde el móvil o la tablet donde vaya a jugar. Al instalarla, Android hará un par de preguntas de seguridad: <a href="#instalar">aquí te explicamos cada paso</a>.</p>
+        <a class="btn ios big" id="ios" href="#iphone">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C7 7.3 5.5 8.2 4.7 9.6c-1.7 2.9-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.1.8c1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7 0 0-2.6-1-2.9-4zM14.2 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+          Jugar en iPhone o iPad
+        </a>
+        </div>
+        <div class="meta"><span class="pill">Versión <span id="ver">1.0.0</span></span><span class="pill">Unos 35 MB</span><span class="pill" data-os="android">Android 8 o superior</span><span class="pill" data-os="ios">iPhone y iPad con iOS 16.4 o superior</span></div>
+        <p class="note" data-os="android">📱 Descárgala desde el móvil o la tablet donde vaya a jugar. Al instalarla, Android hará un par de preguntas de seguridad: <a href="#instalar">aquí te explicamos cada paso</a>.</p>
+        <p class="note" data-os="ios">📱 En iPhone no se descarga ningún archivo: se añade a la pantalla de inicio desde Safari y funciona como una app, también sin internet. <a href="#iphone">Son tres pasos</a>.</p>
+        <p class="note warn" id="safari" hidden>⚠️ Estás viendo esta página dentro de otra app. Para añadirla a la pantalla de inicio, ábrela en <b>Safari</b>: toca el botón de compartir o los tres puntos y elige «Abrir en Safari».</p>
       </div>
       <div class="qr">
         <div class="box" id="qr" role="img" aria-label="Código QR para abrir esta página en el móvil"></div>
-        <p>¿Estás en el ordenador?<br>Escanea con el móvil.</p>
+        <p>¿Estás en el ordenador?<br>Escanea con el móvil<br>Android o iPhone.</p>
       </div>
     </div>
   </section>
@@ -104,7 +112,7 @@
 
   <section class="wrap" id="instalar">
     <div class="card">
-      <h2>🧭 Cómo instalarla, paso a paso</h2>
+      <h2>🧭 Cómo instalarla en Android, paso a paso</h2>
       <p>La app no está en Google Play, así que se instala descargando el archivo. Son cuatro toques. Los avisos de Android son normales con cualquier app que no viene de la tienda. Los dibujos son orientativos: según la marca del móvil, los textos pueden cambiar un poco.</p>
       <div class="steps">
         <div class="step">
@@ -152,6 +160,49 @@
     </div>
   </section>
 
+  <section class="wrap" id="iphone">
+    <div class="card">
+      <h2>🍎 Cómo tenerla en iPhone o iPad</h2>
+      <p>En iPhone la app se añade a la pantalla de inicio desde <b>Safari</b>. Queda un icono como el de cualquier app, se abre a pantalla completa y, tras la primera vez, funciona sin internet. No hace falta App Store ni cuenta.</p>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>Ábrela en Safari</h3>
+            <ul><li>Desde el iPhone o iPad, toca <b>«Abrir el juego»</b>. Tiene que ser en <b>Safari</b>.</li><li>Si llegaste desde WhatsApp u otra app, toca el botón de compartir o los tres puntos y elige <b>«Abrir en Safari»</b>.</li></ul>
+            <p><a class="btn ios" href="jugar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C7 7.3 5.5 8.2 4.7 9.6c-1.7 2.9-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.1.8c1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7 0 0-2.6-1-2.9-4zM14.2 5.6c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg> Abrir el juego</a></p>
+          </div>
+          <div class="mock" aria-hidden="true"><div class="scr"><div class="sb"></div>
+            <div class="row" style="margin-top:16px"><span><b>labusquedadeltesoro.com/jugar</b></span></div>
+            <div class="sbar"><span>‹</span><span>›</span><span class="hl share">⬆︎</span><span>📖</span><span>⧉</span></div>
+          </div></div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>Toca «Compartir»</h3>
+            <ul><li>Toca el botón de <b>compartir</b>: el cuadrado con una flecha hacia arriba. En iPhone está abajo; en iPad, arriba.</li><li>Baja en la lista y toca <b>«Añadir a pantalla de inicio»</b>.</li></ul>
+          </div>
+          <div class="mock" aria-hidden="true"><div class="scr"><div class="sb"></div>
+            <div class="row" style="margin-top:16px"><span>Copiar</span></div>
+            <div class="row"><span>Añadir a favoritos</span></div>
+            <div class="row hl"><span>Añadir a pantalla de inicio</span><span>⊞</span></div>
+          </div></div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>Añádela y a jugar</h3>
+            <ul><li>Toca <b>«Añadir»</b> arriba a la derecha.</li><li>Abre la app <b>desde su icono</b>. La primera vez, con internet, se guarda entera en el iPhone (unos 25 MB) y después ya funciona en modo avión.</li></ul>
+            <p class="tip">Juega siempre desde el icono: Safari y el icono guardan la partida por separado.</p>
+          </div>
+          <div class="mock" aria-hidden="true"><div class="scr"><div class="sb"></div>
+            <img class="appi" src="img/icono.webp" alt="">
+            <div class="center"><b>El Tesoro</b><br>Añadir a pantalla de inicio</div>
+            <div class="dlg" style="bottom:14px"><div class="acts" style="margin:0"><span>Cancelar</span><span class="hl">Añadir</span></div></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="wrap" id="preguntas">
     <div class="card">
       <h2>❓ Preguntas de las familias</h2>
@@ -163,15 +214,16 @@
       <details><summary>¿Necesita saber leer bien?</summary><p>Las instrucciones, la mascota y el Inglés tienen voz. Las preguntas están escritas a propósito, para que practique la lectura. Si se atasca, un adulto puede leérselas con él o con ella.</p></details>
       <details><summary>¿Qué pasa si se equivoca?</summary><p>No pasa nada: la mascota le anima y le explica la respuesta, y puede repetir el nivel las veces que quiera para conseguir más estrellas. En la Zona de padres podéis ver en qué niveles falla más.</p></details>
       <details><summary>¿Tiene anuncios o compras?</summary><p>No. Ni anuncios, ni compras, ni suscripciones. Es gratis y lo seguirá siendo. Si queréis apoyar el proyecto, hay un botón de donación opcional, siempre detrás del control de padres.</p></details>
-      <details><summary>¿Necesita internet?</summary><p>Solo para descargarla. Después se puede jugar en el coche, en el parque o en modo avión.</p></details>
+      <details><summary>¿Necesita internet?</summary><p>Solo para descargarla (en iPhone, para abrirla la primera vez desde su icono). Después se puede jugar en el coche, en el parque o en modo avión.</p></details>
 
       <h3 class="faqh">📲 Instalación</h3>
       <details><summary>¿Es segura? ¿Por qué sale un aviso?</summary><p>Android avisa siempre que una app no viene de Google Play, aunque sea segura. Esta app no tiene anuncios, no pide cuenta, no recoge datos y funciona sin internet. Solo pide la cámara para leer el QR de los amigos, y únicamente cuando se toca ese botón.</p></details>
       <details><summary>¿Por qué no está en Google Play?</summary><p>La ha hecho un padre en su tiempo libre, sin ánimo de lucro. Publicar una app infantil en Google Play tiene requisitos y costes extra. Quizá llegue en el futuro; mientras tanto, esta web es la forma más sencilla de compartirla.</p></details>
       <details><summary>¿En qué móviles y tablets funciona?</summary><p>En cualquier móvil o tablet con Android 8 o superior. Ocupa unos 35 MB. En tablets y en horizontal el mapa se adapta a la pantalla.</p></details>
-      <details><summary>¿Funciona en iPhone o iPad?</summary><p>De momento solo en Android.</p></details>
+      <details><summary>¿Funciona en iPhone o iPad?</summary><p>Sí. En iPhone y iPad no se instala desde la App Store: se añade a la pantalla de inicio desde Safari y funciona como una app, a pantalla completa y sin internet. <a href="#iphone">Te explicamos los tres pasos</a>. Hace falta iOS 16.4 o superior.</p></details>
+      <details><summary>En iPhone, ¿se puede perder la partida?</summary><p>La partida se guarda en el propio iPhone, dentro de la app de la pantalla de inicio. Se borra si eliminas su icono o si borras los datos de Safari en Ajustes. Juega siempre desde el icono, porque Safari guarda una partida distinta.</p></details>
       <details><summary>Me dice «App no instalada» o no me deja instalarla</summary><p>Comprueba que hay espacio libre suficiente y que has dado el permiso del paso 3 al navegador con el que la descargaste. Si tenías una versión anterior conseguida por otro camino, desinstálala primero. En algunos Xiaomi hay que confirmar la instalación en un aviso que dura pocos segundos.</p></details>
-      <details><summary>¿Cómo se actualiza?</summary><p>Las actualizaciones no llegan solas. Cuando haya una versión nueva, vuelve a esta página, descárgala e instálala encima. No se pierde el progreso.</p></details>
+      <details><summary>¿Cómo se actualiza?</summary><p>En Android las actualizaciones no llegan solas: cuando haya una versión nueva, vuelve a esta página, descárgala e instálala encima. En iPhone se actualiza sola al abrirla con internet. En los dos casos no se pierde el progreso.</p></details>
       <details><summary>¿Cómo la desinstalo?</summary><p>Como cualquier app: mantén pulsado su icono y elige «Desinstalar». Se borra todo lo guardado.</p></details>
 
       <h3 class="faqh">👨‍👩‍👧 Para las familias</h3>
@@ -224,6 +276,14 @@
   navs.forEach((b, k) => b.addEventListener('click', () => shots.scrollBy({ left: (k ? 1 : -1) * shots.clientWidth * 0.8, behavior: 'smooth' })));
   shots.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
   document.getElementById('apk').href = APK_URL;
+  // Muestra la opción de cada sistema: Android, iPhone/iPad o, en el ordenador, las dos
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const os = ios ? 'ios' : /Android/i.test(ua) ? 'android' : 'pc';
+  document.documentElement.dataset.os = os;
+  if (ios && (/CriOS|FxiOS|EdgiOS|GSA\/|FBAN|FBAV|Instagram|Line\//.test(ua) || !/Safari\//.test(ua))) document.getElementById('safari').hidden = false;
+  if (ios) document.querySelectorAll('a[href="#instalar"]').forEach(a => { a.href = '#iphone'; });
+  if (ios) document.querySelectorAll('a[href="#descargar"]').forEach(a => a.innerHTML = a.innerHTML.replace('Descargar gratis', 'Jugar gratis'));
   document.querySelectorAll('#paypal2').forEach(a => { a.href = PAYPAL_URL; });
   document.querySelectorAll('#ver, .ver').forEach(e => { e.textContent = VERSION; });
   const page = location.href.split('#')[0];

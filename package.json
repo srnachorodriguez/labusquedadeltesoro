@@ -7,6 +7,8 @@
   "scripts": {
     "validate": "node tools/validate-content.mjs",
     "serve": "node tools/serve.mjs",
+    "web": "npm run validate && node tools/build-web.mjs",
+    "serve:web": "node tools/serve.mjs docs",
     "voices": "node tools/elevenlabs.mjs",
     "android:add": "npx cap add android",
     "android:sync": "npx cap sync android",
