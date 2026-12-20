@@ -6,6 +6,7 @@
 
   Opciones:
     -SoloCompilar   Genera el APK pero no lo instala.
+    -SoloInstalar   No compila: instala el ultimo APK generado.
     -Limpio         Hace "gradlew clean" antes de compilar.
     -Dispositivo X  Serial del dispositivo (si hay varios conectados; ver "adb devices").
     -SinAbrir       No abre la app al terminar de instalar.
@@ -27,6 +28,7 @@
 [CmdletBinding()]
 param(
   [switch]$SoloCompilar,
+  [switch]$SoloInstalar,
   [switch]$Limpio,
   [string]$Dispositivo = "",
   [switch]$SinAbrir,
@@ -101,81 +103,83 @@ if (-not (Test-Path $marca) -or (Get-Item $marca).LastWriteTime -lt (Get-Item "p
   Ejecutar "npm.cmd" @("ci")
 }
 
-Paso "Validando el contenido"
-Ejecutar "npm.cmd" @("run", "validate")
-
-Paso "Copiando la web al proyecto Android (cap sync)"
-Ejecutar "npx.cmd" @("cap", "sync", "android")
-
-# local.properties con la ruta del SDK (Gradle la necesita)
-$sdkEscapado = $sdk.Replace("\", "\\").Replace(":", "\:")
-Set-Content -Path "android\local.properties" -Value "sdk.dir=$sdkEscapado" -Encoding ASCII
-
-# ---------------------------------------------------------------- Clave propia para firmar
-$props = "android\keystore.properties"
-if (-not (Test-Path $props)) {
-  Paso "Creando tu clave propia para firmar la app (solo la primera vez)"
-  # Junto a la carpeta del proyecto (fuera de git). En Documentos, Windows a veces bloquea la escritura.
-  $carpetaClave = Join-Path (Split-Path (Get-Location).Path -Parent) "La Busqueda del Tesoro - clave"
-  $clave = Join-Path $carpetaClave "la-busqueda-del-tesoro.keystore"
-  $txt = Join-Path $carpetaClave "CONTRASENA - no borrar.txt"
-  New-Item -ItemType Directory -Force -Path $carpetaClave | Out-Null
-  if (-not (Test-Path $carpetaClave)) { Fallo "No he podido crear la carpeta $carpetaClave" }
-  if ((Test-Path $clave) -and -not (Test-Path $txt)) {
-    # Clave a medio crear (sin contrasena guardada): no sirve, se aparta y se crea otra
-    Rename-Item $clave ("la-busqueda-del-tesoro.sin-contrasena-" + (Get-Date -Format "yyyyMMdd-HHmmss") + ".keystore")
-  }
-  if (Test-Path $clave) {
-    $pass = ((Get-Content $txt | Where-Object { $_ -match '^Contrasena: ' }) -replace '^Contrasena: ', '').Trim()
-    Ok "Uso la clave que ya tenias en $carpetaClave"
-  } else {
-    $abc = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789'.ToCharArray()
-    $bytes = New-Object byte[] 24
-    [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
-    $pass = -join ($bytes | ForEach-Object { $abc[$_ % $abc.Length] })
-    $keytool = Join-Path $jdk "bin\keytool.exe"
-    # keytool escribe sus avisos por la salida de error: que PowerShell no los tome por un fallo
-    $antes = $ErrorActionPreference; $ErrorActionPreference = "Continue"
-    if (-not (Test-Path $keytool)) { Fallo "No encuentro keytool en $keytool" }
-    $salida = & $keytool -genkeypair -keystore $clave -storetype PKCS12 -alias tesoro -keyalg RSA -keysize 2048 -validity 10000 `
-      -storepass $pass -dname "CN=La Busqueda del Tesoro, O=Nacho Rodriguez, C=ES" -noprompt 2>&1 | ForEach-Object { "$_" }
-    $codigo = $LASTEXITCODE
-    $ErrorActionPreference = $antes
-    if ($codigo -ne 0 -or -not (Test-Path $clave)) {
-      $salida | ForEach-Object { Write-Host "    $_" -ForegroundColor Yellow }
-      Fallo "keytool no ha podido crear la clave (codigo $codigo) en $clave"
-    }
-    Set-Content -Path $txt -Encoding UTF8 -Value @(
-      "Clave de firma de La Busqueda del Tesoro",
-      "Archivo: la-busqueda-del-tesoro.keystore   Alias: tesoro",
-      "Contrasena: $pass",
-      "",
-      "GUARDA UNA COPIA DE ESTA CARPETA (USB, nube...). Si se pierde, las nuevas versiones",
-      "no se podran instalar encima de las anteriores y las familias perderian su progreso.")
-    Ok "Clave creada en $carpetaClave"
-    Write-Host "    IMPORTANTE: guarda una copia de esa carpeta en un sitio seguro." -ForegroundColor Yellow
-  }
-  # Properties de Java: barras normales y caracteres no ASCII como \uXXXX (por si la carpeta lleva tildes)
-  $ruta = -join ($clave.Replace("\", "/").ToCharArray() | ForEach-Object { if ([int]$_ -gt 127) { '\u{0:x4}' -f [int]$_ } else { $_ } })
-  Set-Content -Path $props -Encoding ASCII -Value @("storeFile=$ruta", "storePassword=$pass", "keyAlias=tesoro", "keyPassword=$pass")
-}
-
-# ---------------------------------------------------------------- Compilar
-Paso "Compilando el APK firmado (la primera vez tarda varios minutos)"
-Push-Location android
-try {
-  if ($Limpio) { Ejecutar ".\gradlew.bat" @("clean") }
-  Ejecutar ".\gradlew.bat" @("assembleRelease")
-} finally { Pop-Location }
-
 $apk = "android\app\build\outputs\apk\release\app-release.apk"
-if (-not (Test-Path $apk)) { Fallo "No se ha generado $apk" }
-New-Item -ItemType Directory -Force -Path "dist" | Out-Null
-Copy-Item $apk "dist\la-busqueda-del-tesoro.apk" -Force
-$mb = [math]::Round((Get-Item $apk).Length / 1MB, 1)
-Ok "APK listo: dist\la-busqueda-del-tesoro.apk ($mb MB)"
-# Copia para la web de descarga (carpeta docs): súbela con la web cuando quieras publicar esta versión
-Copy-Item $apk "docs\la-busqueda-del-tesoro.apk" -Force
+if (-not $SoloInstalar) {
+  Paso "Validando el contenido"
+  Ejecutar "npm.cmd" @("run", "validate")
+
+  Paso "Copiando la web al proyecto Android (cap sync)"
+  Ejecutar "npx.cmd" @("cap", "sync", "android")
+
+  # local.properties con la ruta del SDK (Gradle la necesita)
+  $sdkEscapado = $sdk.Replace("\", "\\").Replace(":", "\:")
+  Set-Content -Path "android\local.properties" -Value "sdk.dir=$sdkEscapado" -Encoding ASCII
+
+  # ---------------------------------------------------------------- Clave propia para firmar
+  $props = "android\keystore.properties"
+  if (-not (Test-Path $props)) {
+    Paso "Creando tu clave propia para firmar la app (solo la primera vez)"
+    # Junto a la carpeta del proyecto (fuera de git). En Documentos, Windows a veces bloquea la escritura.
+    $carpetaClave = Join-Path (Split-Path (Get-Location).Path -Parent) "La Busqueda del Tesoro - clave"
+    $clave = Join-Path $carpetaClave "la-busqueda-del-tesoro.keystore"
+    $txt = Join-Path $carpetaClave "CONTRASENA - no borrar.txt"
+    New-Item -ItemType Directory -Force -Path $carpetaClave | Out-Null
+    if (-not (Test-Path $carpetaClave)) { Fallo "No he podido crear la carpeta $carpetaClave" }
+    if ((Test-Path $clave) -and -not (Test-Path $txt)) {
+      # Clave a medio crear (sin contrasena guardada): no sirve, se aparta y se crea otra
+      Rename-Item $clave ("la-busqueda-del-tesoro.sin-contrasena-" + (Get-Date -Format "yyyyMMdd-HHmmss") + ".keystore")
+    }
+    if (Test-Path $clave) {
+      $pass = ((Get-Content $txt | Where-Object { $_ -match '^Contrasena: ' }) -replace '^Contrasena: ', '').Trim()
+      Ok "Uso la clave que ya tenias en $carpetaClave"
+    } else {
+      $abc = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789'.ToCharArray()
+      $bytes = New-Object byte[] 24
+      [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
+      $pass = -join ($bytes | ForEach-Object { $abc[$_ % $abc.Length] })
+      $keytool = Join-Path $jdk "bin\keytool.exe"
+      # keytool escribe sus avisos por la salida de error: que PowerShell no los tome por un fallo
+      $antes = $ErrorActionPreference; $ErrorActionPreference = "Continue"
+      if (-not (Test-Path $keytool)) { Fallo "No encuentro keytool en $keytool" }
+      $salida = & $keytool -genkeypair -keystore $clave -storetype PKCS12 -alias tesoro -keyalg RSA -keysize 2048 -validity 10000 `
+        -storepass $pass -dname "CN=La Busqueda del Tesoro, O=Nacho Rodriguez, C=ES" -noprompt 2>&1 | ForEach-Object { "$_" }
+      $codigo = $LASTEXITCODE
+      $ErrorActionPreference = $antes
+      if ($codigo -ne 0 -or -not (Test-Path $clave)) {
+        $salida | ForEach-Object { Write-Host "    $_" -ForegroundColor Yellow }
+        Fallo "keytool no ha podido crear la clave (codigo $codigo) en $clave"
+      }
+      Set-Content -Path $txt -Encoding UTF8 -Value @(
+        "Clave de firma de La Busqueda del Tesoro",
+        "Archivo: la-busqueda-del-tesoro.keystore   Alias: tesoro",
+        "Contrasena: $pass",
+        "",
+        "GUARDA UNA COPIA DE ESTA CARPETA (USB, nube...). Si se pierde, las nuevas versiones",
+        "no se podran instalar encima de las anteriores y las familias perderian su progreso.")
+      Ok "Clave creada en $carpetaClave"
+      Write-Host "    IMPORTANTE: guarda una copia de esa carpeta en un sitio seguro." -ForegroundColor Yellow
+    }
+    # Properties de Java: barras normales y caracteres no ASCII como \uXXXX (por si la carpeta lleva tildes)
+    $ruta = -join ($clave.Replace("\", "/").ToCharArray() | ForEach-Object { if ([int]$_ -gt 127) { '\u{0:x4}' -f [int]$_ } else { $_ } })
+    Set-Content -Path $props -Encoding ASCII -Value @("storeFile=$ruta", "storePassword=$pass", "keyAlias=tesoro", "keyPassword=$pass")
+  }
+
+  # ---------------------------------------------------------------- Compilar
+  Paso "Compilando el APK firmado (la primera vez tarda varios minutos)"
+  Push-Location android
+  try {
+    if ($Limpio) { Ejecutar ".\gradlew.bat" @("clean") }
+    Ejecutar ".\gradlew.bat" @("assembleRelease")
+  } finally { Pop-Location }
+
+  if (-not (Test-Path $apk)) { Fallo "No se ha generado $apk" }
+  New-Item -ItemType Directory -Force -Path "dist" | Out-Null
+  Copy-Item $apk "dist\la-busqueda-del-tesoro.apk" -Force
+  $mb = [math]::Round((Get-Item $apk).Length / 1MB, 1)
+  Ok "APK listo: dist\la-busqueda-del-tesoro.apk ($mb MB)"
+  # Copia para la web de descarga (carpeta docs): súbela con la web cuando quieras publicar esta versión
+  Copy-Item $apk "docs\la-busqueda-del-tesoro.apk" -Force
+} elseif (-not (Test-Path $apk)) { Fallo "Aun no hay ningun APK compilado: lanza el script sin -SoloInstalar." }
 
 if ($SoloCompilar) { exit 0 }
 
@@ -213,18 +217,32 @@ if (-not $ConservarDatos) {
 }
 
 Paso "Instalando La Busqueda del Tesoro"
-$salida = & $adb -s $serial install -r -d $apk 2>&1
-Write-Host $salida
-if ("$salida" -match "INSTALL_FAILED_UPDATE_INCOMPATIBLE") {
-  Write-Host "    La version instalada esta firmada con otra clave (por ejemplo, la de GitHub)." -ForegroundColor Yellow
+# adb escribe los fallos por la salida de error: se recogen sin que PowerShell pare el script
+function AdbInstalar([string[]]$extra) {
+  $antes = $ErrorActionPreference; $ErrorActionPreference = "Continue"
+  $r = & $adb -s $serial install @extra $apk 2>&1 | ForEach-Object { "$_" }
+  $ErrorActionPreference = $antes
+  $t = ($r -join "`n"); Write-Host "    $t"; return $t
+}
+$salida = AdbInstalar @("-r", "-d")
+if ($salida -match "INSTALL_FAILED_UPDATE_INCOMPATIBLE") {
+  Write-Host "    La version instalada esta firmada con otra clave (la de pruebas o la de GitHub)." -ForegroundColor Yellow
   Write-Host "    Hay que desinstalarla; se perdera el progreso guardado en ese movil." -ForegroundColor Yellow
   $r = Read-Host "    Desinstalar y volver a instalar? (s/n)"
   if ($r -ne "s") { Fallo "Instalacion cancelada." }
   & $adb -s $serial uninstall $AppId | Out-Null
-  $salida = & $adb -s $serial install -r $apk 2>&1
-  Write-Host $salida
+  $salida = AdbInstalar @("-r")
 }
-if ("$salida" -notmatch "Success") { Fallo "adb no ha podido instalar el APK." }
+if ($salida -match "INSTALL_FAILED_USER_RESTRICTED|INSTALL_FAILED_ABORTED") {
+  Write-Host "    El movil ha rechazado la instalacion por USB." -ForegroundColor Yellow
+  Write-Host "    - En Xiaomi/Redmi/POCO: Ajustes > Ajustes adicionales > Opciones de desarrollador >" -ForegroundColor Yellow
+  Write-Host "      activa 'Instalar via USB' (y 'Depuracion USB (ajustes de seguridad)')." -ForegroundColor Yellow
+  Write-Host "    - Al instalar, mira el movil: suele salir un aviso que hay que aceptar en pocos segundos." -ForegroundColor Yellow
+  $r = Read-Host "    Cuando lo tengas, pulsa Intro para reintentar (o escribe n para salir)"
+  if ($r -eq "n") { Fallo "Instalacion cancelada. Puedes reintentar sin compilar con: tools\instalar-android.ps1 -SoloInstalar" }
+  $salida = AdbInstalar @("-r", "-d")
+}
+if ($salida -notmatch "Success") { Fallo "adb no ha podido instalar el APK." }
 Ok "Instalada"
 if (-not $ConservarDatos) {
   # Por si Android restaura una copia de seguridad antigua al reinstalar
