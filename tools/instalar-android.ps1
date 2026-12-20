@@ -119,8 +119,11 @@ if (-not (Test-Path $props)) {
   $clave = Join-Path $carpetaClave "la-busqueda-del-tesoro.keystore"
   $txt = Join-Path $carpetaClave "CONTRASENA - no borrar.txt"
   New-Item -ItemType Directory -Force -Path $carpetaClave | Out-Null
+  if ((Test-Path $clave) -and -not (Test-Path $txt)) {
+    # Clave a medio crear (sin contrasena guardada): no sirve, se aparta y se crea otra
+    Rename-Item $clave ("la-busqueda-del-tesoro.sin-contrasena-" + (Get-Date -Format "yyyyMMdd-HHmmss") + ".keystore")
+  }
   if (Test-Path $clave) {
-    if (-not (Test-Path $txt)) { Fallo "Existe $clave pero no su contrasena ($txt). Recupera ese archivo de tu copia de seguridad." }
     $pass = ((Get-Content $txt | Where-Object { $_ -match '^Contrasena: ' }) -replace '^Contrasena: ', '').Trim()
     Ok "Uso la clave que ya tenias en $carpetaClave"
   } else {
@@ -129,9 +132,13 @@ if (-not (Test-Path $props)) {
     [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
     $pass = -join ($bytes | ForEach-Object { $abc[$_ % $abc.Length] })
     $keytool = Join-Path $jdk "bin\keytool.exe"
+    # keytool escribe sus avisos por la salida de error: que PowerShell no los tome por un fallo
+    $antes = $ErrorActionPreference; $ErrorActionPreference = "Continue"
     & $keytool -genkeypair -keystore $clave -storetype PKCS12 -alias tesoro -keyalg RSA -keysize 2048 -validity 10000 `
-      -storepass $pass -keypass $pass -dname "CN=La Busqueda del Tesoro, O=Nacho Rodriguez, C=ES" 2>&1 | Out-Null
-    if (-not (Test-Path $clave)) { Fallo "keytool no ha podido crear la clave." }
+      -storepass $pass -keypass $pass -dname "CN=La Busqueda del Tesoro, O=Nacho Rodriguez, C=ES" 2>$null | Out-Null
+    $codigo = $LASTEXITCODE
+    $ErrorActionPreference = $antes
+    if ($codigo -ne 0 -or -not (Test-Path $clave)) { Fallo "keytool no ha podido crear la clave." }
     Set-Content -Path $txt -Encoding UTF8 -Value @(
       "Clave de firma de La Busqueda del Tesoro",
       "Archivo: la-busqueda-del-tesoro.keystore   Alias: tesoro",
