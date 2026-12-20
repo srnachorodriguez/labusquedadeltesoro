@@ -1,7 +1,7 @@
 // Códigos de tesoro sin servidor: se codifica el resumen del tesoro y el aspecto del pirata
 // en 15 caracteres. Ningún dato sale del dispositivo salvo que el niño enseñe su código.
 import { C } from './content.js';
-import { save } from './store.js';
+import { save, persist } from './store.js';
 import { avatarCfg } from './avatar.js';
 
 const ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
@@ -42,7 +42,7 @@ export function encode(s = mySummary()) {
   push(MEDAL_ORDER.reduce((m, id, i) => m | (s.medals.includes(id) ? 1 << i : 0), 0), 4);
   let av = 0;
   for (const [key, list, bits] of AV) av = (av << bits) | Math.max(0, C.avatar[list].findIndex(x => x.id === s.avatar[key]));
-  push(av, 9); push(0, AV_BITS - 9);
+  push(av, 9); push(s.tag ?? myTag(), AV_BITS - 9);
   const body = n;
   n = (n << 7n) | BigInt(checksum(body));
   let out = '';
@@ -58,22 +58,31 @@ export function decode(code) {
   const sum = Number(n & 127n); n >>= 7n;
   if (checksum(n) !== sum) return null;
   const pop = bits => { const v = Number(n & ((1n << BigInt(bits)) - 1n)); n >>= BigInt(bits); return v; };
-  pop(AV_BITS - 9); let av = pop(9);
+  const tag = pop(AV_BITS - 9); let av = pop(9);
   const mbits = pop(4);
   const value = pop(16), stars = pop(10), trophies = pop(8);
   if (n !== 1n && n !== 2n) return null;
   const avatar = { ...C.avatar.default };
   if (n === 2n) for (const [key, list, bits] of [...AV].reverse()) { avatar[key] = (C.avatar[list][av & (2 ** bits - 1)] || C.avatar[list][0]).id; av >>= bits; }
-  return { trophies, stars, value, medals: MEDAL_ORDER.filter((_, i) => mbits & (1 << i)), avatar };
+  return { trophies, stars, value, medals: MEDAL_ORDER.filter((_, i) => mbits & (1 << i)), avatar, tag };
 }
 
 // ---------- QR del tesoro ----------
 // El QR lleva un identificador fijo de este móvil, el código de tesoro y el nombre, así que al
 // escanear otra vez el QR de un amigo se actualiza su tesoro sin escribir nada.
 export function myId() {
-  if (!save.myId) save.myId = Array.from(crypto.getRandomValues(new Uint8Array(6)), b => ABC[b & 31]).join('');
+  if (!save.myId) { save.myId = Array.from(crypto.getRandomValues(new Uint8Array(6)), b => ABC[b & 31]).join(''); persist(); }
   return save.myId;
 }
+// Huella de 17 bits del identificador, guardada en los bits libres del código escrito: así un
+// código tecleado a mano también reconoce al amigo y no lo duplica. 0 = código antiguo sin huella.
+export function tagOf(id) {
+  if (!id) return 0;
+  let h = 2166136261;
+  for (const ch of String(id).toUpperCase()) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0;
+  return (h % 131071) + 1;
+}
+export const myTag = () => tagOf(myId());
 export const qrText = (name = save.profile?.name || '') => `TP1:${myId()}:${encode()}:${encodeURIComponent(name.slice(0, 14))}`;
 
 /** Busca un tesoro dentro de cualquier texto (mensaje de WhatsApp pegado, enlace, QR…). */
