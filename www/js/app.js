@@ -627,6 +627,7 @@ function creditsBody(inParents = false) {
     h('p', { style: 'margin:0;font-size:20px' }, 'App desarrollada por ', h('b', {}, 'Nacho Rodríguez'), ', alias ', h('b', {}, '«el papá de Aitana»'), '.'),
     h('p', { class: 'small muted', style: 'margin:0' }, 'Contenidos basados en el currículo de 2.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Conocimiento del Medio e Inglés.'),
     h('p', { class: 'small muted', style: 'margin:0' }, 'Tipografías Fredoka y Nunito (SIL Open Font License). Hecha con Capacitor.'),
+    h('p', { class: 'small muted', style: 'margin:0' }, 'Contacto: labusquedadeltesoro2primaria@gmail.com'),
     // Donativo: fuera de la zona de padres pide antes el control de adultos (norma de Google Play para apps infantiles)
     h('div', { class: 'donate' },
       h('p', { style: 'margin:0' }, '¿Os gusta la app? Podéis apoyar su desarrollo con un donativo.'),

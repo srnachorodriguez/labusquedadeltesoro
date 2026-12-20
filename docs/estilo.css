@@ -139,6 +139,10 @@ footer{padding:0 0 40px;scroll-margin-top:96px}
 .btn.paypal{background:linear-gradient(#ffd85c,#ffc439);border-color:#d9a400;color:#253b80;box-shadow:inset 0 3px 0 rgba(255,255,255,.5),0 5px 0 #a87e00;font:700 20px Nunito,sans-serif;gap:0;margin:4px 0 6px}
 .btn.paypal b{font-style:italic;font-weight:800;color:#253b80}.btn.paypal .pal{color:#179bd7;margin-right:6px}
 .faqh{margin:22px 0 4px;color:var(--wood2)}
+.contact{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.contact .e{font-size:56px;width:96px;height:96px;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 50% 40%,#c9f0ff,#59b8e6);border:4px solid #ffcf3a;box-shadow:0 0 0 3px var(--wood3)}
+.contact .mail{margin:12px 0 0;font-weight:800;font-size:clamp(13px,3.6vw,17px);color:var(--ink2);overflow-wrap:anywhere;user-select:all}
+@media (max-width:560px){.contact{grid-template-columns:1fr;text-align:center}.contact .e{margin:0 auto}}
 .faqh:first-of-type{margin-top:8px}
 @media (prefers-reduced-motion:reduce){.credits .heart{animation:none}}
 .center{text-align:center}
