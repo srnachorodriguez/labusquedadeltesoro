@@ -4,6 +4,8 @@ App educativa para Android dirigida a niños y niñas de **2.º de Primaria (7-8
 
 Desarrollada por **Nacho Rodríguez, alias «el papá de Aitana»**.
 
+Es **gratis y sin anuncios**, funciona sin internet una vez instalada y no pide cuentas ni datos personales. Se descarga desde su web: **https://labusquedadeltesoro.com**
+
 ## Qué incluye
 
 | Isla | Niveles | Contenido |
@@ -15,7 +17,7 @@ Desarrollada por **Nacho Rodríguez, alias «el papá de Aitana»**.
 
 En total: **92 niveles, más de 1.200 preguntas escritas, 85 fichas y lecturas**, y ejercicios de Matemáticas generados sin fin (cada partida es distinta). Cada partida toma 8-10 preguntas al azar del banco del nivel.
 
-**Mecánicas:** lectura o ficha antes de jugar (con botón de escuchar), 8 tipos de ejercicio (opción múltiple, completar, verdadero/falso, ordenar sílabas/palabras, relacionar, teclado numérico, reloj analógico y monedas), 1-3 estrellas, pieza del tesoro por nivel (bronce, plata u oro según las estrellas), bandera en el nivel conquistado, banderas en las islas, medalla al completar una isla, galería de 10 piratas ilustrados con premios desbloqueables (marcos por medalla y compañeros por trofeos), 7 mascotas con nombre editable, zona de padres con progreso, ajustes y límite de tiempo diario, modos claro/suave/oscuro y códigos de tesoro con QR para comparar con amigos sin servidor (al volver a escanear el QR de un amigo se actualiza su tesoro; la cámara solo se usa para leer el QR y nada sale del móvil).
+**Mecánicas:** lectura o ficha antes de jugar (con botón de escuchar), 8 tipos de ejercicio (opción múltiple, completar, verdadero/falso, ordenar sílabas/palabras, relacionar, teclado numérico, reloj analógico y monedas), 1-3 estrellas, pieza del tesoro por nivel (bronce, plata u oro según las estrellas), bandera en el nivel conquistado, banderas en las islas, medalla al completar una isla, galería de 10 piratas ilustrados con premios desbloqueables (marcos por medalla y compañeros por trofeos), 7 mascotas con nombre editable, zona de padres con progreso, ajustes y límite de tiempo diario, modos claro/suave/oscuro y códigos de tesoro con QR para comparar con amigos sin servidor. Un amigo se puede añadir escaneando su QR, escribiendo su código a mano o tocando el enlace que comparte por WhatsApp; si ya estaba en la lista, se actualiza su tesoro en lugar de duplicarse (también con el código escrito a mano) y no se puede añadir el código propio. La cámara solo se usa para leer el QR y nada sale del móvil. En los créditos hay un botón para escribir un correo y otro para hacer un donativo con PayPal; fuera de la zona de padres los dos piden antes el control de adultos.
 
 ## Estructura
 
@@ -41,7 +43,8 @@ www/                     ← la app (HTML + CSS + JS sin empaquetador)
   audio/                 locuciones de ElevenLabs (opcional) + clips.json
   fonts/                 Fredoka y Nunito (funcionan sin conexión)
 android/                 proyecto Android generado por Capacitor
-tools/                   validador, servidor local, script de ElevenLabs
+tools/                   validador, servidor local, script de ElevenLabs e instalador para Windows
+docs/                    web de descarga (GitHub Pages): portada, guía, privacidad y enlace de amigos
 .github/workflows/       compilación automática del APK
 ```
 
@@ -87,6 +90,14 @@ powershell -ExecutionPolicy Bypass -File tools\instalar-android.ps1
 ```
 
 El script busca solo Node 24, el Android SDK (`ANDROID_HOME` o `%LOCALAPPDATA%\Android\Sdk`) y un JDK 21 (el de Android Studio vale), valida el contenido, hace `cap sync`, compila con Gradle una versión firmada con tu clave propia, deja una copia en `dist\la-busqueda-del-tesoro.apk` y otra en `docs\` (para la web), la instala con `adb` y abre la app. Cada instalación **desinstala la versión anterior y borra sus datos**, para probar siempre desde la bienvenida. La primera vez crea la clave en la carpeta `La Busqueda del Tesoro - clave`, al lado de la del proyecto, con su contraseña al lado: **guarda una copia de esa carpeta**, porque sin ella las nuevas versiones no se instalan encima de las anteriores. Opciones: `-ConservarDatos` (mantiene la partida), `-SoloCompilar`, `-Limpio`, `-Dispositivo <serial>`, `-SinAbrir`.
+
+## Actualizaciones
+
+Todas las versiones se firman con la **misma clave propia** (carpeta `La Busqueda del Tesoro - clave`, fuera del repositorio; `android/keystore.properties` está en `.gitignore` y nunca se sube). Así, cada APK nuevo se instala **encima** del anterior y se conservan el progreso, los trofeos, los amigos y el pirata. Si se pierde la clave, las versiones nuevas ya no se pueden instalar encima: hay que desinstalar y se pierde la partida.
+
+## La web
+
+La carpeta `docs/` es la web pública, publicada con GitHub Pages desde la rama `main` en **https://labusquedadeltesoro.com** (con HTTPS). Tiene la portada con capturas y descarga del APK, la guía de instalación, preguntas frecuentes, el donativo, la política de privacidad (`privacidad.html`) y `amigo.html`, la página que abren los enlaces de «Compartir mi tesoro» por WhatsApp. Al compartir la web se muestra una vista previa con el mapa de islas (`img/compartir-islas.jpg`). El script de Windows copia cada APK nuevo a `docs/la-busqueda-del-tesoro.apk`; para publicarlo basta con subir el cambio a GitHub. Más detalles en `docs/LEEME.md`.
 
 ## El mapa y las ilustraciones
 
@@ -173,7 +184,7 @@ El vocabulario de Inglés se genera con `python3 tools/authoring/build_ingles.py
 
 ## Guardado y privacidad
 
-Todo se guarda solo en el dispositivo (Capacitor Preferences, con copia en `localStorage`). El guardado lleva número de esquema (`schema`) para migrarlo en futuras versiones sin perder nada. La app no envía datos a ningún servidor; los códigos de amigos codifican solo números (trofeos, estrellas, doblones, medallas) y el aspecto del pirata, sin nombres.
+Todo se guarda solo en el dispositivo (Capacitor Preferences, con copia en `localStorage`). El guardado lleva número de esquema (`schema`) para migrarlo en futuras versiones sin perder nada. La app no envía datos a ningún servidor; el código de amigo que se escribe a mano lleva solo números (trofeos, estrellas, doblones, medallas), el aspecto del pirata y una marca anónima para no duplicar amigos, sin nombres. El QR y el enlace de WhatsApp añaden además el nombre que el niño eligió en la app (hasta 14 letras), y solo se comparten cuando el usuario decide enseñarlos o enviarlos.
 
 ## Créditos
 
