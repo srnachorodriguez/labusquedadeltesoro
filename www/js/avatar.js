@@ -18,12 +18,20 @@ export function avatarSvg(cfg, { pet = true } = {}) {
     (pet && q.img ? `<img class="pav-pet pet-${q.id}" src="${esc(q.img)}" alt="" draggable="false">` : '') + '</span>';
 }
 
-/** Pirata de cuerpo entero con su compañero al lado. */
+/** Pirata de cuerpo entero con su compañero. El loro se posa en el hombro: cada pirata trae en avatar.json
+ *  el tamaño de su imagen y el punto del hombro, y la caja .pfull tiene justo la forma de la imagen. */
+const LORO = { w: .27, ratio: 324 / 300, footX: .4, footY: .88 }; // dónde tiene las patas el loro dentro de su imagen
 export function pirateFull(cfg) {
   const c = avatarCfg(cfg);
   const p = pick('pirates', c.pirate), q = pick('pets', c.pet);
-  return `<span class="pfull"><img class="pf-body" src="${esc(p.img)}" alt="" draggable="false">` +
-    (q.img ? `<img class="pf-pet pet-${q.id}" src="${esc(q.img)}" alt="" draggable="false">` : '') + '</span>';
+  const [iw, ih] = p.size || [440, 740], [sx, sy] = p.shoulder || [110, 300];
+  let petStyle = '';
+  if (q.id === 'loro') {
+    const pw = LORO.w * iw, ph = pw * LORO.ratio;
+    petStyle = ` style="width:${LORO.w * 100}%;left:${((sx - LORO.footX * pw) / iw * 100).toFixed(2)}%;top:${((sy - LORO.footY * ph) / ih * 100).toFixed(2)}%"`;
+  }
+  return `<span class="pfull" style="aspect-ratio:${iw}/${ih}"><img class="pf-body" src="${esc(p.img)}" alt="" draggable="false">` +
+    (q.img ? `<img class="pf-pet pet-${q.id}"${petStyle} src="${esc(q.img)}" alt="" draggable="false">` : '') + '</span>';
 }
 
 export function trophiesCount() { return Object.values(save.progress).filter(p => p.won).length; }
