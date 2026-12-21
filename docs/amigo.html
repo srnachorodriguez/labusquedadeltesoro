@@ -27,8 +27,8 @@
     <h2 id="t">¡Únete a mi tripulación!</h2>
     <p>Toca el botón para abrir <b>La Búsqueda del Tesoro</b> y añadirme como amigo.</p>
     <a class="btn pri big" id="open" href="#">Abrir la app y añadir</a>
-    <p id="ios" hidden>En iPhone: toca el botón para copiar la invitación. Después abre <b>La Búsqueda del Tesoro</b> desde su icono, ve a <b>Amigos</b> y toca <b>«Pegar mensaje de amigo»</b>.</p>
-    <p id="manual" hidden>¿No se abre? Abre la app, ve a <b>Amigos</b> y escribe este código:<br><code id="code"></code></p>
+    <p id="ios" hidden>En iPhone: toca el botón para copiar el código. Después abre <b>La Búsqueda del Tesoro</b> desde su icono, entra en la <b>Isla del Tesoro</b> y pégalo en <b>«Añadir con código»</b>.</p>
+    <p id="manual" hidden>¿No se abre? Abre la app, entra en la <b>Isla del Tesoro</b> y escribe este código en <b>«Añadir con código»</b>:<br><code id="code"></code></p>
     <p style="font-size:15px;margin-top:14px">¿Aún no tienes la app? <a href="./">Consíguela gratis</a> para Android o iPhone.</p>
   </div>
 </main>
@@ -47,11 +47,11 @@
       // En iPhone la app vive en la pantalla de inicio y no se puede abrir desde un enlace: se copia la invitación
       document.getElementById('ios').hidden = false;
       document.querySelector('.card > p').hidden = true;
-      btn.textContent = 'Copiar invitación';
+      btn.textContent = 'Copiar código';
       btn.href = '#';
       btn.addEventListener('click', async e => {
         e.preventDefault();
-        try { await navigator.clipboard.writeText(payload); btn.textContent = '¡Copiada! Ahora abre la app'; }
+        try { await navigator.clipboard.writeText(m[2]); btn.textContent = '¡Copiado! Ahora abre la app'; }
         catch { manual.hidden = false; }
       });
       manual.hidden = false;

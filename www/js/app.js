@@ -204,13 +204,12 @@ function saveFriend(r, nickTyped = '', target = null) {
   return [true, f ? `¡Tesoro de ${f.nick} actualizado!` : `¡${name} se ha unido a tu tripulación!`];
 }
 
-// Compartir mi tesoro (WhatsApp u otra app) con un enlace que añade al amigo directamente
+// Compartir mi código del tesoro (WhatsApp u otra app): el amigo lo mete en «Isla del Tesoro › Añadir con código»
 async function shareMyCode() {
   const name = save.profile.name;
-  const link = friendLink(C.manifest.friends?.linkBase || '');
   const text = `🏴‍☠️ ¡Soy ${name} y juego a La Búsqueda del Tesoro! Únete a mi tripulación y compara tu tesoro con el mío.\n\n` +
-    `👉 Toca el enlace para añadirme: ${link}\n\n` +
-    `Si no se abre, copia este mensaje, abre la app y en «Amigos» toca «Pegar mensaje de amigo». Mi código: ${encode()}`;
+    `🔑 Mi código del tesoro: *${encode()}*\n\n` +
+    `Abre la app, entra en la Isla del Tesoro y escríbelo en «Añadir con código».`;
   try {
     if (native.share) return await native.share.share({ title: 'Mi tesoro pirata', text, dialogTitle: 'Compartir mi tesoro' });
     if (navigator.share) return await navigator.share({ title: 'Mi tesoro pirata', text });
@@ -338,30 +337,30 @@ function friendsCard() {
   };
   drawList();
   const nick = h('input', { placeholder: 'Nombre de tu amigo/a', maxlength: 14, 'aria-label': 'Nombre de tu amigo o amiga' });
-  const inp = h('input', { placeholder: 'XXXXX-XXXXX-XXXXX', maxlength: 17, 'aria-label': 'Código del tesoro de tu amigo', style: 'text-transform:uppercase;letter-spacing:2px', autocapitalize: 'characters', autocomplete: 'off' });
+  const inp = h('input', { placeholder: 'XXXXX-XXXXX-XXXXX', maxlength: 17, 'aria-label': 'Código del tesoro de tu amigo', style: 'text-transform:uppercase;letter-spacing:1px;text-align:center;padding-left:8px;padding-right:8px', autocapitalize: 'characters', autocomplete: 'off' });
+  inp.addEventListener('paste', e => {
+    const r = findFriend(e.clipboardData?.getData('text') || '');
+    if (r) { e.preventDefault(); inp.value = r.code; if (r.nick && !nick.value) nick.value = r.nick; }
+  });
   const add = () => {
-    const r = parseQr(inp.value);
+    const r = findFriend(inp.value);
     if (!r) { say(false, 'Ese código no es correcto. Revisa las letras y números.'); sfx('ko'); return; }
     store(r, nick.value.trim()); inp.value = ''; nick.value = '';
   };
   const qr = qrcode(0, 'M'); qr.addData(qrText()); qr.make();
   return h('div', { class: 'card', style: 'display:grid;gap:12px' },
     h('h2', {}, '🤝 Compara tu tesoro con amigos'),
-    h('p', { style: 'margin:0' }, 'Comparte tu tesoro por WhatsApp o enseña tu QR para que tu amigo o amiga lo escanee. Cuando quieras ver cómo va su tesoro, pídele que te lo vuelva a mandar o escanea otra vez su QR.'),
+    h('p', { style: 'margin:0' }, 'Manda tu código por WhatsApp o enseña tu QR para que tu amigo o amiga te añada. Para ver cómo va su tesoro, escanea otra vez su QR o pídele su código nuevo.'),
     h('div', { class: 'qrbox', svg: qrSvg(qr), role: 'img', 'aria-label': 'Tu QR del tesoro' }),
     h('div', { class: 'row', style: 'justify-content:center' }, h('span', { class: 'code', 'aria-label': `Tu código: ${code.split('').join(' ')}` }, code)),
-    h('button', { class: 'gold big-btn', on: { click: shareMyCode } }, h('span', { class: 'ic', svg: ICON.share }), 'Compartir por WhatsApp'),
-    h('button', { class: 'pri big-btn', on: { click: () => scan() } }, h('span', { class: 'ic', svg: ICON.camera }), 'Escanear QR de un amigo'),
-    h('button', { class: 'big-btn', on: { click: async () => {
-      const r = findFriend(await readClipboard());
-      if (!r) { say(false, 'Primero copia el mensaje que te ha mandado tu amigo y luego toca aquí.'); sfx('ko'); return; }
-      store(r, '');
-    } } }, '📋 Pegar mensaje de amigo'),
-    msg, list,
-    h('details', { class: 'manual' }, h('summary', {}, 'Sin cámara: escribir un código'),
-      h('div', { style: 'display:grid;gap:10px;margin-top:10px' },
-        h('div', { style: 'display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))' }, nick, inp),
-        h('button', { class: 'gold', on: { click: add } }, 'Añadir amigo ＋'))));
+    h('button', { class: 'gold big-btn', on: { click: shareMyCode } }, h('span', { class: 'ic', svg: ICON.share }), 'Compartir mi código por WhatsApp'),
+    h('h3', { style: 'margin:6px 0 0' }, 'Añadir un amigo'),
+    h('button', { class: 'pri big-btn', on: { click: () => scan() } }, h('span', { class: 'ic', svg: ICON.camera }), 'Escanear su QR'),
+    h('div', { class: 'addcode' },
+      h('b', {}, '🔑 Añadir con código'),
+      h('div', { style: 'display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))' }, inp, nick),
+      h('button', { class: 'gold big-btn', on: { click: add } }, 'Añadir amigo ＋')),
+    msg, list);
 }
 
 function compare(f) {
