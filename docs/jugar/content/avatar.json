@@ -1,0 +1,30 @@
+{
+  "info": "Galería de piratas ilustrados. 'pirates': personajes elegibles (img cuerpo entero, face retrato redondo). 'frames' y 'pets': premios que se ponen alrededor o al lado del pirata. 'unlock' puede ser {\"medal\":\"isla\"} o {\"trophies\":N}. El orden importa: el código de tesoro guarda la posición.",
+  "default": { "pirate": "marina", "frame": "ninguno", "pet": "ninguno" },
+  "pirates": [
+    { "id": "marina", "img": "img/piratas/marina.webp", "face": "img/piratas/marina-cara.webp" },
+    { "id": "leo", "img": "img/piratas/leo.webp", "face": "img/piratas/leo-cara.webp" },
+    { "id": "nala", "img": "img/piratas/nala.webp", "face": "img/piratas/nala-cara.webp" },
+    { "id": "kenji", "img": "img/piratas/kenji.webp", "face": "img/piratas/kenji-cara.webp" },
+    { "id": "lucia", "img": "img/piratas/lucia.webp", "face": "img/piratas/lucia-cara.webp" },
+    { "id": "omar", "img": "img/piratas/omar.webp", "face": "img/piratas/omar-cara.webp" },
+    { "id": "sofia", "img": "img/piratas/sofia.webp", "face": "img/piratas/sofia-cara.webp" },
+    { "id": "dani", "img": "img/piratas/dani.webp", "face": "img/piratas/dani-cara.webp" },
+    { "id": "valentina", "img": "img/piratas/valentina.webp", "face": "img/piratas/valentina-cara.webp" },
+    { "id": "hugo", "img": "img/piratas/hugo.webp", "face": "img/piratas/hugo-cara.webp" },
+    { "id": "amira", "img": "img/piratas/amira.webp", "face": "img/piratas/amira-cara.webp" },
+    { "id": "mateo", "img": "img/piratas/mateo.webp", "face": "img/piratas/mateo-cara.webp" }
+  ],
+  "frames": [
+    { "id": "ninguno", "name": "Sin marco" },
+    { "id": "lengua", "name": "Marco de las Letras", "img": "img/premios/marco-lengua.webp", "unlock": { "medal": "lengua" } },
+    { "id": "mates", "name": "Marco de los Números", "img": "img/premios/marco-mates.webp", "unlock": { "medal": "mates" } },
+    { "id": "ciencias", "name": "Marco de la Naturaleza", "img": "img/premios/marco-ciencias.webp", "unlock": { "medal": "ciencias" } },
+    { "id": "ingles", "name": "Marco del Inglés", "img": "img/premios/marco-ingles.webp", "unlock": { "medal": "ingles" } }
+  ],
+  "pets": [
+    { "id": "ninguno", "name": "Nadie" },
+    { "id": "loro", "name": "Lorito", "img": "img/premios/loro.webp", "unlock": { "trophies": 10 } },
+    { "id": "mono", "name": "Monito", "img": "img/premios/mono.webp", "unlock": { "trophies": 20 } }
+  ]
+}

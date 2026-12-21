@@ -1,0 +1,203 @@
+// Voz (clips ElevenLabs > TTS nativo > Web Speech) y efectos de sonido sintetizados.
+import { native } from './platform.js';
+import { save } from './store.js';
+import { hash } from './util.js';
+
+const LANGS = { es: 'es-ES', en: 'en-GB' };
+let clips = {};
+let current = null; // Audio en reproducción
+let token = 0;
+
+export async function loadClips() {
+  try {
+    const r = await fetch('audio/clips.json');
+    if (r.ok) clips = await r.json();
+  } catch { clips = {}; }
+}
+
+/** Clave estable de un texto: la misma que usa tools/elevenlabs.mjs */
+export const clipKey = (text, lang = 'es') => hash(`${lang}|${text.trim()}`);
+
+const clean = t => String(t).replace(/_{2,}/g, ', hueco, ').replace(/[★☆]/g, '').replace(/\s+/g, ' ').trim();
+
+function playClip(file, myToken) {
+  return new Promise(res => {
+    const a = new Audio(`audio/${file}`);
+    current = a;
+    a.onended = a.onerror = () => res();
+    a.play().catch(() => res());
+    const check = setInterval(() => { if (myToken !== token) { a.pause(); clearInterval(check); res(); } }, 100);
+    a.addEventListener('ended', () => clearInterval(check));
+  });
+}
+
+function webSpeak(text, lang, myToken) {
+  return new Promise(res => {
+    if (!('speechSynthesis' in window)) return res();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = LANGS[lang];
+    u.rate = 0.9 * save.settings.rate;
+    const v = speechSynthesis.getVoices().find(v => v.lang.replace('_', '-').startsWith(LANGS[lang]))
+      || speechSynthesis.getVoices().find(v => v.lang.startsWith(lang));
+    if (v) u.voice = v;
+    u.onend = u.onerror = () => res();
+    if (myToken !== token) return res();
+    speechSynthesis.speak(u);
+  });
+}
+
+async function speakOne(text, lang, myToken) {
+  const t = clean(text);
+  if (!t || myToken !== token) return;
+  const file = clips[clipKey(text, lang)] || clips[clipKey(t, lang)];
+  if (file) return playClip(file, myToken);
+  if (native.tts) {
+    try {
+      await native.tts.speak({ text: t, lang: LANGS[lang], rate: save.settings.rate, pitch: 1.05, volume: 1, category: 'playback' });
+    } catch (e) { console.warn('TTS', e); }
+    return;
+  }
+  return webSpeak(t, lang, myToken);
+}
+
+/** Lee una o varias partes: speak('Hola') o speak([['¿Qué es?', 'es'], ['dog', 'en']]) */
+export async function speak(parts, lang = 'es', force = false) {
+  if (!save.settings.voice && !force) return;
+  stop();
+  const my = ++token;
+  const list = Array.isArray(parts) ? parts : [[parts, lang]];
+  for (const [t, l] of list) {
+    if (my !== token) return;
+    await speakOne(t, l || 'es', my);
+  }
+}
+
+export function stop() {
+  token++;
+  if (current) { current.pause(); current = null; }
+  if (native.tts) native.tts.stop().catch(() => {});
+  else if ('speechSynthesis' in window) speechSynthesis.cancel();
+}
+
+export async function langStatus() {
+  const out = {};
+  for (const [k, code] of Object.entries(LANGS)) {
+    if (native.tts) {
+      try { out[k] = (await native.tts.isLanguageSupported({ lang: code })).supported; } catch { out[k] = null; }
+    } else out[k] = 'speechSynthesis' in window && speechSynthesis.getVoices().some(v => v.lang.replace('_', '-').startsWith(code.slice(0, 2)));
+  }
+  return out;
+}
+export const openTtsInstall = () => native.tts?.openInstall?.().catch(() => {});
+
+// ---------- Efectos de sonido (Web Audio, sin archivos) ----------
+let ctx = null, master = null;
+function ac() {
+  if (!ctx) {
+    const C = window.AudioContext || window.webkitAudioContext;
+    if (!C) return null;
+    ctx = new C();
+    master = ctx.createGain(); master.gain.value = 0.5; master.connect(ctx.destination);
+  }
+  if (ctx.state === 'suspended') ctx.resume();
+  return ctx;
+}
+function tone(freq, start, dur, type = 'sine', vol = 0.3, dest) {
+  const c = ac(); if (!c) return;
+  const o = c.createOscillator(), g = c.createGain();
+  o.type = type; o.frequency.value = freq;
+  const t = c.currentTime + start;
+  g.gain.setValueAtTime(0, t);
+  g.gain.linearRampToValueAtTime(vol, t + 0.02);
+  g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+  o.connect(g); g.connect(dest || master);
+  o.start(t); o.stop(t + dur + 0.05);
+}
+const SFX = {
+  tap: () => tone(660, 0, 0.08, 'triangle', 0.15),
+  ok: () => { tone(784, 0, 0.18, 'triangle'); tone(1047, 0.1, 0.3, 'triangle'); },
+  ko: () => { tone(330, 0, 0.18, 'sine', 0.22); tone(262, 0.14, 0.28, 'sine', 0.2); },
+  star: () => [1047, 1319, 1568].forEach((f, i) => tone(f, i * 0.12, 0.25, 'triangle', 0.22)),
+  trophy: () => [523, 659, 784, 1047, 784, 1047].forEach((f, i) => tone(f, i * 0.13, i === 5 ? 0.6 : 0.2, 'square', 0.1)),
+  medal: () => [392, 523, 659, 784, 1047, 1319, 1568].forEach((f, i) => tone(f, i * 0.11, 0.5, 'triangle', 0.2)),
+  sail: () => { const c = ac(); if (!c) return; const n = c.createBufferSource(), b = c.createBuffer(1, c.sampleRate * 1.2, c.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.sin(Math.PI * i / d.length) * 0.25; n.buffer = b; const f = c.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 700; n.connect(f); f.connect(master); n.start(); },
+  unlock: () => [880, 1175, 1568].forEach((f, i) => tone(f, i * 0.08, 0.3, 'sine', 0.2))
+};
+export function sfx(name) { if (save.settings.sfx) try { SFX[name]?.(); } catch {} }
+
+// ---------- Música de fondo: olas del mar tranquilas (generadas, sin archivos) ----------
+// Ruido marrón filtrado que sube y baja como el oleaje, en dos capas (izquierda/derecha) que se alternan,
+// con espuma suave en la cresta y, de vez en cuando, una nota larga y suave de fondo.
+let musicTimer = null, musicGain = null, sea = null;
+const PAD = [196, 220, 262, 294, 330, 392];   // pentatónica grave y tranquila
+function noiseBuffer(c, secs = 6) {
+  const b = c.createBuffer(2, c.sampleRate * secs, c.sampleRate);
+  for (let ch = 0; ch < 2; ch++) {
+    const d = b.getChannelData(ch); let last = 0;
+    for (let i = 0; i < d.length; i++) { last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02; d[i] = last * 3.5; }
+    const fade = c.sampleRate * 0.05;   // que el bucle no chasquee
+    for (let i = 0; i < fade; i++) { const k = i / fade; d[i] *= k; d[d.length - 1 - i] *= k; }
+  }
+  return b;
+}
+function seaLayers(c) {
+  const buf = noiseBuffer(c), white = c.createBuffer(1, c.sampleRate * 3, c.sampleRate), wd = white.getChannelData(0);
+  for (let i = 0; i < wd.length; i++) wd[i] = Math.random() * 2 - 1;
+  return [-0.45, 0.45].map(panV => {
+    const src = c.createBufferSource(); src.buffer = buf; src.loop = true; src.loopStart = Math.random();
+    const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 300; lp.Q.value = 0.4;
+    const g = c.createGain(); g.gain.value = 0.0001;
+    const foam = c.createBufferSource(); foam.buffer = white; foam.loop = true;
+    const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 2600; bp.Q.value = 0.6;
+    const fg = c.createGain(); fg.gain.value = 0.0001;
+    const pan = c.createStereoPanner ? c.createStereoPanner() : c.createGain();
+    if (pan.pan) pan.pan.value = panV;
+    src.connect(lp); lp.connect(g); g.connect(pan);
+    foam.connect(bp); bp.connect(fg); fg.connect(pan);
+    pan.connect(musicGain);
+    src.start(); foam.start();
+    return { lp, g, fg };
+  });
+}
+function wave(c, L) {
+  const t = c.currentTime + 0.05, rise = 2.6 + Math.random() * 1.6, fall = 4 + Math.random() * 2.5, peak = 0.55 + Math.random() * 0.35;
+  L.g.gain.cancelScheduledValues(t); L.lp.frequency.cancelScheduledValues(t); L.fg.gain.cancelScheduledValues(t);
+  L.g.gain.setTargetAtTime(peak, t, rise / 3);
+  L.g.gain.setTargetAtTime(0.14, t + rise, fall / 3);
+  L.lp.frequency.setTargetAtTime(1300 + Math.random() * 700, t, rise / 3);
+  L.lp.frequency.setTargetAtTime(520, t + rise, fall / 3);
+  L.fg.gain.setTargetAtTime(0.1 * peak, t + rise * 0.8, 0.5);
+  L.fg.gain.setTargetAtTime(0.0001, t + rise + 0.6, fall / 4);
+  return rise + fall * 0.55;   // la siguiente ola empieza antes de que se retire esta
+}
+function padNote(c) {
+  const f = PAD[Math.floor(Math.random() * PAD.length)], t = c.currentTime + 0.1, len = 7;
+  for (const [mul, vol] of [[1, 0.05], [2, 0.012]]) {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = 'sine'; o.frequency.value = f * mul;
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 2.5); g.gain.linearRampToValueAtTime(0, t + len);
+    o.connect(g); g.connect(musicGain); o.start(t); o.stop(t + len + 0.1);
+  }
+}
+export const audioRunning = () => ctx?.state === 'running';
+export function music(on = save.settings.music) {
+  clearTimeout(musicTimer);
+  const c = on ? ac() : ctx;
+  if (!c) return;
+  if (!musicGain) { musicGain = c.createGain(); musicGain.gain.value = 0; musicGain.connect(master); }
+  musicGain.gain.cancelScheduledValues(c.currentTime);
+  musicGain.gain.setTargetAtTime(on ? 1.7 : 0, c.currentTime, on ? 1.2 : 0.3);
+  if (!on) return;
+  if (!sea) sea = seaLayers(c);
+  let i = 0;
+  const loop = () => {
+    const next = wave(c, sea[i++ % 2]);
+    if (Math.random() < 0.35) padNote(c);
+    musicTimer = setTimeout(loop, next * 1000);
+  };
+  loop();
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { stop(); clearTimeout(musicTimer); ctx?.suspend(); }
+  else { ctx?.resume(); if (save.settings.music) music(true); }
+});
