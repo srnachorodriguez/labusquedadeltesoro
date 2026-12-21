@@ -10,7 +10,8 @@ export const native = {
   haptics: isNative ? registerPlugin('Haptics') : null,
   app: isNative ? registerPlugin('App') : null,
   share: isNative ? registerPlugin('Share') : null,
-  clipboard: isNative ? registerPlugin('Clipboard') : null
+  clipboard: isNative ? registerPlugin('Clipboard') : null,
+  fs: isNative ? registerPlugin('Filesystem') : null
 };
 
 export function vibrate(kind = 'light') {
