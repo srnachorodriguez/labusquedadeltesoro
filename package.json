@@ -1,6 +1,6 @@
 {
   "name": "el-tesoro-pirata",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "La Búsqueda del Tesoro (2º Primaria): app educativa para 2.º de Primaria (Andalucía, LOMLOE)",
   "type": "module",

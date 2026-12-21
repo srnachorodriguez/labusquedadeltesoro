@@ -165,3 +165,11 @@ html[data-os="android"] #ios,html[data-os="android"] [data-os="ios"],html[data-o
 .mock .sbar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:10px 6px 14px;background:#f2f2f5;border-top:1px solid #ddd;font-size:18px}
 .mock .sbar .share{border-radius:10px;padding:0 8px}
 @media (max-width:640px){.dlbtns{justify-content:center}}
+.newver{display:inline-block;margin:0 0 16px 8px;padding:5px 14px;border-radius:99px;background:#fff;color:#c2361d;font:600 17px Fredoka,sans-serif;text-decoration:none;box-shadow:0 3px 0 rgba(0,0,0,.25);animation:newpulse 2.4s ease-in-out infinite}
+.newver:hover{background:#fff4d6}
+@keyframes newpulse{50%{transform:scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.newver{animation:none}}
+.release h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:6px 0 8px}
+.release small{font:600 15px Nunito,sans-serif;color:var(--ink2)}
+.release ul{margin:0 0 8px;padding-left:22px;display:grid;gap:8px}
+details.release{margin-top:10px}
