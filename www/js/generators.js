@@ -32,13 +32,13 @@ export const GEN = {
     let a, b, g = 0;
     do { a = rand(p.min ?? 10, p.max ?? 99); b = rand(p.min2 ?? p.min ?? 10, p.max2 ?? p.max ?? 99); }
     while ((a + b > (p.limit ?? 999) || !digitsOk(a, b, '+', p.carry)) && g++ < 300);
-    return { t: 'num', q: '¿Cuánto es?', show: `${a} + ${b}`, a: a + b, e: `${a} + ${b} = ${a + b}.${p.carry ? ' Recuerda sumar lo que te llevas.' : ''}` };
+    return { t: 'num', q: '¿Cuánto es?', show: `${a} + ${b}`, a: a + b, paper: !!p.carry || a + b >= 100, e: `${a} + ${b} = ${a + b}.${p.carry ? ' Recuerda sumar lo que te llevas.' : ''}` };
   },
   sub(p) {
     let a, b, g = 0;
     do { a = rand(p.min ?? 20, p.max ?? 99); b = rand(p.min2 ?? 1, Math.min(a, p.max2 ?? a)); }
     while ((b >= a || !digitsOk(a, b, '-', p.carry)) && g++ < 300);
-    return { t: 'num', q: '¿Cuánto es?', show: `${a} − ${b}`, a: a - b, e: `${a} − ${b} = ${a - b}. Puedes comprobarlo sumando: ${a - b} + ${b} = ${a}.` };
+    return { t: 'num', q: '¿Cuánto es?', show: `${a} − ${b}`, a: a - b, paper: !!p.carry || a >= 100, e: `${a} − ${b} = ${a - b}. Puedes comprobarlo sumando: ${a - b} + ${b} = ${a}.` };
   },
   mul(p) {
     const t = pick(p.tables || [2]), k = rand(p.from ?? 1, p.to ?? 10);
@@ -62,9 +62,9 @@ export const GEN = {
   missing(p) {
     const op = pick(p.ops || ['+', '-']);
     const a = rand(p.min ?? 10, p.max ?? 60), b = rand(p.min ?? 10, p.max ?? 40);
-    if (op === '+') return { t: 'num', q: '¿Qué número falta?', show: `${a} + ? = ${a + b}`, a: b, e: `${a + b} − ${a} = ${b}, así que falta el ${b}.` };
+    if (op === '+') return { t: 'num', q: '¿Qué número falta?', show: `${a} + ? = ${a + b}`, a: b, paper: true, e: `${a + b} − ${a} = ${b}, así que falta el ${b}.` };
     const c = a + b;
-    return { t: 'num', q: '¿Qué número falta?', show: `${c} − ? = ${a}`, a: b, e: `${c} − ${a} = ${b}, así que falta el ${b}.` };
+    return { t: 'num', q: '¿Qué número falta?', show: `${c} − ? = ${a}`, a: b, paper: true, e: `${c} − ${a} = ${b}, así que falta el ${b}.` };
   },
   compare(p) {
     const max = p.max ?? 999, a = rand(p.min ?? 10, max);
@@ -176,7 +176,7 @@ export const GEN = {
       v.r = Function('v', `with(v){return ${T.r}}`)(v); // fórmula del propio JSON (p. ej. "a+b")
     } while ((v.r < 0 || !Number.isInteger(v.r)) && g++ < 100);
     const fill = s => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
-    return { t: 'num', q: fill(T.q), pic: T.pic, a: v.r, e: fill(T.e || 'La respuesta es {r}.'), long: true };
+    return { t: 'num', q: fill(T.q), pic: T.pic, a: v.r, e: fill(T.e || 'La respuesta es {r}.'), long: true, paper: Object.values(v).some(x => x >= 20) };
   }
 };
 

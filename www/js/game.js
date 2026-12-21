@@ -251,7 +251,9 @@ const RENDER = {
         set(val + k);
       } } }, k));
     }
-    return h('div', { style: 'display:grid;gap:14px;justify-items:center' }, out, pad);
+    // Cuentas largas: no hay tiempo límite, así que se anima a hacerlas en papel con calma
+    const tip = q.paper ? h('p', { class: 'tip paper' }, '✏️ Truco: coge papel y lápiz, haz la cuenta con calma y luego escribe el resultado. ¡No hay prisa!') : null;
+    return h('div', { style: 'display:grid;gap:14px;justify-items:center' }, out, pad, tip);
   },
   clock(q) {
     const hA = ((q.h % 12) + q.m / 60) * 30, mA = q.m * 6;
