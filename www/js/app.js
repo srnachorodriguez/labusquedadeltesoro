@@ -1,7 +1,7 @@
 // La Búsqueda del Tesoro (2º Primaria) · pantallas y navegación
 import { h, $, starsEl, rand, today, hash, SPEAKER_SVG } from './util.js';
 import { C, loadContent, islandStats, globalStats, isUnlocked, zoneOf } from './content.js';
-import { save, load, persist, resetAll, tickPlaytime, playedTodayMin, backupCode, readBackup, restoreBackup } from './store.js';
+import { save, load, persist, resetAll, tickPlaytime, playedTodayMin, backupFile, readBackup, restoreBackup } from './store.js';
 import { speak, stop, sfx, music, audioRunning, loadClips, langStatus, openTtsInstall } from './audio.js';
 import { native } from './platform.js';
 import { renderMap } from './map.js';
@@ -217,47 +217,42 @@ async function shareMyCode() {
   window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
 }
 
-async function readClipboard() {
-  try { if (native.clipboard) return (await native.clipboard.read()).value || ''; } catch {}
-  try { return await navigator.clipboard.readText(); } catch { return ''; }
-}
-
 // ---------- Copia de seguridad del avance ----------
-async function writeClipboard(text) {
-  try { if (native.clipboard) { await native.clipboard.write({ string: text }); return true; } } catch {}
-  try { await navigator.clipboard.writeText(text); return true; } catch { return false; }
-}
+// Nombre del archivo de copia: tesoro-aitana-2026-12-21.json
+const backupName = () => `tesoro-${save.profile.name.normalize('NFD').replace(/[^A-Za-z0-9]/g, '').toLowerCase() || 'copia'}-${today()}.json`;
 
 function exportBackup() {
-  const name = save.profile.name, d = today();
-  const fecha = d.split('-').reverse().join('/');
-  const text = `🏴‍☠️ Copia de seguridad de La Búsqueda del Tesoro (${name}, ${fecha}).\n` +
-    `Para recuperarla: abre la app, entra en la Zona de padres › Datos › «Importar copia» y pega este mensaje entero o elige este archivo.\n\n${backupCode()}\n`;
-  const fname = `tesoro-${name.normalize('NFD').replace(/[^A-Za-z0-9]/g, '').toLowerCase() || 'copia'}-${d}.txt`;
-  const file = typeof File === 'function' ? new File([text], fname, { type: 'text/plain' }) : null;
+  const name = save.profile.name, fname = backupName();
   const msg = h('p', { class: 'tip', style: 'margin:0', hidden: true });
   const tell = (ok, t) => { msg.hidden = false; msg.className = 'tip ' + (ok ? 'good' : 'bad'); msg.textContent = t; sfx(ok ? 'ok' : 'ko'); };
-  const download = () => {
+  const cancelled = e => /cancel|abort/i.test(String(e?.message || e?.name || e));
+  const download = file => {
     const a = h('a', { href: URL.createObjectURL(file), download: fname });
     document.body.append(a); a.click(); a.remove();
     tell(true, `Archivo «${fname}» guardado en Descargas.`);
   };
   const share = async () => {
+    const data = backupFile();
     try {
-      if (native.share) await native.share.share({ title: 'Copia de La Búsqueda del Tesoro', text, dialogTitle: 'Guardar la copia' });
-      else if (file && navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file], title: 'Copia de La Búsqueda del Tesoro' });
-      else if (navigator.share) await navigator.share({ title: 'Copia de La Búsqueda del Tesoro', text });
-      else return download();
-      tell(true, '¡Hecho! Guarda bien ese mensaje o archivo.');
-    } catch (e) { if (!/cancel|abort/i.test(String(e?.message || e?.name))) tell(false, 'No se ha podido compartir. Prueba con «Copiar».'); }
+      if (native.fs && native.share) {
+        // App de Android: se escribe el archivo en la caché y se abre el menú de compartir con él
+        const { uri } = await native.fs.writeFile({ path: fname, data, directory: 'CACHE', encoding: 'utf8' });
+        await native.share.share({ title: 'Copia de La Búsqueda del Tesoro', files: [uri], dialogTitle: 'Guardar la copia' });
+        return tell(true, `¡Hecho! Guarda bien el archivo «${fname}».`);
+      }
+      const file = new File([data], fname, { type: 'application/json' });
+      if (navigator.canShare?.({ files: [file] })) {
+        await navigator.share({ files: [file], title: 'Copia de La Búsqueda del Tesoro' });
+        return tell(true, `¡Hecho! Guarda bien el archivo «${fname}».`);
+      }
+      download(file);
+    } catch (e) { if (!cancelled(e)) tell(false, 'No se ha podido crear el archivo. Inténtalo otra vez.'); }
   };
   const card = h('div', { class: 'card', style: 'text-align:left;justify-items:stretch' },
     h('h2', { style: 'text-align:center' }, '💾 Exportar el avance'),
-    h('p', { style: 'margin:0' }, `Se guardará todo el avance de ${name}: estrellas, trofeos, medallas, pirata, mascota, amigos y ajustes.`),
-    h('p', { style: 'margin:0' }, 'Mándatela por WhatsApp o correo, o guárdala en Drive o en Archivos. Para pasarla a otro móvil o tablet, allí usa «Importar copia».'),
-    h('button', { class: 'gold big-btn', on: { click: share } }, h('span', { class: 'ic', svg: ICON.share }), native.isNative ? 'Compartir o guardar' : 'Compartir o guardar archivo'),
-    h('button', { class: 'big-btn', on: { click: async () => (await writeClipboard(text)) ? tell(true, 'Copiada. Pégala donde quieras guardarla (por ejemplo, en un chat contigo mismo).') : tell(false, 'No se ha podido copiar.') } }, '📋 Copiar'),
-    !native.isNative && file ? h('button', { class: 'big-btn', on: { click: download } }, '⬇️ Descargar archivo') : '',
+    h('p', { style: 'margin:0' }, `Se crea un archivo con todo el avance de ${name}: estrellas, trofeos, medallas, pirata, mascota, amigos y ajustes.`),
+    h('p', { style: 'margin:0' }, 'Guárdalo en Drive o en Archivos, o mándatelo por WhatsApp o correo. Para pasarlo a otro móvil o tablet, allí usa «Importar copia» y elige el archivo.'),
+    h('button', { class: 'gold big-btn', on: { click: share } }, h('span', { class: 'ic', svg: ICON.share }), native.isNative || navigator.canShare ? 'Guardar o enviar el archivo' : 'Descargar el archivo'),
     msg,
     h('button', { class: 'pri', on: { click: () => modal.remove() } }, 'Cerrar'));
   const modal = h('div', { class: 'modal', on: { click: e => { if (e.target === modal) modal.remove(); } } }, card);
@@ -265,14 +260,22 @@ function exportBackup() {
 }
 
 function importBackup() {
-  const ta = h('textarea', { rows: 4, placeholder: 'Pega aquí el mensaje de la copia', 'aria-label': 'Copia de seguridad', autocomplete: 'off', spellcheck: 'false' });
-  const picker = h('input', { type: 'file', accept: '.txt,.json,text/plain,application/json', hidden: true });
+  // En la app de Android no se filtra por tipo: algunos gestores no reconocen bien los .json
+  const picker = h('input', { type: 'file', accept: native.isNative ? null : '.json,application/json', hidden: true });
   const msg = h('p', { class: 'tip bad', style: 'margin:0', hidden: true });
   const bad = t => { msg.hidden = false; msg.textContent = t; sfx('ko'); };
-  picker.addEventListener('change', async () => { const f = picker.files?.[0]; if (f) { ta.value = await f.text(); msg.hidden = true; } picker.value = ''; });
-  const go = async () => {
-    const d = readBackup(ta.value);
-    if (!d) return bad('No encuentro una copia válida. Pega el mensaje entero, desde «TESORO-COPIA1:» hasta el final, o elige el archivo de la copia.');
+  const card = h('div', { class: 'card', style: 'text-align:left;justify-items:stretch' },
+    h('h2', { style: 'text-align:center' }, '📥 Importar copia'),
+    h('p', { style: 'margin:0' }, 'Elige el archivo de la copia de seguridad (se llama algo como «tesoro-nombre-fecha.json»).'),
+    h('button', { class: 'gold big-btn', on: { click: () => { msg.hidden = true; picker.click(); } } }, '📂 Elegir archivo'),
+    picker, msg,
+    h('button', { on: { click: () => modal.remove() } }, 'Cancelar'));
+  const modal = h('div', { class: 'modal' }, card);
+  picker.addEventListener('change', async () => {
+    const f = picker.files?.[0]; picker.value = '';
+    if (!f) return;
+    const d = f.size < 2e6 ? readBackup(await f.text()) : null;
+    if (!d) return bad('Ese archivo no es una copia de La Búsqueda del Tesoro. Elige el archivo que guardaste al exportar.');
     const g = globalStats(d.progress);
     const when = d.exported ? ` del ${d.exported.slice(0, 10).split('-').reverse().join('/')}` : '';
     if (!await ask(`Se cargará la copia${when} de ${d.profile.name}: ${g.won} niveles superados y ★ ${g.stars}. Lo que hay ahora en este dispositivo se sustituirá. ¿Continuar?`, 'Sí, importar')) return;
@@ -280,16 +283,7 @@ function importBackup() {
     restoreBackup(d); applyTheme(); music(save.settings.music); sfx('ok');
     home();
     setTimeout(() => ask(`¡Avance recuperado! Hola de nuevo, ${titleOf()} ${save.profile.name}.`, '¡A jugar!', null), 400);
-  };
-  const card = h('div', { class: 'card', style: 'text-align:left;justify-items:stretch' },
-    h('h2', { style: 'text-align:center' }, '📥 Importar copia'),
-    h('p', { style: 'margin:0' }, 'Copia el mensaje de la copia de seguridad y tócalo en «Pegar», o elige el archivo que guardaste.'),
-    h('div', { class: 'erow' },
-      h('button', { on: { click: async () => { const t = await readClipboard(); if (t) { ta.value = t; msg.hidden = true; } else bad('No hay nada copiado. Mantén pulsado el mensaje de la copia, elige «Copiar» y vuelve a tocar aquí.'); } } }, '📋 Pegar'),
-      h('button', { on: { click: () => picker.click() } }, '📂 Elegir archivo')),
-    ta, picker, msg,
-    h('div', { class: 'erow' }, h('button', { on: { click: () => modal.remove() } }, 'Cancelar'), h('button', { class: 'pri', on: { click: go } }, 'Importar')));
-  const modal = h('div', { class: 'modal' }, card);
+  });
   document.body.append(modal);
 }
 
