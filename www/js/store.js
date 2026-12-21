@@ -97,3 +97,34 @@ export function tickPlaytime(seconds) {
   persist();
 }
 export const playedTodayMin = () => Math.floor((save.stats.playtime[today()] || 0) / 60);
+
+// ---------- Copia de seguridad (exportar / importar el avance) ----------
+// Formato: "TESORO-COPIA1:" + base64 del JSON del guardado. Es texto, así que se puede
+// mandar por WhatsApp o correo, guardar en un archivo o pegar en otro móvil.
+const BACKUP_TAG = 'TESORO-COPIA1:';
+const b64enc = s => { const b = new TextEncoder().encode(s); let bin = ''; for (let i = 0; i < b.length; i += 0x8000) bin += String.fromCharCode(...b.subarray(i, i + 0x8000)); return btoa(bin); };
+const b64dec = s => new TextDecoder().decode(Uint8Array.from(atob(s), c => c.charCodeAt(0)));
+
+export function backupCode() {
+  return BACKUP_TAG + b64enc(JSON.stringify({ ...save, exported: new Date().toISOString() }));
+}
+
+// Devuelve el guardado que hay dentro del texto (mensaje, archivo o código), o null
+export function readBackup(text) {
+  if (!text) return null;
+  let data = null;
+  const m = String(text).match(/TESORO-COPIA1:\s*([A-Za-z0-9+/=\s]+)/);
+  try {
+    if (m) data = JSON.parse(b64dec(m[1].replace(/\s+/g, '')));
+    else if (/^\s*\{/.test(text)) data = JSON.parse(text);
+  } catch { return null; }
+  if (!data || typeof data !== 'object' || typeof data.progress !== 'object' || !data.profile?.name) return null;
+  if ((data.schema || 1) > SAVE_SCHEMA) return null; // copia de una versión más nueva de la app
+  return data;
+}
+
+export function restoreBackup(data) {
+  const { exported, ...rest } = data;
+  save = migrate(rest);
+  persist(true);
+}

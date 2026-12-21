@@ -1,7 +1,7 @@
 // La Búsqueda del Tesoro (2º Primaria) · pantallas y navegación
 import { h, $, starsEl, rand, today, hash, SPEAKER_SVG } from './util.js';
 import { C, loadContent, islandStats, globalStats, isUnlocked, zoneOf } from './content.js';
-import { save, load, persist, resetAll, tickPlaytime, playedTodayMin } from './store.js';
+import { save, load, persist, resetAll, tickPlaytime, playedTodayMin, backupCode, readBackup, restoreBackup } from './store.js';
 import { speak, stop, sfx, music, audioRunning, loadClips, langStatus, openTtsInstall } from './audio.js';
 import { native } from './platform.js';
 import { renderMap } from './map.js';
@@ -221,6 +221,77 @@ async function shareMyCode() {
 async function readClipboard() {
   try { if (native.clipboard) return (await native.clipboard.read()).value || ''; } catch {}
   try { return await navigator.clipboard.readText(); } catch { return ''; }
+}
+
+// ---------- Copia de seguridad del avance ----------
+async function writeClipboard(text) {
+  try { if (native.clipboard) { await native.clipboard.write({ string: text }); return true; } } catch {}
+  try { await navigator.clipboard.writeText(text); return true; } catch { return false; }
+}
+
+function exportBackup() {
+  const name = save.profile.name, d = today();
+  const fecha = d.split('-').reverse().join('/');
+  const text = `🏴‍☠️ Copia de seguridad de La Búsqueda del Tesoro (${name}, ${fecha}).\n` +
+    `Para recuperarla: abre la app, entra en la Zona de padres › Datos › «Importar copia» y pega este mensaje entero o elige este archivo.\n\n${backupCode()}\n`;
+  const fname = `tesoro-${name.normalize('NFD').replace(/[^A-Za-z0-9]/g, '').toLowerCase() || 'copia'}-${d}.txt`;
+  const file = typeof File === 'function' ? new File([text], fname, { type: 'text/plain' }) : null;
+  const msg = h('p', { class: 'tip', style: 'margin:0', hidden: true });
+  const tell = (ok, t) => { msg.hidden = false; msg.className = 'tip ' + (ok ? 'good' : 'bad'); msg.textContent = t; sfx(ok ? 'ok' : 'ko'); };
+  const download = () => {
+    const a = h('a', { href: URL.createObjectURL(file), download: fname });
+    document.body.append(a); a.click(); a.remove();
+    tell(true, `Archivo «${fname}» guardado en Descargas.`);
+  };
+  const share = async () => {
+    try {
+      if (native.share) await native.share.share({ title: 'Copia de La Búsqueda del Tesoro', text, dialogTitle: 'Guardar la copia' });
+      else if (file && navigator.canShare?.({ files: [file] })) await navigator.share({ files: [file], title: 'Copia de La Búsqueda del Tesoro' });
+      else if (navigator.share) await navigator.share({ title: 'Copia de La Búsqueda del Tesoro', text });
+      else return download();
+      tell(true, '¡Hecho! Guarda bien ese mensaje o archivo.');
+    } catch (e) { if (!/cancel|abort/i.test(String(e?.message || e?.name))) tell(false, 'No se ha podido compartir. Prueba con «Copiar».'); }
+  };
+  const card = h('div', { class: 'card', style: 'text-align:left;justify-items:stretch' },
+    h('h2', { style: 'text-align:center' }, '💾 Exportar el avance'),
+    h('p', { style: 'margin:0' }, `Se guardará todo el avance de ${name}: estrellas, trofeos, medallas, pirata, mascota, amigos y ajustes.`),
+    h('p', { style: 'margin:0' }, 'Mándatela por WhatsApp o correo, o guárdala en Drive o en Archivos. Para pasarla a otro móvil o tablet, allí usa «Importar copia».'),
+    h('button', { class: 'gold big-btn', on: { click: share } }, h('span', { class: 'ic', svg: ICON.share }), native.isNative ? 'Compartir o guardar' : 'Compartir o guardar archivo'),
+    h('button', { class: 'big-btn', on: { click: async () => (await writeClipboard(text)) ? tell(true, 'Copiada. Pégala donde quieras guardarla (por ejemplo, en un chat contigo mismo).') : tell(false, 'No se ha podido copiar.') } }, '📋 Copiar'),
+    !native.isNative && file ? h('button', { class: 'big-btn', on: { click: download } }, '⬇️ Descargar archivo') : '',
+    msg,
+    h('button', { class: 'pri', on: { click: () => modal.remove() } }, 'Cerrar'));
+  const modal = h('div', { class: 'modal', on: { click: e => { if (e.target === modal) modal.remove(); } } }, card);
+  document.body.append(modal);
+}
+
+function importBackup() {
+  const ta = h('textarea', { rows: 4, placeholder: 'Pega aquí el mensaje de la copia', 'aria-label': 'Copia de seguridad', autocomplete: 'off', spellcheck: 'false' });
+  const picker = h('input', { type: 'file', accept: '.txt,.json,text/plain,application/json', hidden: true });
+  const msg = h('p', { class: 'tip bad', style: 'margin:0', hidden: true });
+  const bad = t => { msg.hidden = false; msg.textContent = t; sfx('ko'); };
+  picker.addEventListener('change', async () => { const f = picker.files?.[0]; if (f) { ta.value = await f.text(); msg.hidden = true; } picker.value = ''; });
+  const go = async () => {
+    const d = readBackup(ta.value);
+    if (!d) return bad('No encuentro una copia válida. Pega el mensaje entero, desde «TESORO-COPIA1:» hasta el final, o elige el archivo de la copia.');
+    const g = globalStats(d.progress);
+    const when = d.exported ? ` del ${d.exported.slice(0, 10).split('-').reverse().join('/')}` : '';
+    if (!await ask(`Se cargará la copia${when} de ${d.profile.name}: ${g.won} niveles superados y ★ ${g.stars}. Lo que hay ahora en este dispositivo se sustituirá. ¿Continuar?`, 'Sí, importar')) return;
+    modal.remove();
+    restoreBackup(d); applyTheme(); music(save.settings.music); sfx('ok');
+    home();
+    setTimeout(() => ask(`¡Avance recuperado! Hola de nuevo, ${titleOf()} ${save.profile.name}.`, '¡A jugar!', null), 400);
+  };
+  const card = h('div', { class: 'card', style: 'text-align:left;justify-items:stretch' },
+    h('h2', { style: 'text-align:center' }, '📥 Importar copia'),
+    h('p', { style: 'margin:0' }, 'Copia el mensaje de la copia de seguridad y tócalo en «Pegar», o elige el archivo que guardaste.'),
+    h('div', { class: 'erow' },
+      h('button', { on: { click: async () => { const t = await readClipboard(); if (t) { ta.value = t; msg.hidden = true; } else bad('No hay nada copiado. Mantén pulsado el mensaje de la copia, elige «Copiar» y vuelve a tocar aquí.'); } } }, '📋 Pegar'),
+      h('button', { on: { click: () => picker.click() } }, '📂 Elegir archivo')),
+    ta, picker, msg,
+    h('div', { class: 'erow' }, h('button', { on: { click: () => modal.remove() } }, 'Cancelar'), h('button', { class: 'pri', on: { click: go } }, 'Importar')));
+  const modal = h('div', { class: 'modal' }, card);
+  document.body.append(modal);
 }
 
 // Llega un enlace de amigo (labusqueda://amigo/… o la página web con #TP1:…)
@@ -556,7 +627,10 @@ function parents() {
 
   // Datos
   wrap.append(h('div', { class: 'card set' }, h('h2', {}, '💾 Datos'),
-    h('p', { style: 'margin:0' }, `Todo se guarda solo en este dispositivo. Versión del contenido: ${C.manifest.contentVersion} · ${g.total} niveles.`),
+    h('p', { style: 'margin:0' }, `Todo se guarda solo en este dispositivo; haz una copia de seguridad de vez en cuando. Versión del contenido: ${C.manifest.contentVersion} · ${g.total} niveles.`),
+    S('Copia de seguridad (para guardarla o pasarla a otro móvil)', h('div', { class: 'seg' },
+      h('button', { class: 'gold', on: { click: exportBackup } }, '💾 Exportar'),
+      h('button', { on: { click: importBackup } }, '📥 Importar copia')), 'center'),
     S('Borrar el progreso (mantiene nombre y pirata)', h('button', { class: 'pri', on: { click: async () => {
       if (await ask('¿Seguro? Se borrarán estrellas, trofeos, medallas y amigos.', 'Sí, borrar') && await ask('Última confirmación: esto no se puede deshacer.', 'Borrar progreso')) { resetAll(true); sfx('ko'); home(); }
     } } }, 'Borrar progreso'), 'center'),
