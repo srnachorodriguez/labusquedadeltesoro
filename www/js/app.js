@@ -238,7 +238,7 @@ function exportBackup() {
         // App de Android: se escribe el archivo en la caché y se abre el menú de compartir con él
         const { uri } = await native.fs.writeFile({ path: fname, data, directory: 'CACHE', encoding: 'utf8' });
         await native.share.share({ title: 'Copia de La Búsqueda del Tesoro', files: [uri], dialogTitle: 'Guardar la copia' });
-        return tell(true, `¡Hecho! Guarda bien el archivo «${fname}».`);
+        return tell(true, `¡Hecho! Archivo «${fname}» enviado.`);
       }
       const file = new File([data], fname, { type: 'application/json' });
       if (navigator.canShare?.({ files: [file] })) {
@@ -248,11 +248,29 @@ function exportBackup() {
       download(file);
     } catch (e) { if (!cancelled(e)) tell(false, 'No se ha podido crear el archivo. Inténtalo otra vez.'); }
   };
+  // App de Android: se guarda en la carpeta Documentos del móvil (en Android 10 o anterior pide permiso)
+  const DIR = 'La Busqueda del Tesoro';
+  const saveHere = async () => {
+    const data = backupFile();
+    try {
+      try { if ((await native.fs.checkPermissions()).publicStorage !== 'granted') await native.fs.requestPermissions(); } catch {}
+      let path = `${DIR}/${fname}`;
+      try { await native.fs.writeFile({ path, data, directory: 'DOCUMENTS', encoding: 'utf8', recursive: true }); }
+      catch { // si ya existe uno de otra instalación con ese nombre, se guarda con la hora
+        path = `${DIR}/${fname.replace('.json', '-' + new Date().toTimeString().slice(0, 8).replace(/:/g, '') + '.json')}`;
+        await native.fs.writeFile({ path, data, directory: 'DOCUMENTS', encoding: 'utf8', recursive: true });
+      }
+      tell(true, `¡Guardado! Lo tienes en Documentos › ${path.replace('/', ' › ')}.`);
+    } catch (e) { tell(false, 'No se ha podido guardar en el móvil. Prueba con «Enviar el archivo» y elige Drive.'); }
+  };
   const card = h('div', { class: 'card', style: 'text-align:left;justify-items:stretch' },
     h('h2', { style: 'text-align:center' }, '💾 Exportar el avance'),
     h('p', { style: 'margin:0' }, `Se crea un archivo con todo el avance de ${name}: estrellas, trofeos, medallas, pirata, mascota, amigos y ajustes.`),
-    h('p', { style: 'margin:0' }, 'Guárdalo en Drive o en Archivos, o mándatelo por WhatsApp o correo. Para pasarlo a otro móvil o tablet, allí usa «Importar copia» y elige el archivo.'),
-    h('button', { class: 'gold big-btn', on: { click: share } }, h('span', { class: 'ic', svg: ICON.share }), native.isNative || navigator.canShare ? 'Guardar o enviar el archivo' : 'Descargar el archivo'),
+    h('p', { style: 'margin:0' }, native.fs
+      ? 'Guárdalo en el móvil, o envíalo a Drive, WhatsApp o correo para tenerlo fuera. Para pasarlo a otro móvil o tablet, allí usa «Importar copia» y elige el archivo.'
+      : 'Guárdalo en Drive o en Archivos, o mándatelo por WhatsApp o correo. Para pasarlo a otro móvil o tablet, allí usa «Importar copia» y elige el archivo.'),
+    native.fs ? h('button', { class: 'gold big-btn', on: { click: saveHere } }, '💾 Guardar en el móvil') : null,
+    h('button', { class: native.fs ? 'big-btn' : 'gold big-btn', on: { click: share } }, h('span', { class: 'ic', svg: ICON.share }), native.fs ? 'Enviar el archivo' : navigator.canShare ? 'Guardar o enviar el archivo' : 'Descargar el archivo'),
     msg,
     h('button', { class: 'pri', on: { click: () => modal.remove() } }, 'Cerrar'));
   const modal = h('div', { class: 'modal', on: { click: e => { if (e.target === modal) modal.remove(); } } }, card);
