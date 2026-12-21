@@ -2,7 +2,7 @@
 import { h, $, starsEl, rand, today, hash, SPEAKER_SVG } from './util.js';
 import { C, loadContent, islandStats, globalStats, isUnlocked, zoneOf } from './content.js';
 import { save, load, persist, resetAll, tickPlaytime, playedTodayMin, backupFile, readBackup, restoreBackup } from './store.js';
-import { speak, stop, sfx, music, audioRunning, loadClips, langStatus, openTtsInstall } from './audio.js';
+import { speak, stop, sfx, music, audioRunning, loadClips } from './audio.js';
 import { native } from './platform.js';
 import { renderMap } from './map.js';
 import { playLevel } from './game.js';
@@ -614,8 +614,6 @@ function parents() {
   wrap.append(prog);
 
   // Ajustes
-  const voices = h('div', { class: 'small voices' }, 'Comprobando voces…');
-  langStatus().then(st => voices.replaceChildren(h('span', {}, `Español: ${st.es ? '✅' : '⚠️ no instalada'}`), h('span', {}, `Inglés (Reino Unido): ${st.en ? '✅' : '⚠️ no instalada'}`)));
   const S = (label, ctrl, stack = false) => h('div', { class: 'line' + (stack ? ' stack' : '') + (stack === 'center' ? ' center' : '') }, h('span', {}, label), ctrl);
   const field = (input, onSave) => h('div', { class: 'field' }, input, h('button', { class: 'gold', on: { click: () => { onSave(); sfx('ok'); input.blur(); } } }, ico('check'), 'Guardar'));
   const setting = (k, v) => { set[k] = v; persist(); };
@@ -626,7 +624,6 @@ function parents() {
     S('Música de fondo', seg([[true, 'Sí'], [false, 'No']], set.music, v => { setting('music', v); music(v); })),
     S('Colores', seg([['light', 'Claro'], ['soft', 'Suave'], ['dark', 'Oscuro'], ['system', 'Como el móvil']], set.theme, v => { setting('theme', v); applyTheme(); }, true), true),
     S('Límite de juego diario', limitSlider(set.limit, v => setting('limit', v)), true),
-    S('Voces del dispositivo', h('div', { class: 'ctr' }, voices, native.tts ? h('button', { on: { click: openTtsInstall } }, 'Instalar voces') : ''), 'center'),
     S('PIN de padres', save.settings.pin
       ? h('div', { class: 'seg' }, h('button', { on: { click: () => setPin(parents) } }, 'Cambiar PIN'), h('button', { on: { click: async () => { if (await ask('¿Quitar el PIN? Para entrar se pedirá una multiplicación.', 'Quitar PIN')) { save.settings.pin = null; persist(); parents(); } } } }, 'Quitar'))
       : h('button', { class: 'gold', on: { click: () => setPin(parents) } }, '🔒 Crear PIN'), 'center')));

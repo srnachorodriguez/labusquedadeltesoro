@@ -147,8 +147,8 @@ export function renderMap(container, onOpen) {
     ${isles}
     <g id="wake"></g>
     ${dbg}
-    <g id="ship">${shipMarkup()}</g>
     <g class="labels">${labels.join('')}</g>
+    <g id="ship" pointer-events="none">${shipMarkup()}</g>
     ${ESPACIO ? `<g class="shoots">${shootingStar(W * .82, H * .2, 1.3 * sc, 0)}${shootingStar(W * .3, H * .55, sc, -4)}${shootingStar(W * .7, H * .8, 1.1 * sc, -8)}</g>`
     : `<g class="gulls">${gull(W * .3, H * .18, 1.2 * sc, 0)}${gull(W * .36, H * .2, .9 * sc, -.4)}${gull(W * .72, H * .56, 1 * sc, -.8)}</g>
     <g class="clouds">${cloud(0, H * .08, 1.2 * sc)}${cloud(1, H * .42, .9 * sc)}${cloud(2, H * .78, 1.1 * sc)}</g>`}
@@ -167,9 +167,31 @@ export function renderMap(container, onOpen) {
     g.addEventListener('click', go);
     g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   });
+  requestAnimationFrame(() => requestAnimationFrame(fitLabels));
   roObs?.disconnect();
-  roObs = new ResizeObserver(() => { if (!sailing && container.isConnected && pickLayout(container).image !== lastKind) renderMap(container, onOpenCb); });
+  roObs = new ResizeObserver(() => { if (!sailing && container.isConnected && pickLayout(container).image !== lastKind) renderMap(container, onOpenCb); else fitLabels(); });
   roObs.observe(container);
+}
+
+// Los carteles que quedan bajo las barras de arriba y abajo, o cortados por los lados (pantallas muy alargadas o muy anchas),
+// se desplazan lo justo para verse enteros
+function fitLabels() {
+  if (!svgEl || !svgEl.isConnected) return;
+  const m = svgEl.getScreenCTM(); if (!m || !m.a) return;
+  const sv = svgEl.getBoundingClientRect(), gap = 8;
+  const top = document.querySelector('.hud-top'), bot = document.querySelector('.hud-bot');
+  const minY = Math.max(sv.top, top ? top.getBoundingClientRect().bottom : sv.top) + gap;
+  const maxY = Math.min(sv.bottom, bot ? bot.getBoundingClientRect().top : sv.bottom) - gap;
+  const minX = Math.max(sv.left, 0) + gap, maxX = Math.min(sv.right, innerWidth) - gap;
+  svgEl.querySelectorAll('.plq').forEach(g => {
+    if (!g.dataset.tf) g.dataset.tf = g.getAttribute('transform');
+    g.setAttribute('transform', g.dataset.tf);
+    const r = g.getBoundingClientRect();
+    let dx = 0, dy = 0;
+    if (r.top < minY) dy = minY - r.top; else if (r.bottom > maxY) dy = Math.max(maxY - r.bottom, minY - r.top);
+    if (r.left < minX) dx = minX - r.left; else if (r.right > maxX) dx = maxX - r.right;
+    if (dx || dy) g.setAttribute('transform', `translate(${dx / m.a} ${dy / m.d}) ${g.dataset.tf}`);
+  });
 }
 
 const shipScale = () => (layout.shipWidth || 200) / 130;

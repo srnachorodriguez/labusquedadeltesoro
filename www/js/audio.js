@@ -24,6 +24,7 @@ const clean = t => String(t).replace(/_{2,}/g, ', hueco, ').replace(/[★☆]/g,
 function playClip(file, myToken) {
   return new Promise(res => {
     const a = new Audio(`audio/${file}`);
+    a.playbackRate = save.settings.rate || 1; // la velocidad de los ajustes, sin cambiar el tono
     current = a;
     a.onended = a.onerror = () => res();
     a.play().catch(() => res());
@@ -47,18 +48,38 @@ function webSpeak(text, lang, myToken) {
   });
 }
 
+// Quita un nombre propio de una frase como lo hace tools/elevenlabs.mjs con {name}:
+// «¡Qué alegría verte, Nacho!» → «¡Qué alegría verte!»; «¡Hola! Soy Pepe, el loro.» → «¡Hola! Soy el loro.»
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+export function sinNombre(text, name) {
+  if (!name) return text;
+  const n = escRe(name), b = '(?![\\p{L}\\p{N}])';
+  return text.replace(new RegExp(`,\\s*${n}${b}`, 'gu'), '').replace(new RegExp(`${n}${b},\\s*`, 'gu'), '').replace(new RegExp(`\\s*${n}${b}`, 'gu'), '')
+    .replace(/\s+([!?.,])/g, '$1').replace(/\s+/g, ' ').trim()
+    .replace(/^([¡¿«"]*)(\p{Ll})/u, (m, a, c) => a + c.toUpperCase());
+}
+
+function findClip(text, lang) {
+  const t = clean(text);
+  return clips[clipKey(text, lang)] || clips[clipKey(t, lang)];
+}
+
+// Solo suenan las voces grabadas (ElevenLabs). Nunca se usa la voz del sistema:
+// si una frase lleva el nombre del niño o de su compañero y no está grabada con él, se dice sin el nombre;
+// si aun así no hay grabación, esa frase no se lee en voz alta.
 async function speakOne(text, lang, myToken) {
   const t = clean(text);
   if (!t || myToken !== token) return;
-  const file = clips[clipKey(text, lang)] || clips[clipKey(t, lang)];
-  if (file) return playClip(file, myToken);
-  if (native.tts) {
-    try {
-      await native.tts.speak({ text: t, lang: LANGS[lang], rate: save.settings.rate, pitch: 1.05, volume: 1, category: 'playback' });
-    } catch (e) { console.warn('TTS', e); }
-    return;
+  let file = findClip(text, lang);
+  if (!file) {
+    let alt = t;
+    for (const n of [save.profile?.name, save.profile?.mascot?.name]) {
+      if (file) break;
+      alt = sinNombre(alt, n);
+      file = findClip(alt, lang);
+    }
   }
-  return webSpeak(t, lang, myToken);
+  if (file) return playClip(file, myToken);
 }
 
 /** Lee una o varias partes: speak('Hola') o speak([['¿Qué es?', 'es'], ['dog', 'en']]) */

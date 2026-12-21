@@ -517,8 +517,8 @@ button.chip:active{transform:scale(.95);box-shadow:inset 0 2px 3px rgba(0,0,0,.2
   background:radial-gradient(circle at 35% 30%,#ffe9a8,#f2b632 60%,#b77a12);border:3px solid #8a5a0c;box-shadow:0 3px 0 #6b4609;cursor:pointer}
 .range input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:#f2b632;border:3px solid #8a5a0c}
 .set .voices{display:grid;gap:2px;justify-items:center}
-/* Tablets e iPad: la pregunta centrada en la pantalla, sin hueco vacío debajo */
-@media(min-width:600px) and (min-height:600px){
+/* Móviles, tablets e iPad: la pregunta centrada en vertical, sin hueco vacío debajo */
+@media(min-height:480px){
   .wrap.play{min-height:100%;display:flex;flex-direction:column}
   .wrap.play > .stage{flex:1;width:100%;align-items:center;align-content:center}
   .wrap.play .qcard{align-content:center}
@@ -596,3 +596,8 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
 /* Tutorial: la mascota entera aunque su dibujo sea alto (los compañeros de 4º) */
 .tmascot .mascot{width:auto;height:auto}
 .tmascot .mascot img{height:clamp(150px,27vh,206px);width:auto;max-width:100%}
+/* Móviles en horizontal (poca altura): la caja de la pregunta se ajusta a su contenido, sin bajar más allá de la pantalla */
+@media(max-height:620px){
+  .qcard{min-height:0}
+  .wrap.play .buddy .mascot{width:130px;height:130px}
+}

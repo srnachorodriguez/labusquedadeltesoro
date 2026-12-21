@@ -1,6 +1,6 @@
 // Genera con ElevenLabs todo lo que la app dice: frases de las mascotas, presentación, tutorial,
 // lecturas, fichas y las palabras en inglés de los ejercicios de escuchar. Las preguntas no se leen.
-// Lo que no tenga audio lo leerá la voz del dispositivo (TTS), así que es opcional.
+// Lo que no tenga audio no se lee en voz alta: la app nunca usa la voz del dispositivo.
 //
 // Uso:
 //   ELEVENLABS_API_KEY=xxxx node tools/elevenlabs.mjs --voice <voiceId> [--voice-en <voiceId>] [--nombre Aitana] [--curso 4] [--dry]
@@ -51,10 +51,20 @@ const add = (text, lang = 'es') => { if (text && !/\{\w+\}/.test(text)) texts.se
 
 const m = read('content/manifest.json');
 const masc = read(m.mascots);
-for (const list of Object.values(masc.phrases)) list.forEach(t => { add(t); if (NAME) add(t.replace(/\{name\}/g, NAME)); });
+// Las frases con {name} se graban también sin el nombre: la app las dice así cuando el nombre del niño no está grabado
+// (nunca usa la voz del sistema). Debe coincidir con sinNombre() de www/js/audio.js
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function sinNombre(text, name) {
+  if (!name) return text;
+  const n = escRe(name), b = '(?![\\p{L}\\p{N}])';
+  return text.replace(new RegExp(`,\\s*${n}${b}`, 'gu'), '').replace(new RegExp(`${n}${b},\\s*`, 'gu'), '').replace(new RegExp(`\\s*${n}${b}`, 'gu'), '')
+    .replace(/\s+([!?.,])/g, '$1').replace(/\s+/g, ' ').trim()
+    .replace(/^([¡¿«"]*)(\p{Ll})/u, (m, a, c) => a + c.toUpperCase());
+}
+for (const list of Object.values(masc.phrases)) list.forEach(t => { add(t); add(sinNombre(t, '{name}')); if (NAME) add(t.replace(/\{name\}/g, NAME)); });
 // Saludo de cada mascota con su nombre original (el que se oye al elegirla).
 // (el artículo debe coincidir con artOf de www/js/tema.js)
-for (const x of masc.mascots) add(`¡Hola! Soy ${x.name}, ${x.art || (['ballena', 'tortuga', 'zorrita', 'estrella'].includes(x.species) ? 'la' : 'el')} ${x.species}.`);
+for (const x of masc.mascots) { const art = x.art || (['ballena', 'tortuga', 'zorrita', 'estrella'].includes(x.species) ? 'la' : 'el'); add(`¡Hola! Soy ${x.name}, ${art} ${x.species}.`); add(`¡Hola! Soy ${art} ${x.species}.`); }
 // Frases de la temática del curso (bienvenida, tutorial…) de www/js/tema.js
 for (const t of Object.values(TEMA.say)) add(t);
 add('Lee la ficha del tesoro y luego a jugar.');
@@ -97,6 +107,7 @@ if (CURSO !== '2' && !has('--sin-reutilizar')) {
 const todo = [...texts].filter(([k]) => !clips[k] || !existsSync(new URL(clips[k], audioDir)));
 const chars = todo.reduce((s, [, v]) => s + v.text.length, 0);
 console.log(`Curso ${CURSO} · textos: ${texts.size} · pendientes: ${todo.length} · caracteres a generar: ${chars}`);
+if (DRY) for (const [, v] of todo) console.log(`  · [${v.lang}] ${v.text}`);
 if (DRY) process.exit(0);
 if (KEY && !KEY.startsWith('sk_')) { console.error('Esa no es la clave: las claves de ElevenLabs empiezan por sk_ y solo se ven al crearlas (Developers → API Keys → Create). Lo que has copiado parece el Id de la clave.'); process.exit(1); }
 if (!KEY || !VOICE) { console.error('Falta ELEVENLABS_API_KEY o --voice. Ejemplo: ELEVENLABS_API_KEY=xxx node tools/elevenlabs.mjs --voice ID'); process.exit(1); }
