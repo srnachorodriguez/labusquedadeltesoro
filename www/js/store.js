@@ -3,7 +3,9 @@
 import { native } from './platform.js';
 import { today } from './util.js';
 
-const KEY = 'tesoro-pirata-save';
+// Cada curso guarda su partida aparte (en la web, /jugar y /jugar4 comparten el almacenamiento del navegador)
+export const CURSO = document.documentElement.dataset.curso || '2';
+const KEY = CURSO === '2' ? 'tesoro-pirata-save' : `tesoro-pirata-save-${CURSO}`;
 export const SAVE_SCHEMA = 1;
 
 const DEFAULT = () => ({
@@ -104,7 +106,7 @@ export const playedTodayMin = () => Math.floor((save.stats.playtime[today()] || 
 const BACKUP_APP = 'la-busqueda-del-tesoro';
 
 export function backupFile() {
-  return JSON.stringify({ app: BACKUP_APP, ...save, exported: new Date().toISOString() });
+  return JSON.stringify({ app: BACKUP_APP, curso: CURSO, ...save, exported: new Date().toISOString() });
 }
 
 // Devuelve el guardado que hay dentro del archivo, o null si no es una copia válida
@@ -113,11 +115,12 @@ export function readBackup(text) {
   try { data = JSON.parse(String(text || '').replace(/^\uFEFF/, '')); } catch { return null; }
   if (!data || typeof data !== 'object' || data.app !== BACKUP_APP || typeof data.progress !== 'object' || !data.profile?.name) return null;
   if ((data.schema || 1) > SAVE_SCHEMA) return null; // copia de una versión más nueva de la app
+  if (String(data.curso || '2') !== CURSO) return { otroCurso: String(data.curso || '2') }; // copia de la app de otro curso
   return data;
 }
 
 export function restoreBackup(data) {
-  const { exported, app, ...rest } = data;
+  const { exported, app, curso, ...rest } = data;
   save = migrate(rest);
   persist(true);
 }

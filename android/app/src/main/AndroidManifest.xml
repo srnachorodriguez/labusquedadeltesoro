@@ -24,7 +24,7 @@
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
-                <data android:scheme="labusqueda" android:host="amigo" />
+                <data android:scheme="${esquemaAmigo}" android:host="amigo" />
             </intent-filter>
         </activity>
 

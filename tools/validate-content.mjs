@@ -1,12 +1,16 @@
-import { existsSync } from 'node:fs';
-// Comprueba que el contenido es correcto antes de compilar: npm run validate
-import { readFileSync } from 'node:fs';
-const read = p => JSON.parse(readFileSync(new URL('../www/' + p, import.meta.url)));
+// Comprueba que el contenido es correcto antes de compilar: npm run validate (2º) o npm run validate -- 4
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { cursoArg, prepararCurso } from './curso.mjs';
+const curso = cursoArg();
+const base = await prepararCurso(curso);
+const at = p => join(base, p);
+const read = p => JSON.parse(readFileSync(at(p)));
 const errors = [], warns = [];
 const m = read('content/manifest.json');
 const treasure = read(m.treasure), avatar = read(m.avatar), mascots = read(m.mascots);
 const TYPES = ['mc', 'tf', 'fill', 'order', 'match', 'num', 'clock', 'coins'];
-const GENS = ['add', 'sub', 'mul', 'mulsum', 'emojimul', 'missing', 'compare', 'place', 'words', 'seq', 'neighbor', 'evenodd', 'double', 'sortnums', 'round10', 'clock', 'digital', 'coins', 'change', 'shape', 'problem'];
+const GENS = ['add', 'sub', 'mul', 'mulsum', 'emojimul', 'missing', 'compare', 'place', 'words', 'seq', 'neighbor', 'evenodd', 'double', 'sortnums', 'round10', 'clock', 'digital', 'coins', 'change', 'shape', 'problem', 'place4', 'roundto', 'mulx', 'div', 'by10', 'frac', 'roman', 'ordinal', 'units', 'perim', 'chart', 'check'];
 const ids = new Set();
 let nLevels = 0, nItems = 0, nReadings = 0;
 for (const ref of m.islands) {
@@ -56,12 +60,12 @@ for (const [k, max] of Object.entries(limits)) {
   const list = avatar[k] || [];
   if (!list.length) errors.push(`avatar: lista ${k} vacía`);
   if (list.length > max) errors.push(`avatar: ${k} tiene más de ${max} elementos (no caben en el código de tesoro)`);
-  for (const it of list) for (const f of ['img', 'face']) if (it[f] && !existsSync(new URL(`../www/${it[f]}`, import.meta.url))) errors.push(`avatar ${it.id}: no existe www/${it[f]}`);
+  for (const it of list) for (const f of ['img', 'face']) if (it[f] && !existsSync(at(it[f]))) errors.push(`avatar ${it.id}: no existe www/${it[f]}`);
 }
 for (const [k, list] of [['pirate', 'pirates'], ['frame', 'frames'], ['pet', 'pets']]) if (!(avatar[list] || []).some(x => x.id === avatar.default[k])) errors.push(`avatar: el ${k} por defecto no existe`);
 // Mapa: cada isla (y la del tesoro) tiene posición en cada imagen, y la imagen existe
 for (const [name, L] of Object.entries(m.map?.layouts || {})) {
-  if (!existsSync(new URL(`../www/${L.image}`, import.meta.url))) errors.push(`mapa ${name}: no existe www/${L.image}`);
+  if (!existsSync(at(L.image))) errors.push(`mapa ${name}: no existe www/${L.image}`);
   for (const id of ['tesoro', ...m.islands.map(i => i.id)]) {
     const p = L.islands?.[id];
     if (!p || ![p.x, p.y, p.s].every(Number.isFinite)) errors.push(`mapa ${name}: falta la posición (x, y, s) de ${id}`);
@@ -70,7 +74,7 @@ for (const [name, L] of Object.entries(m.map?.layouts || {})) {
 }
 if (!m.map?.layouts) errors.push('manifest: falta map.layouts');
 for (const f of [m.map?.ship, m.treasureBg, ...m.islands.map(i => i.bg), ...mascots.mascots.map(x => x.img)].filter(Boolean))
-  if (!existsSync(new URL(`../www/${f}`, import.meta.url))) errors.push(`falta la imagen www/${f}`);
+  if (!existsSync(at(f))) errors.push(`falta la imagen www/${f}`);
 warns.forEach(x => console.warn('⚠️ ', x));
 if (errors.length) { errors.forEach(x => console.error('❌', x)); console.error(`\n${errors.length} errores.`); process.exit(1); }
-console.log(`✅ Contenido ${m.contentVersion}: ${m.islands.length} islas, ${nLevels} niveles, ${nItems} preguntas escritas, ${nReadings} lecturas y fichas (más los ejercicios generados de Matemáticas).`);
+console.log(`✅ Contenido de ${curso}º ${m.contentVersion}: ${m.islands.length} islas, ${nLevels} niveles, ${nItems} preguntas escritas, ${nReadings} lecturas y fichas (más los ejercicios generados de Matemáticas).`);

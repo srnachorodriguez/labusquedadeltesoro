@@ -1,0 +1,3059 @@
+{
+ "id": "lengua",
+ "name": "Planeta de las Letras",
+ "short": "Lengua",
+ "emoji": "📚",
+ "color": "#ff5b47",
+ "description": "Tildes y reglas de ortografía, clases de palabras, la oración, vocabulario, textos, literatura andaluza y lecturas.",
+ "zones": [
+  {
+   "id": "orto",
+   "name": "Cráter de la Ortografía",
+   "emoji": "✏️",
+   "description": "Tildes, b/v, g/j, h, ll/y, r/rr y otras reglas."
+  },
+  {
+   "id": "gram",
+   "name": "Anillo de la Gramática",
+   "emoji": "🧱",
+   "description": "Sustantivos, determinantes, pronombres, adjetivos, verbos y oraciones."
+  },
+  {
+   "id": "voc",
+   "name": "Luna del Vocabulario",
+   "emoji": "💬",
+   "description": "Familias de palabras, prefijos y sufijos, sinónimos y el diccionario."
+  },
+  {
+   "id": "text",
+   "name": "Estación de los Textos",
+   "emoji": "🖋️",
+   "description": "Puntuación, tipos de textos y literatura popular andaluza."
+  },
+  {
+   "id": "lect",
+   "name": "Observatorio de la Lectura",
+   "emoji": "📖",
+   "description": "Lee historias del espacio y de Andalucía y demuestra que las entiendes."
+  }
+ ],
+ "levels": [
+  {
+   "id": "l4-orto-1",
+   "zone": "orto",
+   "title": "Sílaba tónica",
+   "emoji": "🔊",
+   "reading": {
+    "kind": "ficha",
+    "title": "La sílaba tónica",
+    "emoji": "📘",
+    "text": "Al decir una palabra, siempre hay una sílaba que suena más fuerte: es la sílaba tónica.\nca-MI-sa, ÁR-bol, can-CIÓN.\nLas demás son sílabas átonas.\nTruco: di la palabra como si llamaras a alguien desde lejos."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es la sílaba tónica de «camisa»?",
+     "a": "mi",
+     "o": [
+      "ca",
+      "sa"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «árbol»?",
+     "a": "ár",
+     "o": [
+      "bol"
+     ],
+     "fixed": [
+      "ár",
+      "bol"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «canción»?",
+     "a": "ción",
+     "o": [
+      "can"
+     ],
+     "fixed": [
+      "can",
+      "ción"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «pelota»?",
+     "a": "lo",
+     "o": [
+      "pe",
+      "ta"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «música»?",
+     "a": "mú",
+     "o": [
+      "si",
+      "ca"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «reloj»?",
+     "a": "loj",
+     "o": [
+      "re"
+     ],
+     "fixed": [
+      "re",
+      "loj"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «planeta»?",
+     "a": "ne",
+     "o": [
+      "pla",
+      "ta"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «cohete»?",
+     "a": "he",
+     "o": [
+      "co",
+      "te"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «estrella»?",
+     "a": "tre",
+     "o": [
+      "es",
+      "lla"
+     ]
+    },
+    {
+     "q": "¿Cuál es la sílaba tónica de «pájaro»?",
+     "a": "pá",
+     "o": [
+      "ja",
+      "ro"
+     ]
+    },
+    {
+     "q": "¿Cuántas sílabas tiene «astronauta»?",
+     "a": "4",
+     "o": [
+      "3",
+      "5"
+     ],
+     "e": "as-tro-nau-ta: 4 sílabas."
+    }
+   ]
+  },
+  {
+   "id": "l4-orto-2",
+   "zone": "orto",
+   "title": "Agudas, llanas y esdrújulas",
+   "emoji": "🎯",
+   "reading": {
+    "kind": "ficha",
+    "title": "Clases de palabras según su sílaba tónica",
+    "emoji": "📘",
+    "text": "Agudas: la tónica es la última sílaba (can-CIÓN, re-LOJ).\nLlanas: la tónica es la penúltima (ÁR-bol, ME-sa).\nEsdrújulas: la tónica es la antepenúltima (PÁ-ja-ro, MÚ-si-ca)."
+   },
+   "items": [
+    {
+     "q": "«Canción» es una palabra…",
+     "a": "aguda",
+     "o": [
+      "llana",
+      "esdrújula"
+     ]
+    },
+    {
+     "q": "«Mesa» es una palabra…",
+     "a": "llana",
+     "o": [
+      "aguda",
+      "esdrújula"
+     ]
+    },
+    {
+     "q": "«Pájaro» es una palabra…",
+     "a": "esdrújula",
+     "o": [
+      "aguda",
+      "llana"
+     ]
+    },
+    {
+     "q": "«Reloj» es una palabra…",
+     "a": "aguda",
+     "o": [
+      "llana",
+      "esdrújula"
+     ]
+    },
+    {
+     "q": "«Lápiz» es una palabra…",
+     "a": "llana",
+     "o": [
+      "aguda",
+      "esdrújula"
+     ]
+    },
+    {
+     "q": "«Brújula» es una palabra…",
+     "a": "esdrújula",
+     "o": [
+      "aguda",
+      "llana"
+     ]
+    },
+    {
+     "q": "«Sofá» es una palabra…",
+     "a": "aguda",
+     "o": [
+      "llana",
+      "esdrújula"
+     ]
+    },
+    {
+     "q": "«Galaxia» es una palabra…",
+     "a": "llana",
+     "o": [
+      "aguda",
+      "esdrújula"
+     ]
+    },
+    {
+     "q": "«Murciélago» es una palabra…",
+     "a": "esdrújula",
+     "o": [
+      "aguda",
+      "llana"
+     ]
+    },
+    {
+     "q": "«Ratón» es una palabra…",
+     "a": "aguda",
+     "o": [
+      "llana",
+      "esdrújula"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su clase",
+     "p": [
+      [
+       "corazón",
+       "aguda"
+      ],
+      [
+       "fácil",
+       "llana"
+      ],
+      [
+       "teléfono",
+       "esdrújula"
+      ]
+     ],
+     "e": "co-ra-ZÓN aguda, FÁ-cil llana, te-LÉ-fo-no esdrújula."
+    }
+   ]
+  },
+  {
+   "id": "l4-orto-3",
+   "zone": "orto",
+   "title": "¿Lleva tilde?",
+   "emoji": "✍️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Reglas de la tilde",
+    "emoji": "📘",
+    "text": "Agudas: llevan tilde si terminan en vocal, n o s (sofá, canción, compás). Reloj, papel: no.\nLlanas: llevan tilde si NO terminan en vocal, n o s (árbol, lápiz, fácil). Mesa, examen: no.\nEsdrújulas: llevan tilde SIEMPRE (pájaro, música)."
+   },
+   "items": [
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "canción",
+     "o": [
+      "cancion",
+      "cánción"
+     ],
+     "e": "Aguda terminada en n: lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "árbol",
+     "o": [
+      "arbol",
+      "arból"
+     ],
+     "e": "Llana terminada en l: lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "pájaro",
+     "o": [
+      "pajaro",
+      "pajáro"
+     ],
+     "e": "Las esdrújulas siempre llevan tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "reloj",
+     "o": [
+      "relój",
+      "rélój"
+     ],
+     "e": "Aguda terminada en j: no lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "mesa",
+     "o": [
+      "mésa",
+      "mesá"
+     ],
+     "e": "Llana terminada en vocal: no lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "lápiz",
+     "o": [
+      "lapiz",
+      "lapíz"
+     ],
+     "e": "Llana terminada en z: lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "sofá",
+     "o": [
+      "sofa",
+      "sófa"
+     ],
+     "e": "Aguda terminada en vocal: lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "papel",
+     "o": [
+      "papél",
+      "pápel"
+     ],
+     "e": "Aguda terminada en l: no lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "cohete",
+     "o": [
+      "cohéte",
+      "cóhete"
+     ],
+     "e": "Llana terminada en vocal: no lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "planeta",
+     "o": [
+      "planéta",
+      "plánete"
+     ],
+     "e": "Llana terminada en vocal: no lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "lámpara",
+     "o": [
+      "lampara",
+      "lampára"
+     ],
+     "e": "Esdrújula: siempre lleva tilde."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "Japón",
+     "o": [
+      "Japon",
+      "Jápon"
+     ],
+     "e": "Aguda terminada en n: lleva tilde."
+    }
+   ]
+  },
+  {
+   "id": "l4-orto-4",
+   "zone": "orto",
+   "title": "b o v",
+   "emoji": "🅱️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuándo se escribe b",
+    "emoji": "📘",
+    "text": "Se escribe b antes de l y r: blanco, brazo.\nSe escribe b después de m: hombre, cambiar.\nLlevan b los verbos terminados en -bir (escribir, subir) menos hervir, servir y vivir.\nLas terminaciones -aba, -abas, -ábamos van con b: cantaba, jugábamos.\nSe escribe v después de n: enviar, invierno."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ca___allo",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «caballo».",
+     "pic": "🐴"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___urro",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «burro».",
+     "pic": "🫏"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "in___ierno",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «invierno».",
+     "pic": "❄️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "som___rero",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «sombrero».",
+     "pic": "👒"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "escri___ir",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «escribir»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___aca",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «vaca».",
+     "pic": "🐄"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "canta___a",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «cantaba»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "en___iar",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «enviar»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___lanco",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «blanco»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "nue___e",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «nueve».",
+     "pic": "9️⃣"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ha___lar",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «hablar»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___olcán",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «volcán».",
+     "pic": "🌋"
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "hervir",
+     "o": [
+      "herbir"
+     ],
+     "e": "Hervir, servir y vivir se escriben con v.",
+     "fixed": [
+      "herbir",
+      "hervir"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-orto-5",
+   "zone": "orto",
+   "title": "g o j",
+   "emoji": "🦒",
+   "reading": {
+    "kind": "ficha",
+    "title": "La g y la j",
+    "emoji": "📘",
+    "text": "Ga, go, gu suenan suave: gato, goma, gusano.\nPara el sonido suave con e, i se escribe gue, gui: guerra, guitarra.\nSi la u suena, lleva diéresis: pingüino, cigüeña.\nGe, gi y je, ji suenan igual: gente, girasol, jefe, jirafa.\nLos verbos terminados en -ger y -gir van con g: coger, elegir (menos tejer)."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___irafa",
+     "a": "j",
+     "o": [
+      "g"
+     ],
+     "e": "Se escribe «jirafa».",
+     "pic": "🦒"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___irasol",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «girasol».",
+     "pic": "🌻"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___ente",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «gente»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ca___a",
+     "a": "j",
+     "o": [
+      "g"
+     ],
+     "e": "Se escribe «caja».",
+     "pic": "📦"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "co___er",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «coger»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ele___ir",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «elegir»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "re___alo",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «regalo».",
+     "pic": "🎁"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ore___a",
+     "a": "j",
+     "o": [
+      "g"
+     ],
+     "e": "Se escribe «oreja».",
+     "pic": "👂"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letras faltan?",
+     "show": "___itarra",
+     "a": "gu",
+     "o": [
+      "g",
+      "j"
+     ],
+     "e": "Para que suene suave delante de i se escribe gui: guitarra.",
+     "pic": "🎸"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ping___ino",
+     "a": "ü",
+     "o": [
+      "u",
+      "w"
+     ],
+     "e": "La u suena, por eso lleva diéresis: pingüino.",
+     "pic": "🐧"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letras faltan?",
+     "show": "ci___eña",
+     "a": "gü",
+     "o": [
+      "gu",
+      "g"
+     ],
+     "e": "La u suena: cigüeña."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___eranio",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «geranio».",
+     "pic": "🌺"
+    }
+   ]
+  },
+  {
+   "id": "l4-orto-6",
+   "zone": "orto",
+   "title": "La h",
+   "emoji": "🤫",
+   "reading": {
+    "kind": "ficha",
+    "title": "La h no suena",
+    "emoji": "📘",
+    "text": "La h no se pronuncia, pero se escribe.\nLlevan h las palabras que empiezan por hie-, hue-, hum-: hielo, huevo, humo.\nTambién las formas de los verbos haber, hacer, hablar, habitar: había, hizo, hablamos.\nOjo: «a» (preposición) / «ha» (verbo haber): «Ha ido a casa»."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___ielo",
+     "a": "h",
+     "o": [
+      "(nada)"
+     ],
+     "e": "Se escribe «hielo».",
+     "pic": "🧊"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___uevo",
+     "a": "h",
+     "o": [
+      "(nada)"
+     ],
+     "e": "Se escribe «huevo».",
+     "pic": "🥚"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___umo",
+     "a": "h",
+     "o": [
+      "(nada)"
+     ],
+     "e": "Se escribe «humo».",
+     "pic": "💨"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___ormiga",
+     "a": "h",
+     "o": [
+      "(nada)"
+     ],
+     "e": "Se escribe «hormiga».",
+     "pic": "🐜"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___ola",
+     "a": "h",
+     "o": [
+      "(nada)"
+     ],
+     "e": "Se escribe «hola».",
+     "pic": "👋"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___ermano",
+     "a": "h",
+     "o": [
+      "(nada)"
+     ],
+     "e": "Se escribe «hermano»."
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "ahora",
+     "o": [
+      "hahora",
+      "ahorha"
+     ],
+     "e": "«Ahora» no lleva h."
+    },
+    {
+     "q": "Completa: «Mi hermana ___ llegado tarde».",
+     "a": "ha",
+     "o": [
+      "a"
+     ],
+     "e": "Es el verbo haber: ha llegado.",
+     "fixed": [
+      "a",
+      "ha"
+     ]
+    },
+    {
+     "q": "Completa: «Vamos ___ la playa».",
+     "a": "a",
+     "o": [
+      "ha"
+     ],
+     "e": "Es la preposición a.",
+     "fixed": [
+      "a",
+      "ha"
+     ]
+    },
+    {
+     "q": "Completa: «¡___ qué bien!».",
+     "a": "Ay",
+     "o": [
+      "Hay",
+      "Ahí"
+     ],
+     "e": "«Ay» expresa una emoción.",
+     "fixed": [
+      "Ay",
+      "Hay",
+      "Ahí"
+     ]
+    },
+    {
+     "q": "Completa: «___ tres planetas en el cielo».",
+     "a": "Hay",
+     "o": [
+      "Ay",
+      "Ahí"
+     ],
+     "e": "«Hay» es del verbo haber.",
+     "fixed": [
+      "Ay",
+      "Hay",
+      "Ahí"
+     ]
+    },
+    {
+     "q": "Completa: «El cohete está ___, detrás de la montaña».",
+     "a": "ahí",
+     "o": [
+      "hay",
+      "ay"
+     ],
+     "e": "«Ahí» indica un lugar.",
+     "fixed": [
+      "ay",
+      "hay",
+      "ahí"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-orto-7",
+   "zone": "orto",
+   "title": "ll o y, r o rr",
+   "emoji": "🌧️",
+   "reading": {
+    "kind": "ficha",
+    "title": "ll/y y r/rr",
+    "emoji": "📘",
+    "text": "Llevan y las palabras terminadas en -ay, -ey, -oy, -uy: rey, hoy, muy.\nLas palabras que terminan en -illo, -illa van con ll: pasillo, ardilla.\nLa r suena fuerte al principio de palabra y después de n, l, s: rosa, Enrique. Ahí se escribe una sola r.\nEntre vocales, para el sonido fuerte se escribe rr: perro, carro."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "re___",
+     "a": "y",
+     "o": [
+      "ll"
+     ],
+     "e": "Se escribe «rey».",
+     "pic": "👑"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ardi___a",
+     "a": "ll",
+     "o": [
+      "y"
+     ],
+     "e": "Se escribe «ardilla».",
+     "pic": "🐿️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___uvia",
+     "a": "ll",
+     "o": [
+      "y"
+     ],
+     "e": "Se escribe «lluvia».",
+     "pic": "🌧️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ho___",
+     "a": "y",
+     "o": [
+      "ll"
+     ],
+     "e": "Se escribe «hoy»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "pasi___o",
+     "a": "ll",
+     "o": [
+      "y"
+     ],
+     "e": "Se escribe «pasillo»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ra___o",
+     "a": "y",
+     "o": [
+      "ll"
+     ],
+     "e": "Se escribe «rayo».",
+     "pic": "⚡"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "pe___o",
+     "a": "rr",
+     "o": [
+      "r"
+     ],
+     "e": "Se escribe «perro».",
+     "pic": "🐶"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___atón",
+     "a": "r",
+     "o": [
+      "rr"
+     ],
+     "e": "Se escribe «ratón».",
+     "pic": "🐭"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "hon___a",
+     "a": "r",
+     "o": [
+      "rr"
+     ],
+     "e": "Se escribe «honra»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "to___e",
+     "a": "rr",
+     "o": [
+      "r"
+     ],
+     "e": "Se escribe «torre».",
+     "pic": "🗼"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "En___ique",
+     "a": "r",
+     "o": [
+      "rr"
+     ],
+     "e": "Se escribe «Enrique»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "pa___aguas",
+     "a": "r",
+     "o": [
+      "rr"
+     ],
+     "e": "Se escribe «paraguas».",
+     "pic": "☂️"
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "pararrayos",
+     "o": [
+      "pararayos"
+     ],
+     "e": "En las palabras compuestas, la r que queda entre vocales se escribe rr: pararrayos.",
+     "fixed": [
+      "pararayos",
+      "pararrayos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-orto-8",
+   "zone": "orto",
+   "title": "c, qu, z, d y s",
+   "emoji": "🦓",
+   "reading": {
+    "kind": "ficha",
+    "title": "Sonido k y sonido z",
+    "emoji": "📘",
+    "text": "Sonido k: ca, que, qui, co, cu (casa, queso, quiso, cosa, cuna).\nSonido z: za, ce, ci, zo, zu (zapato, cena, cine, zorro, zumo).\nPalabras que terminan en z hacen el plural con c: luz, luces.\nPalabras que terminan en d hacen el plural en -des: pared, paredes. ¡Ojo! Se escribe «Madrid», no «Madriz»."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___eso",
+     "a": "qu",
+     "o": [
+      "c",
+      "k"
+     ],
+     "e": "Se escribe «queso».",
+     "pic": "🧀"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___ena",
+     "a": "c",
+     "o": [
+      "z",
+      "s"
+     ],
+     "e": "Se escribe «cena».",
+     "pic": "🍽️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___orro",
+     "a": "z",
+     "o": [
+      "c",
+      "s"
+     ],
+     "e": "Se escribe «zorro».",
+     "pic": "🦊"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___ometa",
+     "a": "c",
+     "o": [
+      "qu",
+      "k"
+     ],
+     "e": "Se escribe «cometa».",
+     "pic": "☄️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "pe___es",
+     "a": "c",
+     "o": [
+      "z",
+      "s"
+     ],
+     "e": "Se escribe «peces».",
+     "pic": "🐟"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "lu___",
+     "a": "z",
+     "o": [
+      "d",
+      "s"
+     ],
+     "e": "Se escribe «luz».",
+     "pic": "💡"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "pare___",
+     "a": "d",
+     "o": [
+      "z",
+      "s"
+     ],
+     "e": "Se escribe «pared».",
+     "pic": "🧱"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "verda___",
+     "a": "d",
+     "o": [
+      "z",
+      "s"
+     ],
+     "e": "Se escribe «verdad»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___uince",
+     "a": "q",
+     "o": [
+      "c",
+      "k"
+     ],
+     "e": "Se escribe «quince»."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "ta___a",
+     "a": "z",
+     "o": [
+      "c",
+      "s"
+     ],
+     "e": "Se escribe «taza».",
+     "pic": "☕"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué letra falta?",
+     "show": "___iudad",
+     "a": "c",
+     "o": [
+      "s",
+      "z"
+     ],
+     "e": "Se escribe «ciudad».",
+     "pic": "🏙️"
+    },
+    {
+     "q": "¿Cuál es el plural de «lápiz»?",
+     "a": "lápices",
+     "o": [
+      "lápizes",
+      "lápiz"
+     ]
+    },
+    {
+     "q": "¿Cuál es el plural de «pared»?",
+     "a": "paredes",
+     "o": [
+      "parezes",
+      "paredez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-gram-1",
+   "zone": "gram",
+   "title": "El sustantivo",
+   "emoji": "🏷️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Sustantivos",
+    "emoji": "📘",
+    "text": "Los sustantivos nombran personas, animales, cosas, lugares y sentimientos.\nComunes: nombran de forma general (ciudad, perro). Propios: nombran uno en concreto y van con mayúscula (Sevilla, Trufa).\nIndividuales: uno solo (árbol). Colectivos: un grupo (bosque).\nTienen género (masculino/femenino) y número (singular/plural)."
+   },
+   "items": [
+    {
+     "q": "¿Cuál de estas palabras es un sustantivo?",
+     "a": "nave",
+     "o": [
+      "brillante",
+      "volar"
+     ]
+    },
+    {
+     "q": "¿Cuál es un sustantivo propio?",
+     "a": "Granada",
+     "o": [
+      "ciudad",
+      "río"
+     ]
+    },
+    {
+     "q": "¿Cuál es un sustantivo colectivo?",
+     "a": "rebaño",
+     "o": [
+      "oveja",
+      "pastor"
+     ],
+     "e": "Rebaño es un grupo de ovejas."
+    },
+    {
+     "t": "match",
+     "q": "Une cada individual con su colectivo",
+     "p": [
+      [
+       "árbol",
+       "bosque"
+      ],
+      [
+       "abeja",
+       "enjambre"
+      ],
+      [
+       "pez",
+       "banco"
+      ],
+      [
+       "estrella",
+       "constelación"
+      ]
+     ],
+     "e": "Los colectivos nombran un grupo."
+    },
+    {
+     "q": "¿Cuál es un sustantivo que nombra un sentimiento?",
+     "a": "alegría",
+     "o": [
+      "alegre",
+      "reír"
+     ]
+    },
+    {
+     "q": "El plural de «astronauta» es…",
+     "a": "astronautas",
+     "o": [
+      "astronautes",
+      "astronautaes"
+     ]
+    },
+    {
+     "q": "¿Qué sustantivo está en femenino?",
+     "a": "la galaxia",
+     "o": [
+      "el cometa",
+      "el sol"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "«Málaga» es un sustantivo propio y por eso empieza con mayúscula.",
+     "a": true
+    },
+    {
+     "q": "¿Cuántos sustantivos hay en «La niña mira la luna con su telescopio»?",
+     "a": "3",
+     "o": [
+      "2",
+      "4"
+     ],
+     "e": "niña, luna y telescopio."
+    },
+    {
+     "q": "¿Cuál es un sustantivo colectivo?",
+     "a": "tripulación",
+     "o": [
+      "marinero",
+      "nave"
+     ],
+     "e": "Tripulación es el grupo de personas que viajan en una nave."
+    }
+   ]
+  },
+  {
+   "id": "l4-gram-2",
+   "zone": "gram",
+   "title": "Determinantes",
+   "emoji": "👉",
+   "reading": {
+    "kind": "ficha",
+    "title": "Los determinantes",
+    "emoji": "📘",
+    "text": "Van delante del sustantivo y concuerdan con él en género y número.\nArtículos: el, la, los, las (determinados); un, una, unos, unas (indeterminados).\nDemostrativos (cercanía): este, ese, aquel… «Esta estrella».\nPosesivos (de quién es): mi, tu, su, nuestro… «Mi cohete».\nNumerales: dos, tres, primero… «Tres planetas»."
+   },
+   "items": [
+    {
+     "q": "En «el planeta», «el» es…",
+     "a": "un artículo",
+     "o": [
+      "un adjetivo",
+      "un verbo"
+     ]
+    },
+    {
+     "q": "¿Qué tipo de determinante es «aquella»?",
+     "a": "demostrativo",
+     "o": [
+      "posesivo",
+      "artículo"
+     ]
+    },
+    {
+     "q": "¿Qué tipo de determinante es «nuestro»?",
+     "a": "posesivo",
+     "o": [
+      "demostrativo",
+      "numeral"
+     ]
+    },
+    {
+     "q": "¿Qué tipo de determinante es «cinco»?",
+     "a": "numeral",
+     "o": [
+      "posesivo",
+      "artículo"
+     ]
+    },
+    {
+     "q": "Completa con el artículo correcto: «___ astronautas».",
+     "a": "los",
+     "o": [
+      "el",
+      "la"
+     ],
+     "e": "Astronautas es plural."
+    },
+    {
+     "q": "¿Cuál es un artículo indeterminado?",
+     "a": "unas",
+     "o": [
+      "las",
+      "estas"
+     ]
+    },
+    {
+     "q": "En «mi mochila», «mi» indica…",
+     "a": "de quién es",
+     "o": [
+      "dónde está",
+      "cuántas hay"
+     ]
+    },
+    {
+     "q": "¿Qué determinante concuerda con «estrellas»?",
+     "a": "estas",
+     "o": [
+      "este",
+      "esta"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada determinante con su clase",
+     "p": [
+      [
+       "la",
+       "artículo"
+      ],
+      [
+       "ese",
+       "demostrativo"
+      ],
+      [
+       "tu",
+       "posesivo"
+      ],
+      [
+       "dos",
+       "numeral"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cuál indica algo que está lejos?",
+     "a": "aquel",
+     "o": [
+      "este",
+      "ese"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-gram-3",
+   "zone": "gram",
+   "title": "Pronombres personales",
+   "emoji": "🙋",
+   "reading": {
+    "kind": "ficha",
+    "title": "Pronombres personales",
+    "emoji": "📘",
+    "text": "Sustituyen al sustantivo para no repetirlo.\nSingular: yo, tú, él/ella. Plural: nosotros/as, vosotros/as, ellos/ellas.\nEn Andalucía occidental y Canarias se usa mucho «ustedes» en lugar de «vosotros»: las dos formas son correctas.\n«Marta juega. Ella gana siempre.»"
+   },
+   "items": [
+    {
+     "q": "¿Qué pronombre sustituye a «Lucía y yo»?",
+     "a": "nosotras",
+     "o": [
+      "ellas",
+      "vosotras"
+     ]
+    },
+    {
+     "q": "¿Qué pronombre sustituye a «los astronautas»?",
+     "a": "ellos",
+     "o": [
+      "nosotros",
+      "él"
+     ]
+    },
+    {
+     "q": "¿Qué pronombre sustituye a «la comandante»?",
+     "a": "ella",
+     "o": [
+      "él",
+      "ellas"
+     ]
+    },
+    {
+     "q": "¿Cuál es un pronombre personal?",
+     "a": "tú",
+     "o": [
+      "tu",
+      "este"
+     ],
+     "e": "Tú (con tilde) es pronombre; tu (sin tilde) es posesivo."
+    },
+    {
+     "q": "Completa: «Pedro y tú sois amigos. ___ jugáis juntos».",
+     "a": "Vosotros",
+     "o": [
+      "Ellos",
+      "Nosotros"
+     ]
+    },
+    {
+     "q": "¿Qué pronombre está en primera persona del singular?",
+     "a": "yo",
+     "o": [
+      "él",
+      "nosotros"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "«Ustedes» es una forma correcta que se usa mucho en Andalucía occidental.",
+     "a": true
+    },
+    {
+     "q": "En «Ella observa la Luna», ¿cuál es el pronombre?",
+     "a": "Ella",
+     "o": [
+      "observa",
+      "Luna"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada pronombre con su persona",
+     "p": [
+      [
+       "yo",
+       "1.ª singular"
+      ],
+      [
+       "tú",
+       "2.ª singular"
+      ],
+      [
+       "ellas",
+       "3.ª plural"
+      ],
+      [
+       "nosotros",
+       "1.ª plural"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué pronombre sustituye a «mi perro»?",
+     "a": "él",
+     "o": [
+      "ella",
+      "ellos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-gram-4",
+   "zone": "gram",
+   "title": "El adjetivo calificativo",
+   "emoji": "🌈",
+   "reading": {
+    "kind": "ficha",
+    "title": "Adjetivos",
+    "emoji": "📘",
+    "text": "El adjetivo dice cómo es el sustantivo: «una nave enorme».\nConcuerda con él en género y número: «planetas lejanos», «estrella brillante».\nGrados: positivo (alto), comparativo (más alto que, tan alto como, menos alto que) y superlativo (altísimo, muy alto)."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es el adjetivo en «un cohete rápido»?",
+     "a": "rápido",
+     "o": [
+      "cohete",
+      "un"
+     ]
+    },
+    {
+     "q": "Completa: «unas montañas ___».",
+     "a": "altas",
+     "o": [
+      "alto",
+      "alta"
+     ],
+     "e": "Montañas es femenino plural."
+    },
+    {
+     "q": "¿Cuál es el superlativo de «grande»?",
+     "a": "grandísimo",
+     "o": [
+      "más grande",
+      "grande"
+     ]
+    },
+    {
+     "q": "«Marte es más pequeño que la Tierra» es un…",
+     "a": "comparativo",
+     "o": [
+      "superlativo",
+      "positivo"
+     ]
+    },
+    {
+     "q": "¿Cuál es el contrario de «brillante»?",
+     "a": "apagado",
+     "o": [
+      "luminoso",
+      "reluciente"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada sustantivo con su adjetivo",
+     "p": [
+      [
+       "Sol",
+       "caliente"
+      ],
+      [
+       "hielo",
+       "frío"
+      ],
+      [
+       "pluma",
+       "ligera"
+      ],
+      [
+       "roca",
+       "dura"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cuántos adjetivos hay en «una niña simpática y valiente»?",
+     "a": "2",
+     "o": [
+      "1",
+      "3"
+     ],
+     "e": "simpática y valiente."
+    },
+    {
+     "q": "¿Cuál es el superlativo de «rápido»?",
+     "a": "rapidísimo",
+     "o": [
+      "rapidito",
+      "más rápido"
+     ]
+    },
+    {
+     "q": "«Soy tan alto como mi hermano» es un comparativo de…",
+     "a": "igualdad",
+     "o": [
+      "superioridad",
+      "inferioridad"
+     ]
+    },
+    {
+     "q": "¿Qué palabra es un adjetivo?",
+     "a": "redondo",
+     "o": [
+      "redondear",
+      "redondez"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-gram-5",
+   "zone": "gram",
+   "title": "El verbo y sus tiempos",
+   "emoji": "⏳",
+   "reading": {
+    "kind": "ficha",
+    "title": "El verbo",
+    "emoji": "📘",
+    "text": "El verbo dice lo que hace el sujeto: viajar, comer, vivir.\nHay tres conjugaciones: 1.ª -ar (saltar), 2.ª -er (correr), 3.ª -ir (vivir).\nTiempos: pasado (ayer viajé), presente (hoy viajo) y futuro (mañana viajaré).\nEl verbo cambia según la persona y el número: yo viajo, ellos viajan."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es el verbo en «La nave aterriza en Marte»?",
+     "a": "aterriza",
+     "o": [
+      "nave",
+      "Marte"
+     ]
+    },
+    {
+     "q": "¿A qué conjugación pertenece «escribir»?",
+     "a": "3.ª",
+     "o": [
+      "1.ª",
+      "2.ª"
+     ],
+     "e": "Termina en -ir."
+    },
+    {
+     "q": "¿A qué conjugación pertenece «aprender»?",
+     "a": "2.ª",
+     "o": [
+      "1.ª",
+      "3.ª"
+     ],
+     "e": "Termina en -er."
+    },
+    {
+     "q": "«Mañana visitaremos el museo». ¿En qué tiempo está el verbo?",
+     "a": "futuro",
+     "o": [
+      "pasado",
+      "presente"
+     ]
+    },
+    {
+     "q": "«Ayer comí paella». ¿En qué tiempo está el verbo?",
+     "a": "pasado",
+     "o": [
+      "presente",
+      "futuro"
+     ]
+    },
+    {
+     "q": "¿Cuál es el infinitivo de «saltábamos»?",
+     "a": "saltar",
+     "o": [
+      "saltamos",
+      "salto"
+     ]
+    },
+    {
+     "q": "Completa en presente: «Nosotros ___ al colegio».",
+     "a": "vamos",
+     "o": [
+      "fuimos",
+      "iremos"
+     ]
+    },
+    {
+     "q": "¿En qué persona está «cantáis»?",
+     "a": "2.ª del plural",
+     "o": [
+      "1.ª del plural",
+      "3.ª del singular"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada forma con su tiempo",
+     "p": [
+      [
+       "jugué",
+       "pasado"
+      ],
+      [
+       "juego",
+       "presente"
+      ],
+      [
+       "jugaré",
+       "futuro"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cuál es un verbo?",
+     "a": "brillar",
+     "o": [
+      "brillo",
+      "brillante"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-gram-6",
+   "zone": "gram",
+   "title": "La oración: sujeto y predicado",
+   "emoji": "🧩",
+   "reading": {
+    "kind": "ficha",
+    "title": "La oración",
+    "emoji": "📘",
+    "text": "Una oración es un grupo de palabras con sentido completo.\nEl sujeto es de quien se dice algo: «Los astronautas».\nEl predicado es lo que se dice del sujeto, y su palabra principal es el verbo: «flotan en la nave».\nPara encontrar el sujeto, pregunta al verbo «¿quién?»."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es el sujeto en «Los astronautas flotan en la nave»?",
+     "a": "Los astronautas",
+     "o": [
+      "flotan en la nave",
+      "la nave"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es el predicado en «Mi abuela cocina gazpacho»?",
+     "a": "cocina gazpacho",
+     "o": [
+      "Mi abuela",
+      "gazpacho"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es el sujeto en «Brilla la estrella polar»?",
+     "a": "la estrella polar",
+     "o": [
+      "Brilla",
+      "polar"
+     ],
+     "e": "Pregunta: ¿quién brilla? La estrella polar.",
+     "wide": true
+    },
+    {
+     "q": "La palabra más importante del predicado es…",
+     "a": "el verbo",
+     "o": [
+      "el sustantivo",
+      "el adjetivo"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena para formar una oración",
+     "a": [
+      "El",
+      "cohete",
+      "despega",
+      "a",
+      "las",
+      "nueve."
+     ],
+     "sep": " ",
+     "e": "El cohete despega a las nueve."
+    },
+    {
+     "t": "order",
+     "q": "Ordena para formar una oración",
+     "a": [
+      "Mi",
+      "hermano",
+      "lee",
+      "un",
+      "cómic."
+     ],
+     "sep": " ",
+     "e": "Mi hermano lee un cómic."
+    },
+    {
+     "t": "tf",
+     "q": "«Por la mañana temprano» es una oración.",
+     "a": false,
+     "e": "No tiene verbo, así que no es una oración."
+    },
+    {
+     "q": "¿Cuál es el núcleo del sujeto en «El perro pequeño ladra»?",
+     "a": "perro",
+     "o": [
+      "pequeño",
+      "ladra"
+     ]
+    },
+    {
+     "q": "¿Cuál es el sujeto en «Nosotros vivimos en Córdoba»?",
+     "a": "Nosotros",
+     "o": [
+      "vivimos",
+      "en Córdoba"
+     ]
+    },
+    {
+     "q": "¿Qué le falta a «La comandante ___ la nave»?",
+     "a": "un verbo",
+     "o": [
+      "un sujeto",
+      "un adjetivo"
+     ],
+     "e": "Por ejemplo: pilota."
+    }
+   ]
+  },
+  {
+   "id": "l4-gram-7",
+   "zone": "gram",
+   "title": "Clases de oraciones",
+   "emoji": "❓",
+   "reading": {
+    "kind": "ficha",
+    "title": "Según lo que queremos decir",
+    "emoji": "📘",
+    "text": "Enunciativas: cuentan algo (Hoy hace sol. / No hace sol).\nInterrogativas: preguntan (¿Vienes al parque?).\nExclamativas: expresan emoción (¡Qué bonito!).\nImperativas: dan una orden o un consejo (Cierra la puerta).\nDesiderativas: expresan un deseo (Ojalá llueva)."
+   },
+   "items": [
+    {
+     "q": "«¿A qué hora despega la nave?» es una oración…",
+     "a": "interrogativa",
+     "o": [
+      "exclamativa",
+      "enunciativa"
+     ]
+    },
+    {
+     "q": "«¡Qué cielo tan estrellado!» es una oración…",
+     "a": "exclamativa",
+     "o": [
+      "interrogativa",
+      "imperativa"
+     ]
+    },
+    {
+     "q": "«Abróchate el cinturón» es una oración…",
+     "a": "imperativa",
+     "o": [
+      "desiderativa",
+      "interrogativa"
+     ]
+    },
+    {
+     "q": "«Ojalá vea una estrella fugaz» es una oración…",
+     "a": "desiderativa",
+     "o": [
+      "imperativa",
+      "enunciativa"
+     ]
+    },
+    {
+     "q": "«La Luna gira alrededor de la Tierra» es una oración…",
+     "a": "enunciativa",
+     "o": [
+      "exclamativa",
+      "imperativa"
+     ]
+    },
+    {
+     "q": "«No me gusta el frío» es una oración enunciativa…",
+     "a": "negativa",
+     "o": [
+      "afirmativa",
+      "interrogativa"
+     ]
+    },
+    {
+     "q": "Si quieres preguntar algo, usas una oración…",
+     "a": "interrogativa",
+     "o": [
+      "imperativa",
+      "enunciativa"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada oración con su clase",
+     "p": [
+      [
+       "¿Quién llama?",
+       "interrogativa"
+      ],
+      [
+       "¡Qué susto!",
+       "exclamativa"
+      ],
+      [
+       "Ven aquí",
+       "imperativa"
+      ],
+      [
+       "Ojalá gane",
+       "desiderativa"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Las oraciones exclamativas llevan signos ¡ ! al principio y al final.",
+     "a": true
+    },
+    {
+     "q": "¿Qué signos lleva una oración interrogativa?",
+     "a": "¿ ?",
+     "o": [
+      "¡ !",
+      "« »"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-voc-1",
+   "zone": "voc",
+   "title": "Sinónimos y antónimos",
+   "emoji": "🔄",
+   "reading": {
+    "kind": "ficha",
+    "title": "Sinónimos y antónimos",
+    "emoji": "📘",
+    "text": "Sinónimos: palabras que significan lo mismo o casi lo mismo (veloz, rápido).\nAntónimos: palabras que significan lo contrario (encender, apagar).\nUsar sinónimos ayuda a no repetir palabras al escribir."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es un sinónimo de «veloz»?",
+     "a": "rápido",
+     "o": [
+      "lento",
+      "pesado"
+     ]
+    },
+    {
+     "q": "¿Cuál es un antónimo de «encender»?",
+     "a": "apagar",
+     "o": [
+      "prender",
+      "iluminar"
+     ]
+    },
+    {
+     "q": "¿Cuál es un sinónimo de «contento»?",
+     "a": "alegre",
+     "o": [
+      "triste",
+      "enfadado"
+     ]
+    },
+    {
+     "q": "¿Cuál es un antónimo de «generoso»?",
+     "a": "egoísta",
+     "o": [
+      "amable",
+      "simpático"
+     ]
+    },
+    {
+     "q": "¿Cuál es un sinónimo de «comenzar»?",
+     "a": "empezar",
+     "o": [
+      "terminar",
+      "parar"
+     ]
+    },
+    {
+     "q": "¿Cuál es un antónimo de «aterrizar»?",
+     "a": "despegar",
+     "o": [
+      "llegar",
+      "bajar"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su sinónimo",
+     "p": [
+      [
+       "enorme",
+       "gigante"
+      ],
+      [
+       "hablar",
+       "conversar"
+      ],
+      [
+       "hermoso",
+       "precioso"
+      ],
+      [
+       "miedo",
+       "temor"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su antónimo",
+     "p": [
+      [
+       "lleno",
+       "vacío"
+      ],
+      [
+       "ancho",
+       "estrecho"
+      ],
+      [
+       "valiente",
+       "cobarde"
+      ],
+      [
+       "subir",
+       "bajar"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué palabra NO es sinónimo de «brillar»?",
+     "a": "oscurecer",
+     "o": [
+      "relucir",
+      "resplandecer"
+     ]
+    },
+    {
+     "q": "¿Cuál es un antónimo de «ruidoso»?",
+     "a": "silencioso",
+     "o": [
+      "escandaloso",
+      "sonoro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-voc-2",
+   "zone": "voc",
+   "title": "Familias de palabras",
+   "emoji": "👨‍👩‍👧",
+   "reading": {
+    "kind": "ficha",
+    "title": "Familias léxicas",
+    "emoji": "📘",
+    "text": "Las palabras de la misma familia comparten una parte llamada raíz y su significado está relacionado.\nmar → marinero, marítimo, marea.\nflor → florero, floristería, florecer.\nLas palabras de un campo semántico tratan del mismo tema, pero no comparten raíz: planeta, estrella, cometa (el espacio)."
+   },
+   "items": [
+    {
+     "q": "¿Qué palabra es de la familia de «flor»?",
+     "a": "florero",
+     "o": [
+      "planta",
+      "jardín"
+     ]
+    },
+    {
+     "q": "¿Qué palabra NO es de la familia de «mar»?",
+     "a": "playa",
+     "o": [
+      "marinero",
+      "marea"
+     ]
+    },
+    {
+     "q": "¿Qué palabra es de la familia de «pan»?",
+     "a": "panadería",
+     "o": [
+      "harina",
+      "horno"
+     ]
+    },
+    {
+     "q": "¿Cuál es la raíz de «librería, librero, librito»?",
+     "a": "libr-",
+     "o": [
+      "-ería",
+      "-ito"
+     ]
+    },
+    {
+     "q": "¿A qué campo semántico pertenecen «planeta, cometa, galaxia»?",
+     "a": "el espacio",
+     "o": [
+      "el mar",
+      "la cocina"
+     ]
+    },
+    {
+     "q": "¿Qué palabra es del campo semántico de la escuela?",
+     "a": "pizarra",
+     "o": [
+      "cohete",
+      "sartén"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con otra de su familia",
+     "p": [
+      [
+       "sol",
+       "soleado"
+      ],
+      [
+       "luna",
+       "lunar"
+      ],
+      [
+       "estrella",
+       "estrellado"
+      ],
+      [
+       "tierra",
+       "terrestre"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué palabra es de la familia de «zapato»?",
+     "a": "zapatería",
+     "o": [
+      "bota",
+      "calcetín"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "«Nieve», «nevar» y «nevada» son de la misma familia.",
+     "a": true
+    },
+    {
+     "q": "¿Qué palabra NO pertenece al campo semántico de las frutas?",
+     "a": "lechuga",
+     "o": [
+      "naranja",
+      "fresa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-voc-3",
+   "zone": "voc",
+   "title": "Prefijos y sufijos",
+   "emoji": "🧬",
+   "reading": {
+    "kind": "ficha",
+    "title": "Formar palabras nuevas",
+    "emoji": "📘",
+    "text": "Un prefijo va delante de la palabra: des- (deshacer), in-/im- (imposible), re- (releer), pre- (prehistoria).\nUn sufijo va detrás: -ito/-ita (casita, pequeño), -ón/-ona (cucharón, grande), -ero/-era (panadero, oficio), -ería (frutería, tienda)."
+   },
+   "items": [
+    {
+     "q": "¿Qué prefijo forma el contrario de «posible»?",
+     "a": "im-",
+     "o": [
+      "re-",
+      "pre-"
+     ],
+     "e": "imposible."
+    },
+    {
+     "q": "¿Qué significa «releer»?",
+     "a": "volver a leer",
+     "o": [
+      "no leer",
+      "leer antes"
+     ]
+    },
+    {
+     "q": "¿Qué significa «deshacer»?",
+     "a": "lo contrario de hacer",
+     "o": [
+      "hacer otra vez",
+      "hacer antes"
+     ]
+    },
+    {
+     "q": "¿Qué sufijo indica tamaño pequeño?",
+     "a": "-ito",
+     "o": [
+      "-ón",
+      "-ero"
+     ]
+    },
+    {
+     "q": "«Zapatero» indica…",
+     "a": "un oficio",
+     "o": [
+      "una tienda",
+      "un tamaño"
+     ]
+    },
+    {
+     "q": "«Frutería» indica…",
+     "a": "una tienda",
+     "o": [
+      "un oficio",
+      "algo pequeño"
+     ]
+    },
+    {
+     "q": "¿Cuál es el aumentativo de «cuchara»?",
+     "a": "cucharón",
+     "o": [
+      "cucharita",
+      "cucharero"
+     ]
+    },
+    {
+     "q": "¿Qué palabra lleva prefijo?",
+     "a": "desordenar",
+     "o": [
+      "ordenado",
+      "orden"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une el prefijo con su palabra",
+     "p": [
+      [
+       "des-",
+       "atar"
+      ],
+      [
+       "in-",
+       "útil"
+      ],
+      [
+       "re-",
+       "pintar"
+      ],
+      [
+       "pre-",
+       "historia"
+      ]
+     ],
+     "e": "desatar, inútil, repintar, prehistoria."
+    },
+    {
+     "q": "¿Qué significa «submarino»?",
+     "a": "debajo del mar",
+     "o": [
+      "encima del mar",
+      "lejos del mar"
+     ],
+     "e": "sub- significa debajo."
+    }
+   ]
+  },
+  {
+   "id": "l4-voc-4",
+   "zone": "voc",
+   "title": "El diccionario y las palabras andaluzas",
+   "emoji": "📕",
+   "reading": {
+    "kind": "ficha",
+    "title": "El diccionario",
+    "emoji": "📘",
+    "text": "Las palabras del diccionario están ordenadas por orden alfabético.\nSi empiezan igual, miras la segunda letra, luego la tercera…\nLos verbos aparecen en infinitivo (buscas «correr», no «corrió»).\nEn Andalucía usamos palabras propias muy bonitas: «chiquillo», «mijita», «arrecío» (tener mucho frío) o «búcaro» (botijo)."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena alfabéticamente",
+     "a": [
+      "cometa",
+      "estrella",
+      "luna",
+      "planeta"
+     ],
+     "sep": "  ",
+     "e": "cometa  estrella  luna  planeta"
+    },
+    {
+     "t": "order",
+     "q": "Ordena alfabéticamente",
+     "a": [
+      "sal",
+      "selva",
+      "silla",
+      "sol"
+     ],
+     "sep": "  ",
+     "e": "sal  selva  silla  sol"
+    },
+    {
+     "t": "order",
+     "q": "Ordena alfabéticamente",
+     "a": [
+      "mapa",
+      "mar",
+      "masa",
+      "mató"
+     ],
+     "sep": "  ",
+     "e": "Empiezan por ma: mira la tercera letra (p, r, s, t)."
+    },
+    {
+     "q": "¿Qué palabra buscarías en el diccionario para entender «corrieron»?",
+     "a": "correr",
+     "o": [
+      "corrieron",
+      "corrida"
+     ]
+    },
+    {
+     "q": "¿Qué palabra va antes en el diccionario?",
+     "a": "astro",
+     "o": [
+      "átomo",
+      "azul"
+     ],
+     "e": "a-s va antes que a-t y a-z."
+    },
+    {
+     "q": "¿Qué palabra va después de «galaxia» en el diccionario?",
+     "a": "gato",
+     "o": [
+      "gafas",
+      "galleta"
+     ],
+     "e": "galax… < gat…"
+    },
+    {
+     "q": "En Andalucía, «estar arrecío» significa…",
+     "a": "tener mucho frío",
+     "o": [
+      "tener hambre",
+      "estar enfadado"
+     ]
+    },
+    {
+     "q": "En el diccionario, los sustantivos aparecen en…",
+     "a": "singular",
+     "o": [
+      "plural",
+      "diminutivo"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Las palabras propias de Andalucía forman parte de la riqueza de nuestra lengua.",
+     "a": true
+    },
+    {
+     "q": "¿Cuál es la primera palabra en orden alfabético?",
+     "a": "abeja",
+     "o": [
+      "abrazo",
+      "acero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-text-1",
+   "zone": "text",
+   "title": "Signos de puntuación",
+   "emoji": "❗",
+   "reading": {
+    "kind": "ficha",
+    "title": "La puntuación",
+    "emoji": "📘",
+    "text": "El punto (.) separa oraciones y va al final de un texto.\nLa coma (,) separa los elementos de una enumeración: «manzanas, peras y uvas».\nLos dos puntos (:) van antes de una enumeración o en los saludos de las cartas («Querida abuela:»).\nLa raya (—) marca lo que dicen los personajes en un diálogo.\nTras un punto, se escribe con mayúscula."
+   },
+   "items": [
+    {
+     "q": "¿Qué signo separa los elementos de una enumeración?",
+     "a": "la coma",
+     "o": [
+      "el punto",
+      "la raya"
+     ]
+    },
+    {
+     "q": "¿Qué signo va después de «Querida abuela» al empezar una carta?",
+     "a": "los dos puntos",
+     "o": [
+      "la coma",
+      "el punto"
+     ]
+    },
+    {
+     "q": "¿Qué signo marca lo que dice un personaje en un diálogo?",
+     "a": "la raya",
+     "o": [
+      "la coma",
+      "los dos puntos"
+     ]
+    },
+    {
+     "q": "¿Dónde falta una coma? «Compré pan leche y huevos»",
+     "a": "después de «pan»",
+     "o": [
+      "después de «Compré»",
+      "después de «huevos»"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué oración está bien puntuada?",
+     "a": "¿Dónde vives?",
+     "o": [
+      "¿Dónde vives",
+      "Dónde vives?"
+     ]
+    },
+    {
+     "q": "Después de un punto se escribe con…",
+     "a": "mayúscula",
+     "o": [
+      "minúscula",
+      "tilde"
+     ]
+    },
+    {
+     "q": "¿Qué oración está bien puntuada?",
+     "a": "Lleva tres cosas: agua, comida y una linterna.",
+     "o": [
+      "Lleva tres cosas, agua: comida y una linterna.",
+      "Lleva tres cosas agua comida y una linterna."
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "En español, las preguntas llevan signo de apertura (¿) y de cierre (?).",
+     "a": true
+    },
+    {
+     "q": "¿Qué signo usas para expresar sorpresa?",
+     "a": "¡ !",
+     "o": [
+      "¿ ?",
+      "( )"
+     ]
+    },
+    {
+     "q": "El punto que va al final de un texto se llama…",
+     "a": "punto final",
+     "o": [
+      "punto y seguido",
+      "punto y aparte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-text-2",
+   "zone": "text",
+   "title": "Tipos de textos",
+   "emoji": "📰",
+   "reading": {
+    "kind": "ficha",
+    "title": "Narrar, describir, dialogar, explicar",
+    "emoji": "📘",
+    "text": "Narración: cuenta hechos que les pasan a unos personajes (un cuento). Tiene inicio, nudo y desenlace.\nDescripción: dice cómo es algo o alguien.\nDiálogo: conversación entre personajes.\nExposición: explica un tema para que aprendamos (una enciclopedia).\nTambién hay textos que dan instrucciones, como una receta."
+   },
+   "items": [
+    {
+     "q": "Un texto que cuenta lo que les pasa a unos personajes es…",
+     "a": "una narración",
+     "o": [
+      "una descripción",
+      "una receta"
+     ]
+    },
+    {
+     "q": "«Mi gato es gris, tiene los ojos verdes y es muy cariñoso». Es…",
+     "a": "una descripción",
+     "o": [
+      "un diálogo",
+      "una narración"
+     ]
+    },
+    {
+     "q": "Un texto de una enciclopedia que explica cómo son los planetas es…",
+     "a": "una exposición",
+     "o": [
+      "un diálogo",
+      "un poema"
+     ]
+    },
+    {
+     "q": "¿Qué texto da instrucciones paso a paso?",
+     "a": "una receta",
+     "o": [
+      "un cuento",
+      "un poema"
+     ]
+    },
+    {
+     "q": "Las partes de una narración son…",
+     "a": "inicio, nudo y desenlace",
+     "o": [
+      "título, verso y estrofa",
+      "saludo, cuerpo y despedida"
+     ],
+     "wide": true
+    },
+    {
+     "q": "En el «nudo» de un cuento…",
+     "a": "aparece el problema",
+     "o": [
+      "termina la historia",
+      "se presenta a los personajes"
+     ]
+    },
+    {
+     "q": "¿Qué texto tiene saludo, cuerpo, despedida y firma?",
+     "a": "una carta",
+     "o": [
+      "una noticia",
+      "una receta"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena las partes de un cuento",
+     "a": [
+      "Inicio",
+      "Nudo",
+      "Desenlace"
+     ],
+     "sep": " → ",
+     "e": "Inicio → Nudo → Desenlace"
+    },
+    {
+     "q": "Una noticia responde a las preguntas…",
+     "a": "qué, quién, cuándo, dónde, cómo y por qué",
+     "o": [
+      "solo quién",
+      "ninguna"
+     ],
+     "wide": true
+    },
+    {
+     "q": "El lugar donde ocurre una historia se llama…",
+     "a": "escenario",
+     "o": [
+      "protagonista",
+      "argumento"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-text-3",
+   "zone": "text",
+   "title": "Poesía y literatura popular andaluza",
+   "emoji": "🎶",
+   "reading": {
+    "kind": "ficha",
+    "title": "La poesía popular",
+    "emoji": "📘",
+    "text": "Los poemas se escriben en versos (cada línea) y estrofas (grupos de versos).\nLa rima es la repetición de sonidos al final de los versos.\nEn Andalucía tenemos mucha literatura popular: retahílas, trabalenguas, adivinanzas, refranes, nanas y canciones de corro, como «Tengo una muñeca vestida de azul».\nPoetas andaluces como Federico García Lorca y Juan Ramón Jiménez («Platero y yo») escribieron para niños y niñas."
+   },
+   "items": [
+    {
+     "q": "Cada línea de un poema se llama…",
+     "a": "verso",
+     "o": [
+      "estrofa",
+      "párrafo"
+     ]
+    },
+    {
+     "q": "Un grupo de versos se llama…",
+     "a": "estrofa",
+     "o": [
+      "rima",
+      "capítulo"
+     ]
+    },
+    {
+     "q": "¿Qué palabra rima con «estrella»?",
+     "a": "botella",
+     "o": [
+      "estrellado",
+      "cielo"
+     ]
+    },
+    {
+     "q": "¿Qué palabra rima con «luna»?",
+     "a": "cuna",
+     "o": [
+      "sol",
+      "lunar"
+     ]
+    },
+    {
+     "q": "¿Quién escribió «Platero y yo»?",
+     "a": "Juan Ramón Jiménez",
+     "o": [
+      "Miguel de Cervantes",
+      "Gloria Fuertes"
+     ],
+     "e": "Juan Ramón Jiménez nació en Moguer (Huelva)."
+    },
+    {
+     "q": "¿De dónde era Federico García Lorca?",
+     "a": "de Granada",
+     "o": [
+      "de Madrid",
+      "de Bilbao"
+     ],
+     "e": "Nació en Fuente Vaqueros (Granada)."
+    },
+    {
+     "q": "«Más vale pájaro en mano que ciento volando» es…",
+     "a": "un refrán",
+     "o": [
+      "una adivinanza",
+      "una nana"
+     ]
+    },
+    {
+     "q": "Una canción para dormir a los bebés es…",
+     "a": "una nana",
+     "o": [
+      "un refrán",
+      "un trabalenguas"
+     ]
+    },
+    {
+     "q": "«Tres tristes tigres tragaban trigo en un trigal» es…",
+     "a": "un trabalenguas",
+     "o": [
+      "un refrán",
+      "una nana"
+     ]
+    },
+    {
+     "q": "«Blanco por dentro, verde por fuera; si quieres que te lo diga, espera» es…",
+     "a": "una adivinanza",
+     "o": [
+      "un refrán",
+      "una nana"
+     ],
+     "e": "¡Es la pera!"
+    },
+    {
+     "t": "tf",
+     "q": "Platero es un burro.",
+     "a": true,
+     "e": "Platero es el burrito protagonista del libro de Juan Ramón Jiménez."
+    }
+   ]
+  },
+  {
+   "id": "l4-lect-1",
+   "zone": "lect",
+   "title": "El primer viaje de Vega",
+   "emoji": "🚀",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "title": "El primer viaje de Vega",
+    "emoji": "🚀",
+    "text": "Vega tenía nueve años y un sueño: viajar a las estrellas. Cada noche miraba el cielo desde la azotea de su casa, en Almería, con el telescopio que le había regalado su abuelo.\nUn día, en el colegio, la maestra anunció un concurso: el alumno que construyera la mejor maqueta del sistema solar visitaría el centro de observación de Calar Alto.\nVega trabajó durante dos semanas. Pintó los planetas con témperas, usó bolas de corcho y colgó todo de una percha. Se equivocó dos veces con el tamaño de Júpiter, pero no se rindió.\nEl día del concurso, su maqueta no era la más grande, pero sí la más exacta. Cuando la maestra dijo su nombre, Vega pensó que el primer paso hacia las estrellas ya estaba dado."
+   },
+   "items": [
+    {
+     "q": "¿Dónde vivía Vega?",
+     "a": "En Almería",
+     "o": [
+      "En Sevilla",
+      "En Madrid"
+     ]
+    },
+    {
+     "q": "¿Quién le regaló el telescopio?",
+     "a": "Su abuelo",
+     "o": [
+      "Su maestra",
+      "Su madre"
+     ]
+    },
+    {
+     "q": "¿Qué tenían que construir en el concurso?",
+     "a": "Una maqueta del sistema solar",
+     "o": [
+      "Un cohete de cartón",
+      "Un telescopio"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Con qué planeta se equivocó dos veces?",
+     "a": "Júpiter",
+     "o": [
+      "Marte",
+      "Saturno"
+     ]
+    },
+    {
+     "q": "¿Por qué ganó su maqueta?",
+     "a": "Porque era la más exacta",
+     "o": [
+      "Porque era la más grande",
+      "Porque era la más bonita"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué nos enseña la historia?",
+     "a": "Que hay que esforzarse y no rendirse",
+     "o": [
+      "Que ganar es lo único importante",
+      "Que los telescopios son caros"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es el premio del concurso?",
+     "a": "Visitar el observatorio de Calar Alto",
+     "o": [
+      "Un viaje al espacio",
+      "Un telescopio nuevo"
+     ],
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "l4-lect-2",
+   "zone": "lect",
+   "title": "La Alhambra de noche",
+   "emoji": "🏰",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "title": "La Alhambra de noche",
+    "emoji": "🏰",
+    "text": "La Alhambra es un conjunto de palacios y jardines que se encuentra en Granada. La construyeron los reyes nazaríes hace más de setecientos años, cuando gran parte de Andalucía era Al-Ándalus.\nSu nombre viene del árabe y significa «la roja», por el color de sus muros al atardecer.\nDentro hay patios con fuentes, como el famoso Patio de los Leones, donde doce leones de mármol sostienen una fuente. Las paredes están decoradas con dibujos geométricos y letras árabes.\nHoy la Alhambra es Patrimonio de la Humanidad y la visitan millones de personas cada año. Para protegerla, solo pueden entrar unos pocos visitantes cada hora."
+   },
+   "items": [
+    {
+     "q": "¿En qué ciudad está la Alhambra?",
+     "a": "Granada",
+     "o": [
+      "Córdoba",
+      "Sevilla"
+     ]
+    },
+    {
+     "q": "¿Quiénes la construyeron?",
+     "a": "Los reyes nazaríes",
+     "o": [
+      "Los romanos",
+      "Los fenicios"
+     ]
+    },
+    {
+     "q": "¿Qué significa «Alhambra»?",
+     "a": "la roja",
+     "o": [
+      "la grande",
+      "la blanca"
+     ]
+    },
+    {
+     "q": "¿Cuántos leones hay en la fuente del Patio de los Leones?",
+     "a": "doce",
+     "o": [
+      "ocho",
+      "veinte"
+     ]
+    },
+    {
+     "q": "¿Por qué solo pueden entrar unos pocos visitantes cada hora?",
+     "a": "Para protegerla",
+     "o": [
+      "Porque es pequeña",
+      "Porque cierra pronto"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué tipo de texto es este?",
+     "a": "Un texto expositivo",
+     "o": [
+      "Un cuento",
+      "Un poema"
+     ],
+     "e": "Explica cómo es la Alhambra.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "l4-lect-3",
+   "zone": "lect",
+   "title": "Chispa pierde la señal",
+   "emoji": "🤖",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "title": "Chispa pierde la señal",
+    "emoji": "🤖",
+    "text": "Chispa era un pequeño robot explorador. Su misión era recoger piedras en un planeta lleno de cráteres y enviar fotos a la nave nodriza.\nUna mañana, después de una tormenta de polvo, la antena de Chispa dejó de funcionar. Sin señal, no podía saber dónde estaba la nave. Al principio se asustó: sus luces se pusieron rojas.\nEntonces recordó lo que le había enseñado la comandante Nova: «Si te pierdes, busca la estrella más brillante y camina hacia ella». Chispa esperó a que anocheciera, encontró la estrella y avanzó despacio entre las rocas.\nAl amanecer vio a lo lejos el brillo plateado de la nave. Nova le arregló la antena y le dijo: «Mantener la calma ha sido tu mejor herramienta»."
+   },
+   "items": [
+    {
+     "q": "¿Qué tenía que hacer Chispa en el planeta?",
+     "a": "Recoger piedras y enviar fotos",
+     "o": [
+      "Buscar agua",
+      "Construir una base"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué se estropeó después de la tormenta?",
+     "a": "La antena",
+     "o": [
+      "Las ruedas",
+      "La cámara"
+     ]
+    },
+    {
+     "q": "¿Cómo se sintió Chispa al principio?",
+     "a": "Asustado",
+     "o": [
+      "Contento",
+      "Aburrido"
+     ]
+    },
+    {
+     "q": "¿Qué consejo le había dado Nova?",
+     "a": "Caminar hacia la estrella más brillante",
+     "o": [
+      "Quedarse quieto",
+      "Volver por el mismo camino"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa «mantener la calma»?",
+     "a": "No ponerse nervioso",
+     "o": [
+      "Ir muy deprisa",
+      "Dormir mucho"
+     ],
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena lo que pasó",
+     "a": [
+      "Tormenta de polvo",
+      "Se rompe la antena",
+      "Busca la estrella",
+      "Llega a la nave"
+     ],
+     "sep": " → ",
+     "e": "Tormenta de polvo → Se rompe la antena → Busca la estrella → Llega a la nave"
+    }
+   ]
+  },
+  {
+   "id": "l4-lect-4",
+   "zone": "lect",
+   "title": "El lince ibérico",
+   "emoji": "🐆",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "title": "El lince ibérico",
+    "emoji": "🐆",
+    "text": "El lince ibérico es un felino que solo vive en la península ibérica. Tiene las orejas acabadas en unos pinceles de pelo negro y unas largas patillas en la cara.\nEs un cazador solitario y su comida favorita es el conejo. Cuando hay pocos conejos, el lince pasa hambre y tiene menos crías.\nHace unos veinte años quedaban muy pocos linces y estuvo a punto de desaparecer. Gracias a muchos proyectos de protección en lugares como Doñana y Sierra Morena, hoy hay muchos más.\nAun así, sigue en peligro. Los atropellos en las carreteras son uno de sus mayores problemas, por eso se han construido pasos especiales para que crucen sin peligro."
+   },
+   "items": [
+    {
+     "q": "¿Dónde vive el lince ibérico?",
+     "a": "Solo en la península ibérica",
+     "o": [
+      "En toda Europa",
+      "En África"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es su comida favorita?",
+     "a": "El conejo",
+     "o": [
+      "El pez",
+      "La perdiz"
+     ]
+    },
+    {
+     "q": "¿Cómo son sus orejas?",
+     "a": "Acabadas en pinceles de pelo negro",
+     "o": [
+      "Redondas y blancas",
+      "Largas como las de un conejo"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿En qué lugares se ha protegido al lince?",
+     "a": "Doñana y Sierra Morena",
+     "o": [
+      "Pirineos y Picos de Europa",
+      "Canarias y Baleares"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es uno de sus mayores problemas hoy?",
+     "a": "Los atropellos",
+     "o": [
+      "El frío",
+      "Los incendios del mar"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El lince es un cazador que vive en grandes manadas.",
+     "a": false,
+     "e": "Es un cazador solitario."
+    }
+   ]
+  },
+  {
+   "id": "l4-lect-5",
+   "zone": "lect",
+   "title": "Una carta desde la Estación Espacial",
+   "emoji": "✉️",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "title": "Una carta desde la Estación Espacial",
+    "emoji": "✉️",
+    "text": "Querida Lucía:\nTe escribo desde la Estación Espacial Internacional, a unos 400 kilómetros sobre la Tierra. Aquí todo flota: el agua forma bolitas y tengo que dormir atado a la pared en un saco para no salir volando.\nCada día vemos dieciséis amaneceres, porque la estación da una vuelta a la Tierra cada hora y media. Ayer, al pasar sobre España, vi el río Guadalquivir brillando como un hilo de plata.\nComemos comida en bolsas y hacemos dos horas de ejercicio diario para que no se debiliten los músculos.\nTe echo mucho de menos. Cuando vuelva, te enseñaré las fotos de Andalucía desde el espacio.\nUn abrazo enorme,\nTu tía Carmen"
+   },
+   "items": [
+    {
+     "q": "¿Quién escribe la carta?",
+     "a": "La tía Carmen",
+     "o": [
+      "Lucía",
+      "Un robot"
+     ]
+    },
+    {
+     "q": "¿A qué distancia está la estación de la Tierra?",
+     "a": "Unos 400 km",
+     "o": [
+      "Unos 4 km",
+      "Unos 40.000 km"
+     ]
+    },
+    {
+     "q": "¿Cuántos amaneceres ven cada día?",
+     "a": "dieciséis",
+     "o": [
+      "uno",
+      "dos"
+     ]
+    },
+    {
+     "q": "¿Por qué duerme atada?",
+     "a": "Para no salir flotando",
+     "o": [
+      "Porque hace frío",
+      "Porque la cama es pequeña"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué río vio al pasar sobre España?",
+     "a": "El Guadalquivir",
+     "o": [
+      "El Ebro",
+      "El Tajo"
+     ]
+    },
+    {
+     "q": "¿Para qué hacen ejercicio?",
+     "a": "Para que no se debiliten los músculos",
+     "o": [
+      "Para no aburrirse",
+      "Para ganar una carrera"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué tipo de texto es?",
+     "a": "Una carta",
+     "o": [
+      "Una noticia",
+      "Una receta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l4-lect-6",
+   "zone": "lect",
+   "title": "La leyenda de la Peña de los Enamorados",
+   "emoji": "⛰️",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "title": "La leyenda de la Peña de los Enamorados",
+    "emoji": "⛰️",
+    "text": "Cerca de Antequera, en Málaga, hay una montaña con forma de cara mirando al cielo. La gente la llama la Peña de los Enamorados, y sobre ella se cuenta una antigua leyenda.\nDicen que, hace muchos siglos, un joven cristiano y una joven musulmana se conocieron y se hicieron muy amigos, aunque sus familias no se llevaban bien.\nCuando sus familias quisieron separarlos, los dos jóvenes huyeron y subieron a lo más alto de la peña. Desde allí, juntos, contemplaron por última vez la vega de Antequera.\nLas leyendas mezclan hechos reales con fantasía y se han contado de padres a hijos durante generaciones. Por eso forman parte de nuestra literatura popular."
+   },
+   "items": [
+    {
+     "q": "¿Dónde está la Peña de los Enamorados?",
+     "a": "Cerca de Antequera (Málaga)",
+     "o": [
+      "En Sierra Nevada",
+      "En Cádiz"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué forma tiene la montaña?",
+     "a": "De cara mirando al cielo",
+     "o": [
+      "De corazón",
+      "De castillo"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué problema tenían los dos jóvenes?",
+     "a": "Sus familias no se llevaban bien",
+     "o": [
+      "Estaban perdidos",
+      "No sabían escalar"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué es una leyenda?",
+     "a": "Una historia que mezcla hechos reales y fantasía",
+     "o": [
+      "Una noticia de hoy",
+      "Unas instrucciones"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se han transmitido las leyendas?",
+     "a": "De padres a hijos, contándolas",
+     "o": [
+      "Solo en internet",
+      "En las noticias"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Las leyendas forman parte de la literatura popular.",
+     "a": true
+    }
+   ]
+  }
+ ]
+}

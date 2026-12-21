@@ -7,7 +7,7 @@ import { native } from './platform.js';
 import { renderMap } from './map.js';
 import { playLevel } from './game.js';
 import { avatarSvg, pirateFull, avatarCfg, lockReason, mascotSvg, mascot, mascotName, phrase, trophiesCount } from './avatar.js';
-import { encode, decode, mySummary, treasureValue, qrText, parseQr, findFriend, friendLink, tagOf, myTag } from './friends.js';
+import { encode, decode, mySummary, treasureValue, qrText, parseQr, findFriend, friendLink, tagOf, myTag, otherCourse, QR_TAG } from './friends.js';
 import { scanQr, qrSvg } from './scan.js';
 import qrcode from './vendor/qrcode.js';
 import { confetti } from './fx.js';
@@ -294,6 +294,7 @@ function importBackup() {
     if (!f) return;
     const d = f.size < 2e6 ? readBackup(await f.text()) : null;
     if (!d) return bad('Ese archivo no es una copia de La Búsqueda del Tesoro. Elige el archivo que guardaste al exportar.');
+    if (d.otroCurso) return bad(`Esa copia es de la app de ${d.otroCurso}º de Primaria. Aquí solo se pueden importar copias de esta app.`);
     const g = globalStats(d.progress);
     const when = d.exported ? ` del ${d.exported.slice(0, 10).split('-').reverse().join('/')}` : '';
     if (!await ask(`Se cargará la copia${when} de ${d.profile.name}: ${g.won} niveles superados y ★ ${g.stars}. Lo que hay ahora en este dispositivo se sustituirá. ¿Continuar?`, 'Sí, importar')) return;
@@ -334,7 +335,7 @@ function friendsCard() {
     const txt = await scanQr(target ? `Escanea el QR de ${target.nick}` : 'Escanea el QR de tu amigo');
     if (txt == null) return;
     const r = parseQr(txt);
-    if (!r) { say(false, 'Ese QR no es un tesoro pirata.'); sfx('ko'); return; }
+    if (!r) { const c = otherCourse(txt); say(false, c ? `Ese QR es de la app de ${c}º. Solo puedes añadir amigos de tu mismo curso.` : 'Ese QR no es un tesoro pirata.'); sfx('ko'); return; }
     store(r, '', target);
   };
   const drawList = () => {
@@ -351,8 +352,9 @@ function friendsCard() {
   const nick = h('input', { placeholder: 'Nombre de tu amigo/a', maxlength: 14, 'aria-label': 'Nombre de tu amigo o amiga' });
   const inp = h('input', { placeholder: 'XXXXX-XXXXX-XXXXX', maxlength: 17, 'aria-label': 'Código del tesoro de tu amigo', style: 'text-transform:uppercase;letter-spacing:1px;text-align:center;padding-left:8px;padding-right:8px', autocapitalize: 'characters', autocomplete: 'off' });
   inp.addEventListener('paste', e => {
-    const r = findFriend(e.clipboardData?.getData('text') || '');
+    const txt = e.clipboardData?.getData('text') || '', r = findFriend(txt), c = !r && otherCourse(txt);
     if (r) { e.preventDefault(); inp.value = r.code; if (r.nick && !nick.value) nick.value = r.nick; }
+    else if (c) { e.preventDefault(); say(false, `Ese tesoro es de la app de ${c}º. Solo puedes añadir amigos de tu mismo curso.`); sfx('ko'); }
   });
   const add = () => {
     const r = findFriend(inp.value);
@@ -774,7 +776,7 @@ async function boot() {
   }, 30000);
   native.app?.addListener('appUrlOpen', e => openFriendLink(e.url));
   native.app?.getLaunchUrl?.().then(e => e?.url && setTimeout(() => openFriendLink(e.url), 1200)).catch(() => {});
-  if (location.hash.includes('TP1')) { const h = location.hash; history.replaceState(null, '', location.pathname); setTimeout(() => openFriendLink('amigo' + h), 1200); }
+  if (location.hash.includes(QR_TAG)) { const h = location.hash; history.replaceState(null, '', location.pathname); setTimeout(() => openFriendLink('amigo' + h), 1200); }
   native.app?.addListener('backButton', () => {
     const modal = document.querySelector('.modal');
     if (modal) return modal.remove();

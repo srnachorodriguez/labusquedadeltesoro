@@ -1,0 +1,457 @@
+{
+  "info": "Tesoro de 4º (El tesoro de las estrellas): piezas que se ganan al conquistar niveles. Cada planeta reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son cristales estelares y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
+  "tiers": {
+    "1": "bronce",
+    "2": "plata",
+    "3": "oro"
+  },
+  "pieces": [
+    {
+      "id": "pluma-cometa",
+      "island": "lengua",
+      "emoji": "🪶",
+      "name": "Pluma de cometa",
+      "value": 10
+    },
+    {
+      "id": "pergamino-estelar",
+      "island": "lengua",
+      "emoji": "📜",
+      "name": "Pergamino estelar",
+      "value": 12
+    },
+    {
+      "id": "libro-galactico",
+      "island": "lengua",
+      "emoji": "📖",
+      "name": "Libro galáctico",
+      "value": 14
+    },
+    {
+      "id": "tinta-nebulosa",
+      "island": "lengua",
+      "emoji": "🖋️",
+      "name": "Tinta de nebulosa",
+      "value": 12
+    },
+    {
+      "id": "marcapaginas-lunar",
+      "island": "lengua",
+      "emoji": "🔖",
+      "name": "Marcapáginas lunar",
+      "value": 10
+    },
+    {
+      "id": "carta-marciana",
+      "island": "lengua",
+      "emoji": "✉️",
+      "name": "Carta de Marte",
+      "value": 12
+    },
+    {
+      "id": "letras-luminosas",
+      "island": "lengua",
+      "emoji": "🔤",
+      "name": "Letras luminosas",
+      "value": 15
+    },
+    {
+      "id": "lupa-astral",
+      "island": "lengua",
+      "emoji": "🔍",
+      "name": "Lupa astral",
+      "value": 13
+    },
+    {
+      "id": "diccionario-solar",
+      "island": "lengua",
+      "emoji": "📕",
+      "name": "Diccionario solar",
+      "value": 16
+    },
+    {
+      "id": "poema-estrellas",
+      "island": "lengua",
+      "emoji": "🎶",
+      "name": "Poema de las estrellas",
+      "value": 14
+    },
+    {
+      "id": "faro-palabras",
+      "island": "lengua",
+      "emoji": "🏮",
+      "name": "Faro de las palabras",
+      "value": 14
+    },
+    {
+      "id": "corona-letras",
+      "island": "lengua",
+      "emoji": "👑",
+      "name": "Corona de las letras",
+      "value": 25
+    },
+    {
+      "id": "cristal-estelar",
+      "island": "mates",
+      "emoji": "💎",
+      "name": "Cristal estelar",
+      "value": 10
+    },
+    {
+      "id": "abaco-orbital",
+      "island": "mates",
+      "emoji": "🧮",
+      "name": "Ábaco orbital",
+      "value": 14
+    },
+    {
+      "id": "brujula-galactica",
+      "island": "mates",
+      "emoji": "🧭",
+      "name": "Brújula galáctica",
+      "value": 15
+    },
+    {
+      "id": "reloj-cuantico",
+      "island": "mates",
+      "emoji": "⏳",
+      "name": "Reloj cuántico",
+      "value": 13
+    },
+    {
+      "id": "dado-asteroide",
+      "island": "mates",
+      "emoji": "🎲",
+      "name": "Dado de asteroide",
+      "value": 10
+    },
+    {
+      "id": "regla-laser",
+      "island": "mates",
+      "emoji": "📏",
+      "name": "Regla láser",
+      "value": 11
+    },
+    {
+      "id": "balanza-lunar",
+      "island": "mates",
+      "emoji": "⚖️",
+      "name": "Balanza lunar",
+      "value": 15
+    },
+    {
+      "id": "meteorito-oro",
+      "island": "mates",
+      "emoji": "☄️",
+      "name": "Meteorito de oro",
+      "value": 22
+    },
+    {
+      "id": "llave-nebulosa",
+      "island": "mates",
+      "emoji": "🗝️",
+      "name": "Llave de la nebulosa",
+      "value": 16
+    },
+    {
+      "id": "calculadora-robot",
+      "island": "mates",
+      "emoji": "🤖",
+      "name": "Calculadora robot",
+      "value": 14
+    },
+    {
+      "id": "compas-planetario",
+      "island": "mates",
+      "emoji": "📐",
+      "name": "Compás planetario",
+      "value": 12
+    },
+    {
+      "id": "cofre-cristales",
+      "island": "mates",
+      "emoji": "💰",
+      "name": "Cofre de cristales",
+      "value": 25
+    },
+    {
+      "id": "semilla-galactica",
+      "island": "ciencias",
+      "emoji": "🌱",
+      "name": "Semilla galáctica",
+      "value": 12
+    },
+    {
+      "id": "flor-marte",
+      "island": "ciencias",
+      "emoji": "🌺",
+      "name": "Flor de Marte",
+      "value": 14
+    },
+    {
+      "id": "fosil-espacial",
+      "island": "ciencias",
+      "emoji": "🦴",
+      "name": "Fósil espacial",
+      "value": 15
+    },
+    {
+      "id": "gota-cometa",
+      "island": "ciencias",
+      "emoji": "💧",
+      "name": "Gota de cometa",
+      "value": 13
+    },
+    {
+      "id": "roca-lunar",
+      "island": "ciencias",
+      "emoji": "🪨",
+      "name": "Roca lunar",
+      "value": 14
+    },
+    {
+      "id": "probeta-brillante",
+      "island": "ciencias",
+      "emoji": "🧪",
+      "name": "Probeta brillante",
+      "value": 13
+    },
+    {
+      "id": "iman-polar",
+      "island": "ciencias",
+      "emoji": "🧲",
+      "name": "Imán polar",
+      "value": 12
+    },
+    {
+      "id": "panel-solar",
+      "island": "ciencias",
+      "emoji": "🔆",
+      "name": "Panel solar",
+      "value": 15
+    },
+    {
+      "id": "huevo-alien",
+      "island": "ciencias",
+      "emoji": "🥚",
+      "name": "Huevo alienígena",
+      "value": 20
+    },
+    {
+      "id": "hoja-plata",
+      "island": "ciencias",
+      "emoji": "🍃",
+      "name": "Hoja de plata",
+      "value": 11
+    },
+    {
+      "id": "microscopio-oro",
+      "island": "ciencias",
+      "emoji": "🔬",
+      "name": "Microscopio de oro",
+      "value": 17
+    },
+    {
+      "id": "planeta-verde",
+      "island": "ciencias",
+      "emoji": "🌍",
+      "name": "Planeta verde en miniatura",
+      "value": 25
+    },
+    {
+      "id": "trozo-mapa",
+      "island": "sociedad",
+      "emoji": "🗺️",
+      "name": "Trozo del mapa estelar",
+      "value": 15
+    },
+    {
+      "id": "telescopio-antiguo",
+      "island": "sociedad",
+      "emoji": "🔭",
+      "name": "Telescopio antiguo",
+      "value": 14
+    },
+    {
+      "id": "moneda-romana",
+      "island": "sociedad",
+      "emoji": "🪙",
+      "name": "Moneda romana",
+      "value": 16
+    },
+    {
+      "id": "vasija-ibera",
+      "island": "sociedad",
+      "emoji": "🏺",
+      "name": "Vasija íbera",
+      "value": 13
+    },
+    {
+      "id": "abanico-flamenco",
+      "island": "sociedad",
+      "emoji": "🪭",
+      "name": "Abanico flamenco",
+      "value": 12
+    },
+    {
+      "id": "globo-terraqueo",
+      "island": "sociedad",
+      "emoji": "🌐",
+      "name": "Globo terráqueo",
+      "value": 14
+    },
+    {
+      "id": "reloj-sol",
+      "island": "sociedad",
+      "emoji": "☀️",
+      "name": "Reloj de sol",
+      "value": 13
+    },
+    {
+      "id": "columna-italica",
+      "island": "sociedad",
+      "emoji": "🏛️",
+      "name": "Columna de Itálica",
+      "value": 16
+    },
+    {
+      "id": "guitarra-estelar",
+      "island": "sociedad",
+      "emoji": "🎸",
+      "name": "Guitarra estelar",
+      "value": 14
+    },
+    {
+      "id": "satelite",
+      "island": "sociedad",
+      "emoji": "🛰️",
+      "name": "Satélite de juguete",
+      "value": 15
+    },
+    {
+      "id": "medalla-andalucia",
+      "island": "sociedad",
+      "emoji": "🎖️",
+      "name": "Medalla verdiblanca",
+      "value": 17
+    },
+    {
+      "id": "llave-alhambra",
+      "island": "sociedad",
+      "emoji": "🗝️",
+      "name": "Llave de la Alhambra",
+      "value": 25
+    },
+    {
+      "id": "tetera-cosmica",
+      "island": "ingles",
+      "emoji": "🫖",
+      "name": "Tetera cósmica",
+      "value": 12
+    },
+    {
+      "id": "anillo-saturno",
+      "island": "ingles",
+      "emoji": "💍",
+      "name": "Anillo de Saturno",
+      "value": 18
+    },
+    {
+      "id": "campana-big-ben",
+      "island": "ingles",
+      "emoji": "🔔",
+      "name": "Campana del Big Ben",
+      "value": 14
+    },
+    {
+      "id": "paraguas-meteoritos",
+      "island": "ingles",
+      "emoji": "☂️",
+      "name": "Paraguas antimeteoritos",
+      "value": 11
+    },
+    {
+      "id": "bus-espacial",
+      "island": "ingles",
+      "emoji": "🚌",
+      "name": "Autobús espacial",
+      "value": 13
+    },
+    {
+      "id": "copa-campeones",
+      "island": "ingles",
+      "emoji": "🏆",
+      "name": "Copa de campeones",
+      "value": 20
+    },
+    {
+      "id": "collar-perlas-lunares",
+      "island": "ingles",
+      "emoji": "📿",
+      "name": "Collar de perlas lunares",
+      "value": 16
+    },
+    {
+      "id": "cohete-juguete",
+      "island": "ingles",
+      "emoji": "🚀",
+      "name": "Cohete de juguete",
+      "value": 15
+    },
+    {
+      "id": "casco-astronauta",
+      "island": "ingles",
+      "emoji": "🧑‍🚀",
+      "name": "Casco de astronauta",
+      "value": 17
+    },
+    {
+      "id": "postal-londres",
+      "island": "ingles",
+      "emoji": "💌",
+      "name": "Postal de Londres",
+      "value": 12
+    },
+    {
+      "id": "estrella-fugaz",
+      "island": "ingles",
+      "emoji": "🌠",
+      "name": "Estrella fugaz",
+      "value": 14
+    },
+    {
+      "id": "corona-reina",
+      "island": "ingles",
+      "emoji": "👸",
+      "name": "Tiara de las estrellas",
+      "value": 25
+    }
+  ],
+  "medals": {
+    "lengua": {
+      "emoji": "🏅",
+      "name": "Medalla de las Letras",
+      "bonus": 100
+    },
+    "mates": {
+      "emoji": "🥇",
+      "name": "Medalla de los Números",
+      "bonus": 100
+    },
+    "ciencias": {
+      "emoji": "🎖️",
+      "name": "Medalla de la Naturaleza",
+      "bonus": 100
+    },
+    "sociedad": {
+      "emoji": "🏛️",
+      "name": "Medalla de los Mapas",
+      "bonus": 100
+    },
+    "ingles": {
+      "emoji": "🏵️",
+      "name": "Medalla del Inglés",
+      "bonus": 100
+    }
+  }
+}

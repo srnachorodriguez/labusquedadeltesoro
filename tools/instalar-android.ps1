@@ -5,6 +5,7 @@
     powershell -ExecutionPolicy Bypass -File tools\instalar-android.ps1
 
   Opciones:
+    -Curso N        Curso de la app: 2 (por defecto, piratas) o 4 (espacio).
     -SoloCompilar   Genera el APK pero no lo instala.
     -SoloInstalar   No compila: instala el ultimo APK generado.
     -Limpio         Hace "gradlew clean" antes de compilar.
@@ -27,6 +28,7 @@
 #>
 [CmdletBinding()]
 param(
+  [string]$Curso = "2",
   [switch]$SoloCompilar,
   [switch]$SoloInstalar,
   [switch]$Limpio,
@@ -36,7 +38,14 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$AppId = "es.eltesoropirata.app"
+$Root0 = Split-Path -Parent $PSScriptRoot
+$datos = Join-Path $Root0 "cursos\$Curso\curso.json"
+if (-not (Test-Path $datos)) { Write-Host "ERROR: no existe el curso $Curso (falta cursos\$Curso\curso.json)" -ForegroundColor Red; exit 1 }
+$C = Get-Content $datos -Raw -Encoding UTF8 | ConvertFrom-Json
+$AppId = $C.appId
+$Flavor = $C.flavor
+$NombreApk = $C.apk
+$env:CURSO = $Curso
 $Root = Split-Path -Parent $PSScriptRoot
 Set-Location $Root
 
@@ -103,10 +112,10 @@ if (-not (Test-Path $marca) -or (Get-Item $marca).LastWriteTime -lt (Get-Item "p
   Ejecutar "npm.cmd" @("ci")
 }
 
-$apk = "android\app\build\outputs\apk\release\app-release.apk"
+$apk = "android\app\build\outputs\apk\$Flavor\release\app-$Flavor-release.apk"
 if (-not $SoloInstalar) {
   Paso "Validando el contenido"
-  Ejecutar "npm.cmd" @("run", "validate")
+  Ejecutar "npm.cmd" @("run", "validate", "--", $Curso)
 
   Paso "Copiando la web al proyecto Android (cap sync)"
   Ejecutar "npx.cmd" @("cap", "sync", "android")
@@ -169,16 +178,17 @@ if (-not $SoloInstalar) {
   Push-Location android
   try {
     if ($Limpio) { Ejecutar ".\gradlew.bat" @("clean") }
-    Ejecutar ".\gradlew.bat" @("assembleRelease")
+    $tarea = "assemble" + $Flavor.Substring(0,1).ToUpper() + $Flavor.Substring(1) + "Release"
+    Ejecutar ".\gradlew.bat" @($tarea)
   } finally { Pop-Location }
 
   if (-not (Test-Path $apk)) { Fallo "No se ha generado $apk" }
   New-Item -ItemType Directory -Force -Path "dist" | Out-Null
-  Copy-Item $apk "dist\la-busqueda-del-tesoro.apk" -Force
+  Copy-Item $apk "dist\$NombreApk" -Force
   $mb = [math]::Round((Get-Item $apk).Length / 1MB, 1)
-  Ok "APK listo: dist\la-busqueda-del-tesoro.apk ($mb MB)"
+  Ok "APK listo (curso $Curso): dist\$NombreApk ($mb MB)"
   # Copia para la web de descarga (carpeta docs): súbela con la web cuando quieras publicar esta versión
-  Copy-Item $apk "docs\la-busqueda-del-tesoro.apk" -Force
+  Copy-Item $apk "docs\$NombreApk" -Force
 } elseif (-not (Test-Path $apk)) { Fallo "Aun no hay ningun APK compilado: lanza el script sin -SoloInstalar." }
 
 if ($SoloCompilar) { exit 0 }

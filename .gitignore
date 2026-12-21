@@ -13,3 +13,9 @@ __pycache__/
 
 # Firma propia (la clave vive fuera del proyecto)
 android/keystore.properties
+
+# Apps de otros cursos montadas a partir de www/ + cursos/N (tools/curso.mjs)
+build/
+
+# APK de 4º: no se publica hasta que esté terminada (quitar esta línea al lanzarla)
+docs/la-busqueda-del-tesoro-4.apk

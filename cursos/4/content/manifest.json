@@ -1,0 +1,242 @@
+{
+  "info": "Índice del contenido de 4º (El tesoro de las estrellas). PROVISIONAL: el mapa y los dibujos son los de 2º hasta que lleguen las ilustraciones del espacio.",
+  "appVersion": "1.0.0",
+  "contentVersion": "2026.12.0",
+  "mascots": "content/mascots.json",
+  "avatar": "content/avatar.json",
+  "treasure": "content/treasure.json",
+  "islands": [
+    {
+      "id": "lengua",
+      "file": "content/islands4/lengua.json",
+      "art": "book",
+      "bg": "img/islands/lengua.webp"
+    },
+    {
+      "id": "mates",
+      "file": "content/islands4/mates.json",
+      "art": "numbers",
+      "bg": "img/islands/mates.webp"
+    },
+    {
+      "id": "ciencias",
+      "file": "content/islands4/ciencias.json",
+      "art": "jungle",
+      "bg": "img/islands/ciencias.webp"
+    },
+    {
+      "id": "sociedad",
+      "file": "content/islands4/sociedad.json",
+      "art": "tower",
+      "bg": "img/islands/tesoro.webp"
+    },
+    {
+      "id": "ingles",
+      "file": "content/islands4/ingles.json",
+      "art": "tower",
+      "bg": "img/islands/ingles.webp"
+    }
+  ],
+  "map": {
+    "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; dock = desplazamiento del punto donde atraca el barco (su quilla). labelScale y shipWidth ajustan el tamaño del cartel y del barco. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar.",
+    "ship": "img/map/barco.webp",
+    "shipRatio": 1.07,
+    "layouts": {
+      "vertical": {
+        "image": "img/map/mapa-vertical.webp",
+        "w": 1530,
+        "h": 3400,
+        "labelScale": 1.6,
+        "shipWidth": 180,
+        "islands": {
+          "lengua": {
+            "x": 390,
+            "y": 1250,
+            "s": 1.3,
+            "label": [
+              0,
+              -430
+            ],
+            "dock": [
+              218,
+              135
+            ]
+          },
+          "mates": {
+            "x": 1140,
+            "y": 1220,
+            "s": 1.25,
+            "label": [
+              0,
+              -445
+            ],
+            "dock": [
+              -139,
+              133
+            ]
+          },
+          "tesoro": {
+            "x": 720,
+            "y": 1730,
+            "s": 1.2,
+            "label": [
+              0,
+              260
+            ],
+            "dock": [
+              393,
+              94
+            ]
+          },
+          "ciencias": {
+            "x": 420,
+            "y": 2330,
+            "s": 1.35,
+            "label": [
+              0,
+              330
+            ],
+            "dock": [
+              291,
+              -152
+            ]
+          },
+          "ingles": {
+            "x": 1170,
+            "y": 2200,
+            "s": 1.25,
+            "label": [
+              0,
+              280
+            ],
+            "dock": [
+              -192,
+              192
+            ]
+          },
+          "sociedad": {
+            "x": 765,
+            "y": 2700,
+            "s": 1.0,
+            "label": [
+              0,
+              -330
+            ],
+            "dock": [
+              0,
+              160
+            ]
+          }
+        },
+        "water": {
+          "cell": 24,
+          "cols": 64,
+          "rows": 142,
+          "bits": "AAAAAAAAAAA//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8Px/8f//8f/w+APg///A//DwD+D//8A/8PgDgP4/AHhw4AAA//wAMBDAAAD//AAQAAAAAP/wABAAAAAAD8AAAAAAAAAPwAAAAAAAAA/AAAAAAAAAHwAAAAAAAAAfAAAAAAAAAB8AAAAAAAAAD4AAAAAAAAAH4AAAEAAAAAf4AABwAAAAD+AAADAAAAAf4AAAEMAAAD//AAAw4AAAP///+PD4AAD/P///8P8AA/8B///w/+APAAD///D/+fgAAP//8P//+AAAf4Rw///gAAD/AHD//gAAAf+AcP/8AAAA/gAw4f4AAAAcABDAHAAAAA4AMMAMAAAAB8DwgB8AAAAP//CAH4AAAA//8OAfAAAAD//w/D4AAAAH+DD//gAAAAPwEP/8AAAAA/AQ//gAAAAH8BD//AAAAAP8cP/+AAAAA//w//8AAAAMH/D//8AAAAwf8P/v4AAAOA/w/APwgH/4A/D8A//4//gAcP4B7///8ABw/4AH//+AAPDwwAP//AAAcOAAA//gAABw4IBwj+AAABD/AAAHwAAAEP8AAAfAAAAQ/gAAB+AAAADgAAAf4AAAEIAAAB/AAAAAgAAAA4AAAAAAAAABgAAAAAAAAACAAAAAAAAAAMAAAADAAAAB8AAAEMAAAAPwAAAw4AAAA/4AABCAAAAD/8AAMAAAAAH//z/wAAAAAP////AAAAAA////8IAAAAH4f//wwAAAAfAf//DAAAAB4B//8OAAAAfgH//w/gAAB+Af//D/4AMH+H//8P//3//////w////////w/D///////8A8P///////gBw///////8ADD///////wAMP//////+AAQ///////8ABD///////wAMP///////gAw///////+AHD///////+B8P///////+Pw//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8P/////////w//////////D/////////8AAAAAAAAAAA="
+        }
+      },
+      "horizontal": {
+        "image": "img/map/mapa-horizontal.webp",
+        "w": 2720,
+        "h": 1530,
+        "labelScale": 1.1,
+        "shipWidth": 200,
+        "islands": {
+          "lengua": {
+            "x": 580,
+            "y": 500,
+            "s": 1.35,
+            "label": [
+              0,
+              200
+            ],
+            "dock": [
+              284,
+              156
+            ]
+          },
+          "mates": {
+            "x": 2120,
+            "y": 470,
+            "s": 1.3,
+            "label": [
+              0,
+              190
+            ],
+            "dock": [
+              -246,
+              142
+            ]
+          },
+          "tesoro": {
+            "x": 1350,
+            "y": 740,
+            "s": 1.25,
+            "label": [
+              0,
+              190
+            ],
+            "dock": [
+              318,
+              168
+            ]
+          },
+          "ciencias": {
+            "x": 760,
+            "y": 1150,
+            "s": 1.35,
+            "label": [
+              0,
+              140
+            ],
+            "dock": [
+              184,
+              54
+            ]
+          },
+          "ingles": {
+            "x": 2050,
+            "y": 1170,
+            "s": 1.3,
+            "label": [
+              0,
+              150
+            ],
+            "dock": [
+              -318,
+              80
+            ]
+          },
+          "sociedad": {
+            "x": 1350,
+            "y": 1300,
+            "s": 0.9,
+            "label": [
+              0,
+              150
+            ],
+            "dock": [
+              0,
+              120
+            ]
+          }
+        },
+        "water": {
+          "cell": 24,
+          "cols": 114,
+          "rows": 64,
+          "bits": "AAAAAAAAAAAAAAAAAAAP/////////////////4P/////////////////4P/////////////////4P/////////////////4P/////////////////4P/////////////////4P/////////////////4P/////////////////4P/7/8P////////////4P/wDwD////////5///4P/gHwB////+Af/g///4P/ABwB////+AP/Af//4P+AAAAD///+AB8ABh/4P4AAAAD///4ABwAAAP4PwAAAAH///wAHwAAAP4PwAAAAH/H/4AOAAAAP4PwAAAAH/H//g8AAAAP4PwAAAAP/////4AAAAf4P8AAAAP/////wAAAA/4P4AAAAD/////AAAAAf4P4AAAAB///8eAAAAAH4PgAAAAA/+AcOAAAAAH4PAAAAAA/4AABAAAAAP4PAAAAAD/wAAA4AAAAf4PgAAAAD/gAAB8AAAD/4PwAAAAD/gAAA/AAAH/4P/AAAAH+AAAA/4AAf/4P/wAAf/+AAAD8Pw//B4P/4AD//4AAAPwH//8B4P//Af//4AAADwH/+GB4P//////4AAAD4H//CA4P//////wAAAD+f//AAYP///4AfgAAAA////AAIPwf/4AfgAAAA//8HAAIPgP/wA/AAAAA//8HAAIPgD/wH/gAAAA//4DAAYPgB4ADg4AAAA//4D+A4PwA4ACA4AAAB//4B/B4P/DwAAA+AAAB/+YAf/4P/+AAAAPgAA//8IAD/4P/4AAAAD/wP//wAAD/4P/8AAAAAf///wAAAD/4P/4AAAAA////gAAAA/4P/8AAAAAf///wAAAA/4P/+AAAAA//8fwAAAAf4P/8AAAAB//4HwAAAAf4P/4AAAAA//wHgAAAAf4P/wAAAAAP/wHAAAAAP4P/wAAAAAP/4OAAAAAP4P3wAAAAAP/8cAAAAAP4Ph4AAAAAf//8AAAAAf4OAfAAAAA///+AAAAAf4MAP4AABgf///gAAAAP4IAP4AABw////wAAAAP4IAH8AAH/////8AAAf/4AAH/gA///////CAH//4IAH///////////x///4IAP///////////////4MAf///////////////4OA////////////////4Pj////////////////4P/////////////////4AAAAAAAAAAAAAAAAAAA"
+        }
+      }
+    }
+  },
+  "treasureBg": "img/islands/tesoro.webp",
+  "donate": {
+    "info": "Enlace de donación de PayPal (por ejemplo https://www.paypal.com/donate/?hosted_button_id=XXXX o https://paypal.me/usuario). Si está vacío, no se muestra el botón. Solo aparece en la zona de padres.",
+    "paypal": "https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES"
+  },
+  "friends": {
+    "info": "Dirección de la página amigo.html de la web (carpeta docs, publicada con GitHub Pages), por ejemplo https://USUARIO.github.io/REPO/amigo.html. Si está vacía, el enlace compartido usa labusqueda://, que WhatsApp no deja tocar.",
+    "linkBase": "https://labusquedadeltesoro.com/amigo4.html"
+  }
+}

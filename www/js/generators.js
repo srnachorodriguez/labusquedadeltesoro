@@ -89,7 +89,8 @@ export const GEN = {
   },
   words(p) {
     const n = rand(p.min ?? 100, p.max ?? 999);
-    const fake = uniq([n + 10, n - 10 > 0 ? n - 10 : n + 20, n + 100 <= 999 ? n + 100 : n - 100, Number(String(n).split('').reverse().join(''))].filter(x => x !== n && x > 0 && x < 1000)).slice(0, 2);
+    const top = p.max ?? 999, big = top >= 1000 ? 1000 : 100;
+    const fake = uniq(shuffle([n + 10, n - 10 > 0 ? n - 10 : n + 20, n + big <= top ? n + big : n - big, n + 100 <= top ? n + 100 : n - 100, Number(String(n).split('').reverse().join(''))]).filter(x => x !== n && x > 0 && x <= top)).slice(0, 2);
     if (Math.random() < .5) return { t: 'mc', q: '¿Cómo se escribe este número?', show: String(n), a: words(n), o: fake.map(words), wide: true, e: `${n} se escribe «${words(n)}».` };
     return { t: 'mc', q: '¿Qué número es?', show: words(n), small: true, a: String(n), o: fake.map(String), e: `«${words(n)}» es el ${n}.` };
   },
@@ -179,6 +180,171 @@ export const GEN = {
     return { t: 'num', q: fill(T.q), pic: T.pic, a: v.r, e: fill(T.e || 'La respuesta es {r}.'), long: true, paper: Object.values(v).some(x => x >= 20) };
   }
 };
+
+// ---------- 4º de Primaria ----------
+const ROMAN = [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']];
+export const roman = n => ROMAN.reduce((s, [v, r]) => { while (n >= v) { s += r; n -= v; } return s; }, '');
+const ORD_U = ['', 'primero', 'segundo', 'tercero', 'cuarto', 'quinto', 'sexto', 'séptimo', 'octavo', 'noveno'];
+const ORD_D = ['', 'décimo', 'vigésimo', 'trigésimo', 'cuadragésimo', 'quincuagésimo', 'sexagésimo', 'septuagésimo', 'octogésimo', 'nonagésimo'];
+export const ordinal = n => [ORD_D[Math.floor(n / 10)], ORD_U[n % 10]].filter(Boolean).join(' ').replace('décimo primero', 'undécimo').replace('décimo segundo', 'duodécimo');
+const fmt = n => n >= 10000 ? n.toLocaleString('es-ES') : String(n);
+const FR_NAMES = { 2: 'medios', 3: 'tercios', 4: 'cuartos', 5: 'quintos', 6: 'sextos', 7: 'séptimos', 8: 'octavos', 9: 'novenos', 10: 'décimos', 11: 'onceavos', 12: 'doceavos' };
+const FR_ONE = { 2: 'medio', 3: 'tercio', 4: 'cuarto', 5: 'quinto', 6: 'sexto', 7: 'séptimo', 8: 'octavo', 9: 'noveno', 10: 'décimo', 11: 'onceavo', 12: 'doceavo' };
+export const fracWords = (k, d) => `${words(k) === 'uno' ? 'un' : words(k)} ${k === 1 ? FR_ONE[d] : FR_NAMES[d]}`;
+const COLORS = ['#ff5b47', '#1f6fd1', '#1f9e55', '#f2a900', '#9b59b6'];
+
+/** Figura partida en d partes iguales con k coloreadas (círculo o barra). */
+function fracSvg(k, d, color = pick(COLORS)) {
+  if (d <= 8 && Math.random() < .5) {
+    let out = '';
+    for (let i = 0; i < d; i++) {
+      const a0 = (i / d) * 2 * Math.PI - Math.PI / 2, a1 = ((i + 1) / d) * 2 * Math.PI - Math.PI / 2;
+      const p = (a) => `${(100 + 80 * Math.cos(a)).toFixed(1)} ${(100 + 80 * Math.sin(a)).toFixed(1)}`;
+      out += `<path d="M100 100 L${p(a0)} A80 80 0 0 1 ${p(a1)}Z" fill="${i < k ? color : '#fff'}" stroke="#1b2a38" stroke-width="4"/>`;
+    }
+    return `<svg viewBox="0 0 200 200">${out}</svg>`;
+  }
+  const w = 180 / d;
+  let out = '';
+  for (let i = 0; i < d; i++) out += `<rect x="${(10 + i * w).toFixed(1)}" y="70" width="${w.toFixed(1)}" height="60" fill="${i < k ? color : '#fff'}" stroke="#1b2a38" stroke-width="4"/>`;
+  return `<svg viewBox="0 0 200 200">${out}</svg>`;
+}
+
+Object.assign(GEN, {
+  /** Millares, centenas, decenas y unidades (hasta 9999). */
+  place4(p) {
+    const n = rand(p.min ?? 1000, p.max ?? 9999);
+    const um = Math.floor(n / 1000), c = Math.floor(n / 100) % 10, d = Math.floor(n / 10) % 10, u = n % 10;
+    const kind = pick(['um', 'c', 'd', 'compose', 'value', 'value', 'expand']);
+    if (kind === 'compose') return { t: 'num', q: '¿Qué número es?', show: `${um} UM + ${c} C + ${d} D + ${u} U`, small: true, a: n, e: `${um} unidades de millar, ${c} centenas, ${d} decenas y ${u} unidades forman el ${n}.` };
+    if (kind === 'expand') {
+      const a = [um * 1000, c * 100, d * 10, u].filter(Boolean).join(' + ');
+      const bad1 = [um * 100, c * 10, d, u].filter(Boolean).join(' + ') || '0';
+      const bad2 = [um * 1000, c * 10, d * 100, u].filter(Boolean).join(' + ');
+      return { t: 'mc', q: `¿Cuál es la descomposición del ${n}?`, show: String(n), a, o: uniq([bad1, bad2].filter(x => x !== a)), wide: true, e: `${n} = ${a}.` };
+    }
+    if (kind === 'value') {
+      const digits = [[um, 1000], [c, 100], [d, 10], [u, 1]].filter(([x]) => x > 0);
+      const [dig, pos] = pick(digits);
+      const names = { 1000: 'unidades de millar', 100: 'centenas', 10: 'decenas', 1: 'unidades' };
+      return { t: 'mc', q: `En el número ${n}, ¿cuánto vale la cifra ${dig}?`, show: String(n), a: String(dig * pos), o: shuffle(uniq([dig, dig * 10, dig * 100, dig * 1000].filter(x => x !== dig * pos))).slice(0, 2).map(String), e: `El ${dig} está en las ${names[pos]}, así que vale ${dig * pos}.` };
+    }
+    const nm = { um: 'unidades de millar', c: 'centenas', d: 'decenas' }[kind], val = { um, c, d }[kind];
+    return { t: 'mc', q: `¿Cuántas ${nm} tiene el ${n}?`, show: String(n), a: String(val), o: uniq([um, c, d, u, (val + 1) % 10, (val + 2) % 10].filter(x => x !== val)).slice(0, 2).map(String), e: `${n} tiene ${um} UM, ${c} C, ${d} D y ${u} U.` };
+  },
+  /** Redondear a la decena, centena o millar más cercano. { to: [10, 100, 1000] } */
+  roundto(p) {
+    const to = pick(p.to || [10, 100]);
+    let n; do { n = rand(p.min ?? 100, p.max ?? 9999); } while (n % to === 0);
+    const r = Math.round(n / to) * to, other = Math.floor(n / to) * to === r ? r + to : r - to;
+    const nm = { 10: 'decena', 100: 'centena', 1000: 'unidad de millar' }[to];
+    return { t: 'mc', q: `Redondea el ${n} a la ${nm} más cercana`, show: String(n), a: String(r), o: uniq([other, r + to * (r > n ? 1 : -1) * 2].filter(x => x !== r && x >= 0)).map(String).slice(0, 2), e: `El ${n} está más cerca del ${r} que del ${other}.` };
+  },
+  /** Multiplicar por una o dos cifras. { min, max, min2, max2 } */
+  mulx(p) {
+    const a = rand(p.min ?? 12, p.max ?? 999), b = rand(p.min2 ?? 2, p.max2 ?? 9);
+    return { t: 'num', q: '¿Cuánto es?', show: `${a} × ${b}`, a: a * b, paper: a * b > 100, e: `${a} × ${b} = ${a * b}.${b > 9 ? ` Multiplica primero por ${b % 10}, luego por ${Math.floor(b / 10)} decenas, y suma.` : ' Empieza por las unidades y no olvides lo que te llevas.'}` };
+  },
+  /** Dividir entre una cifra. { rest: true } para preguntar también el resto. */
+  div(p) {
+    const b = rand(p.min2 ?? 2, p.max2 ?? 9), q = rand(p.min ?? 2, p.max ?? 99);
+    const r = p.rest ? rand(0, b - 1) : 0, a = b * q + r;
+    if (p.rest && Math.random() < .5) return { t: 'num', q: `Divide ${a} entre ${b}. ¿Cuál es el resto?`, show: `${a} : ${b}`, a: r, paper: true, e: `${a} : ${b} = ${q} y sobran ${r}. Prueba: ${b} × ${q} + ${r} = ${a}.` };
+    return { t: 'num', q: p.rest ? `Divide ${a} entre ${b}. ¿Cuál es el cociente?` : '¿Cuánto es?', show: `${a} : ${b}`, a: q, paper: a > 50, e: r ? `${a} : ${b} = ${q} y el resto es ${r}. Prueba: ${b} × ${q} + ${r} = ${a}.` : `${a} : ${b} = ${q}, porque ${b} × ${q} = ${a}.` };
+  },
+  /** Multiplicar o dividir por 10, 100 y 1000. */
+  by10(p) {
+    const f = pick(p.factors || [10, 100, 1000]);
+    if (Math.random() < .5) { const n = rand(2, Math.floor((p.max ?? 9999) / f)); return { t: 'num', q: '¿Cuánto es?', show: `${n} × ${f}`, a: n * f, e: `Para multiplicar por ${f} se añade${f > 10 ? 'n' : ''} ${['un cero', 'dos ceros', 'tres ceros'][String(f).length - 2]} al final: ${n * f}.` }; }
+    const n = rand(2, Math.floor((p.max ?? 9999) / f)) * f;
+    return { t: 'num', q: '¿Cuánto es?', show: `${n} : ${f}`, a: n / f, e: `Para dividir entre ${f} se quita${f > 10 ? 'n' : ''} ${['un cero', 'dos ceros', 'tres ceros'][String(f).length - 2]} del final: ${n / f}.` };
+  },
+  /** Fracciones propias (denominador hasta 12): leer, de una cantidad, comparar. */
+  frac(p) {
+    const kind = pick(p.kinds || ['pic', 'pic', 'words', 'of', 'compare']);
+    const d = rand(2, p.maxd ?? 12), k = rand(1, d - 1);
+    if (kind === 'pic') {
+      const o = uniq([`${d - k}/${d}`, `${k}/${d + 1}`, `${d}/${k}`, `${k + 1}/${d}`].filter(x => x !== `${k}/${d}`)).slice(0, 2);
+      return { t: 'mc', q: '¿Qué fracción está coloreada?', picSvg: fracSvg(k, d), a: `${k}/${d}`, o, e: `Hay ${d} partes iguales (denominador) y ${k} coloreadas (numerador): ${k}/${d}.` };
+    }
+    if (kind === 'words') return { t: 'mc', q: '¿Cómo se lee esta fracción?', show: `${k}/${d}`, a: fracWords(k, d), o: uniq([d > 2 ? fracWords(k, d - 1) : fracWords(k, 3), fracWords(Math.min(k + 1, d - 1) === k ? 1 : k + 1, d)]).filter(x => x !== fracWords(k, d)).slice(0, 2), wide: true, e: `${k}/${d} se lee «${fracWords(k, d)}».` };
+    if (kind === 'of') {
+      const dd = pick([2, 3, 4, 5, 10]), kk = rand(1, dd - 1), n = dd * rand(2, 10);
+      return { t: 'num', q: `¿Cuánto es ${kk}/${dd} de ${n}?`, show: `${kk}/${dd} de ${n}`, a: n / dd * kk, paper: true, e: `Divide ${n} entre ${dd} (= ${n / dd}) y multiplica por ${kk}: ${n / dd * kk}.` };
+    }
+    let k2; do { k2 = rand(1, d - 1); } while (d > 2 && k2 === k);
+    const s = k > k2 ? '>' : k < k2 ? '<' : '=';
+    return { t: 'mc', q: '¿Qué signo va en el hueco?', show: `${k}/${d}  ___  ${k2}/${d}`, a: s, o: ['<', '>', '='].filter(x => x !== s), fixed: ['<', '>', '='], e: `Tienen el mismo denominador: es mayor la que tiene el numerador mayor.` };
+  },
+  /** Números romanos. { max } */
+  roman(p) {
+    const pool = p.list || null;
+    const n = pool ? pick(pool) : rand(p.min ?? 1, p.max ?? 100);
+    const fake = uniq(shuffle([n + 1, n - 1, n + 10, n + 5, n + 50, n - 10].filter(x => x > 0 && x !== n))).slice(0, 2);
+    if (Math.random() < .5) return { t: 'mc', q: '¿Qué número es en números romanos?', show: roman(n), a: String(n), o: fake.map(String), e: `${roman(n)} = ${n}. Recuerda: I=1, V=5, X=10, L=50, C=100, D=500, M=1000.` };
+    return { t: 'mc', q: `¿Cómo se escribe ${n} en números romanos?`, show: String(n), a: roman(n), o: fake.map(roman), e: `${n} = ${roman(n)}.` };
+  },
+  /** Números ordinales hasta el 99º. */
+  ordinal(p) {
+    const n = rand(p.min ?? 1, p.max ?? 99);
+    const fake = uniq(shuffle([n + 1, n - 1, n + 10, n - 10].filter(x => x > 0 && x < 100 && x !== n))).slice(0, 2);
+    if (Math.random() < .5) return { t: 'mc', q: '¿Cómo se lee este ordinal?', show: `${n}.º`, a: ordinal(n), o: fake.map(ordinal), wide: true, e: `${n}.º se lee «${ordinal(n)}».` };
+    return { t: 'mc', q: '¿Qué ordinal es?', show: ordinal(n), small: true, a: `${n}.º`, o: fake.map(x => `${x}.º`), e: `«${ordinal(n)}» es el ${n}.º.` };
+  },
+  /** Cambio de unidades a otra más pequeña: km, m, cm, mm; kg, g; l, ml. */
+  units(p) {
+    const U = [['km', 'm', 1000, 'kilómetros', 'metros'], ['m', 'cm', 100, 'metros', 'centímetros'], ['cm', 'mm', 10, 'centímetros', 'milímetros'], ['m', 'mm', 1000, 'metros', 'milímetros'], ['kg', 'g', 1000, 'kilos', 'gramos'], ['l', 'ml', 1000, 'litros', 'mililitros']];
+    const [a, b, f, na, nb] = pick(p.only ? U.filter(u => p.only.includes(u[0] + '-' + u[1])) : U);
+    const n = rand(1, f >= 1000 ? 9 : 30);
+    if (Math.random() < .6) return { t: 'num', q: `¿Cuántos ${nb} son ${n} ${n === 1 ? na.replace(/s$/, '') : na}?`, show: `${n} ${a} = ? ${b}`, a: n * f, e: `1 ${a} = ${f} ${b}, así que ${n} ${a} = ${n * f} ${b}.` };
+    return { t: 'mc', q: `¿Cuántos ${nb} hay en 1 ${na.replace(/s$/, '')}?`, show: `1 ${a} = ? ${b}`, a: String(f), o: uniq([10, 100, 1000].filter(x => x !== f)).map(String), e: `1 ${a} = ${f} ${b}.` };
+  },
+  /** Perímetro de cuadrados, rectángulos y triángulos con las medidas dibujadas. */
+  perim(p) {
+    const kind = pick(['sq', 'rect', 'rect', 'tri']);
+    const u = p.unit || 'cm';
+    const T = (x, y, t) => `<text x="${x}" y="${y}" font-size="22" font-weight="700" text-anchor="middle" fill="#1b2a38">${t}</text>`;
+    let sides, svg, name;
+    if (kind === 'sq') { const a = rand(2, 15); sides = [a, a, a, a]; name = 'cuadrado'; svg = `<rect x="50" y="40" width="100" height="100" fill="#ffd94a" stroke="#1b2a38" stroke-width="5"/>${T(100, 170, a + ' ' + u)}`; }
+    else if (kind === 'rect') { const a = rand(4, 20), b = rand(2, a - 1); sides = [a, b, a, b]; name = 'rectángulo'; svg = `<rect x="12" y="55" width="128" height="80" fill="#7fd1ff" stroke="#1b2a38" stroke-width="5"/>${T(76, 165, a + ' ' + u)}${T(170, 102, b + ' ' + u)}`; }
+    else { const a = rand(3, 12), b = rand(3, 12), c = rand(Math.abs(a - b) + 1, a + b - 1); sides = [a, b, c]; name = 'triángulo'; svg = `<path d="M100 25 L180 165 L20 165Z" fill="#9be38f" stroke="#1b2a38" stroke-width="5"/>${T(40, 90, a)}${T(162, 90, b)}${T(100, 192, c + ' ' + u)}`; }
+    const per = sides.reduce((x, y) => x + y, 0);
+    return { t: 'num', q: `¿Cuál es el perímetro de este ${name}? (en ${u})`, picSvg: `<svg viewBox="0 0 200 200">${svg}</svg>`, a: per, e: `El perímetro es la suma de todos los lados: ${sides.join(' + ')} = ${per} ${u}.` };
+  },
+  /** Gráfico de barras: leer un dato, la moda o la diferencia. */
+  chart(p) {
+    const SETS = p.sets || [
+      ['Fruta favorita', ['🍎', '🍌', '🍓', '🍊']], ['Mascota favorita', ['🐶', '🐱', '🐟', '🐰']], ['Deporte favorito', ['⚽', '🏀', '🎾', '🏊']], ['Planeta favorito', ['🪐', '🌍', '🔴', '🌕']]];
+    const [title, labels] = pick(SETS);
+    let vals; do { vals = labels.map(() => rand(1, 10)); } while (new Set(vals).size < labels.length);
+    const max = Math.max(...vals), bw = 36, gap = 10;
+    let bars = '';
+    vals.forEach((v, i) => {
+      const x = 16 + i * (bw + gap), hgt = v * 12;
+      bars += `<rect x="${x}" y="${145 - hgt}" width="${bw}" height="${hgt}" rx="4" fill="${COLORS[i % 5]}"/><text x="${x + bw / 2}" y="${140 - hgt}" font-size="15" font-weight="700" text-anchor="middle">${v}</text><text x="${x + bw / 2}" y="174" font-size="24" text-anchor="middle">${labels[i]}</text>`;
+    });
+    const svg = `<svg viewBox="0 0 200 185"><line x1="16" y1="146" x2="196" y2="146" stroke="#1b2a38" stroke-width="3"/>${bars}</svg>`;
+    const kind = pick(['moda', 'read', 'diff', 'total']);
+    if (kind === 'moda') return { t: 'mc', q: `${title}: ¿cuál es la moda (lo que más se repite)?`, picSvg: svg, a: labels[vals.indexOf(max)], o: labels.filter((_, i) => vals[i] !== max).slice(0, 3), e: `La moda es el dato más frecuente: ${labels[vals.indexOf(max)]}, con ${max} votos.` };
+    const i = rand(0, labels.length - 1), j = (i + rand(1, labels.length - 1)) % labels.length;
+    if (kind === 'read') return { t: 'num', q: `${title}: ¿cuántos votos tiene ${labels[i]}?`, picSvg: svg, a: vals[i], e: `La barra de ${labels[i]} llega hasta el ${vals[i]}.` };
+    if (kind === 'diff') { const [x, y] = vals[i] >= vals[j] ? [i, j] : [j, i]; return { t: 'num', q: `${title}: ¿cuántos votos más tiene ${labels[x]} que ${labels[y]}?`, picSvg: svg, a: vals[x] - vals[y], e: `${vals[x]} − ${vals[y]} = ${vals[x] - vals[y]}.` }; }
+    const tot = vals.reduce((a, b) => a + b, 0);
+    return { t: 'num', q: `${title}: ¿cuántos votos hay en total?`, picSvg: svg, a: tot, e: `${vals.join(' + ')} = ${tot}.` };
+  },
+  /** Comprobar un resultado con la prueba de la operación (igualdad y desigualdad). */
+  check(p) {
+    const op = pick(['+', '-', '×', ':']);
+    let a, b, r;
+    if (op === '+') { a = rand(100, 4999); b = rand(100, 4999); r = a + b; }
+    if (op === '-') { a = rand(1000, 9999); b = rand(100, a - 1); r = a - b; }
+    if (op === '×') { a = rand(12, 999); b = rand(2, 9); r = a * b; }
+    if (op === ':') { b = rand(2, 9); r = rand(12, 300); a = b * r; }
+    const wrong = Math.random() < .5, shown = wrong ? r + pick([-10, 10, -1, 1, 100]) : r;
+    const proof = { '+': `${shown} − ${b} = ${shown - b}`, '-': `${shown} + ${b} = ${shown + b}`, '×': `${shown} : ${b} debería dar ${a}`, ':': `${shown} × ${b} = ${shown * b}` }[op];
+    return { t: 'tf', q: '¿Está bien hecha esta cuenta? Haz la prueba.', show: `${a} ${op} ${b} = ${shown}`, a: !wrong, paper: true, e: wrong ? `No: ${a} ${op} ${b} = ${r}. La prueba (${proof}) no da lo que debería.` : `Sí. La prueba lo confirma: ${proof}.` };
+  }
+});
 
 export function generate(spec) {
   const fn = GEN[spec.g];

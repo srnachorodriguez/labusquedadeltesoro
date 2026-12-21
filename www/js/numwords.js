@@ -1,4 +1,4 @@
-// Números en letra (0-999) y formato de euros y horas.
+// Números en letra (0-9999) y formato de euros y horas.
 const U = ['cero', 'uno', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve', 'veinte', 'veintiuno', 'veintidós', 'veintitrés', 'veinticuatro', 'veinticinco', 'veintiséis', 'veintisiete', 'veintiocho', 'veintinueve'];
 const D = ['', '', '', 'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'setenta', 'ochenta', 'noventa'];
 const C = ['', 'ciento', 'doscientos', 'trescientos', 'cuatrocientos', 'quinientos', 'seiscientos', 'setecientos', 'ochocientos', 'novecientos'];
@@ -6,6 +6,10 @@ const C = ['', 'ciento', 'doscientos', 'trescientos', 'cuatrocientos', 'quinient
 export function words(n) {
   if (n < 30) return U[n];
   if (n < 100) return D[Math.floor(n / 10)] + (n % 10 ? ' y ' + U[n % 10] : '');
+  if (n >= 1000) {
+    const m = Math.floor(n / 1000), r = n % 1000;
+    return (m === 1 ? 'mil' : words(m) + ' mil') + (r ? ' ' + words(r) : '');
+  }
   if (n === 100) return 'cien';
   const c = Math.floor(n / 100), r = n % 100;
   return C[c] + (r ? ' ' + words(r) : '');

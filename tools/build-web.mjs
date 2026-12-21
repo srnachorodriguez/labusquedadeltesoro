@@ -1,36 +1,41 @@
-// Prepara la versión web instalable (iPhone, iPad y cualquier navegador) en docs/jugar/.
+// Prepara la versión web instalable (iPhone, iPad y cualquier navegador) en docs/jugar/ (2º) o docs/jugar4/ (4º).
 // Copia la app de www/, añade el manifiesto, los iconos y un service worker que guarda
 // todos los archivos en el dispositivo para poder jugar sin internet.
 //
-//   npm run web          → genera docs/jugar/
+//   npm run web          → genera docs/jugar/ (2º)
+//   npm run web4         → genera docs/jugar4/ (4º)
 //   npm run serve:web    → sirve docs/ en http://localhost:8080 (web de descarga + /jugar/)
 import { cp, rm, readdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { existsSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { root, cursoArg, datosCurso, prepararCurso } from './curso.mjs';
 
-const root = fileURLToPath(new URL('..', import.meta.url));
-const www = join(root, 'www');
-const out = join(root, 'docs', 'jugar');
+const curso = cursoArg();
+const D = await datosCurso(curso);
+const www = await prepararCurso(curso);
+const out = join(root, 'docs', D.web);
 
 const manifest = JSON.parse(await readFile(join(www, 'content', 'manifest.json'), 'utf8'));
 
 await rm(out, { recursive: true, force: true });
 await cp(www, out, { recursive: true });
-await cp(join(root, 'web', 'icons'), join(out, 'icons'), { recursive: true });
+// Iconos de la web instalable: web/icons (2º) o web/icons4 (4º) si ya existen
+const iconos = join(root, 'web', curso === '2' ? 'icons' : 'icons' + curso);
+await cp(existsSync(iconos) ? iconos : join(root, 'web', 'icons'), join(out, 'icons'), { recursive: true });
 
 // Manifiesto de la web instalable
 await writeFile(join(out, 'manifest.webmanifest'), JSON.stringify({
-  name: 'La Búsqueda del Tesoro (2º Primaria)',
-  short_name: 'El Tesoro',
-  description: 'Aventura pirata para aprender Lengua, Matemáticas, Naturaleza e Inglés de 2º de Primaria.',
+  name: D.nombre,
+  short_name: D.corto,
+  description: D.descripcion,
   lang: 'es',
   start_url: './',
   scope: './',
   display: 'standalone',
   orientation: 'any',
-  background_color: '#1f9ad8',
-  theme_color: '#1f9ad8',
+  background_color: D.color,
+  theme_color: D.color,
   icons: [
     { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
     { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }
@@ -56,7 +61,7 @@ const head = [
   '<link rel="icon" href="icons/icon-192.png">',
   '<meta name="apple-mobile-web-app-capable" content="yes">',
   '<meta name="mobile-web-app-capable" content="yes">',
-  '<meta name="apple-mobile-web-app-title" content="El Tesoro">',
+  `<meta name="apple-mobile-web-app-title" content="${D.corto}">`,
   '<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">',
   '<script>if (\'serviceWorker\' in navigator) addEventListener(\'load\', () => navigator.serviceWorker.register(\'sw.js\').catch(() => {}));</script>',
   `<script>${a2hs}</script>`
@@ -83,7 +88,7 @@ const version = `${manifest.appVersion || '1'}-${hash.digest('hex').slice(0, 10)
 
 await writeFile(join(out, 'sw.js'), `// Generado por tools/build-web.mjs: no lo edites a mano.
 // Guarda toda la app en el dispositivo la primera vez y después funciona sin internet.
-const CACHE = 'tesoro-${version}';
+const CACHE = '${D.cache}${version}';
 const FILES = ${JSON.stringify(['./', ...list])};
 
 self.addEventListener('install', e => {
@@ -103,7 +108,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k.startsWith('tesoro-') && k !== CACHE) await caches.delete(k);
+    for (const k of await caches.keys()) if (k.startsWith('${D.cache}') && k !== CACHE) await caches.delete(k);
     await self.clients.claim();
   })());
 });
@@ -133,4 +138,4 @@ self.addEventListener('fetch', e => {
 });
 `);
 
-console.log(`✅ Web instalable lista en docs/jugar/: ${list.length} archivos, ${(bytes / 1048576).toFixed(1)} MB (versión ${version}).`);
+console.log(`✅ Web instalable de ${curso}º lista en docs/${D.web}/: ${list.length} archivos, ${(bytes / 1048576).toFixed(1)} MB (versión ${version}).`);

@@ -27,6 +27,23 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // Una app por curso, con su propio identificador (así se pueden tener las dos en el mismo móvil).
+    // tools/instalar-android.ps1 -Curso 4 compila la de 4º (assembleCuartoRelease).
+    flavorDimensions = ["curso"]
+    productFlavors {
+        segundo {
+            dimension "curso"
+            applicationId "es.eltesoropirata.app"
+            manifestPlaceholders = [esquemaAmigo: "labusqueda"]
+        }
+        cuarto {
+            dimension "curso"
+            applicationId "es.eltesoropirata.cuarto"
+            manifestPlaceholders = [esquemaAmigo: "labusqueda4"]
+            versionCode 1
+            versionName "1.0.0"
+        }
+    }
     signingConfigs {
         release {
             if (firmaFile.exists()) {

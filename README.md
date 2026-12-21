@@ -48,6 +48,24 @@ docs/                    web de descarga (GitHub Pages): portada, guía, privaci
 .github/workflows/       compilación automática del APK
 ```
 
+## Dos cursos: 2º (piratas) y 4º (espacio)
+
+El mismo proyecto genera dos apps:
+
+| | 2º · La isla del tesoro | 4º · El tesoro de las estrellas |
+|---|---|---|
+| Contenido | `www/` (es la base) | `www/` + lo de `cursos/4/` encima |
+| Datos de la app | `cursos/2/curso.json` | `cursos/4/curso.json` |
+| Web | `docs/jugar/` (`npm run web`) | `docs/jugar4/` (`npm run web4`) |
+| APK | `tools\instalar-android.ps1` | `tools\instalar-android.ps1 -Curso 4` |
+| Identificador Android | `es.eltesoropirata.app` | `es.eltesoropirata.cuarto` |
+| Probar en el ordenador | `npm run serve` | `npm run serve4` |
+
+- El código (`www/js`, `www/css`) es el mismo para los dos: un arreglo vale para las dos apps.
+- `tools/curso.mjs` monta la app de 4º en `build/www4` (no se sube a git).
+- Cada curso guarda su partida aparte, también en la web, y los APK se firman con la misma clave.
+- Las ilustraciones nuevas de 4º se dejan en `img4\`.
+
 ## Probar en el ordenador
 
 ```bash
