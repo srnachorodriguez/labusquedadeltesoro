@@ -1,0 +1,2122 @@
+{
+ "id": "ciencias",
+ "name": "Planeta de la Naturaleza",
+ "short": "Ciencias",
+ "emoji": "🌿",
+ "color": "#1f9e55",
+ "description": "El cuerpo humano, los seres vivos, los ecosistemas andaluces, la materia y la energía, y cómo cuidar el planeta.",
+ "zones": [
+  {
+   "id": "cue",
+   "name": "Cúpula del Cuerpo Humano",
+   "emoji": "🫀",
+   "description": "Aparatos del cuerpo, los sentidos y la salud."
+  },
+  {
+   "id": "ser",
+   "name": "Selva de los Seres Vivos",
+   "emoji": "🦎",
+   "description": "Reinos, animales vertebrados e invertebrados y plantas."
+  },
+  {
+   "id": "eco",
+   "name": "Valle de los Ecosistemas",
+   "emoji": "🌳",
+   "description": "Ecosistemas andaluces, cadenas alimentarias, agua, relieve y rocas."
+  },
+  {
+   "id": "mat",
+   "name": "Laboratorio de la Materia",
+   "emoji": "🧪",
+   "description": "Estados, calor, mezclas, fuerzas y máquinas."
+  },
+  {
+   "id": "sos",
+   "name": "Base Sostenible",
+   "emoji": "♻️",
+   "description": "Cambio climático, reciclaje y cuidado del planeta."
+  },
+  {
+   "id": "cie",
+   "name": "Torre de la Ciencia",
+   "emoji": "🔬",
+   "description": "El método científico, instrumentos y grandes científicas y científicos."
+  }
+ ],
+ "levels": [
+  {
+   "id": "c4-cue-1",
+   "zone": "cue",
+   "title": "La función de nutrición",
+   "emoji": "🍎",
+   "reading": {
+    "kind": "ficha",
+    "title": "Nutrición",
+    "emoji": "📘",
+    "text": "La nutrición nos da la energía y los materiales para vivir y crecer. En ella trabajan cuatro aparatos:\nDigestivo: transforma los alimentos en nutrientes (boca, esófago, estómago, intestinos).\nRespiratorio: toma el oxígeno del aire (nariz, tráquea, pulmones).\nCirculatorio: lleva los nutrientes y el oxígeno a todo el cuerpo (corazón, venas, arterias, sangre).\nExcretor: expulsa los desechos (riñones, vejiga; también el sudor)."
+   },
+   "items": [
+    {
+     "q": "¿Qué aparato transforma los alimentos en nutrientes?",
+     "a": "digestivo",
+     "o": [
+      "respiratorio",
+      "excretor"
+     ]
+    },
+    {
+     "q": "¿En qué órgano entra el aire cuando respiramos?",
+     "a": "pulmones",
+     "o": [
+      "estómago",
+      "riñones"
+     ]
+    },
+    {
+     "q": "¿Qué órgano bombea la sangre?",
+     "a": "corazón",
+     "o": [
+      "hígado",
+      "pulmón"
+     ]
+    },
+    {
+     "q": "¿Qué órganos limpian la sangre y forman la orina?",
+     "a": "riñones",
+     "o": [
+      "pulmones",
+      "intestinos"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino de los alimentos",
+     "a": [
+      "boca",
+      "esófago",
+      "estómago",
+      "intestino"
+     ],
+     "sep": " → ",
+     "e": "boca → esófago → estómago → intestino"
+    },
+    {
+     "q": "¿Qué gas tomamos del aire al respirar?",
+     "a": "oxígeno",
+     "o": [
+      "dióxido de carbono",
+      "nitrógeno"
+     ]
+    },
+    {
+     "q": "¿Qué gas expulsamos al respirar?",
+     "a": "dióxido de carbono",
+     "o": [
+      "oxígeno",
+      "helio"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada órgano con su aparato",
+     "p": [
+      [
+       "estómago",
+       "digestivo"
+      ],
+      [
+       "pulmones",
+       "respiratorio"
+      ],
+      [
+       "corazón",
+       "circulatorio"
+      ],
+      [
+       "riñones",
+       "excretor"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El sudor también sirve para expulsar desechos.",
+     "a": true
+    },
+    {
+     "q": "¿Qué llevan las arterias y las venas?",
+     "a": "sangre",
+     "o": [
+      "aire",
+      "comida"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-cue-2",
+   "zone": "cue",
+   "title": "La función de relación",
+   "emoji": "🧠",
+   "reading": {
+    "kind": "ficha",
+    "title": "Relación",
+    "emoji": "📘",
+    "text": "La relación nos permite saber lo que pasa a nuestro alrededor y responder.\nLos órganos de los sentidos reciben la información: vista (ojos), oído (oídos), olfato (nariz), gusto (lengua) y tacto (piel).\nEl sistema nervioso (cerebro, médula y nervios) la interpreta y da órdenes.\nEl aparato locomotor (huesos, músculos y articulaciones) nos permite movernos."
+   },
+   "items": [
+    {
+     "q": "¿Qué órgano controla todo el cuerpo?",
+     "a": "el cerebro",
+     "o": [
+      "el corazón",
+      "el estómago"
+     ]
+    },
+    {
+     "q": "¿Con qué sentido percibimos el calor y el frío?",
+     "a": "tacto",
+     "o": [
+      "oído",
+      "vista"
+     ]
+    },
+    {
+     "q": "¿Qué sentido está en la lengua?",
+     "a": "gusto",
+     "o": [
+      "olfato",
+      "tacto"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada sentido con su órgano",
+     "p": [
+      [
+       "vista",
+       "ojos"
+      ],
+      [
+       "oído",
+       "oídos"
+      ],
+      [
+       "olfato",
+       "nariz"
+      ],
+      [
+       "tacto",
+       "piel"
+      ]
+     ]
+    },
+    {
+     "q": "Las uniones entre huesos que nos permiten doblar el cuerpo se llaman…",
+     "a": "articulaciones",
+     "o": [
+      "músculos",
+      "nervios"
+     ]
+    },
+    {
+     "q": "¿Qué tiran de los huesos para moverlos?",
+     "a": "los músculos",
+     "o": [
+      "los nervios",
+      "las venas"
+     ]
+    },
+    {
+     "q": "El conjunto de huesos se llama…",
+     "a": "esqueleto",
+     "o": [
+      "musculatura",
+      "sistema nervioso"
+     ]
+    },
+    {
+     "q": "¿Qué protege el cráneo?",
+     "a": "el cerebro",
+     "o": [
+      "los pulmones",
+      "el corazón"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Los nervios llevan los mensajes entre el cerebro y el resto del cuerpo.",
+     "a": true
+    },
+    {
+     "q": "La rodilla y el codo son…",
+     "a": "articulaciones",
+     "o": [
+      "músculos",
+      "órganos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-cue-3",
+   "zone": "cue",
+   "title": "Salud y etapas de la vida",
+   "emoji": "💪",
+   "reading": {
+    "kind": "ficha",
+    "title": "Vida sana",
+    "emoji": "📘",
+    "text": "Las etapas de la vida son: infancia, adolescencia, edad adulta y vejez. Cada cuerpo cambia a su ritmo y todos merecen respeto.\nHábitos saludables: comer variado (dieta mediterránea), beber agua, hacer ejercicio, dormir unas 10 horas, lavarse las manos y los dientes y descansar de las pantallas.\nTambién es salud saber reconocer nuestras emociones y las de los demás."
+   },
+   "items": [
+    {
+     "q": "¿Qué etapa va después de la infancia?",
+     "a": "adolescencia",
+     "o": [
+      "vejez",
+      "edad adulta"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena las etapas de la vida",
+     "a": [
+      "infancia",
+      "adolescencia",
+      "edad adulta",
+      "vejez"
+     ],
+     "sep": " → ",
+     "e": "infancia → adolescencia → edad adulta → vejez"
+    },
+    {
+     "q": "¿Cuántas horas debería dormir un niño de 9 años, más o menos?",
+     "a": "10",
+     "o": [
+      "5",
+      "15"
+     ]
+    },
+    {
+     "q": "¿Qué alimento conviene comer todos los días?",
+     "a": "fruta",
+     "o": [
+      "bollería",
+      "chucherías"
+     ]
+    },
+    {
+     "q": "La dieta típica de Andalucía, con aceite de oliva, verduras y pescado, es la…",
+     "a": "dieta mediterránea",
+     "o": [
+      "dieta rápida",
+      "dieta del desierto"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Lavarse las manos antes de comer ayuda a evitar enfermedades.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Pasar muchas horas seguidas con pantallas es un hábito saludable.",
+     "a": false
+    },
+    {
+     "q": "¿Qué bebida es la más sana para la sed?",
+     "a": "agua",
+     "o": [
+      "refresco",
+      "zumo con azúcar"
+     ]
+    },
+    {
+     "q": "Si un compañero está triste, lo mejor es…",
+     "a": "preguntarle cómo está",
+     "o": [
+      "reírse de él",
+      "ignorarlo"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Todos los cuerpos son diferentes y merecen respeto.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "c4-ser-1",
+   "zone": "ser",
+   "title": "Los reinos de la naturaleza",
+   "emoji": "🌍",
+   "reading": {
+    "kind": "ficha",
+    "title": "Los cinco reinos",
+    "emoji": "📘",
+    "text": "Los seres vivos nacen, se nutren, se relacionan, se reproducen y mueren.\nSe agrupan en cinco reinos: animales, plantas, hongos (setas, mohos, levaduras), protoctistas (algas y protozoos) y bacterias (moneras).\nMuchos son tan pequeños que solo se ven con el microscopio."
+   },
+   "items": [
+    {
+     "q": "¿En qué reino están las setas?",
+     "a": "hongos",
+     "o": [
+      "plantas",
+      "animales"
+     ]
+    },
+    {
+     "q": "¿Cuántos reinos de seres vivos hay?",
+     "a": "5",
+     "o": [
+      "3",
+      "7"
+     ]
+    },
+    {
+     "q": "¿Qué instrumento necesitas para ver las bacterias?",
+     "a": "microscopio",
+     "o": [
+      "telescopio",
+      "lupa"
+     ]
+    },
+    {
+     "q": "¿Cuál NO es una función vital?",
+     "a": "jugar",
+     "o": [
+      "nutrirse",
+      "reproducirse"
+     ]
+    },
+    {
+     "q": "La levadura que hace crecer el pan es un…",
+     "a": "hongo",
+     "o": [
+      "animal",
+      "mineral"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada ser vivo con su reino",
+     "p": [
+      [
+       "encina",
+       "plantas"
+      ],
+      [
+       "lince",
+       "animales"
+      ],
+      [
+       "champiñón",
+       "hongos"
+      ],
+      [
+       "alga",
+       "protoctistas"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Una piedra es un ser vivo.",
+     "a": false,
+     "e": "Las piedras no nacen, ni se nutren, ni se reproducen."
+    },
+    {
+     "q": "Las plantas fabrican su propio alimento. Por eso decimos que son…",
+     "a": "autótrofas",
+     "o": [
+      "carnívoras",
+      "omnívoras"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Algunas bacterias son buenas para nuestro cuerpo.",
+     "a": true,
+     "e": "Por ejemplo, las del yogur y las del intestino."
+    },
+    {
+     "q": "¿Qué tienen en común todos los seres vivos?",
+     "a": "nacen, se nutren, se relacionan, se reproducen y mueren",
+     "o": [
+      "todos vuelan",
+      "todos son verdes"
+     ],
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c4-ser-2",
+   "zone": "ser",
+   "title": "Animales vertebrados",
+   "emoji": "🦅",
+   "reading": {
+    "kind": "ficha",
+    "title": "Vertebrados",
+    "emoji": "📘",
+    "text": "Los vertebrados tienen columna vertebral y esqueleto interno. Son cinco grupos:\nMamíferos: pelo, maman de su madre, casi todos vivíparos (lince, delfín).\nAves: plumas, pico, ovíparas (águila imperial).\nReptiles: escamas, ovíparos (camaleón).\nAnfibios: piel húmeda, viven en agua y tierra (rana).\nPeces: escamas, aletas, respiran por branquias (atún)."
+   },
+   "items": [
+    {
+     "q": "¿A qué grupo pertenece el lince ibérico?",
+     "a": "mamíferos",
+     "o": [
+      "reptiles",
+      "aves"
+     ]
+    },
+    {
+     "q": "¿Qué animal es un anfibio?",
+     "a": "la rana",
+     "o": [
+      "la lagartija",
+      "la trucha"
+     ]
+    },
+    {
+     "q": "¿Cómo respiran los peces?",
+     "a": "por branquias",
+     "o": [
+      "por pulmones",
+      "por la piel solo"
+     ]
+    },
+    {
+     "q": "El delfín es un…",
+     "a": "mamífero",
+     "o": [
+      "pez",
+      "anfibio"
+     ],
+     "e": "Respira por pulmones y amamanta a sus crías."
+    },
+    {
+     "q": "¿Qué tienen las aves en el cuerpo?",
+     "a": "plumas",
+     "o": [
+      "escamas",
+      "pelo"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada animal con su grupo",
+     "p": [
+      [
+       "camaleón",
+       "reptil"
+      ],
+      [
+       "águila",
+       "ave"
+      ],
+      [
+       "atún",
+       "pez"
+      ],
+      [
+       "murciélago",
+       "mamífero"
+      ]
+     ]
+    },
+    {
+     "q": "Los animales que nacen de un huevo se llaman…",
+     "a": "ovíparos",
+     "o": [
+      "vivíparos",
+      "herbívoros"
+     ]
+    },
+    {
+     "q": "Los animales que se desarrollan dentro de su madre se llaman…",
+     "a": "vivíparos",
+     "o": [
+      "ovíparos",
+      "invertebrados"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Todos los vertebrados tienen columna vertebral.",
+     "a": true
+    },
+    {
+     "q": "El camaleón común vive en las costas de…",
+     "a": "Andalucía",
+     "o": [
+      "Groenlandia",
+      "la Antártida"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-ser-3",
+   "zone": "ser",
+   "title": "Animales invertebrados",
+   "emoji": "🐝",
+   "reading": {
+    "kind": "ficha",
+    "title": "Invertebrados",
+    "emoji": "📘",
+    "text": "Los invertebrados no tienen columna vertebral. Son la mayoría de los animales.\nArtrópodos: patas articuladas (insectos con 6 patas, arácnidos con 8, crustáceos, miriápodos).\nMoluscos: cuerpo blando, muchos con concha (caracol, pulpo).\nGusanos (lombriz), equinodermos (estrella de mar), medusas y esponjas."
+   },
+   "items": [
+    {
+     "q": "¿Cuántas patas tiene un insecto?",
+     "a": "6",
+     "o": [
+      "8",
+      "4"
+     ]
+    },
+    {
+     "q": "¿Cuántas patas tiene una araña?",
+     "a": "8",
+     "o": [
+      "6",
+      "10"
+     ]
+    },
+    {
+     "q": "El caracol es un…",
+     "a": "molusco",
+     "o": [
+      "insecto",
+      "gusano"
+     ]
+    },
+    {
+     "q": "La estrella de mar es un…",
+     "a": "equinodermo",
+     "o": [
+      "pez",
+      "molusco"
+     ]
+    },
+    {
+     "q": "El cangrejo es un…",
+     "a": "crustáceo",
+     "o": [
+      "insecto",
+      "molusco"
+     ]
+    },
+    {
+     "q": "¿Qué animal es invertebrado?",
+     "a": "la abeja",
+     "o": [
+      "la lagartija",
+      "el gorrión"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada animal con su grupo",
+     "p": [
+      [
+       "mariposa",
+       "insecto"
+      ],
+      [
+       "escorpión",
+       "arácnido"
+      ],
+      [
+       "pulpo",
+       "molusco"
+      ],
+      [
+       "lombriz",
+       "gusano"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El pulpo es un molusco aunque no tiene concha.",
+     "a": true
+    },
+    {
+     "q": "¿Qué tienen los artrópodos?",
+     "a": "patas articuladas",
+     "o": [
+      "columna vertebral",
+      "plumas"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Los invertebrados son muy pocos en el planeta.",
+     "a": false,
+     "e": "Son la gran mayoría de los animales."
+    }
+   ]
+  },
+  {
+   "id": "c4-ser-4",
+   "zone": "ser",
+   "title": "Cómo se alimentan los animales",
+   "emoji": "🦊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Alimentación y reproducción",
+    "emoji": "📘",
+    "text": "Según lo que comen, los animales son herbívoros (plantas), carnívoros (otros animales) u omnívoros (de todo).\nPara nutrirse usan los aparatos digestivo, respiratorio, circulatorio y excretor, igual que nosotros.\nSe reproducen de forma sexual (con un macho y una hembra) o asexual (un solo progenitor, como algunas estrellas de mar)."
+   },
+   "items": [
+    {
+     "q": "Un animal que solo come plantas es…",
+     "a": "herbívoro",
+     "o": [
+      "carnívoro",
+      "omnívoro"
+     ]
+    },
+    {
+     "q": "El águila, que caza conejos, es…",
+     "a": "carnívora",
+     "o": [
+      "herbívora",
+      "omnívora"
+     ]
+    },
+    {
+     "q": "El jabalí, que come bellotas, raíces e insectos, es…",
+     "a": "omnívoro",
+     "o": [
+      "herbívoro",
+      "carnívoro"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada animal con lo que come",
+     "p": [
+      [
+       "vaca",
+       "herbívoro"
+      ],
+      [
+       "lobo",
+       "carnívoro"
+      ],
+      [
+       "oso",
+       "omnívoro"
+      ]
+     ]
+    },
+    {
+     "q": "La reproducción con un solo progenitor se llama…",
+     "a": "asexual",
+     "o": [
+      "sexual",
+      "vivípara"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Las personas somos omnívoras.",
+     "a": true
+    },
+    {
+     "q": "¿Qué animal es herbívoro?",
+     "a": "el ciervo",
+     "o": [
+      "el lince",
+      "el tiburón"
+     ]
+    },
+    {
+     "q": "La reproducción con un macho y una hembra se llama…",
+     "a": "sexual",
+     "o": [
+      "asexual",
+      "ovípara"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Los animales también tienen aparato digestivo y respiratorio.",
+     "a": true
+    },
+    {
+     "q": "Un pájaro que come semillas es…",
+     "a": "granívoro (herbívoro)",
+     "o": [
+      "carnívoro",
+      "insectívoro"
+     ],
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c4-ser-5",
+   "zone": "ser",
+   "title": "Las plantas",
+   "emoji": "🌻",
+   "reading": {
+    "kind": "ficha",
+    "title": "Las plantas",
+    "emoji": "📘",
+    "text": "Las plantas tienen raíz (absorbe agua y sales), tallo (sostiene y transporta la savia) y hojas (fabrican el alimento).\nLa fotosíntesis: con la luz del sol, el agua y el dióxido de carbono, las hojas fabrican su alimento y expulsan oxígeno.\nPlantas con flor: se reproducen por semillas (la flor se transforma en fruto). Plantas sin flor: helechos y musgos (esporas).\nÁrboles (tronco leñoso), arbustos (varios tallos leñosos) y hierbas (tallo blando)."
+   },
+   "items": [
+    {
+     "q": "¿Qué parte de la planta absorbe el agua?",
+     "a": "la raíz",
+     "o": [
+      "la hoja",
+      "la flor"
+     ]
+    },
+    {
+     "q": "¿Dónde se hace la fotosíntesis?",
+     "a": "en las hojas",
+     "o": [
+      "en la raíz",
+      "en el fruto"
+     ]
+    },
+    {
+     "q": "¿Qué gas expulsan las plantas en la fotosíntesis?",
+     "a": "oxígeno",
+     "o": [
+      "dióxido de carbono",
+      "humo"
+     ]
+    },
+    {
+     "q": "¿Qué necesita una planta para hacer la fotosíntesis?",
+     "a": "luz, agua y dióxido de carbono",
+     "o": [
+      "solo tierra",
+      "oscuridad"
+     ],
+     "wide": true
+    },
+    {
+     "q": "El olivo y la encina son…",
+     "a": "árboles",
+     "o": [
+      "arbustos",
+      "hierbas"
+     ]
+    },
+    {
+     "q": "El romero y la jara, con varios tallos leñosos, son…",
+     "a": "arbustos",
+     "o": [
+      "árboles",
+      "hierbas"
+     ]
+    },
+    {
+     "q": "¿Cómo se reproducen los helechos?",
+     "a": "por esporas",
+     "o": [
+      "por semillas",
+      "por huevos"
+     ]
+    },
+    {
+     "q": "¿En qué se convierte la flor después de la polinización?",
+     "a": "en fruto",
+     "o": [
+      "en raíz",
+      "en hoja"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Las abejas ayudan a las plantas a reproducirse.",
+     "a": true,
+     "e": "Llevan el polen de unas flores a otras."
+    },
+    {
+     "q": "¿Qué parte sostiene la planta y lleva la savia?",
+     "a": "el tallo",
+     "o": [
+      "la flor",
+      "la semilla"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-eco-1",
+   "zone": "eco",
+   "title": "Ecosistemas de Andalucía",
+   "emoji": "🏞️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Ecosistemas",
+    "emoji": "📘",
+    "text": "Un ecosistema está formado por seres vivos (factores bióticos) y el medio donde viven: agua, luz, suelo, temperatura (factores abióticos).\nEcosistemas andaluces: las marismas de Doñana, la dehesa de Sierra Morena, el bosque de pinsapos de Grazalema, el desierto de Tabernas, la alta montaña de Sierra Nevada y las costas.\nAndalucía tiene una gran biodiversidad: muchas especies distintas."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es un factor abiótico?",
+     "a": "la temperatura",
+     "o": [
+      "el lince",
+      "la encina"
+     ]
+    },
+    {
+     "q": "¿Qué ecosistema andaluz es famoso por sus aves y sus marismas?",
+     "a": "Doñana",
+     "o": [
+      "Tabernas",
+      "Sierra Nevada"
+     ]
+    },
+    {
+     "q": "¿Dónde está el desierto de Tabernas?",
+     "a": "Almería",
+     "o": [
+      "Huelva",
+      "Sevilla"
+     ]
+    },
+    {
+     "q": "El pinsapo es un abeto que vive en…",
+     "a": "la sierra de Grazalema",
+     "o": [
+      "el desierto de Tabernas",
+      "las marismas"
+     ],
+     "wide": true
+    },
+    {
+     "q": "La dehesa tiene sobre todo…",
+     "a": "encinas y alcornoques",
+     "o": [
+      "palmeras y cactus",
+      "pinos del norte"
+     ],
+     "wide": true
+    },
+    {
+     "q": "La biodiversidad es…",
+     "a": "la variedad de seres vivos",
+     "o": [
+      "la cantidad de agua",
+      "el tipo de rocas"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Los seres vivos de un ecosistema dependen unos de otros.",
+     "a": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada lugar con su ecosistema",
+     "p": [
+      [
+       "Doñana",
+       "marisma"
+      ],
+      [
+       "Tabernas",
+       "desierto"
+      ],
+      [
+       "Sierra Nevada",
+       "alta montaña"
+      ],
+      [
+       "Sierra Morena",
+       "dehesa"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cuál es un factor biótico?",
+     "a": "un conejo",
+     "o": [
+      "el agua",
+      "la luz"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "En Sierra Nevada hay plantas que no existen en ningún otro lugar del mundo.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "c4-eco-2",
+   "zone": "eco",
+   "title": "Cadenas alimentarias",
+   "emoji": "🐍",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Quién se come a quién?",
+    "emoji": "📘",
+    "text": "En una cadena alimentaria la energía pasa de unos seres vivos a otros.\nProductores: las plantas, que fabrican su alimento.\nConsumidores primarios: herbívoros (conejo). Consumidores secundarios: carnívoros que comen herbívoros (lince).\nDescomponedores: hongos y bacterias que transforman los restos en abono."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena la cadena alimentaria",
+     "a": [
+      "hierba",
+      "conejo",
+      "lince"
+     ],
+     "sep": " → ",
+     "e": "hierba → conejo → lince"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la cadena alimentaria",
+     "a": [
+      "bellota",
+      "ratón",
+      "serpiente",
+      "águila"
+     ],
+     "sep": " → ",
+     "e": "bellota → ratón → serpiente → águila"
+    },
+    {
+     "q": "En una cadena alimentaria, las plantas son…",
+     "a": "productores",
+     "o": [
+      "consumidores",
+      "descomponedores"
+     ]
+    },
+    {
+     "q": "El conejo, que come hierba, es un…",
+     "a": "consumidor primario",
+     "o": [
+      "productor",
+      "descomponedor"
+     ],
+     "wide": true
+    },
+    {
+     "q": "Los hongos y bacterias que transforman los restos son…",
+     "a": "descomponedores",
+     "o": [
+      "productores",
+      "consumidores"
+     ]
+    },
+    {
+     "q": "Si desaparecen los conejos, ¿qué le pasa al lince?",
+     "a": "pasa hambre",
+     "o": [
+      "no le afecta",
+      "come hierba"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Todas las cadenas alimentarias empiezan por una planta o un alga.",
+     "a": true
+    },
+    {
+     "q": "¿Qué es un consumidor secundario?",
+     "a": "un carnívoro que come herbívoros",
+     "o": [
+      "una planta",
+      "una seta"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Los descomponedores ayudan a que el suelo sea fértil.",
+     "a": true
+    },
+    {
+     "q": "¿Quién da la energía a los productores?",
+     "a": "el Sol",
+     "o": [
+      "la Luna",
+      "el agua"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-eco-3",
+   "zone": "eco",
+   "title": "El ciclo del agua",
+   "emoji": "💧",
+   "reading": {
+    "kind": "ficha",
+    "title": "El ciclo del agua",
+    "emoji": "📘",
+    "text": "El agua del planeta siempre está en movimiento:\n1. Evaporación: el sol calienta el agua de mares y ríos y se convierte en vapor.\n2. Condensación: el vapor se enfría y forma las nubes.\n3. Precipitación: el agua cae como lluvia, nieve o granizo.\n4. El agua vuelve a ríos, mares y acuíferos (infiltración y escorrentía).\nEl agua es un recurso escaso en Andalucía: hay que ahorrarla."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena el ciclo del agua",
+     "a": [
+      "evaporación",
+      "condensación",
+      "precipitación"
+     ],
+     "sep": " → ",
+     "e": "evaporación → condensación → precipitación"
+    },
+    {
+     "q": "¿Cómo se llama el paso del agua líquida a vapor?",
+     "a": "evaporación",
+     "o": [
+      "condensación",
+      "solidificación"
+     ]
+    },
+    {
+     "q": "¿Qué se forma cuando el vapor se enfría en el cielo?",
+     "a": "nubes",
+     "o": [
+      "ríos",
+      "piedras"
+     ]
+    },
+    {
+     "q": "La lluvia, la nieve y el granizo son formas de…",
+     "a": "precipitación",
+     "o": [
+      "evaporación",
+      "condensación"
+     ]
+    },
+    {
+     "q": "¿Qué da la energía para que el agua se evapore?",
+     "a": "el Sol",
+     "o": [
+      "el viento",
+      "la Luna"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El agua del planeta se gasta y desaparece para siempre.",
+     "a": false,
+     "e": "Se recicla en el ciclo, pero el agua dulce limpia es escasa."
+    },
+    {
+     "q": "¿Qué gesto ahorra agua?",
+     "a": "ducharse en vez de bañarse",
+     "o": [
+      "dejar el grifo abierto",
+      "regar a mediodía"
+     ],
+     "wide": true
+    },
+    {
+     "q": "El agua que se filtra bajo tierra forma…",
+     "a": "acuíferos",
+     "o": [
+      "volcanes",
+      "nubes"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "La mayor parte del agua del planeta es salada.",
+     "a": true
+    },
+    {
+     "q": "¿Qué río andaluz recoge agua de muchas provincias?",
+     "a": "Guadalquivir",
+     "o": [
+      "Ebro",
+      "Duero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-eco-4",
+   "zone": "eco",
+   "title": "Relieve y rocas",
+   "emoji": "🪨",
+   "reading": {
+    "kind": "ficha",
+    "title": "Relieve y rocas",
+    "emoji": "📘",
+    "text": "Formas de relieve de interior: montaña, sierra, cordillera, llanura, valle, meseta.\nFormas de costa: playa, acantilado, cabo, golfo, bahía, península, isla.\nLas rocas están formadas por minerales. Algunas: granito (muy duro, para encimeras), mármol (Macael, Almería), caliza (forma cuevas, como la de Nerja), pizarra."
+   },
+   "items": [
+    {
+     "q": "Una elevación grande del terreno es una…",
+     "a": "montaña",
+     "o": [
+      "llanura",
+      "bahía"
+     ]
+    },
+    {
+     "q": "Un terreno llano y extenso es una…",
+     "a": "llanura",
+     "o": [
+      "cordillera",
+      "acantilado"
+     ]
+    },
+    {
+     "q": "Una porción de tierra rodeada de agua por todas partes es una…",
+     "a": "isla",
+     "o": [
+      "península",
+      "cabo"
+     ]
+    },
+    {
+     "q": "Una costa alta y cortada en vertical es un…",
+     "a": "acantilado",
+     "o": [
+      "golfo",
+      "valle"
+     ]
+    },
+    {
+     "q": "¿En qué pueblo de Almería se saca mucho mármol?",
+     "a": "Macael",
+     "o": [
+      "Nerja",
+      "Ronda"
+     ]
+    },
+    {
+     "q": "La cueva de Nerja se formó en roca…",
+     "a": "caliza",
+     "o": [
+      "granito",
+      "pizarra"
+     ]
+    },
+    {
+     "q": "Las rocas están formadas por…",
+     "a": "minerales",
+     "o": [
+      "plantas",
+      "agua"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada forma de relieve con su tipo",
+     "p": [
+      [
+       "playa",
+       "costa"
+      ],
+      [
+       "valle",
+       "interior"
+      ],
+      [
+       "cabo",
+       "costa"
+      ],
+      [
+       "meseta",
+       "interior"
+      ]
+     ]
+    },
+    {
+     "q": "Una entrada grande del mar en la tierra es un…",
+     "a": "golfo",
+     "o": [
+      "cabo",
+      "monte"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El granito es una roca muy dura.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "c4-mat-1",
+   "zone": "mat",
+   "title": "Estados de la materia y el calor",
+   "emoji": "🧊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Estados y cambios",
+    "emoji": "📘",
+    "text": "La materia puede estar en estado sólido, líquido o gaseoso.\nCon calor: fusión (sólido → líquido) y evaporación (líquido → gas).\nAl enfriar: condensación (gas → líquido) y solidificación (líquido → sólido).\nLa temperatura se mide con el termómetro.\nConductores: dejan pasar bien el calor (metales). Aislantes: lo dejan pasar mal (madera, lana, plástico)."
+   },
+   "items": [
+    {
+     "q": "El hielo es agua en estado…",
+     "a": "sólido",
+     "o": [
+      "líquido",
+      "gaseoso"
+     ]
+    },
+    {
+     "q": "¿Cómo se llama el paso de sólido a líquido?",
+     "a": "fusión",
+     "o": [
+      "evaporación",
+      "condensación"
+     ]
+    },
+    {
+     "q": "¿Cómo se llama el paso de líquido a sólido?",
+     "a": "solidificación",
+     "o": [
+      "fusión",
+      "evaporación"
+     ]
+    },
+    {
+     "q": "¿Con qué instrumento se mide la temperatura?",
+     "a": "termómetro",
+     "o": [
+      "balanza",
+      "regla"
+     ]
+    },
+    {
+     "q": "¿Qué material es buen conductor del calor?",
+     "a": "metal",
+     "o": [
+      "madera",
+      "lana"
+     ]
+    },
+    {
+     "q": "¿Por qué las sartenes tienen el mango de plástico o madera?",
+     "a": "porque son aislantes",
+     "o": [
+      "porque pesan menos",
+      "porque son bonitos"
+     ],
+     "wide": true
+    },
+    {
+     "q": "El vapor que sale de la olla es agua en estado…",
+     "a": "gaseoso",
+     "o": [
+      "sólido",
+      "líquido"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada cambio con su nombre",
+     "p": [
+      [
+       "hielo → agua",
+       "fusión"
+      ],
+      [
+       "agua → vapor",
+       "evaporación"
+      ],
+      [
+       "vapor → agua",
+       "condensación"
+      ],
+      [
+       "agua → hielo",
+       "solidificación"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Un abrigo de lana es un buen aislante.",
+     "a": true
+    },
+    {
+     "q": "Las gotas que aparecen en un vaso frío son por…",
+     "a": "condensación",
+     "o": [
+      "fusión",
+      "evaporación"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-mat-2",
+   "zone": "mat",
+   "title": "Cambios y mezclas",
+   "emoji": "🥣",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cambios y mezclas",
+    "emoji": "📘",
+    "text": "Cambios reversibles: se puede volver atrás (derretir hielo, disolver azúcar).\nCambios irreversibles: no se puede volver atrás (quemar papel, cocinar un huevo, oxidar un clavo).\nUna mezcla une varias sustancias. Heterogénea: se distinguen sus partes (arena y piedras). Homogénea: no se distinguen (agua con sal).\nPara separar: tamizar, filtrar, decantar, evaporar, usar un imán."
+   },
+   "items": [
+    {
+     "q": "Quemar un papel es un cambio…",
+     "a": "irreversible",
+     "o": [
+      "reversible",
+      "de estado"
+     ]
+    },
+    {
+     "q": "Congelar agua es un cambio…",
+     "a": "reversible",
+     "o": [
+      "irreversible",
+      "químico"
+     ]
+    },
+    {
+     "q": "Freír un huevo es un cambio…",
+     "a": "irreversible",
+     "o": [
+      "reversible",
+      "de mezcla"
+     ]
+    },
+    {
+     "q": "El agua con sal es una mezcla…",
+     "a": "homogénea",
+     "o": [
+      "heterogénea",
+      "sólida"
+     ]
+    },
+    {
+     "q": "Una ensalada es una mezcla…",
+     "a": "heterogénea",
+     "o": [
+      "homogénea",
+      "gaseosa"
+     ]
+    },
+    {
+     "q": "¿Cómo separas la sal del agua?",
+     "a": "evaporando el agua",
+     "o": [
+      "con un imán",
+      "con un colador"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cómo separas clavos de hierro mezclados con arena?",
+     "a": "con un imán",
+     "o": [
+      "evaporando",
+      "con agua"
+     ]
+    },
+    {
+     "q": "¿Cómo separas piedras de la arena?",
+     "a": "con un tamiz",
+     "o": [
+      "con un imán",
+      "evaporando"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "La oxidación de un clavo es un cambio irreversible.",
+     "a": true
+    },
+    {
+     "q": "En las salinas de Cádiz se obtiene sal por…",
+     "a": "evaporación del agua del mar",
+     "o": [
+      "filtración",
+      "con imanes"
+     ],
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c4-mat-3",
+   "zone": "mat",
+   "title": "Fuerzas y máquinas",
+   "emoji": "⚙️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Fuerzas y máquinas",
+    "emoji": "📘",
+    "text": "Una fuerza puede mover un objeto, pararlo, cambiar su dirección o deformarlo.\nFuerzas de contacto: empujar, tirar, rozar. Fuerzas a distancia: la gravedad (atrae hacia la Tierra) y el magnetismo (imanes).\nLas máquinas nos ayudan a hacer menos esfuerzo. Simples: palanca, rampa (plano inclinado), polea, rueda. Compuestas: unen varias simples (bicicleta)."
+   },
+   "items": [
+    {
+     "q": "¿Qué fuerza hace que las cosas caigan al suelo?",
+     "a": "la gravedad",
+     "o": [
+      "el magnetismo",
+      "el rozamiento"
+     ]
+    },
+    {
+     "q": "Un imán atrae objetos de…",
+     "a": "hierro",
+     "o": [
+      "madera",
+      "plástico"
+     ]
+    },
+    {
+     "q": "Un balancín es un ejemplo de…",
+     "a": "palanca",
+     "o": [
+      "polea",
+      "rampa"
+     ]
+    },
+    {
+     "q": "Para subir un peso a un camión es más fácil usar una…",
+     "a": "rampa",
+     "o": [
+      "rueda sola",
+      "palanca rota"
+     ]
+    },
+    {
+     "q": "La bicicleta es una máquina…",
+     "a": "compuesta",
+     "o": [
+      "simple",
+      "eléctrica"
+     ]
+    },
+    {
+     "q": "¿Qué máquina simple usa un pozo para subir el cubo?",
+     "a": "polea",
+     "o": [
+      "palanca",
+      "cuña"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "La gravedad es una fuerza a distancia.",
+     "a": true
+    },
+    {
+     "q": "Si aprietas una pelota de plastilina, la fuerza la…",
+     "a": "deforma",
+     "o": [
+      "congela",
+      "evapora"
+     ]
+    },
+    {
+     "q": "Empujar un carrito es una fuerza de…",
+     "a": "contacto",
+     "o": [
+      "distancia",
+      "magnetismo"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "En el espacio, lejos de los planetas, los astronautas flotan porque casi no notan la gravedad.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "c4-mat-4",
+   "zone": "mat",
+   "title": "La energía",
+   "emoji": "⚡",
+   "reading": {
+    "kind": "ficha",
+    "title": "La energía",
+    "emoji": "📘",
+    "text": "La energía permite que las cosas funcionen, se muevan o den luz y calor.\nRenovables (no se agotan): solar, eólica (viento), hidráulica (agua), biomasa.\nNo renovables (se agotan y contaminan más): petróleo, carbón, gas.\nAndalucía tiene muchas centrales solares, como las de Sanlúcar la Mayor (Sevilla), y parques eólicos en Tarifa (Cádiz)."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es una energía renovable?",
+     "a": "solar",
+     "o": [
+      "petróleo",
+      "carbón"
+     ]
+    },
+    {
+     "q": "La energía del viento se llama…",
+     "a": "eólica",
+     "o": [
+      "solar",
+      "hidráulica"
+     ]
+    },
+    {
+     "q": "¿Qué energía se obtiene del agua de los embalses?",
+     "a": "hidráulica",
+     "o": [
+      "eólica",
+      "nuclear"
+     ]
+    },
+    {
+     "q": "¿Por qué es bueno usar energías renovables?",
+     "a": "no se agotan y contaminan menos",
+     "o": [
+      "son más ruidosas",
+      "solo funcionan de noche"
+     ],
+     "wide": true
+    },
+    {
+     "q": "Tarifa es famosa por sus…",
+     "a": "molinos de viento (parques eólicos)",
+     "o": [
+      "minas de carbón",
+      "pozos de petróleo"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "El petróleo es una energía renovable.",
+     "a": false,
+     "e": "Se agota y contamina."
+    },
+    {
+     "q": "¿Qué gesto ahorra energía?",
+     "a": "apagar la luz al salir",
+     "o": [
+      "dejar la tele encendida",
+      "abrir la nevera mucho rato"
+     ],
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada energía con su fuente",
+     "p": [
+      [
+       "solar",
+       "Sol"
+      ],
+      [
+       "eólica",
+       "viento"
+      ],
+      [
+       "hidráulica",
+       "agua"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Andalucía es una de las zonas de Europa con más horas de sol.",
+     "a": true
+    },
+    {
+     "q": "Un panel solar transforma la luz del sol en…",
+     "a": "electricidad",
+     "o": [
+      "agua",
+      "viento"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-sos-1",
+   "zone": "sos",
+   "title": "El cambio climático",
+   "emoji": "🌡️",
+   "reading": {
+    "kind": "ficha",
+    "title": "El cambio climático",
+    "emoji": "📘",
+    "text": "El planeta se está calentando porque quemamos mucho petróleo, carbón y gas, que liberan gases que atrapan el calor.\nConsecuencias en Andalucía: más olas de calor, menos lluvia y sequías, incendios y subida del nivel del mar en la costa.\nPodemos ayudar: ahorrar energía y agua, ir andando o en bici, comer productos de cerca y de temporada, plantar árboles."
+   },
+   "items": [
+    {
+     "q": "¿Qué causa principalmente el cambio climático?",
+     "a": "quemar petróleo, carbón y gas",
+     "o": [
+      "la luz de la Luna",
+      "los volcanes del mar"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué consecuencia tiene el cambio climático en Andalucía?",
+     "a": "más sequías y olas de calor",
+     "o": [
+      "más nieve en la playa",
+      "nada"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué medio de transporte contamina menos?",
+     "a": "la bicicleta",
+     "o": [
+      "el coche",
+      "el avión"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Comer fruta de temporada y de cerca ayuda al planeta.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Plantar árboles ayuda contra el cambio climático.",
+     "a": true,
+     "e": "Los árboles absorben dióxido de carbono."
+    },
+    {
+     "q": "El hielo de los polos, con el cambio climático…",
+     "a": "se derrite",
+     "o": [
+      "crece mucho",
+      "no cambia"
+     ]
+    },
+    {
+     "q": "¿Qué puedes hacer para luchar contra el cambio climático?",
+     "a": "ahorrar energía",
+     "o": [
+      "dejar luces encendidas",
+      "tirar comida"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El cambio climático solo afecta a los osos polares.",
+     "a": false
+    },
+    {
+     "q": "Los incendios forestales en verano son más probables cuando hay…",
+     "a": "calor y sequía",
+     "o": [
+      "lluvia",
+      "nieve"
+     ]
+    },
+    {
+     "q": "Los gases que atrapan el calor se llaman gases de…",
+     "a": "efecto invernadero",
+     "o": [
+      "la risa",
+      "los globos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4-sos-2",
+   "zone": "sos",
+   "title": "Reducir, reutilizar, reciclar",
+   "emoji": "♻️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Las tres erres",
+    "emoji": "📘",
+    "text": "Reducir: consumir menos (usar una botella reutilizable).\nReutilizar: dar otro uso a las cosas (un bote como lapicero).\nReciclar: separar residuos para fabricar cosas nuevas.\nContenedores: amarillo (envases de plástico, latas y briks), azul (papel y cartón), verde (vidrio), marrón (orgánico) y gris (resto)."
+   },
+   "items": [
+    {
+     "q": "¿En qué contenedor va una lata de refresco?",
+     "a": "amarillo",
+     "o": [
+      "azul",
+      "verde"
+     ]
+    },
+    {
+     "q": "¿En qué contenedor va una caja de cartón?",
+     "a": "azul",
+     "o": [
+      "amarillo",
+      "marrón"
+     ]
+    },
+    {
+     "q": "¿En qué contenedor va una botella de vidrio?",
+     "a": "verde",
+     "o": [
+      "amarillo",
+      "gris"
+     ]
+    },
+    {
+     "q": "¿En qué contenedor van las cáscaras de fruta?",
+     "a": "marrón (orgánico)",
+     "o": [
+      "azul",
+      "verde"
+     ]
+    },
+    {
+     "q": "Usar un bote de cristal como lapicero es…",
+     "a": "reutilizar",
+     "o": [
+      "reciclar",
+      "reducir"
+     ]
+    },
+    {
+     "q": "Llevar una bolsa de tela para la compra es…",
+     "a": "reducir",
+     "o": [
+      "reciclar",
+      "tirar"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada residuo con su contenedor",
+     "p": [
+      [
+       "periódico",
+       "azul"
+      ],
+      [
+       "brik de leche",
+       "amarillo"
+      ],
+      [
+       "tarro de mermelada",
+       "verde"
+      ],
+      [
+       "piel de plátano",
+       "marrón"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Las pilas se tiran al contenedor del vidrio.",
+     "a": false,
+     "e": "Las pilas van a un punto limpio o a contenedores especiales."
+    },
+    {
+     "q": "¿Qué erre es la más importante?",
+     "a": "reducir",
+     "o": [
+      "reciclar",
+      "ninguna"
+     ],
+     "e": "Lo mejor es no generar residuos."
+    },
+    {
+     "t": "tf",
+     "q": "Un brik de zumo va al contenedor amarillo.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "c4-sos-3",
+   "zone": "sos",
+   "title": "Cuidar la naturaleza",
+   "emoji": "🦜",
+   "reading": {
+    "kind": "ficha",
+    "title": "Proteger el planeta",
+    "emoji": "📘",
+    "text": "Las personas usamos los recursos naturales (agua, madera, suelo), pero debemos hacerlo sin destruirlos.\nAmenazas: contaminación, incendios, caza ilegal, basura en el mar, construcción descontrolada.\nAndalucía tiene muchos espacios protegidos: parques nacionales de Doñana y Sierra Nevada, y parques naturales como Cazorla, Grazalema o Cabo de Gata.\nTambién hay que tratar bien a los animales: el maltrato animal es un delito."
+   },
+   "items": [
+    {
+     "q": "¿Qué parque nacional andaluz está en Huelva y Sevilla?",
+     "a": "Doñana",
+     "o": [
+      "Sierra Nevada",
+      "Picos de Europa"
+     ]
+    },
+    {
+     "q": "¿Qué parque natural está en Jaén?",
+     "a": "Cazorla",
+     "o": [
+      "Cabo de Gata",
+      "Doñana"
+     ]
+    },
+    {
+     "q": "El parque natural de Cabo de Gata está en…",
+     "a": "Almería",
+     "o": [
+      "Córdoba",
+      "Huelva"
+     ]
+    },
+    {
+     "q": "Si vas al campo, debes…",
+     "a": "llevarte tu basura",
+     "o": [
+      "hacer fuego",
+      "arrancar flores"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Los plásticos en el mar dañan a tortugas y peces.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Abandonar a una mascota está bien si ya no la quieres.",
+     "a": false,
+     "e": "Abandonar o maltratar animales está prohibido."
+    },
+    {
+     "q": "¿Qué es un espacio protegido?",
+     "a": "un lugar donde se cuida especialmente la naturaleza",
+     "o": [
+      "un parque de atracciones",
+      "un aparcamiento"
+     ],
+     "wide": true
+    },
+    {
+     "q": "Una amenaza para los bosques en verano es…",
+     "a": "los incendios",
+     "o": [
+      "la nieve",
+      "las mariposas"
+     ]
+    },
+    {
+     "q": "¿Qué animal en peligro se protege en Andalucía?",
+     "a": "el lince ibérico",
+     "o": [
+      "la gallina",
+      "el gato doméstico"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Podemos usar los recursos naturales, pero sin agotarlos.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "c4-cie-1",
+   "zone": "cie",
+   "title": "El método científico",
+   "emoji": "🔬",
+   "reading": {
+    "kind": "ficha",
+    "title": "Investigar como un científico",
+    "emoji": "📘",
+    "text": "1. Observar y hacerse una pregunta.\n2. Pensar una posible respuesta (hipótesis).\n3. Hacer un experimento para comprobarla, cambiando solo una cosa cada vez.\n4. Anotar los resultados y sacar conclusiones.\n5. Comunicarlas a los demás.\nInstrumentos: lupa, microscopio, telescopio, termómetro, balanza, cronómetro, probeta."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los pasos del método científico",
+     "a": [
+      "Observar",
+      "Hipótesis",
+      "Experimento",
+      "Conclusiones"
+     ],
+     "sep": " → ",
+     "e": "Observar → Hipótesis → Experimento → Conclusiones"
+    },
+    {
+     "q": "Una posible respuesta a una pregunta científica es una…",
+     "a": "hipótesis",
+     "o": [
+      "conclusión",
+      "probeta"
+     ]
+    },
+    {
+     "q": "¿Qué instrumento sirve para ver los planetas?",
+     "a": "telescopio",
+     "o": [
+      "microscopio",
+      "termómetro"
+     ]
+    },
+    {
+     "q": "¿Qué instrumento mide la masa?",
+     "a": "balanza",
+     "o": [
+      "cronómetro",
+      "lupa"
+     ]
+    },
+    {
+     "q": "¿Qué instrumento mide el tiempo con precisión?",
+     "a": "cronómetro",
+     "o": [
+      "balanza",
+      "probeta"
+     ]
+    },
+    {
+     "q": "¿Qué instrumento mide el volumen de un líquido?",
+     "a": "probeta",
+     "o": [
+      "lupa",
+      "regla"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada instrumento con lo que hace",
+     "p": [
+      [
+       "lupa",
+       "aumentar un poco"
+      ],
+      [
+       "microscopio",
+       "ver lo diminuto"
+      ],
+      [
+       "termómetro",
+       "medir temperatura"
+      ],
+      [
+       "telescopio",
+       "ver lo lejano"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "En un buen experimento se cambia una sola cosa cada vez.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Equivocarse en un experimento también sirve para aprender.",
+     "a": true
+    },
+    {
+     "q": "Después de hacer el experimento hay que…",
+     "a": "anotar resultados y sacar conclusiones",
+     "o": [
+      "olvidarlo",
+      "cambiar la pregunta"
+     ],
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c4-cie-2",
+   "zone": "cie",
+   "title": "Grandes inventos y científicas",
+   "emoji": "💡",
+   "reading": {
+    "kind": "ficha",
+    "title": "Ciencia que cambió el mundo",
+    "emoji": "📘",
+    "text": "Gracias a la ciencia tenemos vacunas, electricidad, internet o satélites.\nMarie Curie investigó la radiactividad y ganó dos premios Nobel.\nAda Lovelace escribió el primer programa de ordenador.\nMargarita Salas, científica española, descubrió cómo copiar el ADN de forma sencilla.\nEn Andalucía, el observatorio de Calar Alto (Almería) estudia las estrellas."
+   },
+   "items": [
+    {
+     "q": "¿Quién escribió el primer programa de ordenador?",
+     "a": "Ada Lovelace",
+     "o": [
+      "Marie Curie",
+      "Margarita Salas"
+     ]
+    },
+    {
+     "q": "¿Quién ganó dos premios Nobel investigando la radiactividad?",
+     "a": "Marie Curie",
+     "o": [
+      "Ada Lovelace",
+      "Isaac Newton"
+     ]
+    },
+    {
+     "q": "Margarita Salas era una científica…",
+     "a": "española",
+     "o": [
+      "francesa",
+      "japonesa"
+     ]
+    },
+    {
+     "q": "¿Qué estudian en el observatorio de Calar Alto?",
+     "a": "las estrellas",
+     "o": [
+      "los peces",
+      "los volcanes"
+     ]
+    },
+    {
+     "q": "¿Qué invento protege de muchas enfermedades?",
+     "a": "las vacunas",
+     "o": [
+      "la televisión",
+      "el patinete"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Los satélites nos ayudan a predecir el tiempo.",
+     "a": true
+    },
+    {
+     "q": "Un invento que permite comunicarse con todo el mundo al instante es…",
+     "a": "internet",
+     "o": [
+      "la rueda",
+      "la brújula"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Las mujeres han hecho grandes descubrimientos científicos.",
+     "a": true
+    },
+    {
+     "q": "¿En qué provincia está el observatorio de Calar Alto?",
+     "a": "Almería",
+     "o": [
+      "Sevilla",
+      "Cádiz"
+     ]
+    },
+    {
+     "q": "La bombilla eléctrica sirve para…",
+     "a": "dar luz",
+     "o": [
+      "medir el calor",
+      "volar"
+     ]
+    }
+   ]
+  }
+ ]
+}

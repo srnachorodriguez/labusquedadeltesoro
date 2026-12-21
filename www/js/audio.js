@@ -2,6 +2,7 @@
 import { native } from './platform.js';
 import { save } from './store.js';
 import { hash } from './util.js';
+import { ESPACIO } from './tema.js';
 
 const LANGS = { es: 'es-ES', en: 'en-GB' };
 let clips = {};
@@ -179,6 +180,53 @@ function padNote(c) {
     o.connect(g); g.connect(musicGain); o.start(t); o.stop(t + len + 0.1);
   }
 }
+// ---------- Música de 4º: espacio tranquilo (generada, sin archivos) ----------
+// Acordes largos y suaves que se encadenan, con eco, un viento cósmico muy bajo y,
+// de vez en cuando, notas de campanita agudas de la escala pentatónica.
+const CHORDS = [[130.8, 196, 246.9, 329.6], [110, 164.8, 220, 261.6], [87.3, 130.8, 174.6, 220], [98, 146.8, 196, 293.7]];
+const BELLS = [523.3, 587.3, 659.3, 784, 880, 1046.5, 1174.7];
+let space = null, chordI = 0;
+function spaceBus(c) {
+  const input = c.createGain();
+  const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1800;
+  const delay = c.createDelay(2); delay.delayTime.value = 0.48;
+  const fb = c.createGain(); fb.gain.value = 0.38;
+  const wet = c.createGain(); wet.gain.value = 0.5;
+  input.connect(lp); lp.connect(musicGain);
+  lp.connect(delay); delay.connect(fb); fb.connect(delay); delay.connect(wet); wet.connect(musicGain);
+  // viento cósmico: ruido marrón filtrado que sube y baja muy despacio
+  const n = c.createBufferSource(); n.buffer = noiseBuffer(c, 8); n.loop = true;
+  const bp = c.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 380; bp.Q.value = 0.7;
+  const ng = c.createGain(); ng.gain.value = 0.05;
+  const lfo = c.createOscillator(), lg = c.createGain(); lfo.frequency.value = 0.05; lg.gain.value = 160;
+  lfo.connect(lg); lg.connect(bp.frequency);
+  n.connect(bp); bp.connect(ng); ng.connect(musicGain); n.start(); lfo.start();
+  return { input };
+}
+function spaceChord(c) {
+  const t = c.currentTime + 0.1, len = 11, chord = CHORDS[chordI++ % CHORDS.length];
+  chord.forEach((f, k) => {
+    for (const det of [-4, 4]) {
+      const o = c.createOscillator(), g = c.createGain();
+      o.type = k ? 'sine' : 'triangle'; o.frequency.value = f; o.detune.value = det;
+      const v = k ? 0.016 : 0.022;
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + 3.5); g.gain.setValueAtTime(v, t + len - 4); g.gain.linearRampToValueAtTime(0, t + len);
+      o.connect(g); g.connect(space.input); o.start(t); o.stop(t + len + 0.1);
+    }
+  });
+  const bells = 1 + Math.floor(Math.random() * 3);
+  for (let b = 0; b < bells; b++) {
+    const bt = t + 1.5 + Math.random() * 6, f = BELLS[Math.floor(Math.random() * BELLS.length)];
+    for (const [mul, vol] of [[1, 0.035], [2.76, 0.006]]) {
+      const o = c.createOscillator(), g = c.createGain();
+      o.type = 'sine'; o.frequency.value = f * mul;
+      g.gain.setValueAtTime(0, bt); g.gain.linearRampToValueAtTime(vol, bt + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, bt + 3);
+      o.connect(g); g.connect(space.input); o.start(bt); o.stop(bt + 3.1);
+    }
+  }
+  return len - 3;   // el siguiente acorde entra mientras este se apaga
+}
+
 export const audioRunning = () => ctx?.state === 'running';
 export function music(on = save.settings.music) {
   clearTimeout(musicTimer);
@@ -188,6 +236,12 @@ export function music(on = save.settings.music) {
   musicGain.gain.cancelScheduledValues(c.currentTime);
   musicGain.gain.setTargetAtTime(on ? 1.7 : 0, c.currentTime, on ? 1.2 : 0.3);
   if (!on) return;
+  if (ESPACIO) {
+    if (!space) space = spaceBus(c);
+    const sloop = () => { musicTimer = setTimeout(sloop, spaceChord(c) * 1000); };
+    sloop();
+    return;
+  }
   if (!sea) sea = seaLayers(c);
   let i = 0;
   const loop = () => {

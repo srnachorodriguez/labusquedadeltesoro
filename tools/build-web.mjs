@@ -63,7 +63,9 @@ const head = [
   '<meta name="mobile-web-app-capable" content="yes">',
   `<meta name="apple-mobile-web-app-title" content="${D.corto}">`,
   '<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">',
-  '<script>if (\'serviceWorker\' in navigator) addEventListener(\'load\', () => navigator.serviceWorker.register(\'sw.js\').catch(() => {}));</script>',
+  // Si había una versión guardada y llega otra nueva, se recarga sola cuando la app pasa a segundo plano
+  // (nunca en mitad de un nivel), para usar ya la nueva (voces, contenidos...)
+  '<script>if (\'serviceWorker\' in navigator) { const habia = !!navigator.serviceWorker.controller; let nueva = false; const recarga = () => { if (nueva && document.hidden) location.reload(); }; navigator.serviceWorker.addEventListener(\'controllerchange\', () => { if (habia) { nueva = true; recarga(); } }); document.addEventListener(\'visibilitychange\', recarga); addEventListener(\'load\', () => navigator.serviceWorker.register(\'sw.js\').catch(() => {})); }</script>',
   `<script>${a2hs}</script>`
 ].join('\n');
 const indexPath = join(out, 'index.html');

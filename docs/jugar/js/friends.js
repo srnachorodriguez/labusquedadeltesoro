@@ -1,7 +1,7 @@
 // Códigos de tesoro sin servidor: se codifica el resumen del tesoro y el aspecto del pirata
 // en 15 caracteres. Ningún dato sale del dispositivo salvo que el niño enseñe su código.
 import { C } from './content.js';
-import { save, persist } from './store.js';
+import { save, persist, CURSO } from './store.js';
 import { avatarCfg } from './avatar.js';
 
 const ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
@@ -98,7 +98,7 @@ export function findFriend(text) {
 /** Enlace para compartir: abre la app y añade al amigo. */
 export function friendLink(base = '') {
   const payload = encodeURIComponent(qrText());
-  return base ? `${base}#${payload}` : `labusqueda://amigo/${payload}`;
+  return base ? `${base}#${payload}` : `labusqueda${CURSO === '2' ? '' : CURSO}://amigo/${payload}`;
 }
 
 /** Lee el texto de un QR (o un código escrito). Devuelve { id, code, nick, data } o null. */

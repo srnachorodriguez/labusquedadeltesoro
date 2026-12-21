@@ -1,0 +1,236 @@
+{
+  "info": "Índice del contenido de 4º (El tesoro de las estrellas): planetas, mapa de la galaxia, compañeros y exploradores.",
+  "appVersion": "1.0.0",
+  "contentVersion": "2026.12.0",
+  "mascots": "content/mascots.json",
+  "avatar": "content/avatar.json",
+  "treasure": "content/treasure.json",
+  "islands": [
+    {
+      "id": "lengua",
+      "file": "content/islands4/lengua.json",
+      "art": "book",
+      "bg": "img/planetas/lengua.webp",
+      "bgH": "img/planetas/lengua-h.webp"
+    },
+    {
+      "id": "mates",
+      "file": "content/islands4/mates.json",
+      "art": "numbers",
+      "bg": "img/planetas/mates.webp",
+      "bgH": "img/planetas/mates-h.webp"
+    },
+    {
+      "id": "ciencias",
+      "file": "content/islands4/ciencias.json",
+      "art": "jungle",
+      "bg": "img/planetas/ciencias.webp",
+      "bgH": "img/planetas/ciencias-h.webp"
+    },
+    {
+      "id": "sociedad",
+      "file": "content/islands4/sociedad.json",
+      "art": "tower",
+      "bg": "img/planetas/sociedad.webp",
+      "bgH": "img/planetas/sociedad-h.webp"
+    },
+    {
+      "id": "ingles",
+      "file": "content/islands4/ingles.json",
+      "art": "tower",
+      "bg": "img/planetas/ingles.webp",
+      "bgH": "img/planetas/ingles-h.webp"
+    }
+  ],
+  "map": {
+    "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; dock = desplazamiento del punto donde se para la nave. labelScale y shipWidth ajustan el tamaño del cartel y de la nave. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 4º no hay agua: la nave vuela en arco de un planeta a otro.",
+    "ship": "img/map/nave.webp",
+    "shipRatio": 0.495,
+    "layouts": {
+      "vertical": {
+        "image": "img/map/mapa-vertical.webp",
+        "w": 1530,
+        "h": 2720,
+        "labelScale": 1.3,
+        "shipWidth": 230,
+        "islands": {
+          "lengua": {
+            "x": 350,
+            "y": 820,
+            "s": 1.25,
+            "label": [
+              90,
+              -345
+            ],
+            "dock": [
+              350,
+              -220
+            ]
+          },
+          "mates": {
+            "x": 1170,
+            "y": 820,
+            "s": 1.25,
+            "label": [
+              -90,
+              -345
+            ],
+            "dock": [
+              -320,
+              180
+            ]
+          },
+          "tesoro": {
+            "x": 770,
+            "y": 1330,
+            "s": 1.2,
+            "label": [
+              0,
+              250
+            ],
+            "dock": [
+              410,
+              -160
+            ]
+          },
+          "ciencias": {
+            "x": 380,
+            "y": 1800,
+            "s": 1.25,
+            "label": [
+              30,
+              250
+            ],
+            "dock": [
+              340,
+              -110
+            ]
+          },
+          "sociedad": {
+            "x": 1220,
+            "y": 1800,
+            "s": 1.2,
+            "label": [
+              -20,
+              260
+            ],
+            "dock": [
+              -230,
+              -300
+            ]
+          },
+          "ingles": {
+            "x": 790,
+            "y": 2250,
+            "s": 1.25,
+            "label": [
+              0,
+              140
+            ],
+            "dock": [
+              470,
+              -110
+            ]
+          }
+        }
+      },
+      "horizontal": {
+        "image": "img/map/mapa-horizontal.webp",
+        "w": 2720,
+        "h": 1530,
+        "labelScale": 1.05,
+        "shipWidth": 240,
+        "islands": {
+          "lengua": {
+            "x": 525,
+            "y": 447,
+            "s": 1.25,
+            "label": [
+              0,
+              190
+            ],
+            "dock": [
+              380,
+              10
+            ]
+          },
+          "mates": {
+            "x": 2205,
+            "y": 418,
+            "s": 1.25,
+            "label": [
+              0,
+              190
+            ],
+            "dock": [
+              -360,
+              190
+            ]
+          },
+          "tesoro": {
+            "x": 1360,
+            "y": 777,
+            "s": 1.25,
+            "label": [
+              0,
+              215
+            ],
+            "dock": [
+              540,
+              70
+            ]
+          },
+          "ciencias": {
+            "x": 495,
+            "y": 1146,
+            "s": 1.25,
+            "label": [
+              0,
+              170
+            ],
+            "dock": [
+              400,
+              -200
+            ]
+          },
+          "sociedad": {
+            "x": 2312,
+            "y": 1049,
+            "s": 1.15,
+            "label": [
+              0,
+              170
+            ],
+            "dock": [
+              -330,
+              250
+            ]
+          },
+          "ingles": {
+            "x": 1729,
+            "y": 1224,
+            "s": 1.15,
+            "label": [
+              0,
+              100
+            ],
+            "dock": [
+              -390,
+              -80
+            ]
+          }
+        }
+      }
+    }
+  },
+  "treasureBg": "img/planetas/tesoro.webp",
+  "donate": {
+    "info": "Enlace de donación de PayPal (por ejemplo https://www.paypal.com/donate/?hosted_button_id=XXXX o https://paypal.me/usuario). Si está vacío, no se muestra el botón. Solo aparece en la zona de padres.",
+    "paypal": "https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES"
+  },
+  "friends": {
+    "info": "Dirección de la página amigo.html de la web (carpeta docs, publicada con GitHub Pages), por ejemplo https://USUARIO.github.io/REPO/amigo.html. Si está vacía, el enlace compartido usa labusqueda://, que WhatsApp no deja tocar.",
+    "linkBase": "https://labusquedadeltesoro.com/amigo4.html"
+  },
+  "treasureBgH": "img/planetas/tesoro-h.webp"
+}

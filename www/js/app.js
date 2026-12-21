@@ -6,6 +6,7 @@ import { speak, stop, sfx, music, audioRunning, loadClips, langStatus, openTtsIn
 import { native } from './platform.js';
 import { renderMap } from './map.js';
 import { playLevel } from './game.js';
+import { T, artOf } from './tema.js';
 import { avatarSvg, pirateFull, avatarCfg, lockReason, mascotSvg, mascot, mascotName, phrase, trophiesCount } from './avatar.js';
 import { encode, decode, mySummary, treasureValue, qrText, parseQr, findFriend, friendLink, tagOf, myTag, otherCourse, QR_TAG } from './friends.js';
 import { scanQr, qrSvg } from './scan.js';
@@ -17,10 +18,10 @@ const app = $('#app');
 let current = null, currentName = '';
 let restUnlockedUntil = 0;
 
-function screen(name, bg = null, dim = false) {
+function screen(name, bg = null, dim = false, bgH = null) {
   stop();
   const s = h('section', { class: 'screen' + (bg ? ' withbg' : ''), 'data-screen': name });
-  if (bg) s.append(h('div', { class: 'scr-bg' + (dim ? ' dim' : ''), style: `background-image:url(${bg})` }));
+  if (bg) s.append(h('div', { class: 'scr-bg' + (dim ? ' dim' : '') + (bgH ? ' has-h' : ''), style: `background-image:url(${bg})` + (bgH ? `;--bg-h:url("${new URL(bgH, location.href).href}")` : '') }));
   if (current) { const old = current; old.classList.add('out'); setTimeout(() => old.remove(), 250); }
   app.append(s); current = s; currentName = name;
   return s;
@@ -29,8 +30,8 @@ function screen(name, bg = null, dim = false) {
 const nav = {
   home: () => home(),
   island: id => island(id),
-  screen: lvl => screen('play', lvl && C.byId[lvl.island]?.bg, true),
-  play: lvl => playLevel(screen('play', C.byId[lvl.island]?.bg, true), lvl, nav)
+  screen: lvl => screen('play', lvl && C.byId[lvl.island]?.bg, true, lvl && C.byId[lvl.island]?.bgH),
+  play: lvl => playLevel(screen('play', C.byId[lvl.island]?.bg, true, C.byId[lvl.island]?.bgH), lvl, nav)
 };
 
 function applyTheme() {
@@ -51,7 +52,7 @@ function ask(text, okLabel = 'Sí', cancelLabel = 'Cancelar') {
   });
 }
 
-const titleOf = () => save.profile?.title || 'Capitán';
+const titleOf = () => save.profile?.title || T.titleDefault;
 
 // ---------- Botones comunes ----------
 const backBtn = (label, onClick) => h('button', { class: 'ghost round backbtn', 'aria-label': label, svg: ICON.back, on: { click: onClick } });
@@ -64,7 +65,7 @@ function home() {
   const g = globalStats(save.progress);
   const box = h('div', { class: 'mapbox' });
   const hello = h('div', { class: 'hello' },
-    h('button', { class: 'av', 'aria-label': 'Cambiar mi pirata', svg: avatarSvg(), on: { click: () => avatarEditor(() => home()) } }),
+    h('button', { class: 'av', 'aria-label': `Cambiar mi ${T.avatar}`, svg: avatarSvg(), on: { click: () => avatarEditor(() => home()) } }),
     h('div', { class: 'hinfo' },
       h('b', {}, `¡Hola, ${titleOf()} ${save.profile.name}!`),
       h('div', { class: 'chips' },
@@ -129,12 +130,12 @@ function levelPath(levels, isl, firstOpen) {
 function island(id) {
   const isl = C.byId[id];
   if (!isl) return home();
-  const s = screen('island', isl.bg);
+  const s = screen('island', isl.bg, false, isl.bgH);
   const st = islandStats(isl, save.progress);
   const medal = C.treasure.medals[id] || { emoji: '🏅', name: 'Medalla' };
   const firstOpen = isl.levels.find(l => isUnlocked(l, save.progress) && !save.progress[l.id]?.stars);
   const wrap = h('div', { class: 'wrap', style: 'max-width:760px' },
-    h('div', { class: 'ihead' }, backBtn('Volver al mapa', home), h('h1', {}, isl.name), pillIcon('star', `${st.stars}/${st.maxStars}`, 'Estrellas de la isla')),
+    h('div', { class: 'ihead' }, backBtn('Volver al mapa', home), h('h1', {}, isl.name), pillIcon('star', `${st.stars}/${st.maxStars}`, `Estrellas ${T.ofThePlace}`)),
     h('div', { class: 'card hero' }, islandShot(id),
       h('p', {}, isl.description || ''),
       h('div', { class: 'medalbar' },
@@ -157,26 +158,26 @@ function island(id) {
 
 // ---------- Tesoro ----------
 function treasure() {
-  const s = screen('treasure', C.manifest.treasureBg);
+  const s = screen('treasure', C.manifest.treasureBg, false, C.manifest.treasureBgH);
   const value = treasureValue();
   const wrap = h('div', { class: 'wrap' },
-    h('div', { class: 'ihead' }, backBtn('Volver al mapa', home), h('h1', {}, 'Isla del Tesoro')),
+    h('div', { class: 'ihead' }, backBtn('Volver al mapa', home), h('h1', {}, T.treasurePlace)),
     h('div', { class: 'card tchest', style: 'margin-bottom:14px' }, h('span', { class: 'big float', svg: ICON.chest }),
-      h('div', {}, h('div', { class: 'val' }, ico('coin'), `${value} doblones`), h('p', { style: 'margin:0' }, `Tu cofre guarda ${Object.values(save.progress).filter(p => p.won).length} piezas del tesoro. ¡Conquista niveles con 3 estrellas para que valgan más!`))));
+      h('div', {}, h('div', { class: 'val' }, ico(T.coinIco), `${value} ${T.coin}`), h('p', { style: 'margin:0' }, `Tu cofre guarda ${Object.values(save.progress).filter(p => p.won).length} piezas del tesoro. ¡Conquista niveles con 3 estrellas para que valgan más!`))));
   // Medallas
   const medals = h('div', { class: 'medals' });
   for (const isl of C.islands) {
     const m = C.treasure.medals[isl.id]; if (!m) continue;
     medals.append(h('div', { class: 'medal' + (save.medals[isl.id] ? ' on' : '') }, h('span', { class: 'm' }, m.emoji), h('b', { class: 'small' }, m.name), h('small', { class: 'muted small' }, save.medals[isl.id] ? '¡Conseguida!' : isl.short)));
   }
-  wrap.append(h('div', { class: 'card', style: 'margin-bottom:14px' }, h('h2', { style: 'margin-bottom:10px' }, '🎖️ Medallas de las islas'), medals));
+  wrap.append(h('div', { class: 'card', style: 'margin-bottom:14px' }, h('h2', { style: 'margin-bottom:10px' }, `🎖️ Medallas ${T.ofThePlaces}`), medals));
   // Piezas por isla
   for (const isl of C.islands) {
     const chest = h('div', { class: 'chest' });
     for (const l of isl.levels) {
       const p = save.progress[l.id];
       const piece = p?.piece && C.treasure.pieces.find(x => x.id === p.piece);
-      if (piece) chest.append(h('div', { class: `piece t${p.stars}`, title: `${piece.name} (${C.treasure.tiers[p.stars]})` }, h('span', { class: 'e' }, piece.emoji), h('small', {}, piece.name), h('small', { class: 'muted' }, `${'★'.repeat(p.stars)} · ${piece.value * p.stars} 🪙`)));
+      if (piece) chest.append(h('div', { class: `piece t${p.stars}`, title: `${piece.name} (${C.treasure.tiers[p.stars]})` }, h('span', { class: 'e' }, piece.emoji), h('small', {}, piece.name), h('small', { class: 'muted' }, `${'★'.repeat(p.stars)} · ${piece.value * p.stars} ${T.coinEmoji}`)));
       else chest.append(h('div', { class: 'piece empty', 'aria-label': 'Pieza por descubrir' }, h('span', { class: 'e' }, '❔'), h('small', {}, l.title)));
     }
     const st = islandStats(isl, save.progress);
@@ -196,7 +197,7 @@ function saveFriend(r, nickTyped = '', target = null) {
   if (!r.id && tag && tag === myTag()) return [false, '¡Ese es tu propio tesoro!'];
   const tagMatch = x => tag && (x.id ? tagOf(x.id) : x.data?.tag) === tag;
   let f = target || (r.id && save.friends.find(x => x.id === r.id)) || save.friends.find(tagMatch);
-  const name = nickTyped || r.nick || f?.nick || 'Amigo pirata';
+  const name = nickTyped || r.nick || f?.nick || T.friend;
   if (!f && !r.id) f = save.friends.find(x => !x.id && x.nick.toLowerCase() === name.toLowerCase());
   if (f) Object.assign(f, { code: r.code, data: r.data, updated: today(), ...(r.id ? { id: r.id } : {}) });
   else save.friends.push({ nick: name, code: r.code, data: r.data, added: today(), ...(r.id ? { id: r.id } : {}) });
@@ -207,12 +208,12 @@ function saveFriend(r, nickTyped = '', target = null) {
 // Compartir mi código del tesoro (WhatsApp u otra app): el amigo lo mete en «Isla del Tesoro › Añadir con código»
 async function shareMyCode() {
   const name = save.profile.name;
-  const text = `🏴‍☠️ ¡Soy ${name} y juego a La Búsqueda del Tesoro! Únete a mi tripulación y compara tu tesoro con el mío.\n\n` +
+  const text = `${T.shareHead.replace('{name}', name)} Únete a mi tripulación y compara tu tesoro con el mío.\n\n` +
     `🔑 Mi código del tesoro: *${encode()}*\n\n` +
-    `Abre la app, entra en la Isla del Tesoro y escríbelo en «Añadir con código».`;
+    `Abre la app, entra ${T.inTreasurePlace} y escríbelo en «Añadir con código».`;
   try {
-    if (native.share) return await native.share.share({ title: 'Mi tesoro pirata', text, dialogTitle: 'Compartir mi tesoro' });
-    if (navigator.share) return await navigator.share({ title: 'Mi tesoro pirata', text });
+    if (native.share) return await native.share.share({ title: T.shareTitle, text, dialogTitle: 'Compartir mi tesoro' });
+    if (navigator.share) return await navigator.share({ title: T.shareTitle, text });
   } catch (e) { if (/cancel|abort/i.test(String(e?.message || e?.name))) return; }
   window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
 }
@@ -265,7 +266,7 @@ function exportBackup() {
   };
   const card = h('div', { class: 'card', style: 'text-align:left;justify-items:stretch' },
     h('h2', { style: 'text-align:center' }, '💾 Exportar el avance'),
-    h('p', { style: 'margin:0' }, `Se crea un archivo con todo el avance de ${name}: estrellas, trofeos, medallas, pirata, mascota, amigos y ajustes.`),
+    h('p', { style: 'margin:0' }, `Se crea un archivo con todo el avance de ${name}: estrellas, trofeos, medallas, ${T.avatar}, mascota, amigos y ajustes.`),
     h('p', { style: 'margin:0' }, native.fs
       ? 'Guárdalo en el móvil, o envíalo a Drive, WhatsApp o correo para tenerlo fuera. Para pasarlo a otro móvil o tablet, allí usa «Importar copia» y elige el archivo.'
       : 'Guárdalo en Drive o en Archivos, o mándatelo por WhatsApp o correo. Para pasarlo a otro móvil o tablet, allí usa «Importar copia» y elige el archivo.'),
@@ -312,7 +313,7 @@ function openFriendLink(url) {
   const r = findFriend(url);
   if (!r) return;
   const known = r.id && save.friends.find(x => x.id === r.id);
-  const who = r.nick || known?.nick || 'un amigo pirata';
+  const who = r.nick || known?.nick || T.aFriend;
   ask(known ? `¿Actualizar el tesoro de ${who}?` : `¿Añadir a ${who} a tu tripulación?`, known ? 'Actualizar' : 'Añadir', 'Ahora no').then(yes => {
     if (!yes) return;
     const [ok, text] = saveFriend(r);
@@ -335,13 +336,13 @@ function friendsCard() {
     const txt = await scanQr(target ? `Escanea el QR de ${target.nick}` : 'Escanea el QR de tu amigo');
     if (txt == null) return;
     const r = parseQr(txt);
-    if (!r) { const c = otherCourse(txt); say(false, c ? `Ese QR es de la app de ${c}º. Solo puedes añadir amigos de tu mismo curso.` : 'Ese QR no es un tesoro pirata.'); sfx('ko'); return; }
+    if (!r) { const c = otherCourse(txt); say(false, c ? `Ese QR es de la app de ${c}º. Solo puedes añadir amigos de tu mismo curso.` : T.notOurQr); sfx('ko'); return; }
     store(r, '', target);
   };
   const drawList = () => {
     list.replaceChildren(...save.friends.map((f, i) => h('div', { class: 'friend' },
       h('span', { svg: avatarSvg(f.data.avatar) }),
-      h('div', { class: 'grow' }, h('b', {}, f.nick), h('div', { class: 'small fstats' }, h('span', {}, `🏆 ${f.data.trophies}`), h('span', {}, `🪙 ${f.data.value}`), h('span', {}, `★ ${f.data.stars}`))),
+      h('div', { class: 'grow' }, h('b', {}, f.nick), h('div', { class: 'small fstats' }, h('span', {}, `🏆 ${f.data.trophies}`), h('span', {}, `${T.coinEmoji} ${f.data.value}`), h('span', {}, `★ ${f.data.stars}`))),
       h('div', { class: 'factions' },
         h('button', { class: 'gold', on: { click: () => compare(f) } }, 'Comparar'),
         h('button', { class: 'round', 'aria-label': `Actualizar el tesoro de ${f.nick} con su QR`, svg: ICON.camera, on: { click: () => scan(f) } }),
@@ -386,8 +387,8 @@ function compare(f) {
       h('div', { class: 'who' }, h('span', { svg: avatarSvg(me.avatar) }), h('b', {}, save.profile.name)),
       h('b', { style: 'font-size:28px' }, 'VS'),
       h('div', { class: 'who' }, h('span', { svg: avatarSvg(fr.avatar) }), h('b', {}, f.nick))),
-    h('div', { style: 'width:100%' }, row('🪙 Doblones', me.value, fr.value), row('🏆 Trofeos', me.trophies, fr.trophies), row('★ Estrellas', me.stars, fr.stars), row('🎖️ Medallas', me.medals.length, fr.medals.length)),
-    h('p', {}, me.value > fr.value ? '¡Tu tesoro es más grande! Sigue así.' : me.value < fr.value ? `¡El tesoro de ${f.nick} es más grande! ¿Le alcanzas?` : '¡Empate! Sois igual de buenos piratas.'),
+    h('div', { style: 'width:100%' }, row(`${T.coinEmoji} ${T.coin[0].toUpperCase() + T.coin.slice(1)}`, me.value, fr.value), row('🏆 Trofeos', me.trophies, fr.trophies), row('★ Estrellas', me.stars, fr.stars), row('🎖️ Medallas', me.medals.length, fr.medals.length)),
+    h('p', {}, me.value > fr.value ? '¡Tu tesoro es más grande! Sigue así.' : me.value < fr.value ? `¡El tesoro de ${f.nick} es más grande! ¿Le alcanzas?` : `¡Empate! Sois igual de ${T.goodPlayers}.`),
     h('button', { class: 'pri', on: { click: () => modal.remove() } }, 'Cerrar'));
   const modal = h('div', { class: 'modal', on: { click: e => { if (e.target === modal) modal.remove(); } } }, card);
   document.body.append(modal);
@@ -397,16 +398,18 @@ function compare(f) {
 function onboarding(step = 0) {
   const s = screen('onb');
   const steps = h('div', { class: 'steps' }, ...[0, 1, 2, 3].map(i => h('span', { class: i <= step ? 'on' : '' })));
-  const draft = onboarding.draft ||= { name: '', title: 'Capitán', avatar: avatarCfg({}), mascot: { id: 'loro', name: '' } };
+  const draft = onboarding.draft ||= { name: '', title: T.titleDefault, avatar: avatarCfg({}), mascot: { id: T.firstMascot, name: '' } };
   const wrap = h('div', { class: 'onb' }, steps);
   if (step === 0) {
-    const m = h('div', { class: 'hero-m float' }, h('div', { class: 'mascot hop', svg: mascotSvg('loro') }));
-    wrap.append(h('div', { class: 'logo' }, h('small', {}, 'Te damos la bienvenida a'), h('b', {}, 'La Búsqueda del Tesoro'), h('span', { class: 'logo-sub' }, '2º de Primaria')),
+    const m = h('div', { class: 'hero-m float' }, h('div', { class: 'mascot hop', svg: mascotSvg(T.firstMascot) }));
+    wrap.append(h('div', { class: 'logo' }, h('small', {}, 'Te damos la bienvenida a'), h('b', {}, 'La Búsqueda del Tesoro'), h('span', { class: 'logo-sub' }, T.curso)),
       h('div', { class: 'card' }, m,
-        h('p', { class: 'bubble', style: 'font-size:22px' }, '¡Ahoy! Soy Plumas. Vamos a navegar por islas llenas de retos para conquistar el mapa y llenar tu cofre de tesoros.'),
-        h('button', { class: 'pri big-btn', on: { click: () => { sfx('tap'); onboarding(1); } } }, ico('anchor'), '¡Empezar la aventura!')));
+        h('p', { class: 'bubble', style: 'font-size:22px' }, T.say.welcome),
+        // El navegador no deja sonar nada hasta el primer toque: el altavoz permite escucharlo
+        h('button', { class: 'spk', style: 'justify-self:center', 'aria-label': 'Escuchar', svg: SPEAKER_SVG, on: { click: () => speak(T.say.welcome, 'es', true) } }),
+        h('button', { class: 'pri big-btn', on: { click: () => { sfx('tap'); onboarding(1); } } }, ico(T.startIco), '¡Empezar la aventura!')));
     s.append(wrap);
-    setTimeout(() => speak('¡Ahoy! Soy Plumas. Vamos a navegar por islas llenas de retos para conquistar el mapa y llenar tu cofre de tesoros.'), 400);
+    setTimeout(() => speak(T.say.welcome), 400);
     return;
   }
   if (step === 1) {
@@ -415,20 +418,20 @@ function onboarding(step = 0) {
     inp.addEventListener('input', () => { go.disabled = !inp.value.trim(); });
     inp.addEventListener('keydown', e => { if (e.key === 'Enter' && inp.value.trim()) go.click(); });
     const titles = h('div', { class: 'choice' });
-    const drawT = () => titles.replaceChildren(...['Capitán', 'Capitana', 'Grumete'].map(t => h('button', { class: draft.title === t ? 'on' : '', on: { click: () => { draft.title = t; sfx('tap'); drawT(); } } }, t)));
+    const drawT = () => titles.replaceChildren(...T.titles.map(t => h('button', { class: draft.title === t ? 'on' : '', on: { click: () => { draft.title = t; sfx('tap'); drawT(); } } }, t)));
     drawT();
-    wrap.append(h('h1', {}, '¿Cómo te llamas?'), h('div', { class: 'card' }, h('p', { style: 'margin:0' }, 'Escribe tu nombre o tu apodo pirata:'), inp, h('p', { style: 'margin:0' }, '¿Cómo quieres que te llamemos?'), titles,
+    wrap.append(h('h1', {}, '¿Cómo te llamas?'), h('div', { class: 'card' }, h('p', { style: 'margin:0' }, `Escribe tu nombre o tu ${T.avatarDe}:`), inp, h('p', { style: 'margin:0' }, '¿Cómo quieres que te llamemos?'), titles,
       h('div', { class: 'row' }, h('button', { on: { click: () => onboarding(0) } }, '‹ Atrás'), go)));
     s.append(wrap);
-    setTimeout(() => { inp.focus(); speak('¿Cómo te llamas? Escribe tu nombre o tu apodo pirata.'); }, 300);
+    setTimeout(() => { inp.focus(); speak(T.say.askName); }, 300);
     return;
   }
   if (step === 2) {
-    wrap.append(h('h1', {}, '¡Elige tu pirata!'));
+    wrap.append(h('h1', {}, `¡Elige tu ${T.avatar}!`));
     const card = h('div', { class: 'card' });
     card.append(avatarEditorBody(draft.avatar), h('div', { class: 'row' }, h('button', { on: { click: () => onboarding(1) } }, '‹ Atrás'), h('button', { class: 'pri big-btn', on: { click: () => { sfx('tap'); onboarding(3); } } }, '¡Me encanta! ›')));
     wrap.append(card); s.append(wrap);
-    speak('Ahora elige tu pirata. Toca el que más te guste.');
+    speak(T.say.chooseAvatar);
     return;
   }
   if (step === 3) {
@@ -439,14 +442,14 @@ function onboarding(step = 0) {
         persist(true); onboarding.draft = null; sfx('medal'); confetti(200);
         home();
         setTimeout(() => tutorial(), 700);
-      } } }, '¡Zarpar! ⛵')));
+      } } }, T.go)));
     wrap.append(h('h1', {}, 'Elige tu compañero de viaje'), card); s.append(wrap);
     speak('Elige tu compañero de viaje. Puedes ponerle el nombre que quieras.');
   }
 }
 
 // ---------- Elegir pirata ----------
-const TABS = [['pirate', 'Pirata', 'pirates'], ['frame', 'Marco', 'frames'], ['pet', 'Compañero', 'pets']];
+const TABS = [['pirate', T.Avatar, 'pirates'], ['frame', 'Marco', 'frames'], ['pet', 'Compañero', 'pets']];
 
 function avatarEditorBody(cfg) {
   Object.assign(cfg, avatarCfg(cfg));
@@ -464,7 +467,7 @@ function avatarEditorBody(cfg) {
       const look = key === 'pirate' ? avatarSvg({ ...cfg, pirate: it.id, frame: 'ninguno' }, { pet: false })
         : key === 'frame' ? avatarSvg({ ...cfg, frame: it.id }, { pet: false })
         : it.img ? `<img src="${it.img}" alt="" draggable="false">` : '<span class="none">🚫</span>';
-      const label = key === 'pirate' ? `Pirata ${i + 1}` : it.name;
+      const label = key === 'pirate' ? `${T.Avatar} ${i + 1}` : it.name;
       return h('button', { class: (cfg[key] === it.id ? 'on ' : '') + (lock ? 'locked' : ''), 'aria-label': label + (lock ? `, bloqueado: ${lock}` : ''), on: { click: () => {
         if (lock) { sfx('ko'); speak(`Este premio se consigue así: ${lock}.`, 'es', true); return; }
         cfg[key] = it.id; sfx('tap'); draw();
@@ -482,7 +485,7 @@ function avatarEditorBody(cfg) {
 function avatarEditor(back) {
   const s = screen('avatar');
   const cfg = avatarCfg(save.profile.avatar);
-  s.append(h('div', { class: 'onb' }, h('h1', {}, 'Tu pirata'),
+  s.append(h('div', { class: 'onb' }, h('h1', {}, `Tu ${T.avatar}`),
     h('div', { class: 'card' }, avatarEditorBody(cfg),
       h('div', { class: 'row' }, h('button', { on: { click: back } }, 'Cancelar'),
         h('button', { class: 'pri big-btn', on: { click: () => { save.profile.avatar = cfg; persist(); sfx('ok'); back(); } } }, 'Guardar ✓')))));
@@ -495,7 +498,7 @@ function mascotChooser(sel) {
   const draw = () => {
     grid.replaceChildren(...C.mascots.map(m => h('button', { class: sel.id === m.id ? 'on' : '', 'aria-label': `${m.species}, ${m.name}`, on: { click: () => {
       sel.id = m.id; if (!sel.custom) { sel.name = ''; name.value = ''; } name.placeholder = m.name; sfx('tap'); draw();
-      speak(`¡Hola! Soy ${m.name}, ${m.species === 'ballena' || m.species === 'tortuga' ? 'la' : 'el'} ${m.species}.`);
+      speak(`¡Hola! Soy ${m.name}, ${artOf(m)} ${m.species}.`);
     } } }, h('span', { svg: mascotSvg(m.id) }), h('b', {}, m.name), h('small', { class: 'muted' }, m.species))));
   };
   name.addEventListener('input', () => { sel.custom = !!name.value; });
@@ -631,10 +634,10 @@ function parents() {
   // Perfil
   const name = h('input', { value: save.profile.name, maxlength: 14, 'aria-label': 'Nombre' });
   const mname = h('input', { value: save.profile.mascot.name, maxlength: 14, 'aria-label': 'Nombre de la mascota' });
-  wrap.append(h('div', { class: 'card set' }, h('h2', {}, '🏴‍☠️ Perfil'),
+  wrap.append(h('div', { class: 'card set' }, h('h2', {}, `${T.profileEmoji} Perfil`),
     S('Nombre', field(name, () => { if (name.value.trim()) { save.profile.name = name.value.trim(); persist(); } }), true),
-    S('Tratamiento', seg([['Capitán', 'Capitán'], ['Capitana', 'Capitana'], ['Grumete', 'Grumete']], save.profile.title, v => { save.profile.title = v; persist(); }, true), true),
-    S('Pirata', h('button', { class: 'gold', on: { click: () => avatarEditor(parents) } }, 'Editar pirata'), 'center'),
+    S('Tratamiento', seg(T.titles.map(t => [t, t]), save.profile.title, v => { save.profile.title = v; persist(); }, true), true),
+    S(T.Avatar, h('button', { class: 'gold', on: { click: () => avatarEditor(parents) } }, `Editar ${T.avatar}`), 'center'),
     S('Mascota', h('button', { class: 'gold', on: { click: mascotScreen } }, 'Cambiar mascota'), 'center'),
     S('Nombre de la mascota', field(mname, () => { save.profile.mascot.name = mname.value.trim() || mascot().name; mname.value = save.profile.mascot.name; persist(); }), true)));
 
@@ -644,11 +647,11 @@ function parents() {
     S('Copia de seguridad (para guardarla o pasarla a otro móvil)', h('div', { class: 'seg' },
       h('button', { class: 'gold', on: { click: exportBackup } }, '💾 Exportar'),
       h('button', { on: { click: importBackup } }, '📥 Importar copia')), 'center'),
-    S('Borrar el progreso (mantiene nombre y pirata)', h('button', { class: 'pri', on: { click: async () => {
+    S(`Borrar el progreso (mantiene nombre y ${T.avatar})`, h('button', { class: 'pri', on: { click: async () => {
       if (await ask('¿Seguro? Se borrarán estrellas, trofeos, medallas y amigos.', 'Sí, borrar') && await ask('Última confirmación: esto no se puede deshacer.', 'Borrar progreso')) { resetAll(true); sfx('ko'); home(); }
     } } }, 'Borrar progreso'), 'center'),
     S('Empezar desde cero (nuevo jugador)', h('button', { on: { click: async () => {
-      if (await ask('¿Seguro? Se borrará todo, también el nombre y el pirata.', 'Sí, borrar') && await ask('Última confirmación: esto no se puede deshacer.', 'Borrar todo')) { resetAll(false); onboarding(0); }
+      if (await ask(`¿Seguro? Se borrará todo, también el nombre y el ${T.avatar}.`, 'Sí, borrar') && await ask('Última confirmación: esto no se puede deshacer.', 'Borrar todo')) { resetAll(false); onboarding(0); }
     } } }, 'Borrar todo'), 'center')));
   wrap.append(h('div', { class: 'card' }, creditsBody(true)));
   if (!save.settings.pin) wrap.children[0].after(h('p', { class: 'tip', style: 'margin:0' }, '💡 Consejo: crea un PIN de padres en Ajustes para que solo vosotros podáis entrar aquí.'));
@@ -673,17 +676,17 @@ function tutorial() {
   const steps = [
     { text: `¡Hola, ${titleOf()} ${save.profile.name}! Soy ${mascotName()}. Te enseño a jugar. ¡Es muy fácil!`, say: '¡Hola! Te voy a enseñar a jugar. ¡Es muy fácil!',
       art: () => h('div', { class: 'tart tmascot' }, h('div', { class: 'mascot hop', svg: mascotSvg() })) },
-    { text: 'Este es el mapa. Toca una isla y tu barco navegará hasta allí.',
+    { text: T.say.tutoMap,
       art: () => h('div', { class: 'tart tmap', style: `background-image:url(${L.image})` }, h('img', { class: 'tship', src: C.manifest.map.ship, alt: '' }), h('span', { class: 'tfinger' }, '👆')) },
-    { text: 'En cada isla hay un camino de retos. Empieza por el que dice «¡Aquí!».',
+    { text: T.say.tutoPath,
       art: () => h('div', { class: 'tart tpath', style: isl?.bg ? `background-image:url(${isl.bg})` : '' }, node('won', '🍌'), node('won', '🐉'), node('next', '🧀', h('span', { class: 'here-tag' }, '¡Aquí!'))) },
     { text: 'Lee la pregunta y toca la respuesta correcta. ¡Tómate tu tiempo!',
       art: () => h('div', { class: 'tart tq' }, h('div', { class: 'row', style: 'justify-content:center' }, h('b', { class: 'tqq' }, '¿Cuánto es 2 + 3?')),
         h('div', { class: 'opts' }, h('span', { class: 'op' }, '4'), h('span', { class: 'op ok pulse-me' }, '5'), h('span', { class: 'op' }, '6'))) },
     { text: 'Si aciertas, ganas estrellas y plantas tu bandera. Si fallas, ¡no pasa nada! Prueba otra vez.',
-      art: () => h('div', { class: 'tart tstars' }, h('div', { class: 'bigstars' }, h('span', {}, '★'), h('span', {}, '★'), h('span', {}, '★')), node('won', '🏴‍☠️')) },
+      art: () => h('div', { class: 'tart tstars' }, h('div', { class: 'bigstars' }, h('span', {}, '★'), h('span', {}, '★'), h('span', {}, '★')), node('won', T.flagEmoji)) },
     { text: 'Cada reto ganado te da una pieza del tesoro. ¡Llena tu cofre y compáralo con tus amigos!',
-      art: () => h('div', { class: 'tart ttreasure' }, h('span', { class: 'big float', svg: ICON.chest }), h('span', { class: 'tcoins' }, '🪙💎🪙')) }
+      art: () => h('div', { class: 'tart ttreasure' }, h('span', { class: 'big float', svg: ICON.chest }), h('span', { class: 'tcoins' }, T.coinsArt)) }
   ];
   let i = 0;
   const card = h('div', { class: 'card tuto', role: 'dialog', 'aria-label': 'Cómo se juega' });
@@ -701,7 +704,7 @@ function tutorial() {
       h('div', { class: 'steps' }, ...steps.map((_, k) => h('span', { class: k <= i ? 'on' : '' }))),
       h('div', { class: 'erow' },
         i > 0 ? h('button', { 'aria-label': 'Anterior', on: { click: () => { sfx('tap'); i--; draw(); } } }, '‹ Atrás') : null,
-        h('button', { class: 'pri big-btn', on: { click: () => { sfx(last ? 'unlock' : 'tap'); if (last) { close(); confetti(120); speak(phrase('hello')); } else { i++; draw(); } } } }, last ? '¡A jugar! ⚓' : 'Siguiente ›')));
+        h('button', { class: 'pri big-btn', on: { click: () => { sfx(last ? 'unlock' : 'tap'); if (last) { close(); confetti(120); speak(phrase('hello')); } else { i++; draw(); } } } }, last ? T.play : 'Siguiente ›')));
     speak(st.say || st.text);
   };
   document.body.append(modal);
@@ -715,7 +718,7 @@ function creditsBody(inParents = false) {
     h('span', { class: 'heart', svg: ICON.heart }),
     h('h2', {}, 'Créditos'),
     h('p', { style: 'margin:0;font-size:20px' }, 'App desarrollada por ', h('b', {}, 'Nacho Rodríguez'), ', alias ', h('b', {}, '«el papá de Aitana»'), '.'),
-    h('p', { class: 'small muted', style: 'margin:0' }, 'Contenidos basados en el currículo de 2.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Conocimiento del Medio e Inglés.'),
+    h('p', { class: 'small muted', style: 'margin:0' }, T.curriculum),
     h('p', { class: 'small muted', style: 'margin:0' }, 'Tipografías Fredoka y Nunito (SIL Open Font License). Hecha con Capacitor.'),
     h('button', { class: 'gold', style: 'justify-self:center', on: { click: () => {
       const go = () => { location.href = 'mailto:labusquedadeltesoro2primaria@gmail.com?subject=' + encodeURIComponent('La Búsqueda del Tesoro'); };
@@ -731,7 +734,7 @@ function creditsBody(inParents = false) {
     h('p', { class: 'small muted', style: 'margin:0' }, `Versión ${C.manifest.appVersion} · Contenido ${C.manifest.contentVersion}`));
 }
 function credits() {
-  const card = h('div', { class: 'card' }, creditsBody(), h('button', { class: 'pri', on: { click: () => modal.remove() } }, '¡A navegar!'));
+  const card = h('div', { class: 'card' }, creditsBody(), h('button', { class: 'pri', on: { click: () => modal.remove() } }, T.closeCredits));
   const modal = h('div', { class: 'modal', on: { click: e => { if (e.target === modal) modal.remove(); } } }, card);
   document.body.append(modal);
 }

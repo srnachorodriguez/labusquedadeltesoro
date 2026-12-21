@@ -1,0 +1,1680 @@
+{
+ "id": "sociedad",
+ "name": "Planeta de los Mapas",
+ "short": "Sociedad",
+ "emoji": "🏛️",
+ "color": "#c9822b",
+ "description": "El universo y los mapas, el clima y el relieve, la Prehistoria y Roma, Andalucía y la convivencia.",
+ "zones": [
+  {
+   "id": "uni",
+   "name": "Mirador del Universo",
+   "emoji": "🪐",
+   "description": "El sistema solar, la Tierra y sus movimientos, mapas y orientación."
+  },
+  {
+   "id": "pai",
+   "name": "Valle de los Paisajes",
+   "emoji": "🏔️",
+   "description": "El tiempo y el clima, el relieve y los ríos de España y Andalucía."
+  },
+  {
+   "id": "his",
+   "name": "Túnel del Tiempo",
+   "emoji": "⏳",
+   "description": "La Prehistoria, la Edad Antigua y la Hispania romana."
+  },
+  {
+   "id": "and",
+   "name": "Plaza de Andalucía",
+   "emoji": "🏛️",
+   "description": "Provincias, instituciones, patrimonio y cultura de Andalucía."
+  },
+  {
+   "id": "ciu",
+   "name": "Ciudad de la Convivencia",
+   "emoji": "🚦",
+   "description": "Trabajos, dinero, seguridad vial e internet seguro."
+  }
+ ],
+ "levels": [
+  {
+   "id": "s4-uni-1",
+   "zone": "uni",
+   "title": "El sistema solar",
+   "emoji": "☀️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Nuestro sistema solar",
+    "emoji": "📘",
+    "text": "El Sol es una estrella. A su alrededor giran ocho planetas: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.\nTruco: «Mi Viejo Tío Mario Jamás Supo Usar Nada».\nJúpiter es el más grande; Mercurio, el más pequeño y cercano al Sol. Saturno tiene unos anillos muy visibles.\nLa Luna es el satélite de la Tierra."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los planetas desde el Sol",
+     "a": [
+      "Mercurio",
+      "Venus",
+      "Tierra",
+      "Marte"
+     ],
+     "sep": " → ",
+     "e": "Mercurio → Venus → Tierra → Marte"
+    },
+    {
+     "t": "order",
+     "q": "Ordena los planetas desde el Sol",
+     "a": [
+      "Júpiter",
+      "Saturno",
+      "Urano",
+      "Neptuno"
+     ],
+     "sep": " → ",
+     "e": "Júpiter → Saturno → Urano → Neptuno"
+    },
+    {
+     "q": "¿Cuál es el planeta más grande?",
+     "a": "Júpiter",
+     "o": [
+      "Saturno",
+      "Tierra"
+     ]
+    },
+    {
+     "q": "¿Qué planeta está más cerca del Sol?",
+     "a": "Mercurio",
+     "o": [
+      "Venus",
+      "Marte"
+     ]
+    },
+    {
+     "q": "¿Qué es el Sol?",
+     "a": "una estrella",
+     "o": [
+      "un planeta",
+      "un satélite"
+     ]
+    },
+    {
+     "q": "¿Cuál es el satélite de la Tierra?",
+     "a": "la Luna",
+     "o": [
+      "Marte",
+      "el Sol"
+     ]
+    },
+    {
+     "q": "¿Qué planeta es famoso por sus anillos?",
+     "a": "Saturno",
+     "o": [
+      "Mercurio",
+      "Marte"
+     ]
+    },
+    {
+     "q": "¿Qué planeta se llama «el planeta rojo»?",
+     "a": "Marte",
+     "o": [
+      "Venus",
+      "Neptuno"
+     ]
+    },
+    {
+     "q": "¿Cuántos planetas tiene el sistema solar?",
+     "a": "8",
+     "o": [
+      "9",
+      "12"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "La Tierra es el tercer planeta desde el Sol.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "s4-uni-2",
+   "zone": "uni",
+   "title": "Los movimientos de la Tierra",
+   "emoji": "🌍",
+   "reading": {
+    "kind": "ficha",
+    "title": "Rotación y traslación",
+    "emoji": "📘",
+    "text": "Rotación: la Tierra gira sobre sí misma. Tarda 24 horas (un día) y produce el día y la noche.\nTraslación: la Tierra gira alrededor del Sol. Tarda 365 días y 6 horas (un año) y, junto con la inclinación de su eje, produce las estaciones.\nLas fases de la Luna: luna nueva, cuarto creciente, luna llena y cuarto menguante."
+   },
+   "items": [
+    {
+     "q": "¿Qué movimiento produce el día y la noche?",
+     "a": "rotación",
+     "o": [
+      "traslación",
+      "las mareas"
+     ]
+    },
+    {
+     "q": "¿Cuánto tarda la Tierra en dar una vuelta sobre sí misma?",
+     "a": "24 horas",
+     "o": [
+      "365 días",
+      "una semana"
+     ]
+    },
+    {
+     "q": "¿Cuánto tarda la Tierra en dar una vuelta alrededor del Sol?",
+     "a": "un año",
+     "o": [
+      "un día",
+      "un mes"
+     ]
+    },
+    {
+     "q": "¿Qué movimiento, junto con la inclinación del eje, produce las estaciones?",
+     "a": "traslación",
+     "o": [
+      "rotación",
+      "el viento"
+     ],
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena las fases de la Luna",
+     "a": [
+      "luna nueva",
+      "cuarto creciente",
+      "luna llena",
+      "cuarto menguante"
+     ],
+     "sep": " → ",
+     "e": "luna nueva → cuarto creciente → luna llena → cuarto menguante"
+    },
+    {
+     "q": "¿Por qué cada cuatro años hay un año bisiesto?",
+     "a": "para sumar las 6 horas que sobran cada año",
+     "o": [
+      "porque sí",
+      "porque la Luna lo decide"
+     ],
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena las estaciones empezando por la primavera",
+     "a": [
+      "primavera",
+      "verano",
+      "otoño",
+      "invierno"
+     ],
+     "sep": " → ",
+     "e": "primavera → verano → otoño → invierno"
+    },
+    {
+     "t": "tf",
+     "q": "Cuando en España es de día, en otras partes del mundo es de noche.",
+     "a": true
+    },
+    {
+     "q": "¿Por dónde sale el Sol?",
+     "a": "por el este",
+     "o": [
+      "por el oeste",
+      "por el norte"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "La Luna tiene luz propia.",
+     "a": false,
+     "e": "Refleja la luz del Sol."
+    }
+   ]
+  },
+  {
+   "id": "s4-uni-3",
+   "zone": "uni",
+   "title": "Mapas y orientación",
+   "emoji": "🧭",
+   "reading": {
+    "kind": "ficha",
+    "title": "Orientarse",
+    "emoji": "📘",
+    "text": "Los puntos cardinales son norte, sur, este y oeste. El Sol sale por el este y se pone por el oeste.\nLa brújula señala siempre el norte. De noche, la estrella Polar indica el norte.\nUn mapa representa un lugar visto desde arriba y en pequeño; la escala dice cuántas veces se ha reducido. La leyenda explica los símbolos.\nEl globo terráqueo es la forma más fiel de representar la Tierra."
+   },
+   "items": [
+    {
+     "q": "¿Qué instrumento señala el norte?",
+     "a": "la brújula",
+     "o": [
+      "el reloj",
+      "el termómetro"
+     ]
+    },
+    {
+     "q": "¿Por dónde se pone el Sol?",
+     "a": "por el oeste",
+     "o": [
+      "por el este",
+      "por el sur"
+     ]
+    },
+    {
+     "q": "¿Qué estrella indica el norte por la noche?",
+     "a": "la estrella Polar",
+     "o": [
+      "el Sol",
+      "Sirio"
+     ]
+    },
+    {
+     "q": "La parte del mapa que explica los símbolos es la…",
+     "a": "leyenda",
+     "o": [
+      "escala",
+      "brújula"
+     ]
+    },
+    {
+     "q": "La parte del mapa que indica cuánto se ha reducido es la…",
+     "a": "escala",
+     "o": [
+      "leyenda",
+      "rosa de los vientos"
+     ]
+    },
+    {
+     "q": "La representación esférica de la Tierra es el…",
+     "a": "globo terráqueo",
+     "o": [
+      "plano",
+      "atlas"
+     ]
+    },
+    {
+     "q": "Si miras al norte, el este está a tu…",
+     "a": "derecha",
+     "o": [
+      "izquierda",
+      "espalda"
+     ]
+    },
+    {
+     "q": "Un dibujo de tu clase visto desde arriba es un…",
+     "a": "plano",
+     "o": [
+      "globo",
+      "paisaje"
+     ]
+    },
+    {
+     "q": "¿En qué parte de España está Andalucía?",
+     "a": "en el sur",
+     "o": [
+      "en el norte",
+      "en el este"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Los satélites y el GPS nos ayudan hoy a orientarnos.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "s4-pai-1",
+   "zone": "pai",
+   "title": "El tiempo y el clima",
+   "emoji": "🌦️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tiempo y clima",
+    "emoji": "📘",
+    "text": "El tiempo atmosférico es lo que pasa en el cielo un día concreto (hoy llueve). El clima es el tiempo habitual de un lugar durante muchos años.\nInstrumentos: termómetro (temperatura), pluviómetro (lluvia), anemómetro (velocidad del viento), veleta (dirección del viento), barómetro (presión).\nEn casi toda Andalucía el clima es mediterráneo: veranos calurosos y secos, inviernos suaves. En Sierra Nevada es de montaña, y Almería es muy seca."
+   },
+   "items": [
+    {
+     "q": "¿Qué instrumento mide la lluvia?",
+     "a": "pluviómetro",
+     "o": [
+      "termómetro",
+      "veleta"
+     ]
+    },
+    {
+     "q": "¿Qué instrumento indica la dirección del viento?",
+     "a": "veleta",
+     "o": [
+      "pluviómetro",
+      "barómetro"
+     ]
+    },
+    {
+     "q": "¿Qué instrumento mide la velocidad del viento?",
+     "a": "anemómetro",
+     "o": [
+      "termómetro",
+      "barómetro"
+     ]
+    },
+    {
+     "q": "«Hoy en Sevilla llueve» habla del…",
+     "a": "tiempo atmosférico",
+     "o": [
+      "clima",
+      "relieve"
+     ]
+    },
+    {
+     "q": "¿Qué clima tiene casi toda Andalucía?",
+     "a": "mediterráneo",
+     "o": [
+      "polar",
+      "tropical"
+     ]
+    },
+    {
+     "q": "¿Cómo son los veranos con clima mediterráneo?",
+     "a": "calurosos y secos",
+     "o": [
+      "fríos y lluviosos",
+      "con nieve"
+     ]
+    },
+    {
+     "q": "¿Qué provincia andaluza es la más seca?",
+     "a": "Almería",
+     "o": [
+      "Cádiz",
+      "Málaga"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada instrumento con lo que mide",
+     "p": [
+      [
+       "termómetro",
+       "temperatura"
+      ],
+      [
+       "pluviómetro",
+       "lluvia"
+      ],
+      [
+       "anemómetro",
+       "viento"
+      ],
+      [
+       "barómetro",
+       "presión"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El clima es el tiempo de un solo día.",
+     "a": false,
+     "e": "El clima es el tiempo habitual durante muchos años."
+    },
+    {
+     "q": "En Grazalema (Cádiz) llueve…",
+     "a": "mucho, es de los sitios más lluviosos de España",
+     "o": [
+      "nunca",
+      "solo arena"
+     ],
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "s4-pai-2",
+   "zone": "pai",
+   "title": "El relieve de España",
+   "emoji": "⛰️",
+   "reading": {
+    "kind": "ficha",
+    "title": "España",
+    "emoji": "📘",
+    "text": "En el centro de España está la Meseta Central, rodeada de montañas.\nCordilleras: Pirineos, Cordillera Cantábrica, Sistema Ibérico, Sistema Central, Montes de Toledo, Sierra Morena y Cordilleras Béticas.\nEl pico más alto de la Península es el Mulhacén (3479 m), en Sierra Nevada. El más alto de España es el Teide (Tenerife).\nEspaña limita con Francia, Andorra y Portugal, y la rodean el mar Cantábrico, el océano Atlántico y el mar Mediterráneo. Tiene dos archipiélagos: Baleares y Canarias."
+   },
+   "items": [
+    {
+     "q": "¿Qué hay en el centro de España?",
+     "a": "la Meseta Central",
+     "o": [
+      "el mar",
+      "un desierto"
+     ]
+    },
+    {
+     "q": "¿Cuál es el pico más alto de la Península?",
+     "a": "Mulhacén",
+     "o": [
+      "Teide",
+      "Aneto"
+     ]
+    },
+    {
+     "q": "¿Dónde está el Teide?",
+     "a": "en Tenerife (Canarias)",
+     "o": [
+      "en Sierra Nevada",
+      "en Mallorca"
+     ]
+    },
+    {
+     "q": "¿Qué cordillera separa España de Francia?",
+     "a": "los Pirineos",
+     "o": [
+      "Sierra Morena",
+      "el Sistema Central"
+     ]
+    },
+    {
+     "q": "¿Qué mar baña el norte de España?",
+     "a": "Cantábrico",
+     "o": [
+      "Mediterráneo",
+      "Negro"
+     ]
+    },
+    {
+     "q": "¿Con qué país limita España al oeste?",
+     "a": "Portugal",
+     "o": [
+      "Francia",
+      "Italia"
+     ]
+    },
+    {
+     "q": "¿Cómo se llaman los dos archipiélagos de España?",
+     "a": "Baleares y Canarias",
+     "o": [
+      "Azores y Madeira",
+      "Malvinas y Cíes"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué es un archipiélago?",
+     "a": "un grupo de islas",
+     "o": [
+      "una montaña",
+      "un río largo"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El Mulhacén está en Andalucía.",
+     "a": true,
+     "e": "Está en Sierra Nevada, en Granada."
+    },
+    {
+     "q": "¿Qué mar baña el este de España?",
+     "a": "Mediterráneo",
+     "o": [
+      "Cantábrico",
+      "Báltico"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4-pai-3",
+   "zone": "pai",
+   "title": "Relieve y ríos de Andalucía",
+   "emoji": "🏞️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Andalucía",
+    "emoji": "📘",
+    "text": "Andalucía tiene tres grandes zonas: al norte, Sierra Morena; en el centro, la Depresión (valle) del Guadalquivir; al sur y este, las Cordilleras Béticas, con Sierra Nevada.\nRíos: el Guadalquivir es el más largo, pasa por Jaén, Córdoba y Sevilla y desemboca en el Atlántico, en Sanlúcar de Barrameda. Otros: Genil, Guadalete, Tinto, Odiel, Guadiana, Guadalhorce, Almanzora.\nCostas: atlántica (Huelva y Cádiz) y mediterránea (Cádiz, Málaga, Granada y Almería). El estrecho de Gibraltar separa Europa de África."
+   },
+   "items": [
+    {
+     "q": "¿Qué sierra está al norte de Andalucía?",
+     "a": "Sierra Morena",
+     "o": [
+      "Sierra Nevada",
+      "los Pirineos"
+     ]
+    },
+    {
+     "q": "¿Qué río pasa por Córdoba y Sevilla?",
+     "a": "Guadalquivir",
+     "o": [
+      "Ebro",
+      "Tajo"
+     ]
+    },
+    {
+     "q": "¿Dónde desemboca el Guadalquivir?",
+     "a": "en el océano Atlántico",
+     "o": [
+      "en el Mediterráneo",
+      "en el Cantábrico"
+     ]
+    },
+    {
+     "q": "¿Qué estrecho separa Europa de África?",
+     "a": "Gibraltar",
+     "o": [
+      "Magallanes",
+      "Bósforo"
+     ]
+    },
+    {
+     "q": "¿Qué provincias tienen costa atlántica?",
+     "a": "Huelva y Cádiz",
+     "o": [
+      "Jaén y Córdoba",
+      "Granada y Almería"
+     ]
+    },
+    {
+     "q": "¿Cuál es el principal afluente del Guadalquivir?",
+     "a": "Genil",
+     "o": [
+      "Tinto",
+      "Odiel"
+     ]
+    },
+    {
+     "q": "El río Tinto, de aguas rojizas, está en…",
+     "a": "Huelva",
+     "o": [
+      "Almería",
+      "Jaén"
+     ]
+    },
+    {
+     "q": "Entre Sierra Morena y las Béticas está…",
+     "a": "la Depresión del Guadalquivir",
+     "o": [
+      "la Meseta Central",
+      "el desierto de Tabernas"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Jaén tiene costa.",
+     "a": false,
+     "e": "Jaén, Córdoba y Sevilla son provincias de interior."
+    },
+    {
+     "q": "¿En qué pueblo de Cádiz desemboca el Guadalquivir?",
+     "a": "Sanlúcar de Barrameda",
+     "o": [
+      "Tarifa",
+      "Ronda"
+     ],
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "s4-his-1",
+   "zone": "his",
+   "title": "Las edades de la historia",
+   "emoji": "📜",
+   "reading": {
+    "kind": "ficha",
+    "title": "La línea del tiempo",
+    "emoji": "📘",
+    "text": "La historia se divide en edades: Prehistoria, Edad Antigua, Edad Media, Edad Moderna y Edad Contemporánea (la nuestra).\nLa Prehistoria termina con la invención de la escritura.\nUn siglo son 100 años y se escribe con números romanos: estamos en el siglo XXI.\nLas fuentes históricas nos cuentan el pasado: orales (relatos de los abuelos), escritas (documentos) y materiales (edificios, objetos)."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena las edades de la historia",
+     "a": [
+      "Prehistoria",
+      "Edad Antigua",
+      "Edad Media",
+      "Edad Moderna",
+      "Edad Contemporánea"
+     ],
+     "sep": " → ",
+     "e": "Prehistoria → Edad Antigua → Edad Media → Edad Moderna → Edad Contemporánea"
+    },
+    {
+     "q": "¿Qué invento marca el final de la Prehistoria?",
+     "a": "la escritura",
+     "o": [
+      "la rueda",
+      "el fuego"
+     ]
+    },
+    {
+     "q": "¿Cuántos años tiene un siglo?",
+     "a": "100",
+     "o": [
+      "10",
+      "1000"
+     ]
+    },
+    {
+     "q": "¿En qué siglo vivimos?",
+     "a": "XXI",
+     "o": [
+      "XX",
+      "XIX"
+     ]
+    },
+    {
+     "q": "¿Cuántos años tiene una década?",
+     "a": "10",
+     "o": [
+      "100",
+      "50"
+     ]
+    },
+    {
+     "q": "Lo que te cuenta tu abuela de cuando era pequeña es una fuente…",
+     "a": "oral",
+     "o": [
+      "escrita",
+      "material"
+     ]
+    },
+    {
+     "q": "Una moneda romana encontrada en un campo es una fuente…",
+     "a": "material",
+     "o": [
+      "oral",
+      "escrita"
+     ]
+    },
+    {
+     "q": "Un libro antiguo es una fuente…",
+     "a": "escrita",
+     "o": [
+      "oral",
+      "material"
+     ]
+    },
+    {
+     "q": "¿En qué edad vivimos ahora?",
+     "a": "Edad Contemporánea",
+     "o": [
+      "Edad Media",
+      "Prehistoria"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Los historiadores estudian el pasado a través de las fuentes.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "s4-his-2",
+   "zone": "his",
+   "title": "La Prehistoria",
+   "emoji": "🦣",
+   "reading": {
+    "kind": "ficha",
+    "title": "Paleolítico, Neolítico y Metales",
+    "emoji": "📘",
+    "text": "Paleolítico: eran nómadas, cazaban, pescaban y recolectaban; tallaban la piedra y descubrieron el fuego. Pintaban en cuevas, como en la Cueva de Nerja (Málaga).\nNeolítico: se hicieron sedentarios, inventaron la agricultura y la ganadería, pulían la piedra y fabricaban cerámica.\nEdad de los Metales: trabajaron el cobre, el bronce y el hierro. En Andalucía destacan los dólmenes de Antequera (Patrimonio de la Humanidad) y el poblado de Los Millares (Almería)."
+   },
+   "items": [
+    {
+     "q": "En el Paleolítico, las personas eran…",
+     "a": "nómadas",
+     "o": [
+      "sedentarias",
+      "astronautas"
+     ]
+    },
+    {
+     "q": "¿En qué etapa se inventó la agricultura?",
+     "a": "Neolítico",
+     "o": [
+      "Paleolítico",
+      "Edad Media"
+     ]
+    },
+    {
+     "q": "¿Qué gran descubrimiento hicieron en el Paleolítico?",
+     "a": "el fuego",
+     "o": [
+      "el hierro",
+      "la escritura"
+     ]
+    },
+    {
+     "q": "Los dólmenes de Antequera son de…",
+     "a": "la Prehistoria",
+     "o": [
+      "la Edad Media",
+      "la época romana"
+     ]
+    },
+    {
+     "q": "¿En qué provincia está el poblado prehistórico de Los Millares?",
+     "a": "Almería",
+     "o": [
+      "Huelva",
+      "Córdoba"
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena las etapas de la Prehistoria",
+     "a": [
+      "Paleolítico",
+      "Neolítico",
+      "Edad de los Metales"
+     ],
+     "sep": " → ",
+     "e": "Paleolítico → Neolítico → Edad de los Metales"
+    },
+    {
+     "q": "Vivir siempre en el mismo lugar es ser…",
+     "a": "sedentario",
+     "o": [
+      "nómada",
+      "cazador"
+     ]
+    },
+    {
+     "q": "¿Qué metal se usó primero?",
+     "a": "cobre",
+     "o": [
+      "hierro",
+      "aluminio"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "En el Neolítico domesticaron animales como ovejas y cabras.",
+     "a": true
+    },
+    {
+     "q": "Las pinturas en las paredes de las cuevas se llaman pinturas…",
+     "a": "rupestres",
+     "o": [
+      "romanas",
+      "digitales"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4-his-3",
+   "zone": "his",
+   "title": "Los pueblos antiguos",
+   "emoji": "🏺",
+   "reading": {
+    "kind": "ficha",
+    "title": "Íberos, celtas y colonizadores",
+    "emoji": "📘",
+    "text": "En la Edad Antigua vivían en la península los íberos (en el sur y el este) y los celtas (en el centro y el norte).\nEn el sur estuvo el reino de Tartessos, famoso por su riqueza en metales.\nLlegaron pueblos colonizadores del Mediterráneo: fenicios (fundaron Gadir, la actual Cádiz, una de las ciudades más antiguas de Europa), griegos y cartagineses.\nLa Dama de Baza es una escultura íbera encontrada en Granada."
+   },
+   "items": [
+    {
+     "q": "¿Qué pueblo fundó Gadir, la actual Cádiz?",
+     "a": "los fenicios",
+     "o": [
+      "los romanos",
+      "los celtas"
+     ]
+    },
+    {
+     "q": "¿Qué reino antiguo del sur era famoso por sus metales?",
+     "a": "Tartessos",
+     "o": [
+      "Atlántida",
+      "Castilla"
+     ]
+    },
+    {
+     "q": "¿Dónde vivían los íberos?",
+     "a": "en el sur y el este de la península",
+     "o": [
+      "en América",
+      "en el norte de Europa"
+     ],
+     "wide": true
+    },
+    {
+     "q": "La Dama de Baza es una escultura…",
+     "a": "íbera",
+     "o": [
+      "romana",
+      "moderna"
+     ]
+    },
+    {
+     "q": "¿Cuál de estos fue un pueblo colonizador?",
+     "a": "los griegos",
+     "o": [
+      "los íberos",
+      "los celtas"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Cádiz es una de las ciudades más antiguas de Europa.",
+     "a": true
+    },
+    {
+     "q": "Los pueblos colonizadores llegaron por el mar…",
+     "a": "Mediterráneo",
+     "o": [
+      "Cantábrico",
+      "Báltico"
+     ]
+    },
+    {
+     "q": "¿Para qué venían los colonizadores?",
+     "a": "a comerciar",
+     "o": [
+      "a esquiar",
+      "de vacaciones"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada pueblo con su dato",
+     "p": [
+      [
+       "fenicios",
+       "Gadir"
+      ],
+      [
+       "íberos",
+       "Dama de Baza"
+      ],
+      [
+       "Tartessos",
+       "metales"
+      ]
+     ]
+    },
+    {
+     "q": "Los celtas vivían sobre todo en…",
+     "a": "el centro y el norte",
+     "o": [
+      "el sur y las islas",
+      "África"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4-his-4",
+   "zone": "his",
+   "title": "La Hispania romana",
+   "emoji": "🏛️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Roma en Andalucía",
+    "emoji": "📘",
+    "text": "Los romanos conquistaron la península y la llamaron Hispania. El sur se llamó Bética.\nNos dejaron el latín (de donde viene el español), el derecho, calzadas, puentes, acueductos, teatros y anfiteatros.\nEn Andalucía hay restos romanos muy importantes: Itálica (Santiponce, Sevilla), donde nacieron los emperadores Trajano y Adriano; el puente romano de Córdoba; Baelo Claudia (Tarifa) y el teatro romano de Málaga.\nEl Imperio romano cayó con las invasiones de los pueblos bárbaros, como los visigodos."
+   },
+   "items": [
+    {
+     "q": "¿Cómo llamaron los romanos a la península?",
+     "a": "Hispania",
+     "o": [
+      "Bética",
+      "Al-Ándalus"
+     ]
+    },
+    {
+     "q": "¿Cómo se llamaba la provincia romana del sur?",
+     "a": "Bética",
+     "o": [
+      "Galia",
+      "Lusitania"
+     ]
+    },
+    {
+     "q": "¿De qué lengua viene el español?",
+     "a": "del latín",
+     "o": [
+      "del griego",
+      "del inglés"
+     ]
+    },
+    {
+     "q": "¿En qué ciudad romana nacieron Trajano y Adriano?",
+     "a": "Itálica",
+     "o": [
+      "Roma",
+      "Gadir"
+     ]
+    },
+    {
+     "q": "¿Dónde está Baelo Claudia?",
+     "a": "en Tarifa (Cádiz)",
+     "o": [
+      "en Jaén",
+      "en Almería"
+     ]
+    },
+    {
+     "q": "¿Para qué servían los acueductos?",
+     "a": "para llevar agua",
+     "o": [
+      "para jugar",
+      "para luchar"
+     ]
+    },
+    {
+     "q": "Los caminos que construyeron los romanos se llaman…",
+     "a": "calzadas",
+     "o": [
+      "autovías",
+      "senderos"
+     ]
+    },
+    {
+     "q": "¿Qué pueblo llegó tras la caída del Imperio romano?",
+     "a": "los visigodos",
+     "o": [
+      "los fenicios",
+      "los íberos"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "En Córdoba hay un puente romano sobre el Guadalquivir.",
+     "a": true
+    },
+    {
+     "q": "En un anfiteatro romano se celebraban…",
+     "a": "espectáculos y luchas de gladiadores",
+     "o": [
+      "misas",
+      "clases"
+     ],
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "s4-and-1",
+   "zone": "and",
+   "title": "Provincias de Andalucía y España",
+   "emoji": "🗺️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Organización del territorio",
+    "emoji": "📘",
+    "text": "España se organiza en 17 comunidades autónomas y 2 ciudades autónomas (Ceuta y Melilla). Hay 50 provincias.\nAndalucía es una comunidad autónoma con 8 provincias: Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla. Su capital es Sevilla.\nCada provincia tiene municipios (pueblos y ciudades), gobernados por un ayuntamiento con un alcalde o alcaldesa."
+   },
+   "items": [
+    {
+     "q": "¿Cuántas provincias tiene Andalucía?",
+     "a": "8",
+     "o": [
+      "6",
+      "10"
+     ]
+    },
+    {
+     "q": "¿Cuál es la capital de Andalucía?",
+     "a": "Sevilla",
+     "o": [
+      "Granada",
+      "Málaga"
+     ]
+    },
+    {
+     "q": "¿Cuántas comunidades autónomas tiene España?",
+     "a": "17",
+     "o": [
+      "8",
+      "50"
+     ]
+    },
+    {
+     "q": "¿Cuáles son las ciudades autónomas de España?",
+     "a": "Ceuta y Melilla",
+     "o": [
+      "Madrid y Barcelona",
+      "Cádiz y Huelva"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Quién gobierna un municipio?",
+     "a": "el ayuntamiento",
+     "o": [
+      "el rey",
+      "el colegio"
+     ]
+    },
+    {
+     "q": "¿Cuál de estas NO es una provincia andaluza?",
+     "a": "Badajoz",
+     "o": [
+      "Jaén",
+      "Huelva"
+     ]
+    },
+    {
+     "q": "¿Cuántas provincias tiene España?",
+     "a": "50",
+     "o": [
+      "17",
+      "8"
+     ]
+    },
+    {
+     "q": "La persona que preside el ayuntamiento es…",
+     "a": "el alcalde o la alcaldesa",
+     "o": [
+      "el presidente del Gobierno",
+      "el director"
+     ],
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada monumento con su provincia",
+     "p": [
+      [
+       "Alhambra",
+       "Granada"
+      ],
+      [
+       "Mezquita",
+       "Córdoba"
+      ],
+      [
+       "Giralda",
+       "Sevilla"
+      ],
+      [
+       "Alcazaba",
+       "Almería"
+      ]
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Andalucía es la comunidad autónoma con más habitantes de España.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "s4-and-2",
+   "zone": "and",
+   "title": "Instituciones y Estatuto",
+   "emoji": "⚖️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cómo nos organizamos",
+    "emoji": "📘",
+    "text": "La Constitución de 1978 es la ley más importante de España. El jefe del Estado es el rey.\nAndalucía se rige por su Estatuto de Autonomía. Sus instituciones forman la Junta de Andalucía: el Parlamento (hace las leyes andaluzas), el presidente o presidenta y el Consejo de Gobierno.\nEl Día de Andalucía es el 28 de febrero. La bandera es verde y blanca, y el himno empieza «La bandera blanca y verde…». Blas Infante es considerado el padre de la patria andaluza."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es la ley más importante de España?",
+     "a": "la Constitución",
+     "o": [
+      "el Estatuto",
+      "una ordenanza"
+     ]
+    },
+    {
+     "q": "¿Qué ley propia tiene Andalucía?",
+     "a": "el Estatuto de Autonomía",
+     "o": [
+      "la Constitución",
+      "el reglamento del cole"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué día se celebra el Día de Andalucía?",
+     "a": "28 de febrero",
+     "o": [
+      "6 de diciembre",
+      "12 de octubre"
+     ]
+    },
+    {
+     "q": "¿De qué colores es la bandera de Andalucía?",
+     "a": "verde y blanca",
+     "o": [
+      "roja y amarilla",
+      "azul y blanca"
+     ]
+    },
+    {
+     "q": "¿Quién hace las leyes de Andalucía?",
+     "a": "el Parlamento de Andalucía",
+     "o": [
+      "el ayuntamiento",
+      "el rey"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se llama el conjunto de instituciones que gobiernan Andalucía?",
+     "a": "Junta de Andalucía",
+     "o": [
+      "Diputación de España",
+      "Consejo escolar"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿A quién se considera el padre de la patria andaluza?",
+     "a": "Blas Infante",
+     "o": [
+      "Federico García Lorca",
+      "Trajano"
+     ]
+    },
+    {
+     "q": "¿En qué año se aprobó la Constitución española?",
+     "a": "1978",
+     "o": [
+      "1492",
+      "2020"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "En España, las personas mayores de edad votan para elegir a sus representantes.",
+     "a": true
+    },
+    {
+     "q": "¿Quién es el jefe del Estado en España?",
+     "a": "el rey",
+     "o": [
+      "el alcalde",
+      "el presidente de la Junta"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4-and-3",
+   "zone": "and",
+   "title": "Patrimonio y cultura andaluza",
+   "emoji": "💃",
+   "reading": {
+    "kind": "ficha",
+    "title": "Nuestro patrimonio",
+    "emoji": "📘",
+    "text": "El patrimonio son los bienes naturales y culturales que heredamos y debemos cuidar.\nEl flamenco es Patrimonio Cultural Inmaterial de la Humanidad: cante, toque (guitarra) y baile.\nEl pueblo gitano, presente en Andalucía desde hace más de 500 años, ha aportado mucho a nuestra cultura, como al flamenco. El 22 de noviembre es el Día de los Gitanos Andaluces.\nTradiciones: la Semana Santa, las ferias, el Rocío, los carnavales de Cádiz, las cruces de mayo, los patios de Córdoba."
+   },
+   "items": [
+    {
+     "q": "¿Qué arte andaluz es Patrimonio de la Humanidad?",
+     "a": "el flamenco",
+     "o": [
+      "la ópera",
+      "el ballet"
+     ]
+    },
+    {
+     "q": "¿Qué partes tiene el flamenco?",
+     "a": "cante, toque y baile",
+     "o": [
+      "solo canto",
+      "pintura y escultura"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué carnaval andaluz es muy famoso por sus chirigotas?",
+     "a": "el de Cádiz",
+     "o": [
+      "el de Jaén",
+      "el de Huelva"
+     ]
+    },
+    {
+     "q": "La fiesta de los patios llenos de flores es típica de…",
+     "a": "Córdoba",
+     "o": [
+      "Almería",
+      "Huelva"
+     ]
+    },
+    {
+     "q": "¿Qué es el patrimonio?",
+     "a": "los bienes que heredamos y debemos cuidar",
+     "o": [
+      "el dinero del banco",
+      "un tipo de comida"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Qué día se celebra el Día de los Gitanos Andaluces?",
+     "a": "22 de noviembre",
+     "o": [
+      "28 de febrero",
+      "1 de enero"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El pueblo gitano ha aportado mucho a la cultura andaluza.",
+     "a": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada tradición con su ciudad",
+     "p": [
+      [
+       "Feria de Abril",
+       "Sevilla"
+      ],
+      [
+       "Carnaval",
+       "Cádiz"
+      ],
+      [
+       "Patios",
+       "Córdoba"
+      ]
+     ]
+    },
+    {
+     "q": "La romería del Rocío se celebra en…",
+     "a": "Almonte (Huelva)",
+     "o": [
+      "Ronda (Málaga)",
+      "Úbeda (Jaén)"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Respetar las costumbres de otras culturas nos enriquece a todos.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "s4-ciu-1",
+   "zone": "ciu",
+   "title": "Trabajos y sectores",
+   "emoji": "👩‍🌾",
+   "reading": {
+    "kind": "ficha",
+    "title": "Los sectores económicos",
+    "emoji": "📘",
+    "text": "Sector primario: obtiene recursos de la naturaleza (agricultura, ganadería, pesca, minería). En Andalucía, el olivar de Jaén y los invernaderos de Almería.\nSector secundario: transforma las materias primas en productos (fábricas, construcción).\nSector terciario: ofrece servicios (turismo, comercio, sanidad, educación, transporte). Es el que más trabajo da en Andalucía."
+   },
+   "items": [
+    {
+     "q": "La agricultura pertenece al sector…",
+     "a": "primario",
+     "o": [
+      "secundario",
+      "terciario"
+     ]
+    },
+    {
+     "q": "Una fábrica de aceite pertenece al sector…",
+     "a": "secundario",
+     "o": [
+      "primario",
+      "terciario"
+     ]
+    },
+    {
+     "q": "Un médico trabaja en el sector…",
+     "a": "terciario",
+     "o": [
+      "primario",
+      "secundario"
+     ]
+    },
+    {
+     "q": "¿Qué provincia es famosa por sus olivares?",
+     "a": "Jaén",
+     "o": [
+      "Cádiz",
+      "Huelva"
+     ]
+    },
+    {
+     "q": "Los invernaderos de verduras son típicos de…",
+     "a": "Almería",
+     "o": [
+      "Córdoba",
+      "Jaén"
+     ]
+    },
+    {
+     "q": "El turismo pertenece al sector…",
+     "a": "terciario",
+     "o": [
+      "primario",
+      "secundario"
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada trabajo con su sector",
+     "p": [
+      [
+       "pescador",
+       "primario"
+      ],
+      [
+       "obrero de una fábrica",
+       "secundario"
+      ],
+      [
+       "maestra",
+       "terciario"
+      ]
+     ]
+    },
+    {
+     "q": "La pesca pertenece al sector…",
+     "a": "primario",
+     "o": [
+      "secundario",
+      "terciario"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "El sector que más empleo da en Andalucía es el de servicios.",
+     "a": true
+    },
+    {
+     "q": "Transformar el trigo en pan es una actividad del sector…",
+     "a": "secundario",
+     "o": [
+      "primario",
+      "terciario"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4-ciu-2",
+   "zone": "ciu",
+   "title": "El dinero y el consumo responsable",
+   "emoji": "🪙",
+   "reading": {
+    "kind": "ficha",
+    "title": "Usar bien el dinero",
+    "emoji": "📘",
+    "text": "El dinero sirve para intercambiar bienes y servicios. Se puede pagar en efectivo (billetes y monedas), con tarjeta o con el móvil.\nIngresos: el dinero que entra. Gastos: el que sale. Ahorro: lo que guardamos.\nAntes de comprar, piensa: ¿lo necesito o solo lo deseo? Comparar precios y no malgastar es consumir de forma responsable.\nLa publicidad intenta convencernos de comprar: hay que pensar con calma."
+   },
+   "items": [
+    {
+     "q": "El dinero que guardamos para el futuro es…",
+     "a": "ahorro",
+     "o": [
+      "gasto",
+      "deuda"
+     ]
+    },
+    {
+     "q": "El dinero que se recibe por trabajar es un…",
+     "a": "ingreso",
+     "o": [
+      "gasto",
+      "regalo"
+     ]
+    },
+    {
+     "q": "Comprar una entrada de cine es un…",
+     "a": "gasto",
+     "o": [
+      "ingreso",
+      "ahorro"
+     ]
+    },
+    {
+     "q": "Antes de comprar algo conviene preguntarse…",
+     "a": "¿lo necesito de verdad?",
+     "o": [
+      "¿es el más caro?",
+      "¿lo anuncian en la tele?"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "La publicidad siempre dice toda la verdad sobre un producto.",
+     "a": false,
+     "e": "Intenta convencernos; hay que pensar con calma."
+    },
+    {
+     "q": "¿Qué es consumir de forma responsable?",
+     "a": "comprar lo necesario y sin malgastar",
+     "o": [
+      "comprar todo lo que ves",
+      "tirar lo que no usas"
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cuál NO es una forma de pagar?",
+     "a": "con una sonrisa",
+     "o": [
+      "en efectivo",
+      "con tarjeta"
+     ]
+    },
+    {
+     "q": "Si ahorras 2 € cada semana durante 10 semanas, tendrás…",
+     "a": "20 €",
+     "o": [
+      "12 €",
+      "2 €"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Comparar precios antes de comprar ayuda a ahorrar.",
+     "a": true
+    },
+    {
+     "q": "Una necesidad básica es…",
+     "a": "la comida",
+     "o": [
+      "un videojuego",
+      "unas zapatillas de marca"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4-ciu-3",
+   "zone": "ciu",
+   "title": "Seguridad vial",
+   "emoji": "🚦",
+   "reading": {
+    "kind": "ficha",
+    "title": "Moverse con seguridad",
+    "emoji": "📘",
+    "text": "Como peatones: cruzar por el paso de cebra, mirar a ambos lados, respetar los semáforos y caminar por la acera.\nEn bici o patinete: casco, luces y timbre; ir por el carril bici.\nEn coche: cinturón siempre y, si mides menos de 1,35 m, sistema de retención infantil (silla o alzador).\nSeñales: las redondas rojas prohíben, las triangulares avisan de un peligro, las azules informan u obligan."
+   },
+   "items": [
+    {
+     "q": "¿Por dónde debes cruzar la calle?",
+     "a": "por el paso de cebra",
+     "o": [
+      "por donde quieras",
+      "entre los coches"
+     ]
+    },
+    {
+     "q": "Si el semáforo de peatones está en rojo…",
+     "a": "esperas",
+     "o": [
+      "cruzas corriendo",
+      "cierras los ojos"
+     ]
+    },
+    {
+     "q": "¿Qué debes llevar siempre al ir en bici?",
+     "a": "casco",
+     "o": [
+      "chanclas",
+      "auriculares"
+     ]
+    },
+    {
+     "q": "En el coche, siempre debes llevar…",
+     "a": "el cinturón abrochado",
+     "o": [
+      "la ventanilla abierta",
+      "los pies en el asiento"
+     ],
+     "wide": true
+    },
+    {
+     "q": "Las señales triangulares…",
+     "a": "avisan de un peligro",
+     "o": [
+      "prohíben",
+      "informan de un hotel"
+     ]
+    },
+    {
+     "q": "Las señales redondas con borde rojo…",
+     "a": "prohíben algo",
+     "o": [
+      "avisan de un peligro",
+      "indican una gasolinera"
+     ]
+    },
+    {
+     "q": "¿Por dónde deben caminar los peatones?",
+     "a": "por la acera",
+     "o": [
+      "por la carretera",
+      "por el carril bici"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Antes de cruzar hay que mirar a la izquierda y a la derecha.",
+     "a": true
+    },
+    {
+     "q": "Una ciudad con carriles bici y buen transporte público tiene una movilidad…",
+     "a": "sostenible",
+     "o": [
+      "peligrosa",
+      "ruidosa"
+     ]
+    },
+    {
+     "t": "tf",
+     "q": "Se puede jugar a la pelota en la carretera si no viene ningún coche.",
+     "a": false
+    }
+   ]
+  },
+  {
+   "id": "s4-ciu-4",
+   "zone": "ciu",
+   "title": "Internet seguro",
+   "emoji": "💻",
+   "reading": {
+    "kind": "ficha",
+    "title": "Navegar con seguridad",
+    "emoji": "📘",
+    "text": "En internet, nunca compartas datos personales (dirección, teléfono, contraseñas, fotos) con desconocidos.\nUsa contraseñas difíciles y no las cuentes, salvo a tu familia.\nSi algo te hace sentir mal o alguien te molesta (ciberacoso), cuéntaselo enseguida a un adulto de confianza.\nNo todo lo que hay en internet es verdad: compara con otras fuentes.\nTrata a los demás con respeto también en internet, y descansa de las pantallas."
+   },
+   "items": [
+    {
+     "q": "Si un desconocido te pide tu dirección por internet…",
+     "a": "no se la das y avisas a un adulto",
+     "o": [
+      "se la das",
+      "le mandas una foto"
+     ],
+     "wide": true
+    },
+    {
+     "q": "Una buena contraseña es…",
+     "a": "larga y difícil de adivinar",
+     "o": [
+      "tu nombre",
+      "1234"
+     ]
+    },
+    {
+     "q": "Si alguien te insulta por internet, debes…",
+     "a": "contárselo a un adulto de confianza",
+     "o": [
+      "insultarle también",
+      "callártelo"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Todo lo que aparece en internet es verdad.",
+     "a": false
+    },
+    {
+     "t": "tf",
+     "q": "Hay que tratar a los demás con respeto también en internet.",
+     "a": true
+    },
+    {
+     "q": "Molestar o humillar a alguien por internet se llama…",
+     "a": "ciberacoso",
+     "o": [
+      "ciberjuego",
+      "navegación"
+     ]
+    },
+    {
+     "q": "¿Qué datos NO debes compartir en internet?",
+     "a": "tu dirección y tu teléfono",
+     "o": [
+      "tu color favorito",
+      "tu libro preferido"
+     ],
+     "wide": true
+    },
+    {
+     "q": "Para comprobar si una noticia es cierta, conviene…",
+     "a": "compararla con otras fuentes",
+     "o": [
+      "creérsela sin más",
+      "compartirla rápido"
+     ],
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Es bueno descansar de las pantallas cada cierto tiempo.",
+     "a": true
+    },
+    {
+     "q": "Si una página te pide descargar algo raro, lo mejor es…",
+     "a": "preguntar a un adulto",
+     "o": [
+      "descargarlo",
+      "darle a todo que sí"
+     ]
+    }
+   ]
+  }
+ ]
+}

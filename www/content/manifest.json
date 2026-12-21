@@ -1,6 +1,6 @@
 {
   "info": "Índice del contenido. Para añadir una isla nueva: crea su JSON en content/islands/, añádela aquí y dale una posición en cada imagen de map.layouts (coordenadas en píxeles de la imagen; s = tamaño relativo de la isla, que sirve para colocar el cartel, las banderas, la zona táctil y el puerto del barco). Sube contentVersion. El progreso se guarda por id de nivel: nunca cambies los id existentes.",
-  "appVersion": "1.0.1",
+  "appVersion": "1.0.2",
   "contentVersion": "2026.12.3",
   "mascots": "content/mascots.json",
   "avatar": "content/avatar.json",
@@ -10,25 +10,29 @@
       "id": "lengua",
       "file": "content/islands/lengua.json",
       "art": "book",
-      "bg": "img/islands/lengua.webp"
+      "bg": "img/islands/lengua.webp",
+      "bgH": "img/islands/lengua-h.webp"
     },
     {
       "id": "mates",
       "file": "content/islands/mates.json",
       "art": "numbers",
-      "bg": "img/islands/mates.webp"
+      "bg": "img/islands/mates.webp",
+      "bgH": "img/islands/mates-h.webp"
     },
     {
       "id": "ciencias",
       "file": "content/islands/ciencias.json",
       "art": "jungle",
-      "bg": "img/islands/ciencias.webp"
+      "bg": "img/islands/ciencias.webp",
+      "bgH": "img/islands/ciencias-h.webp"
     },
     {
       "id": "ingles",
       "file": "content/islands/ingles.json",
       "art": "tower",
-      "bg": "img/islands/ingles.webp"
+      "bg": "img/islands/ingles.webp",
+      "bgH": "img/islands/ingles-h.webp"
     }
   ],
   "map": {
@@ -206,5 +210,6 @@
   "friends": {
     "info": "Dirección de la página amigo.html de la web (carpeta docs, publicada con GitHub Pages), por ejemplo https://USUARIO.github.io/REPO/amigo.html. Si está vacía, el enlace compartido usa labusqueda://, que WhatsApp no deja tocar.",
     "linkBase": "https://labusquedadeltesoro.com/amigo.html"
-  }
+  },
+  "treasureBgH": "img/islands/tesoro-h.webp"
 }

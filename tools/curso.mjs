@@ -10,10 +10,9 @@ import { fileURLToPath } from 'node:url';
 export const root = fileURLToPath(new URL('..', import.meta.url));
 const www = join(root, 'www');
 
-// Lo que es solo de 2º y no se copia a los otros cursos. Mientras 4º no tenga todo su contenido
-// y sus ilustraciones, se copian content/ e img/ de 2º y lo de cursos/4 se pone encima.
-// Cuando esté completo, se añaden aquí 'content' e 'img' para que el APK de 4º no los lleve.
-const SOLO_2 = ['audio'];
+// Carpetas de www que son solo de 2º y no se copian a los otros cursos: cada curso trae
+// en cursos/N su propio contenido (content/), sus ilustraciones (img/) y sus voces (audio/).
+const SOLO_2 = ['audio', 'img', 'content'];
 
 /** Curso pedido: argumento (2, 4, --curso 4, curso=4) o variable CURSO. Por defecto 2. */
 export function cursoArg(argv = process.argv.slice(2)) {

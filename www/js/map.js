@@ -1,9 +1,11 @@
 // Mapa: imagen ilustrada de fondo (content/manifest.json → map.layouts) y, encima, una capa SVG animada
-// con carteles, banderas de conquista, nubes, gaviotas, destellos y el barco pirata que navega.
+// con carteles, banderas de conquista, nubes, gaviotas, destellos y el barco pirata que navega
+// (en 4º: estrellas que titilan, estrellas fugaces y la nave espacial).
 import { C, islandStats } from './content.js';
 import { save, persist } from './store.js';
 import { sfx } from './audio.js';
 import { esc } from './util.js';
+import { T, ESPACIO } from './tema.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 export const TREASURE = 'tesoro';
@@ -20,7 +22,9 @@ const LOCAL = {
 function shipMarkup() {
   const w = layout.shipWidth || 200, hgt = w * (C.manifest.map.shipRatio || 1);
   if (!C.manifest.map.ship) return '';
-  return `<g class="bob"><ellipse cx="0" cy="-4" rx="${w * .42}" ry="${w * .07}" fill="#063d6b" opacity=".3"/>
+  const shadow = ESPACIO ? `<ellipse cx="0" cy="-${hgt * .45}" rx="${w * .55}" ry="${hgt * .5}" fill="url(#shipglow)"/>`
+    : `<ellipse cx="0" cy="-4" rx="${w * .42}" ry="${w * .07}" fill="#063d6b" opacity=".3"/>`;
+  return `<g class="bob">${shadow}
     <image href="${esc(C.manifest.map.ship)}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
 }
 
@@ -53,6 +57,19 @@ function cloud(i, y, s) {
     <g transform="scale(${s})"><ellipse cx="60" cy="34" rx="56" ry="24" fill="#fff"/><ellipse cx="104" cy="22" rx="44" ry="32" fill="#fff"/><ellipse cx="146" cy="38" rx="40" ry="20" fill="#fff"/><ellipse cx="100" cy="44" rx="80" ry="14" fill="#e3f2ff"/></g></g>`;
 }
 
+// Espacio (4º): estrellas que titilan y estrellas fugaces en lugar de destellos del agua, nubes y gaviotas
+function twinkles(W, H) {
+  let out = '';
+  for (let i = 0; i < 22; i++) {
+    const x = (i * 397 % 1000) / 1000 * W, y = (i * 613 % 1000) / 1000 * H, r = 7 + (i % 3) * 4;
+    out += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><path class="twk" style="animation-delay:${-(i * .61) % 4}s" d="M0 ${-r * 2}Q${r * .3} ${-r * .3} ${r * 2} 0Q${r * .3} ${r * .3} 0 ${r * 2}Q${-r * .3} ${r * .3} ${-r * 2} 0Q${-r * .3} ${-r * .3} 0 ${-r * 2}Z"/></g>`;
+  }
+  return out;
+}
+function shootingStar(x, y, s, d) {
+  return `<g transform="translate(${x} ${y}) scale(${s})"><g class="shoot" style="animation-delay:${d}s"><path d="M0 0L170 -70" stroke="url(#tailG)" stroke-width="7" stroke-linecap="round"/><circle r="8" fill="#fff8d6"/></g></g>`;
+}
+
 function gull(x, y, s, d) {
   return `<g class="gull" style="animation-delay:${d}s" transform="translate(${x} ${y}) scale(${s})"><path class="wing" d="M-22 0Q-11 -12 0 0Q11 -12 22 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
 }
@@ -66,7 +83,7 @@ function ribbon(id, label, sub, done, aria) {
     <path d="M${hw + 26} 8L${hw - 6} 8L${hw - 6} ${h - 6}L${hw + 26} ${h - 6}L${hw + 12} ${(h + 2) / 2}Z" class="rb-end"/>
     <rect x="${-hw}" y="0" width="${w}" height="${h}" rx="20" class="rb"/>
     <rect x="${-hw + 7}" y="7" width="${w - 14}" height="${h - 14}" rx="14" class="rb-in"/>
-    <text x="0" y="45" text-anchor="middle" class="plt">${esc(label)}</text>
+    <text x="0" y="45" text-anchor="middle" class="plt"${label.length > 15 ? ` textLength="${w - 34}" lengthAdjust="spacingAndGlyphs"` : ''}>${esc(label)}</text>
     <text x="0" y="80" text-anchor="middle" class="pls">${esc(sub)}</text></g>`;
 }
 
@@ -89,9 +106,9 @@ function islandGroup(id) {
     if (done) flags += `<g transform="translate(0 ${LOCAL.medal.y})"><circle r="70" fill="url(#mglow)" class="shine"/><circle r="40" fill="#fff6c8" stroke="#e0a400" stroke-width="5"/><text y="17" text-anchor="middle" font-size="48">${esc(C.treasure.medals[id]?.emoji || '🏅')}</text></g>`;
   }
   const pieces = Object.values(save.progress).filter(x => x.won).length;
-  const label = isTreasure ? 'Isla del Tesoro' : (isl.short || isl.name);
-  const sub = isTreasure ? `🪙 ${pieces} ${pieces === 1 ? 'pieza' : 'piezas'}` : `🏆 ${st.won}/${st.total}`;
-  const aria = isTreasure ? 'Isla del Tesoro: tus trofeos, medallas y amigos' : `${isl.name}: ${st.won} de ${st.total} niveles conquistados`;
+  const label = isTreasure ? T.treasurePlace : (isl.short || isl.name);
+  const sub = isTreasure ? `${T.coinEmoji} ${pieces} ${pieces === 1 ? 'pieza' : 'piezas'}` : `🏆 ${st.won}/${st.total}`;
+  const aria = isTreasure ? `${T.treasurePlace}: tus trofeos, medallas y amigos` : `${isl.name}: ${st.won} de ${st.total} niveles conquistados`;
   const { hit } = LOCAL;
   labels.push(ribbon(id, label, sub, done));
   return `<g class="isle${done ? ' done' : ''}${isTreasure ? ' tr' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="${esc(aria)}" transform="translate(${p.x} ${p.y}) scale(${p.s})">
@@ -116,22 +133,25 @@ export function renderMap(container, onOpen) {
   const isles = ids.map(islandGroup).join('');
   const debug = /[?&]mapa\b/.test(location.search);
   const dbg = debug ? ids.map(id => { const a = anchor(id); return `<g opacity=".55" transform="translate(${a.x} ${a.y})">${shipMarkup()}</g><circle cx="${a.x}" cy="${a.y}" r="10" fill="red"/>`; }).join('') : '';
-  container.innerHTML = `<svg id="mapsvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="group" aria-label="Mapa de las islas">
+  container.innerHTML = `<svg id="mapsvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="group" aria-label="${T.map}">
     <defs>
       <linearGradient id="hullG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8743c"/><stop offset="1" stop-color="#6e3d17"/></linearGradient>
       <linearGradient id="sailG" x1="0" x2="1"><stop offset="0" stop-color="#fffdf3"/><stop offset=".7" stop-color="#f6ead0"/><stop offset="1" stop-color="#e2d0a6"/></linearGradient>
+      <radialGradient id="shipglow"><stop offset="0" stop-color="#9ff3ff" stop-opacity=".45"/><stop offset="1" stop-color="#9ff3ff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="tailG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff8d6"/><stop offset="1" stop-color="#fff8d6" stop-opacity="0"/></linearGradient>
       <radialGradient id="mglow"><stop offset="0" stop-color="#fff3a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
     </defs>
-    <rect width="${W}" height="${H}" fill="#1f9ad8"/>
+    <rect width="${W}" height="${H}" fill="${ESPACIO ? '#141a46' : '#1f9ad8'}"/>
     <image href="${esc(layout.image)}" width="${W}" height="${H}" preserveAspectRatio="none"/>
-    <g class="glints">${glints}</g>
+    ${ESPACIO ? `<g class="twinkles">${twinkles(W, H)}</g>` : `<g class="glints">${glints}</g>`}
     ${isles}
     <g id="wake"></g>
     ${dbg}
     <g id="ship">${shipMarkup()}</g>
     <g class="labels">${labels.join('')}</g>
-    <g class="gulls">${gull(W * .3, H * .18, 1.2 * sc, 0)}${gull(W * .36, H * .2, .9 * sc, -.4)}${gull(W * .72, H * .56, 1 * sc, -.8)}</g>
-    <g class="clouds">${cloud(0, H * .08, 1.2 * sc)}${cloud(1, H * .42, .9 * sc)}${cloud(2, H * .78, 1.1 * sc)}</g>
+    ${ESPACIO ? `<g class="shoots">${shootingStar(W * .82, H * .2, 1.3 * sc, 0)}${shootingStar(W * .3, H * .55, sc, -4)}${shootingStar(W * .7, H * .8, 1.1 * sc, -8)}</g>`
+    : `<g class="gulls">${gull(W * .3, H * .18, 1.2 * sc, 0)}${gull(W * .36, H * .2, .9 * sc, -.4)}${gull(W * .72, H * .56, 1 * sc, -.8)}</g>
+    <g class="clouds">${cloud(0, H * .08, 1.2 * sc)}${cloud(1, H * .42, .9 * sc)}${cloud(2, H * .78, 1.1 * sc)}</g>`}
   </svg>`;
   svgEl = container.querySelector('svg');
   svgEl.style.setProperty('--W', `${W}px`);
@@ -185,7 +205,12 @@ function water() {
 
 function seaRoute(a, b) {
   const g = water();
-  if (!g) return [a, b];
+  if (!g) {
+    if (!ESPACIO) return [a, b];
+    // En el espacio no hay costas: la nave vuela en un arco suave
+    const dx = b.x - a.x, dy = b.y - a.y, k = .18;
+    return [a, { x: (a.x + b.x) / 2 - dy * k, y: (a.y + b.y) / 2 + dx * k }, b];
+  }
   const { cell, cols, rows, free } = g;
   const idx = p => Math.min(rows - 1, Math.max(0, Math.floor(p.y / cell))) * cols + Math.min(cols - 1, Math.max(0, Math.floor(p.x / cell)));
   const ctr = i => ({ x: (i % cols + .5) * cell, y: (Math.floor(i / cols) + .5) * cell });

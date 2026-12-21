@@ -73,7 +73,7 @@ for (const [name, L] of Object.entries(m.map?.layouts || {})) {
   }
 }
 if (!m.map?.layouts) errors.push('manifest: falta map.layouts');
-for (const f of [m.map?.ship, m.treasureBg, ...m.islands.map(i => i.bg), ...mascots.mascots.map(x => x.img)].filter(Boolean))
+for (const f of [m.map?.ship, m.treasureBg, m.treasureBgH, ...m.islands.flatMap(i => [i.bg, i.bgH]), ...Object.values(m.map?.layouts || {}).map(l => l.image), ...mascots.mascots.map(x => x.img)].filter(Boolean))
   if (!existsSync(at(f))) errors.push(`falta la imagen www/${f}`);
 warns.forEach(x => console.warn('⚠️ ', x));
 if (errors.length) { errors.forEach(x => console.error('❌', x)); console.error(`\n${errors.length} errores.`); process.exit(1); }

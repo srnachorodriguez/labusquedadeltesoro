@@ -3,7 +3,9 @@
 import { native } from './platform.js';
 import { today } from './util.js';
 
-const KEY = 'tesoro-pirata-save';
+// Cada curso guarda su partida aparte (en la web, /jugar y /jugar4 comparten el almacenamiento del navegador)
+export const CURSO = document.documentElement.dataset.curso || '2';
+const KEY = CURSO === '2' ? 'tesoro-pirata-save' : `tesoro-pirata-save-${CURSO}`;
 export const SAVE_SCHEMA = 1;
 
 const DEFAULT = () => ({

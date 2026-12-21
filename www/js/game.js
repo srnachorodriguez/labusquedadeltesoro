@@ -1,6 +1,7 @@
 // Motor de niveles: lectura previa, 8 tipos de ejercicio, estrellas, trofeo y medalla.
 import { h, shuffle, sleep, starsEl, SPEAKER_SVG, uniq } from './util.js';
 import { C, buildRound, pieceFor, islandStats } from './content.js';
+import { T } from './tema.js';
 import { save, persist, recordResult, addMiss } from './store.js';
 import { speak, stop, sfx } from './audio.js';
 import { vibrate } from './platform.js';
@@ -23,7 +24,7 @@ export function playLevel(screen, level, nav) {
   S.dots = h('div', { class: 'dots', 'aria-hidden': 'true' });
   const readBtn = level.reading ? h('button', { class: 'ghost round', 'aria-label': 'Volver a leer el texto', svg: ICON.scroll, on: { click: () => showReading(true) } }) : null;
   const bar = h('div', { class: 'bar' },
-    h('button', { class: 'ghost round backbtn', 'aria-label': 'Volver a la isla', svg: ICON.back, on: { click: () => { stop(); nav.island(isl.id); } } }),
+    h('button', { class: 'ghost round backbtn', 'aria-label': `Volver ${T.toThePlace}`, svg: ICON.back, on: { click: () => { stop(); nav.island(isl.id); } } }),
     h('span', { class: 'ttl' }, `${level.emoji || ''} ${level.title}`), readBtn, voiceBtn, S.dots);
   S.card = h('div', { class: 'card qcard', 'aria-live': 'polite' });
   S.bubble = h('div', { class: 'bubble' }, phrase('start'));
@@ -308,15 +309,15 @@ function end() {
     card.append(h('p', {}, 'Necesitas acertar 6 de cada 10 para plantar tu bandera. ¡Inténtalo otra vez!'));
   }
   if (medal) {
-    const m = C.treasure.medals[isl.id] || { emoji: '🏅', name: 'Medalla de la isla' };
+    const m = C.treasure.medals[isl.id] || { emoji: '🏅', name: `Medalla ${T.ofThePlace}` };
     card.append(h('div', { class: 'trophy-big' }, m.emoji), h('p', {}, h('b', {}, `¡Has conquistado ${isl.name}! ${m.name}`)));
   }
-  for (const u of unlocks) card.append(h('p', { class: 'tip good' }, `🎁 ¡Nuevo premio para tu pirata: ${u.name}! Póntelo tocando tu retrato en el mapa.`));
+  for (const u of unlocks) card.append(h('p', { class: 'tip good' }, `🎁 ¡Nuevo premio para tu ${T.avatar}: ${u.name}! Póntelo tocando tu retrato en el mapa.`));
   const next = isl.levels[level.index + 1];
   const row = h('div', { class: 'erow' },
     h('button', { on: { click: () => { modal.remove(); playLevel(S.nav.screen(level), level, S.nav); } } }, h('span', { class: 'ic', svg: ICON.retry }), 'Repetir'),
     stars && next ? h('button', { class: 'pri', on: { click: () => { modal.remove(); playLevel(S.nav.screen(next), next, S.nav); } } }, 'Siguiente nivel ›') : null,
-    h('button', { class: stars && next ? '' : 'pri', on: { click: () => { modal.remove(); S.nav.island(isl.id); } } }, 'Volver a la isla'));
+    h('button', { class: stars && next ? '' : 'pri', on: { click: () => { modal.remove(); S.nav.island(isl.id); } } }, `Volver ${T.toThePlace}`));
   card.append(row);
   document.body.append(modal);
 

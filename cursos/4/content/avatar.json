@@ -1,0 +1,234 @@
+{
+  "info": "Galería de exploradores de 4º. 'pirates' (se llama así en el código): personajes elegibles (img cuerpo entero, face retrato redondo). 'frames' y 'pets': premios. 'unlock' puede ser {\"medal\":\"planeta\"} o {\"trophies\":N}. El orden importa: el código de tesoro guarda la posición.",
+  "default": {
+    "pirate": "vega",
+    "frame": "ninguno",
+    "pet": "ninguno"
+  },
+  "pirates": [
+    {
+      "id": "vega",
+      "img": "img/exploradores/vega.webp",
+      "face": "img/exploradores/vega-cara.webp",
+      "size": [
+        440,
+        743
+      ],
+      "shoulder": [
+        110,
+        282
+      ]
+    },
+    {
+      "id": "orion",
+      "img": "img/exploradores/orion.webp",
+      "face": "img/exploradores/orion-cara.webp",
+      "size": [
+        440,
+        831
+      ],
+      "shoulder": [
+        110,
+        315
+      ]
+    },
+    {
+      "id": "nova",
+      "img": "img/exploradores/nova.webp",
+      "face": "img/exploradores/nova-cara.webp",
+      "size": [
+        440,
+        740
+      ],
+      "shoulder": [
+        110,
+        281
+      ]
+    },
+    {
+      "id": "kai",
+      "img": "img/exploradores/kai.webp",
+      "face": "img/exploradores/kai-cara.webp",
+      "size": [
+        440,
+        817
+      ],
+      "shoulder": [
+        110,
+        310
+      ]
+    },
+    {
+      "id": "luna",
+      "img": "img/exploradores/luna.webp",
+      "face": "img/exploradores/luna-cara.webp",
+      "size": [
+        440,
+        788
+      ],
+      "shoulder": [
+        110,
+        299
+      ]
+    },
+    {
+      "id": "samir",
+      "img": "img/exploradores/samir.webp",
+      "face": "img/exploradores/samir-cara.webp",
+      "size": [
+        440,
+        825
+      ],
+      "shoulder": [
+        110,
+        313
+      ]
+    },
+    {
+      "id": "estela",
+      "img": "img/exploradores/estela.webp",
+      "face": "img/exploradores/estela-cara.webp",
+      "size": [
+        440,
+        792
+      ],
+      "shoulder": [
+        110,
+        300
+      ]
+    },
+    {
+      "id": "bruno",
+      "img": "img/exploradores/bruno.webp",
+      "face": "img/exploradores/bruno-cara.webp",
+      "size": [
+        440,
+        825
+      ],
+      "shoulder": [
+        110,
+        313
+      ]
+    },
+    {
+      "id": "alba",
+      "img": "img/exploradores/alba.webp",
+      "face": "img/exploradores/alba-cara.webp",
+      "size": [
+        440,
+        806
+      ],
+      "shoulder": [
+        110,
+        306
+      ]
+    },
+    {
+      "id": "izan",
+      "img": "img/exploradores/izan.webp",
+      "face": "img/exploradores/izan-cara.webp",
+      "size": [
+        440,
+        852
+      ],
+      "shoulder": [
+        110,
+        323
+      ]
+    },
+    {
+      "id": "yasmin",
+      "img": "img/exploradores/yasmin.webp",
+      "face": "img/exploradores/yasmin-cara.webp",
+      "size": [
+        440,
+        802
+      ],
+      "shoulder": [
+        110,
+        304
+      ]
+    },
+    {
+      "id": "teo",
+      "img": "img/exploradores/teo.webp",
+      "face": "img/exploradores/teo-cara.webp",
+      "size": [
+        440,
+        837
+      ],
+      "shoulder": [
+        110,
+        318
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "ninguno",
+      "name": "Sin marco"
+    },
+    {
+      "id": "lengua",
+      "name": "Marco de las Letras",
+      "img": "img/premios/marco-lengua.webp",
+      "unlock": {
+        "medal": "lengua"
+      }
+    },
+    {
+      "id": "mates",
+      "name": "Marco de los Números",
+      "img": "img/premios/marco-mates.webp",
+      "unlock": {
+        "medal": "mates"
+      }
+    },
+    {
+      "id": "ciencias",
+      "name": "Marco de la Naturaleza",
+      "img": "img/premios/marco-ciencias.webp",
+      "unlock": {
+        "medal": "ciencias"
+      }
+    },
+    {
+      "id": "sociedad",
+      "name": "Marco de los Mapas",
+      "img": "img/premios/marco-sociedad.webp",
+      "unlock": {
+        "medal": "sociedad"
+      }
+    },
+    {
+      "id": "ingles",
+      "name": "Marco del Inglés",
+      "img": "img/premios/marco-ingles.webp",
+      "unlock": {
+        "medal": "ingles"
+      }
+    }
+  ],
+  "pets": [
+    {
+      "id": "ninguno",
+      "name": "Nadie"
+    },
+    {
+      "id": "robot",
+      "name": "Mini robot",
+      "img": "img/premios/robot.webp",
+      "unlock": {
+        "trophies": 10
+      }
+    },
+    {
+      "id": "estrella",
+      "name": "Estrellita",
+      "img": "img/premios/estrella.webp",
+      "unlock": {
+        "trophies": 20
+      }
+    }
+  ]
+}

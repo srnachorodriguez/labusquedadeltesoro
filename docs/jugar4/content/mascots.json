@@ -1,0 +1,136 @@
+{
+  "info": "Compañeros de viaje de 4º (espacio). 'art' es el artículo de la especie para el saludo («Soy Lunita, la gata lunar»). En las frases, {name} es el nombre del niño o niña.",
+  "mascots": [
+    {
+      "id": "chispa",
+      "name": "Chispa",
+      "species": "robot",
+      "art": "el",
+      "img": "img/mascots/chispa.webp"
+    },
+    {
+      "id": "cosmo",
+      "name": "Cosmo",
+      "species": "perro astronauta",
+      "art": "el",
+      "img": "img/mascots/cosmo.webp"
+    },
+    {
+      "id": "lunita",
+      "name": "Lunita",
+      "species": "gata lunar",
+      "art": "la",
+      "img": "img/mascots/lunita.webp"
+    },
+    {
+      "id": "pulsar",
+      "name": "Púlsar",
+      "species": "extraterrestre",
+      "art": "el",
+      "img": "img/mascots/pulsar.webp"
+    },
+    {
+      "id": "cometa",
+      "name": "Cometa",
+      "species": "dragón espacial",
+      "art": "el",
+      "img": "img/mascots/cometa.webp"
+    },
+    {
+      "id": "polvo",
+      "name": "Polvo",
+      "species": "pulpo espacial",
+      "art": "el",
+      "img": "img/mascots/polvo.webp"
+    },
+    {
+      "id": "galax",
+      "name": "Galax",
+      "species": "pingüino astronauta",
+      "art": "el",
+      "img": "img/mascots/galax.webp"
+    },
+    {
+      "id": "astra",
+      "name": "Astra",
+      "species": "estrella",
+      "art": "la",
+      "img": "img/mascots/astra.webp"
+    },
+    {
+      "id": "nebula",
+      "name": "Nébula",
+      "species": "zorrita de las nebulosas",
+      "art": "la",
+      "img": "img/mascots/nebula.webp"
+    }
+  ],
+  "phrases": {
+    "hello": [
+      "¡Hola, {name}! ¿Listo para despegar?",
+      "¡Hola, {name}! Las estrellas nos esperan.",
+      "¡Qué alegría verte, {name}!"
+    ],
+    "start": [
+      "¡Vamos allá!",
+      "¡Motores en marcha!",
+      "¡A por el tesoro!",
+      "¡Tú puedes!"
+    ],
+    "ok": [
+      "¡Muy bien!",
+      "¡Genial!",
+      "¡Fantástico!",
+      "¡Así se hace!",
+      "¡Eres un crack!",
+      "¡Correcto!",
+      "¡Bravo!",
+      "¡Lo has clavado!",
+      "¡Estupendo!",
+      "¡Bien hecho, cadete!"
+    ],
+    "ko": [
+      "¡Casi! Mira la explicación.",
+      "No pasa nada, así se aprende.",
+      "¡Uy! La próxima la aciertas.",
+      "Tranquilo, vamos a verlo juntos.",
+      "Equivocarse también es aprender."
+    ],
+    "streak": [
+      "¡Tres seguidas! ¡Qué racha!",
+      "¡Imparable!",
+      "¡Vas como un cohete!"
+    ],
+    "read": [
+      "Lee con calma. Si quieres, pulsa el altavoz.",
+      "Primero leemos y luego jugamos.",
+      "Lee despacio, como un buen comandante."
+    ],
+    "win": [
+      "¡Nivel conquistado!",
+      "¡Bandera plantada!",
+      "¡Otra zona para tu mapa de las estrellas!"
+    ],
+    "perfect": [
+      "¡Tres estrellas! ¡Perfecto!",
+      "¡Sin fallos! ¡Eres increíble!"
+    ],
+    "almost": [
+      "¡Casi lo tienes! Vuelve a intentarlo.",
+      "Un poquito más y lo consigues."
+    ],
+    "trophy": [
+      "¡Has ganado una pieza del tesoro!",
+      "¡Mira qué tesoro has conseguido!"
+    ],
+    "medal": [
+      "¡Has conquistado todo el planeta! ¡Medalla especial!"
+    ],
+    "rest": [
+      "¡Hora de descansar, cadete! Mañana seguimos."
+    ],
+    "unlock": [
+      "¡Nueva pieza para tu explorador!"
+    ]
+  }
+}
