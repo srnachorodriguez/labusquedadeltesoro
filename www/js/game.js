@@ -29,7 +29,7 @@ export function playLevel(screen, level, nav) {
   S.bubble = h('div', { class: 'bubble' }, phrase('start'));
   S.mascot = h('div', { class: 'mascot', svg: mascotSvg() });
   const buddy = h('aside', { class: 'buddy' }, S.mascot, S.bubble);
-  screen.append(h('div', { class: 'wrap' }, bar, h('div', { class: 'stage' }, S.card, buddy)));
+  screen.append(h('div', { class: 'wrap play' }, bar, h('div', { class: 'stage' }, S.card, buddy)));
   drawDots();
   if (level.reading) showReading(false); else question();
 }
