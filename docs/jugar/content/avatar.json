@@ -1,30 +1,226 @@
 {
-  "info": "Galería de piratas ilustrados. 'pirates': personajes elegibles (img cuerpo entero, face retrato redondo). 'frames' y 'pets': premios que se ponen alrededor o al lado del pirata. 'unlock' puede ser {\"medal\":\"isla\"} o {\"trophies\":N}. El orden importa: el código de tesoro guarda la posición.",
-  "default": { "pirate": "marina", "frame": "ninguno", "pet": "ninguno" },
-  "pirates": [
-    { "id": "marina", "img": "img/piratas/marina.webp", "face": "img/piratas/marina-cara.webp" },
-    { "id": "leo", "img": "img/piratas/leo.webp", "face": "img/piratas/leo-cara.webp" },
-    { "id": "nala", "img": "img/piratas/nala.webp", "face": "img/piratas/nala-cara.webp" },
-    { "id": "kenji", "img": "img/piratas/kenji.webp", "face": "img/piratas/kenji-cara.webp" },
-    { "id": "lucia", "img": "img/piratas/lucia.webp", "face": "img/piratas/lucia-cara.webp" },
-    { "id": "omar", "img": "img/piratas/omar.webp", "face": "img/piratas/omar-cara.webp" },
-    { "id": "sofia", "img": "img/piratas/sofia.webp", "face": "img/piratas/sofia-cara.webp" },
-    { "id": "dani", "img": "img/piratas/dani.webp", "face": "img/piratas/dani-cara.webp" },
-    { "id": "valentina", "img": "img/piratas/valentina.webp", "face": "img/piratas/valentina-cara.webp" },
-    { "id": "hugo", "img": "img/piratas/hugo.webp", "face": "img/piratas/hugo-cara.webp" },
-    { "id": "amira", "img": "img/piratas/amira.webp", "face": "img/piratas/amira-cara.webp" },
-    { "id": "mateo", "img": "img/piratas/mateo.webp", "face": "img/piratas/mateo-cara.webp" }
-  ],
-  "frames": [
-    { "id": "ninguno", "name": "Sin marco" },
-    { "id": "lengua", "name": "Marco de las Letras", "img": "img/premios/marco-lengua.webp", "unlock": { "medal": "lengua" } },
-    { "id": "mates", "name": "Marco de los Números", "img": "img/premios/marco-mates.webp", "unlock": { "medal": "mates" } },
-    { "id": "ciencias", "name": "Marco de la Naturaleza", "img": "img/premios/marco-ciencias.webp", "unlock": { "medal": "ciencias" } },
-    { "id": "ingles", "name": "Marco del Inglés", "img": "img/premios/marco-ingles.webp", "unlock": { "medal": "ingles" } }
-  ],
-  "pets": [
-    { "id": "ninguno", "name": "Nadie" },
-    { "id": "loro", "name": "Lorito", "img": "img/premios/loro.webp", "unlock": { "trophies": 10 } },
-    { "id": "mono", "name": "Monito", "img": "img/premios/mono.webp", "unlock": { "trophies": 20 } }
-  ]
+ "info": "Galería de piratas ilustrados. 'pirates': personajes elegibles (img cuerpo entero, face retrato redondo). 'frames' y 'pets': premios que se ponen alrededor o al lado del pirata. 'unlock' puede ser {\"medal\":\"isla\"} o {\"trophies\":N}. El orden importa: el código de tesoro guarda la posición. 'size' es el tamaño de la imagen del pirata y 'shoulder' el punto (en píxeles de esa imagen) donde se posa el loro.",
+ "default": {
+  "pirate": "marina",
+  "frame": "ninguno",
+  "pet": "ninguno"
+ },
+ "pirates": [
+  {
+   "id": "marina",
+   "img": "img/piratas/marina.webp",
+   "face": "img/piratas/marina-cara.webp",
+   "size": [
+    440,
+    703
+   ],
+   "shoulder": [
+    110,
+    275
+   ]
+  },
+  {
+   "id": "leo",
+   "img": "img/piratas/leo.webp",
+   "face": "img/piratas/leo-cara.webp",
+   "size": [
+    440,
+    758
+   ],
+   "shoulder": [
+    115,
+    302
+   ]
+  },
+  {
+   "id": "nala",
+   "img": "img/piratas/nala.webp",
+   "face": "img/piratas/nala-cara.webp",
+   "size": [
+    440,
+    739
+   ],
+   "shoulder": [
+    125,
+    300
+   ]
+  },
+  {
+   "id": "kenji",
+   "img": "img/piratas/kenji.webp",
+   "face": "img/piratas/kenji-cara.webp",
+   "size": [
+    440,
+    736
+   ],
+   "shoulder": [
+    110,
+    288
+   ]
+  },
+  {
+   "id": "lucia",
+   "img": "img/piratas/lucia.webp",
+   "face": "img/piratas/lucia-cara.webp",
+   "size": [
+    440,
+    711
+   ],
+   "shoulder": [
+    112,
+    296
+   ]
+  },
+  {
+   "id": "omar",
+   "img": "img/piratas/omar.webp",
+   "face": "img/piratas/omar-cara.webp",
+   "size": [
+    440,
+    738
+   ],
+   "shoulder": [
+    95,
+    298
+   ]
+  },
+  {
+   "id": "sofia",
+   "img": "img/piratas/sofia.webp",
+   "face": "img/piratas/sofia-cara.webp",
+   "size": [
+    440,
+    723
+   ],
+   "shoulder": [
+    125,
+    290
+   ]
+  },
+  {
+   "id": "dani",
+   "img": "img/piratas/dani.webp",
+   "face": "img/piratas/dani-cara.webp",
+   "size": [
+    440,
+    756
+   ],
+   "shoulder": [
+    108,
+    305
+   ]
+  },
+  {
+   "id": "valentina",
+   "img": "img/piratas/valentina.webp",
+   "face": "img/piratas/valentina-cara.webp",
+   "size": [
+    440,
+    719
+   ],
+   "shoulder": [
+    125,
+    305
+   ]
+  },
+  {
+   "id": "hugo",
+   "img": "img/piratas/hugo.webp",
+   "face": "img/piratas/hugo-cara.webp",
+   "size": [
+    440,
+    812
+   ],
+   "shoulder": [
+    100,
+    328
+   ]
+  },
+  {
+   "id": "amira",
+   "img": "img/piratas/amira.webp",
+   "face": "img/piratas/amira-cara.webp",
+   "size": [
+    440,
+    799
+   ],
+   "shoulder": [
+    90,
+    322
+   ]
+  },
+  {
+   "id": "mateo",
+   "img": "img/piratas/mateo.webp",
+   "face": "img/piratas/mateo-cara.webp",
+   "size": [
+    440,
+    758
+   ],
+   "shoulder": [
+    95,
+    318
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "id": "ninguno",
+   "name": "Sin marco"
+  },
+  {
+   "id": "lengua",
+   "name": "Marco de las Letras",
+   "img": "img/premios/marco-lengua.webp",
+   "unlock": {
+    "medal": "lengua"
+   }
+  },
+  {
+   "id": "mates",
+   "name": "Marco de los Números",
+   "img": "img/premios/marco-mates.webp",
+   "unlock": {
+    "medal": "mates"
+   }
+  },
+  {
+   "id": "ciencias",
+   "name": "Marco de la Naturaleza",
+   "img": "img/premios/marco-ciencias.webp",
+   "unlock": {
+    "medal": "ciencias"
+   }
+  },
+  {
+   "id": "ingles",
+   "name": "Marco del Inglés",
+   "img": "img/premios/marco-ingles.webp",
+   "unlock": {
+    "medal": "ingles"
+   }
+  }
+ ],
+ "pets": [
+  {
+   "id": "ninguno",
+   "name": "Nadie"
+  },
+  {
+   "id": "loro",
+   "name": "Lorito",
+   "img": "img/premios/loro.webp",
+   "unlock": {
+    "trophies": 10
+   }
+  },
+  {
+   "id": "mono",
+   "name": "Monito",
+   "img": "img/premios/mono.webp",
+   "unlock": {
+    "trophies": 20
+   }
+  }
+ ]
 }

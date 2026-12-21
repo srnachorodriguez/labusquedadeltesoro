@@ -454,10 +454,10 @@ button.chip:active{transform:scale(.95);box-shadow:inset 0 2px 3px rgba(0,0,0,.2
 .pav-frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .pav-pet{position:absolute;width:46%;height:auto;right:-14%;bottom:-8%;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
 .pav-pet.pet-loro{width:44%}
-.pfull{position:relative;display:block;height:100%}
-.pf-body{height:100%;width:auto;display:block;margin:0 auto;filter:drop-shadow(0 6px 4px rgba(0,40,80,.25))}
+.pfull{position:relative;display:block;height:100%;margin:0 auto}
+.pf-body{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 4px rgba(0,40,80,.25))}
 .pf-pet{position:absolute;height:auto;filter:drop-shadow(0 4px 3px rgba(0,40,80,.25))}
-.pf-pet.pet-loro{width:30%;left:4%;top:31%}
+/* .pf-pet.pet-loro: su sitio (el hombro de cada pirata) lo pone pirateFull */
 .pf-pet.pet-mono{width:34%;right:-6%;bottom:0}
 
 .hello button.av{overflow:visible}
@@ -469,8 +469,8 @@ button.chip:active{transform:scale(.95);box-shadow:inset 0 2px 3px rgba(0,0,0,.2
 .vs .who > span .framed .pav-face{border:0}
 
 .avedit .preview{border-radius:24px;aspect-ratio:3/4;place-items:end center;padding:8% 10% 4%;overflow:visible;background:radial-gradient(ellipse at 50% 30%,#e4f7ff,#86d3f2 60%,#3aa2d6);position:relative}
-.avedit .preview .pfull{position:absolute;top:7%;bottom:3%;left:50%;transform:translateX(-50%);height:auto;aspect-ratio:.6}
-.avedit .preview .pf-body{width:100%;height:100%;object-fit:contain}
+.avedit .preview .pfull{position:absolute;top:7%;bottom:3%;left:50%;transform:translateX(-50%);height:auto}
+.avedit .preview .pf-body{width:100%;height:100%}
 .avedit .preview .mini{position:absolute;top:8px;right:8px;width:30%;aspect-ratio:1}
 .opts-grid .look{display:block;width:72px;height:72px}
 .opts-grid .look > img{width:100%;height:100%;object-fit:contain}
