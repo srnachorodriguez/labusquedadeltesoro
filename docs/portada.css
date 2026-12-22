@@ -1,67 +1,57 @@
-/* La Búsqueda del Tesoro · portada. Diseño general, sin la temática de ningún curso: un mapa con sus curvas de nivel,
-   el camino de puntos y la X. El de cada curso está en estilo.css. El color de cada parada sale de cursos/N/curso.json. */
-@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonts/fredoka-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:Fredoka;font-weight:700;font-display:swap;src:url(fonts/fredoka-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(fonts/nunito-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(fonts/nunito-latin-800-normal.woff2) format('woff2')}
-:root{--papel:#e9f6ee;--hoja:#fffdf6;--tinta:#123f38;--tinta2:#3d655d;--verde:#0e5a4f;--verde2:#0a443c;--linea:#b5dcc8;--coral:#d8431f;--coral2:#a83114}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;background:var(--papel)}
-body{margin:0;color:var(--tinta);font:600 18px/1.55 Nunito,system-ui,sans-serif;
-  background:var(--papel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' fill='none' stroke='%23c9e8d7' stroke-width='2'%3E%3Cpath d='M90 130c60-70 190-50 200 30S180 300 100 260 40 190 90 130z'/%3E%3Cpath d='M120 145c40-45 125-32 132 20s-72 90-125 64-38-46-7-84z'/%3E%3Cpath d='M150 160c20-22 62-16 66 10s-36 45-62 32-20-24-4-42z'/%3E%3Cpath d='M380 420c40-60 150-50 160 20s-60 110-120 90-80-50-40-110z'/%3E%3Cpath d='M412 432c22-32 84-28 90 12s-34 62-68 50-44-30-22-62z'/%3E%3C/svg%3E")}
-h1,h2,h3,.btn,.marca,nav a{font-family:Fredoka,Nunito,system-ui,sans-serif}
-h1,h2,h3,p{margin:0}
-h1{font-weight:700;font-size:clamp(40px,7.4vw,72px);line-height:1;letter-spacing:-.01em;text-wrap:balance}
-h2{font-weight:600;font-size:clamp(27px,4.4vw,38px);line-height:1.15}
-h3{font-weight:600;font-size:21px;line-height:1.2}
-a{color:inherit}
-:focus-visible{outline:4px solid #ffc233;outline-offset:3px;border-radius:12px}
-.cab,main,footer{width:min(1080px,100% - 36px);margin:0 auto}
-section{scroll-margin-top:24px}
+/* Portada general de la web: el valle del tesoro. Usa las piezas de estilo.css (tarjetas, botones, barra) con sus
+   propios colores, sin la temática de ningún curso. El color de cada tarjeta sale de cursos/N/curso.json. */
+html{background:#4f8a2c}
+body.general{--ink:#40230d;--ink2:#6b4a2a;--wood:#c98f1d;--wood3:#7a4a0c;--deep:#2c5a18; background:none}
+.general main{padding:1px 0 48px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='170' fill='none' stroke-linecap='round'%3E%3Cg stroke='%23376b1f' stroke-width='3' opacity='.28'%3E%3Cpath d='M24 60q-1-11-7-17M29 60q1-13 5-20M34 60q4-8 10-11M150 140q-1-11-7-17M155 140q1-13 5-20M160 140q4-8 10-11'/%3E%3C/g%3E%3Cg fill='%23fff' opacity='.42'%3E%3Ccircle cx='118' cy='32' r='4'/%3E%3Ccircle cx='126' cy='38' r='4'/%3E%3Ccircle cx='123' cy='47' r='4'/%3E%3Ccircle cx='113' cy='47' r='4'/%3E%3Ccircle cx='110' cy='38' r='4'/%3E%3C/g%3E%3Ccircle cx='118' cy='40.5' r='3.5' fill='%23ffcf3a' opacity='.7'/%3E%3C/svg%3E") 0 -36px,linear-gradient(180deg,#8dbb45 0,#79ac3c 700px,#4f8a2c 100%)}
 
-.cab{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
-.marca{display:flex;align-items:center;gap:12px;font-weight:600;font-size:21px;line-height:1.15;text-decoration:none}
-.marca small{display:block;font:600 15px/1.3 Nunito,sans-serif;color:var(--tinta2)}
-.marca img{flex:none}
-nav{display:flex;gap:4px}
-nav a{padding:10px 14px;border-radius:12px;font-weight:600;font-size:17px;text-decoration:none}
-nav a:hover{background:#d3ecdf}
-@media (max-width:720px){nav{display:none}}
+/* Escena: la ilustración de fondo con la barra y el título en el cielo */
+.escena{position:relative;height:clamp(600px,56.25vw,920px);padding-top:10px;background:#bfe2eb}
+.valle{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.escena::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:90px;background:linear-gradient(rgba(141,187,69,0),#8dbb45)}
+.escena .top{position:relative;padding:4px 0}
+.general .bar{background:linear-gradient(#7cc243,#4f9a2b 55%,#3c7d20);color:#fff;border-color:#2c5a18;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.45),inset 0 0 0 3px #ffcf3a,0 5px 0 #2c5a18,0 10px 18px rgba(30,60,10,.3);padding:9px 14px 9px 10px}
+.general .bar img{border-radius:16px;border:3px solid #ffcf3a;box-shadow:0 0 0 2px #2c5a18}
+.general .bar b{text-shadow:0 2px 0 #2c5a18}
+.general .bar small{color:#fff3bf;text-shadow:0 1px 0 #2c5a18}
+.general .bar nav a{color:#fff;text-shadow:0 2px 0 #2c5a18}
+/* El texto empieza a la derecha de los lápices del dibujo */
+.titulo{position:relative;z-index:1;width:auto;margin:0 24px 0 max(15.5vw,(100vw - 1080px)/2);padding-top:clamp(22px,3.4vw,58px)}
+.titulo h1{max-width:9.5em;font-size:clamp(44px,6.4vw,92px);font-weight:700;line-height:.98;color:#8a3d10;
+  text-shadow:0 0 1px #fff,3px 0 0 #fff,-3px 0 0 #fff,0 3px 0 #fff,0 -3px 0 #fff,2px 2px 0 #fff,-2px 2px 0 #fff,2px -2px 0 #fff,-2px -2px 0 #fff,0 7px 0 rgba(122,74,12,.35)}
+.titulo p{max-width:23em;margin:clamp(14px,1.5vw,24px) 0;font-weight:800;font-size:clamp(18px,1.75vw,25px);line-height:1.35;color:#40230d}
+@media (max-width:860px){
+  .escena{height:min(177.8vw,1080px)}
+  .valle{object-position:50% 0}
+  .titulo{margin:0 14px;padding-top:clamp(18px,5vw,60px);text-align:center}
+  .titulo h1{margin:0 auto;font-size:clamp(38px,11.4vw,88px)}
+  .titulo p{margin:12px auto 16px;font-size:clamp(17px,3.2vw,24px)}
+}
+/* En el móvil el cielo se alarga un poco para que el botón no tape el cofre */
+@media (max-width:480px){
+  .escena{height:calc(177.8vw + 70px)}
+  .valle{top:auto;bottom:0;height:177.8vw}
+  .titulo p{margin:8px auto 12px}
+  .titulo .btn{min-height:58px}
+}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 28px;border-radius:16px;font-weight:600;font-size:20px;text-decoration:none;
-  color:#fff;background:var(--coral);box-shadow:0 4px 0 var(--coral2);transition:transform .08s,box-shadow .08s}
-.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--coral2)}
-.btn.claro{color:var(--verde);background:var(--hoja);box-shadow:0 0 0 2px var(--verde) inset,0 4px 0 var(--verde)}
+@media (max-width:360px){.titulo p{font-size:15.5px}.titulo .btn{min-height:50px;font-size:20px}}
 
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:36px 0 64px}
-.hero p{margin:20px 0 26px;font-size:clamp(19px,2.4vw,22px);line-height:1.45;color:var(--tinta2);max-width:30em}
-.mapa{width:100%;height:auto;display:block;transform:rotate(2deg)}
-@media (max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding:14px 0 48px}.mapa{max-width:360px;margin:0 auto}}
-
-/* Cursos: paradas de un camino de puntos */
-.paradas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 28px;margin-top:26px}
-.parada{--c2:var(--c);position:relative;display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:var(--hoja);text-decoration:none;box-shadow:0 0 0 2px var(--linea),0 10px 24px rgba(14,90,79,.12);transition:transform .15s,box-shadow .15s}
-@supports (color:color-mix(in srgb,red,blue)){.parada{--c2:color-mix(in srgb,var(--c) 76%,#04121f)}}
-.parada:hover{transform:translateY(-4px);box-shadow:0 0 0 2px var(--c),0 16px 30px rgba(14,90,79,.2)}
-.parada .franja{position:relative;display:flex;align-items:center;justify-content:space-between;padding:20px 24px;color:#fff;background:var(--c2)}
-.parada .franja::after{content:"";position:absolute;left:118px;right:128px;top:50%;border-top:6px dotted rgba(255,255,255,.55)}
-.parada .num{font:700 58px/1 Fredoka,sans-serif}
-.parada img{width:88px;height:88px;border-radius:22px;border:4px solid #fff;display:block}
-.parada .txt{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:20px 24px 24px}
-.parada .txt p{margin:6px 0 18px;color:var(--tinta2)}
-.parada h3{font-size:26px}
-.parada .ir{margin-top:auto;padding:10px 20px;border-radius:14px;font:600 18px/1.3 Fredoka,sans-serif;color:#fff;background:var(--c2)}
-.parada .nuevo{margin-left:10px;padding:2px 10px;border-radius:99px;font:600 15px/1.5 Fredoka,sans-serif;vertical-align:middle;color:#4a2c00;background:#ffc233}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.parada,.btn{transition:none}.parada:hover{transform:none}}
-
-.comun{margin:72px 0;padding:clamp(26px,4.4vw,44px);border-radius:30px;color:#eaf7f0;background:var(--verde)}
-.comun ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 40px;margin:26px 0 0;padding:0;list-style:none}
-.comun li{display:flex;gap:18px}
-.comun svg{flex:none;width:44px;height:44px;fill:none;stroke:#ffc233;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.comun p{color:#cfe8dd;margin-top:4px}
-
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-bottom:64px}
-.dos p{margin:12px 0 20px;color:var(--tinta2)}
-@media (max-width:760px){.dos{grid-template-columns:1fr;gap:44px}}
-footer{padding:24px 0 40px;border-top:3px dotted #8cc7ab;font-size:16px;color:var(--tinta2)}
-footer p+p{margin-top:6px;font-size:15px}
+/* Cursos: tarjetas grandes, cada una con el color de su app */
+.rotulo,.general .card h2.rotulo{margin:0 0 26px;text-align:center;font-size:clamp(30px,5vw,46px);font-weight:700;color:#fff;text-shadow:0 3px 0 #2c5a18,0 6px 14px rgba(20,50,5,.35)}
+.general section.cursos{margin:24px auto 56px;scroll-margin-top:20px}
+.general .ccards{grid-template-columns:repeat(2,1fr);gap:30px 26px}
+.general .ccard{--c2:var(--c);grid-template-columns:148px 1fr;gap:22px;padding:28px 24px;border:5px solid var(--c);
+  box-shadow:inset 0 0 0 3px #ffcf3a,inset 0 -14px 30px rgba(170,110,40,.14),0 7px 0 var(--c2),0 16px 26px rgba(20,50,5,.32);transition:transform .15s}
+@supports (color:color-mix(in srgb,red,blue)){.general .ccard{--c2:color-mix(in srgb,var(--c) 66%,#0a0a1c)}}
+.general .ccard:hover{transform:translateY(-4px)}
+.general .ccard img{width:148px;height:148px;border-radius:32px;border:5px solid #ffcf3a;box-shadow:0 0 0 3px var(--c2),0 7px 0 3px var(--c2)}
+.general .ccard .tag{padding:3px 16px;font-size:20px;background:var(--c2);color:#fff}
+.general .ccard h2{font-size:clamp(25px,3vw,32px);color:#40230d}
+.general .ccard p{color:#5d3d20}
+.general .ccard .btn{min-height:52px;font-size:20px;color:#fff;border-color:var(--c2);background:var(--c2);text-shadow:0 2px 0 rgba(0,0,0,.3);
+  box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 rgba(0,0,0,.45),0 9px 14px rgba(20,50,5,.25)}
+@supports (color:color-mix(in srgb,red,blue)){.general .ccard .btn{background:linear-gradient(color-mix(in srgb,var(--c) 88%,#fff),color-mix(in srgb,var(--c) 84%,#0a0a1c));box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 var(--c2),0 9px 14px rgba(20,50,5,.25)}}
+@media (max-width:980px){.general .ccards{grid-template-columns:1fr;max-width:640px;margin:0 auto}}
+@media (max-width:480px){.general .ccard{grid-template-columns:104px 1fr;gap:16px;padding:24px 16px}.general .ccard img{width:104px;height:104px;border-radius:24px}.general .ccard .tag{font-size:17px;padding:2px 12px}}
+@media (prefers-reduced-motion:reduce){.general .ccard{transition:none}}

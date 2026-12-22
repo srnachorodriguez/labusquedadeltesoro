@@ -25,10 +25,10 @@ const tarjeta = (D, actual) => `      <a class="card ccard c${D.curso}${D === ac
       </a>
 `;
 
-// En la portada, que tiene su propio diseño (docs/portada.css), cada curso es una parada con su color
-const parada = D => `      <a class="parada" style="--c:${D.color}" href="${D.pagina.archivo}#app">
-        <span class="franja"><span class="num">${D.curso}º</span><img src="${D.pagina.icono}" alt="" width="88" height="88"></span>
-        <div class="txt"><h3>${D.pagina.titulo}${D.pagina.nueva ? '<span class="nuevo">¡Nueva!</span>' : ''}</h3><p>${D.pagina.resumen}</p><span class="ir">Ver la app de ${D.curso}º</span></div>
+// En la portada, que tiene su propio diseño (docs/portada.css), cada tarjeta lleva el color de su app
+const parada = D => `      <a class="card ccard" style="--c:${D.color}" href="${D.pagina.archivo}#app">
+        <img src="${D.pagina.icono}" alt="" width="148" height="148">
+        <div><span class="tag">${D.curso}º de Primaria</span>${D.pagina.nueva ? '<span class="nuevo">¡Nueva!</span>' : ''}<h2>${D.pagina.titulo}</h2><p>${D.pagina.resumen}</p><span class="btn">Ver la app de ${D.curso}º</span></div>
       </a>
 `;
 
