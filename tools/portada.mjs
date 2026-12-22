@@ -18,17 +18,20 @@ for (const n of await cursos()) {
 const nombres = lista.map(D => D.curso + 'º');
 const texto = (nombres.length > 1 ? nombres.slice(0, -1).join(', ') + ' y ' : '') + nombres.at(-1) + ' de Primaria';
 
+// Con «nueva: true», la tarjeta avisa: «¡Nueva!» en la primera versión de una app y «¡Nueva versión 1.0.3!» en las siguientes
+const aviso = D => D.pagina.nueva ? `<span class="nuevo">¡Nueva${D.version.nombre === '1.0.0' ? '' : ` versión ${D.version.nombre}`}!</span>` : '';
+
 const tarjeta = (D, actual) => `      <a class="card ccard c${D.curso}${D === actual ? ' sel' : ''}" href="${D.pagina.archivo}#app"${D === actual ? ' aria-current="page"' : ''}>
         <span class="viendo">Estás viendo</span>
         <img src="${D.pagina.icono}" alt="">
-        <div><span class="tag">${D.curso}º de Primaria</span>${D.pagina.nueva ? '<span class="nuevo">¡Nueva!</span>' : ''}<h2>${D.pagina.titulo}</h2><p>${D.pagina.resumen}</p><span class="btn pri">Ver la app de ${D.curso}º</span></div>
+        <div><span class="tag">${D.curso}º de Primaria</span>${aviso(D)}<h2>${D.pagina.titulo}</h2><p>${D.pagina.resumen}</p><span class="btn pri">Ver la app de ${D.curso}º</span></div>
       </a>
 `;
 
 // En la portada, que tiene su propio diseño (docs/portada.css), cada tarjeta lleva el color de su app
 const parada = D => `      <a class="card ccard" style="--c:${D.color}" href="${D.pagina.archivo}#app">
         <img src="${D.pagina.icono}" alt="" width="148" height="148">
-        <div><span class="tag">${D.curso}º de Primaria</span>${D.pagina.nueva ? '<span class="nuevo">¡Nueva!</span>' : ''}<h2>${D.pagina.titulo}</h2><p>${D.pagina.resumen}</p><span class="btn">Ver la app de ${D.curso}º</span></div>
+        <div><span class="tag">${D.curso}º de Primaria</span>${aviso(D)}<h2>${D.pagina.titulo}</h2><p>${D.pagina.resumen}</p><span class="btn">Ver la app de ${D.curso}º</span></div>
       </a>
 `;
 

@@ -21,6 +21,6 @@
     "titulo": "El tesoro pirata",
     "resumen": "Lengua, Matemáticas, Naturaleza e Inglés navegando de isla en isla.",
     "icono": "img/icono.webp",
-    "nueva": false
+    "nueva": true
   }
 }
