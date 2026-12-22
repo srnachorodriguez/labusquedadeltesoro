@@ -9,7 +9,7 @@
   {
    "id": "cue",
    "name": "Cúpula del Cuerpo Humano",
-   "emoji": "🫀",
+   "emoji": "❤️",
    "description": "Aparatos del cuerpo, los sentidos y la salud."
   },
   {
@@ -62,7 +62,8 @@
      "o": [
       "respiratorio",
       "excretor"
-     ]
+     ],
+     "e": "El aparato digestivo deshace los alimentos en el estómago y el intestino y los convierte en nutrientes."
     },
     {
      "q": "¿En qué órgano entra el aire cuando respiramos?",
@@ -70,7 +71,8 @@
      "o": [
       "estómago",
       "riñones"
-     ]
+     ],
+     "e": "El aire entra por la nariz, baja por la tráquea y llega a los pulmones."
     },
     {
      "q": "¿Qué órgano bombea la sangre?",
@@ -78,7 +80,8 @@
      "o": [
       "hígado",
       "pulmón"
-     ]
+     ],
+     "e": "El corazón es un músculo que late sin parar y bombea la sangre por todo el cuerpo."
     },
     {
      "q": "¿Qué órganos limpian la sangre y forman la orina?",
@@ -86,7 +89,8 @@
      "o": [
       "pulmones",
       "intestinos"
-     ]
+     ],
+     "e": "Los riñones filtran la sangre, le quitan los desechos y con ellos forman la orina."
     },
     {
      "t": "order",
@@ -106,7 +110,8 @@
      "o": [
       "dióxido de carbono",
       "nitrógeno"
-     ]
+     ],
+     "e": "Al respirar tomamos oxígeno del aire. Nuestras células lo necesitan para obtener energía."
     },
     {
      "q": "¿Qué gas expulsamos al respirar?",
@@ -114,7 +119,8 @@
      "o": [
       "oxígeno",
       "helio"
-     ]
+     ],
+     "e": "Al soltar el aire expulsamos dióxido de carbono, un desecho que fabrican nuestras células."
     },
     {
      "t": "match",
@@ -136,12 +142,14 @@
        "riñones",
        "excretor"
       ]
-     ]
+     ],
+     "e": "El estómago es del aparato digestivo, los pulmones del respiratorio, el corazón del circulatorio y los riñones del excretor."
     },
     {
      "t": "tf",
      "q": "El sudor también sirve para expulsar desechos.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Con el sudor la piel expulsa agua y sales que el cuerpo no necesita."
     },
     {
      "q": "¿Qué llevan las arterias y las venas?",
@@ -149,7 +157,8 @@
      "o": [
       "aire",
       "comida"
-     ]
+     ],
+     "e": "Las arterias y las venas son vasos sanguíneos: por ellas viaja la sangre por todo el cuerpo."
     }
    ]
   },
@@ -171,7 +180,8 @@
      "o": [
       "el corazón",
       "el estómago"
-     ]
+     ],
+     "e": "El cerebro recibe la información de los sentidos y da las órdenes a todo el cuerpo."
     },
     {
      "q": "¿Con qué sentido percibimos el calor y el frío?",
@@ -179,7 +189,8 @@
      "o": [
       "oído",
       "vista"
-     ]
+     ],
+     "e": "El tacto está en la piel, y con la piel notamos el calor, el frío, el dolor y si algo es suave o áspero."
     },
     {
      "q": "¿Qué sentido está en la lengua?",
@@ -187,7 +198,8 @@
      "o": [
       "olfato",
       "tacto"
-     ]
+     ],
+     "e": "La lengua es el órgano del gusto: con ella notamos lo dulce, lo salado, lo ácido y lo amargo."
     },
     {
      "t": "match",
@@ -209,7 +221,8 @@
        "tacto",
        "piel"
       ]
-     ]
+     ],
+     "e": "Vemos con los ojos, oímos con los oídos, olemos con la nariz y tocamos con la piel."
     },
     {
      "q": "Las uniones entre huesos que nos permiten doblar el cuerpo se llaman…",
@@ -217,7 +230,8 @@
      "o": [
       "músculos",
       "nervios"
-     ]
+     ],
+     "e": "Las articulaciones son las uniones entre huesos, como el codo o la rodilla, y nos dejan doblar el cuerpo."
     },
     {
      "q": "¿Qué tiran de los huesos para moverlos?",
@@ -225,7 +239,8 @@
      "o": [
       "los nervios",
       "las venas"
-     ]
+     ],
+     "e": "Los músculos se encogen y tiran de los huesos, y así nos movemos."
     },
     {
      "q": "El conjunto de huesos se llama…",
@@ -233,7 +248,8 @@
      "o": [
       "musculatura",
       "sistema nervioso"
-     ]
+     ],
+     "e": "El esqueleto es el conjunto de todos los huesos: sostiene el cuerpo y protege los órganos."
     },
     {
      "q": "¿Qué protege el cráneo?",
@@ -241,12 +257,14 @@
      "o": [
       "los pulmones",
       "el corazón"
-     ]
+     ],
+     "e": "El cráneo es una caja de hueso muy dura que protege el cerebro."
     },
     {
      "t": "tf",
      "q": "Los nervios llevan los mensajes entre el cerebro y el resto del cuerpo.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Los nervios son como cables que llevan mensajes del cerebro al cuerpo y del cuerpo al cerebro."
     },
     {
      "q": "La rodilla y el codo son…",
@@ -254,7 +272,8 @@
      "o": [
       "músculos",
       "órganos"
-     ]
+     ],
+     "e": "El codo y la rodilla son articulaciones: uniones entre huesos que se pueden doblar."
     }
    ]
   },
@@ -276,7 +295,8 @@
      "o": [
       "vejez",
       "edad adulta"
-     ]
+     ],
+     "e": "Las etapas de la vida son infancia, adolescencia, edad adulta y vejez. Después de la infancia viene la adolescencia."
     },
     {
      "t": "order",
@@ -296,7 +316,8 @@
      "o": [
       "5",
       "15"
-     ]
+     ],
+     "e": "A los 9 años el cuerpo necesita dormir unas 10 horas para crecer y descansar bien."
     },
     {
      "q": "¿Qué alimento conviene comer todos los días?",
@@ -304,7 +325,8 @@
      "o": [
       "bollería",
       "chucherías"
-     ]
+     ],
+     "e": "La fruta tiene vitaminas, fibra y agua. Conviene comerla todos los días; la bollería y las chucherías, solo de vez en cuando."
     },
     {
      "q": "La dieta típica de Andalucía, con aceite de oliva, verduras y pescado, es la…",
@@ -313,17 +335,20 @@
       "dieta rápida",
       "dieta del desierto"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La dieta mediterránea usa aceite de oliva, verduras, fruta, legumbres y pescado. Es muy sana."
     },
     {
      "t": "tf",
      "q": "Lavarse las manos antes de comer ayuda a evitar enfermedades.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Al lavarnos las manos quitamos los microbios que pueden ponernos enfermos."
     },
     {
      "t": "tf",
      "q": "Pasar muchas horas seguidas con pantallas es un hábito saludable.",
-     "a": false
+     "a": false,
+     "e": "Falso. Pasar muchas horas con pantallas cansa la vista y nos quita tiempo de juego, ejercicio y descanso."
     },
     {
      "q": "¿Qué bebida es la más sana para la sed?",
@@ -331,7 +356,8 @@
      "o": [
       "refresco",
       "zumo con azúcar"
-     ]
+     ],
+     "e": "El agua es la mejor bebida para la sed: hidrata y no tiene azúcar."
     },
     {
      "q": "Si un compañero está triste, lo mejor es…",
@@ -340,12 +366,14 @@
       "reírse de él",
       "ignorarlo"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Preguntarle cómo está le ayuda a sentirse acompañado. Cuidar a los demás también es salud."
     },
     {
      "t": "tf",
      "q": "Todos los cuerpos son diferentes y merecen respeto.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Cada cuerpo es distinto, y todas las personas merecen el mismo respeto."
     }
    ]
   },
@@ -367,7 +395,8 @@
      "o": [
       "plantas",
       "animales"
-     ]
+     ],
+     "e": "Las setas no son plantas: no hacen la fotosíntesis. Pertenecen al reino de los hongos."
     },
     {
      "q": "¿Cuántos reinos de seres vivos hay?",
@@ -375,7 +404,8 @@
      "o": [
       "3",
       "7"
-     ]
+     ],
+     "e": "Hay 5 reinos: animales, plantas, hongos, protoctistas (como las algas) y bacterias."
     },
     {
      "q": "¿Qué instrumento necesitas para ver las bacterias?",
@@ -383,7 +413,8 @@
      "o": [
       "telescopio",
       "lupa"
-     ]
+     ],
+     "e": "Las bacterias son tan pequeñas que solo se ven con un microscopio. La lupa no aumenta lo suficiente."
     },
     {
      "q": "¿Cuál NO es una función vital?",
@@ -391,7 +422,8 @@
      "o": [
       "nutrirse",
       "reproducirse"
-     ]
+     ],
+     "e": "Las funciones vitales son nutrición, relación y reproducción. Jugar no es una función vital."
     },
     {
      "q": "La levadura que hace crecer el pan es un…",
@@ -399,7 +431,8 @@
      "o": [
       "animal",
       "mineral"
-     ]
+     ],
+     "e": "La levadura es un hongo microscópico que hace que la masa del pan suba."
     },
     {
      "t": "match",
@@ -421,7 +454,8 @@
        "alga",
        "protoctistas"
       ]
-     ]
+     ],
+     "e": "La encina es una planta, el lince un animal, el champiñón un hongo y el alga un protoctista."
     },
     {
      "t": "tf",
@@ -435,7 +469,8 @@
      "o": [
       "carnívoras",
       "omnívoras"
-     ]
+     ],
+     "e": "Autótrofo significa que fabrica su propio alimento. Las plantas lo hacen con la luz del Sol."
     },
     {
      "t": "tf",
@@ -450,7 +485,8 @@
       "todos vuelan",
       "todos son verdes"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Todos los seres vivos nacen, se nutren, se relacionan, se reproducen y mueren."
     }
    ]
   },
@@ -472,7 +508,8 @@
      "o": [
       "reptiles",
       "aves"
-     ]
+     ],
+     "e": "El lince ibérico tiene pelo y sus crías maman leche: es un mamífero."
     },
     {
      "q": "¿Qué animal es un anfibio?",
@@ -480,7 +517,8 @@
      "o": [
       "la lagartija",
       "la trucha"
-     ]
+     ],
+     "e": "La rana es un anfibio: nace en el agua como renacuajo y de adulta vive también en tierra."
     },
     {
      "q": "¿Cómo respiran los peces?",
@@ -488,7 +526,8 @@
      "o": [
       "por pulmones",
       "por la piel solo"
-     ]
+     ],
+     "e": "Los peces respiran por branquias, que toman el oxígeno disuelto en el agua."
     },
     {
      "q": "El delfín es un…",
@@ -505,7 +544,8 @@
      "o": [
       "escamas",
       "pelo"
-     ]
+     ],
+     "e": "Las aves tienen el cuerpo cubierto de plumas. Los reptiles tienen escamas y los mamíferos, pelo."
     },
     {
      "t": "match",
@@ -527,7 +567,8 @@
        "murciélago",
        "mamífero"
       ]
-     ]
+     ],
+     "e": "El camaleón es un reptil, el águila un ave, el atún un pez y el murciélago un mamífero, aunque vuele."
     },
     {
      "q": "Los animales que nacen de un huevo se llaman…",
@@ -535,7 +576,8 @@
      "o": [
       "vivíparos",
       "herbívoros"
-     ]
+     ],
+     "e": "Los ovíparos nacen de un huevo que pone la madre, como las aves y la mayoría de los reptiles."
     },
     {
      "q": "Los animales que se desarrollan dentro de su madre se llaman…",
@@ -543,12 +585,14 @@
      "o": [
       "ovíparos",
       "invertebrados"
-     ]
+     ],
+     "e": "Los vivíparos crecen dentro de su madre hasta nacer, como casi todos los mamíferos."
     },
     {
      "t": "tf",
      "q": "Todos los vertebrados tienen columna vertebral.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Eso es lo que significa vertebrado: tiene columna vertebral, hecha de vértebras."
     },
     {
      "q": "El camaleón común vive en las costas de…",
@@ -556,7 +600,8 @@
      "o": [
       "Groenlandia",
       "la Antártida"
-     ]
+     ],
+     "e": "El camaleón común vive en las costas de Andalucía, sobre todo en Cádiz, Málaga y Huelva."
     }
    ]
   },
@@ -578,7 +623,8 @@
      "o": [
       "8",
       "4"
-     ]
+     ],
+     "e": "Todos los insectos tienen 6 patas. Así los distinguimos de las arañas."
     },
     {
      "q": "¿Cuántas patas tiene una araña?",
@@ -586,7 +632,8 @@
      "o": [
       "6",
       "10"
-     ]
+     ],
+     "e": "Las arañas tienen 8 patas: son arácnidos, no insectos."
     },
     {
      "q": "El caracol es un…",
@@ -594,7 +641,8 @@
      "o": [
       "insecto",
       "gusano"
-     ]
+     ],
+     "e": "El caracol es un molusco: tiene el cuerpo blando y una concha que lo protege."
     },
     {
      "q": "La estrella de mar es un…",
@@ -602,7 +650,8 @@
      "o": [
       "pez",
       "molusco"
-     ]
+     ],
+     "e": "La estrella de mar es un equinodermo: tiene la piel con pinchos y el cuerpo en forma de estrella."
     },
     {
      "q": "El cangrejo es un…",
@@ -610,7 +659,8 @@
      "o": [
       "insecto",
       "molusco"
-     ]
+     ],
+     "e": "El cangrejo es un crustáceo: tiene un caparazón duro y vive sobre todo en el agua."
     },
     {
      "q": "¿Qué animal es invertebrado?",
@@ -618,7 +668,8 @@
      "o": [
       "la lagartija",
       "el gorrión"
-     ]
+     ],
+     "e": "La abeja es un insecto y no tiene huesos ni columna vertebral: es invertebrada."
     },
     {
      "t": "match",
@@ -640,12 +691,14 @@
        "lombriz",
        "gusano"
       ]
-     ]
+     ],
+     "e": "La mariposa es un insecto, el escorpión un arácnido, el pulpo un molusco y la lombriz un gusano."
     },
     {
      "t": "tf",
      "q": "El pulpo es un molusco aunque no tiene concha.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. El pulpo tiene el cuerpo blando como todos los moluscos, aunque no tenga concha."
     },
     {
      "q": "¿Qué tienen los artrópodos?",
@@ -653,7 +706,8 @@
      "o": [
       "columna vertebral",
       "plumas"
-     ]
+     ],
+     "e": "Los artrópodos, como insectos, arañas y crustáceos, tienen patas articuladas, que se doblan."
     },
     {
      "t": "tf",
@@ -681,7 +735,8 @@
      "o": [
       "carnívoro",
       "omnívoro"
-     ]
+     ],
+     "e": "Herbívoro significa que come plantas. Los carnívoros comen carne y los omnívoros, de todo."
     },
     {
      "q": "El águila, que caza conejos, es…",
@@ -689,7 +744,8 @@
      "o": [
       "herbívora",
       "omnívora"
-     ]
+     ],
+     "e": "El águila come otros animales, como los conejos: es carnívora."
     },
     {
      "q": "El jabalí, que come bellotas, raíces e insectos, es…",
@@ -697,7 +753,8 @@
      "o": [
       "herbívoro",
       "carnívoro"
-     ]
+     ],
+     "e": "El jabalí come plantas y también animales pequeños como insectos: es omnívoro."
     },
     {
      "t": "match",
@@ -715,7 +772,8 @@
        "oso",
        "omnívoro"
       ]
-     ]
+     ],
+     "e": "La vaca come hierba (herbívoro), el lobo carne (carnívoro) y el oso de todo (omnívoro)."
     },
     {
      "q": "La reproducción con un solo progenitor se llama…",
@@ -723,12 +781,14 @@
      "o": [
       "sexual",
       "vivípara"
-     ]
+     ],
+     "e": "En la reproducción asexual basta un solo progenitor, como cuando una estrella de mar regenera un brazo."
     },
     {
      "t": "tf",
      "q": "Las personas somos omnívoras.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Comemos alimentos de origen vegetal y animal, así que somos omnívoros."
     },
     {
      "q": "¿Qué animal es herbívoro?",
@@ -736,7 +796,8 @@
      "o": [
       "el lince",
       "el tiburón"
-     ]
+     ],
+     "e": "El ciervo come hierba, hojas y brotes: es herbívoro. El lince y el tiburón son carnívoros."
     },
     {
      "q": "La reproducción con un macho y una hembra se llama…",
@@ -744,12 +805,14 @@
      "o": [
       "asexual",
       "ovípara"
-     ]
+     ],
+     "e": "En la reproducción sexual participan un macho y una hembra."
     },
     {
      "t": "tf",
      "q": "Los animales también tienen aparato digestivo y respiratorio.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Los animales también se nutren: necesitan digerir el alimento y respirar."
     },
     {
      "q": "Un pájaro que come semillas es…",
@@ -758,7 +821,8 @@
       "carnívoro",
       "insectívoro"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El pájaro que come semillas es granívoro, que es una forma de ser herbívoro."
     }
    ]
   },
@@ -780,7 +844,8 @@
      "o": [
       "la hoja",
       "la flor"
-     ]
+     ],
+     "e": "La raíz absorbe el agua y las sales minerales del suelo y además sujeta la planta."
     },
     {
      "q": "¿Dónde se hace la fotosíntesis?",
@@ -788,7 +853,8 @@
      "o": [
       "en la raíz",
       "en el fruto"
-     ]
+     ],
+     "e": "La fotosíntesis se hace en las hojas, gracias a su color verde, que capta la luz del Sol."
     },
     {
      "q": "¿Qué gas expulsan las plantas en la fotosíntesis?",
@@ -796,7 +862,8 @@
      "o": [
       "dióxido de carbono",
       "humo"
-     ]
+     ],
+     "e": "En la fotosíntesis las plantas toman dióxido de carbono y expulsan oxígeno, el que respiramos."
     },
     {
      "q": "¿Qué necesita una planta para hacer la fotosíntesis?",
@@ -805,7 +872,8 @@
       "solo tierra",
       "oscuridad"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Con luz, agua y dióxido de carbono la planta fabrica su alimento."
     },
     {
      "q": "El olivo y la encina son…",
@@ -813,7 +881,8 @@
      "o": [
       "arbustos",
       "hierbas"
-     ]
+     ],
+     "e": "El olivo y la encina tienen un solo tronco grueso y leñoso: son árboles."
     },
     {
      "q": "El romero y la jara, con varios tallos leñosos, son…",
@@ -821,7 +890,8 @@
      "o": [
       "árboles",
       "hierbas"
-     ]
+     ],
+     "e": "Los arbustos tienen varios tallos leñosos desde el suelo y son más bajos que los árboles."
     },
     {
      "q": "¿Cómo se reproducen los helechos?",
@@ -829,7 +899,8 @@
      "o": [
       "por semillas",
       "por huevos"
-     ]
+     ],
+     "e": "Los helechos no tienen flores ni semillas: se reproducen por esporas."
     },
     {
      "q": "¿En qué se convierte la flor después de la polinización?",
@@ -837,7 +908,8 @@
      "o": [
       "en raíz",
       "en hoja"
-     ]
+     ],
+     "e": "Tras la polinización, la flor se transforma en fruto, y dentro del fruto están las semillas."
     },
     {
      "t": "tf",
@@ -851,7 +923,8 @@
      "o": [
       "la flor",
       "la semilla"
-     ]
+     ],
+     "e": "El tallo sostiene la planta y por dentro lleva la savia, desde la raíz hasta las hojas."
     }
    ]
   },
@@ -873,7 +946,8 @@
      "o": [
       "el lince",
       "la encina"
-     ]
+     ],
+     "e": "Los factores abióticos son lo que no tiene vida, como la temperatura, el agua o la luz."
     },
     {
      "q": "¿Qué ecosistema andaluz es famoso por sus aves y sus marismas?",
@@ -881,7 +955,8 @@
      "o": [
       "Tabernas",
       "Sierra Nevada"
-     ]
+     ],
+     "e": "Doñana, entre Huelva y Sevilla, tiene marismas donde viven y descansan miles de aves."
     },
     {
      "q": "¿Dónde está el desierto de Tabernas?",
@@ -889,7 +964,8 @@
      "o": [
       "Huelva",
       "Sevilla"
-     ]
+     ],
+     "e": "El desierto de Tabernas está en Almería. Es uno de los pocos desiertos de Europa."
     },
     {
      "q": "El pinsapo es un abeto que vive en…",
@@ -898,7 +974,8 @@
       "el desierto de Tabernas",
       "las marismas"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El pinsapo es un abeto que solo vive en algunas sierras, como la de Grazalema, en Cádiz."
     },
     {
      "q": "La dehesa tiene sobre todo…",
@@ -907,7 +984,8 @@
       "palmeras y cactus",
       "pinos del norte"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La dehesa es un bosque abierto de encinas y alcornoques donde pastan cerdos, vacas y ovejas."
     },
     {
      "q": "La biodiversidad es…",
@@ -916,12 +994,14 @@
       "la cantidad de agua",
       "el tipo de rocas"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La biodiversidad es la variedad de seres vivos que hay en un lugar."
     },
     {
      "t": "tf",
      "q": "Los seres vivos de un ecosistema dependen unos de otros.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Unos sirven de alimento o refugio a otros: si uno desaparece, los demás lo notan."
     },
     {
      "t": "match",
@@ -943,7 +1023,8 @@
        "Sierra Morena",
        "dehesa"
       ]
-     ]
+     ],
+     "e": "Doñana es marisma, Tabernas desierto, Sierra Nevada alta montaña y Sierra Morena dehesa."
     },
     {
      "q": "¿Cuál es un factor biótico?",
@@ -951,12 +1032,14 @@
      "o": [
       "el agua",
       "la luz"
-     ]
+     ],
+     "e": "Los factores bióticos son los seres vivos, como un conejo. El agua y la luz no tienen vida."
     },
     {
      "t": "tf",
      "q": "En Sierra Nevada hay plantas que no existen en ningún otro lugar del mundo.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. En Sierra Nevada viven plantas endémicas, que no hay en ningún otro sitio."
     }
    ]
   },
@@ -1001,7 +1084,8 @@
      "o": [
       "consumidores",
       "descomponedores"
-     ]
+     ],
+     "e": "Las plantas son productores: fabrican su alimento con la luz del Sol."
     },
     {
      "q": "El conejo, que come hierba, es un…",
@@ -1010,7 +1094,8 @@
       "productor",
       "descomponedor"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El conejo come plantas, así que es un consumidor primario."
     },
     {
      "q": "Los hongos y bacterias que transforman los restos son…",
@@ -1018,7 +1103,8 @@
      "o": [
       "productores",
       "consumidores"
-     ]
+     ],
+     "e": "Los descomponedores, como hongos y bacterias, transforman los restos de seres vivos en abono."
     },
     {
      "q": "Si desaparecen los conejos, ¿qué le pasa al lince?",
@@ -1026,12 +1112,14 @@
      "o": [
       "no le afecta",
       "come hierba"
-     ]
+     ],
+     "e": "El conejo es el alimento principal del lince. Si faltan conejos, el lince pasa hambre."
     },
     {
      "t": "tf",
      "q": "Todas las cadenas alimentarias empiezan por una planta o un alga.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Las cadenas empiezan siempre por un productor, que es una planta o un alga."
     },
     {
      "q": "¿Qué es un consumidor secundario?",
@@ -1040,12 +1128,14 @@
       "una planta",
       "una seta"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El consumidor secundario es un carnívoro que se come a los herbívoros, como el lince al conejo."
     },
     {
      "t": "tf",
      "q": "Los descomponedores ayudan a que el suelo sea fértil.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Al descomponer los restos devuelven nutrientes al suelo."
     },
     {
      "q": "¿Quién da la energía a los productores?",
@@ -1053,7 +1143,8 @@
      "o": [
       "la Luna",
       "el agua"
-     ]
+     ],
+     "e": "Los productores usan la luz del Sol para fabricar su alimento."
     }
    ]
   },
@@ -1086,7 +1177,8 @@
      "o": [
       "condensación",
       "solidificación"
-     ]
+     ],
+     "e": "La evaporación es el paso de líquido a vapor, como cuando el Sol calienta el mar."
     },
     {
      "q": "¿Qué se forma cuando el vapor se enfría en el cielo?",
@@ -1094,7 +1186,8 @@
      "o": [
       "ríos",
       "piedras"
-     ]
+     ],
+     "e": "El vapor de agua se enfría al subir, se condensa en gotitas y forma las nubes."
     },
     {
      "q": "La lluvia, la nieve y el granizo son formas de…",
@@ -1102,7 +1195,8 @@
      "o": [
       "evaporación",
       "condensación"
-     ]
+     ],
+     "e": "Cuando el agua cae de las nubes en forma de lluvia, nieve o granizo hablamos de precipitación."
     },
     {
      "q": "¿Qué da la energía para que el agua se evapore?",
@@ -1110,7 +1204,8 @@
      "o": [
       "el viento",
       "la Luna"
-     ]
+     ],
+     "e": "El calor del Sol calienta el agua de mares, ríos y lagos y hace que se evapore."
     },
     {
      "t": "tf",
@@ -1125,7 +1220,8 @@
       "dejar el grifo abierto",
       "regar a mediodía"
      ],
-     "wide": true
+     "wide": true,
+     "e": "En una ducha corta se gasta mucha menos agua que llenando la bañera."
     },
     {
      "q": "El agua que se filtra bajo tierra forma…",
@@ -1133,12 +1229,14 @@
      "o": [
       "volcanes",
       "nubes"
-     ]
+     ],
+     "e": "Los acuíferos son depósitos de agua bajo tierra que se forman cuando el agua se filtra."
     },
     {
      "t": "tf",
      "q": "La mayor parte del agua del planeta es salada.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Casi toda el agua de la Tierra está en los mares y océanos, que son salados."
     },
     {
      "q": "¿Qué río andaluz recoge agua de muchas provincias?",
@@ -1146,7 +1244,8 @@
      "o": [
       "Ebro",
       "Duero"
-     ]
+     ],
+     "e": "El Guadalquivir nace en Jaén, pasa por Córdoba y Sevilla y desemboca entre Huelva y Cádiz."
     }
    ]
   },
@@ -1154,7 +1253,7 @@
    "id": "c4-eco-4",
    "zone": "eco",
    "title": "Relieve y rocas",
-   "emoji": "🪨",
+   "emoji": "⛰️",
    "reading": {
     "kind": "ficha",
     "title": "Relieve y rocas",
@@ -1168,7 +1267,8 @@
      "o": [
       "llanura",
       "bahía"
-     ]
+     ],
+     "e": "Una montaña es una gran elevación del terreno. Varias montañas seguidas forman una sierra o una cordillera."
     },
     {
      "q": "Un terreno llano y extenso es una…",
@@ -1176,7 +1276,8 @@
      "o": [
       "cordillera",
       "acantilado"
-     ]
+     ],
+     "e": "La llanura es un terreno llano y extenso, como la campiña del Guadalquivir."
     },
     {
      "q": "Una porción de tierra rodeada de agua por todas partes es una…",
@@ -1184,7 +1285,8 @@
      "o": [
       "península",
       "cabo"
-     ]
+     ],
+     "e": "Una isla está rodeada de agua por todas partes. Una península lo está por todas menos por una."
     },
     {
      "q": "Una costa alta y cortada en vertical es un…",
@@ -1192,7 +1294,8 @@
      "o": [
       "golfo",
       "valle"
-     ]
+     ],
+     "e": "Un acantilado es una costa alta que cae en vertical sobre el mar."
     },
     {
      "q": "¿En qué pueblo de Almería se saca mucho mármol?",
@@ -1200,7 +1303,8 @@
      "o": [
       "Nerja",
       "Ronda"
-     ]
+     ],
+     "e": "En Macael, en la sierra de los Filabres, se saca mármol desde hace siglos."
     },
     {
      "q": "La cueva de Nerja se formó en roca…",
@@ -1208,7 +1312,8 @@
      "o": [
       "granito",
       "pizarra"
-     ]
+     ],
+     "e": "La cueva de Nerja se formó porque el agua fue disolviendo la roca caliza durante miles de años."
     },
     {
      "q": "Las rocas están formadas por…",
@@ -1216,7 +1321,8 @@
      "o": [
       "plantas",
       "agua"
-     ]
+     ],
+     "e": "Las rocas están formadas por minerales. Por ejemplo, el granito tiene cuarzo, feldespato y mica."
     },
     {
      "t": "match",
@@ -1238,7 +1344,8 @@
        "meseta",
        "interior"
       ]
-     ]
+     ],
+     "e": "La playa y el cabo están junto al mar (costa). El valle y la meseta están tierra adentro (interior)."
     },
     {
      "q": "Una entrada grande del mar en la tierra es un…",
@@ -1246,12 +1353,14 @@
      "o": [
       "cabo",
       "monte"
-     ]
+     ],
+     "e": "Un golfo es una gran entrada del mar en la tierra, como el golfo de Cádiz. Un cabo es lo contrario: tierra que entra en el mar."
     },
     {
      "t": "tf",
      "q": "El granito es una roca muy dura.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. El granito es tan duro que se usa para encimeras, suelos y monumentos."
     }
    ]
   },
@@ -1273,7 +1382,8 @@
      "o": [
       "líquido",
       "gaseoso"
-     ]
+     ],
+     "e": "El hielo es agua en estado sólido: tiene forma fija y no se derrama."
     },
     {
      "q": "¿Cómo se llama el paso de sólido a líquido?",
@@ -1281,7 +1391,8 @@
      "o": [
       "evaporación",
       "condensación"
-     ]
+     ],
+     "e": "La fusión es el paso de sólido a líquido, como cuando el hielo se derrite."
     },
     {
      "q": "¿Cómo se llama el paso de líquido a sólido?",
@@ -1289,7 +1400,8 @@
      "o": [
       "fusión",
       "evaporación"
-     ]
+     ],
+     "e": "La solidificación es el paso de líquido a sólido, como cuando el agua se congela."
     },
     {
      "q": "¿Con qué instrumento se mide la temperatura?",
@@ -1297,7 +1409,8 @@
      "o": [
       "balanza",
       "regla"
-     ]
+     ],
+     "e": "El termómetro mide la temperatura. La balanza mide la masa y la regla, la longitud."
     },
     {
      "q": "¿Qué material es buen conductor del calor?",
@@ -1305,7 +1418,8 @@
      "o": [
       "madera",
       "lana"
-     ]
+     ],
+     "e": "Los metales dejan pasar bien el calor: son buenos conductores. La madera y la lana son aislantes."
     },
     {
      "q": "¿Por qué las sartenes tienen el mango de plástico o madera?",
@@ -1314,7 +1428,8 @@
       "porque pesan menos",
       "porque son bonitos"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El plástico y la madera son aislantes: no dejan pasar el calor y así no nos quemamos al coger la sartén."
     },
     {
      "q": "El vapor que sale de la olla es agua en estado…",
@@ -1322,7 +1437,8 @@
      "o": [
       "sólido",
       "líquido"
-     ]
+     ],
+     "e": "El vapor es agua en estado gaseoso: no tiene forma y se reparte por el aire."
     },
     {
      "t": "match",
@@ -1344,12 +1460,14 @@
        "agua → hielo",
        "solidificación"
       ]
-     ]
+     ],
+     "e": "Hielo a agua es fusión, agua a vapor es evaporación, vapor a agua es condensación y agua a hielo es solidificación."
     },
     {
      "t": "tf",
      "q": "Un abrigo de lana es un buen aislante.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. La lana es aislante: no deja que se escape el calor de nuestro cuerpo."
     },
     {
      "q": "Las gotas que aparecen en un vaso frío son por…",
@@ -1357,7 +1475,8 @@
      "o": [
       "fusión",
       "evaporación"
-     ]
+     ],
+     "e": "El vapor de agua del aire se enfría al tocar el vaso frío y se convierte en gotitas: es condensación."
     }
    ]
   },
@@ -1379,7 +1498,8 @@
      "o": [
       "reversible",
       "de estado"
-     ]
+     ],
+     "e": "El papel quemado se convierte en ceniza y humo y no puede volver a ser papel: es irreversible."
     },
     {
      "q": "Congelar agua es un cambio…",
@@ -1387,7 +1507,8 @@
      "o": [
       "irreversible",
       "químico"
-     ]
+     ],
+     "e": "El hielo puede volver a ser agua líquida si se calienta, así que congelar es reversible."
     },
     {
      "q": "Freír un huevo es un cambio…",
@@ -1395,7 +1516,8 @@
      "o": [
       "reversible",
       "de mezcla"
-     ]
+     ],
+     "e": "Un huevo frito no puede volver a ser crudo: es un cambio irreversible."
     },
     {
      "q": "El agua con sal es una mezcla…",
@@ -1403,7 +1525,8 @@
      "o": [
       "heterogénea",
       "sólida"
-     ]
+     ],
+     "e": "En el agua con sal no se distinguen sus componentes a simple vista: es una mezcla homogénea."
     },
     {
      "q": "Una ensalada es una mezcla…",
@@ -1411,7 +1534,8 @@
      "o": [
       "homogénea",
       "gaseosa"
-     ]
+     ],
+     "e": "En una ensalada se ven y se pueden separar sus ingredientes: es una mezcla heterogénea."
     },
     {
      "q": "¿Cómo separas la sal del agua?",
@@ -1420,7 +1544,8 @@
       "con un imán",
       "con un colador"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Si calientas el agua salada, el agua se evapora y la sal se queda en el fondo."
     },
     {
      "q": "¿Cómo separas clavos de hierro mezclados con arena?",
@@ -1428,7 +1553,8 @@
      "o": [
       "evaporando",
       "con agua"
-     ]
+     ],
+     "e": "El imán atrae el hierro de los clavos y no la arena, así que los separa."
     },
     {
      "q": "¿Cómo separas piedras de la arena?",
@@ -1436,12 +1562,14 @@
      "o": [
       "con un imán",
       "evaporando"
-     ]
+     ],
+     "e": "El tamiz es un colador: deja pasar la arena fina y retiene las piedras."
     },
     {
      "t": "tf",
      "q": "La oxidación de un clavo es un cambio irreversible.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. El óxido es una sustancia nueva y el clavo no vuelve a ser como antes."
     },
     {
      "q": "En las salinas de Cádiz se obtiene sal por…",
@@ -1450,7 +1578,8 @@
       "filtración",
       "con imanes"
      ],
-     "wide": true
+     "wide": true,
+     "e": "En las salinas se deja el agua del mar al sol. El agua se evapora y queda la sal."
     }
    ]
   },
@@ -1472,7 +1601,8 @@
      "o": [
       "el magnetismo",
       "el rozamiento"
-     ]
+     ],
+     "e": "La gravedad es la fuerza con la que la Tierra atrae todas las cosas hacia el suelo."
     },
     {
      "q": "Un imán atrae objetos de…",
@@ -1480,7 +1610,8 @@
      "o": [
       "madera",
       "plástico"
-     ]
+     ],
+     "e": "Los imanes atraen objetos de hierro y de algunos otros metales, pero no la madera ni el plástico."
     },
     {
      "q": "Un balancín es un ejemplo de…",
@@ -1488,7 +1619,8 @@
      "o": [
       "polea",
       "rampa"
-     ]
+     ],
+     "e": "El balancín es una palanca: una barra que gira sobre un punto de apoyo."
     },
     {
      "q": "Para subir un peso a un camión es más fácil usar una…",
@@ -1496,7 +1628,8 @@
      "o": [
       "rueda sola",
       "palanca rota"
-     ]
+     ],
+     "e": "La rampa es un plano inclinado: subir el peso poco a poco cuesta menos esfuerzo."
     },
     {
      "q": "La bicicleta es una máquina…",
@@ -1504,7 +1637,8 @@
      "o": [
       "simple",
       "eléctrica"
-     ]
+     ],
+     "e": "La bicicleta junta varias máquinas simples: ruedas, palancas (pedales y frenos) y engranajes. Es una máquina compuesta."
     },
     {
      "q": "¿Qué máquina simple usa un pozo para subir el cubo?",
@@ -1512,12 +1646,14 @@
      "o": [
       "palanca",
       "cuña"
-     ]
+     ],
+     "e": "La polea es una rueda con una cuerda. Facilita subir el cubo del pozo."
     },
     {
      "t": "tf",
      "q": "La gravedad es una fuerza a distancia.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. La gravedad actúa sin tocar los objetos, como la fuerza de los imanes."
     },
     {
      "q": "Si aprietas una pelota de plastilina, la fuerza la…",
@@ -1525,7 +1661,8 @@
      "o": [
       "congela",
       "evapora"
-     ]
+     ],
+     "e": "Al apretar la plastilina, la fuerza cambia su forma: la deforma."
     },
     {
      "q": "Empujar un carrito es una fuerza de…",
@@ -1533,12 +1670,14 @@
      "o": [
       "distancia",
       "magnetismo"
-     ]
+     ],
+     "e": "Para empujar el carrito hay que tocarlo, así que es una fuerza de contacto."
     },
     {
      "t": "tf",
      "q": "En el espacio, lejos de los planetas, los astronautas flotan porque casi no notan la gravedad.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Lejos de los planetas la gravedad es muy débil y los astronautas flotan."
     }
    ]
   },
@@ -1560,7 +1699,8 @@
      "o": [
       "petróleo",
       "carbón"
-     ]
+     ],
+     "e": "La energía solar es renovable porque el Sol no se agota. El petróleo y el carbón sí se acaban."
     },
     {
      "q": "La energía del viento se llama…",
@@ -1568,7 +1708,8 @@
      "o": [
       "solar",
       "hidráulica"
-     ]
+     ],
+     "e": "La energía eólica viene del viento. La mueven los molinos o aerogeneradores."
     },
     {
      "q": "¿Qué energía se obtiene del agua de los embalses?",
@@ -1576,7 +1717,8 @@
      "o": [
       "eólica",
       "nuclear"
-     ]
+     ],
+     "e": "La energía hidráulica aprovecha la fuerza del agua al caer desde un embalse."
     },
     {
      "q": "¿Por qué es bueno usar energías renovables?",
@@ -1585,7 +1727,8 @@
       "son más ruidosas",
       "solo funcionan de noche"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Las energías renovables no se agotan y contaminan mucho menos que el petróleo o el carbón."
     },
     {
      "q": "Tarifa es famosa por sus…",
@@ -1594,7 +1737,8 @@
       "minas de carbón",
       "pozos de petróleo"
      ],
-     "wide": true
+     "wide": true,
+     "e": "En Tarifa sopla mucho viento, por eso hay muchos parques eólicos."
     },
     {
      "t": "tf",
@@ -1609,7 +1753,8 @@
       "dejar la tele encendida",
       "abrir la nevera mucho rato"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Apagar la luz al salir de una habitación ahorra energía que no estamos usando."
     },
     {
      "t": "match",
@@ -1627,12 +1772,14 @@
        "hidráulica",
        "agua"
       ]
-     ]
+     ],
+     "e": "La energía solar viene del Sol, la eólica del viento y la hidráulica del agua."
     },
     {
      "t": "tf",
      "q": "Andalucía es una de las zonas de Europa con más horas de sol.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Andalucía tiene muchísimas horas de sol al año, ideal para la energía solar."
     },
     {
      "q": "Un panel solar transforma la luz del sol en…",
@@ -1640,7 +1787,8 @@
      "o": [
       "agua",
       "viento"
-     ]
+     ],
+     "e": "Los paneles solares transforman la luz del sol en electricidad."
     }
    ]
   },
@@ -1663,7 +1811,8 @@
       "la luz de la Luna",
       "los volcanes del mar"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Al quemar petróleo, carbón y gas se liberan gases que calientan el planeta."
     },
     {
      "q": "¿Qué consecuencia tiene el cambio climático en Andalucía?",
@@ -1672,7 +1821,8 @@
       "más nieve en la playa",
       "nada"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El cambio climático hace que en Andalucía haya más sequías y olas de calor más fuertes."
     },
     {
      "q": "¿Qué medio de transporte contamina menos?",
@@ -1680,12 +1830,14 @@
      "o": [
       "el coche",
       "el avión"
-     ]
+     ],
+     "e": "La bicicleta no gasta combustible ni echa humo, así que casi no contamina."
     },
     {
      "t": "tf",
      "q": "Comer fruta de temporada y de cerca ayuda al planeta.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Si la fruta viene de cerca, hay que transportarla menos y se contamina menos."
     },
     {
      "t": "tf",
@@ -1699,7 +1851,8 @@
      "o": [
       "crece mucho",
       "no cambia"
-     ]
+     ],
+     "e": "Con el cambio climático la Tierra se calienta y el hielo de los polos se derrite."
     },
     {
      "q": "¿Qué puedes hacer para luchar contra el cambio climático?",
@@ -1707,12 +1860,14 @@
      "o": [
       "dejar luces encendidas",
       "tirar comida"
-     ]
+     ],
+     "e": "Ahorrar energía reduce los gases que calientan el planeta."
     },
     {
      "t": "tf",
      "q": "El cambio climático solo afecta a los osos polares.",
-     "a": false
+     "a": false,
+     "e": "Falso. El cambio climático afecta a todo el planeta: a personas, plantas y animales."
     },
     {
      "q": "Los incendios forestales en verano son más probables cuando hay…",
@@ -1720,7 +1875,8 @@
      "o": [
       "lluvia",
       "nieve"
-     ]
+     ],
+     "e": "Con calor y sequía la vegetación está muy seca y arde con facilidad."
     },
     {
      "q": "Los gases que atrapan el calor se llaman gases de…",
@@ -1728,7 +1884,8 @@
      "o": [
       "la risa",
       "los globos"
-     ]
+     ],
+     "e": "Los gases de efecto invernadero atrapan el calor como el techo de un invernadero."
     }
    ]
   },
@@ -1750,7 +1907,8 @@
      "o": [
       "azul",
       "verde"
-     ]
+     ],
+     "e": "Las latas, los plásticos y los briks van al contenedor amarillo."
     },
     {
      "q": "¿En qué contenedor va una caja de cartón?",
@@ -1758,7 +1916,8 @@
      "o": [
       "amarillo",
       "marrón"
-     ]
+     ],
+     "e": "El papel y el cartón van al contenedor azul."
     },
     {
      "q": "¿En qué contenedor va una botella de vidrio?",
@@ -1766,7 +1925,8 @@
      "o": [
       "amarillo",
       "gris"
-     ]
+     ],
+     "e": "El vidrio, como botellas y tarros, va al contenedor verde."
     },
     {
      "q": "¿En qué contenedor van las cáscaras de fruta?",
@@ -1774,7 +1934,8 @@
      "o": [
       "azul",
       "verde"
-     ]
+     ],
+     "e": "Los restos de comida, como las cáscaras de fruta, van al contenedor marrón de orgánico."
     },
     {
      "q": "Usar un bote de cristal como lapicero es…",
@@ -1782,7 +1943,8 @@
      "o": [
       "reciclar",
       "reducir"
-     ]
+     ],
+     "e": "Reutilizar es dar otro uso a algo en vez de tirarlo, como usar un bote como lapicero."
     },
     {
      "q": "Llevar una bolsa de tela para la compra es…",
@@ -1790,7 +1952,8 @@
      "o": [
       "reciclar",
       "tirar"
-     ]
+     ],
+     "e": "Con la bolsa de tela no gastamos bolsas de plástico: así reducimos la basura."
     },
     {
      "t": "match",
@@ -1812,7 +1975,8 @@
        "piel de plátano",
        "marrón"
       ]
-     ]
+     ],
+     "e": "El periódico va al azul, el brik al amarillo, el tarro de cristal al verde y la piel de plátano al marrón."
     },
     {
      "t": "tf",
@@ -1832,7 +1996,8 @@
     {
      "t": "tf",
      "q": "Un brik de zumo va al contenedor amarillo.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Los briks son envases y van al contenedor amarillo, como latas y plásticos."
     }
    ]
   },
@@ -1854,7 +2019,8 @@
      "o": [
       "Sierra Nevada",
       "Picos de Europa"
-     ]
+     ],
+     "e": "Doñana es un parque nacional entre Huelva, Sevilla y Cádiz, famoso por sus marismas y sus aves."
     },
     {
      "q": "¿Qué parque natural está en Jaén?",
@@ -1862,7 +2028,8 @@
      "o": [
       "Cabo de Gata",
       "Doñana"
-     ]
+     ],
+     "e": "El parque natural de Cazorla, Segura y Las Villas está en Jaén. Allí nace el Guadalquivir."
     },
     {
      "q": "El parque natural de Cabo de Gata está en…",
@@ -1870,7 +2037,8 @@
      "o": [
       "Córdoba",
       "Huelva"
-     ]
+     ],
+     "e": "Cabo de Gata está en Almería, con volcanes antiguos y playas vírgenes."
     },
     {
      "q": "Si vas al campo, debes…",
@@ -1878,12 +2046,14 @@
      "o": [
       "hacer fuego",
       "arrancar flores"
-     ]
+     ],
+     "e": "Hay que llevarse la basura para no ensuciar ni dañar a los animales. Hacer fuego puede provocar incendios."
     },
     {
      "t": "tf",
      "q": "Los plásticos en el mar dañan a tortugas y peces.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Las tortugas confunden las bolsas con medusas y se las comen."
     },
     {
      "t": "tf",
@@ -1898,7 +2068,8 @@
       "un parque de atracciones",
       "un aparcamiento"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Un espacio protegido es un lugar con normas especiales para cuidar su naturaleza, como un parque natural."
     },
     {
      "q": "Una amenaza para los bosques en verano es…",
@@ -1906,7 +2077,8 @@
      "o": [
       "la nieve",
       "las mariposas"
-     ]
+     ],
+     "e": "En verano, con el calor y la sequía, los incendios son la gran amenaza de los bosques."
     },
     {
      "q": "¿Qué animal en peligro se protege en Andalucía?",
@@ -1914,12 +2086,14 @@
      "o": [
       "la gallina",
       "el gato doméstico"
-     ]
+     ],
+     "e": "El lince ibérico estuvo a punto de desaparecer. Hoy se protege en Doñana, Sierra Morena y otras zonas."
     },
     {
      "t": "tf",
      "q": "Podemos usar los recursos naturales, pero sin agotarlos.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Podemos usar agua, madera o pesca, pero dejando que se recuperen."
     }
    ]
   },
@@ -1953,7 +2127,8 @@
      "o": [
       "conclusión",
       "probeta"
-     ]
+     ],
+     "e": "La hipótesis es lo que creemos que va a pasar. Luego el experimento dice si era cierta."
     },
     {
      "q": "¿Qué instrumento sirve para ver los planetas?",
@@ -1961,7 +2136,8 @@
      "o": [
       "microscopio",
       "termómetro"
-     ]
+     ],
+     "e": "El telescopio sirve para ver objetos muy lejanos, como los planetas y las estrellas."
     },
     {
      "q": "¿Qué instrumento mide la masa?",
@@ -1969,7 +2145,8 @@
      "o": [
       "cronómetro",
       "lupa"
-     ]
+     ],
+     "e": "La balanza mide la masa, es decir, cuánto pesa algo."
     },
     {
      "q": "¿Qué instrumento mide el tiempo con precisión?",
@@ -1977,7 +2154,8 @@
      "o": [
       "balanza",
       "probeta"
-     ]
+     ],
+     "e": "El cronómetro mide el tiempo con mucha precisión, incluso décimas de segundo."
     },
     {
      "q": "¿Qué instrumento mide el volumen de un líquido?",
@@ -1985,7 +2163,8 @@
      "o": [
       "lupa",
       "regla"
-     ]
+     ],
+     "e": "La probeta es un tubo con marcas que mide el volumen de los líquidos."
     },
     {
      "t": "match",
@@ -2007,17 +2186,20 @@
        "telescopio",
        "ver lo lejano"
       ]
-     ]
+     ],
+     "e": "La lupa aumenta un poco, el microscopio deja ver lo diminuto, el termómetro mide la temperatura y el telescopio deja ver lo lejano."
     },
     {
      "t": "tf",
      "q": "En un buen experimento se cambia una sola cosa cada vez.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Si cambias una sola cosa, sabes qué ha causado el resultado."
     },
     {
      "t": "tf",
      "q": "Equivocarse en un experimento también sirve para aprender.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Un error también nos da información y nos ayuda a mejorar el experimento."
     },
     {
      "q": "Después de hacer el experimento hay que…",
@@ -2026,7 +2208,8 @@
       "olvidarlo",
       "cambiar la pregunta"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Hay que anotar lo que ha pasado y sacar conclusiones: ¿era cierta nuestra hipótesis?"
     }
    ]
   },
@@ -2048,7 +2231,8 @@
      "o": [
       "Marie Curie",
       "Margarita Salas"
-     ]
+     ],
+     "e": "Ada Lovelace escribió en el siglo XIX el primer programa para una máquina de calcular."
     },
     {
      "q": "¿Quién ganó dos premios Nobel investigando la radiactividad?",
@@ -2056,7 +2240,8 @@
      "o": [
       "Ada Lovelace",
       "Isaac Newton"
-     ]
+     ],
+     "e": "Marie Curie investigó la radiactividad y ganó dos premios Nobel, de Física y de Química."
     },
     {
      "q": "Margarita Salas era una científica…",
@@ -2064,7 +2249,8 @@
      "o": [
       "francesa",
       "japonesa"
-     ]
+     ],
+     "e": "Margarita Salas fue una científica española que investigó el ADN de los virus."
     },
     {
      "q": "¿Qué estudian en el observatorio de Calar Alto?",
@@ -2072,7 +2258,8 @@
      "o": [
       "los peces",
       "los volcanes"
-     ]
+     ],
+     "e": "En el observatorio de Calar Alto hay grandes telescopios para estudiar las estrellas."
     },
     {
      "q": "¿Qué invento protege de muchas enfermedades?",
@@ -2080,12 +2267,14 @@
      "o": [
       "la televisión",
       "el patinete"
-     ]
+     ],
+     "e": "Las vacunas preparan al cuerpo para defenderse de muchas enfermedades."
     },
     {
      "t": "tf",
      "q": "Los satélites nos ayudan a predecir el tiempo.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Los satélites hacen fotos de las nubes desde el espacio y así se prevé el tiempo."
     },
     {
      "q": "Un invento que permite comunicarse con todo el mundo al instante es…",
@@ -2093,12 +2282,14 @@
      "o": [
       "la rueda",
       "la brújula"
-     ]
+     ],
+     "e": "Internet conecta ordenadores y móviles de todo el mundo al instante."
     },
     {
      "t": "tf",
      "q": "Las mujeres han hecho grandes descubrimientos científicos.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Marie Curie, Ada Lovelace o Margarita Salas son algunos ejemplos."
     },
     {
      "q": "¿En qué provincia está el observatorio de Calar Alto?",
@@ -2106,7 +2297,8 @@
      "o": [
       "Sevilla",
       "Cádiz"
-     ]
+     ],
+     "e": "Calar Alto está en la sierra de los Filabres, en Almería, donde el cielo es muy limpio."
     },
     {
      "q": "La bombilla eléctrica sirve para…",
@@ -2114,7 +2306,8 @@
      "o": [
       "medir el calor",
       "volar"
-     ]
+     ],
+     "e": "La bombilla transforma la electricidad en luz."
     }
    ]
   }

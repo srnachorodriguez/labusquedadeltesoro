@@ -238,12 +238,12 @@
      "q": "Escucha y elige",
      "en": "pink",
      "listen": true,
-     "a": "🩷",
+     "a": "💗",
      "o": [
       "🔴",
       "🔵"
      ],
-     "e": "pink = rosa 🩷"
+     "e": "pink = rosa 💗"
     },
     {
      "q": "¿Qué significa?",
@@ -258,7 +258,7 @@
     },
     {
      "q": "¿Cómo se dice «rosa» en inglés?",
-     "pic": "🩷",
+     "pic": "💗",
      "a": "pink",
      "o": [
       "red",
@@ -5460,12 +5460,12 @@
      "q": "Escucha y elige",
      "en": "doll",
      "listen": true,
-     "a": "🪆",
+     "a": "🎎",
      "o": [
       "🛁",
       "🌷"
      ],
-     "e": "doll = muñeca 🪆"
+     "e": "doll = muñeca 🎎"
     },
     {
      "q": "¿Qué significa?",
@@ -5480,7 +5480,7 @@
     },
     {
      "q": "¿Cómo se dice «muñeca» en inglés?",
-     "pic": "🪆",
+     "pic": "🎎",
      "a": "doll",
      "o": [
       "bathroom",
@@ -5599,7 +5599,7 @@
      "a": "🚂",
      "o": [
       "🛏️",
-      "🪆"
+      "🎎"
      ],
      "e": "train = tren 🚂"
     },
@@ -5632,7 +5632,7 @@
      "listen": true,
      "a": "🏠",
      "o": [
-      "🪆",
+      "🎎",
       "🧸"
      ],
      "e": "house = casa 🏠"
@@ -5666,7 +5666,7 @@
      "listen": true,
      "a": "🍳",
      "o": [
-      "🪆",
+      "🎎",
       "🌷"
      ],
      "e": "kitchen = cocina 🍳"

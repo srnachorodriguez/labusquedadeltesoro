@@ -1,5 +1,5 @@
 {
-  "info": "Datos de la app de 4º (El tesoro de las estrellas). Se construye copiando el código de www/ y poniendo encima lo de esta carpeta (contenido, imágenes, voces e index.html). Lo de www/img, www/content y www/audio que es solo de 2º no se copia.",
+  "info": "Datos de la app de 4º (El tesoro galáctico). Se construye copiando el código de www/ y poniendo encima lo de esta carpeta (contenido, imágenes, voces e index.html). Lo de www/img, www/content y www/audio que es solo de 2º no se copia.",
   "curso": 4,
   "appId": "es.eltesoropirata.cuarto",
   "flavor": "cuarto",

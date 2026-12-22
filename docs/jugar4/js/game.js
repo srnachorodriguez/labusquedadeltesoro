@@ -121,7 +121,10 @@ function finish(correct, q, shown) {
     S.streak = 0; addMiss(S.level.id);
     sfx('ko'); vibrate('error');
     S.card.classList.add('shake');
-    say('ko');
+    // Si la pregunta no tiene explicación, no decimos «Mira la explicación»
+    let ko = phrase('ko');
+    for (let i = 0; i < 12 && !q.e && /explicaci/i.test(ko); i++) ko = phrase('ko');
+    say('ko', ko);
     S.tip.className = 'tip bad';
     S.tip.textContent = (shown ? `La respuesta es: ${shown}. ` : '') + (q.e || '');
     if (save.settings.voice) speak(S.bubble.textContent);

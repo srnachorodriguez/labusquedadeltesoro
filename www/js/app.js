@@ -718,7 +718,7 @@ function creditsBody(inParents = false) {
     h('p', { class: 'small muted', style: 'margin:0' }, T.curriculum),
     h('p', { class: 'small muted', style: 'margin:0' }, 'Tipografías Fredoka y Nunito (SIL Open Font License). Hecha con Capacitor.'),
     h('button', { class: 'gold', style: 'justify-self:center', on: { click: () => {
-      const go = () => { location.href = 'mailto:labusquedadeltesoro2primaria@gmail.com?subject=' + encodeURIComponent('La Búsqueda del Tesoro'); };
+      const go = () => { location.href = 'mailto:labusquedadeltesoro.primaria@gmail.com?subject=' + encodeURIComponent('La Búsqueda del Tesoro'); };
       if (inParents) go(); else parentsGate(go);
     } } }, '✉️ Escribir un correo'),
     // Donativo: fuera de la zona de padres pide antes el control de adultos (norma de Google Play para apps infantiles)

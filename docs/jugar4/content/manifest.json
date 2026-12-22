@@ -1,5 +1,5 @@
 {
-  "info": "Índice del contenido de 4º (El tesoro de las estrellas): planetas, mapa de la galaxia, compañeros y exploradores.",
+  "info": "Índice del contenido de 4º (El tesoro galáctico): planetas, mapa de la galaxia, compañeros y exploradores.",
   "appVersion": "1.0.0",
   "contentVersion": "2026.12.0",
   "mascots": "content/mascots.json",
@@ -127,10 +127,7 @@
               0,
               140
             ],
-            "dock": [
-              385,
-              150
-            ]
+            "dock": [362, 115]
           }
         }
       },
@@ -188,10 +185,7 @@
               0,
               170
             ],
-            "dock": [
-              320,
-              -250
-            ]
+            "dock": [365, -115]
           },
           "sociedad": {
             "x": 2312,
@@ -201,10 +195,7 @@
               0,
               170
             ],
-            "dock": [
-              -300,
-              -150
-            ]
+            "dock": [-275, -130]
           },
           "ingles": {
             "x": 1729,
@@ -214,10 +205,7 @@
               0,
               100
             ],
-            "dock": [
-              -273,
-              -56
-            ]
+            "dock": [-250, -50]
           }
         }
       }

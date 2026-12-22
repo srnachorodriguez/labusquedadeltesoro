@@ -13,10 +13,10 @@ export const TEMAS = {
     place: 'isla', Place: 'Isla', thePlace: 'la isla', ofThePlace: 'de la isla', toThePlace: 'a la isla', aPlace: 'una isla', places: 'islas', ofThePlaces: 'de las islas',
     treasurePlace: 'Isla del Tesoro', inTreasurePlace: 'en la Isla del Tesoro',
     map: 'Mapa de las islas',
-    coin: 'doblones', coinEmoji: '🪙', coinIco: 'coin', coinsArt: '🪙💎🪙',
+    coin: 'doblones', coinEmoji: '💰', coinIco: 'coin', coinsArt: '💰💎💰',
     flagEmoji: '🏴‍☠️', profileEmoji: '🏴‍☠️',
     startIco: 'anchor', go: '¡Zarpar! ⛵', play: '¡A jugar! ⚓', closeCredits: '¡A navegar!',
-    shareHead: '🏴‍☠️ ¡Soy {name} y juego a La Búsqueda del Tesoro!', shareTitle: 'Mi tesoro pirata', notOurQr: 'Ese QR no es un tesoro pirata.',
+    shareHead: '🏴‍☠️ ¡Soy {name} y juego a La Búsqueda del Tesoro Pirata!', shareTitle: 'Mi tesoro pirata', notOurQr: 'Ese QR no es un tesoro pirata.',
     curriculum: 'Contenidos basados en el currículo de 2.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Conocimiento del Medio e Inglés.',
     say: {
       welcome: '¡Ahoy! Soy Plumas. Vamos a navegar por islas llenas de retos para conquistar el mapa y llenar tu cofre de tesoros.',
@@ -40,7 +40,7 @@ export const TEMAS = {
     coin: 'cristales', coinEmoji: '💎', coinIco: 'crystal', coinsArt: '💎⭐💎',
     flagEmoji: '🚩', profileEmoji: '🚀',
     startIco: 'rocket', go: '¡Despegar! 🚀', play: '¡A jugar! 🚀', closeCredits: '¡A volar!',
-    shareHead: '🚀 ¡Soy {name} y juego a La Búsqueda del Tesoro de las estrellas!', shareTitle: 'Mi tesoro de las estrellas', notOurQr: 'Ese QR no es un tesoro de las estrellas.',
+    shareHead: '🚀 ¡Soy {name} y juego a La Búsqueda del Tesoro Galáctico!', shareTitle: 'Mi tesoro galáctico', notOurQr: 'Ese QR no es un tesoro galáctico.',
     curriculum: 'Contenidos basados en el currículo de 4.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Ciencias Naturales, Ciencias Sociales y Andalucía, e Inglés.',
     say: {
       welcome: '¡Hola! Soy Chispa, tu robot de a bordo. Vamos a viajar por planetas llenos de retos para reunir el mapa de las estrellas y llenar tu cofre de tesoros.',

@@ -54,7 +54,7 @@ export const GEN = {
     return { t: 'mc', q: '¿Qué multiplicación es igual a esta suma?', show: Array(k).fill(t).join(' + '), a, o, e: `Sumar ${k} veces el ${t} es ${t} × ${k} = ${t * k}.` };
   },
   emojimul(p) {
-    const E = p.emojis || ['🍎', '⭐', '🐟', '🪙', '🌸'];
+    const E = p.emojis || ['🍎', '⭐', '🐟', '🎈', '🌸'];
     const e = pick(E), groups = rand(2, 5), per = pick(p.tables || [2, 3, 4, 5]);
     const show = Array(groups).fill(e.repeat(per)).join('   ');
     return { t: 'mc', q: `Hay ${groups} grupos de ${per}. ¿Cuántos hay en total?`, show, a: String(groups * per), o: near(groups * per, 3).map(String), e: `${groups} × ${per} = ${groups * per}.`, small: true };

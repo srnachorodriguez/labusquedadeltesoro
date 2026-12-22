@@ -7,7 +7,7 @@
   "description": "Seres vivos, el cuerpo humano, el agua y el tiempo, Andalucía y cómo convivimos y cuidamos el planeta.",
   "zones": [
     { "id": "ser", "name": "Selva de los Seres Vivos", "emoji": "🦎", "description": "Animales vertebrados e invertebrados y plantas." },
-    { "id": "cue", "name": "Volcán del Cuerpo", "emoji": "🫀", "description": "El cuerpo humano, los sentidos y la salud." },
+    { "id": "cue", "name": "Volcán del Cuerpo", "emoji": "❤️", "description": "El cuerpo humano, los sentidos y la salud." },
     { "id": "agu", "name": "Lago del Agua y el Cielo", "emoji": "🌦️", "description": "El agua, el aire, el tiempo atmosférico, el día y la noche." },
     { "id": "and", "name": "Costa de Andalucía", "emoji": "🌻", "description": "Provincias, paisajes, naturaleza y tradiciones andaluzas." },
     { "id": "soc", "name": "Aldea de la Convivencia", "emoji": "🏘️", "description": "Familia, profesiones, normas, seguridad vial, reciclaje y máquinas." }
@@ -18,7 +18,7 @@
       "reading": { "kind": "ficha", "title": "¿Está vivo?", "emoji": "📘", "text": "Los seres vivos nacen, se alimentan, crecen, se reproducen (tienen hijos) y mueren.\nLas personas, los animales y las plantas son seres vivos.\nLos seres inertes no hacen nada de eso: una piedra, una mesa o el agua son inertes." },
       "items": [
         { "q": "¿Cuál es un ser vivo?", "a": "Un árbol", "o": ["Una piedra", "Una silla"], "pic": "🌳", "e": "El árbol nace, crece, se alimenta y se reproduce." },
-        { "q": "¿Cuál es un ser inerte?", "a": "Una roca", "o": ["Un gato", "Una flor"], "pic": "🪨", "e": "Las rocas no nacen ni crecen: son inertes." },
+        { "q": "¿Cuál es un ser inerte?", "a": "Una roca", "o": ["Un gato", "Una flor"], "pic": "⛰️", "e": "Las rocas no nacen ni crecen: son inertes." },
         { "q": "¿Cuál es un ser vivo?", "a": "Una seta", "o": ["Un coche", "Un balón"], "pic": "🍄", "e": "Las setas también son seres vivos." },
         { "q": "¿Cuál es un ser inerte?", "a": "Un lápiz", "o": ["Una hormiga", "Un rosal"], "pic": "✏️", "e": "El lápiz es un objeto: es inerte." },
         { "q": "¿Qué hacen TODOS los seres vivos?", "a": "Nacen, crecen y se alimentan", "o": ["Vuelan y nadan", "Hablan y cantan"], "wide": true, "e": "Todos los seres vivos nacen, se alimentan, crecen, se reproducen y mueren." },
@@ -71,7 +71,7 @@
         { "q": "¿Cómo es el cuerpo de la lombriz?", "a": "blando y alargado", "o": ["con plumas", "con pelo"], "e": "La lombriz es blanda y vive bajo tierra." },
         { "t": "tf", "q": "Los cangrejos tienen una capa dura que les protege.", "a": true, "pic": "🦀", "e": "Sí, tienen un caparazón duro." },
         { "t": "tf", "q": "La araña es un insecto.", "a": false, "pic": "🕷️", "e": "No: tiene 8 patas, y los insectos tienen 6." },
-        { "t": "tf", "q": "Las medusas no tienen huesos.", "a": true, "pic": "🪼", "e": "Sí, las medusas son invertebrados de cuerpo blando." },
+        { "t": "tf", "q": "Las medusas no tienen huesos.", "a": true, "pic": "🌊", "e": "Sí, las medusas son invertebrados de cuerpo blando." },
         { "t": "match", "q": "Une: ¿vertebrado o invertebrado?", "p": [["🐞 Mariquita", "invertebrado"], ["🦊 Zorro", "vertebrado"], ["🐌 Caracol", "invertebrado "], ["🐊 Cocodrilo", "vertebrado "]], "e": "Mariquita y caracol no tienen huesos; zorro y cocodrilo sí." },
         { "q": "¿Qué insecto ayuda a las plantas llevando el polen de flor en flor?", "a": "la abeja", "o": ["la cucaracha", "el mosquito"], "e": "Las abejas polinizan las flores." }
       ]
@@ -105,7 +105,7 @@
         { "q": "¿Cómo se llama el tallo de un árbol?", "a": "tronco", "o": ["rama", "raíz"], "pic": "🌳", "e": "El tallo grueso y duro del árbol es el tronco." },
         { "q": "¿De qué parte salen los frutos?", "a": "de la flor", "o": ["de la raíz", "del tronco"], "e": "La flor se convierte en fruto con semillas." },
         { "q": "¿Qué hay dentro de muchos frutos?", "a": "semillas", "o": ["piedras", "agua salada"], "pic": "🍉", "e": "Las semillas pueden dar nuevas plantas." },
-        { "q": "El olivo es…", "a": "un árbol", "o": ["una hierba", "un arbusto"], "pic": "🫒", "e": "El olivo tiene un tronco grueso: es un árbol." },
+        { "q": "El olivo es…", "a": "un árbol", "o": ["una hierba", "un arbusto"], "pic": "🌳", "e": "El olivo tiene un tronco grueso: es un árbol." },
         { "q": "El romero es…", "a": "un arbusto", "o": ["un árbol", "una hierba"], "e": "El romero tiene muchos tallos leñosos y es bajito: es un arbusto." },
         { "q": "El césped es…", "a": "una hierba", "o": ["un árbol", "un arbusto"], "e": "El césped tiene tallos finos y blandos: es hierba." },
         { "q": "¿Qué necesita una semilla para germinar?", "a": "agua y tierra", "o": ["arena seca", "hielo"], "e": "Con agua, tierra y calor, la semilla germina." },
@@ -114,7 +114,7 @@
         { "t": "tf", "q": "Las plantas pueden vivir sin luz.", "a": false, "e": "No, necesitan la luz del sol para fabricar su alimento." },
         { "t": "tf", "q": "Hay árboles que pierden las hojas en otoño.", "a": true, "pic": "🍂", "e": "Sí, se llaman árboles de hoja caduca." },
         { "t": "tf", "q": "El pino tiene hojas todo el año.", "a": true, "pic": "🌲", "e": "Sí, el pino es de hoja perenne." },
-        { "q": "¿Qué fruto da el olivo?", "a": "aceitunas", "o": ["naranjas", "uvas"], "pic": "🫒", "e": "Con las aceitunas se hace el aceite de oliva." }
+        { "q": "¿Qué fruto da el olivo?", "a": "aceitunas", "o": ["naranjas", "uvas"], "pic": "🌳", "e": "Con las aceitunas se hace el aceite de oliva." }
       ]
     },
     {
@@ -142,8 +142,8 @@
         { "q": "¿Qué articulación está en el medio del brazo?", "a": "el codo", "o": ["la rodilla", "el tobillo"], "e": "El codo une los huesos del brazo." },
         { "q": "¿Qué articulación está en el medio de la pierna?", "a": "la rodilla", "o": ["el codo", "la muñeca"], "e": "La rodilla dobla la pierna." },
         { "q": "¿Qué protege el cerebro?", "a": "el cráneo", "o": ["las costillas", "la rodilla"], "e": "El cráneo es el hueso que protege el cerebro." },
-        { "q": "¿Qué órgano bombea la sangre?", "a": "el corazón", "o": ["el estómago", "los pulmones"], "pic": "🫀", "e": "El corazón bombea la sangre por todo el cuerpo." },
-        { "q": "¿Con qué órgano respiramos?", "a": "los pulmones", "o": ["el corazón", "el estómago"], "pic": "🫁", "e": "Los pulmones toman el aire." },
+        { "q": "¿Qué órgano bombea la sangre?", "a": "el corazón", "o": ["el estómago", "los pulmones"], "pic": "❤️", "e": "El corazón bombea la sangre por todo el cuerpo." },
+        { "q": "¿Con qué órgano respiramos?", "a": "los pulmones", "o": ["el corazón", "el estómago"], "pic": "🌬️", "e": "Los pulmones toman el aire." },
         { "q": "¿Dónde se digiere la comida?", "a": "en el estómago", "o": ["en los pulmones", "en el cerebro"], "e": "El estómago deshace la comida." },
         { "t": "match", "q": "Une cada parte con su lugar", "p": [["codo", "brazo"], ["rodilla", "pierna"], ["muñeca", "mano"], ["tobillo", "pie"]], "e": "Son articulaciones." },
         { "t": "tf", "q": "El corazón está en la cabeza.", "a": false, "e": "No, está en el pecho, en el tronco." },
@@ -184,7 +184,7 @@
         { "q": "¿Cuál de estos alimentos debemos tomar poco?", "a": "las chucherías", "o": ["la fruta", "las verduras"], "pic": "🍭", "e": "Los dulces, mejor de vez en cuando." },
         { "q": "¿Qué alimento tiene muchas vitaminas?", "a": "la naranja", "o": ["el caramelo", "el refresco"], "pic": "🍊", "e": "La fruta tiene muchas vitaminas." },
         { "q": "¿Qué es bueno para nuestro cuerpo?", "a": "Jugar al aire libre", "o": ["Estar todo el día con la tablet", "No moverse nunca"], "wide": true, "e": "El ejercicio nos hace fuertes y nos pone contentos." },
-        { "q": "Las lentejas y los garbanzos son…", "a": "legumbres", "o": ["frutas", "dulces"], "pic": "🫘", "e": "Las legumbres son muy nutritivas." },
+        { "q": "Las lentejas y los garbanzos son…", "a": "legumbres", "o": ["frutas", "dulces"], "pic": "🥜", "e": "Las legumbres son muy nutritivas." },
         { "t": "tf", "q": "Hay que comer fruta todos los días.", "a": true, "pic": "🍓", "e": "Sí, se recomiendan varias piezas de fruta al día." },
         { "t": "tf", "q": "Es bueno ir al médico para las revisiones aunque no estemos enfermos.", "a": true, "pic": "🩺", "e": "Sí, el pediatra comprueba que crecemos bien." },
         { "t": "tf", "q": "Si estamos resfriados, es mejor toser sobre las manos de un amigo.", "a": false, "e": "¡No! Tosemos en el codo para no contagiar." },
@@ -294,7 +294,7 @@
         { "q": "¿Cuál es el río más importante de Andalucía?", "a": "el Guadalquivir", "o": ["el Tajo", "el Nilo"], "e": "El Guadalquivir atraviesa gran parte de Andalucía." },
         { "q": "¿Dónde desemboca el Guadalquivir?", "a": "en el océano Atlántico", "o": ["en el Mediterráneo", "en un lago"], "wide": true, "e": "Desemboca en Sanlúcar de Barrameda, en el Atlántico." },
         { "q": "¿En qué provincia hay un desierto?", "a": "Almería", "o": ["Sevilla", "Jaén"], "pic": "🏜️", "e": "El desierto de Tabernas está en Almería." },
-        { "q": "¿Qué árbol llena los campos de Jaén?", "a": "el olivo", "o": ["el pino", "la palmera"], "pic": "🫒", "e": "Jaén es la provincia con más olivos del mundo." },
+        { "q": "¿Qué árbol llena los campos de Jaén?", "a": "el olivo", "o": ["el pino", "la palmera"], "pic": "🌳", "e": "Jaén es la provincia con más olivos del mundo." },
         { "q": "Un paisaje con playa y mar es un paisaje de…", "a": "costa", "o": ["montaña", "desierto"], "pic": "🏖️", "e": "La costa es donde la tierra se junta con el mar." },
         { "q": "Un paisaje con montañas altas y nieve es de…", "a": "montaña", "o": ["costa", "llanura"], "e": "Las montañas son elevaciones del terreno." },
         { "q": "¿Qué separa Andalucía de África?", "a": "el estrecho de Gibraltar", "o": ["el río Guadalquivir", "Sierra Morena"], "wide": true, "e": "El estrecho de Gibraltar une el Mediterráneo y el Atlántico." },
@@ -312,7 +312,7 @@
         { "q": "¿Dónde viven los flamencos?", "a": "en lagunas", "o": ["en el desierto", "en la nieve"], "pic": "🦩", "e": "Los flamencos viven en lagunas y marismas." },
         { "q": "¿Qué reptil cambia de color y vive en la costa de Cádiz?", "a": "el camaleón", "o": ["el cocodrilo", "la iguana"], "pic": "🦎", "e": "El camaleón común vive en el sur de Andalucía." },
         { "q": "¿De qué árbol se saca el corcho?", "a": "del alcornoque", "o": ["del olivo", "del pino"], "e": "El corcho es la corteza del alcornoque." },
-        { "q": "¿Qué se hace con las aceitunas?", "a": "aceite de oliva", "o": ["zumo de naranja", "pan"], "pic": "🫒", "e": "Andalucía es la mayor productora de aceite de oliva del mundo." },
+        { "q": "¿Qué se hace con las aceitunas?", "a": "aceite de oliva", "o": ["zumo de naranja", "pan"], "pic": "🌳", "e": "Andalucía es la mayor productora de aceite de oliva del mundo." },
         { "q": "¿Cómo se llama el gran parque nacional de Huelva?", "a": "Doñana", "o": ["Yellowstone", "Teide"], "e": "Doñana es uno de los espacios naturales más importantes de Europa." },
         { "q": "¿Qué ave grande vive en las sierras andaluzas?", "a": "el águila imperial", "o": ["el pingüino", "el avestruz"], "pic": "🦅", "e": "El águila imperial ibérica es una joya de nuestra fauna." },
         { "q": "¿Qué significa «en peligro de extinción»?", "a": "Que quedan muy pocos y pueden desaparecer", "o": ["Que son peligrosos", "Que hay muchísimos"], "wide": true, "e": "Hay que protegerlos para que no desaparezcan." },
@@ -400,7 +400,7 @@
       "items": [
         { "q": "¿En qué contenedor va una botella de plástico?", "a": "amarillo", "o": ["azul", "verde"], "fixed": ["amarillo", "azul", "verde"], "pic": "🧴", "e": "Los envases de plástico van al amarillo." },
         { "q": "¿En qué contenedor va una caja de cartón?", "a": "azul", "o": ["amarillo", "verde"], "fixed": ["amarillo", "azul", "verde"], "pic": "📦", "e": "El papel y el cartón van al azul." },
-        { "q": "¿En qué contenedor va un tarro de cristal?", "a": "verde", "o": ["amarillo", "azul"], "fixed": ["amarillo", "azul", "verde"], "pic": "🫙", "e": "El vidrio va al verde." },
+        { "q": "¿En qué contenedor va un tarro de cristal?", "a": "verde", "o": ["amarillo", "azul"], "fixed": ["amarillo", "azul", "verde"], "pic": "🍾", "e": "El vidrio va al verde." },
         { "q": "¿En qué contenedor va una lata de refresco?", "a": "amarillo", "o": ["azul", "verde"], "fixed": ["amarillo", "azul", "verde"], "pic": "🥫", "e": "Las latas son envases: amarillo." },
         { "q": "¿En qué contenedor va un periódico viejo?", "a": "azul", "o": ["amarillo", "verde"], "fixed": ["amarillo", "azul", "verde"], "pic": "📰", "e": "El papel va al azul." },
         { "q": "¿Dónde tiramos la piel de un plátano?", "a": "en el orgánico", "o": ["en el azul", "en el verde"], "pic": "🍌", "e": "Los restos de comida van al contenedor orgánico (marrón)." },
@@ -419,18 +419,18 @@
       "items": [
         { "q": "¿De qué material es normalmente una mesa del cole?", "a": "madera", "o": ["vidrio", "tela"], "pic": "🪑", "e": "Muchas mesas son de madera." },
         { "q": "¿De qué material es una botella de agua?", "a": "plástico", "o": ["madera", "lana"], "pic": "🧴", "e": "Las botellas de agua suelen ser de plástico." },
-        { "q": "¿De qué material es una ventana?", "a": "vidrio", "o": ["papel", "lana"], "pic": "🪟", "e": "El vidrio es transparente: deja pasar la luz." },
+        { "q": "¿De qué material es una ventana?", "a": "vidrio", "o": ["papel", "lana"], "pic": "🏠", "e": "El vidrio es transparente: deja pasar la luz." },
         { "q": "¿De dónde se obtiene la lana?", "a": "de las ovejas", "o": ["de los árboles", "de las piedras"], "pic": "🐑", "e": "La lana es el pelo de la oveja." },
-        { "q": "¿De dónde se obtiene la madera?", "a": "de los árboles", "o": ["de las ovejas", "del mar"], "pic": "🪵", "e": "La madera viene de los troncos de los árboles." },
+        { "q": "¿De dónde se obtiene la madera?", "a": "de los árboles", "o": ["de las ovejas", "del mar"], "pic": "🌳", "e": "La madera viene de los troncos de los árboles." },
         { "q": "¿De qué se hace el papel?", "a": "de la madera", "o": ["del vidrio", "del metal"], "pic": "📄", "e": "El papel se fabrica con madera." },
         { "q": "¿Qué material es transparente?", "a": "el vidrio", "o": ["la madera", "el metal"], "e": "A través del vidrio se ve." },
         { "q": "¿Qué máquina es sencilla?", "a": "las tijeras", "o": ["el ordenador", "el coche"], "pic": "✂️", "e": "Las tijeras son una máquina simple." },
         { "q": "¿Qué máquina sirve para lavar la ropa?", "a": "la lavadora", "o": ["la nevera", "el microondas"], "e": "La lavadora lava la ropa." },
         { "q": "¿Qué máquina mantiene fríos los alimentos?", "a": "la nevera", "o": ["el horno", "la tostadora"], "pic": "🧊", "e": "La nevera conserva la comida." },
-        { "q": "¿Qué gran invento sirve para mover cosas rodando?", "a": "la rueda", "o": ["la cuchara", "el botón"], "pic": "🛞", "e": "La rueda es uno de los inventos más importantes." },
+        { "q": "¿Qué gran invento sirve para mover cosas rodando?", "a": "la rueda", "o": ["la cuchara", "el botón"], "pic": "🚲", "e": "La rueda es uno de los inventos más importantes." },
         { "t": "tf", "q": "Podemos meter los dedos en un enchufe.", "a": false, "pic": "🔌", "e": "¡Nunca! La electricidad es peligrosa." },
         { "t": "tf", "q": "El metal es un material duro.", "a": true, "e": "Sí, por eso se usa para hacer herramientas y coches." },
-        { "t": "match", "q": "Une cada objeto con su material", "p": [["🔑 Llave", "metal"], ["🧣 Bufanda", "lana"], ["📚 Libro", "papel"], ["🪵 Tronco", "madera"]], "e": "Cada objeto está hecho de un material." }
+        { "t": "match", "q": "Une cada objeto con su material", "p": [["🔑 Llave", "metal"], ["🧣 Bufanda", "lana"], ["📚 Libro", "papel"], ["🌳 Tronco", "madera"]], "e": "Cada objeto está hecho de un material." }
       ]
     }
   ]

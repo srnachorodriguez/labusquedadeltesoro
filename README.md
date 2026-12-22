@@ -52,7 +52,7 @@ docs/                    web de descarga (GitHub Pages): portada, guía, privaci
 
 El mismo proyecto genera dos apps:
 
-| | 2º · La isla del tesoro | 4º · El tesoro de las estrellas |
+| | 2º · La isla del tesoro | 4º · El tesoro galáctico |
 |---|---|---|
 | Contenido | `www/` (es la base) | `www/` + lo de `cursos/4/` encima |
 | Datos de la app | `cursos/2/curso.json` | `cursos/4/curso.json` |

@@ -1063,7 +1063,8 @@
       "firsth"
      ],
      "sayAfter": "first",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "1st se lee «first», que significa primero. Luego vienen second (2nd) y third (3rd)."
     }
    ]
   },
@@ -1152,12 +1153,12 @@
      "q": "Escucha y elige",
      "en": "brush my teeth",
      "listen": true,
-     "a": "🪥",
+     "a": "🦷",
      "o": [
       "🍽️",
       "🛏️"
      ],
-     "e": "brush my teeth = lavarme los dientes 🪥"
+     "e": "brush my teeth = lavarme los dientes 🦷"
     },
     {
      "q": "¿Qué significa?",
@@ -1180,7 +1181,7 @@
      "e": "«lavarme los dientes» en inglés es «brush my teeth».",
      "sayAfter": "brush my teeth",
      "sayLang": "en",
-     "pic": "🪥"
+     "pic": "🦷"
     },
     {
      "q": "Escucha y elige",
@@ -1324,7 +1325,7 @@
      "listen": true,
      "a": "🌙",
      "o": [
-      "🪥",
+      "🦷",
       "📓"
      ],
      "e": "go to bed = acostarme 🌙"
@@ -1423,7 +1424,8 @@
       "I have dinner."
      ],
      "sayAfter": "I get up.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«I get up» es «me levanto», lo primero que hacemos por la mañana. «I go to bed» es acostarse."
     },
     {
      "t": "tf",
@@ -1457,7 +1459,8 @@
      ],
      "en": "It's half past two.",
      "sayAfter": "It's half past two.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Half past» significa «y media»: half past two son las dos y media."
     },
     {
      "q": "¿Qué hora es «It's quarter past five»?",
@@ -1468,7 +1471,8 @@
      ],
      "en": "It's quarter past five.",
      "sayAfter": "It's quarter past five.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Quarter past» significa «y cuarto»: quarter past five son las cinco y cuarto."
     },
     {
      "q": "¿Qué hora es «It's quarter to nine»?",
@@ -1479,7 +1483,8 @@
      ],
      "en": "It's quarter to nine.",
      "sayAfter": "It's quarter to nine.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Quarter to» significa «menos cuarto»: quarter to nine son las nueve menos cuarto."
     },
     {
      "q": "¿Qué hora es «It's seven o'clock»?",
@@ -1490,7 +1495,8 @@
      ],
      "en": "It's seven o'clock.",
      "sayAfter": "It's seven o'clock.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«O'clock» significa «en punto»: seven o'clock son las siete en punto."
     },
     {
      "q": "¿Cómo se dice «las diez y media»?",
@@ -1501,7 +1507,8 @@
      ],
      "sayAfter": "It's half past ten.",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "«Y media» se dice «half past»: It's half past ten."
     },
     {
      "q": "¿Cómo se dice «las cuatro y cuarto»?",
@@ -1512,7 +1519,8 @@
      ],
      "sayAfter": "It's quarter past four.",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "«Y cuarto» se dice «quarter past»: It's quarter past four."
     },
     {
      "q": "¿Cómo se dice «las doce en punto»?",
@@ -1523,7 +1531,8 @@
      ],
      "sayAfter": "It's twelve o'clock.",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "«En punto» se dice «o'clock»: It's twelve o'clock."
     },
     {
      "q": "¿Qué significa «What time is it?»",
@@ -1534,7 +1543,8 @@
      ],
      "en": "What time is it?",
      "sayAfter": "What time is it?",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«What time is it?» pregunta la hora. «¿Qué tiempo hace?» sería «What's the weather like?»."
     },
     {
      "q": "¿Qué significa «I have lunch at two o'clock»?",
@@ -1544,7 +1554,8 @@
       "Ceno a las dos."
      ],
      "en": "I have lunch at two o'clock.",
-     "wide": true
+     "wide": true,
+     "e": "«Have lunch» es comer al mediodía. «Have breakfast» es desayunar y «have dinner», cenar."
     },
     {
      "q": "¿Qué hora es «It's quarter to twelve»?",
@@ -1555,7 +1566,8 @@
      ],
      "en": "It's quarter to twelve.",
      "sayAfter": "It's quarter to twelve.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Quarter to twelve» son las doce menos cuarto."
     }
    ]
   },
@@ -1579,7 +1591,7 @@
      "a": "🛋️",
      "o": [
       "🚗",
-      "🪜"
+      "📶"
      ],
      "e": "living room = salón 🛋️"
     },
@@ -1715,7 +1727,7 @@
      "a": "🍽️",
      "o": [
       "🌳",
-      "🪜"
+      "📶"
      ],
      "e": "dining room = comedor 🍽️"
     },
@@ -1782,7 +1794,7 @@
      "listen": true,
      "a": "🚗",
      "o": [
-      "🪜",
+      "📶",
       "🛁"
      ],
      "e": "garage = garaje 🚗"
@@ -1814,12 +1826,12 @@
      "q": "Escucha y elige",
      "en": "stairs",
      "listen": true,
-     "a": "🪜",
+     "a": "📶",
      "o": [
       "🛋️",
       "🛏️"
      ],
-     "e": "stairs = escaleras 🪜"
+     "e": "stairs = escaleras 📶"
     },
     {
      "q": "¿Qué significa?",
@@ -1842,7 +1854,7 @@
      "e": "«escaleras» en inglés es «stairs».",
      "sayAfter": "stairs",
      "sayLang": "en",
-     "pic": "🪜"
+     "pic": "📶"
     },
     {
      "t": "match",
@@ -1900,7 +1912,8 @@
       "in the bedroom"
      ],
      "sayAfter": "I cook in the kitchen.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Kitchen» es la cocina, donde se cocina."
     },
     {
      "q": "¿Dónde duermes?",
@@ -1910,7 +1923,8 @@
       "in the garden"
      ],
      "sayAfter": "I sleep in the bedroom.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Bedroom» es el dormitorio, donde dormimos. «Bed» significa cama."
     },
     {
      "q": "¿Qué significa «There is a sofa in the living room»?",
@@ -1920,7 +1934,8 @@
       "El sofá está en la cocina."
      ],
      "en": "There is a sofa in the living room.",
-     "wide": true
+     "wide": true,
+     "e": "«There is» es «hay», «sofa» es sofá y «living room» es el salón."
     }
    ]
   },
@@ -2333,7 +2348,8 @@
       "at the hospital"
      ],
      "sayAfter": "I buy bread at the bakery.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Bakery» es la panadería. «Library» es la biblioteca y «hospital», el hospital."
     },
     {
      "q": "¿Dónde ves una película?",
@@ -2343,7 +2359,8 @@
       "at the museum"
      ],
      "sayAfter": "I watch films at the cinema.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "En el «cinema», el cine, se ven películas."
     },
     {
      "q": "¿Qué significa «Where is the library?»",
@@ -2355,7 +2372,8 @@
      "en": "Where is the library?",
      "sayAfter": "Where is the library?",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "«Where» pregunta dónde y «library» es la biblioteca: ¿dónde está la biblioteca?"
     },
     {
      "q": "Turn left = …",
@@ -2366,7 +2384,8 @@
      ],
      "en": "Turn left.",
      "sayAfter": "Turn left.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Turn» es girar y «left» es izquierda. Derecha se dice «right»."
     },
     {
      "q": "Go straight on = …",
@@ -2377,7 +2396,8 @@
      ],
      "en": "Go straight on.",
      "sayAfter": "Go straight on.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Go straight on» significa seguir todo recto."
     }
    ]
   },
@@ -2689,7 +2709,8 @@
      ],
      "en": "The ball is under the bed.",
      "sayAfter": "The ball is under the bed.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Under» significa debajo: la pelota está debajo de la cama."
     },
     {
      "q": "«The book is on the desk.» ¿Dónde está el libro?",
@@ -2700,7 +2721,8 @@
      ],
      "en": "The book is on the desk.",
      "sayAfter": "The book is on the desk.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«On» significa encima: el libro está encima del escritorio."
     },
     {
      "q": "¿Cómo se dice «El perro está detrás del árbol»?",
@@ -2711,7 +2733,8 @@
      ],
      "sayAfter": "The dog is behind the tree.",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "«Behind» significa detrás: The dog is behind the tree."
     }
    ]
   },
@@ -3124,7 +3147,8 @@
       "a pilot"
      ],
      "sayAfter": "A doctor works in a hospital.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Doctor» es médico, y trabaja en un hospital."
     },
     {
      "q": "¿Quién cuida a los animales enfermos?",
@@ -3134,7 +3158,8 @@
       "a teacher"
      ],
      "sayAfter": "A vet helps sick animals.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Vet» es el veterinario, que cura a los animales."
     },
     {
      "q": "¿Quién viaja al espacio?",
@@ -3144,7 +3169,8 @@
       "a farmer"
      ],
      "sayAfter": "An astronaut travels to space.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Astronaut» es astronauta, la persona que viaja al espacio."
     },
     {
      "q": "¿Qué significa «What do you want to be?»",
@@ -3154,7 +3180,8 @@
       "¿Dónde quieres ir?"
      ],
      "en": "What do you want to be?",
-     "wide": true
+     "wide": true,
+     "e": "«What do you want to be?» significa «¿Qué quieres ser de mayor?»."
     }
    ]
   },
@@ -3567,7 +3594,8 @@
       "angry"
      ],
      "sayAfter": "I'm thirsty.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Thirsty» es tener sed. «Hungry» es tener hambre y «angry», estar enfadado."
     },
     {
      "q": "Quieres dormir. You are…",
@@ -3577,7 +3605,8 @@
       "happy"
      ],
      "sayAfter": "I'm tired.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Tired» es estar cansado. «Excited» es estar emocionado."
     },
     {
      "q": "¿Qué significa «How are you?»",
@@ -3588,7 +3617,8 @@
      ],
      "en": "How are you?",
      "sayAfter": "How are you?",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«How are you?» significa «¿Cómo estás?». Se responde «I'm fine, thank you»."
     }
    ]
   },
@@ -3933,7 +3963,8 @@
       "Él tiene el pelo largo."
      ],
      "en": "She has got long curly hair.",
-     "wide": true
+     "wide": true,
+     "e": "«Long» es largo y «curly» es rizado. «She» es ella."
     },
     {
      "q": "¿Cómo se dice «Él lleva gafas»?",
@@ -3944,7 +3975,8 @@
      ],
      "sayAfter": "He wears glasses.",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "Para hablar de gafas se usa «wear», llevar puesto. «He» es él: He wears glasses."
     },
     {
      "t": "order",
@@ -4391,7 +4423,8 @@
       "No me gusta nada."
      ],
      "en": "I like fish but I don't like meat.",
-     "wide": true
+     "wide": true,
+     "e": "«I like fish» es me gusta el pescado y «I don't like meat», no me gusta la carne."
     },
     {
      "q": "Gazpacho is a cold…",
@@ -4494,7 +4527,7 @@
      "a": "🎾",
      "o": [
       "🏀",
-      "🛼"
+      "⛸️"
      ],
      "e": "play tennis = jugar al tenis 🎾"
     },
@@ -4593,12 +4626,12 @@
      "q": "Escucha y elige",
      "en": "skate",
      "listen": true,
-     "a": "🛼",
+     "a": "⛸️",
      "o": [
       "🚲",
       "⚽"
      ],
-     "e": "skate = patinar 🛼"
+     "e": "skate = patinar ⛸️"
     },
     {
      "q": "¿Qué significa?",
@@ -4621,7 +4654,7 @@
      "e": "«patinar» en inglés es «skate».",
      "sayAfter": "skate",
      "sayLang": "en",
-     "pic": "🛼"
+     "pic": "⛸️"
     },
     {
      "q": "Escucha y elige",
@@ -4663,7 +4696,7 @@
      "listen": true,
      "a": "🎤",
      "o": [
-      "🛼",
+      "⛸️",
       "🏀"
      ],
      "e": "sing = cantar 🎤"
@@ -4732,7 +4765,7 @@
      "a": "🎨",
      "o": [
       "⚽",
-      "🛼"
+      "⛸️"
      ],
      "e": "paint = pintar 🎨"
     },
@@ -4816,7 +4849,8 @@
      ],
      "en": "I can't swim.",
      "sayAfter": "I can't swim.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Can't» significa «no sé» o «no puedo»: I can't swim es «no sé nadar»."
     },
     {
      "q": "¿Cómo se dice «Me gusta bailar»?",
@@ -4826,7 +4860,8 @@
       "I don't like dancing."
      ],
      "sayAfter": "I like dancing.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«I like» es «me gusta», y después el verbo con -ing: I like dancing."
     },
     {
      "q": "Can you ride a bike? (Sí)",
@@ -4836,7 +4871,8 @@
       "No, I can't."
      ],
      "sayAfter": "Yes, I can.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Si la pregunta empieza con «Can you...?», respondemos con can: Yes, I can."
     }
    ]
   },
@@ -5249,7 +5285,8 @@
       "shorts"
      ],
      "sayAfter": "It's rainy. I need an umbrella.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Rainy» es lluvioso y «umbrella» es paraguas."
     },
     {
      "q": "It's cold and snowy. What do you wear?",
@@ -5260,7 +5297,8 @@
      ],
      "sayAfter": "I wear a coat and gloves.",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "Con frío y nieve llevamos «a coat and gloves», un abrigo y guantes."
     },
     {
      "q": "¿Qué significa «What's the weather like?»",
@@ -5272,7 +5310,8 @@
      "en": "What's the weather like?",
      "sayAfter": "What's the weather like?",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "«What's the weather like?» pregunta qué tiempo hace."
     }
    ]
   },
@@ -5550,7 +5589,8 @@
      ],
      "en": "Turn off the tap!",
      "sayAfter": "Turn off the tap!",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Turn off» es apagar o cerrar, y «tap» es el grifo: ¡Cierra el grifo!"
     },
     {
      "t": "tf",
@@ -5986,7 +6026,8 @@
      "en": "The Earth goes round the Sun.",
      "sayAfter": "The Earth goes round the Sun.",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "«Goes round» significa «gira alrededor de»: la Tierra gira alrededor del Sol."
     },
     {
      "q": "Mars is the red…",
@@ -5996,7 +6037,8 @@
       "moon"
      ],
      "sayAfter": "Mars is the red planet.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Marte es «the red planet», el planeta rojo."
     },
     {
      "q": "We look at the stars with a…",
@@ -6006,7 +6048,8 @@
       "umbrella"
      ],
      "sayAfter": "We look at the stars with a telescope.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Las estrellas se miran con un «telescope», un telescopio."
     }
    ]
   },
@@ -6075,7 +6118,8 @@
       "Are"
      ],
      "sayAfter": "Do you like pizza?",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Con «you» la pregunta empieza por «Do»: Do you like pizza?"
     },
     {
      "q": "Completa: «___ your sister read comics?»",
@@ -6085,7 +6129,8 @@
       "Is"
      ],
      "sayAfter": "Does your sister read comics?",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Con he, she o it (your sister es she) la pregunta empieza por «Does»."
     },
     {
      "q": "Completa: «My cat ___ milk.»",
@@ -6095,7 +6140,8 @@
       "drinking"
      ],
      "sayAfter": "My cat drinks milk.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Con he, she o it (my cat es it) el verbo añade -s: drinks."
     },
     {
      "t": "order",
@@ -6134,7 +6180,8 @@
       "going"
      ],
      "sayAfter": "We go to the beach in summer.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Con «we» el verbo no cambia: We go."
     }
    ]
   },
@@ -6181,7 +6228,8 @@
       "Do"
      ],
      "sayAfter": "Is there a library in your town?",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«A library» es singular, así que se pregunta con «Is there...?»."
     },
     {
      "q": "Completa: «There ___ any trees in the desert.»",
@@ -6191,7 +6239,8 @@
       "don't"
      ],
      "sayAfter": "There aren't any trees in the desert.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Trees» es plural y la frase es negativa: There aren't any trees."
     },
     {
      "q": "¿Qué significa «There are eight planets»?",
@@ -6202,7 +6251,8 @@
      ],
      "en": "There are eight planets.",
      "sayAfter": "There are eight planets.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«There are» significa «hay», con plural: hay ocho planetas."
     },
     {
      "q": "Completa: «There ___ a big castle in my town.»",
@@ -6212,7 +6262,8 @@
       "have"
      ],
      "sayAfter": "There is a big castle in my town.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«A big castle» es singular, así que se usa «There is»."
     },
     {
      "q": "How many legs are there on a spider?",
@@ -6222,7 +6273,8 @@
       "There are six."
      ],
      "sayAfter": "There are eight.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Las arañas tienen ocho patas. «Eight» es plural, así que se dice «There are»."
     },
     {
      "t": "order",
@@ -6263,7 +6315,8 @@
       "don't"
      ],
      "sayAfter": "There isn't a zoo in my village.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«A zoo» es singular, así que la negativa es «There isn't»."
     }
    ]
   },
@@ -6299,7 +6352,8 @@
       "am"
      ],
      "sayAfter": "I have got a pet.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Con «I» se usa «have got»: I have got a pet."
     },
     {
      "q": "Completa: «He ___ got a bike.» (negativa)",
@@ -6309,7 +6363,8 @@
       "isn't"
      ],
      "sayAfter": "He hasn't got a bike.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Con he, she o it se usa «has got», y en negativa «hasn't got»."
     },
     {
      "q": "Completa: «Birds ___ fly.»",
@@ -6319,7 +6374,8 @@
       "has"
      ],
      "sayAfter": "Birds can fly.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Los pájaros pueden volar: Birds can fly."
     },
     {
      "q": "Completa: «Fish ___ walk.»",
@@ -6329,7 +6385,8 @@
       "have"
      ],
      "sayAfter": "Fish can't walk.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Los peces no pueden andar: Fish can't walk."
     },
     {
      "q": "Have you got a brother? (Sí)",
@@ -6339,7 +6396,8 @@
       "Yes, I am."
      ],
      "sayAfter": "Yes, I have.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "Si preguntan con «Have you got...?», se responde con have: Yes, I have."
     },
     {
      "q": "Can a penguin fly?",
@@ -6389,7 +6447,8 @@
       "Un astronauta no puede flotar."
      ],
      "en": "An astronaut can float in space.",
-     "wide": true
+     "wide": true,
+     "e": "«Can» significa «puede» y «float», flotar."
     }
    ]
   },
@@ -6412,7 +6471,8 @@
      "o": [
       "When",
       "Who"
-     ]
+     ],
+     "e": "«Where» pregunta dónde. «When» es cuándo y «who», quién."
     },
     {
      "q": "¿Qué palabra pregunta por una persona?",
@@ -6420,7 +6480,8 @@
      "o": [
       "What",
       "Where"
-     ]
+     ],
+     "e": "«Who» pregunta quién. «What» es qué y «where», dónde."
     },
     {
      "q": "Where do you live?",
@@ -6430,7 +6491,8 @@
       "At five o'clock."
      ],
      "sayAfter": "I live in Granada.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Where do you live?» pregunta dónde vives, y se responde con un lugar."
     },
     {
      "q": "How old are you?",
@@ -6440,7 +6502,8 @@
       "I like pizza."
      ],
      "sayAfter": "I'm nine years old.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«How old are you?» pregunta tu edad: I'm nine years old."
     },
     {
      "q": "What time do you get up?",
@@ -6450,7 +6513,8 @@
       "My mum."
      ],
      "sayAfter": "I get up at eight o'clock.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«What time...?» pregunta a qué hora, y se responde con una hora: At eight o'clock."
     },
     {
      "q": "How many brothers have you got?",
@@ -6460,7 +6524,8 @@
       "It's two o'clock."
      ],
      "sayAfter": "I've got two brothers.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«How many...?» pregunta cuántos. «Have you got» se responde con «I've got»."
     },
     {
      "q": "Who is your best friend?",
@@ -6471,7 +6536,8 @@
      ],
      "sayAfter": "My best friend is Lucía.",
      "sayLang": "en",
-     "wide": true
+     "wide": true,
+     "e": "«Who» pregunta por una persona, así que la respuesta es un nombre."
     },
     {
      "q": "When is your birthday?",
@@ -6481,7 +6547,8 @@
       "It's my dog."
      ],
      "sayAfter": "My birthday is in June.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«When» pregunta cuándo, y respondemos con un mes: It's in June."
     },
     {
      "q": "What is your favourite subject?",
@@ -6491,7 +6558,8 @@
       "Yesterday!"
      ],
      "sayAfter": "My favourite subject is science.",
-     "sayLang": "en"
+     "sayLang": "en",
+     "e": "«Favourite subject» es la asignatura favorita: Science, Ciencias."
     },
     {
      "t": "order",
@@ -6558,7 +6626,8 @@
       "con un extraterrestre",
       "con su madre"
      ],
-     "wide": true
+     "wide": true,
+     "e": "En la lectura, Nova juega al ajedrez con el capitán Leo."
     },
     {
      "q": "¿Qué usa para mirar los planetas?",
@@ -6598,7 +6667,8 @@
      "o": [
       "en Londres",
       "en Málaga"
-     ]
+     ],
+     "e": "La lectura dice que Carmen vive en Sevilla."
     },
     {
      "q": "¿Cómo se llama el río?",
@@ -6606,7 +6676,8 @@
      "o": [
       "Thames",
       "Genil"
-     ]
+     ],
+     "e": "El río de Sevilla es el Guadalquivir."
     },
     {
      "q": "¿Qué hace los sábados?",
@@ -6615,7 +6686,8 @@
       "va al colegio",
       "juega al tenis"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Los sábados, Carmen va al parque con su familia."
     },
     {
      "q": "¿Qué cocina su abuela en verano?",
@@ -6623,7 +6695,8 @@
      "o": [
       "paella",
       "pizza"
-     ]
+     ],
+     "e": "En verano, su abuela cocina gazpacho, una sopa fría de tomate."
     },
     {
      "q": "¿Cuándo es la feria?",
@@ -6631,7 +6704,8 @@
      "o": [
       "en diciembre",
       "en agosto"
-     ]
+     ],
+     "e": "La Feria de Sevilla se celebra en abril."
     },
     {
      "t": "tf",
@@ -6662,7 +6736,8 @@
      "o": [
       "9",
       "12"
-     ]
+     ],
+     "e": "La lectura dice que Tom tiene 10 años."
     },
     {
      "q": "¿Dónde vive Emma?",
@@ -6670,7 +6745,8 @@
      "o": [
       "en Málaga",
       "en Madrid"
-     ]
+     ],
+     "e": "Emma vive en Londres, la capital de Inglaterra."
     },
     {
      "q": "¿Qué tiempo hace en Londres?",
@@ -6679,15 +6755,17 @@
       "sol y calor",
       "nieve y viento"
      ],
-     "wide": true
+     "wide": true,
+     "e": "En Londres hace frío y llueve mucho."
     },
     {
      "q": "¿Qué ropa lleva Tom?",
      "a": "🧥🧣🧤",
      "o": [
       "🩳👕🕶️",
-      "👙🩴👒"
-     ]
+      "👙🕶️👒"
+     ],
+     "e": "Hace frío, así que Tom lleva abrigo, bufanda y guantes."
     },
     {
      "q": "¿Qué beben por la tarde?",
@@ -6695,7 +6773,8 @@
      "o": [
       "té frío",
       "zumo de naranja"
-     ]
+     ],
+     "e": "Por la tarde beben chocolate caliente para entrar en calor."
     },
     {
      "q": "¿Qué echa de menos Tom?",
@@ -6703,7 +6782,8 @@
      "o": [
       "la nieve",
       "el autobús"
-     ]
+     ],
+     "e": "Tom echa de menos el sol de su casa."
     }
    ]
   },
@@ -6729,7 +6809,8 @@
       "ropa y zapatos",
       "comida"
      ],
-     "wide": true
+     "wide": true,
+     "e": "En el colegio reciclan papel, plástico y vidrio."
     },
     {
      "q": "¿Qué hace al salir de una habitación?",
@@ -6738,7 +6819,8 @@
       "abre la ventana",
       "enciende la tele"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Al salir de una habitación apaga las luces para ahorrar energía."
     },
     {
      "q": "¿Por qué se da una ducha corta?",
@@ -6747,7 +6829,8 @@
       "porque tiene prisa",
       "porque el agua está fría"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Se da una ducha corta para ahorrar agua."
     },
     {
      "q": "¿Cómo van los domingos?",
@@ -6755,7 +6838,8 @@
      "o": [
       "en coche",
       "en avión"
-     ]
+     ],
+     "e": "Los domingos van andando o en bici, que no contamina."
     },
     {
      "q": "¿Cuántos árboles plantó la clase?",
@@ -6763,7 +6847,8 @@
      "o": [
       "dos",
       "cien"
-     ]
+     ],
+     "e": "La lectura dice que la clase plantó diez árboles."
     },
     {
      "t": "tf",

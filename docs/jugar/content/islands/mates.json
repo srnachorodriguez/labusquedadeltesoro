@@ -44,7 +44,7 @@
       ]
     },
     {
-      "id": "mat-num-4", "zone": "num", "title": "Series, dobles y mitades", "emoji": "🪜",
+      "id": "mat-num-4", "zone": "num", "title": "Series, dobles y mitades", "emoji": "📶",
       "gen": [
         { "g": "seq", "n": 5, "steps": [2, 5, 10, 100], "min": 0, "max": 500, "round": true, "down": true },
         { "g": "double", "n": 5, "max": 50 },
@@ -163,14 +163,14 @@
       "reading": { "kind": "ficha", "title": "Palabras de restar", "emoji": "📘", "text": "Cuando en un problema algo se va, se pierde, se gasta, se come o se regala, normalmente hay que restar.\nTambién restamos para saber cuánto falta o cuántos más tiene uno que otro.\nPalabras de restar: quedan, pierde, gasta, regala, se van, faltan." },
       "gen": [
         { "g": "problem", "n": 12, "templates": [
-          { "q": "Un pirata tenía {a} monedas y gastó {b}. ¿Cuántas monedas le quedan?", "pic": "🪙", "v": { "a": [50, 99], "b": [12, 45] }, "r": "a-b", "e": "{a} − {b} = {r} monedas." },
+          { "q": "Un pirata tenía {a} monedas y gastó {b}. ¿Cuántas monedas le quedan?", "pic": "💰", "v": { "a": [50, 99], "b": [12, 45] }, "r": "a-b", "e": "{a} − {b} = {r} monedas." },
           { "q": "En el árbol había {a} pájaros y se fueron volando {b}. ¿Cuántos quedan?", "pic": "🐦", "v": { "a": [30, 60], "b": [8, 25] }, "r": "a-b", "e": "{a} − {b} = {r} pájaros." },
           { "q": "Ana tiene {a} caramelos y regala {b} a sus amigos. ¿Cuántos caramelos le quedan?", "pic": "🍬", "v": { "a": [40, 80], "b": [11, 35] }, "r": "a-b", "e": "{a} − {b} = {r} caramelos." },
           { "q": "Un libro tiene {a} páginas. Pedro ya ha leído {b}. ¿Cuántas páginas le faltan?", "pic": "📚", "v": { "a": [80, 150], "b": [25, 70] }, "r": "a-b", "e": "{a} − {b} = {r} páginas." },
           { "q": "Hugo mide {a} centímetros y su hermana mide {b}. ¿Cuántos centímetros más mide Hugo?", "pic": "📏", "v": { "a": [120, 135], "b": [95, 115] }, "r": "a-b", "e": "{a} − {b} = {r} centímetros." },
           { "q": "En una caja hay {a} lápices. Se rompen {b}. ¿Cuántos lápices quedan bien?", "pic": "✏️", "v": { "a": [24, 60], "b": [5, 19] }, "r": "a-b", "e": "{a} − {b} = {r} lápices." },
           { "q": "El barco necesita {a} barriles de agua y ya tiene {b}. ¿Cuántos le faltan?", "pic": "🛢️", "v": { "a": [60, 99], "b": [20, 55] }, "r": "a-b", "e": "{a} − {b} = {r} barriles." },
-          { "q": "En el parque había {a} niños. A la hora de comer se fueron {b}. ¿Cuántos quedaron?", "pic": "🛝", "v": { "a": [35, 70], "b": [12, 30] }, "r": "a-b", "e": "{a} − {b} = {r} niños." }
+          { "q": "En el parque había {a} niños. A la hora de comer se fueron {b}. ¿Cuántos quedaron?", "pic": "🎠", "v": { "a": [35, 70], "b": [12, 30] }, "r": "a-b", "e": "{a} − {b} = {r} niños." }
         ] }
       ]
     },
@@ -285,7 +285,7 @@
       "items": [
         { "q": "¿Qué figura tiene 3 lados?", "a": "triángulo", "o": ["cuadrado", "círculo"], "e": "Tri- significa tres." },
         { "q": "¿Qué figura tiene 4 lados iguales?", "a": "cuadrado", "o": ["rectángulo", "triángulo"], "e": "El cuadrado tiene los 4 lados iguales." },
-        { "q": "¿Qué forma tiene una rueda?", "a": "círculo", "o": ["cuadrado", "triángulo"], "pic": "🛞", "e": "Las ruedas son redondas: círculos." },
+        { "q": "¿Qué forma tiene una rueda?", "a": "círculo", "o": ["cuadrado", "triángulo"], "pic": "🚲", "e": "Las ruedas son redondas: círculos." },
         { "q": "¿Qué forma tiene la pantalla de una tele?", "a": "rectángulo", "o": ["círculo", "triángulo"], "pic": "📺", "e": "La tele es un rectángulo: dos lados largos y dos cortos." },
         { "q": "Las esquinas de una figura se llaman…", "a": "vértices", "o": ["lados", "círculos"], "e": "Los vértices son los puntos donde se juntan los lados." },
         { "t": "num", "q": "¿Cuántos vértices tiene un triángulo?", "a": 3, "e": "El triángulo tiene 3 lados y 3 vértices." }

@@ -1,5 +1,5 @@
 {
-  "info": "Tesoro de 4º (El tesoro de las estrellas): piezas que se ganan al conquistar niveles. Cada planeta reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son cristales estelares y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
+  "info": "Tesoro de 4º (El tesoro galáctico): piezas que se ganan al conquistar niveles. Cada planeta reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son cristales estelares y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
   "tiers": {
     "1": "bronce",
     "2": "plata",
@@ -9,7 +9,7 @@
     {
       "id": "pluma-cometa",
       "island": "lengua",
-      "emoji": "🪶",
+      "emoji": "✒️",
       "name": "Pluma de cometa",
       "value": 10
     },
@@ -205,7 +205,7 @@
     {
       "id": "roca-lunar",
       "island": "ciencias",
-      "emoji": "🪨",
+      "emoji": "🌑",
       "name": "Roca lunar",
       "value": 14
     },
@@ -275,7 +275,7 @@
     {
       "id": "moneda-romana",
       "island": "sociedad",
-      "emoji": "🪙",
+      "emoji": "💰",
       "name": "Moneda romana",
       "value": 16
     },
@@ -289,7 +289,7 @@
     {
       "id": "abanico-flamenco",
       "island": "sociedad",
-      "emoji": "🪭",
+      "emoji": "💃",
       "name": "Abanico flamenco",
       "value": 12
     },
@@ -345,7 +345,7 @@
     {
       "id": "tetera-cosmica",
       "island": "ingles",
-      "emoji": "🫖",
+      "emoji": "☕",
       "name": "Tetera cósmica",
       "value": 12
     },

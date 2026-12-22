@@ -305,7 +305,8 @@
      "t": "num",
      "q": "¿Cuánto es 5.000 − 1?",
      "a": 4999,
-     "show": "5000 − 1"
+     "show": "5000 − 1",
+     "e": "Si a 5.000 le quitas 1, retrocedes una unidad: 4.999."
     },
     {
      "t": "num",
@@ -591,7 +592,8 @@
      "o": [
       "centímetros",
       "milímetros"
-     ]
+     ],
+     "e": "Entre ciudades hay mucha distancia, así que se mide en kilómetros. Sevilla y Málaga están a unos 200 km."
     },
     {
      "q": "¿Cuánto mide, más o menos, un lápiz?",
@@ -599,12 +601,14 @@
      "o": [
       "15 m",
       "15 km"
-     ]
+     ],
+     "e": "Un lápiz mide más o menos lo que un palmo: unos 15 cm. 15 m sería tan largo como un autobús."
     },
     {
      "t": "tf",
      "q": "Una hormiga mide unos 5 milímetros.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Una hormiga es muy pequeña: unos 5 mm, medio centímetro."
     },
     {
      "q": "¿Qué es más largo?",
@@ -645,7 +649,8 @@
      "o": [
       "200 kg",
       "2 kg"
-     ]
+     ],
+     "e": "Una manzana pesa unos 200 gramos. 2 kg serían unas diez manzanas."
     },
     {
      "q": "¿Qué capacidad tiene un vaso de agua?",
@@ -653,12 +658,14 @@
      "o": [
       "250 l",
       "25 l"
-     ]
+     ],
+     "e": "Un vaso de agua tiene unos 250 ml, un cuarto de litro."
     },
     {
      "t": "num",
      "q": "¿Cuántos gramos son medio kilo?",
-     "a": 500
+     "a": 500,
+     "e": "Un kilo son 1.000 gramos, así que medio kilo son 500 gramos."
     },
     {
      "t": "num",
@@ -714,22 +721,26 @@
     {
      "t": "num",
      "q": "¿Cuántos días tiene una semana?",
-     "a": 7
+     "a": 7,
+     "e": "Una semana tiene 7 días: de lunes a domingo."
     },
     {
      "t": "num",
      "q": "¿Cuántas horas tiene un día?",
-     "a": 24
+     "a": 24,
+     "e": "Un día tiene 24 horas."
     },
     {
      "t": "num",
      "q": "¿Cuántos minutos tiene una hora?",
-     "a": 60
+     "a": 60,
+     "e": "Una hora tiene 60 minutos."
     },
     {
      "t": "num",
      "q": "¿Cuántos meses tiene un año?",
-     "a": 12
+     "a": 12,
+     "e": "Un año tiene 12 meses: de enero a diciembre."
     },
     {
      "t": "num",
@@ -849,7 +860,8 @@
     {
      "t": "num",
      "q": "¿Cuántos céntimos son 3 euros?",
-     "a": 300
+     "a": 300,
+     "e": "Un euro son 100 céntimos, así que 3 euros son 3 × 100 = 300 céntimos."
     },
     {
      "q": "¿Cuánto dinero es 2 € y 75 céntimos?",
@@ -857,7 +869,8 @@
      "o": [
       "27,5 €",
       "275 €"
-     ]
+     ],
+     "e": "Los euros van antes de la coma y los céntimos después: 2,75 €."
     }
    ]
   },
@@ -910,7 +923,8 @@
      "o": [
       "agudo",
       "obtuso"
-     ]
+     ],
+     "e": "La esquina de un folio forma un ángulo recto, de 90°."
     },
     {
      "q": "Un ángulo más pequeño que un ángulo recto es…",
@@ -918,7 +932,8 @@
      "o": [
       "obtuso",
       "llano"
-     ]
+     ],
+     "e": "Un ángulo agudo mide menos de 90°: es más cerrado que la esquina de un folio."
     },
     {
      "q": "Un ángulo más grande que un ángulo recto (y menor que un llano) es…",
@@ -926,7 +941,8 @@
      "o": [
       "agudo",
       "recto"
-     ]
+     ],
+     "e": "Un ángulo obtuso mide más de 90° y menos de 180°: es más abierto que un recto."
     },
     {
      "q": "¿Cómo son las rectas que forman una cruz +?",
@@ -934,7 +950,8 @@
      "o": [
       "paralelas",
       "curvas"
-     ]
+     ],
+     "e": "Las rectas perpendiculares se cortan formando cuatro ángulos rectos, como en la cruz +."
     },
     {
      "q": "¿Cuántos ángulos rectos tiene un rectángulo?",
@@ -942,7 +959,8 @@
      "o": [
       "2",
       "3"
-     ]
+     ],
+     "e": "El rectángulo tiene 4 ángulos, y todos son rectos."
     },
     {
      "t": "tf",
@@ -956,7 +974,8 @@
      "o": [
       "agudo",
       "obtuso"
-     ]
+     ],
+     "e": "A las 3 en punto, una aguja apunta al 12 y la otra al 3: forman un ángulo recto."
     },
     {
      "q": "¿Qué figura tiene todos sus lados iguales y 4 ángulos rectos?",
@@ -964,7 +983,8 @@
      "o": [
       "rombo",
       "trapecio"
-     ]
+     ],
+     "e": "El cuadrado tiene los 4 lados iguales y 4 ángulos rectos. El rombo tiene los lados iguales, pero no los ángulos rectos."
     },
     {
      "q": "Un triángulo con un ángulo recto se llama…",
@@ -972,7 +992,8 @@
      "o": [
       "equilátero",
       "isósceles"
-     ]
+     ],
+     "e": "Un triángulo con un ángulo recto se llama triángulo rectángulo."
     }
    ]
   },
@@ -994,7 +1015,8 @@
      "o": [
       "4",
       "8"
-     ]
+     ],
+     "e": "Un cubo tiene 6 caras cuadradas, como un dado."
     },
     {
      "q": "¿Qué cuerpo geométrico parece una lata de refresco?",
@@ -1002,7 +1024,8 @@
      "o": [
       "cono",
       "prisma"
-     ]
+     ],
+     "e": "Una lata tiene dos bases redondas y es como un tubo: un cilindro."
     },
     {
      "q": "¿Qué cuerpo tiene forma de balón?",
@@ -1010,7 +1033,8 @@
      "o": [
       "cilindro",
       "cubo"
-     ]
+     ],
+     "e": "Un balón es redondo por todas partes: una esfera."
     },
     {
      "q": "Las pirámides de Egipto tienen forma de…",
@@ -1018,7 +1042,8 @@
      "o": [
       "prisma",
       "cono"
-     ]
+     ],
+     "e": "Las pirámides de Egipto tienen base cuadrada y caras triangulares que se juntan arriba: son pirámides."
     },
     {
      "q": "¿Cuántos ejes de simetría tiene un cuadrado?",
@@ -1026,7 +1051,8 @@
      "o": [
       "1",
       "2"
-     ]
+     ],
+     "e": "El cuadrado tiene 4 ejes de simetría: el vertical, el horizontal y las dos diagonales."
     },
     {
      "t": "tf",
@@ -1046,7 +1072,8 @@
      "o": [
       "hacia delante",
       "a la izquierda"
-     ]
+     ],
+     "e": "Cada giro a la derecha es un cuarto de vuelta. Dos cuartos son media vuelta: miras hacia atrás."
     },
     {
      "q": "¿Cuántos vértices tiene un cubo?",
@@ -1054,7 +1081,8 @@
      "o": [
       "6",
       "12"
-     ]
+     ],
+     "e": "Un cubo tiene 8 vértices, que son sus esquinas."
     },
     {
      "q": "¿Cuántas aristas tiene un cubo?",
@@ -1062,7 +1090,8 @@
      "o": [
       "8",
       "6"
-     ]
+     ],
+     "e": "Un cubo tiene 12 aristas: 4 arriba, 4 abajo y 4 de lado."
     }
    ]
   },
@@ -1111,7 +1140,8 @@
      "o": [
       "imposible",
       "posible"
-     ]
+     ],
+     "e": "Un dado tiene los números del 1 al 6, todos menores que 7: es seguro."
     },
     {
      "q": "Al lanzar una moneda, que salga cara es…",
@@ -1119,7 +1149,8 @@
      "o": [
       "seguro",
       "imposible"
-     ]
+     ],
+     "e": "Puede salir cara o cruz, así que es posible, pero no seguro."
     },
     {
      "q": "Que mañana amanezca es…",
@@ -1127,7 +1158,8 @@
      "o": [
       "posible",
       "imposible"
-     ]
+     ],
+     "e": "El Sol sale todos los días, así que es seguro."
     },
     {
      "q": "Que un gato hable por teléfono es…",
@@ -1135,7 +1167,8 @@
      "o": [
       "posible",
       "seguro"
-     ]
+     ],
+     "e": "Los gatos no pueden hablar por teléfono: es imposible."
     },
     {
      "q": "En una bolsa hay 8 bolas rojas y 2 azules. ¿Qué es más probable sacar?",
@@ -1152,7 +1185,8 @@
      "o": [
       "verde",
       "amarilla"
-     ]
+     ],
+     "e": "Hay las mismas bolas de cada color, así que las dos son igual de probables."
     },
     {
      "q": "En una bolsa solo hay bolas azules. Sacar una azul es…",
@@ -1160,7 +1194,8 @@
      "o": [
       "posible",
       "imposible"
-     ]
+     ],
+     "e": "Si todas las bolas son azules, siempre sacarás una azul: es seguro."
     },
     {
      "q": "Que llueva el fin de semana es…",
@@ -1168,7 +1203,8 @@
      "o": [
       "seguro",
       "imposible"
-     ]
+     ],
+     "e": "Puede llover o no, así que es posible."
     },
     {
      "t": "tf",

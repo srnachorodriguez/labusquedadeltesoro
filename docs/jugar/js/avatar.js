@@ -1,6 +1,7 @@
 // Pirata del niño (galería de ilustraciones de avatar.json), premios y mascotas.
 import { C } from './content.js';
 import { save } from './store.js';
+import { T } from './tema.js';
 
 const pick = (list, id) => C.avatar[list].find(x => x.id === id) || C.avatar[list][0];
 export const avatarCfg = (cfg = save.profile?.avatar) => {
@@ -42,7 +43,7 @@ export function lockReason(item) {
   if (!u) return null;
   if (u.medal && !save.medals[u.medal]) {
     const isl = C.byId[u.medal];
-    return `Conquista ${isl ? isl.name : 'una isla'}`;
+    return `Conquista ${isl ? isl.name : T.aPlace}`;
   }
   if (u.trophies && trophiesCount() < u.trophies) return `Consigue ${u.trophies} trofeos`;
   return null;
@@ -74,5 +75,5 @@ export const mascotName = () => save.profile?.mascot?.name || mascot().name;
 export function phrase(kind) {
   const list = C.mascotPhrases[kind] || [''];
   const p = list[Math.floor(Math.random() * list.length)];
-  return p.replace(/\{name\}/g, save.profile?.name || 'grumete');
+  return p.replace(/\{name\}/g, save.profile?.name || T.kidDefault);
 }

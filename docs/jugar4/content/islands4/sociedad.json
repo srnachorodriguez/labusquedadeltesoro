@@ -80,7 +80,8 @@
      "o": [
       "Saturno",
       "Tierra"
-     ]
+     ],
+     "e": "Júpiter es el planeta más grande del sistema solar: dentro cabrían más de mil Tierras."
     },
     {
      "q": "¿Qué planeta está más cerca del Sol?",
@@ -88,7 +89,8 @@
      "o": [
       "Venus",
       "Marte"
-     ]
+     ],
+     "e": "Mercurio es el planeta más cercano al Sol y también el más pequeño."
     },
     {
      "q": "¿Qué es el Sol?",
@@ -96,7 +98,8 @@
      "o": [
       "un planeta",
       "un satélite"
-     ]
+     ],
+     "e": "El Sol es una estrella: una enorme bola de gas que da luz y calor."
     },
     {
      "q": "¿Cuál es el satélite de la Tierra?",
@@ -104,7 +107,8 @@
      "o": [
       "Marte",
       "el Sol"
-     ]
+     ],
+     "e": "La Luna es el satélite de la Tierra: gira a su alrededor."
     },
     {
      "q": "¿Qué planeta es famoso por sus anillos?",
@@ -112,7 +116,8 @@
      "o": [
       "Mercurio",
       "Marte"
-     ]
+     ],
+     "e": "Saturno tiene unos grandes anillos de hielo y roca que se ven con telescopio."
     },
     {
      "q": "¿Qué planeta se llama «el planeta rojo»?",
@@ -120,7 +125,8 @@
      "o": [
       "Venus",
       "Neptuno"
-     ]
+     ],
+     "e": "Marte se ve rojizo porque su suelo tiene mucho óxido de hierro."
     },
     {
      "q": "¿Cuántos planetas tiene el sistema solar?",
@@ -128,12 +134,14 @@
      "o": [
       "9",
       "12"
-     ]
+     ],
+     "e": "Hay 8 planetas: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno."
     },
     {
      "t": "tf",
      "q": "La Tierra es el tercer planeta desde el Sol.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. El orden es Mercurio, Venus y la Tierra en tercer lugar."
     }
    ]
   },
@@ -155,7 +163,8 @@
      "o": [
       "traslación",
       "las mareas"
-     ]
+     ],
+     "e": "La rotación es el giro de la Tierra sobre sí misma. La cara que mira al Sol tiene día y la otra, noche."
     },
     {
      "q": "¿Cuánto tarda la Tierra en dar una vuelta sobre sí misma?",
@@ -163,7 +172,8 @@
      "o": [
       "365 días",
       "una semana"
-     ]
+     ],
+     "e": "La Tierra tarda 24 horas, un día, en girar sobre sí misma."
     },
     {
      "q": "¿Cuánto tarda la Tierra en dar una vuelta alrededor del Sol?",
@@ -171,7 +181,8 @@
      "o": [
       "un día",
       "un mes"
-     ]
+     ],
+     "e": "La Tierra tarda un año, unos 365 días, en dar la vuelta al Sol."
     },
     {
      "q": "¿Qué movimiento, junto con la inclinación del eje, produce las estaciones?",
@@ -180,7 +191,8 @@
       "rotación",
       "el viento"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La traslación alrededor del Sol, con el eje inclinado, hace que cambien las estaciones."
     },
     {
      "t": "order",
@@ -201,7 +213,8 @@
       "porque sí",
       "porque la Luna lo decide"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La vuelta al Sol dura 365 días y unas 6 horas. Cada 4 años esas horas suman un día más: el 29 de febrero."
     },
     {
      "t": "order",
@@ -218,7 +231,8 @@
     {
      "t": "tf",
      "q": "Cuando en España es de día, en otras partes del mundo es de noche.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Mientras una mitad de la Tierra mira al Sol, la otra está a oscuras."
     },
     {
      "q": "¿Por dónde sale el Sol?",
@@ -226,7 +240,8 @@
      "o": [
       "por el oeste",
       "por el norte"
-     ]
+     ],
+     "e": "El Sol sale por el este, y por eso al este también se le llama oriente o levante."
     },
     {
      "t": "tf",
@@ -254,7 +269,8 @@
      "o": [
       "el reloj",
       "el termómetro"
-     ]
+     ],
+     "e": "La aguja de la brújula es un imán que siempre señala el norte."
     },
     {
      "q": "¿Por dónde se pone el Sol?",
@@ -262,7 +278,8 @@
      "o": [
       "por el este",
       "por el sur"
-     ]
+     ],
+     "e": "El Sol se pone por el oeste, también llamado occidente o poniente."
     },
     {
      "q": "¿Qué estrella indica el norte por la noche?",
@@ -270,7 +287,8 @@
      "o": [
       "el Sol",
       "Sirio"
-     ]
+     ],
+     "e": "La estrella Polar está casi encima del polo norte y por eso señala el norte por la noche."
     },
     {
      "q": "La parte del mapa que explica los símbolos es la…",
@@ -278,7 +296,8 @@
      "o": [
       "escala",
       "brújula"
-     ]
+     ],
+     "e": "La leyenda explica qué significa cada símbolo y color del mapa."
     },
     {
      "q": "La parte del mapa que indica cuánto se ha reducido es la…",
@@ -286,7 +305,8 @@
      "o": [
       "leyenda",
       "rosa de los vientos"
-     ]
+     ],
+     "e": "La escala dice cuántas veces se ha reducido la realidad para dibujar el mapa."
     },
     {
      "q": "La representación esférica de la Tierra es el…",
@@ -294,7 +314,8 @@
      "o": [
       "plano",
       "atlas"
-     ]
+     ],
+     "e": "El globo terráqueo es una esfera, como la Tierra, así que la representa sin deformarla."
     },
     {
      "q": "Si miras al norte, el este está a tu…",
@@ -302,7 +323,8 @@
      "o": [
       "izquierda",
       "espalda"
-     ]
+     ],
+     "e": "Mirando al norte, el este queda a la derecha, el oeste a la izquierda y el sur detrás."
     },
     {
      "q": "Un dibujo de tu clase visto desde arriba es un…",
@@ -310,7 +332,8 @@
      "o": [
       "globo",
       "paisaje"
-     ]
+     ],
+     "e": "Un plano es un dibujo de un lugar pequeño, como una clase o una casa, visto desde arriba."
     },
     {
      "q": "¿En qué parte de España está Andalucía?",
@@ -318,12 +341,14 @@
      "o": [
       "en el norte",
       "en el este"
-     ]
+     ],
+     "e": "Andalucía está en el sur de España, junto al estrecho de Gibraltar."
     },
     {
      "t": "tf",
      "q": "Los satélites y el GPS nos ayudan hoy a orientarnos.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. El GPS usa satélites para saber dónde estamos."
     }
    ]
   },
@@ -345,7 +370,8 @@
      "o": [
       "termómetro",
       "veleta"
-     ]
+     ],
+     "e": "El pluviómetro recoge el agua de lluvia y mide cuánta ha caído."
     },
     {
      "q": "¿Qué instrumento indica la dirección del viento?",
@@ -353,7 +379,8 @@
      "o": [
       "pluviómetro",
       "barómetro"
-     ]
+     ],
+     "e": "La veleta gira con el viento y señala de dónde sopla."
     },
     {
      "q": "¿Qué instrumento mide la velocidad del viento?",
@@ -361,7 +388,8 @@
      "o": [
       "termómetro",
       "barómetro"
-     ]
+     ],
+     "e": "El anemómetro tiene unas cazoletas que giran más rápido cuanto más fuerte sopla el viento."
     },
     {
      "q": "«Hoy en Sevilla llueve» habla del…",
@@ -369,7 +397,8 @@
      "o": [
       "clima",
       "relieve"
-     ]
+     ],
+     "e": "El tiempo atmosférico es lo que pasa un día concreto. El clima es lo habitual durante muchos años."
     },
     {
      "q": "¿Qué clima tiene casi toda Andalucía?",
@@ -377,7 +406,8 @@
      "o": [
       "polar",
       "tropical"
-     ]
+     ],
+     "e": "Casi toda Andalucía tiene clima mediterráneo: veranos calurosos e inviernos suaves."
     },
     {
      "q": "¿Cómo son los veranos con clima mediterráneo?",
@@ -385,7 +415,8 @@
      "o": [
       "fríos y lluviosos",
       "con nieve"
-     ]
+     ],
+     "e": "En el clima mediterráneo los veranos son calurosos y casi no llueve."
     },
     {
      "q": "¿Qué provincia andaluza es la más seca?",
@@ -393,7 +424,8 @@
      "o": [
       "Cádiz",
       "Málaga"
-     ]
+     ],
+     "e": "Almería es la provincia más seca: allí está el desierto de Tabernas."
     },
     {
      "t": "match",
@@ -415,7 +447,8 @@
        "barómetro",
        "presión"
       ]
-     ]
+     ],
+     "e": "El termómetro mide la temperatura, el pluviómetro la lluvia, el anemómetro el viento y el barómetro la presión del aire."
     },
     {
      "t": "tf",
@@ -430,7 +463,8 @@
       "nunca",
       "solo arena"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La sierra de Grazalema para las nubes que vienen del Atlántico, y por eso llueve muchísimo."
     }
    ]
   },
@@ -452,7 +486,8 @@
      "o": [
       "el mar",
       "un desierto"
-     ]
+     ],
+     "e": "En el centro de España está la Meseta Central, una gran llanura elevada."
     },
     {
      "q": "¿Cuál es el pico más alto de la Península?",
@@ -460,7 +495,8 @@
      "o": [
       "Teide",
       "Aneto"
-     ]
+     ],
+     "e": "El Mulhacén, en Sierra Nevada (Granada), mide unos 3.479 metros y es el pico más alto de la Península."
     },
     {
      "q": "¿Dónde está el Teide?",
@@ -468,7 +504,8 @@
      "o": [
       "en Sierra Nevada",
       "en Mallorca"
-     ]
+     ],
+     "e": "El Teide está en la isla de Tenerife, en Canarias, y es el pico más alto de España."
     },
     {
      "q": "¿Qué cordillera separa España de Francia?",
@@ -476,7 +513,8 @@
      "o": [
       "Sierra Morena",
       "el Sistema Central"
-     ]
+     ],
+     "e": "Los Pirineos son una cordillera que hace de frontera entre España y Francia."
     },
     {
      "q": "¿Qué mar baña el norte de España?",
@@ -484,7 +522,8 @@
      "o": [
       "Mediterráneo",
       "Negro"
-     ]
+     ],
+     "e": "El mar Cantábrico baña la costa norte de España, de Galicia al País Vasco."
     },
     {
      "q": "¿Con qué país limita España al oeste?",
@@ -492,7 +531,8 @@
      "o": [
       "Francia",
       "Italia"
-     ]
+     ],
+     "e": "Al oeste de España está Portugal. Al norte, Francia y Andorra."
     },
     {
      "q": "¿Cómo se llaman los dos archipiélagos de España?",
@@ -501,7 +541,8 @@
       "Azores y Madeira",
       "Malvinas y Cíes"
      ],
-     "wide": true
+     "wide": true,
+     "e": "España tiene dos archipiélagos: Baleares, en el Mediterráneo, y Canarias, en el Atlántico."
     },
     {
      "q": "¿Qué es un archipiélago?",
@@ -509,7 +550,8 @@
      "o": [
       "una montaña",
       "un río largo"
-     ]
+     ],
+     "e": "Un archipiélago es un grupo de islas cercanas entre sí."
     },
     {
      "t": "tf",
@@ -523,7 +565,8 @@
      "o": [
       "Cantábrico",
       "Báltico"
-     ]
+     ],
+     "e": "El mar Mediterráneo baña el este y el sur de España."
     }
    ]
   },
@@ -545,7 +588,8 @@
      "o": [
       "Sierra Nevada",
       "los Pirineos"
-     ]
+     ],
+     "e": "Sierra Morena está en el norte de Andalucía y la separa de la Meseta."
     },
     {
      "q": "¿Qué río pasa por Córdoba y Sevilla?",
@@ -553,7 +597,8 @@
      "o": [
       "Ebro",
       "Tajo"
-     ]
+     ],
+     "e": "El Guadalquivir pasa por Córdoba y Sevilla y es el río más largo de Andalucía."
     },
     {
      "q": "¿Dónde desemboca el Guadalquivir?",
@@ -561,7 +606,8 @@
      "o": [
       "en el Mediterráneo",
       "en el Cantábrico"
-     ]
+     ],
+     "e": "El Guadalquivir desemboca en el océano Atlántico, en Sanlúcar de Barrameda."
     },
     {
      "q": "¿Qué estrecho separa Europa de África?",
@@ -569,7 +615,8 @@
      "o": [
       "Magallanes",
       "Bósforo"
-     ]
+     ],
+     "e": "El estrecho de Gibraltar separa Europa de África por solo 14 kilómetros de mar."
     },
     {
      "q": "¿Qué provincias tienen costa atlántica?",
@@ -577,7 +624,8 @@
      "o": [
       "Jaén y Córdoba",
       "Granada y Almería"
-     ]
+     ],
+     "e": "Huelva y Cádiz miran al océano Atlántico. Las demás provincias con costa están en el Mediterráneo."
     },
     {
      "q": "¿Cuál es el principal afluente del Guadalquivir?",
@@ -585,7 +633,8 @@
      "o": [
       "Tinto",
       "Odiel"
-     ]
+     ],
+     "e": "El Genil nace en Sierra Nevada, pasa por Granada y es el afluente más importante del Guadalquivir."
     },
     {
      "q": "El río Tinto, de aguas rojizas, está en…",
@@ -593,7 +642,8 @@
      "o": [
       "Almería",
       "Jaén"
-     ]
+     ],
+     "e": "El río Tinto está en Huelva. Sus aguas son rojizas por los minerales de la zona."
     },
     {
      "q": "Entre Sierra Morena y las Béticas está…",
@@ -602,7 +652,8 @@
       "la Meseta Central",
       "el desierto de Tabernas"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La Depresión del Guadalquivir es la gran llanura entre Sierra Morena y las Cordilleras Béticas."
     },
     {
      "t": "tf",
@@ -617,7 +668,8 @@
       "Tarifa",
       "Ronda"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El Guadalquivir llega al mar en Sanlúcar de Barrameda, frente a Doñana."
     }
    ]
   },
@@ -652,7 +704,8 @@
      "o": [
       "la rueda",
       "el fuego"
-     ]
+     ],
+     "e": "Con la escritura empieza la Historia, porque desde entonces hay textos que cuentan el pasado."
     },
     {
      "q": "¿Cuántos años tiene un siglo?",
@@ -660,7 +713,8 @@
      "o": [
       "10",
       "1000"
-     ]
+     ],
+     "e": "Un siglo son 100 años."
     },
     {
      "q": "¿En qué siglo vivimos?",
@@ -668,7 +722,8 @@
      "o": [
       "XX",
       "XIX"
-     ]
+     ],
+     "e": "Vivimos en el siglo XXI, que empezó en el año 2001."
     },
     {
      "q": "¿Cuántos años tiene una década?",
@@ -676,7 +731,8 @@
      "o": [
       "100",
       "50"
-     ]
+     ],
+     "e": "Una década son 10 años."
     },
     {
      "q": "Lo que te cuenta tu abuela de cuando era pequeña es una fuente…",
@@ -684,7 +740,8 @@
      "o": [
       "escrita",
       "material"
-     ]
+     ],
+     "e": "Lo que nos cuentan de palabra las personas es una fuente oral."
     },
     {
      "q": "Una moneda romana encontrada en un campo es una fuente…",
@@ -692,7 +749,8 @@
      "o": [
       "oral",
       "escrita"
-     ]
+     ],
+     "e": "Los objetos del pasado, como monedas o vasijas, son fuentes materiales."
     },
     {
      "q": "Un libro antiguo es una fuente…",
@@ -700,7 +758,8 @@
      "o": [
       "oral",
       "material"
-     ]
+     ],
+     "e": "Los textos escritos, como libros o cartas antiguas, son fuentes escritas."
     },
     {
      "q": "¿En qué edad vivimos ahora?",
@@ -708,12 +767,14 @@
      "o": [
       "Edad Media",
       "Prehistoria"
-     ]
+     ],
+     "e": "Vivimos en la Edad Contemporánea, que empezó a finales del siglo XVIII."
     },
     {
      "t": "tf",
      "q": "Los historiadores estudian el pasado a través de las fuentes.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Las fuentes orales, escritas y materiales les dan pistas sobre cómo se vivía."
     }
    ]
   },
@@ -721,7 +782,7 @@
    "id": "s4-his-2",
    "zone": "his",
    "title": "La Prehistoria",
-   "emoji": "🦣",
+   "emoji": "🏹",
    "reading": {
     "kind": "ficha",
     "title": "Paleolítico, Neolítico y Metales",
@@ -735,7 +796,8 @@
      "o": [
       "sedentarias",
       "astronautas"
-     ]
+     ],
+     "e": "En el Paleolítico eran nómadas: se movían de un sitio a otro buscando caza y alimento."
     },
     {
      "q": "¿En qué etapa se inventó la agricultura?",
@@ -743,7 +805,8 @@
      "o": [
       "Paleolítico",
       "Edad Media"
-     ]
+     ],
+     "e": "En el Neolítico se inventó la agricultura y las personas empezaron a cultivar."
     },
     {
      "q": "¿Qué gran descubrimiento hicieron en el Paleolítico?",
@@ -751,7 +814,8 @@
      "o": [
       "el hierro",
       "la escritura"
-     ]
+     ],
+     "e": "En el Paleolítico descubrieron cómo usar el fuego para calentarse, cocinar y protegerse."
     },
     {
      "q": "Los dólmenes de Antequera son de…",
@@ -759,7 +823,8 @@
      "o": [
       "la Edad Media",
       "la época romana"
-     ]
+     ],
+     "e": "Los dólmenes de Antequera son grandes tumbas de piedra de la Prehistoria."
     },
     {
      "q": "¿En qué provincia está el poblado prehistórico de Los Millares?",
@@ -767,7 +832,8 @@
      "o": [
       "Huelva",
       "Córdoba"
-     ]
+     ],
+     "e": "Los Millares, en Almería, fue un gran poblado de la Edad de los Metales."
     },
     {
      "t": "order",
@@ -786,7 +852,8 @@
      "o": [
       "nómada",
       "cazador"
-     ]
+     ],
+     "e": "Sedentario es quien vive siempre en el mismo lugar, como las personas del Neolítico."
     },
     {
      "q": "¿Qué metal se usó primero?",
@@ -794,12 +861,14 @@
      "o": [
       "hierro",
       "aluminio"
-     ]
+     ],
+     "e": "El primer metal que se usó fue el cobre. Después llegaron el bronce y el hierro."
     },
     {
      "t": "tf",
      "q": "En el Neolítico domesticaron animales como ovejas y cabras.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. En el Neolítico empezaron la ganadería y domesticaron ovejas y cabras."
     },
     {
      "q": "Las pinturas en las paredes de las cuevas se llaman pinturas…",
@@ -807,7 +876,8 @@
      "o": [
       "romanas",
       "digitales"
-     ]
+     ],
+     "e": "Las pinturas rupestres están en las paredes de las cuevas, como en la cueva de Nerja."
     }
    ]
   },
@@ -829,7 +899,8 @@
      "o": [
       "los romanos",
       "los celtas"
-     ]
+     ],
+     "e": "Los fenicios llegaron por mar desde Oriente y fundaron Gadir, la actual Cádiz."
     },
     {
      "q": "¿Qué reino antiguo del sur era famoso por sus metales?",
@@ -837,7 +908,8 @@
      "o": [
       "Atlántida",
       "Castilla"
-     ]
+     ],
+     "e": "Tartessos fue un reino del suroeste de la península, rico en plata y otros metales."
     },
     {
      "q": "¿Dónde vivían los íberos?",
@@ -846,7 +918,8 @@
       "en América",
       "en el norte de Europa"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Los íberos vivían en el sur y el este de la península."
     },
     {
      "q": "La Dama de Baza es una escultura…",
@@ -854,7 +927,8 @@
      "o": [
       "romana",
       "moderna"
-     ]
+     ],
+     "e": "La Dama de Baza es una escultura íbera encontrada en Baza (Granada)."
     },
     {
      "q": "¿Cuál de estos fue un pueblo colonizador?",
@@ -862,12 +936,14 @@
      "o": [
       "los íberos",
       "los celtas"
-     ]
+     ],
+     "e": "Los griegos llegaron por mar para comerciar: eran un pueblo colonizador. Íberos y celtas ya vivían aquí."
     },
     {
      "t": "tf",
      "q": "Cádiz es una de las ciudades más antiguas de Europa.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Cádiz, la antigua Gadir, la fundaron los fenicios hace unos 3.000 años."
     },
     {
      "q": "Los pueblos colonizadores llegaron por el mar…",
@@ -875,7 +951,8 @@
      "o": [
       "Cantábrico",
       "Báltico"
-     ]
+     ],
+     "e": "Fenicios, griegos y cartagineses llegaron navegando por el Mediterráneo."
     },
     {
      "q": "¿Para qué venían los colonizadores?",
@@ -883,7 +960,8 @@
      "o": [
       "a esquiar",
       "de vacaciones"
-     ]
+     ],
+     "e": "Los colonizadores venían a comerciar: buscaban metales y vendían sus productos."
     },
     {
      "t": "match",
@@ -901,7 +979,8 @@
        "Tartessos",
        "metales"
       ]
-     ]
+     ],
+     "e": "Los fenicios fundaron Gadir, los íberos hicieron la Dama de Baza y Tartessos era famoso por sus metales."
     },
     {
      "q": "Los celtas vivían sobre todo en…",
@@ -909,7 +988,8 @@
      "o": [
       "el sur y las islas",
       "África"
-     ]
+     ],
+     "e": "Los celtas vivían sobre todo en el centro y el norte de la península."
     }
    ]
   },
@@ -931,7 +1011,8 @@
      "o": [
       "Bética",
       "Al-Ándalus"
-     ]
+     ],
+     "e": "Los romanos llamaron Hispania a toda la península ibérica."
     },
     {
      "q": "¿Cómo se llamaba la provincia romana del sur?",
@@ -939,7 +1020,8 @@
      "o": [
       "Galia",
       "Lusitania"
-     ]
+     ],
+     "e": "La Bética era la provincia romana del sur, más o menos la actual Andalucía. Su nombre viene de Betis, el Guadalquivir."
     },
     {
      "q": "¿De qué lengua viene el español?",
@@ -947,7 +1029,8 @@
      "o": [
       "del griego",
       "del inglés"
-     ]
+     ],
+     "e": "El español viene del latín, la lengua que hablaban los romanos."
     },
     {
      "q": "¿En qué ciudad romana nacieron Trajano y Adriano?",
@@ -955,7 +1038,8 @@
      "o": [
       "Roma",
       "Gadir"
-     ]
+     ],
+     "e": "Los emperadores Trajano y Adriano nacieron en Itálica, junto a la actual Santiponce (Sevilla)."
     },
     {
      "q": "¿Dónde está Baelo Claudia?",
@@ -963,7 +1047,8 @@
      "o": [
       "en Jaén",
       "en Almería"
-     ]
+     ],
+     "e": "Baelo Claudia es una ciudad romana junto a la playa de Bolonia, en Tarifa (Cádiz)."
     },
     {
      "q": "¿Para qué servían los acueductos?",
@@ -971,7 +1056,8 @@
      "o": [
       "para jugar",
       "para luchar"
-     ]
+     ],
+     "e": "Los acueductos llevaban agua desde los manantiales hasta las ciudades."
     },
     {
      "q": "Los caminos que construyeron los romanos se llaman…",
@@ -979,7 +1065,8 @@
      "o": [
       "autovías",
       "senderos"
-     ]
+     ],
+     "e": "Las calzadas eran caminos de piedra que unían las ciudades del Imperio romano."
     },
     {
      "q": "¿Qué pueblo llegó tras la caída del Imperio romano?",
@@ -987,12 +1074,14 @@
      "o": [
       "los fenicios",
       "los íberos"
-     ]
+     ],
+     "e": "Cuando cayó el Imperio romano llegaron los visigodos, un pueblo germánico."
     },
     {
      "t": "tf",
      "q": "En Córdoba hay un puente romano sobre el Guadalquivir.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. El puente romano de Córdoba cruza el Guadalquivir desde hace unos 2.000 años."
     },
     {
      "q": "En un anfiteatro romano se celebraban…",
@@ -1001,7 +1090,8 @@
       "misas",
       "clases"
      ],
-     "wide": true
+     "wide": true,
+     "e": "En los anfiteatros se celebraban espectáculos y luchas de gladiadores, como en el de Itálica."
     }
    ]
   },
@@ -1023,7 +1113,8 @@
      "o": [
       "6",
       "10"
-     ]
+     ],
+     "e": "Andalucía tiene 8 provincias: Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla."
     },
     {
      "q": "¿Cuál es la capital de Andalucía?",
@@ -1031,7 +1122,8 @@
      "o": [
       "Granada",
       "Málaga"
-     ]
+     ],
+     "e": "Sevilla es la capital de Andalucía: allí están el Parlamento y el Gobierno andaluz."
     },
     {
      "q": "¿Cuántas comunidades autónomas tiene España?",
@@ -1039,7 +1131,8 @@
      "o": [
       "8",
       "50"
-     ]
+     ],
+     "e": "España tiene 17 comunidades autónomas, y además dos ciudades autónomas."
     },
     {
      "q": "¿Cuáles son las ciudades autónomas de España?",
@@ -1048,7 +1141,8 @@
       "Madrid y Barcelona",
       "Cádiz y Huelva"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Ceuta y Melilla son ciudades autónomas y están en el norte de África."
     },
     {
      "q": "¿Quién gobierna un municipio?",
@@ -1056,7 +1150,8 @@
      "o": [
       "el rey",
       "el colegio"
-     ]
+     ],
+     "e": "El ayuntamiento gobierna el municipio: se ocupa de calles, parques, limpieza..."
     },
     {
      "q": "¿Cuál de estas NO es una provincia andaluza?",
@@ -1064,7 +1159,8 @@
      "o": [
       "Jaén",
       "Huelva"
-     ]
+     ],
+     "e": "Badajoz es una provincia de Extremadura, no de Andalucía."
     },
     {
      "q": "¿Cuántas provincias tiene España?",
@@ -1072,7 +1168,8 @@
      "o": [
       "17",
       "8"
-     ]
+     ],
+     "e": "España tiene 50 provincias, repartidas en 17 comunidades autónomas."
     },
     {
      "q": "La persona que preside el ayuntamiento es…",
@@ -1081,7 +1178,8 @@
       "el presidente del Gobierno",
       "el director"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El alcalde o la alcaldesa preside el ayuntamiento. Lo eligen los concejales, a los que vota la gente."
     },
     {
      "t": "match",
@@ -1103,12 +1201,14 @@
        "Alcazaba",
        "Almería"
       ]
-     ]
+     ],
+     "e": "La Alhambra está en Granada, la Mezquita en Córdoba, la Giralda en Sevilla y la Alcazaba en Almería."
     },
     {
      "t": "tf",
      "q": "Andalucía es la comunidad autónoma con más habitantes de España.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Andalucía tiene unos 8,5 millones de habitantes, más que ninguna otra comunidad."
     }
    ]
   },
@@ -1130,7 +1230,8 @@
      "o": [
       "el Estatuto",
       "una ordenanza"
-     ]
+     ],
+     "e": "La Constitución es la ley más importante: todas las demás leyes deben respetarla."
     },
     {
      "q": "¿Qué ley propia tiene Andalucía?",
@@ -1139,7 +1240,8 @@
       "la Constitución",
       "el reglamento del cole"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El Estatuto de Autonomía es la ley propia de Andalucía. Dice cómo se organiza y se gobierna."
     },
     {
      "q": "¿Qué día se celebra el Día de Andalucía?",
@@ -1147,7 +1249,8 @@
      "o": [
       "6 de diciembre",
       "12 de octubre"
-     ]
+     ],
+     "e": "El 28 de febrero de 1980 los andaluces votaron su autonomía, y por eso es el Día de Andalucía."
     },
     {
      "q": "¿De qué colores es la bandera de Andalucía?",
@@ -1155,7 +1258,8 @@
      "o": [
       "roja y amarilla",
       "azul y blanca"
-     ]
+     ],
+     "e": "La bandera de Andalucía tiene tres franjas: verde, blanca y verde."
     },
     {
      "q": "¿Quién hace las leyes de Andalucía?",
@@ -1164,7 +1268,8 @@
       "el ayuntamiento",
       "el rey"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El Parlamento de Andalucía hace las leyes de la comunidad. Sus diputados los elegimos votando."
     },
     {
      "q": "¿Cómo se llama el conjunto de instituciones que gobiernan Andalucía?",
@@ -1173,7 +1278,8 @@
       "Diputación de España",
       "Consejo escolar"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La Junta de Andalucía reúne las instituciones que gobiernan Andalucía: Parlamento, Presidencia y Consejo de Gobierno."
     },
     {
      "q": "¿A quién se considera el padre de la patria andaluza?",
@@ -1181,7 +1287,8 @@
      "o": [
       "Federico García Lorca",
       "Trajano"
-     ]
+     ],
+     "e": "Blas Infante defendió la identidad andaluza y diseñó la bandera y el escudo de Andalucía."
     },
     {
      "q": "¿En qué año se aprobó la Constitución española?",
@@ -1189,12 +1296,14 @@
      "o": [
       "1492",
       "2020"
-     ]
+     ],
+     "e": "La Constitución española se votó y aprobó en 1978."
     },
     {
      "t": "tf",
      "q": "En España, las personas mayores de edad votan para elegir a sus representantes.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Votando elegimos a quienes nos representan en los ayuntamientos, los parlamentos y las Cortes."
     },
     {
      "q": "¿Quién es el jefe del Estado en España?",
@@ -1202,7 +1311,8 @@
      "o": [
       "el alcalde",
       "el presidente de la Junta"
-     ]
+     ],
+     "e": "En España el jefe del Estado es el rey. El Gobierno lo dirige el presidente del Gobierno."
     }
    ]
   },
@@ -1224,7 +1334,8 @@
      "o": [
       "la ópera",
       "el ballet"
-     ]
+     ],
+     "e": "El flamenco es Patrimonio Cultural Inmaterial de la Humanidad desde 2010."
     },
     {
      "q": "¿Qué partes tiene el flamenco?",
@@ -1233,7 +1344,8 @@
       "solo canto",
       "pintura y escultura"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El flamenco tiene cante (la voz), toque (la guitarra) y baile."
     },
     {
      "q": "¿Qué carnaval andaluz es muy famoso por sus chirigotas?",
@@ -1241,7 +1353,8 @@
      "o": [
       "el de Jaén",
       "el de Huelva"
-     ]
+     ],
+     "e": "El carnaval de Cádiz es famoso por sus chirigotas y comparsas, que cantan con mucho humor."
     },
     {
      "q": "La fiesta de los patios llenos de flores es típica de…",
@@ -1249,7 +1362,8 @@
      "o": [
       "Almería",
       "Huelva"
-     ]
+     ],
+     "e": "En mayo, en Córdoba, se abren los patios llenos de flores para que la gente los visite."
     },
     {
      "q": "¿Qué es el patrimonio?",
@@ -1258,7 +1372,8 @@
       "el dinero del banco",
       "un tipo de comida"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El patrimonio son los monumentos, tradiciones y paisajes que heredamos y debemos cuidar."
     },
     {
      "q": "¿Qué día se celebra el Día de los Gitanos Andaluces?",
@@ -1266,12 +1381,14 @@
      "o": [
       "28 de febrero",
       "1 de enero"
-     ]
+     ],
+     "e": "El 22 de noviembre se celebra el Día de los Gitanos Andaluces, porque ese día de 1462 llegaron a Andalucía."
     },
     {
      "t": "tf",
      "q": "El pueblo gitano ha aportado mucho a la cultura andaluza.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. El pueblo gitano ha aportado muchísimo, por ejemplo al flamenco."
     },
     {
      "t": "match",
@@ -1289,7 +1406,8 @@
        "Patios",
        "Córdoba"
       ]
-     ]
+     ],
+     "e": "La Feria de Abril es de Sevilla, el Carnaval más famoso es el de Cádiz y los Patios son de Córdoba."
     },
     {
      "q": "La romería del Rocío se celebra en…",
@@ -1297,12 +1415,14 @@
      "o": [
       "Ronda (Málaga)",
       "Úbeda (Jaén)"
-     ]
+     ],
+     "e": "La romería del Rocío va hasta la aldea de El Rocío, en Almonte (Huelva)."
     },
     {
      "t": "tf",
      "q": "Respetar las costumbres de otras culturas nos enriquece a todos.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Conocer otras culturas nos ayuda a entender a los demás y a aprender cosas nuevas."
     }
    ]
   },
@@ -1324,7 +1444,8 @@
      "o": [
       "secundario",
       "terciario"
-     ]
+     ],
+     "e": "El sector primario obtiene recursos de la naturaleza: agricultura, ganadería y pesca."
     },
     {
      "q": "Una fábrica de aceite pertenece al sector…",
@@ -1332,7 +1453,8 @@
      "o": [
       "primario",
       "terciario"
-     ]
+     ],
+     "e": "Una fábrica transforma materias primas en productos, como la aceituna en aceite: es el sector secundario."
     },
     {
      "q": "Un médico trabaja en el sector…",
@@ -1340,7 +1462,8 @@
      "o": [
       "primario",
       "secundario"
-     ]
+     ],
+     "e": "El sector terciario son los servicios, como la sanidad, la enseñanza o el comercio."
     },
     {
      "q": "¿Qué provincia es famosa por sus olivares?",
@@ -1348,7 +1471,8 @@
      "o": [
       "Cádiz",
       "Huelva"
-     ]
+     ],
+     "e": "Jaén es la provincia con más olivos del mundo."
     },
     {
      "q": "Los invernaderos de verduras son típicos de…",
@@ -1356,7 +1480,8 @@
      "o": [
       "Córdoba",
       "Jaén"
-     ]
+     ],
+     "e": "En Almería hay miles de invernaderos donde se cultivan verduras todo el año."
     },
     {
      "q": "El turismo pertenece al sector…",
@@ -1364,7 +1489,8 @@
      "o": [
       "primario",
       "secundario"
-     ]
+     ],
+     "e": "El turismo es un servicio, así que pertenece al sector terciario."
     },
     {
      "t": "match",
@@ -1382,7 +1508,8 @@
        "maestra",
        "terciario"
       ]
-     ]
+     ],
+     "e": "El pescador es del sector primario, el obrero de una fábrica del secundario y la maestra del terciario."
     },
     {
      "q": "La pesca pertenece al sector…",
@@ -1390,12 +1517,14 @@
      "o": [
       "secundario",
       "terciario"
-     ]
+     ],
+     "e": "La pesca obtiene alimentos directamente de la naturaleza: sector primario."
     },
     {
      "t": "tf",
      "q": "El sector que más empleo da en Andalucía es el de servicios.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. En Andalucía trabajan muchas personas en comercio, turismo, sanidad y educación."
     },
     {
      "q": "Transformar el trigo en pan es una actividad del sector…",
@@ -1403,7 +1532,8 @@
      "o": [
       "primario",
       "terciario"
-     ]
+     ],
+     "e": "Hacer pan con el trigo es transformar una materia prima: sector secundario."
     }
    ]
   },
@@ -1411,7 +1541,7 @@
    "id": "s4-ciu-2",
    "zone": "ciu",
    "title": "El dinero y el consumo responsable",
-   "emoji": "🪙",
+   "emoji": "💰",
    "reading": {
     "kind": "ficha",
     "title": "Usar bien el dinero",
@@ -1425,7 +1555,8 @@
      "o": [
       "gasto",
       "deuda"
-     ]
+     ],
+     "e": "El ahorro es el dinero que guardamos en vez de gastarlo."
     },
     {
      "q": "El dinero que se recibe por trabajar es un…",
@@ -1433,7 +1564,8 @@
      "o": [
       "gasto",
       "regalo"
-     ]
+     ],
+     "e": "Un ingreso es el dinero que recibimos, por ejemplo el sueldo por trabajar."
     },
     {
      "q": "Comprar una entrada de cine es un…",
@@ -1441,7 +1573,8 @@
      "o": [
       "ingreso",
       "ahorro"
-     ]
+     ],
+     "e": "Un gasto es el dinero que usamos para pagar algo, como una entrada de cine."
     },
     {
      "q": "Antes de comprar algo conviene preguntarse…",
@@ -1450,7 +1583,8 @@
       "¿es el más caro?",
       "¿lo anuncian en la tele?"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Preguntarse si de verdad lo necesitamos evita compras inútiles."
     },
     {
      "t": "tf",
@@ -1465,7 +1599,8 @@
       "comprar todo lo que ves",
       "tirar lo que no usas"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Consumir de forma responsable es comprar lo que necesitamos, sin malgastar y cuidando el planeta."
     },
     {
      "q": "¿Cuál NO es una forma de pagar?",
@@ -1473,7 +1608,8 @@
      "o": [
       "en efectivo",
       "con tarjeta"
-     ]
+     ],
+     "e": "Se puede pagar en efectivo, con tarjeta o con el móvil. Con una sonrisa, no."
     },
     {
      "q": "Si ahorras 2 € cada semana durante 10 semanas, tendrás…",
@@ -1481,12 +1617,14 @@
      "o": [
       "12 €",
       "2 €"
-     ]
+     ],
+     "e": "2 € cada semana durante 10 semanas son 2 × 10 = 20 €."
     },
     {
      "t": "tf",
      "q": "Comparar precios antes de comprar ayuda a ahorrar.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. El mismo producto puede costar distinto en cada tienda."
     },
     {
      "q": "Una necesidad básica es…",
@@ -1494,7 +1632,8 @@
      "o": [
       "un videojuego",
       "unas zapatillas de marca"
-     ]
+     ],
+     "e": "La comida es una necesidad básica: sin ella no podemos vivir. Lo demás son caprichos."
     }
    ]
   },
@@ -1516,7 +1655,8 @@
      "o": [
       "por donde quieras",
       "entre los coches"
-     ]
+     ],
+     "e": "El paso de cebra es el lugar seguro para cruzar: los coches deben parar."
     },
     {
      "q": "Si el semáforo de peatones está en rojo…",
@@ -1524,7 +1664,8 @@
      "o": [
       "cruzas corriendo",
       "cierras los ojos"
-     ]
+     ],
+     "e": "Con el semáforo de peatones en rojo hay que esperar hasta que se ponga verde."
     },
     {
      "q": "¿Qué debes llevar siempre al ir en bici?",
@@ -1532,7 +1673,8 @@
      "o": [
       "chanclas",
       "auriculares"
-     ]
+     ],
+     "e": "El casco protege la cabeza si te caes de la bici."
     },
     {
      "q": "En el coche, siempre debes llevar…",
@@ -1541,7 +1683,8 @@
       "la ventanilla abierta",
       "los pies en el asiento"
      ],
-     "wide": true
+     "wide": true,
+     "e": "El cinturón de seguridad te sujeta si el coche frena de golpe."
     },
     {
      "q": "Las señales triangulares…",
@@ -1549,7 +1692,8 @@
      "o": [
       "prohíben",
       "informan de un hotel"
-     ]
+     ],
+     "e": "Las señales triangulares con borde rojo avisan de un peligro, como una curva o un paso de animales."
     },
     {
      "q": "Las señales redondas con borde rojo…",
@@ -1557,7 +1701,8 @@
      "o": [
       "avisan de un peligro",
       "indican una gasolinera"
-     ]
+     ],
+     "e": "Las señales redondas con borde rojo prohíben algo, como girar o pasar de cierta velocidad."
     },
     {
      "q": "¿Por dónde deben caminar los peatones?",
@@ -1565,12 +1710,14 @@
      "o": [
       "por la carretera",
       "por el carril bici"
-     ]
+     ],
+     "e": "Los peatones deben ir por la acera. La carretera es para los vehículos."
     },
     {
      "t": "tf",
      "q": "Antes de cruzar hay que mirar a la izquierda y a la derecha.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Hay que mirar a los dos lados y cruzar solo cuando no venga ningún vehículo."
     },
     {
      "q": "Una ciudad con carriles bici y buen transporte público tiene una movilidad…",
@@ -1578,12 +1725,14 @@
      "o": [
       "peligrosa",
       "ruidosa"
-     ]
+     ],
+     "e": "La movilidad sostenible contamina poco: bici, caminar y transporte público."
     },
     {
      "t": "tf",
      "q": "Se puede jugar a la pelota en la carretera si no viene ningún coche.",
-     "a": false
+     "a": false,
+     "e": "Falso. Un coche puede aparecer de repente. Para jugar están los parques y patios."
     }
    ]
   },
@@ -1606,7 +1755,8 @@
       "se la das",
       "le mandas una foto"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Nunca hay que dar datos personales a desconocidos. Siempre hay que contárselo a un adulto."
     },
     {
      "q": "Una buena contraseña es…",
@@ -1614,7 +1764,8 @@
      "o": [
       "tu nombre",
       "1234"
-     ]
+     ],
+     "e": "Una contraseña larga y con letras, números y símbolos es difícil de adivinar."
     },
     {
      "q": "Si alguien te insulta por internet, debes…",
@@ -1623,17 +1774,20 @@
       "insultarle también",
       "callártelo"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Hay que contárselo a un adulto de confianza, que puede ayudarte. Responder con insultos lo empeora."
     },
     {
      "t": "tf",
      "q": "Todo lo que aparece en internet es verdad.",
-     "a": false
+     "a": false,
+     "e": "Falso. En internet hay noticias falsas y errores. Hay que comprobar lo que leemos."
     },
     {
      "t": "tf",
      "q": "Hay que tratar a los demás con respeto también en internet.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Detrás de cada pantalla hay una persona con sentimientos."
     },
     {
      "q": "Molestar o humillar a alguien por internet se llama…",
@@ -1641,7 +1795,8 @@
      "o": [
       "ciberjuego",
       "navegación"
-     ]
+     ],
+     "e": "El ciberacoso es molestar, insultar o humillar a alguien a través de internet o del móvil."
     },
     {
      "q": "¿Qué datos NO debes compartir en internet?",
@@ -1650,7 +1805,8 @@
       "tu color favorito",
       "tu libro preferido"
      ],
-     "wide": true
+     "wide": true,
+     "e": "La dirección y el teléfono son datos personales: si los compartes, cualquiera podría encontrarte."
     },
     {
      "q": "Para comprobar si una noticia es cierta, conviene…",
@@ -1659,12 +1815,14 @@
       "creérsela sin más",
       "compartirla rápido"
      ],
-     "wide": true
+     "wide": true,
+     "e": "Comparar con otras fuentes fiables ayuda a saber si una noticia es verdad."
     },
     {
      "t": "tf",
      "q": "Es bueno descansar de las pantallas cada cierto tiempo.",
-     "a": true
+     "a": true,
+     "e": "Verdadero. Descansar de las pantallas es bueno para la vista y para moverse un poco."
     },
     {
      "q": "Si una página te pide descargar algo raro, lo mejor es…",
@@ -1672,7 +1830,8 @@
      "o": [
       "descargarlo",
       "darle a todo que sí"
-     ]
+     ],
+     "e": "Las descargas raras pueden traer virus. Mejor preguntar antes a un adulto."
     }
    ]
   }
