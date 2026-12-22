@@ -2,9 +2,10 @@
 
 Esta carpeta es la web de La Búsqueda del Tesoro, lista para GitHub Pages:
 
-- `index.html`: portada, descarga, guía de instalación, preguntas y donación.
+- `index.html`: portada con las tarjetas de los cursos.
+- `segundo.html` y `cuarto.html`: la página de cada curso, con descarga, guía de instalación, preguntas y donación.
 - `amigo.html`: página a la que apuntan los enlaces de "Compartir por WhatsApp".
 - `privacidad.html`: política de privacidad.
 - `la-busqueda-del-tesoro.apk`: la copia el script `tools/instalar-android.ps1` cada vez que compila.
 
-Para cambiar la versión que se muestra o el enlace de PayPal, edita las tres líneas del final de `index.html`.
+Las tarjetas, la versión y el enlace de descarga salen de `cursos/N/curso.json`: cámbialos allí y ejecuta `npm run portada`. Lo que hay entre las marcas `auto:` no se edita a mano. El enlace de PayPal está al final de cada página.

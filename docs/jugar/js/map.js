@@ -1,11 +1,11 @@
 // Mapa: imagen ilustrada de fondo (content/manifest.json → map.layouts) y, encima, una capa SVG animada
 // con carteles, banderas de conquista, nubes, gaviotas, destellos y el barco pirata que navega
-// (en 4º: estrellas que titilan, estrellas fugaces y la nave espacial).
+// (en otros cursos cambia el ambiente: ver ESCENAS; en 4º, estrellas que titilan, estrellas fugaces y la nave espacial).
 import { C, islandStats } from './content.js';
 import { save, persist } from './store.js';
 import { sfx } from './audio.js';
 import { esc } from './util.js';
-import { T, ESPACIO } from './tema.js';
+import { T } from './tema.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 export const TREASURE = 'tesoro';
@@ -22,8 +22,7 @@ const LOCAL = {
 function shipMarkup() {
   const w = layout.shipWidth || 200, hgt = w * (C.manifest.map.shipRatio || 1);
   if (!C.manifest.map.ship) return '';
-  const shadow = ESPACIO ? `<ellipse cx="0" cy="-${hgt * .45}" rx="${w * .55}" ry="${hgt * .5}" fill="url(#shipglow)"/>`
-    : `<ellipse cx="0" cy="-4" rx="${w * .42}" ry="${w * .07}" fill="#063d6b" opacity=".3"/>`;
+  const shadow = ESC.sombra(w, hgt);
   return `<g class="bob">${shadow}
     <image href="${esc(C.manifest.map.ship)}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
 }
@@ -57,7 +56,7 @@ function cloud(i, y, s) {
     <g transform="scale(${s})"><ellipse cx="60" cy="34" rx="56" ry="24" fill="#fff"/><ellipse cx="104" cy="22" rx="44" ry="32" fill="#fff"/><ellipse cx="146" cy="38" rx="40" ry="20" fill="#fff"/><ellipse cx="100" cy="44" rx="80" ry="14" fill="#e3f2ff"/></g></g>`;
 }
 
-// Espacio (4º): estrellas que titilan y estrellas fugaces en lugar de destellos del agua, nubes y gaviotas
+// Espacio: estrellas que titilan y estrellas fugaces en lugar de destellos del agua, nubes y gaviotas
 function twinkles(W, H) {
   let out = '';
   for (let i = 0; i < 22; i++) {
@@ -73,6 +72,41 @@ function shootingStar(x, y, s, d) {
 function gull(x, y, s, d) {
   return `<g class="gull" style="animation-delay:${d}s" transform="translate(${x} ${y}) scale(${s})"><path class="wing" d="M-22 0Q-11 -12 0 0Q11 -12 22 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
 }
+
+function glints(W, H) {
+  let out = '';
+  for (let i = 0; i < 14; i++) {
+    const x = (i * 397 % 1000) / 1000 * W, y = (i * 613 % 1000) / 1000 * H;
+    out += `<path class="glint" style="animation-delay:${-(i * .73) % 5}s" d="M${x} ${y}q14 -9 28 0t28 0" />`;
+  }
+  return out;
+}
+
+// Ambientes del mapa: la ficha de cada curso (tema-curso.js › escena) elige uno. Para un curso con otro ambiente, añádelo aquí.
+//   fondo: color mientras carga el dibujo · sombra: bajo el transporte · detras / delante: animaciones bajo las islas y por encima de todo
+//   ruta: camino entre dos paradas cuando el mapa no tiene rejilla de agua
+export const ESCENAS = {
+  mar: {
+    fondo: '#1f9ad8',
+    sombra: w => `<ellipse cx="0" cy="-4" rx="${w * .42}" ry="${w * .07}" fill="#063d6b" opacity=".3"/>`,
+    detras: (W, H) => `<g class="glints">${glints(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="gulls">${gull(W * .3, H * .18, 1.2 * sc, 0)}${gull(W * .36, H * .2, .9 * sc, -.4)}${gull(W * .72, H * .56, 1 * sc, -.8)}</g>
+    <g class="clouds">${cloud(0, H * .08, 1.2 * sc)}${cloud(1, H * .42, .9 * sc)}${cloud(2, H * .78, 1.1 * sc)}</g>`,
+    ruta: (a, b) => [a, b]
+  },
+  espacio: {
+    fondo: '#141a46',
+    sombra: (w, hgt) => `<ellipse cx="0" cy="-${hgt * .45}" rx="${w * .55}" ry="${hgt * .5}" fill="url(#shipglow)"/>`,
+    detras: (W, H) => `<g class="twinkles">${twinkles(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="shoots">${shootingStar(W * .82, H * .2, 1.3 * sc, 0)}${shootingStar(W * .3, H * .55, sc, -4)}${shootingStar(W * .7, H * .8, 1.1 * sc, -8)}</g>`,
+    // En el espacio no hay costas: la nave vuela en un arco suave
+    ruta: (a, b) => {
+      const dx = b.x - a.x, dy = b.y - a.y, k = .18;
+      return [a, { x: (a.x + b.x) / 2 - dy * k, y: (a.y + b.y) / 2 + dx * k }, b];
+    }
+  }
+};
+const ESC = ESCENAS[T.escena] || ESCENAS.mar;
 
 function ribbon(id, label, sub, done, aria) {
   const { w, h } = LOCAL.label;
@@ -123,11 +157,6 @@ export function renderMap(container, onOpen) {
   lastKind = layout.image;
   const { w: W, h: H } = layout;
   const ids = [TREASURE, ...C.islands.map(i => i.id)].filter(place);
-  let glints = '';
-  for (let i = 0; i < 14; i++) {
-    const x = (i * 397 % 1000) / 1000 * W, y = (i * 613 % 1000) / 1000 * H;
-    glints += `<path class="glint" style="animation-delay:${-(i * .73) % 5}s" d="M${x} ${y}q14 -9 28 0t28 0" />`;
-  }
   const sc = W / 1200;
   labels = [];
   const isles = ids.map(islandGroup).join('');
@@ -141,17 +170,15 @@ export function renderMap(container, onOpen) {
       <linearGradient id="tailG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff8d6"/><stop offset="1" stop-color="#fff8d6" stop-opacity="0"/></linearGradient>
       <radialGradient id="mglow"><stop offset="0" stop-color="#fff3a0" stop-opacity=".95"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
     </defs>
-    <rect width="${W}" height="${H}" fill="${ESPACIO ? '#141a46' : '#1f9ad8'}"/>
+    <rect width="${W}" height="${H}" fill="${ESC.fondo}"/>
     <image href="${esc(layout.image)}" width="${W}" height="${H}" preserveAspectRatio="none"/>
-    ${ESPACIO ? `<g class="twinkles">${twinkles(W, H)}</g>` : `<g class="glints">${glints}</g>`}
+    ${ESC.detras(W, H)}
     ${isles}
     <g id="wake"></g>
     ${dbg}
     <g class="labels">${labels.join('')}</g>
     <g id="ship" pointer-events="none">${shipMarkup()}</g>
-    ${ESPACIO ? `<g class="shoots">${shootingStar(W * .82, H * .2, 1.3 * sc, 0)}${shootingStar(W * .3, H * .55, sc, -4)}${shootingStar(W * .7, H * .8, 1.1 * sc, -8)}</g>`
-    : `<g class="gulls">${gull(W * .3, H * .18, 1.2 * sc, 0)}${gull(W * .36, H * .2, .9 * sc, -.4)}${gull(W * .72, H * .56, 1 * sc, -.8)}</g>
-    <g class="clouds">${cloud(0, H * .08, 1.2 * sc)}${cloud(1, H * .42, .9 * sc)}${cloud(2, H * .78, 1.1 * sc)}</g>`}
+    ${ESC.delante(W, H, sc)}
   </svg>`;
   svgEl = container.querySelector('svg');
   svgEl.style.setProperty('--W', `${W}px`);
@@ -227,12 +254,7 @@ function water() {
 
 function seaRoute(a, b) {
   const g = water();
-  if (!g) {
-    if (!ESPACIO) return [a, b];
-    // En el espacio no hay costas: la nave vuela en un arco suave
-    const dx = b.x - a.x, dy = b.y - a.y, k = .18;
-    return [a, { x: (a.x + b.x) / 2 - dy * k, y: (a.y + b.y) / 2 + dx * k }, b];
-  }
+  if (!g) return ESC.ruta(a, b);
   const { cell, cols, rows, free } = g;
   const idx = p => Math.min(rows - 1, Math.max(0, Math.floor(p.y / cell))) * cols + Math.min(cols - 1, Math.max(0, Math.floor(p.x / cell)));
   const ctr = i => ({ x: (i % cols + .5) * cell, y: (Math.floor(i / cols) + .5) * cell });

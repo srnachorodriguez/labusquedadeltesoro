@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Un curso con el fondo oscuro lo pone a true en su carpeta (ver cuarto/res/values/curso.xml) -->
+    <bool name="fondo_oscuro">false</bool>
+</resources>

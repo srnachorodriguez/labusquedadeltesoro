@@ -3,11 +3,24 @@
   "curso": 2,
   "appId": "es.eltesoropirata.app",
   "flavor": "segundo",
+  "esquemaAmigo": "labusqueda",
   "nombre": "La Búsqueda del Tesoro (2º Primaria)",
   "corto": "El Tesoro",
   "descripcion": "Aventura pirata para aprender Lengua, Matemáticas, Naturaleza e Inglés de 2º de Primaria.",
   "color": "#1f9ad8",
   "web": "jugar",
   "apk": "la-busqueda-del-tesoro.apk",
-  "cache": "tesoro-"
+  "apkUrl": "",
+  "cache": "tesoro-",
+  "version": {
+    "codigo": 4,
+    "nombre": "1.0.2"
+  },
+  "pagina": {
+    "archivo": "segundo.html",
+    "titulo": "El tesoro pirata",
+    "resumen": "Lengua, Matemáticas, Naturaleza e Inglés navegando de isla en isla.",
+    "icono": "img/icono.webp",
+    "nueva": false
+  }
 }

@@ -12,14 +12,17 @@ def firmaFile = rootProject.file('keystore.properties')
 def firma = new Properties()
 if (firmaFile.exists()) { firmaFile.withInputStream { firma.load(it) } }
 
+// Una app por curso: los datos salen de cursos/N/curso.json (flavor, appId, esquemaAmigo y version)
+def cursos = rootProject.file('../cursos').listFiles().sort()
+    .collect { new File(it, 'curso.json') }.findAll { it.exists() }
+    .collect { new groovy.json.JsonSlurper().parse(it, 'UTF-8') }
+
 android {
     namespace = "es.eltesoropirata.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
         applicationId "es.eltesoropirata.app"
         minSdkVersion rootProject.ext.minSdkVersion
-        versionCode 4
-        versionName "1.0.2"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -27,21 +30,18 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
-    // Una app por curso, con su propio identificador (así se pueden tener las dos en el mismo móvil).
+    // Cada curso lleva su propio identificador (así se pueden tener varios en el mismo móvil).
     // tools/instalar-android.ps1 -Curso 4 compila la de 4º (assembleCuartoRelease).
     flavorDimensions = ["curso"]
     productFlavors {
-        segundo {
-            dimension "curso"
-            applicationId "es.eltesoropirata.app"
-            manifestPlaceholders = [esquemaAmigo: "labusqueda"]
-        }
-        cuarto {
-            dimension "curso"
-            applicationId "es.eltesoropirata.cuarto"
-            manifestPlaceholders = [esquemaAmigo: "labusqueda4"]
-            versionCode 1
-            versionName "1.0.0"
+        cursos.each { c ->
+            create(c.flavor) {
+                dimension "curso"
+                applicationId c.appId
+                manifestPlaceholders = [esquemaAmigo: c.esquemaAmigo]
+                versionCode c.version.codigo
+                versionName c.version.nombre
+            }
         }
     }
     signingConfigs {

@@ -66,6 +66,28 @@ El mismo proyecto genera dos apps:
 - Cada curso guarda su partida aparte, también en la web, y los APK se firman con la misma clave.
 - Las ilustraciones nuevas de 4º se dejan en `img4\`.
 
+### Todos los cursos a la vez
+
+| | |
+|---|---|
+| `npm run validate:todo` | Comprueba el contenido de todos los cursos |
+| `npm run web:todo` | Comprueba, genera `docs/jugar/`, `docs/jugar4/`... y pone al día la web de descarga |
+| `npm run apk:todo` | Compila los APK de todos (`tools\compilar-todo.ps1`; con `-Instalar` también los instala sin borrar la partida) |
+| `npm run portada` | Solo pone al día las tarjetas, la versión y el enlace de descarga de la web |
+
+El comprobador da error si a una pregunta le falta la explicación, y avisa si hay emojis que no se ven en móviles antiguos o voces por grabar.
+
+### Añadir un curso
+
+1. `cursos/N/curso.json`: identificador, nombre, colores, versión (`codigo` sube en cada actualización de Android) y su página de la web. Android y la web leen de aquí. Con `apkUrl` se puede poner una dirección de descarga distinta; vacío, se usa el archivo de `docs/`.
+2. `cursos/N/js/tema-curso.js`: textos de la temática, `escena` del mapa, `musica` y códigos de amigo. Para otro ambiente u otra música, se añade a `ESCENAS` (`www/js/map.js`) o a `MUSICAS` (`www/js/audio.js`).
+3. `cursos/N/css/curso.css`: colores. `cursos/N/index.html`: copia del de 4º con su `data-curso`, título y color.
+4. `cursos/N/content/`, `img/` y `audio/`: contenido, ilustraciones y voces.
+5. `android/app/src/<flavor>/res/`: iconos y pantalla de inicio. Si el fondo es oscuro, `values/curso.xml` como el de `cuarto`.
+6. `docs/<página>.html`, `docs/amigoN.html` y `docs/privacidadN.html`, y los colores de su tarjeta en `docs/estilo.css`.
+
+Códigos de amigo: la marca y la versión no se pueden repetir entre cursos ni cambiar en uno publicado. `TP1` es de 2º, así que 1º debe usar `TP0`. Versiones usadas: 1 y 2 (2º) y 3 (4º); libres: 4 a 7.
+
 ## Probar en el ordenador
 
 ```bash

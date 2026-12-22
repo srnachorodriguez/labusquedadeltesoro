@@ -28,7 +28,7 @@
 <header class="top">
   <div class="wrap bar">
     <img src="img/icono4.webp" alt="">
-    <b>La Búsqueda del Tesoro<small>2º y 4º de Primaria</small></b>
+    <b>La Búsqueda del Tesoro<small><!-- auto:cursos -->2º y 4º de Primaria<!-- /auto --></small></b>
     <nav><a href="#descargar">Descargar</a><a href="#instalar">Cómo instalar</a><a href="#novedades">Novedades</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a><a href="#apoyar">Apoyar</a></nav>
   </div>
 </header>
@@ -40,7 +40,8 @@
       <p>Apps gratis para aprender jugando, con el currículo de Primaria de Andalucía. Elige el curso:</p>
     </div>
     <div class="ccards">
-      <a class="card ccard c2" href="./#app">
+      <!-- auto:tarjetas -->
+      <a class="card ccard c2" href="segundo.html#app">
         <span class="viendo">Estás viendo</span>
         <img src="img/icono.webp" alt="">
         <div><span class="tag">2º de Primaria</span><h2>El tesoro pirata</h2><p>Lengua, Matemáticas, Naturaleza e Inglés navegando de isla en isla.</p><span class="btn pri">Ver la app de 2º</span></div>
@@ -50,6 +51,7 @@
         <img src="img/icono4.webp" alt="">
         <div><span class="tag">4º de Primaria</span><span class="nuevo">¡Nueva!</span><h2>El tesoro galáctico</h2><p>Lengua, Matemáticas, Ciencias, Sociedad e Inglés viajando de planeta en planeta.</p><span class="btn pri">Ver la app de 4º</span></div>
       </a>
+      <!-- /auto -->
     </div>
   </section>
 
@@ -298,10 +300,13 @@
 </main>
 
 <script type="module">
-  // ---- Ajustes de la página de 4º ----
-  const APK_URL = 'la-busqueda-del-tesoro-4.apk';   // tools/instalar-android.ps1 -Curso 4 deja aquí la última versión
-  const PAYPAL_URL = 'https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES';
+  // El archivo de descarga y la versión salen de cursos/N/curso.json: los pone tools/portada.mjs
+  // auto:descarga
+  const APK_URL = 'la-busqueda-del-tesoro-4.apk';
   const VERSION = '1.0.0';
+  // /auto
+  // Donación: cámbiala aquí
+  const PAYPAL_URL = 'https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES';
 
   import qrcode from './js/qrcode.js';
   const shots = document.getElementById('shots');

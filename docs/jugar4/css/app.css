@@ -562,37 +562,16 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
 :root[data-theme=dark] .tip.paper{background:#4a3a12;color:#ffeab0}
 @media(min-width:700px) and (min-height:700px){.wrap.play .tip.paper{font-size:20px}}
 
-/* ---------- 4º · espacio (html[data-curso="4"]) ---------- */
-[data-curso="4"] .mapbox{background:#141a46}
+/* ---------- Ambiente «espacio» del mapa (los colores de cada curso van en css/curso.css) ---------- */
 .twk{fill:#fff8d6;animation:twk 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes twk{0%,100%{opacity:.1;transform:scale(.5)}50%{opacity:.95;transform:scale(1)}}
 .shoot{opacity:0;animation:shoot 12s linear infinite}
 @keyframes shoot{0%{opacity:0;transform:translate(0,0)}3%{opacity:1}12%{opacity:0;transform:translate(-520px,214px)}100%{opacity:0;transform:translate(-520px,214px)}}
-[data-curso="4"] .wake-p{fill:#ffe9a0}
 /* Fondo de planeta en horizontal (tablet tumbada), si existe */
 @media (orientation:landscape){.scr-bg.has-h{background-image:var(--bg-h)!important}}
 @media (prefers-reduced-motion:reduce){.twk,.shoot{animation:none}.shoot{display:none}}
 .pf-pet.pet-robot{width:30%;right:-10%;top:16%}
 .pf-pet.pet-estrella{width:32%;right:-10%;top:12%}
-/* Colores de 4º: cielo estrellado (índigo y violeta), tarjetas lavanda y marcos violeta con oro */
-:root[data-curso="4"]{
-  --sea:#2b2f7a;--sea2:#1a1b4d;--sea3:#5a4fb0;--deep:#0d0e2e;
-  --parch:#f6f3ff;--parch2:#e3dcfa;--parch-line:#c9bdf0;--parch-hi:#ffffff;
-  --wood:#5b49b8;--wood2:#3d2f8a;--wood3:#221a55;--wood-hi:#8c7ae0;--wood-txt:#f3efff;
-  --ink:#231a4a;--ink2:#54498a;--soft:#ebe6fd;
-  --shadow:rgba(20,10,60,.3);--overlay:rgba(8,8,30,.7);
-  --waves:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='140'%3E%3Cg fill='%23fff'%3E%3Ccircle cx='14' cy='22' r='1.6' opacity='.7'/%3E%3Ccircle cx='96' cy='12' r='1.1' opacity='.5'/%3E%3Ccircle cx='150' cy='60' r='1.8' opacity='.75'/%3E%3Ccircle cx='60' cy='88' r='1.2' opacity='.55'/%3E%3Ccircle cx='120' cy='122' r='1.4' opacity='.6'/%3E%3Ccircle cx='28' cy='126' r='1' opacity='.45'/%3E%3Cpath d='M70 40l2 6 6 2-6 2-2 6-2-6-6-2 6-2z' opacity='.6'/%3E%3C/g%3E%3C/svg%3E");
-}
-:root[data-curso="4"][data-theme=dark]{
-  --sea:#151741;--sea2:#0b0c28;--sea3:#2c2a6e;--deep:#05051a;
-  --parch:#24224f;--parch2:#1b1a40;--parch-line:#3c3a7a;--parch-hi:#2e2c63;
-  --wood:#3d3290;--wood2:#2a2168;--wood3:#160f3d;--wood-hi:#5a4cb8;
-  --ink:#f1edff;--ink2:#c3baf0;--soft:#2e2c63;--shadow:rgba(0,0,0,.45);
-}
-:root[data-curso="4"][data-theme=soft]{
-  --sea:#7d82c9;--sea2:#5d62a8;--sea3:#a9addf;--deep:#454a8c;--parch:#faf8ff;--parch2:#ebe6fa;
-}
-[data-curso="4"] body{animation-duration:90s}
 /* Tutorial: la mascota entera aunque su dibujo sea alto (los compañeros de 4º) */
 .tmascot .mascot{width:auto;height:auto}
 .tmascot .mascot img{height:clamp(150px,27vh,206px);width:auto;max-width:100%}

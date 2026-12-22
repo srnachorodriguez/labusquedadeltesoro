@@ -1,7 +1,10 @@
 // Comprueba que el contenido es correcto antes de compilar: npm run validate (2º) o npm run validate -- 4
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { cursoArg, prepararCurso } from './curso.mjs';
+import { pathToFileURL } from 'node:url';
+import { cursoArg, prepararCurso, carpetaPropia, datosCurso, cursos } from './curso.mjs';
+import { reunirTextos } from './textos.mjs';
+import { emojisNuevos } from './emojis-nuevos.mjs';
 const curso = cursoArg();
 const base = await prepararCurso(curso);
 const at = p => join(base, p);
@@ -33,6 +36,7 @@ for (const ref of m.islands) {
       const t = it.t || 'mc';
       if (!TYPES.includes(t)) errors.push(`${w}: tipo ${t} desconocido`);
       if (!it.q) errors.push(`${w}: falta el enunciado (q)`);
+      if (!String(it.e || '').trim()) errors.push(`${w}: falta la explicación (e), la que se lee al responder`);
       if (['mc', 'fill', 'clock', 'coins'].includes(t)) {
         if (it.a == null) errors.push(`${w}: falta la respuesta`);
         const opts = it.fixed || it.o || [];
@@ -75,6 +79,47 @@ for (const [name, L] of Object.entries(m.map?.layouts || {})) {
 if (!m.map?.layouts) errors.push('manifest: falta map.layouts');
 for (const f of [m.map?.ship, m.treasureBg, m.treasureBgH, ...m.islands.flatMap(i => [i.bg, i.bgH]), ...Object.values(m.map?.layouts || {}).map(l => l.image), ...mascots.mascots.map(x => x.img)].filter(Boolean))
   if (!existsSync(at(f))) errors.push(`falta la imagen www/${f}`);
+
+// Ficha del curso (js/tema-curso.js) y sus datos (cursos/N/curso.json)
+const D = await datosCurso(curso);
+const importar = f => import(pathToFileURL(at(f)));
+const { default: tema } = await importar('js/tema-curso.js');
+if (parseInt(tema.curso) !== D.curso || String(D.curso) !== curso) errors.push(`ficha: js/tema-curso.js es de «${tema.curso}» y curso.json de ${D.curso}º (¿falta cursos/${curso}/js/tema-curso.js?)`);
+const enIndex = readFileSync(at('index.html'), 'utf8').match(/<html[^>]*data-curso="(\d)"/)?.[1] || '2';   // el de 2º no lo lleva
+if (enIndex !== curso) errors.push(`index.html: es de ${enIndex}º (falta data-curso="${curso}" en cursos/${curso}/index.html)`);
+if (D.version.nombre !== m.appVersion) errors.push(`versión: curso.json dice ${D.version.nombre} y content/manifest.json ${m.appVersion}`);
+// Las opciones de escena y música son las de map.js y audio.js (se leen del código porque esos módulos necesitan el navegador)
+const opciones = (f, nombre) => {
+  const bloque = readFileSync(at(f), 'utf8').split(`export const ${nombre} = {`)[1]?.split('\n};')[0] || '';
+  return [...bloque.matchAll(/^  (\w+)\s*[:(]/gm)].map(x => x[1]);
+};
+for (const [campo, f, nombre] of [['escena', 'js/map.js', 'ESCENAS'], ['musica', 'js/audio.js', 'MUSICAS']])
+  if (!opciones(f, nombre).includes(tema[campo])) errors.push(`ficha: ${campo} «${tema[campo]}» no existe en ${f} (hay: ${opciones(f, nombre).join(', ')})`);
+// Códigos de amigo: la versión ocupa los bits que dejan libres las medallas (75 en total) y no se puede repetir entre cursos
+const cod = tema.codigo;
+if (cod.version >= 2 ** (8 - cod.medallas.length)) errors.push(`ficha: la versión ${cod.version} del código de amigo no cabe con ${cod.medallas.length} medallas (máximo ${2 ** (8 - cod.medallas.length) - 1})`);
+for (const i of m.islands) if (!cod.medallas.includes(i.id)) errors.push(`ficha: la medalla ${i.id} no está en codigo.medallas`);
+for (const otro of await cursos()) {
+  if (otro === curso) continue;
+  const f = join(carpetaPropia(otro), 'js', 'tema-curso.js');
+  if (!existsSync(f)) continue;
+  const c = (await import(pathToFileURL(f))).default.codigo;
+  if (c.marca === cod.marca) errors.push(`ficha: la marca ${cod.marca} del código de amigo ya es de ${otro}º`);
+  if ([c.version, ...c.antiguas || []].some(x => [cod.version, ...cod.antiguas || []].includes(x))) errors.push(`ficha: la versión del código de amigo se repite con ${otro}º`);
+}
+
+// Emojis demasiado nuevos, que en móviles antiguos salen como un cuadrado vacío
+const archivos = dir => readdirSync(at(dir), { withFileTypes: true }).flatMap(x => x.isDirectory() ? archivos(`${dir}/${x.name}`) : /\.(json|js)$/.test(x.name) ? [`${dir}/${x.name}`] : []);
+for (const f of [...archivos('content'), ...archivos('js')]) {
+  const nuevos = emojisNuevos(f.endsWith('.json') ? JSON.stringify(read(f)) : readFileSync(at(f), 'utf8'));
+  if (nuevos.length) warns.push(`${f}: emojis que no se ven en móviles antiguos: ${nuevos.join(' ')}`);
+}
+
+// Voces: lo que la app dice y aún no está grabado (sin audio, esa frase no suena)
+const clips = existsSync(at('audio/clips.json')) ? read('audio/clips.json') : {};
+const sinVoz = [...await reunirTextos(base)].filter(([k]) => !clips[k] || !existsSync(at(`audio/${clips[k]}`))).map(([, v]) => v.text);
+if (sinVoz.length) warns.push(`voces: faltan ${sinVoz.length} textos por grabar (lista completa: node tools/elevenlabs.mjs --curso ${curso} --dry). Por ejemplo: «${sinVoz[0].slice(0, 70)}»`);
+
 warns.forEach(x => console.warn('⚠️ ', x));
 if (errors.length) { errors.forEach(x => console.error('❌', x)); console.error(`\n${errors.length} errores.`); process.exit(1); }
 console.log(`✅ Contenido de ${curso}º ${m.contentVersion}: ${m.islands.length} islas, ${nLevels} niveles, ${nItems} preguntas escritas, ${nReadings} lecturas y fichas (más los ejercicios generados de Matemáticas).`);

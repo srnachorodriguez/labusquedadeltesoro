@@ -2,7 +2,7 @@
 // copiando el código de www/ y poniendo encima lo de cursos/N/ (contenido, imágenes, voces...).
 //
 //   node tools/curso.mjs 4    → prepara build/www4 y escribe su ruta
-import { cp, rm, readFile, mkdir } from 'node:fs/promises';
+import { cp, rm, readFile, readdir, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,6 +19,14 @@ export function cursoArg(argv = process.argv.slice(2)) {
   const a = argv.join(' ').match(/(?:^|\s|=)([0-9])(?:\s|$)/);
   return String(a ? a[1] : process.env.CURSO || '2');
 }
+
+/** Cursos que hay en la carpeta cursos/, en orden: ['2', '4']. Para añadir uno basta con su cursos/N/curso.json. */
+export async function cursos() {
+  return (await readdir(join(root, 'cursos'))).filter(n => existsSync(join(root, 'cursos', n, 'curso.json'))).sort((a, b) => a - b);
+}
+
+/** Carpeta donde están los archivos propios de un curso (www para 2º, cursos/N para los demás). */
+export const carpetaPropia = n => String(n) === '2' ? www : join(root, 'cursos', String(n));
 
 export async function datosCurso(n) {
   const f = join(root, 'cursos', String(n), 'curso.json');

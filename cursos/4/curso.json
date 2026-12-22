@@ -3,11 +3,24 @@
   "curso": 4,
   "appId": "es.eltesoropirata.cuarto",
   "flavor": "cuarto",
+  "esquemaAmigo": "labusqueda4",
   "nombre": "La Búsqueda del Tesoro (4º Primaria)",
   "corto": "Tesoro 4º",
   "descripcion": "Aventura espacial para aprender Lengua, Matemáticas, Ciencias, Sociedad e Inglés de 4º de Primaria.",
   "color": "#2b2f7a",
   "web": "jugar4",
   "apk": "la-busqueda-del-tesoro-4.apk",
-  "cache": "tesoro4-"
+  "apkUrl": "",
+  "cache": "tesoro4-",
+  "version": {
+    "codigo": 1,
+    "nombre": "1.0.0"
+  },
+  "pagina": {
+    "archivo": "cuarto.html",
+    "titulo": "El tesoro galáctico",
+    "resumen": "Lengua, Matemáticas, Ciencias, Sociedad e Inglés viajando de planeta en planeta.",
+    "icono": "img/icono4.webp",
+    "nueva": true
+  }
 }

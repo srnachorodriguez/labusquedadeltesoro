@@ -2,7 +2,7 @@
 import { native } from './platform.js';
 import { save } from './store.js';
 import { hash } from './util.js';
-import { ESPACIO } from './tema.js';
+import { T } from './tema.js';
 
 const LANGS = { es: 'es-ES', en: 'en-GB' };
 let clips = {};
@@ -201,7 +201,7 @@ function padNote(c) {
     o.connect(g); g.connect(musicGain); o.start(t); o.stop(t + len + 0.1);
   }
 }
-// ---------- Música de 4º: espacio tranquilo (generada, sin archivos) ----------
+// ---------- Música «espacio»: tranquila (generada, sin archivos) ----------
 // Acordes largos y suaves que se encadenan, con eco, un viento cósmico muy bajo y,
 // de vez en cuando, notas de campanita agudas de la escala pentatónica.
 const CHORDS = [[130.8, 196, 246.9, 329.6], [110, 164.8, 220, 261.6], [87.3, 130.8, 174.6, 220], [98, 146.8, 196, 293.7]];
@@ -248,6 +248,25 @@ function spaceChord(c) {
   return len - 3;   // el siguiente acorde entra mientras este se apaga
 }
 
+// Músicas disponibles: la ficha de cada curso (tema-curso.js › musica) elige una. Para añadir otra, ponla aquí.
+export const MUSICAS = {
+  mar(c) {
+    if (!sea) sea = seaLayers(c);
+    let i = 0;
+    const loop = () => {
+      const next = wave(c, sea[i++ % 2]);
+      if (Math.random() < 0.35) padNote(c);
+      musicTimer = setTimeout(loop, next * 1000);
+    };
+    loop();
+  },
+  espacio(c) {
+    if (!space) space = spaceBus(c);
+    const loop = () => { musicTimer = setTimeout(loop, spaceChord(c) * 1000); };
+    loop();
+  }
+};
+
 export const audioRunning = () => ctx?.state === 'running';
 export function music(on = save.settings.music) {
   clearTimeout(musicTimer);
@@ -257,20 +276,7 @@ export function music(on = save.settings.music) {
   musicGain.gain.cancelScheduledValues(c.currentTime);
   musicGain.gain.setTargetAtTime(on ? 1.7 : 0, c.currentTime, on ? 1.2 : 0.3);
   if (!on) return;
-  if (ESPACIO) {
-    if (!space) space = spaceBus(c);
-    const sloop = () => { musicTimer = setTimeout(sloop, spaceChord(c) * 1000); };
-    sloop();
-    return;
-  }
-  if (!sea) sea = seaLayers(c);
-  let i = 0;
-  const loop = () => {
-    const next = wave(c, sea[i++ % 2]);
-    if (Math.random() < 0.35) padNote(c);
-    musicTimer = setTimeout(loop, next * 1000);
-  };
-  loop();
+  MUSICAS[T.musica]?.(c);
 }
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) { stop(); clearTimeout(musicTimer); ctx?.suspend(); }

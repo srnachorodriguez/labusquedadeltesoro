@@ -3,15 +3,15 @@
 import { C } from './content.js';
 import { save, persist, CURSO } from './store.js';
 import { avatarCfg } from './avatar.js';
+import { T } from './tema.js';
 
 const ABC = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
 // Cada curso tiene sus propios códigos: otra versión, otra marca en el QR y otra suma de control,
 // así un código de 2º no vale en 4º ni al revés (los tesoros de cursos distintos no se comparan).
-const CUARTO = CURSO !== '2';
-const MEDAL_ORDER = CUARTO ? ['lengua', 'mates', 'ciencias', 'sociedad', 'ingles'] : ['lengua', 'mates', 'ciencias', 'ingles'];
-const VERSION = CUARTO ? 3n : 2n;              // 2º: versiones 1 y 2 · 4º: versión 3
-const SALT = CUARTO ? 0x2A : 0;                // cambia la suma de control según el curso
-export const QR_TAG = CUARTO ? `TP${CURSO}` : 'TP1';
+// Todo eso está en la ficha del curso (tema-curso.js › codigo) y no puede cambiar en un curso ya publicado.
+const { marca: QR, version, antiguas = [], sal: SALT, medallas: MEDAL_ORDER } = T.codigo;
+const VERSION = BigInt(version), VERSIONES = [version, ...antiguas].map(BigInt);   // 2º: 1 y 2 · 4º: 3
+export const QR_TAG = QR;
 // Versión 2: el pirata ocupa 9 de los 26 bits reservados al aspecto (pirata 4, marco 3, compañero 2).
 // Los códigos de la versión 1 (creador por piezas) se siguen leyendo, con el pirata por defecto.
 const AV = [['pirate', 'pirates', 4], ['frame', 'frames', 3], ['pet', 'pets', 2]];
@@ -67,7 +67,7 @@ export function decode(code) {
   const tag = pop(AV_BITS - 9); let av = pop(9);
   const mbits = pop(MEDAL_ORDER.length);
   const value = pop(16), stars = pop(10), trophies = pop(8);
-  if (CUARTO ? n !== VERSION : (n !== 1n && n !== 2n)) return null;
+  if (!VERSIONES.includes(n)) return null;
   const avatar = { ...C.avatar.default };
   if (n >= 2n) for (const [key, list, bits] of [...AV].reverse()) { avatar[key] = (C.avatar[list][av & (2 ** bits - 1)] || C.avatar[list][0]).id; av >>= bits; }
   return { trophies, stars, value, medals: MEDAL_ORDER.filter((_, i) => mbits & (1 << i)), avatar, tag };
@@ -111,7 +111,7 @@ export function friendLink(base = '') {
 export function otherCourse(text) {
   const m = String(text || '').match(/TP(\d):[0-9A-Z]{6}:/i);
   if (!m) return null;
-  const c = m[1] === '1' ? '2' : m[1];
+  const c = m[1] === '1' ? '2' : m[1] === '0' ? '1' : m[1];   // TP1 es 2º (fue la primera app), así que 1º usa TP0
   return c !== CURSO ? c : null;
 }
 
