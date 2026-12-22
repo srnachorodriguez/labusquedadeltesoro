@@ -245,15 +245,18 @@ Object.assign(GEN, {
   },
   /** Multiplicar por una o dos cifras. { min, max, min2, max2 } */
   mulx(p) {
-    const a = rand(p.min ?? 12, p.max ?? 999), b = rand(p.min2 ?? 2, p.max2 ?? 9);
-    return { t: 'num', q: '¿Cuánto es?', show: `${a} × ${b}`, a: a * b, paper: a * b > 100, e: `${a} × ${b} = ${a * b}.${b > 9 ? ` Multiplica primero por ${b % 10}, luego por ${Math.floor(b / 10)} decenas, y suma.` : ' Empieza por las unidades y no olvides lo que te llevas.'}` };
+    const a = rand(p.min ?? 12, p.max ?? 999);
+    let b; do { b = rand(p.min2 ?? 2, p.max2 ?? 9); } while (b > 9 && b % 10 === 0); // × 20, × 30… sería una fila de ceros
+    const parts = b > 9 ? [a * (b % 10), a * Math.floor(b / 10)] : null;
+    return { t: 'num', q: '¿Cuánto es?', show: `${a} × ${b}`, col: a > 9 ? [a, b] : null, op: '×', parts, a: a * b, paper: a * b > 100, e: `${a} × ${b} = ${a * b}.${b > 9 ? ` Multiplica primero por ${b % 10}, luego por ${Math.floor(b / 10)} decenas, y suma.` : ' Empieza por las unidades y no olvides lo que te llevas.'}` };
   },
-  /** Dividir entre una cifra. { rest: true } para preguntar también el resto. */
+  /** Dividir entre una cifra. { rest: true } para pedir también el resto. */
   div(p) {
     const b = rand(p.min2 ?? 2, p.max2 ?? 9), q = rand(p.min ?? 2, p.max ?? 99);
     const r = p.rest ? rand(0, b - 1) : 0, a = b * q + r;
-    if (p.rest && Math.random() < .5) return { t: 'num', q: `Divide ${a} entre ${b}. ¿Cuál es el resto?`, show: `${a} : ${b}`, a: r, paper: true, e: `${a} : ${b} = ${q} y sobran ${r}. Prueba: ${b} × ${q} + ${r} = ${a}.` };
-    return { t: 'num', q: p.rest ? `Divide ${a} entre ${b}. ¿Cuál es el cociente?` : '¿Cuánto es?', show: `${a} : ${b}`, a: q, paper: a > 50, e: r ? `${a} : ${b} = ${q} y el resto es ${r}. Prueba: ${b} × ${q} + ${r} = ${a}.` : `${a} : ${b} = ${q}, porque ${b} × ${q} = ${a}.` };
+    // En caja, como en papel; las de las tablas (56 : 8) siguen en una línea
+    const div = p.rest || q > 10 ? { a, b, c: q, r: p.rest ? r : null } : null;
+    return { t: 'num', q: p.rest ? 'Divide. ¿Cuál es el cociente y cuánto sobra?' : '¿Cuánto es?', show: `${a} : ${b}`, div, a: q, e: r ? `${a} : ${b} = ${q} y el resto es ${r}. Prueba: ${b} × ${q} + ${r} = ${a}.` : `${a} : ${b} = ${q}, porque ${b} × ${q} = ${a}.` };
   },
   /** Multiplicar o dividir por 10, 100 y 1000. */
   by10(p) {
