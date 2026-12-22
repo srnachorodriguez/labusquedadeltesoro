@@ -25,6 +25,13 @@ const tarjeta = (D, actual) => `      <a class="card ccard c${D.curso}${D === ac
       </a>
 `;
 
+// En la portada, que tiene su propio diseño (docs/portada.css), cada curso es una parada con su color
+const parada = D => `      <a class="parada" style="--c:${D.color}" href="${D.pagina.archivo}#app">
+        <span class="franja"><span class="num">${D.curso}º</span><img src="${D.pagina.icono}" alt="" width="88" height="88"></span>
+        <div class="txt"><h3>${D.pagina.titulo}${D.pagina.nueva ? '<span class="nuevo">¡Nueva!</span>' : ''}</h3><p>${D.pagina.resumen}</p><span class="ir">Ver la app de ${D.curso}º</span></div>
+      </a>
+`;
+
 /** Cambia lo que hay entre la marca de inicio y la de fin; si la página no la tiene, avisa. */
 function poner(html, pagina, ini, fin, nuevo) {
   const a = html.indexOf(ini), b = html.indexOf(fin, a);
@@ -35,7 +42,7 @@ function poner(html, pagina, ini, fin, nuevo) {
 for (const [pagina, D] of [['index.html', null], ...lista.map(D => [D.pagina.archivo, D])]) {
   const antes = readFileSync(docs(pagina), 'utf8').replace(/\r\n/g, '\n');
   let html = poner(antes, pagina, '<!-- auto:cursos -->', '<!-- /auto -->', texto);
-  html = poner(html, pagina, '<!-- auto:tarjetas -->\n', '      <!-- /auto -->', lista.map(x => tarjeta(x, D)).join(''));
+  html = poner(html, pagina, '<!-- auto:tarjetas -->\n', '      <!-- /auto -->', lista.map(x => D ? tarjeta(x, D) : parada(x)).join(''));
   if (D) html = poner(html, pagina, '  // auto:descarga\n', '  // /auto', `  const APK_URL = '${D.apkUrl || D.apk}';\n  const VERSION = '${D.version.nombre}';\n`);
   else html = html
     .replace(/<title>.*?<\/title>/, `<title>La Búsqueda del Tesoro · Apps educativas gratis para ${texto} (Android y iPhone)</title>`)

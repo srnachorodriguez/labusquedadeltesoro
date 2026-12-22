@@ -1,0 +1,67 @@
+/* La Búsqueda del Tesoro · portada. Diseño general, sin la temática de ningún curso: un mapa con sus curvas de nivel,
+   el camino de puntos y la X. El de cada curso está en estilo.css. El color de cada parada sale de cursos/N/curso.json. */
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonts/fredoka-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Fredoka;font-weight:700;font-display:swap;src:url(fonts/fredoka-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(fonts/nunito-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(fonts/nunito-latin-800-normal.woff2) format('woff2')}
+:root{--papel:#e9f6ee;--hoja:#fffdf6;--tinta:#123f38;--tinta2:#3d655d;--verde:#0e5a4f;--verde2:#0a443c;--linea:#b5dcc8;--coral:#d8431f;--coral2:#a83114}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--papel)}
+body{margin:0;color:var(--tinta);font:600 18px/1.55 Nunito,system-ui,sans-serif;
+  background:var(--papel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' fill='none' stroke='%23c9e8d7' stroke-width='2'%3E%3Cpath d='M90 130c60-70 190-50 200 30S180 300 100 260 40 190 90 130z'/%3E%3Cpath d='M120 145c40-45 125-32 132 20s-72 90-125 64-38-46-7-84z'/%3E%3Cpath d='M150 160c20-22 62-16 66 10s-36 45-62 32-20-24-4-42z'/%3E%3Cpath d='M380 420c40-60 150-50 160 20s-60 110-120 90-80-50-40-110z'/%3E%3Cpath d='M412 432c22-32 84-28 90 12s-34 62-68 50-44-30-22-62z'/%3E%3C/svg%3E")}
+h1,h2,h3,.btn,.marca,nav a{font-family:Fredoka,Nunito,system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1{font-weight:700;font-size:clamp(40px,7.4vw,72px);line-height:1;letter-spacing:-.01em;text-wrap:balance}
+h2{font-weight:600;font-size:clamp(27px,4.4vw,38px);line-height:1.15}
+h3{font-weight:600;font-size:21px;line-height:1.2}
+a{color:inherit}
+:focus-visible{outline:4px solid #ffc233;outline-offset:3px;border-radius:12px}
+.cab,main,footer{width:min(1080px,100% - 36px);margin:0 auto}
+section{scroll-margin-top:24px}
+
+.cab{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
+.marca{display:flex;align-items:center;gap:12px;font-weight:600;font-size:21px;line-height:1.15;text-decoration:none}
+.marca small{display:block;font:600 15px/1.3 Nunito,sans-serif;color:var(--tinta2)}
+.marca img{flex:none}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;border-radius:12px;font-weight:600;font-size:17px;text-decoration:none}
+nav a:hover{background:#d3ecdf}
+@media (max-width:720px){nav{display:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 28px;border-radius:16px;font-weight:600;font-size:20px;text-decoration:none;
+  color:#fff;background:var(--coral);box-shadow:0 4px 0 var(--coral2);transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--coral2)}
+.btn.claro{color:var(--verde);background:var(--hoja);box-shadow:0 0 0 2px var(--verde) inset,0 4px 0 var(--verde)}
+
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:36px 0 64px}
+.hero p{margin:20px 0 26px;font-size:clamp(19px,2.4vw,22px);line-height:1.45;color:var(--tinta2);max-width:30em}
+.mapa{width:100%;height:auto;display:block;transform:rotate(2deg)}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:28px;padding:14px 0 48px}.mapa{max-width:360px;margin:0 auto}}
+
+/* Cursos: paradas de un camino de puntos */
+.paradas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 28px;margin-top:26px}
+.parada{--c2:var(--c);position:relative;display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:var(--hoja);text-decoration:none;box-shadow:0 0 0 2px var(--linea),0 10px 24px rgba(14,90,79,.12);transition:transform .15s,box-shadow .15s}
+@supports (color:color-mix(in srgb,red,blue)){.parada{--c2:color-mix(in srgb,var(--c) 76%,#04121f)}}
+.parada:hover{transform:translateY(-4px);box-shadow:0 0 0 2px var(--c),0 16px 30px rgba(14,90,79,.2)}
+.parada .franja{position:relative;display:flex;align-items:center;justify-content:space-between;padding:20px 24px;color:#fff;background:var(--c2)}
+.parada .franja::after{content:"";position:absolute;left:118px;right:128px;top:50%;border-top:6px dotted rgba(255,255,255,.55)}
+.parada .num{font:700 58px/1 Fredoka,sans-serif}
+.parada img{width:88px;height:88px;border-radius:22px;border:4px solid #fff;display:block}
+.parada .txt{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:20px 24px 24px}
+.parada .txt p{margin:6px 0 18px;color:var(--tinta2)}
+.parada h3{font-size:26px}
+.parada .ir{margin-top:auto;padding:10px 20px;border-radius:14px;font:600 18px/1.3 Fredoka,sans-serif;color:#fff;background:var(--c2)}
+.parada .nuevo{margin-left:10px;padding:2px 10px;border-radius:99px;font:600 15px/1.5 Fredoka,sans-serif;vertical-align:middle;color:#4a2c00;background:#ffc233}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.parada,.btn{transition:none}.parada:hover{transform:none}}
+
+.comun{margin:72px 0;padding:clamp(26px,4.4vw,44px);border-radius:30px;color:#eaf7f0;background:var(--verde)}
+.comun ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:26px 40px;margin:26px 0 0;padding:0;list-style:none}
+.comun li{display:flex;gap:18px}
+.comun svg{flex:none;width:44px;height:44px;fill:none;stroke:#ffc233;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.comun p{color:#cfe8dd;margin-top:4px}
+
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-bottom:64px}
+.dos p{margin:12px 0 20px;color:var(--tinta2)}
+@media (max-width:760px){.dos{grid-template-columns:1fr;gap:44px}}
+footer{padding:24px 0 40px;border-top:3px dotted #8cc7ab;font-size:16px;color:var(--tinta2)}
+footer p+p{margin-top:6px;font-size:15px}
