@@ -58,8 +58,11 @@ export function buildRound(level) {
     seen.add(k); out.push(it);
     if (out.length >= count) break;
   }
+  // Si el nivel tiene ejercicios de tocar y mover, siempre sale al menos uno
+  if (!out.some(enMano)) { const it = pool.find(enMano); if (it) out[Math.floor(Math.random() * out.length)] = it; }
   return out;
 }
+const enMano = it => ['sort', 'setclock', 'pay', 'paint'].includes(it.t);
 
 export function islandStats(isl, progress) {
   const total = isl.levels.length;

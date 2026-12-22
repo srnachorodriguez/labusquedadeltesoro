@@ -280,6 +280,40 @@
       ]
      ],
      "e": "co-ra-ZÓN aguda, FÁ-cil llana, te-LÉ-fo-no esdrújula."
+    },
+    {
+     "t": "sort",
+     "q": "Reparte según la sílaba tónica",
+     "g": [
+      [
+       "Aguda",
+       [
+        "reloj",
+        "canción",
+        "papel",
+        "sofá"
+       ]
+      ],
+      [
+       "Llana",
+       [
+        "mesa",
+        "árbol",
+        "lápiz",
+        "planeta"
+       ]
+      ],
+      [
+       "Esdrújula",
+       [
+        "música",
+        "pájaro",
+        "médico",
+        "brújula"
+       ]
+      ]
+     ],
+     "e": "Agudas: la tónica es la última. Llanas: la penúltima. Esdrújulas: la antepenúltima."
     }
    ]
   },
@@ -555,6 +589,35 @@
       "herbir",
       "hervir"
      ]
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué falta: b o v?",
+     "g": [
+      [
+       "b",
+       [
+        "_lanco",
+        "hom_re",
+        "canta_a",
+        "_razo",
+        "escri_ir",
+        "cam_iar"
+       ]
+      ],
+      [
+       "v",
+       [
+        "en_iar",
+        "in_ierno",
+        "ser_ir",
+        "_i_ir",
+        "con_ersar",
+        "her_ir"
+       ]
+      ]
+     ],
+     "e": "Se escribe «b» antes de l y r, después de m y en -aba. Se escribe «v» después de n."
     }
    ]
   },
@@ -700,6 +763,35 @@
      ],
      "e": "Se escribe «geranio».",
      "pic": "🌺"
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué falta: g o j?",
+     "g": [
+      [
+       "g",
+       [
+        "_irasol",
+        "co_er",
+        "ele_ir",
+        "_ente",
+        "reco_er",
+        "prote_er"
+       ]
+      ],
+      [
+       "j",
+       [
+        "_irafa",
+        "te_er",
+        "_amón",
+        "_efe",
+        "_ugar",
+        "ca_a"
+       ]
+      ]
+     ],
+     "e": "Los verbos en -ger y -gir llevan «g», menos tejer y crujir. Con ja, jo, ju siempre va «j»."
     }
    ]
   },
@@ -854,6 +946,35 @@
       "hay",
       "ahí"
      ]
+    },
+    {
+     "t": "sort",
+     "q": "¿Lleva h o no?",
+     "g": [
+      [
+       "Con h",
+       [
+        "_uevo",
+        "_ielo",
+        "_umo",
+        "_acer",
+        "_ablar",
+        "_ueso"
+       ]
+      ],
+      [
+       "Sin h",
+       [
+        "_oso",
+        "_isla",
+        "_araña",
+        "_ojo",
+        "_iglesia",
+        "_estrella"
+       ]
+      ]
+     ],
+     "e": "Llevan «h» las palabras que empiezan por hie-, hue-, hum- y los verbos haber, hacer y hablar."
     }
    ]
   },
@@ -1008,6 +1129,35 @@
       "pararayos",
       "pararrayos"
      ]
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué falta: ll o y?",
+     "g": [
+      [
+       "ll",
+       [
+        "ardi_a",
+        "pasi_o",
+        "ca_e",
+        "_ave",
+        "_uvia",
+        "si_a"
+       ]
+      ],
+      [
+       "y",
+       [
+        "re_",
+        "ho_",
+        "mu_",
+        "_ogur",
+        "pla_a",
+        "ma_o"
+       ]
+      ]
+     ],
+     "e": "Las palabras en -illo, -illa van con «ll». Las que terminan en -ay, -ey, -oy, -uy, con «y»."
     }
    ]
   },
@@ -1170,6 +1320,35 @@
       "paredez"
      ],
      "e": "Las palabras que acaban en d forman el plural añadiendo -es: pared, paredes."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué falta: c o z?",
+     "g": [
+      [
+       "c",
+       [
+        "_ena",
+        "_ine",
+        "lu_es",
+        "_iudad",
+        "pe_es",
+        "_ereza"
+       ]
+      ],
+      [
+       "z",
+       [
+        "_apato",
+        "_umo",
+        "lu_",
+        "pe_",
+        "cabe_a",
+        "_orro"
+       ]
+      ]
+     ],
+     "e": "Se escribe za, zo, zu con «z», y ce, ci con «c»."
     }
    ]
   },
@@ -1285,6 +1464,35 @@
       "nave"
      ],
      "e": "Tripulación es el grupo de personas que viajan en una nave."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué clase de sustantivo es?",
+     "g": [
+      [
+       "Individual",
+       [
+        "árbol",
+        "oveja",
+        "pez",
+        "abeja",
+        "soldado",
+        "estrella"
+       ]
+      ],
+      [
+       "Colectivo",
+       [
+        "bosque",
+        "rebaño",
+        "manada",
+        "enjambre",
+        "ejército",
+        "constelación"
+       ]
+      ]
+     ],
+     "e": "El individual nombra a uno solo y el colectivo, en singular, nombra a un grupo."
     }
    ]
   },
@@ -1403,6 +1611,40 @@
       "ese"
      ],
      "e": "«Aquel» señala lo que está lejos. «Este» indica cerca y «ese», a media distancia."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué clase de determinante es?",
+     "g": [
+      [
+       "Artículo",
+       [
+        "el",
+        "las",
+        "un",
+        "unas"
+       ]
+      ],
+      [
+       "Demostrativo",
+       [
+        "este",
+        "esa",
+        "aquel",
+        "estos"
+       ]
+      ],
+      [
+       "Posesivo",
+       [
+        "mi",
+        "tu",
+        "su",
+        "nuestro"
+       ]
+      ]
+     ],
+     "e": "Los artículos presentan, los demostrativos dicen si está cerca o lejos y los posesivos, de quién es."
     }
    ]
   },
@@ -1518,6 +1760,32 @@
       "ellos"
      ],
      "e": "«Mi perro» es masculino y singular: él."
+    },
+    {
+     "t": "sort",
+     "q": "¿Singular o plural?",
+     "g": [
+      [
+       "Singular",
+       [
+        "yo",
+        "tú",
+        "él",
+        "ella"
+       ]
+      ],
+      [
+       "Plural",
+       [
+        "nosotros",
+        "vosotras",
+        "ellos",
+        "ellas",
+        "ustedes"
+       ]
+      ]
+     ],
+     "e": "Yo, tú, él y ella son singular. Nosotros, vosotros, ellos y ellas son plural."
     }
    ]
   },
@@ -1636,6 +1904,40 @@
       "redondez"
      ],
      "e": "«Redondo» dice cómo es algo: es adjetivo. «Redondear» es verbo y «redondez», sustantivo."
+    },
+    {
+     "t": "sort",
+     "q": "¿En qué grado está el adjetivo?",
+     "g": [
+      [
+       "Positivo",
+       [
+        "alto",
+        "rápida",
+        "brillante",
+        "lejano"
+       ]
+      ],
+      [
+       "Comparativo",
+       [
+        "más alto que",
+        "tan rápida como",
+        "menos frío que",
+        "más lejano que"
+       ]
+      ],
+      [
+       "Superlativo",
+       [
+        "altísimo",
+        "muy rápida",
+        "brillantísimo",
+        "muy lejano"
+       ]
+      ]
+     ],
+     "e": "El positivo solo dice cómo es, el comparativo compara y el superlativo lo dice al máximo."
     }
    ]
   },
@@ -1750,6 +2052,40 @@
       "brillante"
      ],
      "e": "«Brillar» termina en -ar y expresa una acción: es un verbo."
+    },
+    {
+     "t": "sort",
+     "q": "¿De qué conjugación es?",
+     "g": [
+      [
+       "1.ª (-ar)",
+       [
+        "saltar",
+        "viajar",
+        "cantar",
+        "soñar"
+       ]
+      ],
+      [
+       "2.ª (-er)",
+       [
+        "comer",
+        "correr",
+        "leer",
+        "beber"
+       ]
+      ],
+      [
+       "3.ª (-ir)",
+       [
+        "vivir",
+        "escribir",
+        "subir",
+        "dormir"
+       ]
+      ]
+     ],
+     "e": "Los verbos en -ar son de la 1.ª, los que acaban en -er de la 2.ª y los que acaban en -ir de la 3.ª."
     }
    ]
   },
@@ -2225,6 +2561,40 @@
       "fresa"
      ],
      "e": "La lechuga es una verdura, no una fruta."
+    },
+    {
+     "t": "sort",
+     "q": "¿De qué familia es cada palabra?",
+     "g": [
+      [
+       "🌊 mar",
+       [
+        "marinero",
+        "marítimo",
+        "marea",
+        "submarino"
+       ]
+      ],
+      [
+       "🌼 flor",
+       [
+        "florero",
+        "florecer",
+        "floristería",
+        "florido"
+       ]
+      ],
+      [
+       "🍞 pan",
+       [
+        "panadero",
+        "panadería",
+        "empanada",
+        "panecillo"
+       ]
+      ]
+     ],
+     "e": "Las palabras de una misma familia comparten la raíz."
     }
    ]
   },
@@ -2343,6 +2713,35 @@
       "lejos del mar"
      ],
      "e": "sub- significa debajo."
+    },
+    {
+     "t": "sort",
+     "q": "¿Lleva prefijo o sufijo?",
+     "g": [
+      [
+       "Prefijo",
+       [
+        "deshacer",
+        "imposible",
+        "releer",
+        "prehistoria",
+        "invisible",
+        "desordenar"
+       ]
+      ],
+      [
+       "Sufijo",
+       [
+        "casita",
+        "panadero",
+        "frutería",
+        "cucharón",
+        "perrito",
+        "zapatería"
+       ]
+      ]
+     ],
+     "e": "El prefijo va delante de la palabra (des-hacer) y el sufijo, detrás (cas-ita)."
     }
    ]
   },

@@ -1,4 +1,4 @@
-// Motor de niveles: lectura previa, 8 tipos de ejercicio, estrellas, trofeo y medalla.
+// Motor de niveles: lectura previa, tipos de ejercicio, pistas, estrellas, repaso de los fallos, trofeo y medalla.
 import { h, shuffle, sleep, starsEl, SPEAKER_SVG, uniq } from './util.js';
 import { C, buildRound, pieceFor, islandStats } from './content.js';
 import { T } from './tema.js';
@@ -7,18 +7,22 @@ import { speak, stop, sfx } from './audio.js';
 import { vibrate } from './platform.js';
 import { confetti, sparkleAt } from './fx.js';
 import { mascotSvg, phrase, newUnlocks } from './avatar.js';
-import { euros } from './numwords.js';
+import { manipular, clockSvg, coinSvg } from './manipular.js';
+import { pistaNumero } from './pistas.js';
 import { ICON } from './icons.js';
 
 export const STAR_RULES = [[0.85, 3], [0.7, 2], [0.6, 1]];
 const starsFor = pct => (STAR_RULES.find(([p]) => pct >= p) || [0, 0])[1];
+
+/** Pistas por nivel. Un acierto con pista cuenta la mitad para las estrellas. */
+const HINTS = 3, HINT_VALUE = 0.5;
 
 let S = null; // estado de la partida
 
 export function playLevel(screen, level, nav) {
   stop();
   const isl = C.byId[level.island];
-  S = { level, isl, nav, qs: buildRound(level), i: 0, ok: 0, results: [], streak: 0 };
+  S = { level, isl, nav, qs: buildRound(level).map(q => ({ ...q })), i: 0, ok: 0, hits: 0, hintHits: 0, hintsLeft: HINTS, missed: [], review: false, results: [], streak: 0 };
   screen.querySelectorAll(':scope > :not(.scr-bg)').forEach(e => e.remove());
   const voiceBtn = h('button', { class: 'ghost round', 'aria-label': 'Activar o desactivar la voz', svg: save.settings.voice ? ICON.sound : ICON.mute, on: { click: () => { save.settings.voice = !save.settings.voice; persist(); voiceBtn.innerHTML = save.settings.voice ? ICON.sound : ICON.mute; if (!save.settings.voice) stop(); } } });
   S.dots = h('div', { class: 'dots', 'aria-hidden': 'true' });
@@ -42,7 +46,7 @@ function say(kind, text) {
 }
 
 function drawDots() {
-  S.dots.replaceChildren(...S.qs.map((_, k) => h('span', { class: k < S.i ? (S.results[k] ? 'ok' : 'ko') : k === S.i ? 'cur' : '' })));
+  S.dots.replaceChildren(...S.qs.map((_, k) => h('span', { class: k < S.i ? S.results[k] : k === S.i ? 'cur' : '' })));
 }
 
 function spkBtn(parts, en = false) {
@@ -77,11 +81,12 @@ function showReading(again) {
 function question() {
   const q = S.qs[S.i];
   drawDots();
-  if (S.i === 0) say('start');
+  if (S.i === 0) say('start', S.review ? 'Vamos a verlas otra vez, con calma.' : null);
   const card = h('div', { class: 'card qcard', 'aria-live': 'polite' });
   S.card.replaceWith(card); S.card = card;
-  S.answered = false;
+  S.answered = false; S.hinted = false; S.hint = null; S.blank = null;
   // Las preguntas se leen en pantalla; solo las de escuchar en inglés tienen audio.
+  if (S.review) card.append(h('p', { class: 'reviewtag' }, '🔁 Repaso: aquí no pierdes estrellas'));
   card.append(h('div', { class: 'ask' }, h('h2', {}, q.q), q.listen ? spkBtn([[q.en, 'en']], true) : null));
   if (q.pic) card.append(h('div', { class: 'pic', 'aria-hidden': 'true' }, q.pic));
   if (q.picSvg) card.append(h('div', { class: 'pic', svg: q.picSvg }));
@@ -97,19 +102,38 @@ function question() {
   if (q.en && !q.listen && !q.show) card.append(h('div', { class: 'show en' }, q.en));
   if (q.listen) card.append(h('button', { class: 'gold big-btn', on: { click: () => speak(q.en, 'en', true) } }, h('span', { class: 'ic', svg: ICON.sound }), 'Escuchar otra vez'));
   S.tip = h('p', { class: 'tip', hidden: true });
-  S.next = h('button', { class: 'pri big-btn', hidden: true, on: { click: nextQ } }, S.i + 1 < S.qs.length ? 'Siguiente ›' : 'Ver resultado ›');
+  S.next = h('button', { class: 'pri big-btn', hidden: true, on: { click: nextQ } });
   const body = (RENDER[q.t] || RENDER.mc)(q);
-  card.append(body, S.tip, S.next);
+  card.append(body, S.hint ? hintBtn() : '', S.tip, S.next);
   if (q.listen) speak(q.en, 'en', true);
 }
 
-function finish(correct, q, shown) {
+/** Botón de pista. En el repaso es gratis; en el nivel hay unas pocas. */
+function hintBtn() {
+  const free = S.review;
+  const left = h('span', { class: 'n' }, String(S.hintsLeft));
+  S.hintBox = h('div', { class: 'hintbox' }, h('button', { class: 'hintbtn', disabled: !free && !S.hintsLeft, 'aria-label': free ? 'Pista' : `Pista. Te quedan ${S.hintsLeft}. El acierto contará la mitad.`, on: { click: () => {
+    if (S.answered) return;
+    sfx('tap');
+    const text = S.hint();
+    if (!text) return say('start', '¡Ya casi lo tienes! Esta parte puedes hacerla sin pista.');
+    if (!free) { S.hinted = true; S.hintsLeft--; }
+    S.hintBox.replaceChildren(h('p', { class: 'tip hint', role: 'status' }, `💡 ${text}`));
+  } } }, '💡 Pista', free ? '' : left), free ? '' : h('small', {}, S.hintsLeft ? 'Con pista, el acierto vale la mitad' : 'Ya has usado las pistas de este nivel'));
+  return S.hintBox;
+}
+
+/** Respuesta a la pregunta actual. note: aviso propio del ejercicio, delante de la explicación. */
+function finish(correct, q, shown, note = '') {
   if (S.answered) return;
   S.answered = true;
-  S.results[S.i] = correct;
-  save.stats.answered++;
+  S.results[S.i] = !correct ? 'ko' : S.hinted ? 'half' : 'ok';
+  if (S.hintBox?.querySelector('button')) S.hintBox.hidden = true;
+  if (!S.review) save.stats.answered++;
   if (correct) {
-    S.ok++; S.streak++; save.stats.correct++;
+    S.ok += S.hinted ? HINT_VALUE : 1; S.hits++; S.streak++;
+    if (S.hinted) S.hintHits++;
+    if (!S.review) save.stats.correct++;
     sfx('ok'); vibrate('light');
     say('ok', S.streak >= 3 && S.streak % 3 === 0 ? phrase('streak') : phrase('ok'));
     if (save.settings.voice) speak(S.bubble.textContent);
@@ -118,7 +142,8 @@ function finish(correct, q, shown) {
     S.card.classList.add('pop');
     sparkleAt(S.card.querySelector('.ok') || S.card);
   } else {
-    S.streak = 0; addMiss(S.level.id);
+    S.streak = 0;
+    if (!S.review) { addMiss(S.level.id); S.missed.push(q); }
     sfx('ko'); vibrate('error');
     S.card.classList.add('shake');
     // Si la pregunta no tiene explicación, no decimos «Mira la explicación»
@@ -126,9 +151,10 @@ function finish(correct, q, shown) {
     for (let i = 0; i < 12 && !q.e && /explicaci/i.test(ko); i++) ko = phrase('ko');
     say('ko', ko);
     S.tip.className = 'tip bad';
-    S.tip.textContent = (shown ? `La respuesta es: ${shown}. ` : '') + (q.e || '');
+    S.tip.textContent = note + (shown ? `La respuesta es: ${shown}. ` : '') + (q.e || '');
     if (save.settings.voice) speak(S.bubble.textContent);
   }
+  S.next.textContent = S.i + 1 < S.qs.length ? 'Siguiente ›' : !S.review && S.missed.length ? 'Seguir ›' : 'Ver resultado ›';
   S.tip.hidden = false; S.next.hidden = false;
   drawDots();
   setTimeout(() => S.next.focus({ preventScroll: true }), 50);
@@ -138,7 +164,24 @@ function finish(correct, q, shown) {
 function nextQ() {
   stop();
   S.i++;
-  if (S.i < S.qs.length) question(); else end();
+  if (S.i < S.qs.length) return question();
+  if (S.review) return end();
+  settle();
+  if (S.missed.length) reviewIntro(); else end();
+}
+
+/** Antes del resultado se ofrece repasar lo fallado. El resultado ya está guardado: el repaso no lo cambia. */
+function reviewIntro() {
+  const n = S.missed.length;
+  const card = h('div', { class: 'card qcard' },
+    h('div', { class: 'pic', 'aria-hidden': 'true' }, '🔁'),
+    h('h2', {}, n === 1 ? 'Vamos a repasar la que has fallado' : `Vamos a repasar las ${n} que has fallado`),
+    h('p', { class: 'help' }, 'Aquí no pierdes estrellas y las pistas son gratis.'),
+    h('button', { class: 'pri big-btn', on: { click: () => { sfx('tap'); Object.assign(S, { review: true, qs: S.missed, i: 0, hits: 0, streak: 0, results: [] }); question(); } } }, '¡A repasar! ›'),
+    h('button', { class: 'big-btn', on: { click: () => end() } }, 'Ver mi resultado'));
+  S.card.replaceWith(card); S.card = card;
+  drawDots();
+  say('start', 'De los fallos también se aprende.');
 }
 
 const optClass = opts => {
@@ -148,22 +191,24 @@ const optClass = opts => {
 };
 
 // ---------- Cuentas como en papel: un hueco para cada cifra ----------
-const PLACES = ['unidades', 'decenas', 'centenas', 'unidades de millar', 'decenas de millar'];
+const PLACES = ['unidades', 'decenas', 'centenas', 'unidades de millar', 'decenas de millar', 'centenas de millar'];
 /** Huecos de un número, de izquierda a derecha. */
 const boxes = (num, name = '') => [...String(num)].map((sol, i, all) => ({ sol, val: '', name: name + PLACES[all.length - 1 - i], el: h('button', { class: 'cell' }) }));
 
 /** Teclado que rellena los huecos en el orden de «cells». Acierta si todas las cifras están bien. */
-function fillBoxes(q, node, cells, tipText, shown) {
-  let cur = 0, go = null;
+function fillBoxes(q, node, cells, tipText, shown, notes = []) {
+  const all = [...cells, ...notes]; // «notes»: huecos opcionales para lo que te llevas; ni se corrigen ni hacen falta
+  let cur = 0, back = 0, go = null;
+  S.hint = () => pistaNumero(q);
   const draw = () => {
-    cells.forEach((c, i) => {
+    all.forEach((c, i) => {
       c.el.textContent = c.val;
       c.el.classList.toggle('cur', i === cur);
       c.el.setAttribute('aria-label', `${c.name}: ${c.val || 'vacío'}`);
     });
     go.disabled = cells.some(c => !c.val);
   };
-  cells.forEach((c, i) => c.el.addEventListener('click', () => { if (S.answered) return; sfx('tap'); cur = i; draw(); }));
+  all.forEach((c, i) => c.el.addEventListener('click', () => { if (S.answered) return; sfx('tap'); if (cur < cells.length) back = cur; cur = i; draw(); }));
   const pad = h('div', { class: 'pad' });
   for (const k of ['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', '✓']) {
     const b = h('button', { class: k === '✓' ? 'go' : '', 'aria-label': k === '⌫' ? 'Borrar' : k === '✓' ? 'Comprobar' : k, on: { click: () => {
@@ -172,16 +217,20 @@ function fillBoxes(q, node, cells, tipText, shown) {
       if (k === '✓') {
         const ok = cells.every(c => c.val === c.sol);
         for (const c of cells) { c.el.classList.remove('cur'); c.el.classList.add(c.val === c.sol ? 'ok' : 'ko'); c.el.disabled = true; }
+        for (const c of notes) { c.el.classList.remove('cur'); c.el.disabled = true; }
         pad.querySelectorAll('button').forEach(x => x.disabled = true);
         return finish(ok, q, ok ? null : shown);
       }
-      if (k === '⌫') {
+      if (cur >= cells.length) { // apunta lo que se lleva y vuelve a la cuenta
+        all[cur].val = k === '⌫' ? '' : k;
+        if (k !== '⌫') cur = back;
+      } else if (k === '⌫') {
         if (!cells[cur].val && cur > 0) cur--; // hueco vacío: borra la cifra anterior
         cells[cur].val = '';
       } else {
         cells[cur].val = k;
         const next = cells.findIndex((c, i) => i > cur && !c.val); // si no quedan huecos por delante, se queda donde está
-        if (next > 0) cur = next;
+        if (next > 0) { if (cells[next].row !== cells[cur].row) notes.forEach(c => { c.val = ''; }); cur = next; } // en otra fila, llevadas nuevas
       }
       draw();
     } } }, k);
@@ -196,6 +245,12 @@ const RENDER = {
   mc(q) {
     const opts = q.fixed ? q.fixed : shuffle(uniq([q.a, ...(q.o || [])]));
     const box = h('div', { class: q.wide ? 'opts wide' : optClass(opts) });
+    if (q.hint) S.hint = () => q.hint;
+    else if (opts.length > 2) S.hint = () => {
+      const b = shuffle([...box.children].filter(x => x.textContent !== q.a))[0];
+      b.disabled = true; b.classList.add('out');
+      return 'He quitado una que no es. Compara despacio las que quedan.';
+    };
     for (const o of opts) {
       box.append(h('button', { class: 'op', on: { click: e => {
         const ok = o === q.a;
@@ -245,6 +300,11 @@ const RENDER = {
       pool.append(b);
     }
     draw();
+    if (tiles.length > 2) S.hint = () => {
+      placed.forEach(p => { p.btn.disabled = false; }); placed.length = 0;
+      [...pool.children].find(b => b.textContent === q.a[0]).click();
+      return 'Te he puesto la primera. Sigue tú con las demás.';
+    };
     return h('div', { style: 'display:grid;gap:14px;justify-items:center;width:100%' }, slots, pool, check);
   },
   match(q) {
@@ -277,11 +337,20 @@ const RENDER = {
       return b;
     };
     L.forEach(x => colL.append(mk(x, 'L'))); R.forEach(x => colR.append(mk(x, 'R')));
+    if (pairs.length > 2) S.hint = () => {
+      if (pairs.length - done < 3) return null;
+      const k = L.findIndex((x, j) => !colL.children[j].classList.contains('ok'));
+      const j = R.findIndex((x, n) => !colR.children[n].classList.contains('ok') && x.t.trim() === pairs[L[k].i][1].trim());
+      sel?.b.classList.remove('sel'); sel = null;
+      colL.children[k].classList.add('ok'); colR.children[j].classList.add('ok'); done++;
+      return `«${L[k].t}» va con «${R[j].t}». Busca tú las demás.`;
+    };
     return h('div', { class: 'match' }, colL, colR);
   },
   num(q) {
     if (q.col) return RENDER.column(q);
     if (q.div) return RENDER.division(q);
+    S.hint = () => pistaNumero(q);
     let val = '';
     const out = h('div', { class: 'numout', 'aria-live': 'polite' }, '?');
     const set = v => { val = v.slice(0, 4); out.textContent = val || '?'; };
@@ -313,13 +382,20 @@ const RENDER = {
     const node = h('div', { class: 'colsum' + (parts.length ? ' tall' : ''), role: 'group', 'aria-label': q.show, style: `--n:${cols}` });
     const rule = () => h('span', { class: 'rule', 'aria-hidden': 'true' });
     const gap = n => Array.from({ length: n }, () => h('span'));
-    const cells = [];
+    const cells = [], notes = [];
+    let rows = 0;
     /** Fila de huecos para «num», con «right» columnas libres a la derecha; se rellena desde las unidades. */
     const row = (num, name, right = 0, sign = '') => {
-      const line = boxes(num, name);
+      const line = boxes(num, name).map(c => ({ ...c, row: rows }));
+      rows++;
       node.append(h('span', { class: 'sign', 'aria-hidden': 'true' }, sign), ...gap(cols - line.length - right), ...line.map(c => c.el), ...gap(right));
       cells.push(...line.reverse());
     };
+    if (q.paper || op === '×') {
+      const top = parts.length ? cols : Math.max(...q.col.map(x => String(x).length));
+      for (let p = top - 1; p > 0; p--) notes.push({ val: '', name: `me llevo, ${PLACES[p]}`, el: h('button', { class: 'cell carry' }) });
+      node.append(...gap(1 + cols - top), ...notes.map(c => c.el), h('span'));
+    }
     q.col.forEach((x, i) => {
       node.append(h('span', { class: 'sign', 'aria-hidden': 'true' }, i === q.col.length - 1 ? op : ''));
       for (const c of String(x).padStart(cols)) node.append(h('span', { class: 'dg', 'aria-hidden': 'true' }, c.trim()));
@@ -331,7 +407,7 @@ const RENDER = {
     const tip = parts.length ? '✏️ Multiplica primero por las unidades y luego por las decenas. Al final, suma las dos filas. ¡No hay prisa!'
       : q.paper ? `✏️ Empieza por las unidades, a la derecha, y no olvides ${op === '+' ? 'sumar ' : ''}lo que te llevas. ¡No hay prisa!`
         : '✏️ Empieza por las unidades, a la derecha.';
-    return fillBoxes(q, node, cells, tip, String(q.a));
+    return fillBoxes(q, node, cells, tip + (notes.length ? ' Arriba, en los huecos pequeños, puedes apuntar lo que te llevas.' : ''), String(q.a), notes);
   },
   /** División en caja: huecos para el cociente y, si la pregunta lo pide, para el resto. */
   division(q) {
@@ -345,50 +421,43 @@ const RENDER = {
     return fillBoxes(q, node, [...quo, ...rest], tip, rest.length ? `cociente ${c} y resto ${r}` : String(c));
   },
   clock(q) {
-    const hA = ((q.h % 12) + q.m / 60) * 30, mA = q.m * 6;
-    let ticks = '';
-    for (let i = 1; i <= 12; i++) { const a = (i * 30 - 90) * Math.PI / 180; ticks += `<text x="${100 + Math.cos(a) * 70}" y="${100 + Math.sin(a) * 70 + 8}" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="22" fill="#1b2a38">${i}</text>`; }
-    const svg = `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="94" fill="#fff" stroke="#ff5b47" stroke-width="10"/>${ticks}
-      <line x1="100" y1="100" x2="${100 + Math.sin(hA * Math.PI / 180) * 42}" y2="${100 - Math.cos(hA * Math.PI / 180) * 42}" stroke="#1b2a38" stroke-width="9" stroke-linecap="round"/>
-      <line x1="100" y1="100" x2="${100 + Math.sin(mA * Math.PI / 180) * 64}" y2="${100 - Math.cos(mA * Math.PI / 180) * 64}" stroke="#1f6fd1" stroke-width="6" stroke-linecap="round"/>
-      <circle cx="100" cy="100" r="7" fill="#ff5b47"/></svg>`;
-    return h('div', { style: 'display:grid;gap:14px;justify-items:center;width:100%' }, h('div', { class: 'pic', svg }), RENDER.mc(q));
+    return h('div', { style: 'display:grid;gap:14px;justify-items:center;width:100%' }, h('div', { class: 'pic', svg: clockSvg(q.h, q.m) }), RENDER.mc(q));
   },
   coins(q) {
-    const coin = v => {
-      if (v >= 500) return `<svg viewBox="0 0 120 64" width="110"><rect x="2" y="2" width="116" height="60" rx="8" fill="${v === 500 ? '#9aa8b0' : v === 1000 ? '#e08a7a' : '#7fb0e0'}" stroke="#555" stroke-width="3"/><text x="60" y="42" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="26" fill="#1b2a38">${v / 100} €</text></svg>`;
-      const big = v >= 100, gold = v >= 10 && v < 100, r = 18 + Math.log2(v + 1) * 2.4;
-      const fill = big ? '#e8c25a' : gold ? '#f2c14e' : '#d9894a';
-      const ring = v === 200 ? '#b8c3cc' : v === 100 ? '#c9d1d8' : fill;
-      const label = big ? `${v / 100}€` : `${v}c`;
-      return `<svg viewBox="0 0 ${r * 2 + 8} ${r * 2 + 8}" width="${r * 2 + 8}"><circle cx="${r + 4}" cy="${r + 4}" r="${r}" fill="${ring}" stroke="#7a5a1a" stroke-width="2"/><circle cx="${r + 4}" cy="${r + 4}" r="${big ? r * .68 : r - 3}" fill="${fill}"/><text x="${r + 4}" y="${r + 10}" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="${r * .62}" fill="#3a2a00">${label}</text></svg>`;
-    };
-    const row = h('div', { class: 'row', style: 'justify-content:center;gap:8px', svg: q.coins.map(coin).join('') });
+    const row = h('div', { class: 'row', style: 'justify-content:center;gap:8px', svg: q.coins.map(coinSvg).join('') });
     return h('div', { style: 'display:grid;gap:14px;justify-items:center;width:100%' }, row, RENDER.mc(q));
-  }
+  },
+  ...manipular({ done: () => S.answered, finish, hint: fn => { S.hint = fn; } })
 };
 
 // ---------- Final del nivel ----------
-function end() {
-  stop();
+/** Guarda el resultado de la partida (una sola vez, al responder la última pregunta). */
+function settle() {
   const { level, isl } = S;
   const pct = S.ok / S.qs.length;
-  const stars = starsFor(pct);
+  // Las pistas pueden costar la segunda o la tercera estrella, pero no el nivel
+  const stars = Math.max(starsFor(pct), Math.min(1, starsFor(S.hits / S.qs.length)));
   const piece = pieceFor(level);
-  const before = islandStats(isl, save.progress);
   const res = stars ? recordResult(level.id, stars, Math.round(pct * 100), piece.id) : recordResult(level.id, 0, Math.round(pct * 100), null);
   const after = islandStats(isl, save.progress);
   let medal = false;
   if (after.won === after.total && !save.medals[isl.id]) { save.medals[isl.id] = new Date().toISOString(); medal = true; }
   const unlocks = newUnlocks();
   persist(true);
+  S.fin = { stars, piece, res, medal, unlocks, hits: S.hits, total: S.qs.length };
+}
 
+function end() {
+  stop();
+  const { level, isl } = S;
+  const { stars, piece, res, medal, unlocks, hits, total } = S.fin;
   const card = h('div', { class: 'card endcard', role: 'dialog', 'aria-labelledby': 'etitle' });
   const modal = h('div', { class: 'modal' }, card);
   const big = h('div', { class: 'bigstars', 'aria-label': `${stars} estrellas` });
   for (let k = 0; k < 3; k++) big.append(h('span', { class: k < stars ? '' : 'off' }, '★'));
   card.append(h('h2', { id: 'etitle', class: 'banner' }, stars === 3 ? '¡Perfecto!' : stars ? '¡Nivel conquistado!' : '¡Casi lo tienes!'), big,
-    h('p', {}, `Has acertado ${S.ok} de ${S.qs.length}.`));
+    h('p', {}, `Has acertado ${hits} de ${total}.${S.hintHits ? ` ${S.hintHits === 1 ? 'Una' : S.hintHits} con pista, que vale${S.hintHits === 1 ? '' : 'n'} la mitad.` : ''}`));
+  if (S.review) card.append(h('p', {}, S.hits === S.qs.length ? '🔁 En el repaso las has acertado todas. ¡Así se hace!' : `🔁 En el repaso has acertado ${S.hits} de ${S.qs.length}.`));
   if (stars && res.first) {
     card.append(h('div', { class: 'trophy-big' }, piece.emoji), h('p', {}, h('b', {}, `¡Nueva pieza del tesoro: ${piece.name}!`)));
   } else if (stars && res.improved) {

@@ -142,6 +142,31 @@
      "q": "La Tierra es el tercer planeta desde el Sol.",
      "a": true,
      "e": "Verdadero. El orden es Mercurio, Venus y la Tierra en tercer lugar."
+    },
+    {
+     "t": "sort",
+     "q": "¿Más cerca o más lejos del Sol que la Tierra?",
+     "g": [
+      [
+       "Más cerca",
+       [
+        "Mercurio",
+        "Venus"
+       ]
+      ],
+      [
+       "Más lejos",
+       [
+        "Marte",
+        "Júpiter",
+        "Saturno",
+        "Urano",
+        "Neptuno"
+       ]
+      ]
+     ],
+     "e": "Orden desde el Sol: Mercurio, Venus, Tierra, Marte, Júpiter, Saturno, Urano y Neptuno.",
+     "per": 2
     }
    ]
   },
@@ -248,6 +273,29 @@
      "q": "La Luna tiene luz propia.",
      "a": false,
      "e": "Refleja la luz del Sol."
+    },
+    {
+     "t": "sort",
+     "q": "¿Rotación o traslación?",
+     "g": [
+      [
+       "Rotación",
+       [
+        "dura 24 horas",
+        "el día y la noche",
+        "gira sobre sí misma"
+       ]
+      ],
+      [
+       "Traslación",
+       [
+        "dura un año",
+        "las estaciones",
+        "gira alrededor del Sol"
+       ]
+      ]
+     ],
+     "e": "La rotación es el giro de la Tierra sobre sí misma. La traslación, su viaje alrededor del Sol."
     }
    ]
   },
@@ -465,6 +513,31 @@
      ],
      "wide": true,
      "e": "La sierra de Grazalema para las nubes que vienen del Atlántico, y por eso llueve muchísimo."
+    },
+    {
+     "t": "sort",
+     "q": "¿Habla del tiempo o del clima?",
+     "g": [
+      [
+       "Tiempo",
+       [
+        "Hoy llueve",
+        "Ayer hizo viento",
+        "Mañana nevará",
+        "Esta tarde hay niebla"
+       ]
+      ],
+      [
+       "Clima",
+       [
+        "Aquí nieva poco",
+        "Suele llover en otoño",
+        "Los veranos son secos",
+        "Inviernos suaves"
+       ]
+      ]
+     ],
+     "e": "El tiempo es lo que pasa un día concreto. El clima es lo habitual durante muchos años."
     }
    ]
   },
@@ -878,6 +951,31 @@
       "digitales"
      ],
      "e": "Las pinturas rupestres están en las paredes de las cuevas, como en la cueva de Nerja."
+    },
+    {
+     "t": "sort",
+     "q": "¿Paleolítico o Neolítico?",
+     "g": [
+      [
+       "Paleolítico",
+       [
+        "eran nómadas",
+        "vivían de cazar",
+        "tallaban la piedra",
+        "descubren el fuego"
+       ]
+      ],
+      [
+       "Neolítico",
+       [
+        "eran sedentarios",
+        "empieza la agricultura",
+        "cuidan ganado",
+        "pulían la piedra"
+       ]
+      ]
+     ],
+     "e": "En el Paleolítico eran nómadas y cazaban. En el Neolítico cultivaban, criaban animales y vivían en poblados."
     }
    ]
   },
@@ -1209,6 +1307,35 @@
      "q": "Andalucía es la comunidad autónoma con más habitantes de España.",
      "a": true,
      "e": "Verdadero. Andalucía tiene unos 8,5 millones de habitantes, más que ninguna otra comunidad."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es una provincia andaluza?",
+     "g": [
+      [
+       "Andaluza",
+       [
+        "Almería",
+        "Cádiz",
+        "Córdoba",
+        "Granada",
+        "Huelva",
+        "Jaén"
+       ]
+      ],
+      [
+       "De otra comunidad",
+       [
+        "Badajoz",
+        "Murcia",
+        "Toledo",
+        "Valencia",
+        "Zaragoza",
+        "Cáceres"
+       ]
+      ]
+     ],
+     "e": "Andalucía tiene ocho: Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla."
     }
    ]
   },
@@ -1534,6 +1661,40 @@
       "terciario"
      ],
      "e": "Hacer pan con el trigo es transformar una materia prima: sector secundario."
+    },
+    {
+     "t": "sort",
+     "q": "¿De qué sector es cada trabajo?",
+     "g": [
+      [
+       "Primario",
+       [
+        "agricultora",
+        "pescador",
+        "ganadero",
+        "minero"
+       ]
+      ],
+      [
+       "Secundario",
+       [
+        "albañil",
+        "obrera de fábrica",
+        "carpintero",
+        "costurera"
+       ]
+      ],
+      [
+       "Terciario",
+       [
+        "médica",
+        "maestro",
+        "camarera",
+        "conductor"
+       ]
+      ]
+     ],
+     "e": "El primario obtiene recursos de la naturaleza, el secundario los transforma y el terciario da servicios."
     }
    ]
   },
@@ -1634,6 +1795,33 @@
       "unas zapatillas de marca"
      ],
      "e": "La comida es una necesidad básica: sin ella no podemos vivir. Lo demás son caprichos."
+    },
+    {
+     "t": "sort",
+     "q": "¿Lo necesito o solo lo deseo?",
+     "g": [
+      [
+       "Lo necesito",
+       [
+        "comida",
+        "agua",
+        "medicinas",
+        "ropa de abrigo",
+        "una casa"
+       ]
+      ],
+      [
+       "Lo deseo",
+       [
+        "otro videojuego",
+        "golosinas",
+        "un póster",
+        "zapatillas de moda",
+        "cromos"
+       ]
+      ]
+     ],
+     "e": "Las necesidades son lo que hace falta para vivir y estar sano. Los deseos nos gustan, pero pueden esperar."
     }
    ]
   },
@@ -1733,6 +1921,31 @@
      "q": "Se puede jugar a la pelota en la carretera si no viene ningún coche.",
      "a": false,
      "e": "Falso. Un coche puede aparecer de repente. Para jugar están los parques y patios."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es seguro o peligroso?",
+     "g": [
+      [
+       "✅ Seguro",
+       [
+        "cruzar en verde",
+        "bici con casco",
+        "usar el cinturón",
+        "ir por el carril bici"
+       ]
+      ],
+      [
+       "⛔ Peligroso",
+       [
+        "cruzar mirando el móvil",
+        "bici de noche sin luces",
+        "cruzar en rojo",
+        "ir sin cinturón"
+       ]
+      ]
+     ],
+     "e": "Casco, cinturón, semáforo en verde y mirar a los dos lados: así se circula con seguridad."
     }
    ]
   },
@@ -1832,6 +2045,32 @@
       "darle a todo que sí"
      ],
      "e": "Las descargas raras pueden traer virus. Mejor preguntar antes a un adulto."
+    },
+    {
+     "t": "sort",
+     "q": "¿Lo puedo contar a desconocidos en internet?",
+     "g": [
+      [
+       "Sí se puede",
+       [
+        "mi color favorito",
+        "un chiste",
+        "mi animal preferido",
+        "un récord de un juego"
+       ]
+      ],
+      [
+       "No, es privado",
+       [
+        "mi dirección",
+        "mi contraseña",
+        "mi teléfono",
+        "una foto mía",
+        "el nombre de mi cole"
+       ]
+      ]
+     ],
+     "e": "Los datos personales no se comparten con desconocidos."
     }
    ]
   }

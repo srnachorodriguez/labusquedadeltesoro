@@ -159,6 +159,40 @@
       "comida"
      ],
      "e": "Las arterias y las venas son vasos sanguíneos: por ellas viaja la sangre por todo el cuerpo."
+    },
+    {
+     "t": "sort",
+     "q": "¿De qué aparato es cada órgano?",
+     "g": [
+      [
+       "Digestivo",
+       [
+        "estómago",
+        "esófago",
+        "intestinos",
+        "boca"
+       ]
+      ],
+      [
+       "Respiratorio",
+       [
+        "pulmones",
+        "tráquea",
+        "bronquios",
+        "nariz"
+       ]
+      ],
+      [
+       "Circulatorio",
+       [
+        "corazón",
+        "venas",
+        "arterias",
+        "capilares"
+       ]
+      ]
+     ],
+     "e": "El digestivo transforma los alimentos, el respiratorio toma el oxígeno y el circulatorio lo reparte."
     }
    ]
   },
@@ -374,6 +408,33 @@
      "q": "Todos los cuerpos son diferentes y merecen respeto.",
      "a": true,
      "e": "Verdadero. Cada cuerpo es distinto, y todas las personas merecen el mismo respeto."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es un hábito saludable?",
+     "g": [
+      [
+       "Saludable",
+       [
+        "beber agua",
+        "dormir 10 horas",
+        "hacer deporte",
+        "comer legumbres",
+        "contar lo que siento"
+       ]
+      ],
+      [
+       "Poco saludable",
+       [
+        "dormir muy poco",
+        "muchos refrescos",
+        "horas de pantalla",
+        "no moverse",
+        "saltarse el desayuno"
+       ]
+      ]
+     ],
+     "e": "Comer variado, moverse, dormir bien y descansar de las pantallas cuida la salud."
     }
    ]
   },
@@ -487,6 +548,40 @@
      ],
      "wide": true,
      "e": "Todos los seres vivos nacen, se nutren, se relacionan, se reproducen y mueren."
+    },
+    {
+     "t": "sort",
+     "q": "¿A qué reino pertenece?",
+     "g": [
+      [
+       "Animales",
+       [
+        "🐙 pulpo",
+        "🐜 hormiga",
+        "🦎 lagarto",
+        "esponja de mar"
+       ]
+      ],
+      [
+       "Plantas",
+       [
+        "🌲 pino",
+        "helecho",
+        "musgo",
+        "🌹 rosal"
+       ]
+      ],
+      [
+       "Hongos",
+       [
+        "🍄 seta",
+        "moho",
+        "levadura",
+        "champiñón"
+       ]
+      ]
+     ],
+     "e": "Las setas, los mohos y las levaduras no son plantas: son hongos."
     }
    ]
   },
@@ -602,6 +697,40 @@
       "la Antártida"
      ],
      "e": "El camaleón común vive en las costas de Andalucía, sobre todo en Cádiz, Málaga y Huelva."
+    },
+    {
+     "t": "sort",
+     "q": "¿De qué grupo es cada vertebrado?",
+     "g": [
+      [
+       "Mamíferos",
+       [
+        "🐬 delfín",
+        "lince",
+        "🦇 murciélago",
+        "🐋 ballena"
+       ]
+      ],
+      [
+       "Reptiles",
+       [
+        "camaleón",
+        "🐢 tortuga",
+        "🐍 serpiente",
+        "🐊 cocodrilo"
+       ]
+      ],
+      [
+       "Anfibios",
+       [
+        "🐸 rana",
+        "sapo",
+        "salamandra",
+        "tritón"
+       ]
+      ]
+     ],
+     "e": "Los mamíferos maman, los reptiles tienen escamas y respiran por pulmones, y los anfibios tienen la piel húmeda."
     }
    ]
   },
@@ -714,6 +843,40 @@
      "q": "Los invertebrados son muy pocos en el planeta.",
      "a": false,
      "e": "Son la gran mayoría de los animales."
+    },
+    {
+     "t": "sort",
+     "q": "¿De qué grupo es cada invertebrado?",
+     "g": [
+      [
+       "Insectos",
+       [
+        "🐜 hormiga",
+        "🐝 abeja",
+        "🦋 mariposa",
+        "🦗 grillo"
+       ]
+      ],
+      [
+       "Arácnidos",
+       [
+        "🕷️ araña",
+        "🦂 escorpión",
+        "garrapata",
+        "ácaro"
+       ]
+      ],
+      [
+       "Moluscos",
+       [
+        "🐌 caracol",
+        "🐙 pulpo",
+        "mejillón",
+        "🦑 calamar"
+       ]
+      ]
+     ],
+     "e": "Los insectos tienen 6 patas, los arácnidos 8 y los moluscos tienen el cuerpo blando."
     }
    ]
   },
@@ -823,6 +986,40 @@
      ],
      "wide": true,
      "e": "El pájaro que come semillas es granívoro, que es una forma de ser herbívoro."
+    },
+    {
+     "t": "sort",
+     "q": "¿Cómo se alimentan?",
+     "g": [
+      [
+       "Herbívoro",
+       [
+        "🐄 vaca",
+        "🐰 conejo",
+        "🦌 ciervo",
+        "🐑 oveja"
+       ]
+      ],
+      [
+       "Carnívoro",
+       [
+        "lince",
+        "🦅 águila",
+        "🐺 lobo",
+        "🦈 tiburón"
+       ]
+      ],
+      [
+       "Omnívoro",
+       [
+        "🐻 oso pardo",
+        "🐗 jabalí",
+        "🐔 gallina",
+        "personas"
+       ]
+      ]
+     ],
+     "e": "Los herbívoros comen plantas, los carnívoros comen otros animales y los omnívoros, de todo."
     }
    ]
   },
@@ -1040,6 +1237,35 @@
      "q": "En Sierra Nevada hay plantas que no existen en ningún otro lugar del mundo.",
      "a": true,
      "e": "Verdadero. En Sierra Nevada viven plantas endémicas, que no hay en ningún otro sitio."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es un factor biótico o abiótico?",
+     "g": [
+      [
+       "Biótico",
+       [
+        "🦩 flamenco",
+        "🌲 pinsapo",
+        "lince",
+        "🍄 seta",
+        "alga",
+        "encina"
+       ]
+      ],
+      [
+       "Abiótico",
+       [
+        "agua",
+        "luz del sol",
+        "suelo",
+        "temperatura",
+        "viento",
+        "rocas"
+       ]
+      ]
+     ],
+     "e": "Los factores bióticos son los seres vivos. Los abióticos son el medio: agua, luz, suelo…"
     }
    ]
   },
@@ -1145,6 +1371,40 @@
       "el agua"
      ],
      "e": "Los productores usan la luz del Sol para fabricar su alimento."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué papel tiene en la cadena?",
+     "g": [
+      [
+       "Productor",
+       [
+        "🌿 hierba",
+        "encina",
+        "alga",
+        "romero"
+       ]
+      ],
+      [
+       "Consumidor",
+       [
+        "🐰 conejo",
+        "lince",
+        "🐭 ratón",
+        "🦅 águila"
+       ]
+      ],
+      [
+       "Descomponedor",
+       [
+        "bacterias",
+        "🍄 seta",
+        "moho",
+        "hongos del suelo"
+       ]
+      ]
+     ],
+     "e": "Las plantas producen su alimento, los animales consumen y los hongos y bacterias descomponen los restos."
     }
    ]
   },
@@ -1361,6 +1621,33 @@
      "q": "El granito es una roca muy dura.",
      "a": true,
      "e": "Verdadero. El granito es tan duro que se usa para encimeras, suelos y monumentos."
+    },
+    {
+     "t": "sort",
+     "q": "¿Relieve de interior o de costa?",
+     "g": [
+      [
+       "Interior",
+       [
+        "valle",
+        "meseta",
+        "cordillera",
+        "llanura",
+        "sierra"
+       ]
+      ],
+      [
+       "Costa",
+       [
+        "playa",
+        "acantilado",
+        "cabo",
+        "golfo",
+        "bahía"
+       ]
+      ]
+     ],
+     "e": "En la costa hay playas, cabos y golfos. En el interior, valles, mesetas y cordilleras."
     }
    ]
   },
@@ -1477,6 +1764,31 @@
       "evaporación"
      ],
      "e": "El vapor de agua del aire se enfría al tocar el vaso frío y se convierte en gotitas: es condensación."
+    },
+    {
+     "t": "sort",
+     "q": "¿Conductor o aislante del calor?",
+     "g": [
+      [
+       "Conductor",
+       [
+        "cuchara de acero",
+        "olla de aluminio",
+        "cable de cobre",
+        "sartén de hierro"
+       ]
+      ],
+      [
+       "Aislante",
+       [
+        "cuchara de madera",
+        "jersey de lana",
+        "tapón de corcho",
+        "mango de plástico"
+       ]
+      ]
+     ],
+     "e": "Los metales dejan pasar bien el calor. La madera, el plástico, la lana o el corcho lo dejan pasar mal."
     }
    ]
   },
@@ -1580,6 +1892,31 @@
      ],
      "wide": true,
      "e": "En las salinas se deja el agua del mar al sol. El agua se evapora y queda la sal."
+    },
+    {
+     "t": "sort",
+     "q": "¿Se puede volver atrás?",
+     "g": [
+      [
+       "Reversible",
+       [
+        "derretir hielo",
+        "doblar una tela",
+        "disolver azúcar",
+        "congelar agua"
+       ]
+      ],
+      [
+       "Irreversible",
+       [
+        "quemar papel",
+        "cocinar un huevo",
+        "oxidarse un clavo",
+        "hacer un bizcocho"
+       ]
+      ]
+     ],
+     "e": "En los cambios reversibles se recupera lo que había. En los irreversibles se forma algo distinto."
     }
    ]
   },
@@ -1678,6 +2015,31 @@
      "q": "En el espacio, lejos de los planetas, los astronautas flotan porque casi no notan la gravedad.",
      "a": true,
      "e": "Verdadero. Lejos de los planetas la gravedad es muy débil y los astronautas flotan."
+    },
+    {
+     "t": "sort",
+     "q": "¿Máquina simple o compuesta?",
+     "g": [
+      [
+       "Simple",
+       [
+        "palanca",
+        "rampa",
+        "polea",
+        "rueda"
+       ]
+      ],
+      [
+       "Compuesta",
+       [
+        "🚲 bicicleta",
+        "lavadora",
+        "🚗 coche",
+        "grúa"
+       ]
+      ]
+     ],
+     "e": "Las máquinas simples tienen muy pocas piezas. Las compuestas unen varias máquinas simples."
     }
    ]
   },
@@ -1789,6 +2151,31 @@
       "viento"
      ],
      "e": "Los paneles solares transforman la luz del sol en electricidad."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es una energía renovable?",
+     "g": [
+      [
+       "Renovable",
+       [
+        "☀️ sol",
+        "viento",
+        "agua de un río",
+        "biomasa"
+       ]
+      ],
+      [
+       "No renovable",
+       [
+        "petróleo",
+        "carbón",
+        "gas natural",
+        "uranio"
+       ]
+      ]
+     ],
+     "e": "Las renovables no se agotan. El petróleo, el carbón, el gas y el uranio, sí."
     }
    ]
   },
@@ -1886,6 +2273,33 @@
       "los globos"
      ],
      "e": "Los gases de efecto invernadero atrapan el calor como el techo de un invernadero."
+    },
+    {
+     "t": "sort",
+     "q": "¿Ayuda o perjudica al clima?",
+     "g": [
+      [
+       "Ayuda",
+       [
+        "ir en bici",
+        "apagar las luces",
+        "plantar árboles",
+        "usar energía solar",
+        "comprar cosas de cerca"
+       ]
+      ],
+      [
+       "Perjudica",
+       [
+        "ir en coche a todo",
+        "dejar la luz puesta",
+        "talar bosques",
+        "quemar carbón",
+        "malgastar comida"
+       ]
+      ]
+     ],
+     "e": "Ahorrar energía y movernos sin contaminar reduce los gases que calientan el planeta."
     }
    ]
   },
@@ -1998,6 +2412,40 @@
      "q": "Un brik de zumo va al contenedor amarillo.",
      "a": true,
      "e": "Verdadero. Los briks son envases y van al contenedor amarillo, como latas y plásticos."
+    },
+    {
+     "t": "sort",
+     "q": "¿A qué contenedor va?",
+     "g": [
+      [
+       "🟡 Amarillo",
+       [
+        "botella de plástico",
+        "lata de refresco",
+        "brik de leche",
+        "bolsa de plástico"
+       ]
+      ],
+      [
+       "🔵 Azul",
+       [
+        "periódico",
+        "caja de cartón",
+        "cuaderno viejo",
+        "folleto de papel"
+       ]
+      ],
+      [
+       "🟢 Verde",
+       [
+        "botella de vidrio",
+        "tarro de mermelada",
+        "bote de cristal",
+        "frasco de colonia"
+       ]
+      ]
+     ],
+     "e": "Al amarillo van los envases de plástico, latas y briks; al azul, papel y cartón; al verde, vidrio."
     }
    ]
   },

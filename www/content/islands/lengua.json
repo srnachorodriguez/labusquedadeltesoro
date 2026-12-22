@@ -688,6 +688,35 @@
       "te"
      ],
      "e": "pa-que-te"
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué falta: c o qu?",
+     "g": [
+      [
+       "c",
+       [
+        "_asa",
+        "_una",
+        "_ometa",
+        "_uchara",
+        "_aracol",
+        "_olegio"
+       ]
+      ],
+      [
+       "qu",
+       [
+        "_eso",
+        "pe_eño",
+        "mos_ito",
+        "_ince",
+        "es_ina",
+        "par_e"
+       ]
+      ]
+     ],
+     "e": "Con «c» se escribe ca, co, cu. Con «qu» se escribe que, qui."
     }
    ]
   },
@@ -904,6 +933,35 @@
       "pisarra"
      ],
      "e": "Pizarra se escribe con z."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué falta: z o c?",
+     "g": [
+      [
+       "z",
+       [
+        "_apato",
+        "_orro",
+        "_umo",
+        "man_ana",
+        "bra_o",
+        "_anahoria"
+       ]
+      ],
+      [
+       "c",
+       [
+        "_ebra",
+        "_ine",
+        "_ielo",
+        "_ena",
+        "_iudad",
+        "_ereza"
+       ]
+      ]
+     ],
+     "e": "Se escribe za, zo, zu con «z», y ce, ci con «c»."
     }
    ]
   },
@@ -1125,6 +1183,35 @@
      ],
      "pic": "🐢",
      "e": "Tortuga: ga con g."
+    },
+    {
+     "t": "sort",
+     "q": "¿Cómo suena la g?",
+     "g": [
+      [
+       "Suave, como gato",
+       [
+        "gorro",
+        "gusano",
+        "guitarra",
+        "amigo",
+        "guisante",
+        "regalo"
+       ]
+      ],
+      [
+       "Fuerte, como jirafa",
+       [
+        "gente",
+        "gigante",
+        "girasol",
+        "gemelo",
+        "página",
+        "colegio"
+       ]
+      ]
+     ],
+     "e": "La «g» suena suave en ga, go, gu, gue, gui. Suena fuerte, como la jota, en ge, gi."
     }
    ]
   },
@@ -1397,6 +1484,35 @@
       "tamién"
      ],
      "e": "Antes de b, m: también."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué falta: m o n?",
+     "g": [
+      [
+       "m",
+       [
+        "ca_pana",
+        "ta_bor",
+        "bo_billa",
+        "so_brero",
+        "tie_po",
+        "bo_bero"
+       ]
+      ],
+      [
+       "n",
+       [
+        "ma_zana",
+        "la_cha",
+        "mo_taña",
+        "ve_tana",
+        "ma_ta",
+        "pi_tura"
+       ]
+      ]
+     ],
+     "e": "Antes de «p» y «b» se escribe «m». Antes de las demás consonantes, «n»."
     }
    ]
   },
@@ -1671,6 +1787,35 @@
      ],
      "pic": "🌹",
      "e": "Nunca empieza una palabra por rr."
+    },
+    {
+     "t": "sort",
+     "q": "¿Cómo suena la r?",
+     "g": [
+      [
+       "Fuerte",
+       [
+        "rosa",
+        "perro",
+        "ratón",
+        "torre",
+        "risa",
+        "carro"
+       ]
+      ],
+      [
+       "Suave",
+       [
+        "pera",
+        "cara",
+        "loro",
+        "toro",
+        "tijera",
+        "arena"
+       ]
+      ]
+     ],
+     "e": "La «r» suena fuerte al principio de palabra y cuando se escribe «rr». Entre vocales, una sola «r» suena suave."
     }
    ]
   },
@@ -2044,6 +2189,35 @@
      "q": "«Lápices» es el plural de «lápiz».",
      "a": true,
      "e": "Sí: la z cambia a c y se añade -es."
+    },
+    {
+     "t": "sort",
+     "q": "¿Una cosa o varias?",
+     "g": [
+      [
+       "Singular",
+       [
+        "gato",
+        "flor",
+        "pez",
+        "barco",
+        "luz",
+        "tambor"
+       ]
+      ],
+      [
+       "Plural",
+       [
+        "casas",
+        "árboles",
+        "lápices",
+        "loros",
+        "canciones",
+        "mapas"
+       ]
+      ]
+     ],
+     "e": "El singular nombra una sola cosa. El plural nombra varias y termina en -s o en -es."
     }
    ]
   },
@@ -2251,6 +2425,35 @@
       ]
      ],
      "e": "niño-niña, tigre-tigresa, poeta-poetisa, perro-perra."
+    },
+    {
+     "t": "sort",
+     "q": "Reparte las palabras",
+     "g": [
+      [
+       "Masculino",
+       [
+        "león",
+        "caballo",
+        "profesor",
+        "gallo",
+        "barco",
+        "zapato"
+       ]
+      ],
+      [
+       "Femenino",
+       [
+        "yegua",
+        "vaca",
+        "gata",
+        "isla",
+        "maestra",
+        "ventana"
+       ]
+      ]
+     ],
+     "e": "Con las masculinas decimos «el» y con las femeninas decimos «la»."
     }
    ]
   },
@@ -2414,6 +2617,35 @@
       "ventana"
      ],
      "e": "Feliz dice cómo es algo: es un adjetivo."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué clase de nombre es?",
+     "g": [
+      [
+       "Nombre común",
+       [
+        "niña",
+        "perro",
+        "playa",
+        "mesa",
+        "ciudad",
+        "río"
+       ]
+      ],
+      [
+       "Nombre propio",
+       [
+        "Aitana",
+        "Sevilla",
+        "Toby",
+        "Cádiz",
+        "Pablo",
+        "Doñana"
+       ]
+      ]
+     ],
+     "e": "Los nombres propios nombran a uno en concreto y se escriben con mayúscula."
     }
    ]
   },
@@ -2594,6 +2826,35 @@
      "q": "«Correr» es un adjetivo.",
      "a": false,
      "e": "No, correr es una acción: un verbo."
+    },
+    {
+     "t": "sort",
+     "q": "¿Nombre o adjetivo?",
+     "g": [
+      [
+       "Nombre",
+       [
+        "mesa",
+        "perro",
+        "barco",
+        "playa",
+        "flor",
+        "libro"
+       ]
+      ],
+      [
+       "Adjetivo",
+       [
+        "suave",
+        "simpático",
+        "redondo",
+        "divertido",
+        "pequeño",
+        "bonito"
+       ]
+      ]
+     ],
+     "e": "El adjetivo dice cómo es algo. El nombre dice qué es."
     }
    ]
   },
@@ -2808,6 +3069,40 @@
      "q": "«Bonito» es un verbo.",
      "a": false,
      "e": "No, bonito dice cómo es algo: es un adjetivo."
+    },
+    {
+     "t": "sort",
+     "q": "¿Cuándo pasa?",
+     "g": [
+      [
+       "Pasado (ayer)",
+       [
+        "comí",
+        "jugué",
+        "salté",
+        "dormí"
+       ]
+      ],
+      [
+       "Presente (ahora)",
+       [
+        "como",
+        "juego",
+        "salto",
+        "duermo"
+       ]
+      ],
+      [
+       "Futuro (mañana)",
+       [
+        "comeré",
+        "jugaré",
+        "saltaré",
+        "dormiré"
+       ]
+      ]
+     ],
+     "e": "El pasado ya pasó, el presente pasa ahora y el futuro pasará después."
     }
    ]
   },
@@ -3755,6 +4050,35 @@
       ]
      ],
      "e": "Son palabras de la misma familia."
+    },
+    {
+     "t": "sort",
+     "q": "¿Simple o compuesta?",
+     "g": [
+      [
+       "Simple",
+       [
+        "mesa",
+        "libro",
+        "puerta",
+        "sol",
+        "zapato",
+        "camisa"
+       ]
+      ],
+      [
+       "Compuesta",
+       [
+        "sacapuntas",
+        "girasol",
+        "paraguas",
+        "lavavajillas",
+        "abrelatas",
+        "rompecabezas"
+       ]
+      ]
+     ],
+     "e": "Las palabras compuestas se forman uniendo dos palabras: saca + puntas = sacapuntas."
     }
    ]
   },

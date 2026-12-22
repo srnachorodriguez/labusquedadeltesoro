@@ -21,6 +21,7 @@
         { "g": "neighbor", "n": 4, "min": 10, "max": 98 },
         { "g": "compare", "n": 4, "min": 10, "max": 99 },
         { "g": "evenodd", "n": 3, "max": 99 },
+        { "g": "parity", "n": 1, "max": 99 },
         { "g": "seq", "n": 3, "steps": [2, 5, 10], "max": 60, "round": true },
         { "g": "words", "n": 3, "min": 20, "max": 99 }
       ]
@@ -48,7 +49,8 @@
       "gen": [
         { "g": "seq", "n": 5, "steps": [2, 5, 10, 100], "min": 0, "max": 500, "round": true, "down": true },
         { "g": "double", "n": 5, "max": 50 },
-        { "g": "evenodd", "n": 3, "min": 100, "max": 999 }
+        { "g": "evenodd", "n": 3, "min": 100, "max": 999 },
+        { "g": "parity", "n": 1, "min": 100, "max": 999 }
       ],
       "items": [
         { "q": "¿Qué número es la mitad de 100?", "a": "50", "o": ["20", "10"], "e": "50 + 50 = 100." },
@@ -206,7 +208,8 @@
       "id": "mat-med-1", "zone": "med", "title": "El reloj", "emoji": "⏰",
       "reading": { "kind": "ficha", "title": "Cómo leer el reloj", "emoji": "📘", "text": "La aguja corta marca las horas. La aguja larga marca los minutos.\nSi la larga está en el 12: en punto.\nSi la larga está en el 6: y media.\nSi la larga está en el 3: y cuarto.\nSi la larga está en el 9: menos cuarto.\nUna hora tiene 60 minutos y un día tiene 24 horas." },
       "gen": [
-        { "g": "clock", "n": 8, "modes": ["oclock", "half", "quarter", "quarterto"] },
+        { "g": "clock", "n": 5, "modes": ["oclock", "half", "quarter", "quarterto"] },
+        { "g": "setclock", "n": 5, "modes": ["oclock", "half", "quarter", "quarterto"] },
         { "g": "digital", "n": 3 }
       ],
       "items": [
@@ -220,7 +223,8 @@
       "id": "mat-med-2", "zone": "med", "title": "Monedas y billetes", "emoji": "💶",
       "reading": { "kind": "ficha", "title": "El euro", "emoji": "📘", "text": "Nuestra moneda es el euro (€).\nUn euro tiene 100 céntimos.\nHay monedas de 1, 2, 5, 10, 20 y 50 céntimos, y de 1 y 2 euros.\nHay billetes de 5, 10, 20, 50, 100, 200 y 500 euros.\nDos monedas de 50 céntimos son 1 euro." },
       "gen": [
-        { "g": "coins", "n": 8, "values": [200, 100, 50, 20, 10, 5, 2, 1] },
+        { "g": "coins", "n": 4, "values": [200, 100, 50, 20, 10, 5, 2, 1] },
+        { "g": "pay", "n": 5 },
         { "g": "change", "n": 4 }
       ],
       "items": [

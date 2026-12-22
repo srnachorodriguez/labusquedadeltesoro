@@ -4193,6 +4193,32 @@
      "e": "I like bananas.",
      "sayAfter": "I like bananas.",
      "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "Food or drinks?",
+     "g": [
+      [
+       "🍽️ Food",
+       [
+        "bread",
+        "apple",
+        "cheese",
+        "egg",
+        "banana"
+       ]
+      ],
+      [
+       "🥤 Drinks",
+       [
+        "water",
+        "milk",
+        "orange juice",
+        "lemonade"
+       ]
+      ]
+     ],
+     "e": "Food es comida y drinks son bebidas."
     }
    ]
   },

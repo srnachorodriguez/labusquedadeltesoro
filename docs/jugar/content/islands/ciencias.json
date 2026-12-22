@@ -30,7 +30,8 @@
         { "q": "¿Qué necesita una planta para vivir?", "a": "Agua, luz y aire", "o": ["Chocolate", "Oscuridad total"], "wide": true, "e": "Las plantas necesitan agua, luz del sol, aire y tierra." },
         { "q": "Cuando un ser vivo tiene hijos decimos que…", "a": "se reproduce", "o": ["se alimenta", "respira"], "e": "Tener hijos o crías es reproducirse." },
         { "q": "¿Cuál de estos NO es un ser vivo?", "a": "La nube", "o": ["La ballena", "El trigo"], "pic": "☁️", "e": "La nube está hecha de gotitas de agua: es inerte." },
-        { "q": "¿Qué es un ser vivo de estos?", "a": "Una persona", "o": ["Una mochila", "Un reloj"], "e": "Las personas somos seres vivos." }
+        { "q": "¿Qué es un ser vivo de estos?", "a": "Una persona", "o": ["Una mochila", "Un reloj"], "e": "Las personas somos seres vivos." },
+        {"t": "sort", "q": "¿Está vivo?", "g": [["Ser vivo", ["🐶 perro", "🌳 árbol", "🐟 pez", "🌻 girasol", "🐜 hormiga", "👧 niña"]], ["Ser inerte", ["💧 agua", "🔑 llave", "🚲 bici", "⛰️ roca", "📚 libro", "⚽ pelota"]]], "e": "Los seres vivos nacen, se alimentan, crecen, se reproducen y mueren. Los inertes, no."}
       ]
     },
     {
@@ -52,7 +53,8 @@
         { "t": "tf", "q": "Los mamíferos toman leche de su madre cuando son pequeños.", "a": true, "e": "Sí, por eso se llaman mamíferos." },
         { "t": "match", "q": "Une cada animal con su grupo", "p": [["🐄 Vaca", "mamífero"], ["🦅 Águila", "ave"], ["🐍 Serpiente", "reptil"], ["🦈 Tiburón", "pez"]], "e": "Vaca-mamífero, águila-ave, serpiente-reptil, tiburón-pez." },
         { "t": "match", "q": "Une cada grupo con su piel", "p": [["mamíferos", "pelo"], ["aves", "plumas"], ["peces", "escamas"], ["anfibios", "piel húmeda"]], "e": "Cada grupo tiene un tipo de piel." },
-        { "q": "¿Qué animal nace de un huevo?", "a": "la gallina", "o": ["el gato", "el caballo"], "pic": "🐔", "e": "Las aves nacen de huevos." }
+        { "q": "¿Qué animal nace de un huevo?", "a": "la gallina", "o": ["el gato", "el caballo"], "pic": "🐔", "e": "Las aves nacen de huevos." },
+        {"t": "sort", "q": "¿De qué grupo es cada animal?", "g": [["Mamíferos", ["🐶 perro", "🐋 ballena", "🦇 murciélago", "🐄 vaca"]], ["Aves", ["🐔 gallina", "🦉 búho", "🐧 pingüino", "🦆 pato"]], ["Peces", ["sardina", "🦈 tiburón", "atún", "salmón"]]], "e": "Los mamíferos toman leche de su madre, las aves tienen plumas y los peces respiran por branquias."}
       ]
     },
     {
@@ -73,7 +75,8 @@
         { "t": "tf", "q": "La araña es un insecto.", "a": false, "pic": "🕷️", "e": "No: tiene 8 patas, y los insectos tienen 6." },
         { "t": "tf", "q": "Las medusas no tienen huesos.", "a": true, "pic": "🌊", "e": "Sí, las medusas son invertebrados de cuerpo blando." },
         { "t": "match", "q": "Une: ¿vertebrado o invertebrado?", "p": [["🐞 Mariquita", "invertebrado"], ["🦊 Zorro", "vertebrado"], ["🐌 Caracol", "invertebrado "], ["🐊 Cocodrilo", "vertebrado "]], "e": "Mariquita y caracol no tienen huesos; zorro y cocodrilo sí." },
-        { "q": "¿Qué insecto ayuda a las plantas llevando el polen de flor en flor?", "a": "la abeja", "o": ["la cucaracha", "el mosquito"], "e": "Las abejas polinizan las flores." }
+        { "q": "¿Qué insecto ayuda a las plantas llevando el polen de flor en flor?", "a": "la abeja", "o": ["la cucaracha", "el mosquito"], "e": "Las abejas polinizan las flores." },
+        {"t": "sort", "q": "¿Es un insecto?", "g": [["Insecto", ["🐜 hormiga", "🐝 abeja", "🦋 mariposa", "🐞 mariquita", "🦗 grillo"]], ["No es insecto", ["🐌 caracol", "🕷️ araña", "🐙 pulpo", "🦀 cangrejo", "lombriz"]]], "e": "Los insectos tienen 6 patas. Las arañas tienen 8, y el caracol o el pulpo tienen el cuerpo blando."}
       ]
     },
     {
@@ -93,7 +96,8 @@
         { "q": "¿Cómo se desplaza el delfín?", "a": "nada", "o": ["vuela", "anda"], "pic": "🐬", "e": "El delfín nada en el mar." },
         { "t": "match", "q": "Une cada animal con lo que come", "p": [["🐼 Panda", "bambú"], ["🐦 Gorrión", "semillas"], ["🐱 Gato", "pescado"], ["🐝 Abeja", "néctar"]], "e": "Cada animal tiene su alimento favorito." },
         { "t": "tf", "q": "Los animales herbívoros comen carne.", "a": false, "e": "No, los herbívoros solo comen plantas." },
-        { "t": "tf", "q": "La gallina es omnívora: come semillas y también gusanos.", "a": true, "pic": "🐔", "e": "Sí, come de todo." }
+        { "t": "tf", "q": "La gallina es omnívora: come semillas y también gusanos.", "a": true, "pic": "🐔", "e": "Sí, come de todo." },
+        {"t": "sort", "q": "¿Qué comen?", "g": [["Herbívoro", ["🐄 vaca", "🐰 conejo", "🐴 caballo", "🦒 jirafa"]], ["Carnívoro", ["🦁 león", "🐺 lobo", "🦅 águila", "🦈 tiburón"]], ["Omnívoro", ["🐻 oso", "🐷 cerdo", "🐔 gallina", "👧 personas"]]], "e": "Los herbívoros comen plantas, los carnívoros comen otros animales y los omnívoros comen de todo."}
       ]
     },
     {
@@ -148,7 +152,8 @@
         { "t": "match", "q": "Une cada parte con su lugar", "p": [["codo", "brazo"], ["rodilla", "pierna"], ["muñeca", "mano"], ["tobillo", "pie"]], "e": "Son articulaciones." },
         { "t": "tf", "q": "El corazón está en la cabeza.", "a": false, "e": "No, está en el pecho, en el tronco." },
         { "t": "tf", "q": "Las costillas protegen el corazón y los pulmones.", "a": true, "e": "Sí, forman una especie de jaula protectora." },
-        { "t": "num", "q": "¿Cuántos dedos tenemos en total en las dos manos?", "a": 10, "pic": "🙌", "e": "5 + 5 = 10 dedos." }
+        { "t": "num", "q": "¿Cuántos dedos tenemos en total en las dos manos?", "a": 10, "pic": "🙌", "e": "5 + 5 = 10 dedos." },
+        {"t": "sort", "q": "¿En qué parte del cuerpo está?", "g": [["Cabeza", ["👃 nariz", "👂 oreja", "👄 boca", "ojos"]], ["Brazo", ["✋ mano", "codo", "muñeca", "dedo pulgar"]], ["Pierna", ["🦶 pie", "rodilla", "tobillo", "muslo"]]], "e": "La cara está en la cabeza, los brazos son las extremidades superiores y las piernas, las inferiores."}
       ]
     },
     {
@@ -169,7 +174,8 @@
         { "t": "tf", "q": "Hay que mirar directamente al sol para ver mejor.", "a": false, "pic": "☀️", "e": "¡Nunca! Mirar al sol daña los ojos." },
         { "t": "tf", "q": "Escuchar música muy alta puede dañar los oídos.", "a": true, "pic": "🔊", "e": "Sí, hay que cuidar los oídos con volúmenes moderados." },
         { "t": "num", "q": "¿Cuántos sentidos tenemos?", "a": 5, "e": "Vista, oído, olfato, gusto y tacto." },
-        { "q": "Las personas ciegas leen con el tacto usando el sistema…", "a": "braille", "o": ["morse", "piano"], "e": "El braille son puntitos en relieve que se leen con los dedos." }
+        { "q": "Las personas ciegas leen con el tacto usando el sistema…", "a": "braille", "o": ["morse", "piano"], "e": "El braille son puntitos en relieve que se leen con los dedos." },
+        {"t": "sort", "q": "¿Con qué sentido lo notas mejor?", "g": [["👀 Vista", ["un arcoíris", "el color del mar", "un dibujo", "una foto"]], ["👂 Oído", ["una canción", "un trueno", "una campana", "un ladrido"]], ["👃 Olfato", ["un perfume", "el olor a humo", "el aroma de una flor", "el olor a pan"]]], "e": "Vemos los colores con los ojos, oímos los sonidos con los oídos y olemos con la nariz."}
       ]
     },
     {
@@ -189,7 +195,8 @@
         { "t": "tf", "q": "Es bueno ir al médico para las revisiones aunque no estemos enfermos.", "a": true, "pic": "🩺", "e": "Sí, el pediatra comprueba que crecemos bien." },
         { "t": "tf", "q": "Si estamos resfriados, es mejor toser sobre las manos de un amigo.", "a": false, "e": "¡No! Tosemos en el codo para no contagiar." },
         { "t": "match", "q": "Une cada hábito con su objetivo", "p": [["cepillarse los dientes", "evitar caries"], ["lavarse las manos", "quitar microbios"], ["dormir bien", "descansar"], ["hacer deporte", "estar fuerte"]], "e": "Cada hábito cuida una parte de nuestra salud." },
-        { "q": "¿Qué llevamos para protegernos del sol en la playa?", "a": "Crema, gorra y agua", "o": ["Un abrigo", "Nada"], "wide": true, "pic": "🏖️", "e": "El sol fuerte de Andalucía quema: crema, gorra y beber agua." }
+        { "q": "¿Qué llevamos para protegernos del sol en la playa?", "a": "Crema, gorra y agua", "o": ["Un abrigo", "Nada"], "wide": true, "pic": "🏖️", "e": "El sol fuerte de Andalucía quema: crema, gorra y beber agua." },
+        {"t": "sort", "q": "¿Es bueno para la salud?", "g": [["Hábito sano", ["comer fruta", "beber agua", "dormir 10 horas", "hacer deporte", "lavarme los dientes", "comer verdura"]], ["No es sano", ["comer muchos dulces", "dormir muy poco", "no moverme nunca", "no lavarme las manos", "no desayunar", "beber mucho refresco"]]], "e": "Comer variado, moverse, lavarse y dormir bien nos mantiene sanos."}
       ]
     },
     {
@@ -222,7 +229,8 @@
         { "t": "tf", "q": "Una ducha corta gasta menos agua que un baño.", "a": true, "pic": "🚿", "e": "Sí, la ducha ahorra mucha agua." },
         { "t": "tf", "q": "Podemos beber agua del mar sin problema.", "a": false, "e": "No, el agua salada nos da más sed y nos sienta mal." },
         { "t": "match", "q": "Une cada cosa con su estado", "p": [["nieve", "sólido"], ["lluvia", "líquido"], ["vaho", "gaseoso"]], "e": "Nieve sólida, lluvia líquida y vaho gaseoso." },
-        { "q": "¿Qué río pasa por Sevilla y Córdoba?", "a": "el Guadalquivir", "o": ["el Ebro", "el Támesis"], "e": "El Guadalquivir es el río más importante de Andalucía." }
+        { "q": "¿Qué río pasa por Sevilla y Córdoba?", "a": "el Guadalquivir", "o": ["el Ebro", "el Támesis"], "e": "El Guadalquivir es el río más importante de Andalucía." },
+        {"t": "sort", "q": "¿En qué estado está el agua?", "g": [["🧊 Sólido", ["un cubito de hielo", "un muñeco de nieve", "el granizo", "un glaciar"]], ["💧 Líquido", ["la lluvia", "un río", "el mar", "el agua del grifo"]]], "e": "El hielo y la nieve son agua sólida. El agua de ríos y mares es líquida. El vapor es gas."}
       ]
     },
     {
@@ -262,7 +270,8 @@
         { "t": "tf", "q": "La Luna tiene luz propia como el Sol.", "a": false, "e": "No, la Luna refleja la luz del Sol." },
         { "t": "tf", "q": "Los astronautas han pisado la Luna.", "a": true, "pic": "👩‍🚀", "e": "Sí, por primera vez en 1969." },
         { "t": "tf", "q": "Una cometa vuela gracias al viento.", "a": true, "pic": "🪁", "e": "Sí, el viento empuja la cometa." },
-        { "t": "match", "q": "Une cada momento con lo que vemos", "p": [["día", "Sol"], ["noche", "Luna y estrellas"], ["amanecer", "el Sol sale"], ["atardecer", "el Sol se pone"]], "e": "El cielo cambia a lo largo del día." }
+        { "t": "match", "q": "Une cada momento con lo que vemos", "p": [["día", "Sol"], ["noche", "Luna y estrellas"], ["amanecer", "el Sol sale"], ["atardecer", "el Sol se pone"]], "e": "El cielo cambia a lo largo del día." },
+        {"t": "sort", "q": "¿De día o de noche?", "g": [["☀️ De día", ["sale el Sol", "vamos al cole", "el cielo está azul", "comemos a mediodía"]], ["🌙 De noche", ["se ven las estrellas", "sale el búho", "dormimos", "el cielo está negro"]]], "e": "De día nos ilumina el Sol. De noche está oscuro y se ven las estrellas."}
       ]
     },
     {
@@ -282,7 +291,8 @@
         { "t": "order", "q": "Ordena alfabéticamente estas provincias", "a": ["Almería", "Cádiz", "Córdoba", "Granada"], "sep": "  ", "e": "Almería, Cádiz, Córdoba y Granada." },
         { "t": "order", "q": "Ordena alfabéticamente estas provincias", "a": ["Huelva", "Jaén", "Málaga", "Sevilla"], "sep": "  ", "e": "Huelva, Jaén, Málaga y Sevilla." },
         { "t": "tf", "q": "Andalucía es una comunidad autónoma de España.", "a": true, "e": "Sí, es una de las 17 comunidades autónomas." },
-        { "t": "tf", "q": "Granada tiene costa en el mar Mediterráneo.", "a": true, "e": "Sí, la Costa Tropical está en Granada." }
+        { "t": "tf", "q": "Granada tiene costa en el mar Mediterráneo.", "a": true, "e": "Sí, la Costa Tropical está en Granada." },
+        {"t": "sort", "q": "¿Tiene mar esta provincia?", "g": [["🏖️ Con costa", ["Málaga", "Cádiz", "Huelva", "Almería", "Granada"]], ["⛰️ Sin costa", ["Sevilla", "Córdoba", "Jaén"]]], "e": "Sevilla, Córdoba y Jaén no tienen costa. Las otras cinco provincias andaluzas, sí."}
       ]
     },
     {
@@ -391,7 +401,8 @@
         { "t": "tf", "q": "Podemos jugar a la pelota en la carretera.", "a": false, "e": "¡No! Es muy peligroso. Jugamos en el parque o en el patio." },
         { "t": "tf", "q": "Los niños pequeños deben ir en sillita en el coche.", "a": true, "e": "Sí, en una silla adecuada a su tamaño." },
         { "t": "tf", "q": "Las papeleras sirven para tirar la basura y mantener limpia la calle.", "a": true, "e": "Sí, una ciudad limpia es de todos." },
-        { "t": "match", "q": "Une cada color del semáforo", "p": [["rojo", "parar"], ["verde", "pasar"], ["ámbar", "precaución"]], "e": "El semáforo regula el tráfico." }
+        { "t": "match", "q": "Une cada color del semáforo", "p": [["rojo", "parar"], ["verde", "pasar"], ["ámbar", "precaución"]], "e": "El semáforo regula el tráfico." },
+        {"t": "sort", "q": "¿Es seguro o peligroso?", "g": [["✅ Seguro", ["ir por la acera", "llevar casco en bici", "ponerme el cinturón", "mirar antes de cruzar", "cruzar en verde"]], ["⛔ Peligroso", ["cruzar en rojo", "jugar en la carretera", "ir en bici sin casco", "cruzar corriendo", "ir sin cinturón"]]], "e": "En la calle hay que ir por la acera, cruzar por el paso de cebra y llevar casco o cinturón."}
       ]
     },
     {
@@ -410,7 +421,8 @@
         { "q": "¿Qué podemos hacer con la ropa que ya no nos queda bien?", "a": "Donarla o dársela a otro niño", "o": ["Tirarla al mar", "Quemarla"], "wide": true, "e": "Así reutilizamos la ropa." },
         { "t": "tf", "q": "Tirar basura en la playa daña a los animales del mar.", "a": true, "pic": "🐢", "e": "Sí, las tortugas pueden confundir plásticos con comida." },
         { "t": "tf", "q": "Reciclar no sirve para nada.", "a": false, "e": "Reciclar ayuda a fabricar cosas nuevas sin gastar tanta naturaleza." },
-        { "t": "match", "q": "Une cada residuo con su contenedor", "p": [["🍾 Botella de vidrio", "verde"], ["🧃 Brick de zumo", "amarillo"], ["📒 Cuaderno viejo", "azul"], ["🍎 Corazón de manzana", "orgánico"]], "e": "¡Separar bien es fácil!" }
+        { "t": "match", "q": "Une cada residuo con su contenedor", "p": [["🍾 Botella de vidrio", "verde"], ["🧃 Brick de zumo", "amarillo"], ["📒 Cuaderno viejo", "azul"], ["🍎 Corazón de manzana", "orgánico"]], "e": "¡Separar bien es fácil!" },
+        {"t": "sort", "q": "¿A qué contenedor va?", "g": [["🟡 Amarillo", ["botella de plástico", "lata de refresco", "brik de leche", "bolsa de plástico"]], ["🔵 Azul", ["periódico", "caja de cartón", "cuaderno viejo", "folleto de papel"]], ["🟢 Verde", ["botella de vidrio", "tarro de mermelada", "bote de cristal", "frasco de colonia"]]], "e": "Al amarillo van los envases de plástico, latas y briks; al azul, papel y cartón; al verde, vidrio."}
       ]
     },
     {
@@ -430,7 +442,8 @@
         { "q": "¿Qué gran invento sirve para mover cosas rodando?", "a": "la rueda", "o": ["la cuchara", "el botón"], "pic": "🚲", "e": "La rueda es uno de los inventos más importantes." },
         { "t": "tf", "q": "Podemos meter los dedos en un enchufe.", "a": false, "pic": "🔌", "e": "¡Nunca! La electricidad es peligrosa." },
         { "t": "tf", "q": "El metal es un material duro.", "a": true, "e": "Sí, por eso se usa para hacer herramientas y coches." },
-        { "t": "match", "q": "Une cada objeto con su material", "p": [["🔑 Llave", "metal"], ["🧣 Bufanda", "lana"], ["📚 Libro", "papel"], ["🌳 Tronco", "madera"]], "e": "Cada objeto está hecho de un material." }
+        { "t": "match", "q": "Une cada objeto con su material", "p": [["🔑 Llave", "metal"], ["🧣 Bufanda", "lana"], ["📚 Libro", "papel"], ["🌳 Tronco", "madera"]], "e": "Cada objeto está hecho de un material." },
+        {"t": "sort", "q": "¿De qué está hecho?", "g": [["Madera", ["un tronco", "un lápiz", "una cuchara de palo", "una mesa de roble"]], ["Metal", ["una llave", "un clavo", "una moneda", "una lata"]], ["Vidrio", ["una bombilla", "una botella de cristal", "una lupa", "un espejo"]]], "e": "Cada objeto se fabrica con el material que mejor le va."}
       ]
     }
   ]

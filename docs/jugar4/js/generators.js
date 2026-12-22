@@ -3,6 +3,7 @@
 // Así hay variedad infinita sin escribir cada cuenta a mano.
 import { rand, pick, shuffle, uniq } from './util.js';
 import { words, euros, timeWords } from './numwords.js';
+import { pistaDe } from './pistas.js';
 
 const near = (a, spread, count = 3, min = 0) => {
   const s = new Set();
@@ -140,6 +141,11 @@ export const GEN = {
     const alt = uniq([timeWords(h % 12 + 1, m), timeWords(h, (m + 30) % 60), timeWords((h + 5) % 12 + 1, m), timeWords(h, m === 15 ? 45 : 15)]).filter(x => x !== a);
     return { t: 'clock', q: '¿Qué hora marca el reloj?', h, m, a, o: shuffle(alt).slice(0, 2), wide: true, e: `La aguja corta (horas) señala el ${m > 30 ? (h % 12) + 1 : h} y la larga (minutos) ${m === 0 ? 'el 12' : m === 30 ? 'el 6' : m === 15 ? 'el 3' : m === 45 ? 'el 9' : 'el ' + m / 5}. ${a}.` };
   },
+  /** Poner el reloj en hora moviendo las agujas. { modes } como en «clock» */
+  setclock(p) {
+    const { h, m, a, e } = GEN.clock(p);
+    return { t: 'setclock', q: 'Pon el reloj en hora', show: a, small: true, h, m, e };
+  },
   digital(p) {
     const h = rand(1, 12), m = pick(p.mins || [0, 15, 30, 45]);
     const a = timeWords(h, m);
@@ -152,6 +158,18 @@ export const GEN = {
     const sum = c.reduce((x, y) => x + y, 0);
     const alt = uniq([sum + pick(V), Math.max(1, sum - c[c.length - 1]), sum + 100, sum + 10].filter(x => x !== sum && x > 0)).slice(0, 2);
     return { t: 'coins', q: '¿Cuánto dinero hay?', coins: c, a: euros(sum), o: alt.map(euros), e: `${c.map(euros).join(' + ')} = ${euros(sum)}.` };
+  },
+  /** Pagar un precio con las monedas justas. { values, maxCoins } */
+  pay(p) {
+    const V = p.values || [200, 100, 50, 20, 10, 5];
+    const c = Array.from({ length: rand(2, p.maxCoins ?? 4) }, () => pick(V)).sort((a, b) => b - a), a = c.reduce((x, y) => x + y, 0);
+    const [name, pic] = pick(a <= 100 ? [['Un lápiz', '✏️'], ['Un plátano', '🍌'], ['Un caramelo', '🍬']] : a <= 400 ? [['Un helado', '🍦'], ['Un cuaderno', '📒'], ['Un bocadillo', '🥪']] : [['Un libro', '📚'], ['Una pelota', '⚽'], ['Un juego', '🎲']]);
+    return { t: 'pay', q: `${pic} ${name} cuesta ${euros(a)}. Paga con el dinero justo`, a, tray: V, e: `Una forma de pagarlo: ${c.map(euros).join(' + ')} = ${euros(a)}.` };
+  },
+  /** Clasificar números pares e impares. */
+  parity(p) {
+    const n = uniq(Array.from({ length: 30 }, () => rand(p.min ?? 1, p.max ?? 99)));
+    return { t: 'sort', q: 'Reparte los números', g: [['Pares', n.filter(x => x % 2 === 0).map(String)], ['Impares', n.filter(x => x % 2).map(String)]], e: 'Los pares terminan en 0, 2, 4, 6 u 8. Los impares, en 1, 3, 5, 7 o 9.' };
   },
   change(p) {
     const price = rand(1, 9) * 10 + (Math.random() < .5 ? 0 : 5);
@@ -273,6 +291,7 @@ Object.assign(GEN, {
       const o = uniq([`${d - k}/${d}`, `${k}/${d + 1}`, `${d}/${k}`, `${k + 1}/${d}`].filter(x => x !== `${k}/${d}`)).slice(0, 2);
       return { t: 'mc', q: '¿Qué fracción está coloreada?', picSvg: fracSvg(k, d), a: `${k}/${d}`, o, e: `Hay ${d} partes iguales (denominador) y ${k} coloreadas (numerador): ${k}/${d}.` };
     }
+    if (kind === 'paint') { const dd = pick([2, 3, 4, 5, 6, 8, 9, 10, 12].filter(x => x <= (p.maxd ?? 12))), kk = rand(1, dd - 1); return { t: 'paint', q: `Colorea ${fracWords(kk, dd)}`, show: `${kk}/${dd}`, k: kk, d: dd, e: `Hay ${dd} partes iguales y se colorean ${kk}: ${kk}/${dd}.` }; }
     if (kind === 'words') return { t: 'mc', q: '¿Cómo se lee esta fracción?', show: `${k}/${d}`, a: fracWords(k, d), o: uniq([d > 2 ? fracWords(k, d - 1) : fracWords(k, 3), fracWords(Math.min(k + 1, d - 1) === k ? 1 : k + 1, d)]).filter(x => x !== fracWords(k, d)).slice(0, 2), wide: true, e: `${k}/${d} se lee «${fracWords(k, d)}».` };
     if (kind === 'of') {
       const dd = pick([2, 3, 4, 5, 10]), kk = rand(1, dd - 1), n = dd * rand(2, 10);
@@ -355,5 +374,5 @@ Object.assign(GEN, {
 export function generate(spec) {
   const fn = GEN[spec.g];
   if (!fn) { console.warn('Generador desconocido', spec.g); return []; }
-  return Array.from({ length: spec.n ?? 4 }, () => fn(spec));
+  return Array.from({ length: spec.n ?? 4 }, () => { const q = fn(spec); return { ...q, hint: pistaDe(spec.g, q) }; });
 }

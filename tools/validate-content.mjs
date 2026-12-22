@@ -12,8 +12,8 @@ const read = p => JSON.parse(readFileSync(at(p)));
 const errors = [], warns = [];
 const m = read('content/manifest.json');
 const treasure = read(m.treasure), avatar = read(m.avatar), mascots = read(m.mascots);
-const TYPES = ['mc', 'tf', 'fill', 'order', 'match', 'num', 'clock', 'coins'];
-const GENS = ['add', 'sub', 'mul', 'mulsum', 'emojimul', 'missing', 'compare', 'place', 'words', 'seq', 'neighbor', 'evenodd', 'double', 'sortnums', 'round10', 'clock', 'digital', 'coins', 'change', 'shape', 'problem', 'place4', 'roundto', 'mulx', 'div', 'by10', 'frac', 'roman', 'ordinal', 'units', 'perim', 'chart', 'check'];
+const TYPES = ['mc', 'tf', 'fill', 'order', 'match', 'num', 'clock', 'coins', 'setclock', 'pay', 'paint', 'sort'];
+const GENS = ['add', 'sub', 'mul', 'mulsum', 'emojimul', 'missing', 'compare', 'place', 'words', 'seq', 'neighbor', 'evenodd', 'double', 'sortnums', 'round10', 'clock', 'digital', 'coins', 'change', 'shape', 'problem', 'place4', 'roundto', 'mulx', 'div', 'by10', 'frac', 'roman', 'ordinal', 'units', 'perim', 'chart', 'check', 'setclock', 'pay', 'parity'];
 const ids = new Set();
 let nLevels = 0, nItems = 0, nReadings = 0;
 for (const ref of m.islands) {
@@ -51,6 +51,16 @@ for (const ref of m.islands) {
       if (t === 'match') {
         if (!Array.isArray(it.p) || it.p.length < 2) errors.push(`${w}: relacionar necesita parejas`);
         else if (new Set(it.p.map(x => x[0])).size !== it.p.length) errors.push(`${w}: parejas repetidas a la izquierda`);
+      }
+      if (t === 'setclock' && !(it.h >= 1 && it.h <= 12 && it.m >= 0 && it.m < 60 && it.m % 5 === 0)) errors.push(`${w}: poner en hora necesita h (1-12) y m (de 5 en 5)`);
+      if (t === 'pay' && !(it.a > 0 && it.tray?.length)) errors.push(`${w}: pagar necesita a (céntimos) y tray (monedas)`);
+      if (t === 'paint' && !(it.k > 0 && it.k <= it.d && it.d <= 12)) errors.push(`${w}: colorear necesita k y d (hasta 12 partes)`);
+      if (t === 'sort') {
+        const g = it.g || [], all = g.flatMap(x => x[1] || []), per = it.per ?? (g.length > 2 ? 2 : 3);
+        if (g.length < 2 || g.length > 3) errors.push(`${w}: clasificar necesita 2 o 3 grupos`);
+        if (g.some(x => (x[1] || []).length < per)) errors.push(`${w}: cada grupo necesita al menos ${per} elementos`);
+        if (new Set(all).size !== all.length) errors.push(`${w}: hay un elemento repetido o en dos grupos`);
+        if (all.some(x => x.length > 24)) warns.push(`${w}: hay elementos muy largos para una tarjeta`);
       }
       if (t === 'fill' && !(it.show || '').includes('___')) warns.push(`${w}: completar sin hueco ___`);
     });

@@ -1,7 +1,7 @@
 {
   "info": "Índice del contenido. Para añadir una isla nueva: crea su JSON en content/islands/, añádela aquí y dale una posición en cada imagen de map.layouts (coordenadas en píxeles de la imagen; s = tamaño relativo de la isla, que sirve para colocar el cartel, las banderas, la zona táctil y el puerto del barco). Sube contentVersion. El progreso se guarda por id de nivel: nunca cambies los id existentes.",
-  "appVersion": "1.0.3",
-  "contentVersion": "2026.12.3",
+  "appVersion": "1.0.4",
+  "contentVersion": "2026.12.4",
   "mascots": "content/mascots.json",
   "avatar": "content/avatar.json",
   "treasure": "content/treasure.json",

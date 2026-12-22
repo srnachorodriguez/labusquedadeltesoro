@@ -13,8 +13,8 @@
   "apkUrl": "",
   "cache": "tesoro-",
   "version": {
-    "codigo": 5,
-    "nombre": "1.0.3"
+    "codigo": 6,
+    "nombre": "1.0.4"
   },
   "pagina": {
     "archivo": "segundo.html",

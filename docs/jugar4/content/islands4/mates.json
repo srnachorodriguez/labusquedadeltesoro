@@ -477,6 +477,14 @@
       "words"
      ],
      "maxd": 12
+    },
+    {
+     "g": "frac",
+     "n": 4,
+     "kinds": [
+      "paint"
+     ],
+     "maxd": 12
     }
    ]
   },
@@ -695,11 +703,21 @@
    "gen": [
     {
      "g": "clock",
-     "n": 4,
+     "n": 3,
      "modes": [
       "quarter",
       "quarterto",
       "five"
+     ]
+    },
+    {
+     "g": "setclock",
+     "n": 4,
+     "modes": [
+      "quarter",
+      "quarterto",
+      "five",
+      "half"
      ]
     },
     {
@@ -778,7 +796,7 @@
    "gen": [
     {
      "g": "coins",
-     "n": 4,
+     "n": 3,
      "values": [
       500,
       200,
@@ -786,6 +804,21 @@
       50,
       20,
       10
+     ],
+     "maxCoins": 5
+    },
+    {
+     "g": "pay",
+     "n": 4,
+     "values": [
+      1000,
+      500,
+      200,
+      100,
+      50,
+      20,
+      10,
+      5
      ],
      "maxCoins": 5
     },

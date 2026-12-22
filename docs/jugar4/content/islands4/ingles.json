@@ -800,6 +800,32 @@
      "e": "Andalusia Day is in February.",
      "sayAfter": "Andalusia Day is in February.",
      "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "Months or seasons?",
+     "g": [
+      [
+       "📅 Months",
+       [
+        "January",
+        "March",
+        "June",
+        "October",
+        "August"
+       ]
+      ],
+      [
+       "🍂 Seasons",
+       [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+       ]
+      ]
+     ],
+     "e": "Months son los meses y seasons son las estaciones."
     }
    ]
   },
@@ -4436,6 +4462,32 @@
      "e": "Gazpacho is a cold soup from Andalusia.",
      "sayAfter": "Gazpacho is a cold soup from Andalusia.",
      "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "Healthy or not so healthy?",
+     "g": [
+      [
+       "💚 Healthy",
+       [
+        "apples",
+        "vegetables",
+        "water",
+        "fish",
+        "fruit salad"
+       ]
+      ],
+      [
+       "🍭 Not so healthy",
+       [
+        "sweets",
+        "crisps",
+        "cola",
+        "doughnuts"
+       ]
+      ]
+     ],
+     "e": "Healthy es saludable. Los dulces y las patatas fritas, mejor solo de vez en cuando."
     }
    ]
   },
@@ -5312,6 +5364,31 @@
      "sayLang": "en",
      "wide": true,
      "e": "«What's the weather like?» pregunta qué tiempo hace."
+    },
+    {
+     "t": "sort",
+     "q": "Weather or clothes?",
+     "g": [
+      [
+       "⛅ Weather",
+       [
+        "sunny",
+        "rainy",
+        "windy",
+        "cloudy"
+       ]
+      ],
+      [
+       "👕 Clothes",
+       [
+        "coat",
+        "scarf",
+        "boots",
+        "hat"
+       ]
+      ]
+     ],
+     "e": "Weather es el tiempo que hace y clothes es la ropa."
     }
    ]
   },
