@@ -85,7 +85,7 @@ function question() {
   card.append(h('div', { class: 'ask' }, h('h2', {}, q.q), q.listen ? spkBtn([[q.en, 'en']], true) : null));
   if (q.pic) card.append(h('div', { class: 'pic', 'aria-hidden': 'true' }, q.pic));
   if (q.picSvg) card.append(h('div', { class: 'pic', svg: q.picSvg }));
-  if (q.show && !q.listen) {
+  if (q.show && !q.listen && !q.col) {
     const show = h('div', { class: 'show' + (q.en ? ' en' : ''), style: q.small || q.show.length > 22 ? 'font-size:clamp(22px,4.6vw,34px)' : '' });
     if (q.t === 'fill' || q.show.includes('___')) {
       const [a, b] = q.show.split('___');
@@ -235,6 +235,7 @@ const RENDER = {
     return h('div', { class: 'match' }, colL, colR);
   },
   num(q) {
+    if (q.col) return RENDER.column(q);
     let val = '';
     const out = h('div', { class: 'numout', 'aria-live': 'polite' }, '?');
     const set = v => { val = v.slice(0, 4); out.textContent = val || '?'; };
@@ -258,6 +259,57 @@ const RENDER = {
     // Cuentas largas: no hay tiempo límite, así que se anima a hacerlas en papel con calma
     const tip = q.paper ? h('p', { class: 'tip paper' }, '✏️ Truco: coge papel y lápiz, haz la cuenta con calma y luego escribe el resultado. ¡No hay prisa!') : null;
     return h('div', { style: 'display:grid;gap:14px;justify-items:center' }, out, pad, tip);
+  },
+  /** Suma en vertical: los números alineados por la derecha y un hueco para cada cifra del resultado. */
+  column(q) {
+    const sol = String(q.a), n = Math.max(sol.length, ...q.col.map(x => String(x).length));
+    const names = ['unidades', 'decenas', 'centenas', 'unidades de millar', 'decenas de millar'];
+    const vals = Array(n).fill('');
+    let cur = n - 1; // se empieza por las unidades
+    const sum = h('div', { class: 'colsum', role: 'group', 'aria-label': q.show, style: `--n:${n}` });
+    q.col.forEach((x, i) => {
+      sum.append(h('span', { class: 'sign', 'aria-hidden': 'true' }, i === q.col.length - 1 ? '+' : ''));
+      for (const c of String(x).padStart(n)) sum.append(h('span', { class: 'dg', 'aria-hidden': 'true' }, c.trim()));
+    });
+    sum.append(h('span', { class: 'rule', 'aria-hidden': 'true' }), h('span', { class: 'sign' }));
+    const cells = vals.map((_, i) => h('button', { class: 'cell', on: { click: () => { if (S.answered) return; sfx('tap'); cur = i; draw(); } } }));
+    sum.append(...cells);
+    let go = null;
+    const draw = () => {
+      cells.forEach((c, i) => {
+        c.textContent = vals[i];
+        c.classList.toggle('cur', i === cur);
+        c.setAttribute('aria-label', `${names[n - 1 - i]}: ${vals[i] || 'vacío'}`);
+      });
+      go.disabled = vals.includes('');
+    };
+    const pad = h('div', { class: 'pad' });
+    for (const k of ['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', '✓']) {
+      const b = h('button', { class: k === '✓' ? 'go' : '', 'aria-label': k === '⌫' ? 'Borrar' : k === '✓' ? 'Comprobar' : k, on: { click: () => {
+        if (S.answered) return;
+        sfx('tap');
+        if (k === '✓') {
+          const ok = vals.join('') === sol;
+          cells.forEach((c, i) => { c.classList.remove('cur'); c.classList.add(vals[i] === sol[i] ? 'ok' : 'ko'); c.disabled = true; });
+          pad.querySelectorAll('button').forEach(x => x.disabled = true);
+          return finish(ok, q, ok ? null : sol);
+        }
+        if (k === '⌫') {
+          if (!vals[cur] && cur < n - 1) cur++; // hueco vacío: borra la última cifra escrita, a su derecha
+          vals[cur] = '';
+        } else {
+          vals[cur] = k;
+          // pasa al siguiente hueco vacío hacia la izquierda; si no hay, se queda donde está
+          for (let i = cur - 1; i >= 0; i--) if (!vals[i]) { cur = i; break; }
+        }
+        draw();
+      } } }, k);
+      if (k === '✓') go = b;
+      pad.append(b);
+    }
+    draw();
+    const tip = h('p', { class: 'tip paper' }, q.paper ? '✏️ Empieza por las unidades, a la derecha, y no olvides sumar lo que te llevas. ¡No hay prisa!' : '✏️ Empieza por las unidades, a la derecha.');
+    return h('div', { class: 'colbox' }, sum, pad, tip);
   },
   clock(q) {
     const hA = ((q.h % 12) + q.m / 60) * 30, mA = q.m * 6;

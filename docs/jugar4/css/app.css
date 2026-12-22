@@ -240,6 +240,15 @@ button.pill:active{box-shadow:0 1px 0 rgba(0,20,45,.5)}
 .pad .go{background:linear-gradient(#5fd68a,#22a058);color:#fff;border-color:#16743d;box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 #0f5a2e}
 .numout{font:700 52px Fredoka,sans-serif;min-width:170px;min-height:78px;border-radius:18px;background:#fffdf7;color:#3a2410;border:4px solid var(--parch-line);display:grid;place-items:center;padding:0 18px;box-shadow:inset 0 3px 0 rgba(120,80,30,.12)}
 .numout.ok{border-color:var(--ok);background:#d8f5e3}.numout.ko{border-color:var(--bad);background:#ffe1d6}
+/* Suma en vertical, como en papel */
+.colsum{--c:54px;display:grid;grid-template-columns:calc(var(--c)*.8) repeat(var(--n),var(--c));gap:4px 8px;align-items:center;justify-items:center;margin-right:calc(var(--c)*.8);font:700 calc(var(--c)*.85)/1.05 Fredoka,sans-serif}
+.colbox{display:grid;gap:14px;justify-items:center;align-items:center}
+.colsum .sign{color:var(--coral)}
+.colsum .rule{grid-column:1/-1;width:100%;height:5px;border-radius:5px;background:currentColor;margin:2px 0 6px}
+.colsum .cell{width:var(--c);height:calc(var(--c)*1.15);min-width:0;min-height:0;padding:0;border-radius:14px;font:inherit;background:#fffdf7;color:#3a2410;border:3px dashed #b98a4a;box-shadow:none;opacity:1}
+.colsum .cell.cur{border:4px solid var(--coral);background:#fff3c2}
+.colsum .cell.ok{border:3px solid var(--ok);background:#d8f5e3}
+.colsum .cell.ko{border:3px solid var(--bad);background:#ffe1d6}
 .tip{background:rgba(255,255,255,.55);border:2px solid var(--parch-line);border-radius:16px;padding:10px 16px;max-width:62ch;font-weight:800;margin:0}
 .tip.good{background:#dcf6e5;border-color:#8fd6a8;color:#145c33}.tip.bad{background:#ffe8dd;border-color:#f3b49b;color:#8a3317}
 :root[data-theme=dark] .tip.good{background:#1d5a3a;color:#d8f5e3}:root[data-theme=dark] .tip.bad{background:#6b3220;color:#ffe6db}
@@ -539,6 +548,7 @@ button.chip:active{transform:scale(.95);box-shadow:inset 0 2px 3px rgba(0,0,0,.2
   .wrap.play .pad{grid-template-columns:repeat(3,100px);gap:14px}
   .wrap.play .pad button{font-size:38px;min-height:86px}
   .wrap.play .numout{font-size:64px;min-width:220px;min-height:96px}
+  .wrap.play .colsum{--c:76px}
   .wrap.play .match{max-width:760px;gap:16px}
   .wrap.play .match button{font-size:26px;min-height:80px}
   .wrap.play .sl{min-width:90px;min-height:82px;font-size:36px}
@@ -579,4 +589,14 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
 @media(max-height:620px){
   .qcard{min-height:0}
   .wrap.play .buddy .mascot{width:130px;height:130px}
+}
+/* Suma en vertical: tumbado, la cuenta va al lado del teclado; en móviles bajitos, todo algo más pequeño */
+@media(orientation:landscape){
+  .colbox{grid-template-columns:auto auto;gap:14px 40px}
+  .colbox .tip{grid-column:1/-1}
+}
+@media(max-height:700px){
+  .colsum{--c:44px}
+  .colbox .pad{gap:8px}
+  .colbox .pad button{min-height:52px;font-size:26px}
 }

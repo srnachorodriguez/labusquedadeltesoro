@@ -32,7 +32,9 @@ export const GEN = {
     let a, b, g = 0;
     do { a = rand(p.min ?? 10, p.max ?? 99); b = rand(p.min2 ?? p.min ?? 10, p.max2 ?? p.max ?? 99); }
     while ((a + b > (p.limit ?? 999) || !digitsOk(a, b, '+', p.carry)) && g++ < 300);
-    return { t: 'num', q: '¿Cuánto es?', show: `${a} + ${b}`, a: a + b, paper: !!p.carry || a + b >= 100, e: `${a} + ${b} = ${a + b}.${p.carry ? ' Recuerda sumar lo que te llevas.' : ''}` };
+    // En vertical, como en papel, salvo en los ejercicios de cálculo mental («mental»: true)
+    const col = !p.mental && a >= 10 && b >= 10 ? [a, b] : null;
+    return { t: 'num', q: '¿Cuánto es?', show: `${a} + ${b}`, col, a: a + b, paper: !!p.carry || a + b >= 100, e: `${a} + ${b} = ${a + b}.${p.carry ? ' Recuerda sumar lo que te llevas.' : ''}` };
   },
   sub(p) {
     let a, b, g = 0;
