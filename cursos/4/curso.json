@@ -13,8 +13,8 @@
   "apkUrl": "",
   "cache": "tesoro4-",
   "version": {
-    "codigo": 1,
-    "nombre": "1.0.0"
+    "codigo": 2,
+    "nombre": "1.0.1"
   },
   "pagina": {
     "archivo": "cuarto.html",

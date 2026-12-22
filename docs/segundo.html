@@ -65,7 +65,7 @@
       <img class="icon" src="img/icono.webp" alt="Icono de la app: Plumas, el loro pirata, con su cofre del tesoro">
       <h1>El tesoro pirata</h1>
       <span class="sub">2º de Primaria</span>
-      <a class="newver" href="#novedades">🎉 ¡Nueva versión <span class="ver">1.0.2</span>! Mira las novedades ›</a>
+      <a class="newver" href="#novedades">🎉 ¡Nueva versión <span class="ver">1.0.3</span>! Mira las novedades ›</a>
       <p class="lead">Una aventura pirata para aprender Lengua, Matemáticas, Naturaleza e Inglés navegando de isla en isla.</p>
       <a class="btn pri big" href="#descargar">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16l-5.7-5.7 1.4-1.4L11 12.2zM4 18h16v2H4z"/></svg>
@@ -90,7 +90,7 @@
           Jugar en iPhone o iPad
         </a>
         </div>
-        <div class="meta"><span class="pill">Versión <span id="ver">1.0.2</span></span><span class="pill">Unos 38 MB</span><span class="pill" data-os="android">Android 8 o superior</span><span class="pill" data-os="ios">iPhone y iPad con iOS 16.4 o superior</span></div>
+        <div class="meta"><span class="pill">Versión <span id="ver">1.0.3</span></span><span class="pill">Unos 38 MB</span><span class="pill" data-os="android">Android 8 o superior</span><span class="pill" data-os="ios">iPhone y iPad con iOS 16.4 o superior</span></div>
         <p class="note" data-os="android">🔄 ¿Ya la tenías? Descarga la nueva versión e instálala encima de la anterior: no se pierde el progreso. <a href="#novedades">Ver novedades</a>.</p>
         <p class="note" data-os="android">📱 Descárgala desde el móvil o la tablet donde vaya a jugar. Al instalarla, Android hará un par de preguntas de seguridad: <a href="#instalar">aquí te explicamos cada paso</a>.</p>
         <p class="note" data-os="ios">📱 En iPhone no se descarga ningún archivo: se añade a la pantalla de inicio desde Safari y funciona como una app, también sin internet. <a href="#iphone">Son tres pasos</a>.</p>
@@ -235,7 +235,15 @@
     <div class="card">
       <h2>🆕 Novedades</h2>
       <div class="release">
-        <h3>Versión 1.0.2 <small>diciembre de 2026</small></h3>
+        <h3>Versión 1.0.3 <small>diciembre de 2026</small></h3>
+        <ul>
+          <li><b>Sumas y restas en vertical, como en papel.</b> Los números se colocan uno encima de otro y debajo hay un hueco para cada cifra del resultado, empezando por las unidades.</li>
+          <li><b>Se ve en qué cifra está el fallo.</b> Al comprobar la cuenta, cada cifra se marca en verde o en rojo.</li>
+          <li><b>Icono nuevo.</b> El loro pirata sale ahora con su cofre del tesoro.</li>
+        </ul>
+        <p class="small">En Android, descarga la nueva versión e instálala encima: se mantiene todo el progreso. En iPhone se actualiza sola al abrirla con internet.</p>
+      </div>
+      <details class="release"><summary>Versión 1.0.2 <small>diciembre de 2026</small></summary>
         <ul>
           <li><b>Mejor en tablets en horizontal.</b> Cada isla tiene ahora su propio dibujo apaisado, así que con la tablet tumbada se ve el paisaje entero.</li>
           <li><b>Botón de altavoz en la bienvenida</b>, para escucharla también en el navegador y en iPhone.</li>
@@ -245,7 +253,7 @@
           <li><b>Dibujos que se ven en todos los móviles.</b> Los iconos que no aparecían en móviles y tablets antiguos se han cambiado, y el barco se ve mejor sobre el mar.</li>
         </ul>
         <p class="small">En Android, descarga la nueva versión e instálala encima: se mantiene todo el progreso. En iPhone se actualiza sola al abrirla con internet.</p>
-      </div>
+      </details>
       <details class="release"><summary>Versión 1.0.1 <small>21 de diciembre de 2026</small></summary>
         <ul>
           <li><b>Versión para iPhone y iPad.</b> Se juega desde Safari y se añade a la pantalla de inicio como una app, también sin internet. <a href="#iphone">Cómo tenerla</a>.</li>
@@ -317,7 +325,7 @@
     <p class="small">Tipografías Fredoka y Nunito (SIL Open Font License). Hecha con Capacitor.</p>
     <p>¿Os gusta la app? Podéis apoyar su desarrollo con un donativo.</p>
     <a class="btn paypal" id="paypal2" href="#" target="_blank" rel="noopener" aria-label="Donar con PayPal"><b>Pay</b><b class="pal">Pal</b> · Donar</a>
-    <p class="small">Versión <span class="ver">1.0.2</span> · <a href="privacidad.html">Política de privacidad</a></p>
+    <p class="small">Versión <span class="ver">1.0.3</span> · <a href="privacidad.html">Política de privacidad</a></p>
   </div>
 </footer>
   </div>
@@ -327,7 +335,7 @@
   // El archivo de descarga y la versión salen de cursos/N/curso.json: los pone tools/portada.mjs
   // auto:descarga
   const APK_URL = 'la-busqueda-del-tesoro.apk';
-  const VERSION = '1.0.2';
+  const VERSION = '1.0.3';
   // /auto
   // Donación: cámbiala aquí
   const PAYPAL_URL = 'https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES';

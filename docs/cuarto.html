@@ -65,6 +65,7 @@
       <img class="icon" src="img/icono4.webp" alt="Icono de la app: la nave espacial y el cofre del tesoro">
       <h1>El tesoro galáctico</h1>
       <span class="sub">4º de Primaria</span>
+      <a class="newver" href="#novedades">🎉 ¡Nueva versión <span class="ver">1.0.1</span>! Mira las novedades ›</a>
       <p class="lead">Un explorador espacial escondió su tesoro y repartió el mapa de las estrellas entre cinco planetas. Viaja en tu nave con tu compañero, supera los retos de cada planeta y reúne el mapa para encontrar el cofre.</p>
       <a class="btn pri big" href="#descargar">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16l-5.7-5.7 1.4-1.4L11 12.2zM4 18h16v2H4z"/></svg>
@@ -89,7 +90,8 @@
           Jugar en iPhone o iPad
         </a>
         </div>
-        <div class="meta"><span class="pill">Versión <span id="ver">1.0.0</span></span><span class="pill" data-os="android">Android 8 o superior</span><span class="pill" data-os="ios">iPhone y iPad con iOS 16.4 o superior</span></div>
+        <div class="meta"><span class="pill">Versión <span id="ver">1.0.1</span></span><span class="pill" data-os="android">Android 8 o superior</span><span class="pill" data-os="ios">iPhone y iPad con iOS 16.4 o superior</span></div>
+        <p class="note" data-os="android">🔄 ¿Ya la tenías? Descarga la nueva versión e instálala encima de la anterior: no se pierde el progreso. <a href="#novedades">Ver novedades</a>.</p>
         <p class="note" data-os="android">📱 Descárgala desde el móvil o la tablet donde vaya a jugar. <a href="#instalar">Aquí te explicamos cada paso</a>. El archivo se llama <i>la-busqueda-del-tesoro-4.apk</i>.</p>
         <p class="note" data-os="ios">📱 En iPhone no se descarga ningún archivo: se añade a la pantalla de inicio desde Safari y funciona como una app, también sin internet. <a href="#iphone">Son tres pasos</a>.</p>
         <p class="note warn" id="safari" hidden>⚠️ Estás viendo esta página dentro de otra app. Para añadirla a la pantalla de inicio, ábrela en <b>Safari</b>: toca el botón de compartir o los tres puntos y elige «Abrir en Safari».</p>
@@ -230,9 +232,16 @@
     <div class="card">
       <h2>🆕 Novedades</h2>
       <div class="release">
-        <h3>Versión 1.0.0 <small>diciembre de 2026</small></h3>
-        <p>Primera versión de la app de 4º: cinco planetas (Lengua, Matemáticas, Ciencias Naturales, Sociedad y Andalucía e Inglés), 119 niveles, más de 1.200 preguntas escritas y 119 fichas y lecturas con voz, 12 exploradores, 9 compañeros de viaje, amigos con QR, copia de seguridad y Zona de padres.</p>
+        <h3>Versión 1.0.1 <small>diciembre de 2026</small></h3>
+        <ul>
+          <li><b>Sumas y restas en vertical, como en papel.</b> Los números se colocan uno encima de otro y debajo hay un hueco para cada cifra del resultado, empezando por las unidades.</li>
+          <li><b>Se ve en qué cifra está el fallo.</b> Al comprobar la cuenta, cada cifra se marca en verde o en rojo.</li>
+        </ul>
+        <p class="small">En Android, descarga la nueva versión e instálala encima: se mantiene todo el progreso. En iPhone se actualiza sola al abrirla con internet.</p>
       </div>
+      <details class="release"><summary>Versión 1.0.0 <small>diciembre de 2026</small></summary>
+        <p>Primera versión de la app de 4º: cinco planetas (Lengua, Matemáticas, Ciencias Naturales, Sociedad y Andalucía e Inglés), 119 niveles, más de 1.200 preguntas escritas y 119 fichas y lecturas con voz, 12 exploradores, 9 compañeros de viaje, amigos con QR, copia de seguridad y Zona de padres.</p>
+      </details>
     </div>
   </section>
 
@@ -293,7 +302,7 @@
     <p class="small">Tipografías Fredoka y Nunito (SIL Open Font License). Hecha con Capacitor.</p>
     <p>¿Os gusta la app? Podéis apoyar su desarrollo con un donativo.</p>
     <a class="btn paypal" id="paypal2" href="#" target="_blank" rel="noopener" aria-label="Donar con PayPal"><b>Pay</b><b class="pal">Pal</b> · Donar</a>
-    <p class="small">Versión <span class="ver">1.0.0</span> · <a href="privacidad4.html">Política de privacidad</a></p>
+    <p class="small">Versión <span class="ver">1.0.1</span> · <a href="privacidad4.html">Política de privacidad</a></p>
   </div>
 </footer>
   </div>
@@ -303,7 +312,7 @@
   // El archivo de descarga y la versión salen de cursos/N/curso.json: los pone tools/portada.mjs
   // auto:descarga
   const APK_URL = 'la-busqueda-del-tesoro-4.apk';
-  const VERSION = '1.0.0';
+  const VERSION = '1.0.1';
   // /auto
   // Donación: cámbiala aquí
   const PAYPAL_URL = 'https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES';
