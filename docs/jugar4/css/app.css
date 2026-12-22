@@ -678,3 +678,14 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
   .wrap.play .coinbtn svg{zoom:1.25}
 }
 .endcard p:not(.tip){margin:0}
+/* Móvil: el reloj ocupa el ancho y las flechas van en las esquinas de abajo */
+@media(max-width:600px){
+  .clockrow{position:relative;justify-content:center;width:100%}
+  .clockrow > button{position:absolute;bottom:0;width:48px;height:48px;min-height:0;font-size:24px}
+  .clockrow > button:first-child{left:0}
+  .clockrow > button:last-child{right:0}
+  .pic.clockset svg{width:clamp(190px,60vw,250px)}
+  .tabs2{gap:8px}
+  .tabs2 button{font-size:16px;padding:4px 12px}
+}
+@media(min-width:601px){.clockset svg{width:clamp(210px,30vw,320px)}}

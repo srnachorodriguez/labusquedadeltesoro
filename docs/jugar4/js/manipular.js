@@ -14,8 +14,8 @@ const hand = (deg, len) => { const a = deg * Math.PI / 180; return `x2="${(100 +
 /** Reloj de agujas. sel: aguja elegida ('h' o 'm'), que se dibuja con un halo. */
 export function clockSvg(hh, m, sel = '') {
   let nums = '';
-  for (let i = 1; i <= 12; i++) { const a = (i * 30 - 90) * Math.PI / 180; nums += `<text x="${100 + Math.cos(a) * 70}" y="${100 + Math.sin(a) * 70 + 8}" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="22" fill="${INK}">${i}</text>`; }
-  const H = hand((hh % 12 + m / 60) * 30, 42), M = hand(m * 6, 64);
+  for (let i = 1; i <= 12; i++) { const a = (i * 30 - 90) * Math.PI / 180; nums += `<text x="${100 + Math.cos(a) * 76}" y="${100 + Math.sin(a) * 76 + 7}" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="20" fill="${INK}">${i}</text>`; }
+  const H = hand((hh % 12 + m / 60) * 30, 38), M = hand(m * 6, 60);
   const halo = sel ? `<line x1="100" y1="100" ${sel === 'h' ? H : M} stroke="#ffcf3a" stroke-width="20" stroke-linecap="round"/>` : '';
   return `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="94" fill="#fff" stroke="#ff5b47" stroke-width="10"/>${nums}${halo}
       <line x1="100" y1="100" ${H} stroke="${INK}" stroke-width="9" stroke-linecap="round"/>
@@ -27,8 +27,9 @@ export function clockSvg(hh, m, sel = '') {
 export function coinSvg(v) {
   if (v >= 500) return `<svg viewBox="0 0 120 64" width="110"><rect x="2" y="2" width="116" height="60" rx="8" fill="${v === 500 ? '#9aa8b0' : v === 1000 ? '#e08a7a' : '#7fb0e0'}" stroke="#555" stroke-width="3"/><text x="60" y="42" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="26" fill="${INK}">${v / 100} €</text></svg>`;
   const big = v >= 100, gold = v >= 10 && v < 100, r = 18 + Math.log2(v + 1) * 2.4;
-  const fill = big ? '#e8c25a' : gold ? '#f2c14e' : '#d9894a';
-  const ring = v === 200 ? '#b8c3cc' : v === 100 ? '#c9d1d8' : fill;
+  // 1 €: dorada por fuera y plateada por dentro; 2 €: al revés
+  const fill = v === 100 ? '#c9d1d8' : big ? '#e8c25a' : gold ? '#f2c14e' : '#d9894a';
+  const ring = v === 200 ? '#b8c3cc' : v === 100 ? '#e8c25a' : fill;
   const label = big ? `${v / 100}€` : `${v}c`;
   return `<svg viewBox="0 0 ${r * 2 + 8} ${r * 2 + 8}" width="${r * 2 + 8}"><circle cx="${r + 4}" cy="${r + 4}" r="${r}" fill="${ring}" stroke="#7a5a1a" stroke-width="2"/><circle cx="${r + 4}" cy="${r + 4}" r="${big ? r * .68 : r - 3}" fill="${fill}"/><text x="${r + 4}" y="${r + 10}" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="${r * .62}" fill="#3a2a00">${label}</text></svg>`;
 }
@@ -51,7 +52,7 @@ export const manipular = juego => ({
     let hh = q.h === 9 ? 3 : 9, m = 0, // las agujas empiezan separadas, para poder agarrar cualquiera
       sel = 'h', drag = false;
     const face = h('div', { class: 'pic clockset', role: 'img' });
-    const tabs = { h: h('button', { on: { click: () => choose('h') } }, 'Aguja corta: horas'), m: h('button', { on: { click: () => choose('m') } }, 'Aguja larga: minutos') };
+    const tabs = { h: h('button', { on: { click: () => choose('h') } }, 'Corta: horas'), m: h('button', { on: { click: () => choose('m') } }, 'Larga: minutos') };
     const draw = () => {
       face.innerHTML = clockSvg(hh, m, juego.done() ? '' : sel);
       face.setAttribute('aria-label', `La aguja corta está en las ${hh} y la larga en el minuto ${m}`);
