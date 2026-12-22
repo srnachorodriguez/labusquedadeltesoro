@@ -55,7 +55,3 @@ body.general{--ink:#40230d;--ink2:#6b4a2a;--wood:#c98f1d;--wood3:#7a4a0c;--deep:
 @media (max-width:980px){.general .ccards{grid-template-columns:1fr;max-width:640px;margin:0 auto}}
 @media (max-width:480px){.general .ccard{grid-template-columns:104px 1fr;gap:16px;padding:24px 16px}.general .ccard img{width:104px;height:104px;border-radius:24px}.general .ccard .tag{font-size:17px;padding:2px 12px}}
 @media (prefers-reduced-motion:reduce){.general .ccard{transition:none}}
-
-/* Contacto centrado, como los créditos */
-.general .contact{grid-template-columns:1fr;justify-items:center;text-align:center}
-.general .contact p{max-width:38em;margin:0 auto 16px;text-wrap:balance}
