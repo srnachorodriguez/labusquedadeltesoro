@@ -40,7 +40,8 @@ export const GEN = {
     let a, b, g = 0;
     do { a = rand(p.min ?? 20, p.max ?? 99); b = rand(p.min2 ?? 1, Math.min(a, p.max2 ?? a)); }
     while ((b >= a || !digitsOk(a, b, '-', p.carry)) && g++ < 300);
-    return { t: 'num', q: '¿Cuánto es?', show: `${a} − ${b}`, a: a - b, paper: !!p.carry || a >= 100, e: `${a} − ${b} = ${a - b}. Puedes comprobarlo sumando: ${a - b} + ${b} = ${a}.` };
+    const col = !p.mental && a >= 10 ? [a, b] : null;
+    return { t: 'num', q: '¿Cuánto es?', show: `${a} − ${b}`, col, op: '−', a: a - b, paper: !!p.carry || a >= 100, e: `${a} − ${b} = ${a - b}. Puedes comprobarlo sumando: ${a - b} + ${b} = ${a}.` };
   },
   mul(p) {
     const t = pick(p.tables || [2]), k = rand(p.from ?? 1, p.to ?? 10);

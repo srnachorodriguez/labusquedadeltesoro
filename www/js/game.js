@@ -260,18 +260,20 @@ const RENDER = {
     const tip = q.paper ? h('p', { class: 'tip paper' }, '✏️ Truco: coge papel y lápiz, haz la cuenta con calma y luego escribe el resultado. ¡No hay prisa!') : null;
     return h('div', { style: 'display:grid;gap:14px;justify-items:center' }, out, pad, tip);
   },
-  /** Suma en vertical: los números alineados por la derecha y un hueco para cada cifra del resultado. */
+  /** Suma o resta en vertical: los números alineados por la derecha y un hueco para cada cifra del resultado. */
   column(q) {
-    const sol = String(q.a), n = Math.max(sol.length, ...q.col.map(x => String(x).length));
+    const sol = String(q.a), n = sol.length, op = q.op || '+'; // n: huecos del resultado
+    const cols = Math.max(n, ...q.col.map(x => String(x).length));
     const names = ['unidades', 'decenas', 'centenas', 'unidades de millar', 'decenas de millar'];
     const vals = Array(n).fill('');
     let cur = n - 1; // se empieza por las unidades
-    const sum = h('div', { class: 'colsum', role: 'group', 'aria-label': q.show, style: `--n:${n}` });
+    const sum = h('div', { class: 'colsum', role: 'group', 'aria-label': q.show, style: `--n:${cols}` });
     q.col.forEach((x, i) => {
-      sum.append(h('span', { class: 'sign', 'aria-hidden': 'true' }, i === q.col.length - 1 ? '+' : ''));
-      for (const c of String(x).padStart(n)) sum.append(h('span', { class: 'dg', 'aria-hidden': 'true' }, c.trim()));
+      sum.append(h('span', { class: 'sign', 'aria-hidden': 'true' }, i === q.col.length - 1 ? op : ''));
+      for (const c of String(x).padStart(cols)) sum.append(h('span', { class: 'dg', 'aria-hidden': 'true' }, c.trim()));
     });
     sum.append(h('span', { class: 'rule', 'aria-hidden': 'true' }), h('span', { class: 'sign' }));
+    for (let i = n; i < cols; i++) sum.append(h('span')); // en las restas el resultado puede tener menos cifras
     const cells = vals.map((_, i) => h('button', { class: 'cell', on: { click: () => { if (S.answered) return; sfx('tap'); cur = i; draw(); } } }));
     sum.append(...cells);
     let go = null;
@@ -308,7 +310,7 @@ const RENDER = {
       pad.append(b);
     }
     draw();
-    const tip = h('p', { class: 'tip paper' }, q.paper ? '✏️ Empieza por las unidades, a la derecha, y no olvides sumar lo que te llevas. ¡No hay prisa!' : '✏️ Empieza por las unidades, a la derecha.');
+    const tip = h('p', { class: 'tip paper' }, q.paper ? `✏️ Empieza por las unidades, a la derecha, y no olvides ${op === '+' ? 'sumar ' : ''}lo que te llevas. ¡No hay prisa!` : '✏️ Empieza por las unidades, a la derecha.');
     return h('div', { class: 'colbox' }, sum, pad, tip);
   },
   clock(q) {

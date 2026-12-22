@@ -95,7 +95,7 @@
       "id": "mat-cal-5", "zone": "cal", "title": "Cálculo mental", "emoji": "🧠",
       "gen": [
         { "g": "add", "n": 4, "min": 10, "max": 90, "min2": 10, "max2": 10, "mental": true },
-        { "g": "sub", "n": 4, "min": 20, "max": 99, "min2": 10, "max2": 10 },
+        { "g": "sub", "n": 4, "min": 20, "max": 99, "min2": 10, "max2": 10, "mental": true },
         { "g": "missing", "n": 4, "min": 10, "max": 50 }
       ],
       "items": [

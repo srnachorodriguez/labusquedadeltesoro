@@ -240,7 +240,7 @@ button.pill:active{box-shadow:0 1px 0 rgba(0,20,45,.5)}
 .pad .go{background:linear-gradient(#5fd68a,#22a058);color:#fff;border-color:#16743d;box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 #0f5a2e}
 .numout{font:700 52px Fredoka,sans-serif;min-width:170px;min-height:78px;border-radius:18px;background:#fffdf7;color:#3a2410;border:4px solid var(--parch-line);display:grid;place-items:center;padding:0 18px;box-shadow:inset 0 3px 0 rgba(120,80,30,.12)}
 .numout.ok{border-color:var(--ok);background:#d8f5e3}.numout.ko{border-color:var(--bad);background:#ffe1d6}
-/* Suma en vertical, como en papel */
+/* Suma o resta en vertical, como en papel */
 .colsum{--c:54px;display:grid;grid-template-columns:calc(var(--c)*.8) repeat(var(--n),var(--c));gap:4px 8px;align-items:center;justify-items:center;margin-right:calc(var(--c)*.8);font:700 calc(var(--c)*.85)/1.05 Fredoka,sans-serif}
 .colbox{display:grid;gap:14px;justify-items:center;align-items:center}
 .colsum .sign{color:var(--coral)}
@@ -590,7 +590,7 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
   .qcard{min-height:0}
   .wrap.play .buddy .mascot{width:130px;height:130px}
 }
-/* Suma en vertical: tumbado, la cuenta va al lado del teclado; en móviles bajitos, todo algo más pequeño */
+/* Suma o resta en vertical: tumbado, la cuenta va al lado del teclado; en móviles bajitos, todo algo más pequeño */
 @media(orientation:landscape){
   .colbox{grid-template-columns:auto auto;gap:14px 40px}
   .colbox .tip{grid-column:1/-1}
