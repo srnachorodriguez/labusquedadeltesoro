@@ -1,4 +1,4 @@
 {
   "info": "Contador de visitas de la web (GoatCounter: sin cookies ni datos personales). «codigo» es el nombre de la cuenta: si el panel está en https://minombre.goatcounter.com, el código es minombre. Vacío = no se cuenta nada y no se carga nada. Al cambiarlo, ejecuta npm run portada. Las apps no lo llevan, ni instaladas ni en la versión web.",
-  "codigo": ""
+  "codigo": "labusquedadeltesoro"
 }

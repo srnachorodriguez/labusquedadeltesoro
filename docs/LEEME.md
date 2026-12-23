@@ -22,6 +22,8 @@ Las siete preguntas que salen a la vez en la portada y en cada curso (gratis, se
 
 `video/juegoN.mp4` es el vídeo de la app que sale arriba en cada curso (520 × 1124, sin sonido, unos 25 segundos), con su primera imagen en `video/juegoN.webp`. `js/video.js` lo reproduce mientras se ve.
 
+`google3166e33e8c4c3e01.html` verifica la web en Google Search Console: no se borra ni se cambia.
+
 `404.html` es la página que muestra GitHub Pages cuando la dirección no existe, y `robots.txt` indica a los buscadores dónde está el mapa del sitio. Las guías de instalación son plegables (`.guia`): en el móvil se abre sola la de su sistema.
 
 Las tarjetas, la versión y el enlace de descarga salen de `cursos/N/curso.json`: cámbialos allí y ejecuta `npm run portada`. Lo que hay entre las marcas `auto:` no se edita a mano. El enlace de PayPal está al final de cada página.
