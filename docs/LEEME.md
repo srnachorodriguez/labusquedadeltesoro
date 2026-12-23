@@ -9,4 +9,6 @@ Esta carpeta es la web de La Búsqueda del Tesoro, lista para GitHub Pages:
 - `privacidad.html`: política de privacidad.
 - `la-busqueda-del-tesoro.apk`: la copia el script `tools/instalar-android.ps1` cada vez que compila.
 
+Las siete preguntas que salen a la vez en la portada y en cada curso (gratis, seguridad, Google Play, móviles, internet, hermanos y datos) se escriben una sola vez en `tools/preguntas.mjs`; `npm run portada` las copia a todas las páginas. La página de un curso nuevo necesita sus marcas `auto:pregunta-…`, y su `curso.json`, el archivo de privacidad en `pagina.privacidad`. Las demás preguntas se escriben a mano en cada página.
+
 Las tarjetas, la versión y el enlace de descarga salen de `cursos/N/curso.json`: cámbialos allí y ejecuta `npm run portada`. Lo que hay entre las marcas `auto:` no se edita a mano. El enlace de PayPal está al final de cada página.

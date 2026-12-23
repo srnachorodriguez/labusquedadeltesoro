@@ -1,13 +1,14 @@
 // Pone al día la web de descarga (docs/) con los datos de cada curso (cursos/N/curso.json):
-// las tarjetas de cursos, la cabecera, el archivo de descarga y la versión.
+// las tarjetas de cursos, la cabecera, el archivo de descarga, la versión y las preguntas comunes (tools/preguntas.mjs).
 // Solo cambia lo que hay entre las marcas «auto:» de cada página: el resto se edita a mano.
 //
 //   npm run portada
 //
 // Un curso sale en la web si tiene «pagina» en su curso.json y existe docs/<pagina.archivo>.
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { root, cursos, datosCurso } from './curso.mjs';
+import { PREGUNTAS } from './preguntas.mjs';
 
 const docs = f => join(root, 'docs', f);
 const lista = [];
@@ -55,6 +56,15 @@ ${lista.map((D, i) => `  <button type="button" data-tema="${D.curso}" aria-press
 </div>
 `;
 
+// Las preguntas comunes: en la portada van todas y en la página de cada curso, cada una en su sitio
+for (const D of lista) {
+  D.megas = existsSync(docs(D.apk)) ? Math.round(statSync(docs(D.apk)).size / 1e6) : D.pagina.megas; // si el APK está fuera de docs/ (apkUrl), se escribe en pagina.megas
+  if (!D.megas) { console.error(`❌ Al curso ${D.curso} le falta el APK en docs/ o su tamaño en pagina.megas`); process.exit(1); }
+  if (!D.pagina.privacidad || !existsSync(docs(D.pagina.privacidad))) { console.error(`❌ Al curso ${D.curso} le falta su política de privacidad (pagina.privacidad en curso.json y el archivo en docs/)`); process.exit(1); }
+}
+const pregunta = (id, D) => `      <details><summary>${PREGUNTAS[id][D ? 'curso' : 'portada']}</summary><p>${PREGUNTAS[id].respuesta(D, lista)}</p></details>\n`;
+const unir = l => l.join(', ').replace(/, (?=[^,]*$)/, ' y ');
+
 /** Cambia lo que hay entre la marca de inicio y la de fin; si la página no la tiene, avisa. */
 function poner(html, pagina, ini, fin, nuevo) {
   const a = html.indexOf(ini), b = html.indexOf(fin, a);
@@ -73,6 +83,11 @@ for (const [pagina, D] of [['index.html', null], ...lista.map(D => [D.pagina.arc
     .replace(/(<meta name="theme-color" content=")[^"]*/, `$1${lista[0].color}`)
     .replace(/<title>.*?<\/title>/, `<title>La Búsqueda del Tesoro · Apps educativas gratis para ${texto} (Android y iPhone)</title>`)
     .replace(/(<meta name="description" content=")[^"]*/, `$1Apps educativas para niños y niñas de ${texto} con el currículo de Andalucía. ${lista.map(x => `${x.curso}º: ${x.pagina.resumen}`).join(' ')} Gratis, sin anuncios y sin internet. Para Android y iPhone.`);
+  if (D) for (const id in PREGUNTAS) html = poner(html, pagina, `<!-- auto:pregunta-${id} -->\n`, '      <!-- /auto -->', pregunta(id, D));
+  else {
+    html = poner(html, pagina, '<!-- auto:preguntas -->\n', '      <!-- /auto -->', Object.keys(PREGUNTAS).map(id => pregunta(id, null)).join(''));
+    html = poner(html, pagina, '<!-- auto:enlaces -->', '<!-- /auto -->', unir(lista.map(x => `<a href="${x.pagina.archivo}#preguntas">preguntas de ${x.curso}º</a>`)));
+  }
   if (html !== antes) writeFileSync(docs(pagina), html);
   console.log(`${html !== antes ? '✏️  Actualizada' : '✅ Al día'}: docs/${pagina}`);
 }

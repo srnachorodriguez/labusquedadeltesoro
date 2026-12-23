@@ -37,6 +37,8 @@ section.wrap:first-child{margin-top:24px}
 .bar nav{display:flex;gap:6px}
 .bar nav a{color:var(--wood-txt);text-decoration:none;font:600 16px Fredoka,sans-serif;padding:8px 12px;border-radius:14px}
 .bar nav a:hover{background:rgba(255,255,255,.14)}
+/* En tableta vertical no caben el título y el menú en una línea: el menú baja a la suya */
+@media (max-width:900px){.bar{flex-wrap:wrap}.bar nav{flex:1 0 100%;justify-content:center;white-space:nowrap}}
 @media (max-width:720px){.bar nav{display:none}}
 
 /* Pergamino */
