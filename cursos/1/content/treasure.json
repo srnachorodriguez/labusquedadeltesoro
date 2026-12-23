@@ -1,0 +1,424 @@
+{
+  "info": "Tesoro de 1º (El tesoro encantado): piezas que se ganan al conquistar niveles. Cada lugar reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son monedas de oro y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
+  "tiers": {
+    "1": "bronce",
+    "2": "plata",
+    "3": "oro"
+  },
+  "pieces": [
+    {
+      "id": "pluma-magica",
+      "island": "lengua",
+      "emoji": "🖋️",
+      "name": "Pluma mágica",
+      "value": 10
+    },
+    {
+      "id": "pergamino-secreto",
+      "island": "lengua",
+      "emoji": "📜",
+      "name": "Pergamino secreto",
+      "value": 13
+    },
+    {
+      "id": "libro-de-cuentos",
+      "island": "lengua",
+      "emoji": "📖",
+      "name": "Libro de cuentos",
+      "value": 16
+    },
+    {
+      "id": "carta-con-lazo",
+      "island": "lengua",
+      "emoji": "💌",
+      "name": "Carta con lazo",
+      "value": 11
+    },
+    {
+      "id": "llave-de-la-torre",
+      "island": "lengua",
+      "emoji": "🗝️",
+      "name": "Llave de la torre",
+      "value": 14
+    },
+    {
+      "id": "lupa-del-sabio",
+      "island": "lengua",
+      "emoji": "🔍",
+      "name": "Lupa del sabio",
+      "value": 17
+    },
+    {
+      "id": "campana-del-castillo",
+      "island": "lengua",
+      "emoji": "🔔",
+      "name": "Campana del castillo",
+      "value": 12
+    },
+    {
+      "id": "vela-que-no-se-apaga",
+      "island": "lengua",
+      "emoji": "🕯️",
+      "name": "Vela que no se apaga",
+      "value": 15
+    },
+    {
+      "id": "marcapaginas-de-oro",
+      "island": "lengua",
+      "emoji": "🔖",
+      "name": "Marcapáginas de oro",
+      "value": 10
+    },
+    {
+      "id": "libro-rojo",
+      "island": "lengua",
+      "emoji": "📕",
+      "name": "Libro rojo",
+      "value": 13
+    },
+    {
+      "id": "letras-de-colores",
+      "island": "lengua",
+      "emoji": "🔤",
+      "name": "Letras de colores",
+      "value": 16
+    },
+    {
+      "id": "lazo-de-seda",
+      "island": "lengua",
+      "emoji": "🎀",
+      "name": "Lazo de seda",
+      "value": 11
+    },
+    {
+      "id": "laud-del-trovador",
+      "island": "lengua",
+      "emoji": "🎵",
+      "name": "Laúd del trovador",
+      "value": 14
+    },
+    {
+      "id": "varita-con-estrella",
+      "island": "lengua",
+      "emoji": "✨",
+      "name": "Varita con estrella",
+      "value": 17
+    },
+    {
+      "id": "corona-de-las-palabras",
+      "island": "lengua",
+      "emoji": "👑",
+      "name": "Corona de las palabras",
+      "value": 25
+    },
+    {
+      "id": "moneda-de-oro",
+      "island": "mates",
+      "emoji": "💰",
+      "name": "Moneda de oro",
+      "value": 10
+    },
+    {
+      "id": "abaco-de-cuentas",
+      "island": "mates",
+      "emoji": "🧮",
+      "name": "Ábaco de cuentas",
+      "value": 13
+    },
+    {
+      "id": "dado-de-la-suerte",
+      "island": "mates",
+      "emoji": "🎲",
+      "name": "Dado de la suerte",
+      "value": 16
+    },
+    {
+      "id": "reloj-de-arena",
+      "island": "mates",
+      "emoji": "⏳",
+      "name": "Reloj de arena",
+      "value": 11
+    },
+    {
+      "id": "balanza-de-plata",
+      "island": "mates",
+      "emoji": "⚖️",
+      "name": "Balanza de plata",
+      "value": 14
+    },
+    {
+      "id": "regla-del-arquitecto",
+      "island": "mates",
+      "emoji": "📏",
+      "name": "Regla del arquitecto",
+      "value": 17
+    },
+    {
+      "id": "copa-dorada",
+      "island": "mates",
+      "emoji": "🏆",
+      "name": "Copa dorada",
+      "value": 12
+    },
+    {
+      "id": "gema-roja",
+      "island": "mates",
+      "emoji": "♦️",
+      "name": "Gema roja",
+      "value": 15
+    },
+    {
+      "id": "martillo-del-herrero",
+      "island": "mates",
+      "emoji": "🔨",
+      "name": "Martillo del herrero",
+      "value": 10
+    },
+    {
+      "id": "escudo-azul",
+      "island": "mates",
+      "emoji": "🛡️",
+      "name": "Escudo azul",
+      "value": 13
+    },
+    {
+      "id": "diana-del-torneo",
+      "island": "mates",
+      "emoji": "🎯",
+      "name": "Diana del torneo",
+      "value": 16
+    },
+    {
+      "id": "diamante",
+      "island": "mates",
+      "emoji": "💎",
+      "name": "Diamante",
+      "value": 11
+    },
+    {
+      "id": "castillo-de-bloques",
+      "island": "mates",
+      "emoji": "🧱",
+      "name": "Castillo de bloques",
+      "value": 14
+    },
+    {
+      "id": "corona-de-los-numeros",
+      "island": "mates",
+      "emoji": "👑",
+      "name": "Corona de los números",
+      "value": 25
+    },
+    {
+      "id": "semilla-dorada",
+      "island": "medio",
+      "emoji": "🌱",
+      "name": "Semilla dorada",
+      "value": 10
+    },
+    {
+      "id": "girasol-gigante",
+      "island": "medio",
+      "emoji": "🌻",
+      "name": "Girasol gigante",
+      "value": 13
+    },
+    {
+      "id": "bellota-del-bosque",
+      "island": "medio",
+      "emoji": "🌰",
+      "name": "Bellota del bosque",
+      "value": 16
+    },
+    {
+      "id": "trebol-de-la-suerte",
+      "island": "medio",
+      "emoji": "🍀",
+      "name": "Trébol de la suerte",
+      "value": 11
+    },
+    {
+      "id": "manzana-brillante",
+      "island": "medio",
+      "emoji": "🍎",
+      "name": "Manzana brillante",
+      "value": 14
+    },
+    {
+      "id": "pluma-del-aguila",
+      "island": "medio",
+      "emoji": "🦅",
+      "name": "Pluma del águila",
+      "value": 17
+    },
+    {
+      "id": "tarro-de-miel",
+      "island": "medio",
+      "emoji": "🍯",
+      "name": "Tarro de miel",
+      "value": 12
+    },
+    {
+      "id": "seta-del-camino",
+      "island": "medio",
+      "emoji": "🍄",
+      "name": "Seta del camino",
+      "value": 15
+    },
+    {
+      "id": "gota-de-rocio",
+      "island": "medio",
+      "emoji": "💧",
+      "name": "Gota de rocío",
+      "value": 10
+    },
+    {
+      "id": "pan-de-la-aldea",
+      "island": "medio",
+      "emoji": "🍞",
+      "name": "Pan de la aldea",
+      "value": 13
+    },
+    {
+      "id": "farol-de-la-aldea",
+      "island": "medio",
+      "emoji": "🏮",
+      "name": "Farol de la aldea",
+      "value": 16
+    },
+    {
+      "id": "queso-del-molino",
+      "island": "medio",
+      "emoji": "🧀",
+      "name": "Queso del molino",
+      "value": 11
+    },
+    {
+      "id": "arcoiris-en-frasco",
+      "island": "medio",
+      "emoji": "🌈",
+      "name": "Arcoíris en frasco",
+      "value": 14
+    },
+    {
+      "id": "corona-de-flores",
+      "island": "medio",
+      "emoji": "🌸",
+      "name": "Corona de flores",
+      "value": 25
+    },
+    {
+      "id": "taza-de-te",
+      "island": "ingles",
+      "emoji": "☕",
+      "name": "Taza de té",
+      "value": 10
+    },
+    {
+      "id": "paraguas-real",
+      "island": "ingles",
+      "emoji": "☂️",
+      "name": "Paraguas real",
+      "value": 13
+    },
+    {
+      "id": "sombrero-de-copa",
+      "island": "ingles",
+      "emoji": "🎩",
+      "name": "Sombrero de copa",
+      "value": 16
+    },
+    {
+      "id": "autobus-rojo",
+      "island": "ingles",
+      "emoji": "🚌",
+      "name": "Autobús rojo",
+      "value": 11
+    },
+    {
+      "id": "buzon-rojo",
+      "island": "ingles",
+      "emoji": "📮",
+      "name": "Buzón rojo",
+      "value": 14
+    },
+    {
+      "id": "osito-de-peluche",
+      "island": "ingles",
+      "emoji": "🧸",
+      "name": "Osito de peluche",
+      "value": 17
+    },
+    {
+      "id": "galleta-de-mantequilla",
+      "island": "ingles",
+      "emoji": "🍪",
+      "name": "Galleta de mantequilla",
+      "value": 12
+    },
+    {
+      "id": "telefono-rojo",
+      "island": "ingles",
+      "emoji": "☎️",
+      "name": "Teléfono rojo",
+      "value": 15
+    },
+    {
+      "id": "guante-de-la-reina",
+      "island": "ingles",
+      "emoji": "🧤",
+      "name": "Guante de la reina",
+      "value": 10
+    },
+    {
+      "id": "balon-de-cuero",
+      "island": "ingles",
+      "emoji": "⚽",
+      "name": "Balón de cuero",
+      "value": 13
+    },
+    {
+      "id": "rosa-inglesa",
+      "island": "ingles",
+      "emoji": "🌹",
+      "name": "Rosa inglesa",
+      "value": 16
+    },
+    {
+      "id": "tarta-de-la-reina",
+      "island": "ingles",
+      "emoji": "🎂",
+      "name": "Tarta de la reina",
+      "value": 11
+    },
+    {
+      "id": "corona-de-la-reina",
+      "island": "ingles",
+      "emoji": "👑",
+      "name": "Corona de la reina",
+      "value": 25
+    }
+  ],
+  "medals": {
+    "lengua": {
+      "emoji": "🏅",
+      "name": "Medalla de las Letras",
+      "bonus": 100
+    },
+    "mates": {
+      "emoji": "🥇",
+      "name": "Medalla de los Números",
+      "bonus": 100
+    },
+    "medio": {
+      "emoji": "🎖️",
+      "name": "Medalla del Bosque",
+      "bonus": 100
+    },
+    "ingles": {
+      "emoji": "🏵️",
+      "name": "Medalla del Inglés",
+      "bonus": 100
+    }
+  }
+}

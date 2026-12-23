@@ -1,0 +1,27 @@
+{
+  "info": "Datos de la app de 1º (El tesoro encantado). Se construye copiando el código de www/ y poniendo encima lo de esta carpeta (contenido, imágenes, voces e index.html).",
+  "curso": 1,
+  "appId": "es.eltesoropirata.primero",
+  "flavor": "primero",
+  "esquemaAmigo": "labusqueda1",
+  "nombre": "La Búsqueda del Tesoro (1º Primaria)",
+  "corto": "Tesoro 1º",
+  "descripcion": "Aventura de castillos y dragones para aprender Lengua, Matemáticas, Conocimiento del Medio e Inglés de 1º de Primaria.",
+  "color": "#2c5fb8",
+  "web": "jugar1",
+  "apk": "la-busqueda-del-tesoro-1.apk",
+  "apkUrl": "",
+  "cache": "tesoro1-",
+  "version": {
+    "codigo": 1,
+    "nombre": "1.0.0"
+  },
+  "pagina": {
+    "archivo": "primero.html",
+    "titulo": "El tesoro encantado",
+    "resumen": "Lengua, Matemáticas, Conocimiento del Medio e Inglés volando en dragón por el reino.",
+    "icono": "img/icono1.webp",
+    "privacidad": "privacidad1.html",
+    "nueva": true
+  }
+}

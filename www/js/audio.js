@@ -80,6 +80,7 @@ async function speakOne(text, lang, myToken) {
     }
   }
   if (file) return playClip(file, myToken);
+  if (file == null) globalThis.sinVoz?.(t, lang); // las pruebas apuntan aquí lo que falta por grabar
 }
 
 /** Lee una o varias partes: speak('Hola') o speak([['¿Qué es?', 'es'], ['dog', 'en']]) */
@@ -248,6 +249,34 @@ function spaceChord(c) {
   return len - 3;   // el siguiente acorde entra mientras este se apaga
 }
 
+// ---------- Música «castillo»: laúd tranquilo (generada, sin archivos) ----------
+// Arpegios lentos sobre acordes que siempre casan entre sí (fa, do, re menor y si bemol), con algún trino de pájaro lejano.
+const LAUD = [[174.6, 261.6, 349.2, 440, 523.3], [130.8, 196, 261.6, 329.6, 392], [146.8, 220, 293.7, 349.2, 440], [116.5, 174.6, 233.1, 293.7, 349.2]];
+let lute = null, laudI = 0;
+function pluck(c, f, t, vol) {
+  for (const [mul, v, len] of [[1, vol, 2.4], [2, vol * .35, 1.5], [3, vol * .12, .8]]) {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = mul === 1 ? 'triangle' : 'sine'; o.frequency.value = f * mul;
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+    o.connect(g); g.connect(lute); o.start(t); o.stop(t + len + 0.05);
+  }
+}
+function trino(c, t) {
+  const n = 2 + Math.floor(Math.random() * 3), base = 2100 + Math.random() * 500;
+  for (let i = 0; i < n; i++) {
+    const o = c.createOscillator(), g = c.createGain(), s = t + i * .16;
+    o.frequency.setValueAtTime(base, s); o.frequency.exponentialRampToValueAtTime(base * 1.25, s + .08);
+    g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(.006, s + .02); g.gain.exponentialRampToValueAtTime(.0001, s + .12);
+    o.connect(g); g.connect(lute); o.start(s); o.stop(s + .15);
+  }
+}
+function laud(c) {
+  const t = c.currentTime + 0.1, ch = LAUD[laudI++ % LAUD.length], paso = .52;
+  [0, 2, 3, 4, 3, 2, 1, 2].forEach((k, i) => { if (i && Math.random() < .15) return; pluck(c, ch[k], t + i * paso, i ? .034 : .05); });
+  if (Math.random() < .3) trino(c, t + 1 + Math.random() * 2);
+  return 8 * paso;
+}
+
 // Músicas disponibles: la ficha de cada curso (tema-curso.js › musica) elige una. Para añadir otra, ponla aquí.
 export const MUSICAS = {
   mar(c) {
@@ -263,6 +292,16 @@ export const MUSICAS = {
   espacio(c) {
     if (!space) space = spaceBus(c);
     const loop = () => { musicTimer = setTimeout(loop, spaceChord(c) * 1000); };
+    loop();
+  },
+  castillo(c) {
+    if (!lute) {
+      lute = c.createGain();
+      const lp = c.createBiquadFilter(), d = c.createDelay(1), fb = c.createGain(), wet = c.createGain();
+      lp.type = 'lowpass'; lp.frequency.value = 2600; d.delayTime.value = .26; fb.gain.value = .28; wet.gain.value = .35;
+      lute.connect(lp); lp.connect(musicGain); lp.connect(d); d.connect(fb); fb.connect(d); d.connect(wet); wet.connect(musicGain);
+    }
+    const loop = () => { musicTimer = setTimeout(loop, laud(c) * 1000); };
     loop();
   }
 };

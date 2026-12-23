@@ -1,0 +1,7556 @@
+{
+ "id": "lengua",
+ "name": "La torre de las letras",
+ "short": "Lengua",
+ "emoji": "📚",
+ "color": "#7a4fc0",
+ "description": "Letras, sílabas, palabras, frases y cuentos para empezar a leer.",
+ "zones": [
+  {
+   "id": "vocales",
+   "name": "El patio de las vocales",
+   "emoji": "🅰️",
+   "description": "A, e, i, o, u: escucha, mira y toca."
+  },
+  {
+   "id": "letras",
+   "name": "La escalera de las letras",
+   "emoji": "🔤",
+   "description": "Las demás letras, de las más fáciles a las que cambian de sonido."
+  },
+  {
+   "id": "silabas",
+   "name": "El puente de las sílabas",
+   "emoji": "👏",
+   "description": "Da palmadas, junta sílabas y forma palabras."
+  },
+  {
+   "id": "palabras",
+   "name": "El jardín de las palabras",
+   "emoji": "🌷",
+   "description": "Nombres, cómo son las cosas, qué hacen y contrarios."
+  },
+  {
+   "id": "frases",
+   "name": "La sala de las frases",
+   "emoji": "💬",
+   "description": "Ordena frases, pon la mayúscula y el punto."
+  },
+  {
+   "id": "lecturas",
+   "name": "La biblioteca del dragón",
+   "emoji": "📖",
+   "description": "Cuentos, notas, poemas y adivinanzas."
+  }
+ ],
+ "names": {
+  "🐝": "abeja",
+  "🐻": "oso",
+  "🐘": "elefante",
+  "🍇": "uva",
+  "✈️": "avión",
+  "🏝️": "isla",
+  "👁️": "ojo",
+  "🕷️": "araña",
+  "⭐": "estrella",
+  "⛪": "iglesia",
+  "🐑": "oveja",
+  "🦔": "erizo",
+  "🦄": "unicornio",
+  "👂": "oreja",
+  "🧲": "imán",
+  "🧹": "escoba",
+  "🐿️": "ardilla",
+  "✋": "mano",
+  "🦆": "pato",
+  "☀️": "sol",
+  "🐵": "mono",
+  "🌙": "luna",
+  "🍐": "pera",
+  "🐱": "gato",
+  "⚽": "pelota",
+  "🍎": "manzana",
+  "🎲": "dado",
+  "🍄": "seta",
+  "📖": "libro",
+  "🦁": "león",
+  "🐍": "serpiente",
+  "🐄": "vaca",
+  "🍉": "sandía",
+  "🍋": "limón",
+  "🗺️": "mapa",
+  "🌊": "ola",
+  "🔍": "lupa",
+  "🍅": "tomate",
+  "☝️": "dedo",
+  "🐢": "tortuga",
+  "🥁": "tambor",
+  "🐬": "delfín",
+  "🦷": "diente",
+  "🚂": "tren",
+  "🏍️": "moto",
+  "☁️": "nube",
+  "👃": "nariz",
+  "🦶": "pie",
+  "🍍": "piña",
+  "👧": "niña",
+  "🍈": "melón",
+  "👢": "bota",
+  "🕯️": "vela",
+  "👶": "bebé",
+  "👗": "vestido",
+  "🎻": "violín",
+  "🌸": "flor",
+  "🥚": "huevo",
+  "🔥": "fuego",
+  "🐟": "pez",
+  "👻": "fantasma",
+  "🧚‍♀️": "hada",
+  "🍦": "helado",
+  "🛋️": "sofá",
+  "🦜": "loro",
+  "🐂": "toro",
+  "🦋": "mariposa",
+  "✂️": "tijeras",
+  "🐶": "perro",
+  "🐸": "rana",
+  "🌹": "rosa",
+  "⏰": "reloj",
+  "🧢": "gorra",
+  "🐭": "ratón",
+  "🎁": "regalo",
+  "🥛": "leche",
+  "🔑": "llave",
+  "🤡": "payaso",
+  "🍫": "chocolate",
+  "💡": "bombilla",
+  "🎒": "mochila",
+  "🌧️": "lluvia",
+  "🚗": "coche",
+  "🐋": "ballena",
+  "🐫": "camello",
+  "🏠": "casa",
+  "🥥": "coco",
+  "🛏️": "cama",
+  "🥄": "cuchara",
+  "🧀": "queso",
+  "☕": "taza",
+  "🦓": "cebra",
+  "🦊": "zorro",
+  "🐷": "cerdo",
+  "👞": "zapato",
+  "🐓": "gallo",
+  "💧": "gota",
+  "🐛": "gusano",
+  "🎸": "guitarra",
+  "🦒": "jirafa",
+  "🌻": "girasol",
+  "🧞‍♂️": "genio",
+  "🍃": "hoja",
+  "🐨": "koala",
+  "🚕": "taxi",
+  "🥝": "kiwi",
+  "🎷": "saxofón",
+  "📶": "wifi",
+  "👨‍🚒": "bombero",
+  "👦": "niño",
+  "🐔": "gallina",
+  "✏️": "lápiz",
+  "💃": "bailarina",
+  "👑": "corona",
+  "🐜": "hormiga",
+  "🍓": "fresa",
+  "❄️": "nieve",
+  "🚀": "cohete",
+  "🐌": "caracol",
+  "🍯": "miel",
+  "🧸": "osito",
+  "🌵": "cactus",
+  "🔨": "martillo",
+  "🎈": "globo",
+  "🏃‍♀️": "correr",
+  "😴": "dormir",
+  "🎤": "micrófono",
+  "🏊‍♀️": "nadar",
+  "😭": "llorar",
+  "😂": "reír",
+  "🚴‍♀️": "pedalear",
+  "🧗‍♀️": "escalar",
+  "👚": "blusa",
+  "🎺": "trompeta",
+  "⛵": "barco",
+  "🍕": "pizza",
+  "🍞": "pan",
+  "🍌": "plátano",
+  "👕": "camiseta",
+  "🧦": "calcetines",
+  "🧤": "guantes",
+  "🚌": "autobús",
+  "🎹": "piano",
+  "🥕": "zanahoria",
+  "🏰": "castillo",
+  "🔔": "campana",
+  "🐉": "dragón",
+  "🍒": "cereza",
+  "🌽": "maíz",
+  "🚲": "bici",
+  "🐴": "caballo",
+  "🎂": "tarta",
+  "🍊": "naranja",
+  "🐰": "conejo",
+  "🦈": "tiburón",
+  "☂️": "paraguas",
+  "🚪": "puerta",
+  "🦉": "búho",
+  "🎡": "noria"
+ },
+ "levels": [
+  {
+   "id": "l1-voc-1",
+   "zone": "vocales",
+   "title": "A, e, i, o, u",
+   "emoji": "🅰️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Las cinco vocales",
+    "emoji": "🅰️",
+    "text": "a, e, i, o, u.\nCada una tiene una forma grande y otra pequeña."
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "a",
+     "o": [
+      "e",
+      "o"
+     ],
+     "e": "Es la a: A a.",
+     "say": "Toca la a.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "e",
+     "o": [
+      "a",
+      "i"
+     ],
+     "e": "Es la e: E e.",
+     "say": "Toca la e.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "i",
+     "o": [
+      "o",
+      "u"
+     ],
+     "e": "Es la i: I i.",
+     "say": "Toca la i.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "o",
+     "o": [
+      "a",
+      "e"
+     ],
+     "e": "Es la o: O o.",
+     "say": "Toca la o.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "u",
+     "o": [
+      "o",
+      "i"
+     ],
+     "e": "Es la u: U u.",
+     "say": "Toca la u.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "A",
+     "o": [
+      "E",
+      "U"
+     ],
+     "e": "Es la a: A a.",
+     "say": "Toca la a mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "E",
+     "o": [
+      "I",
+      "O"
+     ],
+     "e": "Es la e: E e.",
+     "say": "Toca la e mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "I",
+     "o": [
+      "A",
+      "U"
+     ],
+     "e": "Es la i: I i.",
+     "say": "Toca la i mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "O",
+     "o": [
+      "U",
+      "E"
+     ],
+     "e": "Es la o: O o.",
+     "say": "Toca la o mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "U",
+     "o": [
+      "A",
+      "I"
+     ],
+     "e": "Es la u: U u.",
+     "say": "Toca la u mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "A",
+       "a"
+      ],
+      [
+       "E",
+       "e"
+      ],
+      [
+       "I",
+       "i"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "O",
+       "o"
+      ],
+      [
+       "U",
+       "u"
+      ],
+      [
+       "A",
+       "a"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "E",
+       "e"
+      ],
+      [
+       "I",
+       "i"
+      ],
+      [
+       "U",
+       "u"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-voc-2",
+   "zone": "vocales",
+   "title": "¿Por qué vocal empieza?",
+   "emoji": "👂",
+   "reading": {
+    "kind": "ficha",
+    "title": "El primer sonido",
+    "emoji": "👂",
+    "text": "Di la palabra despacio.\nOoooso.\n¿Qué suena primero? La o."
+   },
+   "items": [
+    {
+     "q": "¿Qué dibujo empieza por a?",
+     "a": "🐝",
+     "o": [
+      "🐻",
+      "🐘"
+     ],
+     "e": "«Abeja» empieza por a.",
+     "say": "¿Qué dibujo empieza por la letra a?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por e?",
+     "a": "🐘",
+     "o": [
+      "🍇",
+      "✈️"
+     ],
+     "e": "«Elefante» empieza por e.",
+     "say": "¿Qué dibujo empieza por la letra e?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por i?",
+     "a": "🏝️",
+     "o": [
+      "👁️",
+      "🕷️"
+     ],
+     "e": "«Isla» empieza por i.",
+     "say": "¿Qué dibujo empieza por la letra i?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por o?",
+     "a": "🐻",
+     "o": [
+      "⭐",
+      "⛪"
+     ],
+     "e": "«Oso» empieza por o.",
+     "say": "¿Qué dibujo empieza por la letra o?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por u?",
+     "a": "🍇",
+     "o": [
+      "🐑",
+      "🦔"
+     ],
+     "e": "«Uva» empieza por u.",
+     "say": "¿Qué dibujo empieza por la letra u?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por a?",
+     "a": "✈️",
+     "o": [
+      "🦄",
+      "🏝️"
+     ],
+     "e": "«Avión» empieza por a.",
+     "say": "¿Qué dibujo empieza por la letra a?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por e?",
+     "a": "⭐",
+     "o": [
+      "👂",
+      "🧲"
+     ],
+     "e": "«Estrella» empieza por e.",
+     "say": "¿Qué dibujo empieza por la letra e?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por i?",
+     "a": "🧲",
+     "o": [
+      "🧹",
+      "🍇"
+     ],
+     "e": "«Imán» empieza por i.",
+     "say": "¿Qué dibujo empieza por la letra i?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por o?",
+     "a": "🐑",
+     "o": [
+      "🐿️",
+      "🦄"
+     ],
+     "e": "«Oveja» empieza por o.",
+     "say": "¿Qué dibujo empieza por la letra o?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por u?",
+     "a": "🦄",
+     "o": [
+      "🕷️",
+      "🧹"
+     ],
+     "e": "«Unicornio» empieza por u.",
+     "say": "¿Qué dibujo empieza por la letra u?"
+    },
+    {
+     "q": "¿Por qué vocal empieza?",
+     "a": "a",
+     "o": [
+      "o",
+      "e"
+     ],
+     "e": "«Araña» empieza por a.",
+     "pic": "🕷️",
+     "say": "Araña. ¿Por qué vocal empieza?"
+    },
+    {
+     "q": "¿Por qué vocal empieza?",
+     "a": "e",
+     "o": [
+      "i",
+      "a"
+     ],
+     "e": "«Erizo» empieza por e.",
+     "pic": "🦔",
+     "say": "Erizo. ¿Por qué vocal empieza?"
+    },
+    {
+     "q": "¿Por qué vocal empieza?",
+     "a": "i",
+     "o": [
+      "e",
+      "u"
+     ],
+     "e": "«Iglesia» empieza por i.",
+     "pic": "⛪",
+     "say": "Iglesia. ¿Por qué vocal empieza?"
+    },
+    {
+     "q": "¿Por qué vocal empieza?",
+     "a": "o",
+     "o": [
+      "u",
+      "a"
+     ],
+     "e": "«Ojo» empieza por o.",
+     "pic": "👁️",
+     "say": "Ojo. ¿Por qué vocal empieza?"
+    },
+    {
+     "q": "¿Por qué vocal empieza?",
+     "a": "o",
+     "o": [
+      "e",
+      "i"
+     ],
+     "e": "«Oreja» empieza por o.",
+     "pic": "👂",
+     "say": "Oreja. ¿Por qué vocal empieza?"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-voc-3",
+   "zone": "vocales",
+   "title": "La vocal que falta",
+   "emoji": "🧩",
+   "reading": {
+    "kind": "ficha",
+    "title": "Busca el hueco",
+    "emoji": "🧩",
+    "text": "Mira el dibujo y di su nombre.\n¿Qué vocal falta?"
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "p___n",
+     "a": "a",
+     "o": [
+      "e",
+      "o"
+     ],
+     "e": "Se escribe «pan».",
+     "say": "¿Qué falta en la palabra «pan»?",
+     "mudo": true,
+     "pic": "🍞"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "s___l",
+     "a": "o",
+     "o": [
+      "a",
+      "u"
+     ],
+     "e": "Se escribe «sol».",
+     "say": "¿Qué falta en la palabra «sol»?",
+     "mudo": true,
+     "pic": "☀️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "t___za",
+     "a": "a",
+     "o": [
+      "e",
+      "i"
+     ],
+     "e": "Se escribe «taza».",
+     "say": "¿Qué falta en la palabra «taza»?",
+     "mudo": true,
+     "pic": "☕"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "p___z",
+     "a": "e",
+     "o": [
+      "a",
+      "u"
+     ],
+     "e": "Se escribe «pez».",
+     "say": "¿Qué falta en la palabra «pez»?",
+     "mudo": true,
+     "pic": "🐟"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "m___no",
+     "a": "a",
+     "o": [
+      "i",
+      "u"
+     ],
+     "e": "Se escribe «mano».",
+     "say": "¿Qué falta en la palabra «mano»?",
+     "mudo": true,
+     "pic": "✋"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "l___na",
+     "a": "u",
+     "o": [
+      "a",
+      "i"
+     ],
+     "e": "Se escribe «luna».",
+     "say": "¿Qué falta en la palabra «luna»?",
+     "mudo": true,
+     "pic": "🌙"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "p___to",
+     "a": "a",
+     "o": [
+      "e",
+      "i"
+     ],
+     "e": "Se escribe «pato».",
+     "say": "¿Qué falta en la palabra «pato»?",
+     "mudo": true,
+     "pic": "🦆"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "d___do",
+     "a": "a",
+     "o": [
+      "o",
+      "e"
+     ],
+     "e": "Se escribe «dado».",
+     "say": "¿Qué falta en la palabra «dado»?",
+     "mudo": true,
+     "pic": "🎲"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "n___be",
+     "a": "u",
+     "o": [
+      "o",
+      "a"
+     ],
+     "e": "Se escribe «nube».",
+     "say": "¿Qué falta en la palabra «nube»?",
+     "mudo": true,
+     "pic": "☁️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "v___la",
+     "a": "e",
+     "o": [
+      "i",
+      "o"
+     ],
+     "e": "Se escribe «vela».",
+     "say": "¿Qué falta en la palabra «vela»?",
+     "mudo": true,
+     "pic": "🕯️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "p___ña",
+     "a": "i",
+     "o": [
+      "e",
+      "a"
+     ],
+     "e": "Se escribe «piña».",
+     "say": "¿Qué falta en la palabra «piña»?",
+     "mudo": true,
+     "pic": "🍍"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "m___to",
+     "a": "o",
+     "o": [
+      "e",
+      "i"
+     ],
+     "e": "Se escribe «moto».",
+     "say": "¿Qué falta en la palabra «moto»?",
+     "mudo": true,
+     "pic": "🏍️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "b___ci",
+     "a": "i",
+     "o": [
+      "o",
+      "a"
+     ],
+     "e": "Se escribe «bici».",
+     "say": "¿Qué falta en la palabra «bici»?",
+     "mudo": true,
+     "pic": "🚲"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "s___ta",
+     "a": "e",
+     "o": [
+      "o",
+      "u"
+     ],
+     "e": "Se escribe «seta».",
+     "say": "¿Qué falta en la palabra «seta»?",
+     "mudo": true,
+     "pic": "🍄"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-voc-4",
+   "zone": "vocales",
+   "title": "Vocales juntas",
+   "emoji": "🤝",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dos vocales juntas",
+    "emoji": "🤝",
+    "text": "A veces dos vocales van juntas y se dicen de un golpe.\nPie. Huevo. Baile."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "p___",
+     "a": "ie",
+     "o": [
+      "ei",
+      "ue"
+     ],
+     "e": "Se escribe «pie».",
+     "say": "¿Qué falta en la palabra «pie»?",
+     "mudo": true,
+     "pic": "🦶"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "h___vo",
+     "a": "ue",
+     "o": [
+      "ie",
+      "ua"
+     ],
+     "e": "Se escribe «huevo».",
+     "say": "¿Qué falta en la palabra «huevo»?",
+     "mudo": true,
+     "pic": "🥚"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "f___go",
+     "a": "ue",
+     "o": [
+      "eu",
+      "ie"
+     ],
+     "e": "Se escribe «fuego».",
+     "say": "¿Qué falta en la palabra «fuego»?",
+     "mudo": true,
+     "pic": "🔥"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "n___ve",
+     "a": "ie",
+     "o": [
+      "ei",
+      "ua"
+     ],
+     "e": "Se escribe «nieve».",
+     "say": "¿Qué falta en la palabra «nieve»?",
+     "mudo": true,
+     "pic": "❄️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "p___rta",
+     "a": "ue",
+     "o": [
+      "ie",
+      "au"
+     ],
+     "e": "Se escribe «puerta».",
+     "say": "¿Qué falta en la palabra «puerta»?",
+     "mudo": true,
+     "pic": "🚪"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "d___nte",
+     "a": "ie",
+     "o": [
+      "ue",
+      "ei"
+     ],
+     "e": "Se escribe «diente».",
+     "say": "¿Qué falta en la palabra «diente»?",
+     "mudo": true,
+     "pic": "🦷"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "s___s",
+     "a": "ei",
+     "o": [
+      "ie",
+      "ai"
+     ],
+     "e": "Se escribe «seis».",
+     "say": "¿Qué falta en la palabra «seis»?",
+     "mudo": true,
+     "pic": "6️⃣"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "p___ne",
+     "a": "ei",
+     "o": [
+      "ie",
+      "ua"
+     ],
+     "e": "Se escribe «peine».",
+     "say": "¿Qué falta en la palabra «peine»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "b___le",
+     "a": "ai",
+     "o": [
+      "ia",
+      "ie"
+     ],
+     "e": "Se escribe «baile».",
+     "say": "¿Qué falta en la palabra «baile»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "h___so",
+     "a": "ue",
+     "o": [
+      "ie",
+      "ei"
+     ],
+     "e": "Se escribe «hueso».",
+     "say": "¿Qué falta en la palabra «hueso»?",
+     "mudo": true,
+     "pic": "🦴"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "c___rvo",
+     "a": "ie",
+     "o": [
+      "ue",
+      "ai"
+     ],
+     "e": "Se escribe «ciervo».",
+     "say": "¿Qué falta en la palabra «ciervo»?",
+     "mudo": true,
+     "pic": "🦌"
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué suena? Reparte las palabras.",
+     "g": [
+      [
+       "ue",
+       [
+        "huevo",
+        "fuego",
+        "puerta",
+        "rueda",
+        "hueso",
+        "suelo"
+       ]
+      ],
+      [
+       "ie",
+       [
+        "pie",
+        "nieve",
+        "diente",
+        "tienda",
+        "siete",
+        "miel"
+       ]
+      ]
+     ],
+     "e": "Di cada palabra despacio y escucha las dos vocales.",
+     "say": "Reparte las palabras. ¿Suena ue o suena ie?"
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué suena? Reparte las palabras.",
+     "g": [
+      [
+       "ei",
+       [
+        "peine",
+        "reina",
+        "seis",
+        "veinte"
+       ]
+      ],
+      [
+       "ai",
+       [
+        "baile",
+        "aire",
+        "paisaje",
+        "bailarina"
+       ]
+      ]
+     ],
+     "e": "Di cada palabra despacio y escucha las dos vocales.",
+     "say": "Reparte las palabras. ¿Suena ei o suena ai?"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-1",
+   "zone": "letras",
+   "title": "M y p",
+   "emoji": "🗺️",
+   "reading": {
+    "kind": "ficha",
+    "title": "La eme y la pe",
+    "emoji": "🗺️",
+    "text": "M m: mamá, mano, mapa.\nP p: papá, pato, pipa."
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "m",
+     "o": [
+      "p",
+      "n"
+     ],
+     "e": "Es la eme: M m.",
+     "say": "Toca la eme.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "p",
+     "o": [
+      "m",
+      "b"
+     ],
+     "e": "Es la pe: P p.",
+     "say": "Toca la pe.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "M",
+     "o": [
+      "P",
+      "L"
+     ],
+     "e": "Es la eme: M m.",
+     "say": "Toca la eme mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "P",
+     "o": [
+      "M",
+      "S"
+     ],
+     "e": "Es la pe: P p.",
+     "say": "Toca la pe mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "M",
+       "m"
+      ],
+      [
+       "P",
+       "p"
+      ],
+      [
+       "A",
+       "a"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "¿Qué dibujo empieza por m?",
+     "a": "✋",
+     "o": [
+      "🦆",
+      "☀️"
+     ],
+     "e": "«Mano» empieza por m.",
+     "say": "¿Qué dibujo empieza por la letra eme?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por p?",
+     "a": "🦆",
+     "o": [
+      "🐵",
+      "🌙"
+     ],
+     "e": "«Pato» empieza por p.",
+     "say": "¿Qué dibujo empieza por la letra pe?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por m?",
+     "a": "🐵",
+     "o": [
+      "🍐",
+      "🐱"
+     ],
+     "e": "«Mono» empieza por m.",
+     "say": "¿Qué dibujo empieza por la letra eme?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por p?",
+     "a": "⚽",
+     "o": [
+      "🍎",
+      "🎲"
+     ],
+     "e": "«Pelota» empieza por p.",
+     "say": "¿Qué dibujo empieza por la letra pe?"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___apa",
+     "a": "m",
+     "o": [
+      "p",
+      "s"
+     ],
+     "e": "Se escribe «mapa».",
+     "say": "¿Qué falta en la palabra «mapa»?",
+     "mudo": true,
+     "pic": "🗺️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ma___a",
+     "a": "p",
+     "o": [
+      "m",
+      "t"
+     ],
+     "e": "Se escribe «mapa».",
+     "say": "¿Qué falta en la palabra «mapa»?",
+     "mudo": true,
+     "pic": "🗺️"
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "mapa",
+     "o": [
+      "mamá",
+      "papá"
+     ],
+     "e": "Aquí pone «mapa».",
+     "say": "Toca la palabra «mapa».",
+     "mudo": true
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "pipa",
+     "o": [
+      "puma",
+      "mapa"
+     ],
+     "e": "Aquí pone «pipa».",
+     "say": "Toca la palabra «pipa».",
+     "mudo": true
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "mamá",
+     "o": [
+      "papá",
+      "mapa"
+     ],
+     "e": "Aquí pone «mamá».",
+     "say": "Toca la palabra «mamá».",
+     "mudo": true
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "puma",
+     "o": [
+      "pomo",
+      "pipa"
+     ],
+     "e": "Aquí pone «puma».",
+     "say": "Toca la palabra «puma».",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-2",
+   "zone": "letras",
+   "title": "L y s",
+   "emoji": "☀️",
+   "reading": {
+    "kind": "ficha",
+    "title": "La ele y la ese",
+    "emoji": "☀️",
+    "text": "L l: luna, lupa, pala.\nS s: sol, sopa, mesa."
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "l",
+     "o": [
+      "s",
+      "i"
+     ],
+     "e": "Es la ele: L l.",
+     "say": "Toca la ele.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "s",
+     "o": [
+      "l",
+      "m"
+     ],
+     "e": "Es la ese: S s.",
+     "say": "Toca la ese.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "L",
+     "o": [
+      "P",
+      "M"
+     ],
+     "e": "Es la ele: L l.",
+     "say": "Toca la ele mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "S",
+     "o": [
+      "L",
+      "P"
+     ],
+     "e": "Es la ese: S s.",
+     "say": "Toca la ese mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "L",
+       "l"
+      ],
+      [
+       "S",
+       "s"
+      ],
+      [
+       "M",
+       "m"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "¿Qué dibujo empieza por l?",
+     "a": "🌙",
+     "o": [
+      "☀️",
+      "✋"
+     ],
+     "e": "«Luna» empieza por l.",
+     "say": "¿Qué dibujo empieza por la letra ele?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por s?",
+     "a": "🍄",
+     "o": [
+      "📖",
+      "🦆"
+     ],
+     "e": "«Seta» empieza por s.",
+     "say": "¿Qué dibujo empieza por la letra ese?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por l?",
+     "a": "🦁",
+     "o": [
+      "🐍",
+      "🐄"
+     ],
+     "e": "«León» empieza por l.",
+     "say": "¿Qué dibujo empieza por la letra ele?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por s?",
+     "a": "🍉",
+     "o": [
+      "🍋",
+      "🍐"
+     ],
+     "e": "«Sandía» empieza por s.",
+     "say": "¿Qué dibujo empieza por la letra ese?"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___upa",
+     "a": "l",
+     "o": [
+      "s",
+      "p"
+     ],
+     "e": "Se escribe «lupa».",
+     "say": "¿Qué falta en la palabra «lupa»?",
+     "mudo": true,
+     "pic": "🔍"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ol",
+     "a": "s",
+     "o": [
+      "l",
+      "m"
+     ],
+     "e": "Se escribe «sol».",
+     "say": "¿Qué falta en la palabra «sol»?",
+     "mudo": true,
+     "pic": "☀️"
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "mesa",
+     "o": [
+      "misa",
+      "masa"
+     ],
+     "e": "Aquí pone «mesa».",
+     "say": "Toca la palabra «mesa».",
+     "mudo": true
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "pala",
+     "o": [
+      "pila",
+      "sala"
+     ],
+     "e": "Aquí pone «pala».",
+     "say": "Toca la palabra «pala».",
+     "mudo": true
+    },
+    {
+     "q": "¿Qué palabra es la del dibujo?",
+     "a": "lupa",
+     "o": [
+      "mapa",
+      "sopa"
+     ],
+     "e": "Es «lupa».",
+     "pic": "🔍",
+     "mudo": true
+    },
+    {
+     "q": "¿Qué palabra es la del dibujo?",
+     "a": "sol",
+     "o": [
+      "sal",
+      "mil"
+     ],
+     "e": "Es «sol».",
+     "pic": "☀️",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🏝️",
+     "o": [
+      "🗺️",
+      "☀️"
+     ],
+     "e": "Pone «isla».",
+     "show": "isla",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🌊",
+     "o": [
+      "🔍",
+      "🐻"
+     ],
+     "e": "Pone «ola».",
+     "show": "ola",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-3",
+   "zone": "letras",
+   "title": "T y d",
+   "emoji": "🍅",
+   "reading": {
+    "kind": "ficha",
+    "title": "La te y la de",
+    "emoji": "🍅",
+    "text": "T t: tomate, moto, pato.\nD d: dado, dedo, moneda."
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "t",
+     "o": [
+      "l",
+      "d"
+     ],
+     "e": "Es la te: T t.",
+     "say": "Toca la te.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "d",
+     "o": [
+      "b",
+      "t"
+     ],
+     "e": "Es la de: D d.",
+     "say": "Toca la de.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "T",
+     "o": [
+      "D",
+      "L"
+     ],
+     "e": "Es la te: T t.",
+     "say": "Toca la te mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "D",
+     "o": [
+      "P",
+      "T"
+     ],
+     "e": "Es la de: D d.",
+     "say": "Toca la de mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "T",
+       "t"
+      ],
+      [
+       "D",
+       "d"
+      ],
+      [
+       "L",
+       "l"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "¿Qué dibujo empieza por t?",
+     "a": "🍅",
+     "o": [
+      "🎲",
+      "☀️"
+     ],
+     "e": "«Tomate» empieza por t.",
+     "say": "¿Qué dibujo empieza por la letra te?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por d?",
+     "a": "☝️",
+     "o": [
+      "🐢",
+      "🍐"
+     ],
+     "e": "«Dedo» empieza por d.",
+     "say": "¿Qué dibujo empieza por la letra de?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por t?",
+     "a": "🥁",
+     "o": [
+      "🐬",
+      "🌙"
+     ],
+     "e": "«Tambor» empieza por t.",
+     "say": "¿Qué dibujo empieza por la letra te?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por d?",
+     "a": "🦷",
+     "o": [
+      "🚂",
+      "✋"
+     ],
+     "e": "«Diente» empieza por d.",
+     "say": "¿Qué dibujo empieza por la letra de?"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ado",
+     "a": "d",
+     "o": [
+      "t",
+      "l"
+     ],
+     "e": "Se escribe «dado».",
+     "say": "¿Qué falta en la palabra «dado»?",
+     "mudo": true,
+     "pic": "🎲"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "pa___o",
+     "a": "t",
+     "o": [
+      "d",
+      "s"
+     ],
+     "e": "Se escribe «pato».",
+     "say": "¿Qué falta en la palabra «pato»?",
+     "mudo": true,
+     "pic": "🦆"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "de___o",
+     "a": "d",
+     "o": [
+      "t",
+      "p"
+     ],
+     "e": "Se escribe «dedo».",
+     "say": "¿Qué falta en la palabra «dedo»?",
+     "mudo": true,
+     "pic": "☝️"
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🏍️",
+     "o": [
+      "🍅",
+      "🎲"
+     ],
+     "e": "Pone «moto».",
+     "show": "moto",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "⚽",
+     "o": [
+      "🦆",
+      "🍄"
+     ],
+     "e": "Pone «pelota».",
+     "show": "pelota",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🍄",
+     "o": [
+      "☝️",
+      "🏍️"
+     ],
+     "e": "Pone «seta».",
+     "show": "seta",
+     "mudo": true
+    },
+    {
+     "q": "¿Qué palabra es la del dibujo?",
+     "a": "tomate",
+     "o": [
+      "pelota",
+      "maleta"
+     ],
+     "e": "Es «tomate».",
+     "pic": "🍅",
+     "mudo": true
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "dos",
+     "o": [
+      "tos",
+      "sol"
+     ],
+     "e": "Aquí pone «dos».",
+     "say": "Toca la palabra «dos».",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-4",
+   "zone": "letras",
+   "title": "N y ñ",
+   "emoji": "🍍",
+   "reading": {
+    "kind": "ficha",
+    "title": "La ene y la eñe",
+    "emoji": "🍍",
+    "text": "N n: nube, luna, mano.\nÑ ñ: niña, piña, uña.\nLa eñe lleva un sombrerito."
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "n",
+     "o": [
+      "ñ",
+      "m"
+     ],
+     "e": "Es la ene: N n.",
+     "say": "Toca la ene.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "ñ",
+     "o": [
+      "n",
+      "u"
+     ],
+     "e": "Es la eñe: Ñ ñ.",
+     "say": "Toca la eñe.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "N",
+     "o": [
+      "M",
+      "Ñ"
+     ],
+     "e": "Es la ene: N n.",
+     "say": "Toca la ene mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "Ñ",
+     "o": [
+      "N",
+      "P"
+     ],
+     "e": "Es la eñe: Ñ ñ.",
+     "say": "Toca la eñe mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "N",
+       "n"
+      ],
+      [
+       "Ñ",
+       "ñ"
+      ],
+      [
+       "T",
+       "t"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "¿Qué dibujo empieza por n?",
+     "a": "☁️",
+     "o": [
+      "✋",
+      "🎲"
+     ],
+     "e": "«Nube» empieza por n.",
+     "say": "¿Qué dibujo empieza por la letra ene?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por n?",
+     "a": "👃",
+     "o": [
+      "🌙",
+      "🦶"
+     ],
+     "e": "«Nariz» empieza por n.",
+     "say": "¿Qué dibujo empieza por la letra ene?"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "pi___a",
+     "a": "ñ",
+     "o": [
+      "n",
+      "m"
+     ],
+     "e": "Se escribe «piña».",
+     "say": "¿Qué falta en la palabra «piña»?",
+     "mudo": true,
+     "pic": "🍍"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "lu___a",
+     "a": "n",
+     "o": [
+      "ñ",
+      "p"
+     ],
+     "e": "Se escribe «luna».",
+     "say": "¿Qué falta en la palabra «luna»?",
+     "mudo": true,
+     "pic": "🌙"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ni___a",
+     "a": "ñ",
+     "o": [
+      "n",
+      "l"
+     ],
+     "e": "Se escribe «niña».",
+     "say": "¿Qué falta en la palabra «niña»?",
+     "mudo": true,
+     "pic": "👧"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ma___o",
+     "a": "n",
+     "o": [
+      "ñ",
+      "t"
+     ],
+     "e": "Se escribe «mano».",
+     "say": "¿Qué falta en la palabra «mano»?",
+     "mudo": true,
+     "pic": "✋"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "mo___o",
+     "a": "n",
+     "o": [
+      "ñ",
+      "d"
+     ],
+     "e": "Se escribe «mono».",
+     "say": "¿Qué falta en la palabra «mono»?",
+     "mudo": true,
+     "pic": "🐵"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ube",
+     "a": "n",
+     "o": [
+      "ñ",
+      "s"
+     ],
+     "e": "Se escribe «nube».",
+     "say": "¿Qué falta en la palabra «nube»?",
+     "mudo": true,
+     "pic": "☁️"
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🍍",
+     "o": [
+      "🦆",
+      "👧"
+     ],
+     "e": "Pone «piña».",
+     "show": "piña",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🍋",
+     "o": [
+      "🍈",
+      "🌙"
+     ],
+     "e": "Pone «limón».",
+     "show": "limón",
+     "mudo": true
+    },
+    {
+     "q": "¿Qué palabra es la del dibujo?",
+     "a": "niño",
+     "o": [
+      "nido",
+      "nudo"
+     ],
+     "e": "Es «niño».",
+     "pic": "👦",
+     "mudo": true
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "sueño",
+     "o": [
+      "suelo",
+      "suena"
+     ],
+     "e": "Aquí pone «sueño».",
+     "say": "Toca la palabra «sueño».",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-5",
+   "zone": "letras",
+   "title": "B y v",
+   "emoji": "👢",
+   "reading": {
+    "kind": "ficha",
+    "title": "La be y la uve",
+    "emoji": "👢",
+    "text": "B b: bota, bebé, nube.\nV v: vaca, vela, uva.\n¡Suenan igual! Hay que recordar la palabra."
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "b",
+     "o": [
+      "d",
+      "p"
+     ],
+     "e": "Es la be: B b.",
+     "say": "Toca la be.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "v",
+     "o": [
+      "n",
+      "u"
+     ],
+     "e": "Es la uve: V v.",
+     "say": "Toca la uve.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "B",
+     "o": [
+      "D",
+      "V"
+     ],
+     "e": "Es la be: B b.",
+     "say": "Toca la be mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "V",
+     "o": [
+      "B",
+      "N"
+     ],
+     "e": "Es la uve: V v.",
+     "say": "Toca la uve mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "B",
+       "b"
+      ],
+      [
+       "V",
+       "v"
+      ],
+      [
+       "D",
+       "d"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "bota",
+       "👢"
+      ],
+      [
+       "vela",
+       "🕯️"
+      ],
+      [
+       "nube",
+       "☁️"
+      ]
+     ],
+     "e": "Bota, vela y nube.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "uva",
+       "🍇"
+      ],
+      [
+       "bebé",
+       "👶"
+      ],
+      [
+       "pato",
+       "🦆"
+      ]
+     ],
+     "e": "Uva, bebé y pato.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "bota",
+       "👢"
+      ],
+      [
+       "uva",
+       "🍇"
+      ],
+      [
+       "vestido",
+       "👗"
+      ]
+     ],
+     "e": "Bota, uva y vestido.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "violín",
+       "🎻"
+      ],
+      [
+       "bota",
+       "👢"
+      ],
+      [
+       "nube",
+       "☁️"
+      ]
+     ],
+     "e": "Violín, bota y nube.",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ota",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «bota».",
+     "say": "¿Qué falta en la palabra «bota»?",
+     "mudo": true,
+     "pic": "👢"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ela",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «vela».",
+     "say": "¿Qué falta en la palabra «vela»?",
+     "mudo": true,
+     "pic": "🕯️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "u___a",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «uva».",
+     "say": "¿Qué falta en la palabra «uva»?",
+     "mudo": true,
+     "pic": "🍇"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "nu___e",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «nube».",
+     "say": "¿Qué falta en la palabra «nube»?",
+     "mudo": true,
+     "pic": "☁️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___estido",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «vestido».",
+     "say": "¿Qué falta en la palabra «vestido»?",
+     "mudo": true,
+     "pic": "👗"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ebé",
+     "a": "b",
+     "o": [
+      "v"
+     ],
+     "e": "Se escribe «bebé».",
+     "say": "¿Qué falta en la palabra «bebé»?",
+     "mudo": true,
+     "pic": "👶"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___iolín",
+     "a": "v",
+     "o": [
+      "b"
+     ],
+     "e": "Se escribe «violín».",
+     "say": "¿Qué falta en la palabra «violín»?",
+     "mudo": true,
+     "pic": "🎻"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-6",
+   "zone": "letras",
+   "title": "F y h",
+   "emoji": "🧚‍♀️",
+   "reading": {
+    "kind": "ficha",
+    "title": "La efe y la hache",
+    "emoji": "🧚‍♀️",
+    "text": "F f: foto, sofá, feliz.\nH h: hada, huevo, hoja.\nLa hache no suena. ¡Es muda!"
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "f",
+     "o": [
+      "t",
+      "h"
+     ],
+     "e": "Es la efe: F f.",
+     "say": "Toca la efe.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "h",
+     "o": [
+      "n",
+      "b"
+     ],
+     "e": "Es la hache: H h.",
+     "say": "Toca la hache.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "F",
+     "o": [
+      "T",
+      "E"
+     ],
+     "e": "Es la efe: F f.",
+     "say": "Toca la efe mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "H",
+     "o": [
+      "N",
+      "M"
+     ],
+     "e": "Es la hache: H h.",
+     "say": "Toca la hache mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "F",
+       "f"
+      ],
+      [
+       "H",
+       "h"
+      ],
+      [
+       "B",
+       "b"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "¿Qué dibujo empieza por f?",
+     "a": "🌸",
+     "o": [
+      "🥚",
+      "🐄"
+     ],
+     "e": "«Flor» empieza por f.",
+     "say": "¿Qué dibujo empieza por la letra efe?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por f?",
+     "a": "🔥",
+     "o": [
+      "☀️",
+      "🐟"
+     ],
+     "e": "«Fuego» empieza por f.",
+     "say": "¿Qué dibujo empieza por la letra efe?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por f?",
+     "a": "👻",
+     "o": [
+      "🐵",
+      "🧚‍♀️"
+     ],
+     "e": "«Fantasma» empieza por f.",
+     "say": "¿Qué dibujo empieza por la letra efe?"
+    },
+    {
+     "q": "Todas empiezan por hache, menos una. ¿Cuál?",
+     "a": "🐻",
+     "o": [
+      "🧚‍♀️",
+      "🥚"
+     ],
+     "e": "«Oso» se escribe sin hache."
+    },
+    {
+     "q": "¿Qué palabra se escribe con hache al principio?",
+     "a": "🍦",
+     "o": [
+      "🌊",
+      "🍇"
+     ],
+     "e": "«Helado» empieza por hache, aunque no suena."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ada",
+     "a": "h",
+     "o": [
+      "f"
+     ],
+     "e": "Se escribe «hada».",
+     "say": "¿Qué falta en la palabra «hada»?",
+     "mudo": true,
+     "pic": "🧚‍♀️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "so___á",
+     "a": "f",
+     "o": [
+      "h",
+      "p"
+     ],
+     "e": "Se escribe «sofá».",
+     "say": "¿Qué falta en la palabra «sofá»?",
+     "mudo": true,
+     "pic": "🛋️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___uevo",
+     "a": "h",
+     "o": [
+      "f"
+     ],
+     "e": "Se escribe «huevo».",
+     "say": "¿Qué falta en la palabra «huevo»?",
+     "mudo": true,
+     "pic": "🥚"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___elado",
+     "a": "h",
+     "o": [
+      "f"
+     ],
+     "e": "Se escribe «helado».",
+     "say": "¿Qué falta en la palabra «helado»?",
+     "mudo": true,
+     "pic": "🍦"
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🛋️",
+     "o": [
+      "🧚‍♀️",
+      "👢"
+     ],
+     "e": "Pone «sofá».",
+     "show": "sofá",
+     "mudo": true
+    },
+    {
+     "q": "¿Qué palabra es la del dibujo?",
+     "a": "hueso",
+     "o": [
+      "huevo",
+      "suelo"
+     ],
+     "e": "Es «hueso».",
+     "pic": "🦴",
+     "mudo": true
+    },
+    {
+     "q": "Escucha y toca la palabra.",
+     "a": "foto",
+     "o": [
+      "moto",
+      "voto"
+     ],
+     "e": "Aquí pone «foto».",
+     "say": "Toca la palabra «foto».",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-7",
+   "zone": "letras",
+   "title": "R y rr",
+   "emoji": "🐶",
+   "reading": {
+    "kind": "ficha",
+    "title": "La erre suave y la erre fuerte",
+    "emoji": "🐶",
+    "text": "Suave: pera, loro, toro.\nFuerte: perro, torre, burro.\nAl principio de la palabra siempre suena fuerte: rana."
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "r",
+     "o": [
+      "n",
+      "t"
+     ],
+     "e": "Es la erre: R r.",
+     "say": "Toca la erre.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "R",
+     "o": [
+      "P",
+      "B"
+     ],
+     "e": "Es la erre: R r.",
+     "say": "Toca la erre mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "pe___o",
+     "a": "rr",
+     "o": [
+      "r"
+     ],
+     "e": "Se escribe «perro».",
+     "say": "¿Qué falta en la palabra «perro»?",
+     "mudo": true,
+     "pic": "🐶"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "pe___a",
+     "a": "r",
+     "o": [
+      "rr"
+     ],
+     "e": "Se escribe «pera».",
+     "say": "¿Qué falta en la palabra «pera»?",
+     "mudo": true,
+     "pic": "🍐"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "lo___o",
+     "a": "r",
+     "o": [
+      "rr"
+     ],
+     "e": "Se escribe «loro».",
+     "say": "¿Qué falta en la palabra «loro»?",
+     "mudo": true,
+     "pic": "🦜"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "to___o",
+     "a": "r",
+     "o": [
+      "rr"
+     ],
+     "e": "Se escribe «toro».",
+     "say": "¿Qué falta en la palabra «toro»?",
+     "mudo": true,
+     "pic": "🐂"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "go___a",
+     "a": "rr",
+     "o": [
+      "r"
+     ],
+     "e": "Se escribe «gorra».",
+     "say": "¿Qué falta en la palabra «gorra»?",
+     "mudo": true,
+     "pic": "🧢"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ti___ita",
+     "a": "r",
+     "o": [
+      "rr"
+     ],
+     "e": "Se escribe «tirita».",
+     "say": "¿Qué falta en la palabra «tirita»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "to___e",
+     "a": "rr",
+     "o": [
+      "r"
+     ],
+     "e": "Se escribe «torre».",
+     "say": "¿Qué falta en la palabra «torre»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "bu___o",
+     "a": "rr",
+     "o": [
+      "r"
+     ],
+     "e": "Se escribe «burro».",
+     "say": "¿Qué falta en la palabra «burro»?",
+     "mudo": true
+    },
+    {
+     "t": "sort",
+     "q": "¿La erre suena suave o fuerte?",
+     "g": [
+      [
+       "Suave",
+       [
+        "pera",
+        "loro",
+        "toro",
+        "cara",
+        "oreja",
+        "mariposa"
+       ]
+      ],
+      [
+       "Fuerte",
+       [
+        "perro",
+        "torre",
+        "burro",
+        "rana",
+        "rosa",
+        "ratón"
+       ]
+      ]
+     ],
+     "e": "Al principio y con dos erres suena fuerte."
+    },
+    {
+     "t": "sort",
+     "q": "¿La erre suena suave o fuerte?",
+     "g": [
+      [
+       "Suave",
+       [
+        "🍐",
+        "🦜",
+        "🐂",
+        "🦋",
+        "✂️"
+       ]
+      ],
+      [
+       "Fuerte",
+       [
+        "🐶",
+        "🐸",
+        "🌹",
+        "⏰",
+        "🧢"
+       ]
+      ]
+     ],
+     "e": "Di cada nombre en voz alta y nota cómo suena la erre."
+    },
+    {
+     "q": "¿Qué dibujo empieza por r?",
+     "a": "🐭",
+     "o": [
+      "🍐",
+      "🦜"
+     ],
+     "e": "«Ratón» empieza por r.",
+     "say": "¿Qué dibujo empieza por la letra erre?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por r?",
+     "a": "🎁",
+     "o": [
+      "🐂",
+      "🌸"
+     ],
+     "e": "«Regalo» empieza por r.",
+     "say": "¿Qué dibujo empieza por la letra erre?"
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🐸",
+     "o": [
+      "🍐",
+      "🐭"
+     ],
+     "e": "Pone «rana».",
+     "show": "rana",
+     "mudo": true
+    },
+    {
+     "q": "¿Qué palabra es la del dibujo?",
+     "a": "perro",
+     "o": [
+      "pero",
+      "pera"
+     ],
+     "e": "Es «perro».",
+     "pic": "🐶",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-8",
+   "zone": "letras",
+   "title": "Ch, ll e y",
+   "emoji": "🔑",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dos letras, un sonido",
+    "emoji": "🔑",
+    "text": "Ch: leche, noche, chocolate.\nLl: llave, silla, botella.\nY y: yema, payaso, yoyó."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "leche",
+       "🥛"
+      ],
+      [
+       "llave",
+       "🔑"
+      ],
+      [
+       "payaso",
+       "🤡"
+      ]
+     ],
+     "e": "Leche, llave y payaso.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "chocolate",
+       "🍫"
+      ],
+      [
+       "bombilla",
+       "💡"
+      ],
+      [
+       "mochila",
+       "🎒"
+      ]
+     ],
+     "e": "Chocolate, bombilla y mochila.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "lluvia",
+       "🌧️"
+      ],
+      [
+       "coche",
+       "🚗"
+      ],
+      [
+       "ballena",
+       "🐋"
+      ]
+     ],
+     "e": "Lluvia, coche y ballena.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "camello",
+       "🐫"
+      ],
+      [
+       "leche",
+       "🥛"
+      ],
+      [
+       "payaso",
+       "🤡"
+      ]
+     ],
+     "e": "Camello, leche y payaso.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "payaso",
+       "🤡"
+      ],
+      [
+       "mochila",
+       "🎒"
+      ],
+      [
+       "llave",
+       "🔑"
+      ]
+     ],
+     "e": "Payaso, mochila y llave.",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "le___e",
+     "a": "ch",
+     "o": [
+      "ll",
+      "y"
+     ],
+     "e": "Se escribe «leche».",
+     "say": "¿Qué falta en la palabra «leche»?",
+     "mudo": true,
+     "pic": "🥛"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ave",
+     "a": "ll",
+     "o": [
+      "ch"
+     ],
+     "e": "Se escribe «llave».",
+     "say": "¿Qué falta en la palabra «llave»?",
+     "mudo": true,
+     "pic": "🔑"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "pa___aso",
+     "a": "y",
+     "o": [
+      "ch"
+     ],
+     "e": "Se escribe «payaso».",
+     "say": "¿Qué falta en la palabra «payaso»?",
+     "mudo": true,
+     "pic": "🤡"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "bombi___a",
+     "a": "ll",
+     "o": [
+      "ch"
+     ],
+     "e": "Se escribe «bombilla».",
+     "say": "¿Qué falta en la palabra «bombilla»?",
+     "mudo": true,
+     "pic": "💡"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "mo___ila",
+     "a": "ch",
+     "o": [
+      "ll"
+     ],
+     "e": "Se escribe «mochila».",
+     "say": "¿Qué falta en la palabra «mochila»?",
+     "mudo": true,
+     "pic": "🎒"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___uvia",
+     "a": "ll",
+     "o": [
+      "ch"
+     ],
+     "e": "Se escribe «lluvia».",
+     "say": "¿Qué falta en la palabra «lluvia»?",
+     "mudo": true,
+     "pic": "🌧️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ba___ena",
+     "a": "ll",
+     "o": [
+      "ch"
+     ],
+     "e": "Se escribe «ballena».",
+     "say": "¿Qué falta en la palabra «ballena»?",
+     "mudo": true,
+     "pic": "🐋"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "no___e",
+     "a": "ch",
+     "o": [
+      "ll"
+     ],
+     "e": "Se escribe «noche».",
+     "say": "¿Qué falta en la palabra «noche»?",
+     "mudo": true,
+     "pic": "🌃"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "co___e",
+     "a": "ch",
+     "o": [
+      "y"
+     ],
+     "e": "Se escribe «coche».",
+     "say": "¿Qué falta en la palabra «coche»?",
+     "mudo": true,
+     "pic": "🚗"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-9",
+   "zone": "letras",
+   "title": "Ca, co, cu, que, qui",
+   "emoji": "🧀",
+   "reading": {
+    "kind": "ficha",
+    "title": "El sonido de casa y queso",
+    "emoji": "🧀",
+    "text": "Con c: casa, coco, cuna.\nCon qu: queso, quince.\nLa u de que y qui no suena."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___sa",
+     "a": "ca",
+     "o": [
+      "que",
+      "co"
+     ],
+     "e": "Se escribe «casa».",
+     "say": "¿Qué falta en la palabra «casa»?",
+     "mudo": true,
+     "pic": "🏠"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___so",
+     "a": "que",
+     "o": [
+      "ca",
+      "qui"
+     ],
+     "e": "Se escribe «queso».",
+     "say": "¿Qué falta en la palabra «queso»?",
+     "mudo": true,
+     "pic": "🧀"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "co___",
+     "a": "co",
+     "o": [
+      "ca",
+      "que"
+     ],
+     "e": "Se escribe «coco».",
+     "say": "¿Qué falta en la palabra «coco»?",
+     "mudo": true,
+     "pic": "🥥"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ma",
+     "a": "ca",
+     "o": [
+      "cu",
+      "co"
+     ],
+     "e": "Se escribe «cama».",
+     "say": "¿Qué falta en la palabra «cama»?",
+     "mudo": true,
+     "pic": "🛏️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___chara",
+     "a": "cu",
+     "o": [
+      "co",
+      "que"
+     ],
+     "e": "Se escribe «cuchara».",
+     "say": "¿Qué falta en la palabra «cuchara»?",
+     "mudo": true,
+     "pic": "🥄"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___mión",
+     "a": "ca",
+     "o": [
+      "cu",
+      "qui"
+     ],
+     "e": "Se escribe «camión».",
+     "say": "¿Qué falta en la palabra «camión»?",
+     "mudo": true,
+     "pic": "🚚"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___nejo",
+     "a": "co",
+     "o": [
+      "ca",
+      "cu"
+     ],
+     "e": "Se escribe «conejo».",
+     "say": "¿Qué falta en la palabra «conejo»?",
+     "mudo": true,
+     "pic": "🐰"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___nce",
+     "a": "qui",
+     "o": [
+      "que",
+      "ca"
+     ],
+     "e": "Se escribe «quince».",
+     "say": "¿Qué falta en la palabra «quince»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "par___",
+     "a": "que",
+     "o": [
+      "qui",
+      "ca"
+     ],
+     "e": "Se escribe «parque».",
+     "say": "¿Qué falta en la palabra «parque»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "va___",
+     "a": "ca",
+     "o": [
+      "co",
+      "que"
+     ],
+     "e": "Se escribe «vaca».",
+     "say": "¿Qué falta en la palabra «vaca»?",
+     "mudo": true,
+     "pic": "🐄"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "mos___to",
+     "a": "qui",
+     "o": [
+      "que",
+      "cu"
+     ],
+     "e": "Se escribe «mosquito».",
+     "say": "¿Qué falta en la palabra «mosquito»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "bar___",
+     "a": "co",
+     "o": [
+      "ca",
+      "cu"
+     ],
+     "e": "Se escribe «barco».",
+     "say": "¿Qué falta en la palabra «barco»?",
+     "mudo": true,
+     "pic": "⛵"
+    },
+    {
+     "t": "sort",
+     "q": "¿Con c o con qu?",
+     "g": [
+      [
+       "c",
+       [
+        "🏠",
+        "🥥",
+        "🛏️",
+        "🥄",
+        "🐄"
+       ]
+      ],
+      [
+       "qu",
+       [
+        "queso",
+        "quince",
+        "parque",
+        "mosquito"
+       ]
+      ]
+     ],
+     "e": "Delante de e y de i, este sonido se escribe con qu."
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🧀",
+     "o": [
+      "🏠",
+      "🚗"
+     ],
+     "e": "Pone «queso».",
+     "show": "queso",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-10",
+   "zone": "letras",
+   "title": "Za, zo, zu, ce, ci",
+   "emoji": "👞",
+   "reading": {
+    "kind": "ficha",
+    "title": "El sonido de zapato y cena",
+    "emoji": "👞",
+    "text": "Con z: zapato, zorro, azul.\nCon c: cena, cinco, cereza."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___pato",
+     "a": "za",
+     "o": [
+      "ce",
+      "zo"
+     ],
+     "e": "Se escribe «zapato».",
+     "say": "¿Qué falta en la palabra «zapato»?",
+     "mudo": true,
+     "pic": "👞"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___rro",
+     "a": "zo",
+     "o": [
+      "ci",
+      "za"
+     ],
+     "e": "Se escribe «zorro».",
+     "say": "¿Qué falta en la palabra «zorro»?",
+     "mudo": true,
+     "pic": "🦊"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___bra",
+     "a": "ce",
+     "o": [
+      "za",
+      "ci"
+     ],
+     "e": "Se escribe «cebra».",
+     "say": "¿Qué falta en la palabra «cebra»?",
+     "mudo": true,
+     "pic": "🦓"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___nco",
+     "a": "ci",
+     "o": [
+      "ce",
+      "zo"
+     ],
+     "e": "Se escribe «cinco».",
+     "say": "¿Qué falta en la palabra «cinco»?",
+     "mudo": true,
+     "pic": "5️⃣"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ta___",
+     "a": "za",
+     "o": [
+      "ci",
+      "zu"
+     ],
+     "e": "Se escribe «taza».",
+     "say": "¿Qué falta en la palabra «taza»?",
+     "mudo": true,
+     "pic": "☕"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___nahoria",
+     "a": "za",
+     "o": [
+      "ce",
+      "zu"
+     ],
+     "e": "Se escribe «zanahoria».",
+     "say": "¿Qué falta en la palabra «zanahoria»?",
+     "mudo": true,
+     "pic": "🥕"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___rdo",
+     "a": "ce",
+     "o": [
+      "ci",
+      "za"
+     ],
+     "e": "Se escribe «cerdo».",
+     "say": "¿Qué falta en la palabra «cerdo»?",
+     "mudo": true,
+     "pic": "🐷"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "a___l",
+     "a": "zu",
+     "o": [
+      "ce",
+      "zo"
+     ],
+     "e": "Se escribe «azul».",
+     "say": "¿Qué falta en la palabra «azul»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "bra___",
+     "a": "zo",
+     "o": [
+      "ci",
+      "za"
+     ],
+     "e": "Se escribe «brazo».",
+     "say": "¿Qué falta en la palabra «brazo»?",
+     "mudo": true,
+     "pic": "💪"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "bi___",
+     "a": "ci",
+     "o": [
+      "ce",
+      "zu"
+     ],
+     "e": "Se escribe «bici».",
+     "say": "¿Qué falta en la palabra «bici»?",
+     "mudo": true,
+     "pic": "🚲"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___reza",
+     "a": "ce",
+     "o": [
+      "zo",
+      "ci"
+     ],
+     "e": "Se escribe «cereza».",
+     "say": "¿Qué falta en la palabra «cereza»?",
+     "mudo": true,
+     "pic": "🍒"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "man___na",
+     "a": "za",
+     "o": [
+      "ce",
+      "zo"
+     ],
+     "e": "Se escribe «manzana».",
+     "say": "¿Qué falta en la palabra «manzana»?",
+     "mudo": true,
+     "pic": "🍎"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "taza",
+       "☕"
+      ],
+      [
+       "cebra",
+       "🦓"
+      ],
+      [
+       "zorro",
+       "🦊"
+      ]
+     ],
+     "e": "Taza, cebra y zorro.",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🐷",
+     "o": [
+      "🦓",
+      "👞"
+     ],
+     "e": "Pone «cerdo».",
+     "show": "cerdo",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-11",
+   "zone": "letras",
+   "title": "Ga, go, gu, gue, gui",
+   "emoji": "🐱",
+   "reading": {
+    "kind": "ficha",
+    "title": "El sonido de gato y guitarra",
+    "emoji": "🐱",
+    "text": "Con g: gato, gota, gusano.\nCon gu: juguete, guitarra.\nLa u de gue y gui no suena."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___to",
+     "a": "ga",
+     "o": [
+      "go",
+      "gue"
+     ],
+     "e": "Se escribe «gato».",
+     "say": "¿Qué falta en la palabra «gato»?",
+     "mudo": true,
+     "pic": "🐱"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ta",
+     "a": "go",
+     "o": [
+      "ga",
+      "gui"
+     ],
+     "e": "Se escribe «gota».",
+     "say": "¿Qué falta en la palabra «gota»?",
+     "mudo": true,
+     "pic": "💧"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___sano",
+     "a": "gu",
+     "o": [
+      "ga",
+      "gue"
+     ],
+     "e": "Se escribe «gusano».",
+     "say": "¿Qué falta en la palabra «gusano»?",
+     "mudo": true,
+     "pic": "🐛"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___tarra",
+     "a": "gui",
+     "o": [
+      "gue",
+      "ga"
+     ],
+     "e": "Se escribe «guitarra».",
+     "say": "¿Qué falta en la palabra «guitarra»?",
+     "mudo": true,
+     "pic": "🎸"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ju___te",
+     "a": "gue",
+     "o": [
+      "gui",
+      "ga"
+     ],
+     "e": "Se escribe «juguete».",
+     "say": "¿Qué falta en la palabra «juguete»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___llina",
+     "a": "ga",
+     "o": [
+      "gu",
+      "gue"
+     ],
+     "e": "Se escribe «gallina».",
+     "say": "¿Qué falta en la palabra «gallina»?",
+     "mudo": true,
+     "pic": "🐔"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "á___la",
+     "a": "gui",
+     "o": [
+      "gue",
+      "ga"
+     ],
+     "e": "Se escribe «águila».",
+     "say": "¿Qué falta en la palabra «águila»?",
+     "mudo": true,
+     "pic": "🦅"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "fue___",
+     "a": "go",
+     "o": [
+      "ga",
+      "gui"
+     ],
+     "e": "Se escribe «fuego».",
+     "say": "¿Qué falta en la palabra «fuego»?",
+     "mudo": true,
+     "pic": "🔥"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "man___ra",
+     "a": "gue",
+     "o": [
+      "gui",
+      "ga"
+     ],
+     "e": "Se escribe «manguera».",
+     "say": "¿Qué falta en la palabra «manguera»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___rra",
+     "a": "go",
+     "o": [
+      "gu",
+      "gui"
+     ],
+     "e": "Se escribe «gorra».",
+     "say": "¿Qué falta en la palabra «gorra»?",
+     "mudo": true,
+     "pic": "🧢"
+    },
+    {
+     "t": "sort",
+     "q": "¿Con g o con gu?",
+     "g": [
+      [
+       "g",
+       [
+        "gato",
+        "gota",
+        "gusano",
+        "gallo",
+        "gorra"
+       ]
+      ],
+      [
+       "gue, gui",
+       [
+        "juguete",
+        "guitarra",
+        "águila",
+        "manguera"
+       ]
+      ]
+     ],
+     "e": "Delante de e y de i ponemos una u que no suena.",
+     "say": "Reparte las palabras. ¿Llevan gue o gui?"
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🐱",
+     "o": [
+      "🐓",
+      "💧"
+     ],
+     "e": "Pone «gato».",
+     "show": "gato",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "gusano",
+       "🐛"
+      ],
+      [
+       "guitarra",
+       "🎸"
+      ],
+      [
+       "gallo",
+       "🐓"
+      ]
+     ],
+     "e": "Gusano, guitarra y gallo.",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-12",
+   "zone": "letras",
+   "title": "J, ge, gi",
+   "emoji": "🦒",
+   "reading": {
+    "kind": "ficha",
+    "title": "El sonido de jirafa y genio",
+    "emoji": "🦒",
+    "text": "Con j: jirafa, ojo, caja.\nCon g: gente, gigante.\nGe y gi suenan como je y ji."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___irafa",
+     "a": "j",
+     "o": [
+      "g"
+     ],
+     "e": "Se escribe «jirafa».",
+     "say": "¿Qué falta en la palabra «jirafa»?",
+     "mudo": true,
+     "pic": "🦒"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "o___o",
+     "a": "j",
+     "o": [
+      "g",
+      "ch"
+     ],
+     "e": "Se escribe «ojo».",
+     "say": "¿Qué falta en la palabra «ojo»?",
+     "mudo": true,
+     "pic": "👁️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ho___a",
+     "a": "j",
+     "o": [
+      "g",
+      "ll"
+     ],
+     "e": "Se escribe «hoja».",
+     "say": "¿Qué falta en la palabra «hoja»?",
+     "mudo": true,
+     "pic": "🍃"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___enio",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «genio».",
+     "say": "¿Qué falta en la palabra «genio»?",
+     "mudo": true,
+     "pic": "🧞‍♂️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___irasol",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «girasol».",
+     "say": "¿Qué falta en la palabra «girasol»?",
+     "mudo": true,
+     "pic": "🌻"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ove___a",
+     "a": "j",
+     "o": [
+      "g",
+      "ñ"
+     ],
+     "e": "Se escribe «oveja».",
+     "say": "¿Qué falta en la palabra «oveja»?",
+     "mudo": true,
+     "pic": "🐑"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "abe___a",
+     "a": "j",
+     "o": [
+      "g",
+      "ll"
+     ],
+     "e": "Se escribe «abeja».",
+     "say": "¿Qué falta en la palabra «abeja»?",
+     "mudo": true,
+     "pic": "🐝"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___igante",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «gigante».",
+     "say": "¿Qué falta en la palabra «gigante»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ca___a",
+     "a": "j",
+     "o": [
+      "g",
+      "s"
+     ],
+     "e": "Se escribe «caja».",
+     "say": "¿Qué falta en la palabra «caja»?",
+     "mudo": true,
+     "pic": "📦"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "cone___o",
+     "a": "j",
+     "o": [
+      "g",
+      "rr"
+     ],
+     "e": "Se escribe «conejo».",
+     "say": "¿Qué falta en la palabra «conejo»?",
+     "mudo": true,
+     "pic": "🐰"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ti___eras",
+     "a": "j",
+     "o": [
+      "g"
+     ],
+     "e": "Se escribe «tijeras».",
+     "say": "¿Qué falta en la palabra «tijeras»?",
+     "mudo": true,
+     "pic": "✂️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___ente",
+     "a": "g",
+     "o": [
+      "j"
+     ],
+     "e": "Se escribe «gente».",
+     "say": "¿Qué falta en la palabra «gente»?",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🦒",
+     "o": [
+      "🌻",
+      "🧞‍♂️"
+     ],
+     "e": "Pone «jirafa».",
+     "show": "jirafa",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "👁️",
+     "o": [
+      "🍃",
+      "👂"
+     ],
+     "e": "Pone «ojo».",
+     "show": "ojo",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "hoja",
+       "🍃"
+      ],
+      [
+       "genio",
+       "🧞‍♂️"
+      ],
+      [
+       "abeja",
+       "🐝"
+      ]
+     ],
+     "e": "Hoja, genio y abeja.",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-let-13",
+   "zone": "letras",
+   "title": "K, w y x",
+   "emoji": "🥝",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tres letras raras",
+    "emoji": "🥝",
+    "text": "K k: kiwi, koala, kilo.\nW w: wifi, web.\nX x: taxi, boxeo, extra.\nHay muy pocas palabras con ellas."
+   },
+   "items": [
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "k",
+     "o": [
+      "h",
+      "x"
+     ],
+     "e": "Es la ka: K k.",
+     "say": "Toca la ka.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "w",
+     "o": [
+      "v",
+      "m"
+     ],
+     "e": "Es la uve doble: W w.",
+     "say": "Toca la uve doble.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra.",
+     "a": "x",
+     "o": [
+      "k",
+      "v"
+     ],
+     "e": "Es la equis: X x.",
+     "say": "Toca la equis.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "K",
+     "o": [
+      "R",
+      "X"
+     ],
+     "e": "Es la ka: K k.",
+     "say": "Toca la ka mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "Escucha y toca la letra mayúscula.",
+     "a": "W",
+     "o": [
+      "M",
+      "V"
+     ],
+     "e": "Es la uve doble: W w.",
+     "say": "Toca la uve doble mayúscula.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada mayúscula con su minúscula.",
+     "p": [
+      [
+       "K",
+       "k"
+      ],
+      [
+       "W",
+       "w"
+      ],
+      [
+       "X",
+       "x"
+      ]
+     ],
+     "e": "Es la misma letra: una grande y otra pequeña.",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "¿Qué dibujo empieza por k?",
+     "a": "🐨",
+     "o": [
+      "🐱",
+      "🚕"
+     ],
+     "e": "«Koala» empieza por k.",
+     "say": "¿Qué dibujo empieza por la letra ka?"
+    },
+    {
+     "q": "¿Qué dibujo empieza por k?",
+     "a": "🥝",
+     "o": [
+      "🧀",
+      "🍇"
+     ],
+     "e": "«Kiwi» empieza por k.",
+     "say": "¿Qué dibujo empieza por la letra ka?"
+    },
+    {
+     "q": "¿Qué dibujo lleva la letra equis?",
+     "a": "🚕",
+     "o": [
+      "🥝",
+      "🚗"
+     ],
+     "e": "«Taxi» lleva equis: ta-xi."
+    },
+    {
+     "q": "¿Qué dibujo lleva la letra equis?",
+     "a": "🎷",
+     "o": [
+      "🎸",
+      "🐨"
+     ],
+     "e": "«Saxofón» lleva equis: sa-xo-fón."
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ta___i",
+     "a": "x",
+     "o": [
+      "k",
+      "s"
+     ],
+     "e": "Se escribe «taxi».",
+     "say": "¿Qué falta en la palabra «taxi»?",
+     "mudo": true,
+     "pic": "🚕"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___oala",
+     "a": "k",
+     "o": [
+      "w",
+      "x"
+     ],
+     "e": "Se escribe «koala».",
+     "say": "¿Qué falta en la palabra «koala»?",
+     "mudo": true,
+     "pic": "🐨"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ki___i",
+     "a": "w",
+     "o": [
+      "x",
+      "k"
+     ],
+     "e": "Se escribe «kiwi».",
+     "say": "¿Qué falta en la palabra «kiwi»?",
+     "mudo": true,
+     "pic": "🥝"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "bo___eo",
+     "a": "x",
+     "o": [
+      "k",
+      "w"
+     ],
+     "e": "Se escribe «boxeo».",
+     "say": "¿Qué falta en la palabra «boxeo»?",
+     "mudo": true,
+     "pic": "🥊"
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🐨",
+     "o": [
+      "🥝",
+      "🚕"
+     ],
+     "e": "Pone «koala».",
+     "show": "koala",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "p": [
+      [
+       "wifi",
+       "📶"
+      ],
+      [
+       "taxi",
+       "🚕"
+      ],
+      [
+       "kiwi",
+       "🥝"
+      ]
+     ],
+     "e": "Wifi, taxi y kiwi.",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-sil-1",
+   "zone": "silabas",
+   "title": "Palmadas",
+   "emoji": "👏",
+   "reading": {
+    "kind": "ficha",
+    "title": "Una palmada por sílaba",
+    "emoji": "👏",
+    "text": "Di pa-to dando palmadas.\nPa, to: dos palmadas.\nPato tiene dos sílabas."
+   },
+   "items": [
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "1",
+     "e": "sol: 1 palmada.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "☀️",
+     "show": "sol",
+     "say": "Sol. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "1",
+     "e": "pan: 1 palmada.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🍞",
+     "show": "pan",
+     "say": "Pan. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "1",
+     "e": "flor: 1 palmada.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🌸",
+     "show": "flor",
+     "say": "Flor. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "1",
+     "e": "pez: 1 palmada.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🐟",
+     "show": "pez",
+     "say": "Pez. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "2",
+     "e": "ga-to: 2 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🐱",
+     "show": "gato",
+     "say": "Gato. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "2",
+     "e": "lu-na: 2 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🌙",
+     "show": "luna",
+     "say": "Luna. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "2",
+     "e": "ca-sa: 2 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🏠",
+     "show": "casa",
+     "say": "Casa. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "2",
+     "e": "ár-bol: 2 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🌳",
+     "show": "árbol",
+     "say": "Árbol. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "3",
+     "e": "pe-lo-ta: 3 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "⚽",
+     "show": "pelota",
+     "say": "Pelota. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "3",
+     "e": "to-ma-te: 3 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🍅",
+     "show": "tomate",
+     "say": "Tomate. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "3",
+     "e": "ji-ra-fa: 3 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🦒",
+     "show": "jirafa",
+     "say": "Jirafa. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "3",
+     "e": "ca-ba-llo: 3 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🐴",
+     "show": "caballo",
+     "say": "Caballo. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "4",
+     "e": "ma-ri-po-sa: 4 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🦋",
+     "show": "mariposa",
+     "say": "Mariposa. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "4",
+     "e": "di-no-sau-rio: 4 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🦕",
+     "show": "dinosaurio",
+     "say": "Dinosaurio. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "4",
+     "e": "cho-co-la-te: 4 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🍫",
+     "show": "chocolate",
+     "say": "Chocolate. ¿Cuántas palmadas das al decirlo?"
+    },
+    {
+     "q": "¿Cuántas palmadas das?",
+     "a": "4",
+     "e": "e-le-fan-te: 4 palmadas.",
+     "fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "pic": "🐘",
+     "show": "elefante",
+     "say": "Elefante. ¿Cuántas palmadas das al decirlo?"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-sil-2",
+   "zone": "silabas",
+   "title": "Forma la palabra",
+   "emoji": "🧱",
+   "reading": {
+    "kind": "ficha",
+    "title": "Junta las sílabas",
+    "emoji": "🧱",
+    "text": "Ca y sa: casa.\nPon las sílabas en orden y lee la palabra."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "ca",
+      "sa"
+     ],
+     "sep": "",
+     "e": "ca-sa: «casa».",
+     "say": "Ordena las sílabas de la palabra «casa».",
+     "mudo": true,
+     "pic": "🏠"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "ga",
+      "to"
+     ],
+     "sep": "",
+     "e": "ga-to: «gato».",
+     "say": "Ordena las sílabas de la palabra «gato».",
+     "mudo": true,
+     "pic": "🐱"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "va",
+      "ca"
+     ],
+     "sep": "",
+     "e": "va-ca: «vaca».",
+     "say": "Ordena las sílabas de la palabra «vaca».",
+     "mudo": true,
+     "pic": "🐄"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "lu",
+      "pa"
+     ],
+     "sep": "",
+     "e": "lu-pa: «lupa».",
+     "say": "Ordena las sílabas de la palabra «lupa».",
+     "mudo": true,
+     "pic": "🔍"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "co",
+      "che"
+     ],
+     "sep": "",
+     "e": "co-che: «coche».",
+     "say": "Ordena las sílabas de la palabra «coche».",
+     "mudo": true,
+     "pic": "🚗"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "pa",
+      "to"
+     ],
+     "sep": "",
+     "e": "pa-to: «pato».",
+     "say": "Ordena las sílabas de la palabra «pato».",
+     "mudo": true,
+     "pic": "🦆"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "pe",
+      "lo",
+      "ta"
+     ],
+     "sep": "",
+     "e": "pe-lo-ta: «pelota».",
+     "say": "Ordena las sílabas de la palabra «pelota».",
+     "mudo": true,
+     "pic": "⚽"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "to",
+      "ma",
+      "te"
+     ],
+     "sep": "",
+     "e": "to-ma-te: «tomate».",
+     "say": "Ordena las sílabas de la palabra «tomate».",
+     "mudo": true,
+     "pic": "🍅"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "co",
+      "ne",
+      "jo"
+     ],
+     "sep": "",
+     "e": "co-ne-jo: «conejo».",
+     "say": "Ordena las sílabas de la palabra «conejo».",
+     "mudo": true,
+     "pic": "🐰"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "za",
+      "pa",
+      "to"
+     ],
+     "sep": "",
+     "e": "za-pa-to: «zapato».",
+     "say": "Ordena las sílabas de la palabra «zapato».",
+     "mudo": true,
+     "pic": "👞"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "ca",
+      "ba",
+      "llo"
+     ],
+     "sep": "",
+     "e": "ca-ba-llo: «caballo».",
+     "say": "Ordena las sílabas de la palabra «caballo».",
+     "mudo": true,
+     "pic": "🐴"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "ma",
+      "le",
+      "ta"
+     ],
+     "sep": "",
+     "e": "ma-le-ta: «maleta».",
+     "say": "Ordena las sílabas de la palabra «maleta».",
+     "mudo": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "pi",
+      "ra",
+      "ta"
+     ],
+     "sep": "",
+     "e": "pi-ra-ta: «pirata».",
+     "say": "Ordena las sílabas de la palabra «pirata».",
+     "mudo": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena las sílabas.",
+     "a": [
+      "ji",
+      "ra",
+      "fa"
+     ],
+     "sep": "",
+     "e": "ji-ra-fa: «jirafa».",
+     "say": "Ordena las sílabas de la palabra «jirafa».",
+     "mudo": true,
+     "pic": "🦒"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-sil-3",
+   "zone": "silabas",
+   "title": "Sol, pan, isla",
+   "emoji": "🏝️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Sílabas que acaban en consonante",
+    "emoji": "🏝️",
+    "text": "Sol acaba en l.\nPan acaba en n.\nIsla empieza por is."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "so___",
+     "a": "l",
+     "o": [
+      "n",
+      "r"
+     ],
+     "e": "Se escribe «sol».",
+     "say": "¿Qué falta en la palabra «sol»?",
+     "mudo": true,
+     "pic": "☀️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "pa___",
+     "a": "n",
+     "o": [
+      "l",
+      "s"
+     ],
+     "e": "Se escribe «pan».",
+     "say": "¿Qué falta en la palabra «pan»?",
+     "mudo": true,
+     "pic": "🍞"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "flo___",
+     "a": "r",
+     "o": [
+      "l",
+      "n"
+     ],
+     "e": "Se escribe «flor».",
+     "say": "¿Qué falta en la palabra «flor»?",
+     "mudo": true,
+     "pic": "🌸"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "i___la",
+     "a": "s",
+     "o": [
+      "l",
+      "n"
+     ],
+     "e": "Se escribe «isla».",
+     "say": "¿Qué falta en la palabra «isla»?",
+     "mudo": true,
+     "pic": "🏝️"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "á___bol",
+     "a": "r",
+     "o": [
+      "n",
+      "s"
+     ],
+     "e": "Se escribe «árbol».",
+     "say": "¿Qué falta en la palabra «árbol»?",
+     "mudo": true,
+     "pic": "🌳"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ba___co",
+     "a": "r",
+     "o": [
+      "l",
+      "s"
+     ],
+     "e": "Se escribe «barco».",
+     "say": "¿Qué falta en la palabra «barco»?",
+     "mudo": true,
+     "pic": "⛵"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "pe___",
+     "a": "z",
+     "o": [
+      "l",
+      "n"
+     ],
+     "e": "Se escribe «pez».",
+     "say": "¿Qué falta en la palabra «pez»?",
+     "mudo": true,
+     "pic": "🐟"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "delfí___",
+     "a": "n",
+     "o": [
+      "l",
+      "s"
+     ],
+     "e": "Se escribe «delfín».",
+     "say": "¿Qué falta en la palabra «delfín»?",
+     "mudo": true,
+     "pic": "🐬"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "gua___tes",
+     "a": "n",
+     "o": [
+      "l",
+      "s"
+     ],
+     "e": "Se escribe «guantes».",
+     "say": "¿Qué falta en la palabra «guantes»?",
+     "mudo": true,
+     "pic": "🧤"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "e___coba",
+     "a": "s",
+     "o": [
+      "n",
+      "r"
+     ],
+     "e": "Se escribe «escoba».",
+     "say": "¿Qué falta en la palabra «escoba»?",
+     "mudo": true,
+     "pic": "🧹"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "rató___",
+     "a": "n",
+     "o": [
+      "l",
+      "r"
+     ],
+     "e": "Se escribe «ratón».",
+     "say": "¿Qué falta en la palabra «ratón»?",
+     "mudo": true,
+     "pic": "🐭"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ta___ta",
+     "a": "r",
+     "o": [
+      "l",
+      "s"
+     ],
+     "e": "Se escribe «tarta».",
+     "say": "¿Qué falta en la palabra «tarta»?",
+     "mudo": true,
+     "pic": "🎂"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ca___tillo",
+     "a": "s",
+     "o": [
+      "r",
+      "n"
+     ],
+     "e": "Se escribe «castillo».",
+     "say": "¿Qué falta en la palabra «castillo»?",
+     "mudo": true,
+     "pic": "🏰"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "lápi___",
+     "a": "z",
+     "o": [
+      "l",
+      "n"
+     ],
+     "e": "Se escribe «lápiz».",
+     "say": "¿Qué falta en la palabra «lápiz»?",
+     "mudo": true,
+     "pic": "✏️"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-sil-4",
+   "zone": "silabas",
+   "title": "Bla, bra y sus amigas",
+   "emoji": "👚",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tres letras juntas",
+    "emoji": "👚",
+    "text": "Con l: blusa, tabla, pueblo.\nCon r: brazo, libro, cebra.\nEscucha bien: ¿suena l o suena r?"
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___usa",
+     "a": "bl",
+     "o": [
+      "br"
+     ],
+     "e": "Se escribe «blusa».",
+     "say": "¿Qué falta en la palabra «blusa»?",
+     "mudo": true,
+     "pic": "👚"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "li___o",
+     "a": "br",
+     "o": [
+      "bl"
+     ],
+     "e": "Se escribe «libro».",
+     "say": "¿Qué falta en la palabra «libro»?",
+     "mudo": true,
+     "pic": "📖"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___azo",
+     "a": "br",
+     "o": [
+      "bl"
+     ],
+     "e": "Se escribe «brazo».",
+     "say": "¿Qué falta en la palabra «brazo»?",
+     "mudo": true,
+     "pic": "💪"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ta___a",
+     "a": "bl",
+     "o": [
+      "br"
+     ],
+     "e": "Se escribe «tabla».",
+     "say": "¿Qué falta en la palabra «tabla»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ce___a",
+     "a": "br",
+     "o": [
+      "bl"
+     ],
+     "e": "Se escribe «cebra».",
+     "say": "¿Qué falta en la palabra «cebra»?",
+     "mudo": true,
+     "pic": "🦓"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ca___a",
+     "a": "br",
+     "o": [
+      "bl"
+     ],
+     "e": "Se escribe «cabra».",
+     "say": "¿Qué falta en la palabra «cabra»?",
+     "mudo": true,
+     "pic": "🐐"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "pue___o",
+     "a": "bl",
+     "o": [
+      "br"
+     ],
+     "e": "Se escribe «pueblo».",
+     "say": "¿Qué falta en la palabra «pueblo»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___újula",
+     "a": "br",
+     "o": [
+      "bl"
+     ],
+     "e": "Se escribe «brújula».",
+     "say": "¿Qué falta en la palabra «brújula»?",
+     "mudo": true,
+     "pic": "🧭"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "a___igo",
+     "a": "br",
+     "o": [
+      "bl"
+     ],
+     "e": "Se escribe «abrigo».",
+     "say": "¿Qué falta en la palabra «abrigo»?",
+     "mudo": true,
+     "pic": "🧥"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "___anco",
+     "a": "bl",
+     "o": [
+      "br"
+     ],
+     "e": "Se escribe «blanco».",
+     "say": "¿Qué falta en la palabra «blanco»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "som___ero",
+     "a": "br",
+     "o": [
+      "bl"
+     ],
+     "e": "Se escribe «sombrero».",
+     "say": "¿Qué falta en la palabra «sombrero»?",
+     "mudo": true,
+     "pic": "👒"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ha___ar",
+     "a": "bl",
+     "o": [
+      "br"
+     ],
+     "e": "Se escribe «hablar».",
+     "say": "¿Qué falta en la palabra «hablar»?",
+     "mudo": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Suena bl o suena br?",
+     "g": [
+      [
+       "bl",
+       [
+        "blusa",
+        "tabla",
+        "pueblo",
+        "blanco",
+        "hablar"
+       ]
+      ],
+      [
+       "br",
+       [
+        "brazo",
+        "libro",
+        "cebra",
+        "cabra",
+        "abrigo"
+       ]
+      ]
+     ],
+     "e": "Di cada palabra despacio.",
+     "say": "Reparte las palabras. ¿Suena bl, como en blusa, o br, como en brazo?"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-sil-5",
+   "zone": "silabas",
+   "title": "Mb, mp y nv",
+   "emoji": "🔔",
+   "reading": {
+    "kind": "ficha",
+    "title": "La eme y sus vecinas",
+    "emoji": "🔔",
+    "text": "Delante de p y de b va m: campana, bombero.\nDelante de v va n: invierno."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "bo___bero",
+     "a": "m",
+     "o": [
+      "n"
+     ],
+     "e": "Se escribe «bombero».",
+     "say": "¿Qué falta en la palabra «bombero»?",
+     "mudo": true,
+     "pic": "👨‍🚒"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ca___pana",
+     "a": "m",
+     "o": [
+      "n"
+     ],
+     "e": "Se escribe «campana».",
+     "say": "¿Qué falta en la palabra «campana»?",
+     "mudo": true,
+     "pic": "🔔"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "i___vierno",
+     "a": "n",
+     "o": [
+      "m"
+     ],
+     "e": "Se escribe «invierno».",
+     "say": "¿Qué falta en la palabra «invierno»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ta___bor",
+     "a": "m",
+     "o": [
+      "n"
+     ],
+     "e": "Se escribe «tambor».",
+     "say": "¿Qué falta en la palabra «tambor»?",
+     "mudo": true,
+     "pic": "🥁"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "tro___peta",
+     "a": "m",
+     "o": [
+      "n"
+     ],
+     "e": "Se escribe «trompeta».",
+     "say": "¿Qué falta en la palabra «trompeta»?",
+     "mudo": true,
+     "pic": "🎺"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "so___brero",
+     "a": "m",
+     "o": [
+      "n"
+     ],
+     "e": "Se escribe «sombrero».",
+     "say": "¿Qué falta en la palabra «sombrero»?",
+     "mudo": true,
+     "pic": "👒"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "bo___billa",
+     "a": "m",
+     "o": [
+      "n"
+     ],
+     "e": "Se escribe «bombilla».",
+     "say": "¿Qué falta en la palabra «bombilla»?",
+     "mudo": true,
+     "pic": "💡"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "ha___burguesa",
+     "a": "m",
+     "o": [
+      "n"
+     ],
+     "e": "Se escribe «hamburguesa».",
+     "say": "¿Qué falta en la palabra «hamburguesa»?",
+     "mudo": true,
+     "pic": "🍔"
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "e___viar",
+     "a": "n",
+     "o": [
+      "m"
+     ],
+     "e": "Se escribe «enviar».",
+     "say": "¿Qué falta en la palabra «enviar»?",
+     "mudo": true
+    },
+    {
+     "t": "fill",
+     "q": "¿Qué falta?",
+     "show": "tie___po",
+     "a": "m",
+     "o": [
+      "n"
+     ],
+     "e": "Se escribe «tiempo».",
+     "say": "¿Qué falta en la palabra «tiempo»?",
+     "mudo": true
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "campana",
+     "o": [
+      "canpana"
+     ],
+     "e": "Delante de p va m.",
+     "pic": "🔔",
+     "mudo": true,
+     "say": "Campana. ¿Cuál está bien escrita?"
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "bombero",
+     "o": [
+      "bonbero"
+     ],
+     "e": "Delante de b va m.",
+     "pic": "👨‍🚒",
+     "mudo": true,
+     "say": "Bombero. ¿Cuál está bien escrita?"
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "invierno",
+     "o": [
+      "imvierno"
+     ],
+     "e": "Delante de v va n.",
+     "mudo": true,
+     "say": "Invierno. ¿Cuál está bien escrita?"
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "tambor",
+     "o": [
+      "tanbor"
+     ],
+     "e": "Delante de b va m.",
+     "pic": "🥁",
+     "mudo": true,
+     "say": "Tambor. ¿Cuál está bien escrita?"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-pal-1",
+   "zone": "palabras",
+   "title": "Personas, animales y cosas",
+   "emoji": "🏷️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Todo tiene un nombre",
+    "emoji": "🏷️",
+    "text": "Las personas: niña, abuelo.\nLos animales: gato, vaca.\nLas cosas: mesa, balón."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "Reparte los nombres.",
+     "g": [
+      [
+       "Personas",
+       [
+        "niña",
+        "abuelo",
+        "maestra",
+        "bombero",
+        "mamá"
+       ]
+      ],
+      [
+       "Animales",
+       [
+        "gato",
+        "vaca",
+        "pato",
+        "oveja",
+        "mono"
+       ]
+      ],
+      [
+       "Cosas",
+       [
+        "mesa",
+        "libro",
+        "moto",
+        "taza",
+        "llave"
+       ]
+      ]
+     ],
+     "e": "Son nombres de personas, de animales y de cosas."
+    },
+    {
+     "t": "sort",
+     "q": "¿Persona o animal?",
+     "g": [
+      [
+       "Personas",
+       [
+        "👧",
+        "👶",
+        "👨‍🚒",
+        "🤡",
+        "👦"
+       ]
+      ],
+      [
+       "Animales",
+       [
+        "🐱",
+        "🐄",
+        "🐸",
+        "🦒",
+        "🐶"
+       ]
+      ]
+     ],
+     "e": "Las personas y los animales tienen nombre."
+    },
+    {
+     "t": "sort",
+     "q": "¿Animal o cosa?",
+     "g": [
+      [
+       "Animales",
+       [
+        "🐝",
+        "🐢",
+        "🦁",
+        "🐟",
+        "🐔"
+       ]
+      ],
+      [
+       "Cosas",
+       [
+        "🔑",
+        "🥁",
+        "✏️",
+        "👞",
+        "⏰"
+       ]
+      ]
+     ],
+     "e": "Los animales están vivos. Las cosas, no."
+    },
+    {
+     "q": "¿Cuál es una persona?",
+     "a": "👧",
+     "o": [
+      "🐱",
+      "🔑"
+     ],
+     "e": "«Niña» es el nombre de una persona."
+    },
+    {
+     "q": "¿Cuál es un animal?",
+     "a": "🐄",
+     "o": [
+      "👨‍🚒",
+      "📖"
+     ],
+     "e": "«Vaca» es el nombre de un animal."
+    },
+    {
+     "q": "¿Cuál es una cosa?",
+     "a": "🥁",
+     "o": [
+      "👶",
+      "🐶"
+     ],
+     "e": "«Tambor» es el nombre de una cosa."
+    },
+    {
+     "q": "¿Cuál es un animal?",
+     "a": "🐢",
+     "o": [
+      "🏍️",
+      "👦"
+     ],
+     "e": "«Tortuga» es el nombre de un animal."
+    },
+    {
+     "q": "¿Cuál es una persona?",
+     "a": "💃",
+     "o": [
+      "🦋",
+      "👑"
+     ],
+     "e": "«Bailarina» es el nombre de una persona."
+    },
+    {
+     "q": "«Mesa» es el nombre de…",
+     "a": "una cosa",
+     "o": [
+      "una persona",
+      "un animal"
+     ],
+     "e": "Una mesa es una cosa."
+    },
+    {
+     "q": "«Abuela» es el nombre de…",
+     "a": "una persona",
+     "o": [
+      "una cosa",
+      "un animal"
+     ],
+     "e": "Una abuela es una persona."
+    },
+    {
+     "q": "«Caballo» es el nombre de…",
+     "a": "un animal",
+     "o": [
+      "una persona",
+      "una cosa"
+     ],
+     "e": "Un caballo es un animal."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-pal-2",
+   "zone": "palabras",
+   "title": "El, la, los, las",
+   "emoji": "👉",
+   "reading": {
+    "kind": "ficha",
+    "title": "Palabras que van delante",
+    "emoji": "👉",
+    "text": "El gato. La gata.\nLos gatos. Las gatas.\nElige la que suena bien."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ sol",
+     "a": "el",
+     "e": "Decimos «el sol».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Sol. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ luna",
+     "a": "la",
+     "e": "Decimos «la luna».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Luna. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ perros",
+     "a": "los",
+     "e": "Decimos «los perros».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Perros. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ flores",
+     "a": "las",
+     "e": "Decimos «las flores».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Flores. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ castillo",
+     "a": "el",
+     "e": "Decimos «el castillo».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Castillo. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ mesa",
+     "a": "la",
+     "e": "Decimos «la mesa».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Mesa. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ libros",
+     "a": "los",
+     "e": "Decimos «los libros».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Libros. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ manos",
+     "a": "las",
+     "e": "Decimos «las manos».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Manos. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ dragón",
+     "a": "el",
+     "e": "Decimos «el dragón».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Dragón. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ reina",
+     "a": "la",
+     "e": "Decimos «la reina».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Reina. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ zapatos",
+     "a": "los",
+     "e": "Decimos «los zapatos».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Zapatos. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ nubes",
+     "a": "las",
+     "e": "Decimos «las nubes».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Nubes. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ tren",
+     "a": "el",
+     "e": "Decimos «el tren».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Tren. ¿El, la, los o las?"
+    },
+    {
+     "t": "fill",
+     "q": "¿El, la, los o las?",
+     "show": "___ torre",
+     "a": "la",
+     "e": "Decimos «la torre».",
+     "fixed": [
+      "el",
+      "la",
+      "los",
+      "las"
+     ],
+     "say": "Torre. ¿El, la, los o las?"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-pal-3",
+   "zone": "palabras",
+   "title": "Uno o muchos",
+   "emoji": "🐥",
+   "reading": {
+    "kind": "ficha",
+    "title": "Uno o más de uno",
+    "emoji": "🐥",
+    "text": "Un gato. Dos gatos.\nUna flor. Dos flores.\nPara decir muchos, añadimos s o es."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une uno con muchos.",
+     "p": [
+      [
+       "gato",
+       "gatos"
+      ],
+      [
+       "flor",
+       "flores"
+      ],
+      [
+       "luna",
+       "lunas"
+      ]
+     ],
+     "e": "Añadimos s o es."
+    },
+    {
+     "t": "match",
+     "q": "Une uno con muchos.",
+     "p": [
+      [
+       "pan",
+       "panes"
+      ],
+      [
+       "casa",
+       "casas"
+      ],
+      [
+       "pato",
+       "patos"
+      ]
+     ],
+     "e": "Añadimos s o es."
+    },
+    {
+     "t": "match",
+     "q": "Une uno con muchos.",
+     "p": [
+      [
+       "árbol",
+       "árboles"
+      ],
+      [
+       "mano",
+       "manos"
+      ],
+      [
+       "tren",
+       "trenes"
+      ]
+     ],
+     "e": "Añadimos s o es."
+    },
+    {
+     "t": "match",
+     "q": "Une uno con muchos.",
+     "p": [
+      [
+       "pie",
+       "pies"
+      ],
+      [
+       "rey",
+       "reyes"
+      ],
+      [
+       "nube",
+       "nubes"
+      ]
+     ],
+     "e": "Añadimos s o es."
+    },
+    {
+     "q": "Uno: dado. Muchos…",
+     "a": "dados",
+     "o": [
+      "dado"
+     ],
+     "e": "Un dado, dos dados.",
+     "say": "Un dado. Dos…"
+    },
+    {
+     "q": "Uno: ratón. Muchos…",
+     "a": "ratones",
+     "o": [
+      "ratón"
+     ],
+     "e": "Un ratón, dos ratones.",
+     "say": "Un ratón. Dos…"
+    },
+    {
+     "q": "Uno: rana. Muchos…",
+     "a": "ranas",
+     "o": [
+      "rana"
+     ],
+     "e": "Una rana, dos ranas.",
+     "say": "Una rana. Dos…"
+    },
+    {
+     "q": "Uno: pez. Muchos…",
+     "a": "peces",
+     "o": [
+      "pez"
+     ],
+     "e": "Un pez, dos peces.",
+     "say": "Un pez. Dos…"
+    },
+    {
+     "q": "Uno: camión. Muchos…",
+     "a": "camiones",
+     "o": [
+      "camión"
+     ],
+     "e": "Un camión, dos camiones.",
+     "say": "Un camión. Dos…"
+    },
+    {
+     "q": "Uno: llave. Muchos…",
+     "a": "llaves",
+     "o": [
+      "llave"
+     ],
+     "e": "Una llave, dos llaves.",
+     "say": "Una llave. Dos…"
+    },
+    {
+     "q": "¿Qué pone para este dibujo?",
+     "a": "gatos",
+     "o": [
+      "gato"
+     ],
+     "e": "Hay más de uno: gatos.",
+     "pic": "🐱🐱🐱",
+     "mudo": true
+    },
+    {
+     "q": "¿Qué pone para este dibujo?",
+     "a": "pera",
+     "o": [
+      "peras"
+     ],
+     "e": "Solo hay una: pera.",
+     "pic": "🍐",
+     "mudo": true
+    },
+    {
+     "q": "¿Qué pone para este dibujo?",
+     "a": "flores",
+     "o": [
+      "flor"
+     ],
+     "e": "Hay más de una: flores.",
+     "pic": "🌸🌸",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-pal-4",
+   "zone": "palabras",
+   "title": "Niño y niña",
+   "emoji": "👧",
+   "reading": {
+    "kind": "ficha",
+    "title": "Masculino y femenino",
+    "emoji": "👧",
+    "text": "El niño. La niña.\nEl gato. La gata.\nA veces cambia toda la palabra: el toro, la vaca."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une las parejas.",
+     "p": [
+      [
+       "niño",
+       "niña"
+      ],
+      [
+       "gato",
+       "gata"
+      ],
+      [
+       "abuelo",
+       "abuela"
+      ]
+     ],
+     "e": "Uno es masculino y el otro, femenino."
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas.",
+     "p": [
+      [
+       "rey",
+       "reina"
+      ],
+      [
+       "león",
+       "leona"
+      ],
+      [
+       "perro",
+       "perra"
+      ]
+     ],
+     "e": "Uno es masculino y el otro, femenino."
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas.",
+     "p": [
+      [
+       "toro",
+       "vaca"
+      ],
+      [
+       "padre",
+       "madre"
+      ],
+      [
+       "tío",
+       "tía"
+      ]
+     ],
+     "e": "Uno es masculino y el otro, femenino."
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas.",
+     "p": [
+      [
+       "gallo",
+       "gallina"
+      ],
+      [
+       "maestro",
+       "maestra"
+      ],
+      [
+       "pato",
+       "pata"
+      ]
+     ],
+     "e": "Uno es masculino y el otro, femenino."
+    },
+    {
+     "q": "El primo, la…",
+     "a": "prima",
+     "o": [
+      "primos",
+      "tía"
+     ],
+     "e": "El primo y la prima."
+    },
+    {
+     "q": "El hermano, la…",
+     "a": "hermana",
+     "o": [
+      "hermanos",
+      "abuela"
+     ],
+     "e": "El hermano y la hermana."
+    },
+    {
+     "q": "El caballero, la…",
+     "a": "dama",
+     "o": [
+      "caballo",
+      "damas"
+     ],
+     "e": "El caballero y la dama."
+    },
+    {
+     "q": "El príncipe, la…",
+     "a": "princesa",
+     "o": [
+      "reina",
+      "príncipes"
+     ],
+     "e": "El príncipe y la princesa."
+    },
+    {
+     "q": "El lobo, la…",
+     "a": "loba",
+     "o": [
+      "lobos",
+      "zorra"
+     ],
+     "e": "El lobo y la loba."
+    },
+    {
+     "q": "El médico, la…",
+     "a": "médica",
+     "o": [
+      "médicos",
+      "maestra"
+     ],
+     "e": "El médico y la médica."
+    },
+    {
+     "q": "El hombre, la…",
+     "a": "mujer",
+     "o": [
+      "hombres",
+      "niña"
+     ],
+     "e": "El hombre y la mujer."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-pal-5",
+   "zone": "palabras",
+   "title": "¿Cómo es?",
+   "emoji": "🎨",
+   "reading": {
+    "kind": "ficha",
+    "title": "Palabras que dicen cómo es",
+    "emoji": "🎨",
+    "text": "Un elefante grande.\nUna manzana roja.\nUn osito suave."
+   },
+   "items": [
+    {
+     "q": "Toca el que es grande.",
+     "a": "🐘",
+     "o": [
+      "🐜",
+      "🐝"
+     ],
+     "e": "El elefante es grande."
+    },
+    {
+     "q": "Toca el que es amarillo.",
+     "a": "🍋",
+     "o": [
+      "🍓",
+      "🍇"
+     ],
+     "e": "El limón es amarillo."
+    },
+    {
+     "q": "Toca el que está frío.",
+     "a": "🍦",
+     "o": [
+      "🔥",
+      "☀️"
+     ],
+     "e": "El helado está frío."
+    },
+    {
+     "q": "Toca el que está muy caliente.",
+     "a": "🔥",
+     "o": [
+      "🍦",
+      "❄️"
+     ],
+     "e": "El fuego está muy caliente."
+    },
+    {
+     "q": "Toca el que es rápido.",
+     "a": "🚀",
+     "o": [
+      "🐌",
+      "🐢"
+     ],
+     "e": "El cohete es muy rápido."
+    },
+    {
+     "q": "Toca el que es lento.",
+     "a": "🐌",
+     "o": [
+      "✈️",
+      "🚗"
+     ],
+     "e": "El caracol es lento."
+    },
+    {
+     "q": "Toca el que es dulce.",
+     "a": "🍯",
+     "o": [
+      "🍋",
+      "👞"
+     ],
+     "e": "La miel es dulce."
+    },
+    {
+     "q": "Toca el que es suave.",
+     "a": "🧸",
+     "o": [
+      "🌵",
+      "🔨"
+     ],
+     "e": "El osito es suave."
+    },
+    {
+     "q": "Toca el que pincha.",
+     "a": "🌵",
+     "o": [
+      "☁️",
+      "🎈"
+     ],
+     "e": "El cactus pincha."
+    },
+    {
+     "q": "Toca el que es pequeño.",
+     "a": "🐜",
+     "o": [
+      "🐘",
+      "🐋"
+     ],
+     "e": "La hormiga es pequeña."
+    },
+    {
+     "q": "El limón es…",
+     "a": "ácido",
+     "o": [
+      "suave",
+      "veloz"
+     ],
+     "e": "El limón tiene un sabor ácido."
+    },
+    {
+     "q": "La nieve es…",
+     "a": "blanca",
+     "o": [
+      "negra",
+      "verde"
+     ],
+     "e": "La nieve es blanca."
+    },
+    {
+     "q": "El cuello de la jirafa es…",
+     "a": "largo",
+     "o": [
+      "corto",
+      "redondo"
+     ],
+     "e": "La jirafa tiene el cuello largo."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-pal-6",
+   "zone": "palabras",
+   "title": "¿Qué hace?",
+   "emoji": "🏃‍♀️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Palabras que dicen qué hacemos",
+    "emoji": "🏃‍♀️",
+    "text": "Correr, saltar, dormir, comer.\nLa niña salta.\nEl bebé duerme."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada acción con su dibujo.",
+     "p": [
+      [
+       "correr",
+       "🏃‍♀️"
+      ],
+      [
+       "dormir",
+       "😴"
+      ],
+      [
+       "cantar",
+       "🎤"
+      ]
+     ],
+     "e": "Son cosas que hacemos."
+    },
+    {
+     "t": "match",
+     "q": "Une cada acción con su dibujo.",
+     "p": [
+      [
+       "nadar",
+       "🏊‍♀️"
+      ],
+      [
+       "leer",
+       "📖"
+      ],
+      [
+       "bailar",
+       "💃"
+      ]
+     ],
+     "e": "Son cosas que hacemos."
+    },
+    {
+     "t": "match",
+     "q": "Une cada acción con su dibujo.",
+     "p": [
+      [
+       "escribir",
+       "✏️"
+      ],
+      [
+       "llorar",
+       "😭"
+      ],
+      [
+       "reír",
+       "😂"
+      ]
+     ],
+     "e": "Son cosas que hacemos."
+    },
+    {
+     "t": "match",
+     "q": "Une cada acción con su dibujo.",
+     "p": [
+      [
+       "pedalear",
+       "🚴‍♀️"
+      ],
+      [
+       "escalar",
+       "🧗‍♀️"
+      ],
+      [
+       "correr",
+       "🏃‍♀️"
+      ]
+     ],
+     "e": "Son cosas que hacemos."
+    },
+    {
+     "q": "¿Qué hace el pájaro?",
+     "a": "vuela",
+     "o": [
+      "ladra",
+      "nada"
+     ],
+     "e": "El pájaro vuela."
+    },
+    {
+     "q": "¿Qué hace el perro?",
+     "a": "ladra",
+     "o": [
+      "maúlla",
+      "vuela"
+     ],
+     "e": "El perro ladra."
+    },
+    {
+     "q": "¿Qué hace el pez?",
+     "a": "nada",
+     "o": [
+      "corre",
+      "canta"
+     ],
+     "e": "El pez nada."
+    },
+    {
+     "q": "¿Qué hacemos con un libro?",
+     "a": "leer",
+     "o": [
+      "comer",
+      "nadar"
+     ],
+     "e": "Los libros se leen."
+    },
+    {
+     "q": "¿Qué hacemos en la cama?",
+     "a": "dormir",
+     "o": [
+      "cocinar",
+      "patinar"
+     ],
+     "e": "En la cama dormimos."
+    },
+    {
+     "q": "¿Qué hacemos con una pelota?",
+     "a": "jugar",
+     "o": [
+      "beber",
+      "leer"
+     ],
+     "e": "Con la pelota jugamos."
+    },
+    {
+     "q": "¿Qué palabra dice lo que hacemos?",
+     "a": "saltar",
+     "o": [
+      "mesa",
+      "azul"
+     ],
+     "e": "Saltar es algo que hacemos."
+    },
+    {
+     "q": "¿Qué hace el gato?",
+     "a": "maúlla",
+     "o": [
+      "ladra",
+      "relincha"
+     ],
+     "e": "El gato maúlla."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-pal-7",
+   "zone": "palabras",
+   "title": "Contrarios",
+   "emoji": "🌗",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo contrario",
+    "emoji": "🌗",
+    "text": "Alto y bajo.\nDía y noche.\nAbrir y cerrar."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une los contrarios.",
+     "p": [
+      [
+       "alto",
+       "bajo"
+      ],
+      [
+       "día",
+       "noche"
+      ],
+      [
+       "frío",
+       "calor"
+      ]
+     ],
+     "e": "Dicen lo contrario."
+    },
+    {
+     "t": "match",
+     "q": "Une los contrarios.",
+     "p": [
+      [
+       "grande",
+       "pequeño"
+      ],
+      [
+       "abrir",
+       "cerrar"
+      ],
+      [
+       "subir",
+       "bajar"
+      ]
+     ],
+     "e": "Dicen lo contrario."
+    },
+    {
+     "t": "match",
+     "q": "Une los contrarios.",
+     "p": [
+      [
+       "feliz",
+       "triste"
+      ],
+      [
+       "limpio",
+       "sucio"
+      ],
+      [
+       "rápido",
+       "lento"
+      ]
+     ],
+     "e": "Dicen lo contrario."
+    },
+    {
+     "t": "match",
+     "q": "Une los contrarios.",
+     "p": [
+      [
+       "arriba",
+       "abajo"
+      ],
+      [
+       "dentro",
+       "fuera"
+      ],
+      [
+       "lleno",
+       "vacío"
+      ]
+     ],
+     "e": "Dicen lo contrario."
+    },
+    {
+     "t": "match",
+     "q": "Une los contrarios.",
+     "p": [
+      [
+       "blanco",
+       "negro"
+      ],
+      [
+       "largo",
+       "corto"
+      ],
+      [
+       "reír",
+       "llorar"
+      ]
+     ],
+     "e": "Dicen lo contrario."
+    },
+    {
+     "q": "Lo contrario de «alto» es…",
+     "a": "bajo",
+     "o": [
+      "largo",
+      "azul"
+     ],
+     "e": "Lo contrario de «alto» es «bajo»."
+    },
+    {
+     "q": "Lo contrario de «noche» es…",
+     "a": "día",
+     "o": [
+      "luna",
+      "tarde"
+     ],
+     "e": "Lo contrario de «noche» es «día»."
+    },
+    {
+     "q": "Lo contrario de «mojado» es…",
+     "a": "seco",
+     "o": [
+      "frío",
+      "sucio"
+     ],
+     "e": "Lo contrario de «mojado» es «seco»."
+    },
+    {
+     "q": "Lo contrario de «cerca» es…",
+     "a": "lejos",
+     "o": [
+      "dentro",
+      "arriba"
+     ],
+     "e": "Lo contrario de «cerca» es «lejos»."
+    },
+    {
+     "q": "Lo contrario de «viejo» es…",
+     "a": "nuevo",
+     "o": [
+      "roto",
+      "alto"
+     ],
+     "e": "Lo contrario de «viejo» es «nuevo»."
+    },
+    {
+     "q": "Lo contrario de «ganar» es…",
+     "a": "perder",
+     "o": [
+      "jugar",
+      "correr"
+     ],
+     "e": "Lo contrario de «ganar» es «perder»."
+    },
+    {
+     "q": "Lo contrario de «delante» es…",
+     "a": "detrás",
+     "o": [
+      "encima",
+      "cerca"
+     ],
+     "e": "Lo contrario de «delante» es «detrás»."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-pal-8",
+   "zone": "palabras",
+   "title": "¿Cuál no va con las demás?",
+   "emoji": "🧺",
+   "reading": {
+    "kind": "ficha",
+    "title": "Grupos de palabras",
+    "emoji": "🧺",
+    "text": "Pera, uva y fresa son frutas.\nGorra, bota y vestido son ropa.\nBusca la que no va."
+   },
+   "items": [
+    {
+     "q": "¿Cuál no va con las demás?",
+     "a": "👞",
+     "o": [
+      "🍐",
+      "🍇",
+      "🍓"
+     ],
+     "e": "Las demás son frutas."
+    },
+    {
+     "q": "¿Cuál no va con las demás?",
+     "a": "🍎",
+     "o": [
+      "🐱",
+      "🐶",
+      "🐄"
+     ],
+     "e": "Los demás son animales."
+    },
+    {
+     "q": "¿Cuál no va con las demás?",
+     "a": "🚗",
+     "o": [
+      "👗",
+      "👚",
+      "🧢"
+     ],
+     "e": "Lo demás es ropa."
+    },
+    {
+     "q": "¿Cuál no va con las demás?",
+     "a": "🐟",
+     "o": [
+      "🥁",
+      "🎸",
+      "🎺"
+     ],
+     "e": "Los demás son instrumentos."
+    },
+    {
+     "q": "¿Cuál no va con las demás?",
+     "a": "☀️",
+     "o": [
+      "🚗",
+      "🚂",
+      "⛵"
+     ],
+     "e": "Los demás son transportes."
+    },
+    {
+     "q": "¿Cuál no va con las demás?",
+     "a": "🐸",
+     "o": [
+      "🍕",
+      "🍞",
+      "🧀"
+     ],
+     "e": "Lo demás se come."
+    },
+    {
+     "q": "¿Cuál no va con las demás?",
+     "a": "🍞",
+     "o": [
+      "🌙",
+      "⭐",
+      "☀️"
+     ],
+     "e": "Lo demás está en el cielo."
+    },
+    {
+     "t": "sort",
+     "q": "Reparte en grupos.",
+     "g": [
+      [
+       "Frutas",
+       [
+        "🍐",
+        "🍇",
+        "🍓",
+        "🍌",
+        "🍎"
+       ]
+      ],
+      [
+       "Animales",
+       [
+        "🐱",
+        "🐄",
+        "🐸",
+        "🦁",
+        "🦆"
+       ]
+      ]
+     ],
+     "e": "Frutas y animales."
+    },
+    {
+     "t": "sort",
+     "q": "Reparte en grupos.",
+     "g": [
+      [
+       "Ropa",
+       [
+        "👗",
+        "👕",
+        "🧢",
+        "🧦",
+        "🧤"
+       ]
+      ],
+      [
+       "Transportes",
+       [
+        "🚗",
+        "🚂",
+        "⛵",
+        "✈️",
+        "🚌"
+       ]
+      ]
+     ],
+     "e": "Ropa y transportes."
+    },
+    {
+     "t": "sort",
+     "q": "Reparte en grupos.",
+     "g": [
+      [
+       "Música",
+       [
+        "🎸",
+        "🥁",
+        "🎹",
+        "🎻",
+        "🎺"
+       ]
+      ],
+      [
+       "Comida",
+       [
+        "🍞",
+        "🧀",
+        "🍕",
+        "🍅",
+        "🥕"
+       ]
+      ]
+     ],
+     "e": "Instrumentos de música y comida."
+    },
+    {
+     "t": "sort",
+     "q": "Reparte en grupos.",
+     "g": [
+      [
+       "Frutas",
+       [
+        "pera",
+        "uva",
+        "melón",
+        "fresa"
+       ]
+      ],
+      [
+       "Ropa",
+       [
+        "falda",
+        "camisa",
+        "gorro",
+        "abrigo"
+       ]
+      ],
+      [
+       "Juguetes",
+       [
+        "muñeca",
+        "peonza",
+        "cometa",
+        "puzle"
+       ]
+      ]
+     ],
+     "e": "Frutas, ropa y juguetes."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-fra-1",
+   "zone": "frases",
+   "title": "Ordena la frase",
+   "emoji": "🧵",
+   "reading": {
+    "kind": "ficha",
+    "title": "Las palabras en orden",
+    "emoji": "🧵",
+    "text": "Una frase es un tren de palabras.\nLa primera lleva mayúscula.\nLa última lleva punto."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "El",
+      "gato",
+      "duerme."
+     ],
+     "sep": " ",
+     "e": "El gato duerme.",
+     "mudo": true,
+     "pic": "🐱",
+     "tal": true,
+     "say": "Ordena la frase: El gato duerme."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "Mi",
+      "perro",
+      "ladra."
+     ],
+     "sep": " ",
+     "e": "Mi perro ladra.",
+     "mudo": true,
+     "pic": "🐶",
+     "tal": true,
+     "say": "Ordena la frase: Mi perro ladra."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "La",
+      "luna",
+      "brilla."
+     ],
+     "sep": " ",
+     "e": "La luna brilla.",
+     "mudo": true,
+     "pic": "🌙",
+     "tal": true,
+     "say": "Ordena la frase: La luna brilla."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "La",
+      "rana",
+      "salta",
+      "mucho."
+     ],
+     "sep": " ",
+     "e": "La rana salta mucho.",
+     "mudo": true,
+     "pic": "🐸",
+     "tal": true,
+     "say": "Ordena la frase: La rana salta mucho."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "El",
+      "sol",
+      "da",
+      "calor."
+     ],
+     "sep": " ",
+     "e": "El sol da calor.",
+     "mudo": true,
+     "pic": "☀️",
+     "tal": true,
+     "say": "Ordena la frase: El sol da calor."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "La",
+      "niña",
+      "lee",
+      "cuentos."
+     ],
+     "sep": " ",
+     "e": "La niña lee cuentos.",
+     "mudo": true,
+     "pic": "👧",
+     "tal": true,
+     "say": "Ordena la frase: La niña lee cuentos."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "Papá",
+      "hace",
+      "la",
+      "cena."
+     ],
+     "sep": " ",
+     "e": "Papá hace la cena.",
+     "mudo": true,
+     "tal": true,
+     "say": "Ordena la frase: Papá hace la cena."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "El",
+      "dragón",
+      "vuela",
+      "muy",
+      "alto."
+     ],
+     "sep": " ",
+     "e": "El dragón vuela muy alto.",
+     "mudo": true,
+     "pic": "🐉",
+     "tal": true,
+     "say": "Ordena la frase: El dragón vuela muy alto."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "La",
+      "reina",
+      "tiene",
+      "una",
+      "corona."
+     ],
+     "sep": " ",
+     "e": "La reina tiene una corona.",
+     "mudo": true,
+     "pic": "👑",
+     "tal": true,
+     "say": "Ordena la frase: La reina tiene una corona."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "Mi",
+      "abuela",
+      "riega",
+      "las",
+      "flores."
+     ],
+     "sep": " ",
+     "e": "Mi abuela riega las flores.",
+     "mudo": true,
+     "pic": "🌸",
+     "tal": true,
+     "say": "Ordena la frase: Mi abuela riega las flores."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "El",
+      "tren",
+      "llega",
+      "a",
+      "Sevilla."
+     ],
+     "sep": " ",
+     "e": "El tren llega a Sevilla.",
+     "mudo": true,
+     "pic": "🚂",
+     "tal": true,
+     "say": "Ordena la frase: El tren llega a Sevilla."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase.",
+     "a": [
+      "Hoy",
+      "comemos",
+      "pan",
+      "con",
+      "tomate."
+     ],
+     "sep": " ",
+     "e": "Hoy comemos pan con tomate.",
+     "mudo": true,
+     "pic": "🍅",
+     "tal": true,
+     "say": "Ordena la frase: Hoy comemos pan con tomate."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-fra-2",
+   "zone": "frases",
+   "title": "Mayúscula y punto",
+   "emoji": "✍️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cómo empieza y cómo acaba",
+    "emoji": "✍️",
+    "text": "La frase empieza con mayúscula y acaba con punto.\nLos nombres de personas y de pueblos también llevan mayúscula: Ana, Cádiz."
+   },
+   "items": [
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "El pato nada.",
+     "o": [
+      "el pato nada.",
+      "El pato nada"
+     ],
+     "e": "Empieza con mayúscula y acaba con punto.",
+     "mudo": true,
+     "tal": true,
+     "wide": true
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "La casa es roja.",
+     "o": [
+      "la casa es roja.",
+      "La casa es roja"
+     ],
+     "e": "Empieza con mayúscula y acaba con punto.",
+     "mudo": true,
+     "tal": true,
+     "wide": true
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "Ana salta.",
+     "o": [
+      "ana salta.",
+      "Ana salta"
+     ],
+     "e": "Empieza con mayúscula y acaba con punto.",
+     "mudo": true,
+     "tal": true,
+     "wide": true
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "Mi gato es Leo.",
+     "o": [
+      "Mi gato es leo.",
+      "mi gato es Leo."
+     ],
+     "e": "Leo es un nombre propio: lleva mayúscula.",
+     "mudo": true,
+     "tal": true,
+     "wide": true
+    },
+    {
+     "q": "¿Cuál está bien escrita?",
+     "a": "Vivo en Cádiz.",
+     "o": [
+      "Vivo en cádiz.",
+      "vivo en Cádiz."
+     ],
+     "e": "Cádiz es un nombre propio: lleva mayúscula.",
+     "mudo": true,
+     "tal": true,
+     "wide": true
+    },
+    {
+     "q": "¿Qué nombre está bien escrito?",
+     "a": "Lucía",
+     "o": [
+      "lucía"
+     ],
+     "e": "Lucía es un nombre propio: lleva mayúscula.",
+     "mudo": true,
+     "tal": true,
+     "say": "Lucía. ¿Qué nombre está bien escrito?"
+    },
+    {
+     "q": "¿Qué nombre está bien escrito?",
+     "a": "Sevilla",
+     "o": [
+      "sevilla"
+     ],
+     "e": "Sevilla es un nombre propio: lleva mayúscula.",
+     "mudo": true,
+     "tal": true,
+     "say": "Sevilla. ¿Qué nombre está bien escrito?"
+    },
+    {
+     "q": "¿Qué nombre está bien escrito?",
+     "a": "Pablo",
+     "o": [
+      "pablo"
+     ],
+     "e": "Pablo es un nombre propio: lleva mayúscula.",
+     "mudo": true,
+     "tal": true,
+     "say": "Pablo. ¿Qué nombre está bien escrito?"
+    },
+    {
+     "q": "¿Qué nombre está bien escrito?",
+     "a": "Granada",
+     "o": [
+      "granada"
+     ],
+     "e": "Granada es un nombre propio: lleva mayúscula.",
+     "mudo": true,
+     "tal": true,
+     "say": "Granada. ¿Qué nombre está bien escrito?"
+    },
+    {
+     "q": "¿Qué falta al final?",
+     "a": "un punto",
+     "o": [
+      "una mayúscula",
+      "nada"
+     ],
+     "e": "Las frases acaban con un punto.",
+     "show": "La luna es blanca",
+     "tal": true
+    },
+    {
+     "q": "¿Qué palabra lleva mayúscula?",
+     "a": "Marta",
+     "o": [
+      "mesa",
+      "gato"
+     ],
+     "e": "Marta es el nombre de una persona.",
+     "tal": true,
+     "mudo": true
+    },
+    {
+     "q": "¿Qué palabra lleva mayúscula?",
+     "a": "Jaén",
+     "o": [
+      "pueblo",
+      "río"
+     ],
+     "e": "Jaén es el nombre de una ciudad.",
+     "tal": true,
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-fra-3",
+   "zone": "frases",
+   "title": "¿Pregunta o sorpresa?",
+   "emoji": "❓",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dos signos muy útiles",
+    "emoji": "❓",
+    "text": "Para preguntar: ¿Vienes?\nPara la sorpresa y la alegría: ¡Qué bien!\nSe ponen dos: uno al empezar y otro al acabar."
+   },
+   "items": [
+    {
+     "q": "Escucha. ¿Es una pregunta?",
+     "a": "Sí",
+     "e": "Pregunta tu nombre.",
+     "fixed": [
+      "Sí",
+      "No"
+     ],
+     "say": "¿Cómo te llamas? ¿Es una pregunta?",
+     "show": "¿Cómo te llamas?"
+    },
+    {
+     "q": "Escucha. ¿Es una pregunta?",
+     "a": "No",
+     "e": "Es una sorpresa: lleva ¡!",
+     "fixed": [
+      "Sí",
+      "No"
+     ],
+     "say": "¡Qué susto! ¿Es una pregunta?",
+     "show": "¡Qué susto!"
+    },
+    {
+     "q": "Escucha. ¿Es una pregunta?",
+     "a": "Sí",
+     "e": "Pregunta un lugar.",
+     "fixed": [
+      "Sí",
+      "No"
+     ],
+     "say": "¿Dónde está el castillo? ¿Es una pregunta?",
+     "show": "¿Dónde está el castillo?"
+    },
+    {
+     "q": "Escucha. ¿Es una pregunta?",
+     "a": "No",
+     "e": "Es alegría: lleva ¡!",
+     "fixed": [
+      "Sí",
+      "No"
+     ],
+     "say": "¡Viva el dragón! ¿Es una pregunta?",
+     "show": "¡Viva el dragón!"
+    },
+    {
+     "q": "Escucha. ¿Es una pregunta?",
+     "a": "Sí",
+     "e": "Pregunta si quieres jugar.",
+     "fixed": [
+      "Sí",
+      "No"
+     ],
+     "say": "¿Quieres jugar? ¿Es una pregunta?",
+     "show": "¿Quieres jugar?"
+    },
+    {
+     "q": "¿Qué signos faltan?",
+     "a": "¿ ?",
+     "e": "Es una pregunta.",
+     "fixed": [
+      "¿ ?",
+      "¡ !"
+     ],
+     "show": "Cuántos años tienes",
+     "mudo": true,
+     "say": "¿Cuántos años tienes? ¿Qué signos faltan?"
+    },
+    {
+     "q": "¿Qué signos faltan?",
+     "a": "¡ !",
+     "e": "Es una sorpresa.",
+     "fixed": [
+      "¿ ?",
+      "¡ !"
+     ],
+     "show": "Qué bonito",
+     "mudo": true,
+     "say": "¡Qué bonito! ¿Qué signos faltan?"
+    },
+    {
+     "q": "¿Qué signos faltan?",
+     "a": "¿ ?",
+     "e": "Es una pregunta.",
+     "fixed": [
+      "¿ ?",
+      "¡ !"
+     ],
+     "show": "Qué hora es",
+     "mudo": true,
+     "say": "¿Qué hora es? ¿Qué signos faltan?"
+    },
+    {
+     "q": "¿Qué signos faltan?",
+     "a": "¡ !",
+     "e": "Es alegría.",
+     "fixed": [
+      "¿ ?",
+      "¡ !"
+     ],
+     "show": "Feliz cumpleaños",
+     "mudo": true,
+     "say": "¡Feliz cumpleaños! ¿Qué signos faltan?"
+    },
+    {
+     "q": "¿Cuál es una pregunta?",
+     "a": "¿Vienes?",
+     "o": [
+      "¡Hola!",
+      "Me voy."
+     ],
+     "e": "Lleva los signos ¿ ?",
+     "mudo": true,
+     "tal": true
+    },
+    {
+     "q": "¿Cuál dice una sorpresa?",
+     "a": "¡Hala!",
+     "o": [
+      "¿Quién?",
+      "Me siento."
+     ],
+     "e": "Lleva los signos ¡ !",
+     "mudo": true,
+     "tal": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-lec-1",
+   "zone": "lecturas",
+   "title": "Lee y busca el dibujo",
+   "emoji": "🔎",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lee despacio",
+    "emoji": "🔎",
+    "text": "Lee la palabra o la frase.\nDespués busca su dibujo.\nSi dudas, léela otra vez."
+   },
+   "items": [
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🏰",
+     "o": [
+      "🐫",
+      "🔔"
+     ],
+     "e": "Pone «castillo».",
+     "show": "castillo",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🐉",
+     "o": [
+      "🐭",
+      "🐬"
+     ],
+     "e": "Pone «dragón».",
+     "show": "dragón",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "👑",
+     "o": [
+      "🍒",
+      "🚗"
+     ],
+     "e": "Pone «corona».",
+     "show": "corona",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🦋",
+     "o": [
+      "🍎",
+      "🌽"
+     ],
+     "e": "Pone «mariposa».",
+     "show": "mariposa",
+     "mudo": true
+    },
+    {
+     "q": "Lee la palabra y toca su dibujo.",
+     "a": "🐢",
+     "o": [
+      "🎺",
+      "🍅"
+     ],
+     "e": "Pone «tortuga».",
+     "show": "tortuga",
+     "mudo": true
+    },
+    {
+     "q": "Lee la frase y toca su dibujo.",
+     "a": "🐶",
+     "o": [
+      "🐱",
+      "🐟"
+     ],
+     "e": "La frase dice: «El perro es amigo mío.»",
+     "show": "El perro es amigo mío.",
+     "mudo": true
+    },
+    {
+     "q": "Lee la frase y toca su dibujo.",
+     "a": "🍦",
+     "o": [
+      "🍞",
+      "🧀"
+     ],
+     "e": "La frase dice: «Me gusta el helado.»",
+     "show": "Me gusta el helado.",
+     "mudo": true
+    },
+    {
+     "q": "Lee la frase y toca su dibujo.",
+     "a": "🌙",
+     "o": [
+      "☀️",
+      "☁️"
+     ],
+     "e": "La frase dice: «Es de noche y sale la luna.»",
+     "show": "Es de noche y sale la luna.",
+     "mudo": true
+    },
+    {
+     "q": "Lee la frase y toca su dibujo.",
+     "a": "🚂",
+     "o": [
+      "⛵",
+      "🐌"
+     ],
+     "e": "La frase dice: «El tren va muy rápido.»",
+     "show": "El tren va muy rápido.",
+     "mudo": true
+    },
+    {
+     "q": "Lee la frase y toca su dibujo.",
+     "a": "🐝",
+     "o": [
+      "🐜",
+      "🐔"
+     ],
+     "e": "La frase dice: «La abeja hace miel.»",
+     "show": "La abeja hace miel.",
+     "mudo": true
+    },
+    {
+     "q": "Lee la frase y toca su dibujo.",
+     "a": "🎸",
+     "o": [
+      "🥁",
+      "🎹"
+     ],
+     "e": "La frase dice: «Toco la guitarra.»",
+     "show": "Toco la guitarra.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada frase con su dibujo.",
+     "p": [
+      [
+       "Vuela alto.",
+       "✈️"
+      ],
+      [
+       "Nada en el mar.",
+       "🐟"
+      ],
+      [
+       "Da leche.",
+       "🐄"
+      ]
+     ],
+     "e": "El avión vuela, el pez nada y la vaca da leche.",
+     "mudo": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada frase con su dibujo.",
+     "p": [
+      [
+       "Es roja.",
+       "🍓"
+      ],
+      [
+       "Tiene ruedas.",
+       "🚲"
+      ],
+      [
+       "Da la hora.",
+       "⏰"
+      ]
+     ],
+     "e": "La fresa es roja, la bici tiene ruedas y el reloj da la hora.",
+     "mudo": true
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-lec-2",
+   "zone": "lecturas",
+   "title": "El dragón que estornudaba",
+   "emoji": "🐉",
+   "reading": {
+    "kind": "lectura",
+    "title": "El dragón que estornudaba",
+    "emoji": "🐉",
+    "text": "Había una vez un dragón pequeño que vivía en un castillo.\nCada vez que estornudaba, le salía fuego por la nariz.\nUn día hizo mucho frío y nadie podía encender la chimenea.\nEl dragón estornudó, ¡achís!, y todos se calentaron."
+   },
+   "items": [
+    {
+     "q": "¿Quién es el protagonista?",
+     "a": "🐉",
+     "o": [
+      "🐱",
+      "🐴"
+     ],
+     "e": "El cuento trata de un dragón pequeño."
+    },
+    {
+     "q": "¿Dónde vivía?",
+     "a": "🏰",
+     "o": [
+      "⛵",
+      "🏠"
+     ],
+     "e": "Vivía en un castillo."
+    },
+    {
+     "q": "¿Qué le salía por la nariz?",
+     "a": "🔥",
+     "o": [
+      "💧",
+      "🌸"
+     ],
+     "e": "Le salía fuego."
+    },
+    {
+     "q": "¿Cuándo le salía fuego?",
+     "a": "al estornudar",
+     "o": [
+      "al dormir",
+      "al comer"
+     ],
+     "e": "Le salía fuego cada vez que estornudaba."
+    },
+    {
+     "q": "¿Cómo era el dragón?",
+     "a": "pequeño",
+     "o": [
+      "enorme",
+      "malo"
+     ],
+     "e": "El cuento dice que era pequeño."
+    },
+    {
+     "q": "¿Qué tiempo hizo un día?",
+     "a": "frío",
+     "o": [
+      "calor",
+      "viento"
+     ],
+     "e": "Un día hizo mucho frío."
+    },
+    {
+     "q": "¿Qué no podían encender?",
+     "a": "la chimenea",
+     "o": [
+      "la tele",
+      "la radio"
+     ],
+     "e": "Nadie podía encender la chimenea."
+    },
+    {
+     "t": "tf",
+     "q": "Al final, todos se calentaron.",
+     "a": true,
+     "e": "El dragón encendió el fuego con su estornudo."
+    },
+    {
+     "t": "tf",
+     "q": "El dragón vivía en una cueva.",
+     "a": false,
+     "e": "Vivía en un castillo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el cuento.",
+     "a": [
+      "frío",
+      "¡achís!",
+      "calor"
+     ],
+     "sep": " ",
+     "e": "Primero hizo frío, luego estornudó y al final hubo calor."
+    },
+    {
+     "q": "¿Cómo ayudó el dragón?",
+     "a": "dando calor",
+     "o": [
+      "volando",
+      "cantando"
+     ],
+     "e": "Con su fuego encendió la chimenea."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-lec-3",
+   "zone": "lecturas",
+   "title": "La nota de la abuela",
+   "emoji": "✉️",
+   "reading": {
+    "kind": "lectura",
+    "title": "La nota de la abuela",
+    "emoji": "✉️",
+    "text": "Hola, Carla:\nEstoy en el mercado. Vuelvo a las cinco.\nHay pan y queso en la mesa.\nRiega las plantas, por favor.\nUn beso,\nla abuela"
+   },
+   "items": [
+    {
+     "q": "¿Quién escribe la nota?",
+     "a": "la abuela",
+     "o": [
+      "Carla",
+      "la maestra"
+     ],
+     "e": "Firma la abuela, al final."
+    },
+    {
+     "q": "¿Para quién es la nota?",
+     "a": "para Carla",
+     "o": [
+      "para la abuela",
+      "para el perro"
+     ],
+     "e": "Empieza diciendo «Hola, Carla»."
+    },
+    {
+     "q": "¿Dónde está la abuela?",
+     "a": "en el mercado",
+     "o": [
+      "en el cole",
+      "en la playa"
+     ],
+     "e": "Dice que está en el mercado."
+    },
+    {
+     "q": "¿A qué hora vuelve?",
+     "a": "a las cinco",
+     "o": [
+      "a las dos",
+      "a las ocho"
+     ],
+     "e": "Vuelve a las cinco."
+    },
+    {
+     "q": "¿Qué hay en la mesa?",
+     "a": "🧀",
+     "o": [
+      "🍕",
+      "🎂"
+     ],
+     "e": "Hay pan y queso."
+    },
+    {
+     "q": "¿Qué tiene que regar Carla?",
+     "a": "🌸",
+     "o": [
+      "🚗",
+      "🐶"
+     ],
+     "e": "Tiene que regar las plantas."
+    },
+    {
+     "q": "¿Qué le manda al final?",
+     "a": "un beso",
+     "o": [
+      "un regalo",
+      "una foto"
+     ],
+     "e": "Se despide con un beso."
+    },
+    {
+     "t": "tf",
+     "q": "La abuela está en casa.",
+     "a": false,
+     "e": "Está en el mercado."
+    },
+    {
+     "t": "tf",
+     "q": "Carla puede comer pan.",
+     "a": true,
+     "e": "Hay pan en la mesa."
+    },
+    {
+     "q": "¿Para qué sirve esta nota?",
+     "a": "para avisar",
+     "o": [
+      "para reír",
+      "para cantar"
+     ],
+     "e": "La abuela avisa de dónde está y a qué hora vuelve."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-lec-4",
+   "zone": "lecturas",
+   "title": "Adivina, adivinanza",
+   "emoji": "🤔",
+   "reading": {
+    "kind": "ficha",
+    "title": "Las adivinanzas",
+    "emoji": "🤔",
+    "text": "Una adivinanza da pistas y no dice la respuesta.\nEscucha todas las pistas y piensa."
+   },
+   "items": [
+    {
+     "q": "Oro parece, plata no es. ¿Qué es?",
+     "a": "🍌",
+     "o": [
+      "🍋",
+      "👑"
+     ],
+     "e": "«Plata no es»: ¡plátano es!"
+    },
+    {
+     "q": "Blanco por dentro, verde por fuera. Si quieres que te lo diga, espera.",
+     "a": "🍐",
+     "o": [
+      "🍓",
+      "🍊"
+     ],
+     "e": "«Es-pera»: ¡la pera!"
+    },
+    {
+     "q": "Tengo agujas y no sé coser. Tengo números y no sé leer.",
+     "a": "⏰",
+     "o": [
+      "✂️",
+      "📖"
+     ],
+     "e": "El reloj tiene agujas y números."
+    },
+    {
+     "q": "Una casita blanca, sin puertas ni ventanas. Dentro hay algo amarillo.",
+     "a": "🥚",
+     "o": [
+      "🏠",
+      "🧀"
+     ],
+     "e": "Dentro del huevo está la yema."
+    },
+    {
+     "q": "Llevo mi casa a cuestas y camino muy despacio.",
+     "a": "🐌",
+     "o": [
+      "🐰",
+      "🐴"
+     ],
+     "e": "El caracol lleva su concha."
+    },
+    {
+     "q": "Salgo de noche y me voy de día. A veces soy redonda como una sandía.",
+     "a": "🌙",
+     "o": [
+      "☀️",
+      "☁️"
+     ],
+     "e": "La luna se ve mejor de noche."
+    },
+    {
+     "q": "Tengo dientes y no muerdo. Te ayudo a abrir la puerta.",
+     "a": "🔑",
+     "o": [
+      "🦈",
+      "🥄"
+     ],
+     "e": "La llave tiene dientes."
+    },
+    {
+     "q": "Tengo hojas y no soy árbol. Tengo letras y no hablo.",
+     "a": "📖",
+     "o": [
+      "🌸",
+      "🎤"
+     ],
+     "e": "El libro tiene hojas y letras."
+    },
+    {
+     "q": "Vuelo de flor en flor y hago miel.",
+     "a": "🐝",
+     "o": [
+      "🦆",
+      "✈️"
+     ],
+     "e": "La abeja hace miel."
+    },
+    {
+     "q": "Cuando llueve me abro. Cuando hay sol, me cierran.",
+     "a": "☂️",
+     "o": [
+      "🚪",
+      "🧢"
+     ],
+     "e": "El paraguas se abre con la lluvia."
+    },
+    {
+     "q": "Tengo el cuello muy largo y como hojas de los árboles.",
+     "a": "🦒",
+     "o": [
+      "🐘",
+      "🐑"
+     ],
+     "e": "La jirafa tiene el cuello muy largo."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-lec-5",
+   "zone": "lecturas",
+   "title": "El búho y la luna",
+   "emoji": "🦉",
+   "reading": {
+    "kind": "lectura",
+    "title": "El búho y la luna",
+    "emoji": "🦉",
+    "text": "El búho en la rama\nmira la laguna.\nDice: «Buenas noches,\nseñora luna».\n\nLa luna redonda\nle quiere cantar\nuna nana suave\npara descansar."
+   },
+   "items": [
+    {
+     "q": "¿Quién está en la rama?",
+     "a": "🦉",
+     "o": [
+      "🦜",
+      "🐿️"
+     ],
+     "e": "En la rama está el búho."
+    },
+    {
+     "q": "¿Qué mira el búho?",
+     "a": "la laguna",
+     "o": [
+      "el mar",
+      "la torre"
+     ],
+     "e": "Mira la laguna."
+    },
+    {
+     "q": "¿A quién saluda?",
+     "a": "🌙",
+     "o": [
+      "☀️",
+      "⭐"
+     ],
+     "e": "Saluda a la señora luna."
+    },
+    {
+     "q": "¿Qué dice el búho?",
+     "a": "buenas noches",
+     "o": [
+      "buenos días",
+      "adiós"
+     ],
+     "e": "Dice: «Buenas noches»."
+    },
+    {
+     "q": "¿Cómo es la luna del poema?",
+     "a": "redonda",
+     "o": [
+      "cuadrada",
+      "azul"
+     ],
+     "e": "Dice «la luna redonda»."
+    },
+    {
+     "q": "¿Qué quiere hacer la luna?",
+     "a": "cantar",
+     "o": [
+      "correr",
+      "comer"
+     ],
+     "e": "Quiere cantar una nana."
+    },
+    {
+     "q": "¿Para qué sirve una nana?",
+     "a": "para dormir",
+     "o": [
+      "para saltar",
+      "para contar"
+     ],
+     "e": "Las nanas ayudan a dormir."
+    },
+    {
+     "q": "¿Qué palabra rima con «luna»?",
+     "a": "laguna",
+     "o": [
+      "rama",
+      "noche"
+     ],
+     "e": "Luna y laguna acaban igual: una."
+    },
+    {
+     "q": "¿Qué palabra rima con «cantar»?",
+     "a": "descansar",
+     "o": [
+      "suave",
+      "búho"
+     ],
+     "e": "Cantar y descansar acaban igual: ar."
+    },
+    {
+     "q": "¿Qué palabra rima con «gato»?",
+     "a": "pato",
+     "o": [
+      "perro",
+      "luna"
+     ],
+     "e": "Gato y pato acaban igual: ato."
+    },
+    {
+     "t": "tf",
+     "q": "En el poema es de día.",
+     "a": false,
+     "e": "Es de noche: sale la luna."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "l1-lec-6",
+   "zone": "lecturas",
+   "title": "Un día en la feria",
+   "emoji": "🎡",
+   "reading": {
+    "kind": "lectura",
+    "title": "Un día en la feria",
+    "emoji": "🎡",
+    "text": "Hoy Martín va a la feria de su pueblo con su prima Triana.\nPrimero ven los caballos, que llevan cascabeles.\nLuego se montan en la noria y ven todo el pueblo.\nDespués comen un pescaíto frito muy rico.\nTriana baila sevillanas con su abuelo.\nAl final vuelven a casa cansados y contentos."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena lo que pasa.",
+     "a": [
+      "🐴",
+      "🎡",
+      "🐟"
+     ],
+     "sep": " ",
+     "e": "Primero los caballos, luego la noria y después el pescaíto."
+    },
+    {
+     "t": "order",
+     "q": "Ordena lo que pasa.",
+     "a": [
+      "🎡",
+      "🐟",
+      "💃"
+     ],
+     "sep": " ",
+     "e": "Se montan en la noria, comen y después Triana baila."
+    },
+    {
+     "t": "order",
+     "q": "Ordena lo que pasa.",
+     "a": [
+      "🐴",
+      "💃",
+      "🏠"
+     ],
+     "sep": " ",
+     "e": "Ven los caballos, Triana baila y vuelven a casa."
+    },
+    {
+     "q": "¿Quién es Triana?",
+     "a": "la prima",
+     "o": [
+      "la hermana",
+      "la maestra"
+     ],
+     "e": "Triana es la prima de Martín."
+    },
+    {
+     "q": "¿Qué llevan los caballos?",
+     "a": "cascabeles",
+     "o": [
+      "globos",
+      "gafas"
+     ],
+     "e": "Los caballos llevan cascabeles."
+    },
+    {
+     "q": "¿En qué se montan?",
+     "a": "🎡",
+     "o": [
+      "🚂",
+      "⛵"
+     ],
+     "e": "Se montan en la noria."
+    },
+    {
+     "q": "¿Qué ven desde la noria?",
+     "a": "todo el pueblo",
+     "o": [
+      "el mar",
+      "un castillo"
+     ],
+     "e": "Desde arriba ven todo el pueblo."
+    },
+    {
+     "q": "¿Qué comen?",
+     "a": "🐟",
+     "o": [
+      "🍕",
+      "🍦"
+     ],
+     "e": "Comen pescaíto frito."
+    },
+    {
+     "q": "¿Qué baila Triana?",
+     "a": "sevillanas",
+     "o": [
+      "una nana",
+      "nada"
+     ],
+     "e": "Baila sevillanas."
+    },
+    {
+     "q": "¿Con quién baila?",
+     "a": "con su abuelo",
+     "o": [
+      "con su perro",
+      "sola"
+     ],
+     "e": "Baila con su abuelo."
+    },
+    {
+     "q": "¿Cómo vuelven a casa?",
+     "a": "contentos",
+     "o": [
+      "enfadados",
+      "asustados"
+     ],
+     "e": "Vuelven cansados y contentos."
+    },
+    {
+     "t": "tf",
+     "q": "La feria es en el pueblo de Martín.",
+     "a": true,
+     "e": "Va a la feria de su pueblo."
+    }
+   ],
+   "count": 6
+  }
+ ]
+}

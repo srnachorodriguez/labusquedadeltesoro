@@ -1,0 +1,4120 @@
+{
+ "id": "medio",
+ "name": "El bosque y la aldea",
+ "short": "Conocimiento del Medio",
+ "emoji": "🌳",
+ "color": "#2f9147",
+ "description": "Animales, plantas, tu cuerpo, el cielo, la aldea y tu tierra.",
+ "zones": [
+  {
+   "id": "bosque",
+   "name": "El bosque",
+   "emoji": "🌳",
+   "description": "Animales y plantas."
+  },
+  {
+   "id": "cuerpo",
+   "name": "Mi cuerpo",
+   "emoji": "🧒",
+   "description": "Partes del cuerpo, sentidos, salud y emociones."
+  },
+  {
+   "id": "cielo",
+   "name": "El cielo y el agua",
+   "emoji": "🌤️",
+   "description": "El día, las estaciones, el tiempo y el agua."
+  },
+  {
+   "id": "aldea",
+   "name": "La aldea",
+   "emoji": "🏘️",
+   "description": "Familia, normas, oficios y calles."
+  },
+  {
+   "id": "tierra",
+   "name": "Mi tierra y mi planeta",
+   "emoji": "🌍",
+   "description": "Andalucía, los materiales y el reciclaje."
+  }
+ ],
+ "names": {
+  "🐱": "gato",
+  "🌳": "árbol",
+  "🐸": "rana",
+  "🌸": "flor",
+  "🐝": "abeja",
+  "🐴": "caballo",
+  "🚗": "coche",
+  "⚽": "pelota",
+  "📖": "libro",
+  "🔑": "llave",
+  "⏰": "reloj",
+  "👞": "zapato",
+  "🐢": "tortuga",
+  "🏍️": "moto",
+  "☕": "taza",
+  "🥁": "tambor",
+  "🐄": "vaca",
+  "🐑": "oveja",
+  "🚲": "bici",
+  "🔔": "campana",
+  "🐶": "perro",
+  "🦁": "león",
+  "🐰": "conejo",
+  "🦆": "pato",
+  "🐔": "gallina",
+  "🦉": "búho",
+  "🦜": "loro",
+  "🦅": "águila",
+  "🐧": "pingüino",
+  "🐓": "gallo",
+  "🕊️": "paloma",
+  "🐟": "pez",
+  "🐍": "serpiente",
+  "🐊": "cocodrilo",
+  "🐯": "tigre",
+  "🐬": "delfín",
+  "🐵": "mono",
+  "🕷️": "araña",
+  "🦈": "tiburón",
+  "🐋": "ballena",
+  "🐙": "pulpo",
+  "🦒": "jirafa",
+  "🦋": "mariposa",
+  "🦇": "murciélago",
+  "🐷": "cerdo",
+  "🦍": "gorila",
+  "🍒": "cereza",
+  "🍃": "hoja",
+  "🌹": "rosa",
+  "🌻": "girasol",
+  "🥕": "zanahoria",
+  "🍞": "pan",
+  "🍇": "uva",
+  "🥬": "lechuga",
+  "🍓": "fresa",
+  "🍐": "pera",
+  "🍂": "hojas secas",
+  "🌷": "tulipán",
+  "⛄": "muñeco de nieve",
+  "👃": "nariz",
+  "👄": "boca",
+  "👁️": "ojo",
+  "👂": "oreja",
+  "✋": "mano",
+  "🦶": "pie",
+  "☝️": "dedo",
+  "💪": "brazo",
+  "🦷": "diente",
+  "👅": "lengua",
+  "☁️": "nube",
+  "🎲": "dado",
+  "📺": "tele",
+  "🛋️": "sofá",
+  "🍎": "manzana",
+  "🍅": "tomate",
+  "🥛": "leche",
+  "🍬": "caramelo",
+  "🍟": "patatas fritas",
+  "🍩": "dónut",
+  "🍫": "chocolate",
+  "🍭": "piruleta",
+  "🧀": "queso",
+  "🥚": "huevo",
+  "🍯": "miel",
+  "🍌": "plátano",
+  "🍦": "helado",
+  "😀": "alegre",
+  "😢": "triste",
+  "😠": "enfadado",
+  "😱": "asustado",
+  "😴": "cansado",
+  "☀️": "sol",
+  "🌙": "luna",
+  "🌈": "arcoíris",
+  "✈️": "avión",
+  "🏖️": "playa",
+  "👙": "bañador",
+  "🧤": "guantes",
+  "🧣": "bufanda",
+  "🎿": "esquí",
+  "🧥": "abrigo",
+  "👓": "gafas",
+  "🧢": "gorra",
+  "🌧️": "lluvia",
+  "❄️": "nieve",
+  "🌨️": "nieve",
+  "🌩️": "tormenta",
+  "☂️": "paraguas",
+  "👗": "vestido",
+  "🌊": "ola",
+  "🔥": "fuego",
+  "🌵": "cactus",
+  "👶": "bebé",
+  "👦": "niño",
+  "🤴": "rey",
+  "👨": "adulto",
+  "👴": "abuelo",
+  "🎨": "pinturas",
+  "💊": "pastilla",
+  "✉️": "sobre",
+  "✂️": "tijeras",
+  "🚜": "tractor",
+  "📷": "cámara",
+  "🍳": "sartén",
+  "📚": "libros",
+  "🚌": "autobús",
+  "🚂": "tren",
+  "🚚": "camión",
+  "🚁": "helicóptero",
+  "🛩️": "avioneta",
+  "⛵": "barco",
+  "🛳️": "crucero",
+  "🛶": "canoa",
+  "⛰️": "montaña",
+  "🏙️": "ciudad",
+  "💃": "bailarina",
+  "🎭": "máscaras",
+  "🎂": "tarta",
+  "🎄": "árbol de Navidad",
+  "🎡": "noria",
+  "🎁": "regalo",
+  "🎸": "guitarra",
+  "🎹": "piano",
+  "🎺": "trompeta",
+  "🐘": "elefante",
+  "🐫": "camello",
+  "👕": "camiseta",
+  "🧦": "calcetines",
+  "🚩": "bandera",
+  "🔩": "tornillo",
+  "🔨": "martillo",
+  "💡": "bombilla",
+  "🧸": "osito",
+  "🕯️": "vela",
+  "🔦": "linterna"
+ },
+ "levels": [
+  {
+   "id": "c1-bos-1",
+   "zone": "bosque",
+   "title": "Vivo o no vivo",
+   "emoji": "🌱",
+   "reading": {
+    "kind": "ficha",
+    "title": "Los seres vivos",
+    "emoji": "🌱",
+    "text": "Los seres vivos nacen, comen, crecen y mueren.\nEl gato y el árbol están vivos.\nLa pelota y la piedra, no."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Está vivo o no?",
+     "g": [
+      [
+       "Vivo",
+       [
+        "🐱",
+        "🌳",
+        "🐸",
+        "🌸",
+        "🐝",
+        "🐴"
+       ]
+      ],
+      [
+       "No vivo",
+       [
+        "🚗",
+        "⚽",
+        "📖",
+        "🔑",
+        "⏰",
+        "👞"
+       ]
+      ]
+     ],
+     "e": "Los seres vivos nacen y crecen."
+    },
+    {
+     "t": "sort",
+     "q": "¿Está vivo o no?",
+     "g": [
+      [
+       "Vivo",
+       [
+        "perro",
+        "rosal",
+        "niña",
+        "pez",
+        "pino"
+       ]
+      ],
+      [
+       "No vivo",
+       [
+        "piedra",
+        "mesa",
+        "nube",
+        "lápiz",
+        "silla"
+       ]
+      ]
+     ],
+     "e": "Los seres vivos nacen y crecen."
+    },
+    {
+     "q": "¿Cuál está vivo?",
+     "a": "🐢",
+     "o": [
+      "🏍️",
+      "☕"
+     ],
+     "e": "La tortuga nace, come y crece."
+    },
+    {
+     "q": "¿Cuál no está vivo?",
+     "a": "🥁",
+     "o": [
+      "🐄",
+      "🌸"
+     ],
+     "e": "El tambor no come ni crece."
+    },
+    {
+     "q": "¿Cuál necesita comer?",
+     "a": "🐑",
+     "o": [
+      "🚲",
+      "🔔"
+     ],
+     "e": "La oveja es un ser vivo."
+    },
+    {
+     "q": "¿Cuál crece?",
+     "a": "🌳",
+     "o": [
+      "🚗",
+      "🔑"
+     ],
+     "e": "El árbol crece poco a poco."
+    },
+    {
+     "t": "tf",
+     "q": "Las plantas están vivas.",
+     "a": true,
+     "e": "Las plantas nacen, crecen y mueren."
+    },
+    {
+     "t": "tf",
+     "q": "Un robot es un ser vivo.",
+     "a": false,
+     "e": "El robot se mueve, pero no nace ni crece."
+    },
+    {
+     "t": "tf",
+     "q": "Los seres vivos necesitan agua.",
+     "a": true,
+     "e": "Animales y plantas necesitan agua."
+    },
+    {
+     "t": "tf",
+     "q": "Una piedra puede tener crías.",
+     "a": false,
+     "e": "Las piedras no están vivas."
+    },
+    {
+     "t": "tf",
+     "q": "Las personas somos seres vivos.",
+     "a": true,
+     "e": "Nacemos, comemos y crecemos."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-bos-2",
+   "zone": "bosque",
+   "title": "¿Cómo es su cuerpo?",
+   "emoji": "🐥",
+   "reading": {
+    "kind": "ficha",
+    "title": "Pelo, plumas o escamas",
+    "emoji": "🐥",
+    "text": "El gato tiene pelo.\nEl pato tiene plumas.\nEl pez tiene escamas."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Pelo o plumas?",
+     "g": [
+      [
+       "Pelo",
+       [
+        "🐱",
+        "🐶",
+        "🐑",
+        "🦁",
+        "🐴",
+        "🐰"
+       ]
+      ],
+      [
+       "Plumas",
+       [
+        "🦆",
+        "🐔",
+        "🦉",
+        "🦜",
+        "🦅",
+        "🐧"
+       ]
+      ]
+     ],
+     "e": "Las aves tienen plumas."
+    },
+    {
+     "t": "sort",
+     "q": "¿Plumas o escamas?",
+     "g": [
+      [
+       "Plumas",
+       [
+        "🐓",
+        "🕊️",
+        "🦜",
+        "🦉"
+       ]
+      ],
+      [
+       "Escamas",
+       [
+        "🐟",
+        "🐍",
+        "🐊"
+       ]
+      ]
+     ],
+     "e": "Los peces y los reptiles tienen escamas."
+    },
+    {
+     "t": "sort",
+     "q": "¿Cuántas patas tienen?",
+     "g": [
+      [
+       "Dos",
+       [
+        "🦆",
+        "🐔",
+        "🦜",
+        "🦉"
+       ]
+      ],
+      [
+       "Cuatro",
+       [
+        "🐶",
+        "🐄",
+        "🐴",
+        "🐯"
+       ]
+      ],
+      [
+       "Ninguna",
+       [
+        "🐟",
+        "🐍",
+        "🐬"
+       ]
+      ]
+     ],
+     "e": "Cuenta las patas de cada uno."
+    },
+    {
+     "q": "¿Quién tiene plumas?",
+     "a": "🐔",
+     "o": [
+      "🐱",
+      "🐟"
+     ],
+     "e": "La gallina es un ave."
+    },
+    {
+     "q": "¿Quién tiene pelo?",
+     "a": "🐑",
+     "o": [
+      "🐟",
+      "🕊️"
+     ],
+     "e": "La lana de la oveja es su pelo."
+    },
+    {
+     "q": "¿Quién tiene escamas?",
+     "a": "🐟",
+     "o": [
+      "🐰",
+      "🦆"
+     ],
+     "e": "Los peces tienen escamas."
+    },
+    {
+     "q": "¿Quién tiene alas?",
+     "a": "🦅",
+     "o": [
+      "🐶",
+      "🐍"
+     ],
+     "e": "El águila vuela con sus alas."
+    },
+    {
+     "q": "¿Quién tiene caparazón?",
+     "a": "🐢",
+     "o": [
+      "🐵",
+      "🐓"
+     ],
+     "e": "La tortuga lleva un caparazón duro."
+    },
+    {
+     "q": "¿Quién tiene ocho patas?",
+     "a": "🕷️",
+     "o": [
+      "🐄",
+      "🦆"
+     ],
+     "e": "Las arañas tienen ocho patas."
+    },
+    {
+     "q": "El elefante coge las cosas con…",
+     "a": "la trompa",
+     "o": [
+      "la cola",
+      "las orejas"
+     ],
+     "e": "La trompa es su nariz, muy larga."
+    },
+    {
+     "q": "El pato nada bien porque tiene…",
+     "a": "patas con membranas",
+     "o": [
+      "dientes",
+      "cuernos"
+     ],
+     "e": "Sus patas son como aletas."
+    },
+    {
+     "t": "tf",
+     "q": "Los pingüinos son aves.",
+     "a": true,
+     "e": "Tienen plumas y pico, aunque no vuelan."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-bos-3",
+   "zone": "bosque",
+   "title": "¿Dónde viven?",
+   "emoji": "🐟",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cada uno en su sitio",
+    "emoji": "🐟",
+    "text": "El pez vive en el agua.\nLa vaca vive en la tierra.\nEl águila vuela por el aire."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Dónde vive?",
+     "g": [
+      [
+       "En el agua",
+       [
+        "🐟",
+        "🐬",
+        "🦈",
+        "🐋",
+        "🐙"
+       ]
+      ],
+      [
+       "En la tierra",
+       [
+        "🐄",
+        "🐴",
+        "🦁",
+        "🦒",
+        "🐑"
+       ]
+      ]
+     ],
+     "e": "Unos viven en el agua y otros en la tierra."
+    },
+    {
+     "t": "sort",
+     "q": "¿Vuela o nada?",
+     "g": [
+      [
+       "Vuela",
+       [
+        "🦅",
+        "🐝",
+        "🦋",
+        "🕊️",
+        "🦇"
+       ]
+      ],
+      [
+       "Nada",
+       [
+        "🐟",
+        "🐬",
+        "🦈",
+        "🐋",
+        "🐙"
+       ]
+      ]
+     ],
+     "e": "Unos vuelan con alas y otros nadan."
+    },
+    {
+     "t": "sort",
+     "q": "¿Granja o selva?",
+     "g": [
+      [
+       "Granja",
+       [
+        "🐄",
+        "🐔",
+        "🐷",
+        "🐑"
+       ]
+      ],
+      [
+       "Selva",
+       [
+        "🦍",
+        "🐯",
+        "🐵"
+       ]
+      ]
+     ],
+     "e": "En la granja viven con las personas."
+    },
+    {
+     "q": "¿Quién vive en el mar?",
+     "a": "🐋",
+     "o": [
+      "🐄",
+      "🐓"
+     ],
+     "e": "La ballena vive en el mar."
+    },
+    {
+     "q": "¿Quién vuela?",
+     "a": "🦋",
+     "o": [
+      "🐷",
+      "🐟"
+     ],
+     "e": "La mariposa tiene alas."
+    },
+    {
+     "q": "¿Quién vive en una colmena?",
+     "a": "🐝",
+     "o": [
+      "🐸",
+      "🐰"
+     ],
+     "e": "Las abejas hacen su colmena."
+    },
+    {
+     "q": "¿Quién vive en la granja?",
+     "a": "🐔",
+     "o": [
+      "🦈",
+      "🦁"
+     ],
+     "e": "La gallina vive en la granja."
+    },
+    {
+     "q": "El conejo de campo vive en…",
+     "a": "una madriguera",
+     "o": [
+      "un nido",
+      "una colmena"
+     ],
+     "e": "La madriguera es un túnel en la tierra."
+    },
+    {
+     "q": "Muchos pájaros ponen sus huevos en…",
+     "a": "un nido",
+     "o": [
+      "una cueva",
+      "un río"
+     ],
+     "e": "El nido protege los huevos."
+    },
+    {
+     "t": "tf",
+     "q": "La rana puede estar en el agua y en la tierra.",
+     "a": true,
+     "e": "La rana es un anfibio."
+    },
+    {
+     "t": "tf",
+     "q": "El camello vive en el desierto.",
+     "a": true,
+     "e": "Aguanta muchos días sin beber."
+    },
+    {
+     "t": "tf",
+     "q": "El tiburón vive en el bosque.",
+     "a": false,
+     "e": "Vive en el mar."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-bos-4",
+   "zone": "bosque",
+   "title": "¿Del huevo o de la barriga?",
+   "emoji": "🥚",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cómo nacen los animales",
+    "emoji": "🥚",
+    "text": "El pollito nace de un huevo.\nEl gatito crece en la barriga de su madre y luego bebe su leche."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Cómo nace?",
+     "g": [
+      [
+       "De un huevo",
+       [
+        "🐔",
+        "🦆",
+        "🐢",
+        "🦉",
+        "🐊"
+       ]
+      ],
+      [
+       "De la barriga",
+       [
+        "🐱",
+        "🐶",
+        "🐄",
+        "🐴",
+        "🐑"
+       ]
+      ]
+     ],
+     "e": "Las aves salen de un huevo. Los perros y los gatos, de la barriga de su madre."
+    },
+    {
+     "t": "sort",
+     "q": "¿Cómo nace?",
+     "g": [
+      [
+       "De un huevo",
+       [
+        "🦜",
+        "🦅",
+        "🐸",
+        "🕊️",
+        "🐧"
+       ]
+      ],
+      [
+       "De la barriga",
+       [
+        "🐵",
+        "🦁",
+        "🐷",
+        "🐰",
+        "🐋"
+       ]
+      ]
+     ],
+     "e": "Los mamíferos nacen de la barriga de su madre."
+    },
+    {
+     "q": "¿Quién nace de un huevo?",
+     "a": "🐢",
+     "o": [
+      "🐶",
+      "🐴"
+     ],
+     "e": "La tortuga sale de un huevo."
+    },
+    {
+     "q": "¿Quién bebe leche de su madre?",
+     "a": "🐱",
+     "o": [
+      "🐔",
+      "🐸"
+     ],
+     "e": "El gato es un mamífero."
+    },
+    {
+     "q": "¿Quién pone huevos?",
+     "a": "🐔",
+     "o": [
+      "🐄",
+      "🐑"
+     ],
+     "e": "La gallina pone huevos."
+    },
+    {
+     "q": "¿Quién nace de la barriga de su madre?",
+     "a": "🐬",
+     "o": [
+      "🦆",
+      "🦜"
+     ],
+     "e": "El delfín es un mamífero, aunque vive en el agua."
+    },
+    {
+     "t": "match",
+     "q": "Une cada cría con su madre.",
+     "p": [
+      [
+       "pollito",
+       "gallina"
+      ],
+      [
+       "ternero",
+       "vaca"
+      ],
+      [
+       "cordero",
+       "oveja"
+      ]
+     ],
+     "e": "Cada cría se parece a sus padres."
+    },
+    {
+     "t": "match",
+     "q": "Une cada cría con su madre.",
+     "p": [
+      [
+       "cachorro",
+       "perra"
+      ],
+      [
+       "potro",
+       "yegua"
+      ],
+      [
+       "patito",
+       "pata"
+      ]
+     ],
+     "e": "Cada cría se parece a sus padres."
+    },
+    {
+     "t": "tf",
+     "q": "El pollito rompe el huevo con el pico.",
+     "a": true,
+     "e": "Así sale del cascarón."
+    },
+    {
+     "t": "tf",
+     "q": "Los perros ponen huevos.",
+     "a": false,
+     "e": "Nacen de la barriga de su madre."
+    },
+    {
+     "t": "tf",
+     "q": "Los mamíferos beben leche al nacer.",
+     "a": true,
+     "e": "Toman la leche de su madre."
+    },
+    {
+     "t": "tf",
+     "q": "La ballena pone huevos.",
+     "a": false,
+     "e": "Nace de la barriga de su madre."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-bos-5",
+   "zone": "bosque",
+   "title": "Partes de una planta",
+   "emoji": "🌻",
+   "reading": {
+    "kind": "ficha",
+    "title": "De la raíz a la flor",
+    "emoji": "🌻",
+    "text": "La raíz está bajo tierra y bebe agua.\nEl tallo sujeta la planta.\nDespués vienen las hojas, la flor y el fruto."
+   },
+   "items": [
+    {
+     "q": "¿Qué parte de la planta es?",
+     "a": "la raíz",
+     "o": [
+      "la flor",
+      "la hoja"
+     ],
+     "e": "La raíz está bajo tierra.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"0\" y=\"152\" width=\"200\" height=\"48\" fill=\"#b98350\"/><path d=\"M100 60V152\" stroke=\"#2f9e44\" stroke-width=\"9\"/><path d=\"M100 152l-22 34M100 152l2 40M100 152l24 32\" stroke=\"#f3e2c0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M100 122q30-34 62-18q-26 32-62 18zM100 134q-30-30-60-12q26 30 60 12z\" fill=\"#51b764\" stroke=\"#1f7a33\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"24\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"121\" cy=\"39\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"113\" cy=\"64\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"87\" cy=\"64\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"79\" cy=\"39\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"46\" r=\"13\" fill=\"#ffd23f\"/><circle cx=\"100\" cy=\"185\" r=\"24\" fill=\"none\" stroke=\"#e2231a\" stroke-width=\"7\"/></svg>"
+    },
+    {
+     "q": "¿Qué parte de la planta es?",
+     "a": "el tallo",
+     "o": [
+      "la raíz",
+      "el fruto"
+     ],
+     "e": "El tallo sujeta la planta.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"0\" y=\"152\" width=\"200\" height=\"48\" fill=\"#b98350\"/><path d=\"M100 60V152\" stroke=\"#2f9e44\" stroke-width=\"9\"/><path d=\"M100 152l-22 34M100 152l2 40M100 152l24 32\" stroke=\"#f3e2c0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M100 122q30-34 62-18q-26 32-62 18zM100 134q-30-30-60-12q26 30 60 12z\" fill=\"#51b764\" stroke=\"#1f7a33\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"24\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"121\" cy=\"39\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"113\" cy=\"64\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"87\" cy=\"64\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"79\" cy=\"39\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"46\" r=\"13\" fill=\"#ffd23f\"/><circle cx=\"100\" cy=\"122\" r=\"24\" fill=\"none\" stroke=\"#e2231a\" stroke-width=\"7\"/></svg>"
+    },
+    {
+     "q": "¿Qué parte de la planta es?",
+     "a": "la hoja",
+     "o": [
+      "la flor",
+      "la raíz"
+     ],
+     "e": "Las hojas salen del tallo.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"0\" y=\"152\" width=\"200\" height=\"48\" fill=\"#b98350\"/><path d=\"M100 60V152\" stroke=\"#2f9e44\" stroke-width=\"9\"/><path d=\"M100 152l-22 34M100 152l2 40M100 152l24 32\" stroke=\"#f3e2c0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M100 122q30-34 62-18q-26 32-62 18zM100 134q-30-30-60-12q26 30 60 12z\" fill=\"#51b764\" stroke=\"#1f7a33\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"24\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"121\" cy=\"39\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"113\" cy=\"64\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"87\" cy=\"64\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"79\" cy=\"39\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"46\" r=\"13\" fill=\"#ffd23f\"/><circle cx=\"134\" cy=\"112\" r=\"24\" fill=\"none\" stroke=\"#e2231a\" stroke-width=\"7\"/></svg>"
+    },
+    {
+     "q": "¿Qué parte de la planta es?",
+     "a": "la flor",
+     "o": [
+      "el tallo",
+      "la raíz"
+     ],
+     "e": "La flor está arriba y tiene pétalos.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"0\" y=\"152\" width=\"200\" height=\"48\" fill=\"#b98350\"/><path d=\"M100 60V152\" stroke=\"#2f9e44\" stroke-width=\"9\"/><path d=\"M100 152l-22 34M100 152l2 40M100 152l24 32\" stroke=\"#f3e2c0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M100 122q30-34 62-18q-26 32-62 18zM100 134q-30-30-60-12q26 30 60 12z\" fill=\"#51b764\" stroke=\"#1f7a33\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"24\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"121\" cy=\"39\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"113\" cy=\"64\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"87\" cy=\"64\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"79\" cy=\"39\" r=\"16\" fill=\"#ff7aa8\" stroke=\"#b73b6b\" stroke-width=\"3\"/><circle cx=\"100\" cy=\"46\" r=\"13\" fill=\"#ffd23f\"/><circle cx=\"100\" cy=\"48\" r=\"24\" fill=\"none\" stroke=\"#e2231a\" stroke-width=\"7\"/></svg>"
+    },
+    {
+     "q": "¿Qué parte bebe el agua de la tierra?",
+     "a": "la raíz",
+     "o": [
+      "la flor",
+      "el fruto"
+     ],
+     "e": "La raíz toma el agua."
+    },
+    {
+     "q": "¿Dónde están las semillas de la manzana?",
+     "a": "en el fruto",
+     "o": [
+      "en la raíz",
+      "en la hoja"
+     ],
+     "e": "El fruto guarda las semillas."
+    },
+    {
+     "q": "¿Qué necesita una planta para vivir?",
+     "a": "agua y luz",
+     "o": [
+      "leche",
+      "zapatos"
+     ],
+     "e": "Las plantas necesitan agua, luz y aire."
+    },
+    {
+     "q": "El tronco es el tallo de…",
+     "a": "un árbol",
+     "o": [
+      "una flor",
+      "una seta"
+     ],
+     "e": "El tronco es un tallo duro."
+    },
+    {
+     "q": "¿Cuál es un fruto?",
+     "a": "🍒",
+     "o": [
+      "🍃",
+      "🌹"
+     ],
+     "e": "La cereza es el fruto del cerezo."
+    },
+    {
+     "q": "¿Cuál es una flor?",
+     "a": "🌻",
+     "o": [
+      "🥕",
+      "🍞"
+     ],
+     "e": "El girasol es una flor grande."
+    },
+    {
+     "q": "¿Cuál es una raíz que comemos?",
+     "a": "🥕",
+     "o": [
+      "🍇",
+      "🥬"
+     ],
+     "e": "La zanahoria crece bajo tierra."
+    },
+    {
+     "q": "¿De cuál comemos las hojas?",
+     "a": "🥬",
+     "o": [
+      "🍓",
+      "🍐"
+     ],
+     "e": "De la lechuga comemos las hojas."
+    },
+    {
+     "t": "order",
+     "q": "¿Cómo crece una planta?",
+     "a": [
+      "semilla",
+      "tallo",
+      "flor",
+      "fruto"
+     ],
+     "sep": " ",
+     "e": "Primero la semilla, luego el tallo, la flor y el fruto."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-bos-6",
+   "zone": "bosque",
+   "title": "Hojas que se caen",
+   "emoji": "🍂",
+   "reading": {
+    "kind": "ficha",
+    "title": "Caduca o perenne",
+    "emoji": "🍂",
+    "text": "En otoño, a la higuera se le caen las hojas: son hojas caducas.\nEl olivo y el pino tienen hojas todo el año: son perennes."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Se le caen todas las hojas en otoño?",
+     "g": [
+      [
+       "Sí, caduca",
+       [
+        "higuera",
+        "almendro",
+        "chopo",
+        "castaño"
+       ]
+      ],
+      [
+       "No, perenne",
+       [
+        "pino",
+        "olivo",
+        "naranjo",
+        "encina"
+       ]
+      ]
+     ],
+     "e": "El pino y el olivo siempre están verdes.",
+     "per": 2
+    },
+    {
+     "q": "¿Cuándo se caen muchas hojas?",
+     "a": "en otoño",
+     "o": [
+      "en verano",
+      "en primavera"
+     ],
+     "e": "En otoño el suelo se llena de hojas."
+    },
+    {
+     "q": "Una hoja que se cae en otoño es…",
+     "a": "caduca",
+     "o": [
+      "perenne",
+      "redonda"
+     ],
+     "e": "Las hojas caducas se caen."
+    },
+    {
+     "q": "Un árbol que siempre está verde es de hoja…",
+     "a": "perenne",
+     "o": [
+      "caduca",
+      "azul"
+     ],
+     "e": "Las hojas perennes duran todo el año."
+    },
+    {
+     "q": "¿De qué árbol salen las aceitunas?",
+     "a": "del olivo",
+     "o": [
+      "del pino",
+      "del naranjo"
+     ],
+     "e": "En Andalucía hay muchísimos olivos."
+    },
+    {
+     "q": "¿Qué árbol da piñas con piñones?",
+     "a": "el pino",
+     "o": [
+      "el olivo",
+      "la higuera"
+     ],
+     "e": "Los piñones están en las piñas."
+    },
+    {
+     "q": "¿Qué árbol da naranjas?",
+     "a": "el naranjo",
+     "o": [
+      "el almendro",
+      "la encina"
+     ],
+     "e": "En Sevilla y Córdoba hay naranjos en las calles."
+    },
+    {
+     "t": "tf",
+     "q": "El olivo pierde todas sus hojas en otoño.",
+     "a": false,
+     "e": "El olivo está verde todo el año."
+    },
+    {
+     "t": "tf",
+     "q": "A la higuera se le caen las hojas.",
+     "a": true,
+     "e": "Tiene hoja caduca."
+    },
+    {
+     "t": "tf",
+     "q": "En primavera salen hojas nuevas.",
+     "a": true,
+     "e": "En primavera brotan las hojas y las flores."
+    },
+    {
+     "t": "tf",
+     "q": "El pino es verde también en invierno.",
+     "a": true,
+     "e": "Tiene hoja perenne."
+    },
+    {
+     "t": "tf",
+     "q": "Las hojas secas son verdes.",
+     "a": false,
+     "e": "Se vuelven amarillas o marrones."
+    },
+    {
+     "q": "¿Qué dibujo es del otoño?",
+     "a": "🍂",
+     "o": [
+      "🌷",
+      "⛄"
+     ],
+     "e": "En otoño se caen las hojas."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cue-1",
+   "zone": "cuerpo",
+   "title": "Las partes del cuerpo",
+   "emoji": "💪",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cabeza, tronco y extremidades",
+    "emoji": "💪",
+    "text": "Arriba está la cabeza.\nEn el centro, el tronco.\nLos brazos y las piernas son las extremidades."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Dónde está?",
+     "g": [
+      [
+       "En la cabeza",
+       [
+        "👃",
+        "👄",
+        "👁️",
+        "👂"
+       ]
+      ],
+      [
+       "En brazos y piernas",
+       [
+        "✋",
+        "🦶",
+        "☝️",
+        "💪"
+       ]
+      ]
+     ],
+     "e": "La cara está en la cabeza. La mano está al final del brazo."
+    },
+    {
+     "q": "¿Con qué cogemos las cosas?",
+     "a": "✋",
+     "o": [
+      "👂",
+      "🦶"
+     ],
+     "e": "Las manos cogen las cosas."
+    },
+    {
+     "q": "¿Dónde nos ponemos el zapato?",
+     "a": "🦶",
+     "o": [
+      "✋",
+      "👃"
+     ],
+     "e": "El zapato va en el pie."
+    },
+    {
+     "q": "¿Con qué masticamos?",
+     "a": "🦷",
+     "o": [
+      "👁️",
+      "☝️"
+     ],
+     "e": "Los dientes mastican la comida."
+    },
+    {
+     "q": "¿Qué parte está en la cara?",
+     "a": "👃",
+     "o": [
+      "🦶",
+      "💪"
+     ],
+     "e": "La nariz está en la cara."
+    },
+    {
+     "q": "El codo está en…",
+     "a": "el brazo",
+     "o": [
+      "la pierna",
+      "la cabeza"
+     ],
+     "e": "El brazo se dobla por el codo."
+    },
+    {
+     "q": "La rodilla está en…",
+     "a": "la pierna",
+     "o": [
+      "el brazo",
+      "la espalda"
+     ],
+     "e": "La pierna se dobla por la rodilla."
+    },
+    {
+     "q": "¿Qué une la cabeza con el tronco?",
+     "a": "el cuello",
+     "o": [
+      "el pie",
+      "la mano"
+     ],
+     "e": "El cuello mueve la cabeza."
+    },
+    {
+     "q": "¿Dónde está la barriga?",
+     "a": "en el tronco",
+     "o": [
+      "en la cabeza",
+      "en la pierna"
+     ],
+     "e": "La barriga y el pecho están en el tronco."
+    },
+    {
+     "q": "¿Cuántos dedos hay en las dos manos?",
+     "a": "10",
+     "o": [
+      "5",
+      "8"
+     ],
+     "e": "Cinco y cinco son diez."
+    },
+    {
+     "q": "¿Qué late dentro del pecho?",
+     "a": "el corazón",
+     "o": [
+      "el pie",
+      "la nariz"
+     ],
+     "e": "El corazón mueve la sangre."
+    },
+    {
+     "t": "match",
+     "q": "Une cada parte con donde está.",
+     "p": [
+      [
+       "ojo",
+       "cara"
+      ],
+      [
+       "mano",
+       "brazo"
+      ],
+      [
+       "pie",
+       "pierna"
+      ]
+     ],
+     "e": "El ojo está en la cara, la mano en el brazo y el pie en la pierna."
+    },
+    {
+     "t": "tf",
+     "q": "La espalda está en el tronco.",
+     "a": true,
+     "e": "La espalda es la parte de atrás del tronco."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cue-2",
+   "zone": "cuerpo",
+   "title": "Los cinco sentidos",
+   "emoji": "👀",
+   "reading": {
+    "kind": "ficha",
+    "title": "Así conozco el mundo",
+    "emoji": "👀",
+    "text": "Veo con los ojos. Oigo con los oídos.\nHuelo con la nariz. Saboreo con la lengua.\nToco con la piel."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada sentido con su parte del cuerpo.",
+     "p": [
+      [
+       "ver",
+       "👁️"
+      ],
+      [
+       "oír",
+       "👂"
+      ],
+      [
+       "oler",
+       "👃"
+      ]
+     ],
+     "e": "Cada sentido usa una parte del cuerpo."
+    },
+    {
+     "t": "match",
+     "q": "Une cada sentido con su parte del cuerpo.",
+     "p": [
+      [
+       "saborear",
+       "👅"
+      ],
+      [
+       "tocar",
+       "✋"
+      ],
+      [
+       "ver",
+       "👁️"
+      ]
+     ],
+     "e": "Cada sentido usa una parte del cuerpo."
+    },
+    {
+     "t": "match",
+     "q": "Une cada sentido con su parte del cuerpo.",
+     "p": [
+      [
+       "la vista",
+       "👁️"
+      ],
+      [
+       "el gusto",
+       "👅"
+      ],
+      [
+       "el olfato",
+       "👃"
+      ]
+     ],
+     "e": "Cada sentido usa una parte del cuerpo."
+    },
+    {
+     "t": "match",
+     "q": "Une cada sentido con su parte del cuerpo.",
+     "p": [
+      [
+       "el oído",
+       "👂"
+      ],
+      [
+       "el tacto",
+       "✋"
+      ],
+      [
+       "el gusto",
+       "👅"
+      ]
+     ],
+     "e": "Cada sentido usa una parte del cuerpo."
+    },
+    {
+     "q": "¿Con qué hueles una flor?",
+     "a": "👃",
+     "o": [
+      "👂",
+      "👁️"
+     ],
+     "e": "Olemos con la nariz."
+    },
+    {
+     "q": "¿Con qué oyes la música?",
+     "a": "👂",
+     "o": [
+      "👄",
+      "👃"
+     ],
+     "e": "Oímos con los oídos."
+    },
+    {
+     "q": "¿Con qué ves los colores?",
+     "a": "👁️",
+     "o": [
+      "👅",
+      "✋"
+     ],
+     "e": "Vemos con los ojos."
+    },
+    {
+     "q": "¿Con qué notas que un helado es dulce?",
+     "a": "👅",
+     "o": [
+      "👁️",
+      "👂"
+     ],
+     "e": "Los sabores se notan con la lengua."
+    },
+    {
+     "q": "¿Qué puedes oír?",
+     "a": "🥁",
+     "o": [
+      "☁️",
+      "📖"
+     ],
+     "e": "El tambor suena."
+    },
+    {
+     "q": "¿Qué huele muy bien?",
+     "a": "🌹",
+     "o": [
+      "🔑",
+      "🎲"
+     ],
+     "e": "La rosa tiene buen olor."
+    },
+    {
+     "q": "El limón tiene sabor…",
+     "a": "ácido",
+     "o": [
+      "dulce",
+      "salado"
+     ],
+     "e": "El limón es ácido."
+    },
+    {
+     "q": "La piel nota si algo está…",
+     "a": "frío o caliente",
+     "o": [
+      "dulce o salado",
+      "lejos o cerca"
+     ],
+     "e": "Con el tacto notamos el frío y el calor."
+    },
+    {
+     "q": "Una persona ciega no puede…",
+     "a": "ver",
+     "o": [
+      "oír",
+      "oler"
+     ],
+     "e": "Puede usar el tacto para leer y un bastón para caminar."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cue-3",
+   "zone": "cuerpo",
+   "title": "Limpio y descansado",
+   "emoji": "🧼",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuido mi cuerpo",
+    "emoji": "🧼",
+    "text": "Me lavo las manos y los dientes.\nDuermo muchas horas.\nJuego y hago ejercicio."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "¿Cómo te lavas las manos?",
+     "a": [
+      "agua",
+      "jabón",
+      "aclarar",
+      "secar"
+     ],
+     "sep": " ",
+     "e": "Mojar, enjabonar, aclarar y secar."
+    },
+    {
+     "t": "order",
+     "q": "¿Cómo te lavas los dientes?",
+     "a": [
+      "pasta",
+      "cepillar",
+      "enjuagar"
+     ],
+     "sep": " ",
+     "e": "Pones pasta, cepillas y te enjuagas."
+    },
+    {
+     "t": "order",
+     "q": "¿Qué haces por la noche?",
+     "a": [
+      "cenar",
+      "cepillarse",
+      "dormir"
+     ],
+     "sep": " ",
+     "e": "Cenamos, nos cepillamos los dientes y a dormir."
+    },
+    {
+     "q": "¿Cuándo te lavas las manos?",
+     "a": "antes de comer",
+     "o": [
+      "nunca",
+      "solo en verano"
+     ],
+     "e": "Así no comemos microbios."
+    },
+    {
+     "q": "¿Cuándo te cepillas los dientes?",
+     "a": "después de comer",
+     "o": [
+      "antes de nadar",
+      "una vez al mes"
+     ],
+     "e": "Así no salen caries."
+    },
+    {
+     "q": "Para descansar bien hay que…",
+     "a": "dormir mucho",
+     "o": [
+      "ver la tele de noche",
+      "comer dulces"
+     ],
+     "e": "Con seis años hay que dormir unas diez horas."
+    },
+    {
+     "q": "¿Qué haces al toser?",
+     "a": "taparme con el codo",
+     "o": [
+      "toser a otros",
+      "gritar"
+     ],
+     "e": "Así no repartimos microbios."
+    },
+    {
+     "q": "Después de sudar mucho…",
+     "a": "me ducho",
+     "o": [
+      "me acuesto sucio",
+      "me pongo el abrigo"
+     ],
+     "e": "La ducha nos deja limpios."
+    },
+    {
+     "q": "Al sol me pongo…",
+     "a": "crema y gorra",
+     "o": [
+      "guantes",
+      "bufanda"
+     ],
+     "e": "La crema protege la piel."
+    },
+    {
+     "q": "¿Qué es bueno para el cuerpo?",
+     "a": "🚲",
+     "o": [
+      "📺",
+      "🛋️"
+     ],
+     "e": "Montar en bici es hacer ejercicio."
+    },
+    {
+     "t": "tf",
+     "q": "Hacer ejercicio es bueno para el corazón.",
+     "a": true,
+     "e": "El ejercicio lo hace más fuerte."
+    },
+    {
+     "t": "tf",
+     "q": "Dormir poco es bueno.",
+     "a": false,
+     "e": "Dormir mucho nos ayuda a crecer y a aprender."
+    },
+    {
+     "t": "tf",
+     "q": "Hay que lavarse las manos después de ir al baño.",
+     "a": true,
+     "e": "Siempre, con agua y jabón."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cue-4",
+   "zone": "cuerpo",
+   "title": "Comida sana",
+   "emoji": "🍎",
+   "reading": {
+    "kind": "ficha",
+    "title": "De cada día o de vez en cuando",
+    "emoji": "🍎",
+    "text": "Fruta, verdura, pan y agua: cada día.\nCaramelos, patatas fritas y refrescos: de vez en cuando."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Cada día o de vez en cuando?",
+     "g": [
+      [
+       "Cada día",
+       [
+        "🍎",
+        "🍅",
+        "🍞",
+        "🥕",
+        "🍐",
+        "🥛"
+       ]
+      ],
+      [
+       "De vez en cuando",
+       [
+        "🍬",
+        "🍟",
+        "🍩",
+        "🍫",
+        "🍭"
+       ]
+      ]
+     ],
+     "e": "Los dulces y las frituras, solo de vez en cuando."
+    },
+    {
+     "t": "sort",
+     "q": "¿Fruta o verdura?",
+     "g": [
+      [
+       "Fruta",
+       [
+        "plátano",
+        "naranja",
+        "uva",
+        "melón"
+       ]
+      ],
+      [
+       "Verdura",
+       [
+        "lechuga",
+        "espinaca",
+        "brócoli",
+        "zanahoria"
+       ]
+      ]
+     ],
+     "e": "Las dos son muy sanas."
+    },
+    {
+     "t": "sort",
+     "q": "¿De un animal o de una planta?",
+     "g": [
+      [
+       "De un animal",
+       [
+        "🧀",
+        "🥚",
+        "🥛",
+        "🍯"
+       ]
+      ],
+      [
+       "De una planta",
+       [
+        "🍎",
+        "🥕",
+        "🍇",
+        "🍅"
+       ]
+      ]
+     ],
+     "e": "La leche y los huevos vienen de animales."
+    },
+    {
+     "q": "¿Qué merienda es más sana?",
+     "a": "🍌",
+     "o": [
+      "🍫",
+      "🍦"
+     ],
+     "e": "La fruta es la mejor merienda."
+    },
+    {
+     "q": "¿De dónde sale la leche?",
+     "a": "🐄",
+     "o": [
+      "🐔",
+      "🐝"
+     ],
+     "e": "La vaca nos da leche."
+    },
+    {
+     "q": "¿Quién pone los huevos que comemos?",
+     "a": "🐔",
+     "o": [
+      "🐄",
+      "🐑"
+     ],
+     "e": "Los huevos son de gallina."
+    },
+    {
+     "q": "¿Qué es lo mejor para la sed?",
+     "a": "el agua",
+     "o": [
+      "el refresco",
+      "el batido"
+     ],
+     "e": "El agua es la mejor bebida."
+    },
+    {
+     "q": "¿Cuál es la primera comida del día?",
+     "a": "el desayuno",
+     "o": [
+      "la cena",
+      "la merienda"
+     ],
+     "e": "El desayuno nos da energía."
+    },
+    {
+     "q": "Las aceitunas dan…",
+     "a": "aceite",
+     "o": [
+      "leche",
+      "azúcar"
+     ],
+     "e": "El aceite de oliva es típico de Andalucía."
+    },
+    {
+     "q": "El pan se hace con…",
+     "a": "harina",
+     "o": [
+      "arena",
+      "queso"
+     ],
+     "e": "La harina sale del trigo."
+    },
+    {
+     "t": "tf",
+     "q": "Hay que comer fruta cada día.",
+     "a": true,
+     "e": "La fruta tiene muchas vitaminas."
+    },
+    {
+     "t": "tf",
+     "q": "Los caramelos son buenos para los dientes.",
+     "a": false,
+     "e": "El azúcar los estropea."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cue-5",
+   "zone": "cuerpo",
+   "title": "¿Cómo me siento?",
+   "emoji": "😊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Todas las emociones valen",
+    "emoji": "😊",
+    "text": "A veces estoy alegre y a veces triste.\nTambién puedo tener miedo o enfadarme.\nHablar de ello me ayuda."
+   },
+   "items": [
+    {
+     "q": "¿Qué cara está alegre?",
+     "a": "😀",
+     "o": [
+      "😢",
+      "😠"
+     ],
+     "e": "Sonríe: está alegre."
+    },
+    {
+     "q": "¿Qué cara está triste?",
+     "a": "😢",
+     "o": [
+      "😀",
+      "😱"
+     ],
+     "e": "Le cae una lágrima: está triste."
+    },
+    {
+     "q": "¿Qué cara está enfadada?",
+     "a": "😠",
+     "o": [
+      "😀",
+      "😴"
+     ],
+     "e": "Frunce el ceño: está enfadada."
+    },
+    {
+     "q": "¿Qué cara tiene miedo?",
+     "a": "😱",
+     "o": [
+      "😀",
+      "😴"
+     ],
+     "e": "Abre mucho la boca: tiene miedo."
+    },
+    {
+     "q": "Es tu cumpleaños. ¿Qué cara pones?",
+     "a": "😀",
+     "o": [
+      "😢",
+      "😱"
+     ],
+     "e": "Estás alegre."
+    },
+    {
+     "q": "Se rompe tu juguete preferido. ¿Qué cara pones?",
+     "a": "😢",
+     "o": [
+      "😀",
+      "😴"
+     ],
+     "e": "Es normal ponerse triste."
+    },
+    {
+     "q": "Estoy enfadado. ¿Qué me ayuda?",
+     "a": "respirar despacio",
+     "o": [
+      "pegar",
+      "romper cosas"
+     ],
+     "e": "Respirar y hablar calma el enfado."
+    },
+    {
+     "q": "Tengo miedo por la noche. ¿Qué hago?",
+     "a": "se lo cuento a mamá o papá",
+     "o": [
+      "me lo callo",
+      "me enfado"
+     ],
+     "e": "Contarlo hace el miedo más pequeño."
+    },
+    {
+     "q": "Un amigo llora. ¿Qué haces?",
+     "a": "le pregunto qué le pasa",
+     "o": [
+      "me río",
+      "me voy"
+     ],
+     "e": "Preguntar y escuchar ayuda mucho."
+    },
+    {
+     "q": "Me dan un abrazo y me siento…",
+     "a": "querido",
+     "o": [
+      "enfadado",
+      "asustado"
+     ],
+     "e": "Los abrazos nos hacen sentir bien."
+    },
+    {
+     "q": "Si te equivocas…",
+     "a": "lo intento otra vez",
+     "o": [
+      "no juego más",
+      "grito"
+     ],
+     "e": "De los errores se aprende."
+    },
+    {
+     "t": "tf",
+     "q": "Llorar está mal.",
+     "a": false,
+     "e": "Llorar es normal y nos ayuda."
+    },
+    {
+     "t": "tf",
+     "q": "Todos sentimos miedo alguna vez.",
+     "a": true,
+     "e": "También los mayores."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cie-1",
+   "zone": "cielo",
+   "title": "El día y la noche",
+   "emoji": "🌗",
+   "reading": {
+    "kind": "ficha",
+    "title": "El Sol y la Luna",
+    "emoji": "🌗",
+    "text": "De día vemos el Sol, que nos da luz y calor.\nDe noche vemos la Luna y las estrellas.\nVivimos en la Tierra, que gira."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Día o noche?",
+     "g": [
+      [
+       "Día",
+       [
+        "ir al cole",
+        "ver el sol",
+        "comer en el patio",
+        "desayunar"
+       ]
+      ],
+      [
+       "Noche",
+       [
+        "ver estrellas",
+        "ponerse el pijama",
+        "cenar",
+        "oír al búho"
+       ]
+      ]
+     ],
+     "e": "De día hay luz y de noche, oscuridad."
+    },
+    {
+     "q": "¿Qué nos da luz y calor?",
+     "a": "☀️",
+     "o": [
+      "🌙",
+      "☁️"
+     ],
+     "e": "El Sol nos da luz y calor."
+    },
+    {
+     "q": "¿Qué vemos de noche en el cielo?",
+     "a": "🌙",
+     "o": [
+      "🌈",
+      "✈️"
+     ],
+     "e": "La Luna brilla de noche."
+    },
+    {
+     "q": "¿Qué animal se despierta de noche?",
+     "a": "🦉",
+     "o": [
+      "🐔",
+      "🐴"
+     ],
+     "e": "El búho caza de noche."
+    },
+    {
+     "q": "¿Quién canta cuando amanece?",
+     "a": "🐓",
+     "o": [
+      "🦉",
+      "🦇"
+     ],
+     "e": "El gallo canta al salir el sol."
+    },
+    {
+     "q": "¿Cómo se llama nuestro planeta?",
+     "a": "la Tierra",
+     "o": [
+      "la Luna",
+      "el Sol"
+     ],
+     "e": "Vivimos en la Tierra."
+    },
+    {
+     "q": "¿Qué forma tiene la Tierra?",
+     "a": "de bola",
+     "o": [
+      "de caja",
+      "plana"
+     ],
+     "e": "La Tierra es redonda como una bola."
+    },
+    {
+     "q": "El Sol es…",
+     "a": "una estrella",
+     "o": [
+      "un planeta",
+      "una nube"
+     ],
+     "e": "Es la estrella que está más cerca."
+    },
+    {
+     "q": "¿Por qué hay día y noche?",
+     "a": "la Tierra gira",
+     "o": [
+      "el Sol se apaga",
+      "la Luna se esconde"
+     ],
+     "e": "La Tierra da una vuelta cada día."
+    },
+    {
+     "t": "tf",
+     "q": "La Luna gira alrededor de la Tierra.",
+     "a": true,
+     "e": "Tarda casi un mes en dar la vuelta."
+    },
+    {
+     "t": "tf",
+     "q": "Por la noche el Sol se apaga.",
+     "a": false,
+     "e": "Ilumina el otro lado de la Tierra."
+    },
+    {
+     "t": "tf",
+     "q": "No hay que mirar al Sol directamente.",
+     "a": true,
+     "e": "Hace daño a los ojos."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el día.",
+     "a": [
+      "mañana",
+      "tarde",
+      "noche"
+     ],
+     "sep": " ",
+     "e": "Mañana, tarde y noche."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cie-2",
+   "zone": "cielo",
+   "title": "Las cuatro estaciones",
+   "emoji": "🍁",
+   "reading": {
+    "kind": "ficha",
+    "title": "El año tiene cuatro estaciones",
+    "emoji": "🍁",
+    "text": "Primavera: flores.\nVerano: calor y playa.\nOtoño: hojas secas.\nInvierno: frío."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Verano o invierno?",
+     "g": [
+      [
+       "Verano",
+       [
+        "☀️",
+        "🏖️",
+        "🍦",
+        "👙"
+       ]
+      ],
+      [
+       "Invierno",
+       [
+        "⛄",
+        "🧤",
+        "🧣",
+        "🎿"
+       ]
+      ]
+     ],
+     "e": "En verano hace calor y en invierno, frío."
+    },
+    {
+     "t": "sort",
+     "q": "¿Primavera u otoño?",
+     "g": [
+      [
+       "Primavera",
+       [
+        "salen flores",
+        "vuelven golondrinas",
+        "nacen hojas"
+       ]
+      ],
+      [
+       "Otoño",
+       [
+        "hojas secas",
+        "castañas",
+        "vuelta al cole"
+       ]
+      ]
+     ],
+     "e": "En primavera todo florece. En otoño caen las hojas."
+    },
+    {
+     "q": "¿En qué estación vamos a la playa?",
+     "a": "en verano",
+     "o": [
+      "en invierno",
+      "en otoño"
+     ],
+     "e": "En verano hace calor."
+    },
+    {
+     "q": "¿En qué estación es Navidad?",
+     "a": "en invierno",
+     "o": [
+      "en verano",
+      "en primavera"
+     ],
+     "e": "En España, Navidad es en invierno."
+    },
+    {
+     "q": "¿En qué estación salen muchas flores?",
+     "a": "en primavera",
+     "o": [
+      "en invierno",
+      "en otoño"
+     ],
+     "e": "En primavera florece el campo."
+    },
+    {
+     "q": "¿En qué estación empieza el cole?",
+     "a": "al final del verano",
+     "o": [
+      "en primavera",
+      "en Navidad"
+     ],
+     "e": "El cole empieza en septiembre."
+    },
+    {
+     "q": "¿Cuántas estaciones hay?",
+     "a": "4",
+     "o": [
+      "2",
+      "7"
+     ],
+     "e": "Primavera, verano, otoño e invierno."
+    },
+    {
+     "q": "Después del invierno llega…",
+     "a": "la primavera",
+     "o": [
+      "el otoño",
+      "el verano"
+     ],
+     "e": "Invierno y después primavera."
+    },
+    {
+     "q": "¿Qué te pones en invierno?",
+     "a": "🧥",
+     "o": [
+      "👓",
+      "🧢"
+     ],
+     "e": "El abrigo da calor."
+    },
+    {
+     "q": "¿Qué apetece en verano?",
+     "a": "🍦",
+     "o": [
+      "🧥",
+      "🧤"
+     ],
+     "e": "El helado refresca."
+    },
+    {
+     "t": "order",
+     "q": "Ordena las estaciones. Empieza por la primavera.",
+     "a": [
+      "primavera",
+      "verano",
+      "otoño",
+      "invierno"
+     ],
+     "sep": " ",
+     "e": "Primavera, verano, otoño e invierno."
+    },
+    {
+     "t": "tf",
+     "q": "En otoño se recogen castañas.",
+     "a": true,
+     "e": "Las castañas asadas son de otoño."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cie-3",
+   "zone": "cielo",
+   "title": "¿Qué tiempo hace?",
+   "emoji": "🌦️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Mira por la ventana",
+    "emoji": "🌦️",
+    "text": "Hace sol, está nublado, llueve, nieva o hace viento.\nSegún el tiempo, elegimos la ropa."
+   },
+   "items": [
+    {
+     "q": "¿Cuándo llueve?",
+     "a": "🌧️",
+     "o": [
+      "☀️",
+      "❄️"
+     ],
+     "e": "De la nube caen gotas."
+    },
+    {
+     "q": "¿Cuándo hace sol?",
+     "a": "☀️",
+     "o": [
+      "🌧️",
+      "☁️"
+     ],
+     "e": "El Sol brilla."
+    },
+    {
+     "q": "¿Cuándo nieva?",
+     "a": "🌨️",
+     "o": [
+      "☀️",
+      "🌧️"
+     ],
+     "e": "De la nube caen copos."
+    },
+    {
+     "q": "¿Cuándo hay tormenta?",
+     "a": "🌩️",
+     "o": [
+      "☀️",
+      "☁️"
+     ],
+     "e": "Hay relámpagos y truenos."
+    },
+    {
+     "q": "¿Qué sale a veces con sol y lluvia?",
+     "a": "🌈",
+     "o": [
+      "🌙",
+      "⛄"
+     ],
+     "e": "Sale el arcoíris."
+    },
+    {
+     "q": "Llueve mucho. ¿Qué coges?",
+     "a": "☂️",
+     "o": [
+      "👓",
+      "🍦"
+     ],
+     "e": "El paraguas nos tapa de la lluvia."
+    },
+    {
+     "q": "Hace mucho sol. ¿Qué te pones?",
+     "a": "🧢",
+     "o": [
+      "🧤",
+      "🧥"
+     ],
+     "e": "La gorra protege la cabeza."
+    },
+    {
+     "q": "Hace mucho frío. ¿Qué te pones?",
+     "a": "🧤",
+     "o": [
+      "👓",
+      "👗"
+     ],
+     "e": "Los guantes calientan las manos."
+    },
+    {
+     "q": "¿Qué mueve las hojas y las cometas?",
+     "a": "el viento",
+     "o": [
+      "la luna",
+      "la nieve"
+     ],
+     "e": "El viento es aire que se mueve."
+    },
+    {
+     "q": "¿Con qué se mide si hace frío o calor?",
+     "a": "con un termómetro",
+     "o": [
+      "con un reloj",
+      "con una regla"
+     ],
+     "e": "El termómetro mide la temperatura."
+    },
+    {
+     "q": "¿De dónde cae la lluvia?",
+     "a": "de las nubes",
+     "o": [
+      "del sol",
+      "de la luna"
+     ],
+     "e": "Las nubes están hechas de gotitas de agua."
+    },
+    {
+     "q": "En Sierra Nevada, en invierno, suele…",
+     "a": "nevar",
+     "o": [
+      "hacer calor",
+      "haber olas"
+     ],
+     "e": "Allí se puede esquiar."
+    },
+    {
+     "t": "match",
+     "q": "Une el tiempo con lo que usas.",
+     "p": [
+      [
+       "lluvia",
+       "paraguas"
+      ],
+      [
+       "sol",
+       "gorra"
+      ],
+      [
+       "nieve",
+       "guantes"
+      ]
+     ],
+     "e": "Cada tiempo, con su ropa."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-cie-4",
+   "zone": "cielo",
+   "title": "El agua es un tesoro",
+   "emoji": "💧",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuidamos el agua",
+    "emoji": "💧",
+    "text": "Hay agua en el mar, en los ríos y en las nubes.\nLa necesitamos para vivir.\nCierra el grifo: no la gastes sin necesidad."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Ahorra agua o la malgasta?",
+     "g": [
+      [
+       "Ahorra",
+       [
+        "cerrar el grifo",
+        "ducha corta",
+        "regar de noche"
+       ]
+      ],
+      [
+       "Malgasta",
+       [
+        "dejar el grifo",
+        "llenar la bañera",
+        "manguera abierta"
+       ]
+      ]
+     ],
+     "e": "Cada gota cuenta."
+    },
+    {
+     "q": "Al cepillarte los dientes…",
+     "a": "cierro el grifo",
+     "o": [
+      "dejo el agua correr",
+      "lleno la bañera"
+     ],
+     "e": "Así ahorramos mucha agua."
+    },
+    {
+     "q": "¿Qué gasta menos agua?",
+     "a": "una ducha corta",
+     "o": [
+      "un baño lleno",
+      "dos baños"
+     ],
+     "e": "La ducha corta gasta menos."
+    },
+    {
+     "q": "¿Cómo es el agua del mar?",
+     "a": "salada",
+     "o": [
+      "dulce",
+      "picante"
+     ],
+     "e": "El agua del mar tiene sal."
+    },
+    {
+     "q": "El agua del río es…",
+     "a": "dulce",
+     "o": [
+      "salada",
+      "amarilla"
+     ],
+     "e": "Se llama dulce porque no tiene sal."
+    },
+    {
+     "q": "El hielo es agua…",
+     "a": "muy fría y dura",
+     "o": [
+      "caliente",
+      "con sal"
+     ],
+     "e": "El agua se congela con el frío."
+    },
+    {
+     "q": "Si calientas mucho el agua, sale…",
+     "a": "vapor",
+     "o": [
+      "hielo",
+      "arena"
+     ],
+     "e": "El vapor es agua en el aire."
+    },
+    {
+     "q": "Ves una fuga en el lavabo. ¿Qué haces?",
+     "a": "aviso a un mayor",
+     "o": [
+      "la dejo",
+      "me voy"
+     ],
+     "e": "Así se arregla y no se pierde agua."
+    },
+    {
+     "t": "tf",
+     "q": "Las plantas necesitan agua.",
+     "a": true,
+     "e": "Sin agua se secan."
+    },
+    {
+     "t": "tf",
+     "q": "Podemos beber agua del mar.",
+     "a": false,
+     "e": "Es salada y nos sienta mal."
+    },
+    {
+     "t": "tf",
+     "q": "Hay que tirar basura al río.",
+     "a": false,
+     "e": "El río es la casa de muchos animales."
+    },
+    {
+     "t": "tf",
+     "q": "En Andalucía a veces llueve poco.",
+     "a": true,
+     "e": "Por eso cuidamos tanto el agua."
+    },
+    {
+     "q": "¿Dónde hay agua?",
+     "a": "🌊",
+     "o": [
+      "🔥",
+      "🌵"
+     ],
+     "e": "Las olas son del mar."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-ald-1",
+   "zone": "aldea",
+   "title": "Mi familia",
+   "emoji": "👨‍👩‍👧",
+   "reading": {
+    "kind": "ficha",
+    "title": "Hay muchas familias",
+    "emoji": "👨‍👩‍👧",
+    "text": "Unas son grandes y otras, pequeñas.\nCon mamá y papá, con dos mamás, con dos papás, con los abuelos…\nLo importante es quererse."
+   },
+   "items": [
+    {
+     "q": "La madre de mi madre es mi…",
+     "a": "abuela",
+     "o": [
+      "tía",
+      "prima"
+     ],
+     "e": "La madre de tu madre es tu abuela."
+    },
+    {
+     "q": "El hermano de mi padre es mi…",
+     "a": "tío",
+     "o": [
+      "abuelo",
+      "primo"
+     ],
+     "e": "El hermano de tu padre es tu tío."
+    },
+    {
+     "q": "El hijo de mi tía es mi…",
+     "a": "primo",
+     "o": [
+      "hermano",
+      "tío"
+     ],
+     "e": "Los hijos de los tíos son primos."
+    },
+    {
+     "q": "La hija de mis padres es mi…",
+     "a": "hermana",
+     "o": [
+      "prima",
+      "tía"
+     ],
+     "e": "Es tu hermana."
+    },
+    {
+     "q": "El padre de mi padre es mi…",
+     "a": "abuelo",
+     "o": [
+      "tío",
+      "primo"
+     ],
+     "e": "El padre de tu padre es tu abuelo."
+    },
+    {
+     "q": "¿Quién suele ser el mayor?",
+     "a": "el abuelo",
+     "o": [
+      "el bebé",
+      "el hijo"
+     ],
+     "e": "Los abuelos nacieron antes."
+    },
+    {
+     "q": "¿Quién hace las tareas de casa?",
+     "a": "toda la familia",
+     "o": [
+      "solo mamá",
+      "solo la abuela"
+     ],
+     "e": "Entre todos se acaba antes."
+    },
+    {
+     "q": "¿Cómo puedes ayudar tú?",
+     "a": "poner la mesa",
+     "o": [
+      "conducir",
+      "trabajar"
+     ],
+     "e": "También puedes recoger tus juguetes."
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas.",
+     "p": [
+      [
+       "padre",
+       "madre"
+      ],
+      [
+       "tío",
+       "tía"
+      ],
+      [
+       "abuelo",
+       "abuela"
+      ]
+     ],
+     "e": "Son de la misma familia."
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas.",
+     "p": [
+      [
+       "primo",
+       "prima"
+      ],
+      [
+       "hijo",
+       "hija"
+      ],
+      [
+       "nieto",
+       "nieta"
+      ]
+     ],
+     "e": "Son de la misma familia."
+    },
+    {
+     "q": "¿Quién es el más pequeño de la familia?",
+     "a": "👶",
+     "o": [
+      "👦",
+      "🤴"
+     ],
+     "e": "El bebé acaba de nacer."
+    },
+    {
+     "t": "order",
+     "q": "Ordena, del más joven al más mayor.",
+     "a": [
+      "👶",
+      "👦",
+      "👨",
+      "👴"
+     ],
+     "sep": " ",
+     "e": "Bebé, niño, adulto y abuelo."
+    },
+    {
+     "t": "tf",
+     "q": "Todas las familias son iguales.",
+     "a": false,
+     "e": "Hay muchas familias distintas, y todas valen."
+    },
+    {
+     "t": "tf",
+     "q": "Un niño puede ser adoptado y tener una familia que lo quiere.",
+     "a": true,
+     "e": "Las familias se forman con amor."
+    },
+    {
+     "t": "tf",
+     "q": "En casa ayudamos todos.",
+     "a": true,
+     "e": "Las tareas se reparten."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-ald-2",
+   "zone": "aldea",
+   "title": "En casa y en el cole",
+   "emoji": "🏫",
+   "reading": {
+    "kind": "ficha",
+    "title": "Vivir juntos",
+    "emoji": "🏫",
+    "text": "Pido las cosas por favor y doy las gracias.\nEspero mi turno y comparto.\nSi me enfado, lo hablo."
+   },
+   "items": [
+    {
+     "q": "Quieres hablar en clase. ¿Qué haces?",
+     "a": "levanto la mano",
+     "o": [
+      "grito",
+      "me levanto"
+     ],
+     "e": "Así nos escuchamos todos."
+    },
+    {
+     "q": "Quieres el lápiz de Noa. ¿Qué dices?",
+     "a": "¿me lo prestas?",
+     "o": [
+      "¡dámelo!",
+      "nada, lo cojo"
+     ],
+     "e": "Se pide con amabilidad."
+    },
+    {
+     "q": "Te dan un regalo. ¿Qué dices?",
+     "a": "gracias",
+     "o": [
+      "adiós",
+      "no"
+     ],
+     "e": "Damos las gracias."
+    },
+    {
+     "q": "Hay cola en el tobogán. ¿Qué haces?",
+     "a": "espero mi turno",
+     "o": [
+      "empujo",
+      "me cuelo"
+     ],
+     "e": "Todos tenemos un turno."
+    },
+    {
+     "q": "Un niño nuevo está solo. ¿Qué haces?",
+     "a": "lo invito a jugar",
+     "o": [
+      "me río",
+      "no lo miro"
+     ],
+     "e": "Así se siente bien."
+    },
+    {
+     "q": "Dos amigos quieren la misma pelota.",
+     "a": "juegan juntos",
+     "o": [
+      "se pegan",
+      "la rompen"
+     ],
+     "e": "Compartir es más divertido."
+    },
+    {
+     "q": "Has empujado a alguien sin querer.",
+     "a": "pido perdón",
+     "o": [
+      "me escondo",
+      "digo que no"
+     ],
+     "e": "Pedir perdón ayuda a arreglarlo."
+    },
+    {
+     "q": "Alguien se burla de un compañero.",
+     "a": "aviso a la maestra",
+     "o": [
+      "me burlo yo también",
+      "me callo"
+     ],
+     "e": "Pedir ayuda es de valientes."
+    },
+    {
+     "q": "Has terminado de jugar.",
+     "a": "recojo los juguetes",
+     "o": [
+      "los dejo tirados",
+      "los escondo"
+     ],
+     "e": "Cada cosa en su sitio."
+    },
+    {
+     "q": "Estás en la biblioteca.",
+     "a": "hablo bajito",
+     "o": [
+      "corro",
+      "canto fuerte"
+     ],
+     "e": "Los demás están leyendo."
+    },
+    {
+     "t": "tf",
+     "q": "Las niñas y los niños pueden jugar a todo.",
+     "a": true,
+     "e": "Los juegos son para todos."
+    },
+    {
+     "t": "tf",
+     "q": "Las normas nos ayudan a vivir juntos.",
+     "a": true,
+     "e": "Así todos estamos bien."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-ald-3",
+   "zone": "aldea",
+   "title": "Oficios",
+   "emoji": "👩‍🚒",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cada trabajo es importante",
+    "emoji": "👩‍🚒",
+    "text": "La panadera hace pan.\nEl médico nos cura.\nLos bomberos apagan el fuego."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada oficio con lo que usa.",
+     "p": [
+      [
+       "bombera",
+       "🔥"
+      ],
+      [
+       "panadero",
+       "🍞"
+      ],
+      [
+       "pintora",
+       "🎨"
+      ]
+     ],
+     "e": "Cada oficio tiene sus cosas."
+    },
+    {
+     "t": "match",
+     "q": "Une cada oficio con lo que usa.",
+     "p": [
+      [
+       "médica",
+       "💊"
+      ],
+      [
+       "cartero",
+       "✉️"
+      ],
+      [
+       "peluquera",
+       "✂️"
+      ]
+     ],
+     "e": "Cada oficio tiene sus cosas."
+    },
+    {
+     "t": "match",
+     "q": "Une cada oficio con lo que usa.",
+     "p": [
+      [
+       "agricultor",
+       "🚜"
+      ],
+      [
+       "fotógrafa",
+       "📷"
+      ],
+      [
+       "cocinero",
+       "🍳"
+      ]
+     ],
+     "e": "Cada oficio tiene sus cosas."
+    },
+    {
+     "t": "match",
+     "q": "Une cada oficio con lo que usa.",
+     "p": [
+      [
+       "maestra",
+       "📚"
+      ],
+      [
+       "pescador",
+       "🐟"
+      ],
+      [
+       "conductora",
+       "🚌"
+      ]
+     ],
+     "e": "Cada oficio tiene sus cosas."
+    },
+    {
+     "q": "¿Quién apaga los incendios?",
+     "a": "los bomberos",
+     "o": [
+      "los pintores",
+      "los carteros"
+     ],
+     "e": "Los bomberos apagan el fuego."
+    },
+    {
+     "q": "¿Quién cura a los animales?",
+     "a": "la veterinaria",
+     "o": [
+      "la panadera",
+      "la maestra"
+     ],
+     "e": "La veterinaria es médica de animales."
+    },
+    {
+     "q": "¿Quién hace el pan?",
+     "a": "el panadero",
+     "o": [
+      "el cartero",
+      "el músico"
+     ],
+     "e": "El panadero lo hornea de madrugada."
+    },
+    {
+     "q": "¿Quién cultiva las verduras?",
+     "a": "la agricultora",
+     "o": [
+      "la dentista",
+      "la policía"
+     ],
+     "e": "La agricultora trabaja en el campo."
+    },
+    {
+     "q": "¿Quién te arregla los dientes?",
+     "a": "la dentista",
+     "o": [
+      "la pintora",
+      "la cocinera"
+     ],
+     "e": "La dentista cuida los dientes."
+    },
+    {
+     "q": "¿Quién recoge las aceitunas?",
+     "a": "los aceituneros",
+     "o": [
+      "los pilotos",
+      "los médicos"
+     ],
+     "e": "En Jaén hay muchos aceituneros."
+    },
+    {
+     "t": "tf",
+     "q": "Una mujer puede ser bombera.",
+     "a": true,
+     "e": "Cualquiera puede elegir su oficio."
+    },
+    {
+     "t": "tf",
+     "q": "Un hombre puede ser maestro.",
+     "a": true,
+     "e": "Cualquiera puede elegir su oficio."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-ald-4",
+   "zone": "aldea",
+   "title": "Mi pueblo, mi ciudad",
+   "emoji": "🏘️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lugares de todos",
+    "emoji": "🏘️",
+    "text": "En el ayuntamiento trabaja la alcaldesa o el alcalde.\nEn la biblioteca hay libros.\nEn el centro de salud nos curan."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada lugar con lo que hay.",
+     "p": [
+      [
+       "biblioteca",
+       "libros"
+      ],
+      [
+       "cole",
+       "pizarras"
+      ],
+      [
+       "farmacia",
+       "medicinas"
+      ]
+     ],
+     "e": "Son lugares para todos."
+    },
+    {
+     "t": "match",
+     "q": "Une cada lugar con lo que hay.",
+     "p": [
+      [
+       "mercado",
+       "fruta"
+      ],
+      [
+       "parque",
+       "columpios"
+      ],
+      [
+       "estación",
+       "trenes"
+      ]
+     ],
+     "e": "Son lugares para todos."
+    },
+    {
+     "q": "¿Dónde te ponen las vacunas?",
+     "a": "en el centro de salud",
+     "o": [
+      "en el mercado",
+      "en el parque"
+     ],
+     "e": "Allí trabajan médicos y enfermeras."
+    },
+    {
+     "q": "¿Dónde pides un libro prestado?",
+     "a": "en la biblioteca",
+     "o": [
+      "en la farmacia",
+      "en el banco"
+     ],
+     "e": "Luego hay que devolverlo."
+    },
+    {
+     "q": "¿Quién dirige el ayuntamiento?",
+     "a": "el alcalde o la alcaldesa",
+     "o": [
+      "el rey",
+      "el maestro"
+     ],
+     "e": "Lo eligen los vecinos votando."
+    },
+    {
+     "q": "¿Dónde se compra fruta y pescado?",
+     "a": "en el mercado",
+     "o": [
+      "en el cine",
+      "en la biblioteca"
+     ],
+     "e": "En el mercado hay muchos puestos."
+    },
+    {
+     "q": "¿Dónde hay más coches y más gente?",
+     "a": "en la ciudad",
+     "o": [
+      "en el pueblo",
+      "en el bosque"
+     ],
+     "e": "Las ciudades son más grandes."
+    },
+    {
+     "q": "¿Qué comunidad es la nuestra?",
+     "a": "Andalucía",
+     "o": [
+      "Galicia",
+      "Asturias"
+     ],
+     "e": "Vivimos en Andalucía."
+    },
+    {
+     "q": "¿De qué color es la bandera de Andalucía?",
+     "a": "verde y blanca",
+     "o": [
+      "roja y azul",
+      "negra y amarilla"
+     ],
+     "e": "Verde, blanca y verde."
+    },
+    {
+     "q": "¿A dónde vas si quieres viajar en tren?",
+     "a": "a la estación",
+     "o": [
+      "al parque",
+      "al cole"
+     ],
+     "e": "De la estación salen los trenes."
+    },
+    {
+     "t": "tf",
+     "q": "El parque es de todos y hay que cuidarlo.",
+     "a": true,
+     "e": "Las cosas comunes se cuidan."
+    },
+    {
+     "t": "tf",
+     "q": "Se puede pintar en las paredes de la calle.",
+     "a": false,
+     "e": "Hay que cuidar la calle."
+    },
+    {
+     "t": "tf",
+     "q": "En los pueblos también hay ayuntamiento.",
+     "a": true,
+     "e": "Cada pueblo tiene el suyo."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-ald-5",
+   "zone": "aldea",
+   "title": "Cruza con cuidado",
+   "emoji": "🚦",
+   "reading": {
+    "kind": "ficha",
+    "title": "Para, mira y cruza",
+    "emoji": "🚦",
+    "text": "Cruza por el paso de peatones.\nCon el semáforo en verde.\nMira a los dos lados y dale la mano a un mayor."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "¿Cómo se cruza la calle?",
+     "a": [
+      "parar",
+      "mirar",
+      "cruzar"
+     ],
+     "sep": " ",
+     "e": "Primero paro, luego miro y después cruzo."
+    },
+    {
+     "t": "order",
+     "q": "Vas en coche. ¿Qué haces?",
+     "a": [
+      "subir",
+      "cinturón",
+      "viajar"
+     ],
+     "sep": " ",
+     "e": "Subimos, nos ponemos el cinturón y viajamos."
+    },
+    {
+     "t": "sort",
+     "q": "¿Por dónde va?",
+     "g": [
+      [
+       "Por tierra",
+       [
+        "🚗",
+        "🚂",
+        "🚲",
+        "🚚",
+        "🚌"
+       ]
+      ],
+      [
+       "Por el aire",
+       [
+        "✈️",
+        "🚁",
+        "🛩️"
+       ]
+      ],
+      [
+       "Por el agua",
+       [
+        "⛵",
+        "🛳️",
+        "🛶"
+       ]
+      ]
+     ],
+     "e": "Hay transportes de tierra, de aire y de agua."
+    },
+    {
+     "q": "Semáforo en rojo para ti.",
+     "a": "espero",
+     "o": [
+      "cruzo corriendo",
+      "cruzo despacio"
+     ],
+     "e": "En rojo no se cruza."
+    },
+    {
+     "q": "Semáforo en verde para ti.",
+     "a": "miro y cruzo",
+     "o": [
+      "me siento",
+      "me duermo"
+     ],
+     "e": "Aunque esté verde, mira antes de cruzar."
+    },
+    {
+     "q": "¿Por dónde se cruza?",
+     "a": "por el paso de peatones",
+     "o": [
+      "entre los coches",
+      "por la curva"
+     ],
+     "e": "Las rayas blancas son el paso de peatones."
+    },
+    {
+     "q": "¿Por dónde camina la gente?",
+     "a": "por la acera",
+     "o": [
+      "por la carretera",
+      "por la vía"
+     ],
+     "e": "La acera es para los peatones."
+    },
+    {
+     "q": "Cuando vas en bici te pones…",
+     "a": "el casco",
+     "o": [
+      "la bufanda",
+      "el pijama"
+     ],
+     "e": "El casco protege la cabeza."
+    },
+    {
+     "q": "En el coche, los niños van…",
+     "a": "detrás, en su silla",
+     "o": [
+      "delante",
+      "de pie"
+     ],
+     "e": "Con su silla y su cinturón."
+    },
+    {
+     "q": "Se te va la pelota a la calle.",
+     "a": "pido ayuda a un mayor",
+     "o": [
+      "corro a por ella",
+      "cruzo sin mirar"
+     ],
+     "e": "La pelota no es tan importante como tú."
+    },
+    {
+     "q": "¿Cuál contamina menos?",
+     "a": "🚲",
+     "o": [
+      "🚗",
+      "🚚"
+     ],
+     "e": "La bici no echa humo."
+    },
+    {
+     "q": "¿Dónde caben más personas?",
+     "a": "🚌",
+     "o": [
+      "🚲",
+      "🏍️"
+     ],
+     "e": "En el autobús caben muchas personas."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-tie-1",
+   "zone": "tierra",
+   "title": "Montaña, río y playa",
+   "emoji": "🏞️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Paisajes de Andalucía",
+    "emoji": "🏞️",
+    "text": "En Andalucía hay montañas, como Sierra Nevada.\nHay ríos, como el Guadalquivir.\nY hay playas, campos y olivares."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es una playa?",
+     "a": "🏖️",
+     "o": [
+      "⛰️",
+      "🏙️"
+     ],
+     "e": "En la playa hay arena y mar."
+    },
+    {
+     "q": "¿Cuál es una montaña?",
+     "a": "⛰️",
+     "o": [
+      "🏖️",
+      "🏙️"
+     ],
+     "e": "La montaña es muy alta."
+    },
+    {
+     "q": "¿Cuál es una ciudad?",
+     "a": "🏙️",
+     "o": [
+      "⛰️",
+      "🏖️"
+     ],
+     "e": "En la ciudad hay muchos edificios."
+    },
+    {
+     "q": "¿Cuál es el río más largo de Andalucía?",
+     "a": "el Guadalquivir",
+     "o": [
+      "el Ebro",
+      "el Tajo"
+     ],
+     "e": "El Guadalquivir pasa por Córdoba y Sevilla."
+    },
+    {
+     "q": "Sierra Nevada es…",
+     "a": "una montaña",
+     "o": [
+      "una playa",
+      "un río"
+     ],
+     "e": "Allí está el Mulhacén, el pico más alto de la península."
+    },
+    {
+     "q": "¿Dónde hay arena y olas?",
+     "a": "en la playa",
+     "o": [
+      "en la montaña",
+      "en la ciudad"
+     ],
+     "e": "En Andalucía hay muchas playas."
+    },
+    {
+     "q": "Un campo lleno de olivos es…",
+     "a": "un olivar",
+     "o": [
+      "un mar",
+      "un desierto"
+     ],
+     "e": "En Jaén hay muchos olivares."
+    },
+    {
+     "q": "¿Dónde acaba el río?",
+     "a": "en el mar",
+     "o": [
+      "en la montaña",
+      "en la luna"
+     ],
+     "e": "Los ríos bajan hasta el mar."
+    },
+    {
+     "q": "¿Dónde nace un río?",
+     "a": "en la montaña",
+     "o": [
+      "en la playa",
+      "en el mar"
+     ],
+     "e": "Casi siempre nace en la montaña."
+    },
+    {
+     "q": "Doñana es un sitio para…",
+     "a": "aves y linces",
+     "o": [
+      "coches",
+      "barcos piratas"
+     ],
+     "e": "En Doñana vive el lince ibérico."
+    },
+    {
+     "t": "sort",
+     "q": "¿Natural o hecho por personas?",
+     "g": [
+      [
+       "Natural",
+       [
+        "montaña",
+        "río",
+        "playa",
+        "bosque"
+       ]
+      ],
+      [
+       "De las personas",
+       [
+        "puente",
+        "casa",
+        "carretera",
+        "castillo"
+       ]
+      ]
+     ],
+     "e": "Las personas construimos casas y puentes."
+    },
+    {
+     "t": "tf",
+     "q": "Andalucía tiene mar.",
+     "a": true,
+     "e": "Tiene el Mediterráneo y el Atlántico."
+    },
+    {
+     "t": "tf",
+     "q": "La montaña es más baja que el valle.",
+     "a": false,
+     "e": "La montaña es alta y el valle está abajo."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-tie-2",
+   "zone": "tierra",
+   "title": "Fiestas y flamenco",
+   "emoji": "💃",
+   "reading": {
+    "kind": "ficha",
+    "title": "Celebramos juntos",
+    "emoji": "💃",
+    "text": "En la feria se baila y se canta.\nEn carnaval nos disfrazamos.\nEl 28 de febrero es el Día de Andalucía."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada fiesta con lo que se hace.",
+     "p": [
+      [
+       "feria",
+       "💃"
+      ],
+      [
+       "carnaval",
+       "🎭"
+      ],
+      [
+       "cumpleaños",
+       "🎂"
+      ]
+     ],
+     "e": "Cada fiesta tiene sus costumbres."
+    },
+    {
+     "t": "match",
+     "q": "Une cada fiesta con lo que se hace.",
+     "p": [
+      [
+       "Navidad",
+       "🎄"
+      ],
+      [
+       "feria",
+       "🎡"
+      ],
+      [
+       "Reyes",
+       "🎁"
+      ]
+     ],
+     "e": "Cada fiesta tiene sus costumbres."
+    },
+    {
+     "q": "¿Qué día es el Día de Andalucía?",
+     "a": "el 28 de febrero",
+     "o": [
+      "el 1 de enero",
+      "el 15 de agosto"
+     ],
+     "e": "Ese día se canta el himno en el cole."
+    },
+    {
+     "q": "¿Qué se hace en carnaval?",
+     "a": "disfrazarse",
+     "o": [
+      "esquiar",
+      "coger castañas"
+     ],
+     "e": "El carnaval de Cádiz es muy famoso."
+    },
+    {
+     "q": "¿Qué baile es típico de Andalucía?",
+     "a": "el flamenco",
+     "o": [
+      "el ballet",
+      "el vals"
+     ],
+     "e": "El flamenco se canta, se toca y se baila."
+    },
+    {
+     "q": "¿Qué comida fría lleva tomate y es típica de aquí?",
+     "a": "el gazpacho",
+     "o": [
+      "la pizza",
+      "el arroz"
+     ],
+     "e": "El gazpacho refresca en verano."
+    },
+    {
+     "q": "¿Qué se come en el desayuno del Día de Andalucía?",
+     "a": "pan con aceite",
+     "o": [
+      "turrón",
+      "uvas"
+     ],
+     "e": "En muchos coles se desayuna pan con aceite."
+    },
+    {
+     "q": "¿Dónde está la Alhambra?",
+     "a": "en Granada",
+     "o": [
+      "en Madrid",
+      "en Huelva"
+     ],
+     "e": "La Alhambra es un palacio de Granada."
+    },
+    {
+     "q": "¿Quiénes traen regalos el 6 de enero?",
+     "a": "los Reyes Magos",
+     "o": [
+      "los bomberos",
+      "los piratas"
+     ],
+     "e": "La noche antes hay cabalgata."
+    },
+    {
+     "q": "¿Qué instrumento acompaña al flamenco?",
+     "a": "🎸",
+     "o": [
+      "🎹",
+      "🎺"
+     ],
+     "e": "La guitarra flamenca es muy famosa."
+    },
+    {
+     "q": "¿Qué animal vemos mucho en la feria?",
+     "a": "🐴",
+     "o": [
+      "🐘",
+      "🐫"
+     ],
+     "e": "En las ferias hay paseo de caballos."
+    },
+    {
+     "q": "¿Dónde te montas en la feria?",
+     "a": "🎡",
+     "o": [
+      "🚜",
+      "✈️"
+     ],
+     "e": "La noria da vueltas muy alto."
+    },
+    {
+     "t": "tf",
+     "q": "El flamenco también se baila en otros países.",
+     "a": true,
+     "e": "Gusta en todo el mundo."
+    },
+    {
+     "t": "tf",
+     "q": "Hay niños que celebran otras fiestas, como el Ramadán.",
+     "a": true,
+     "e": "Cada familia tiene sus costumbres y se respetan todas."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-tie-3",
+   "zone": "tierra",
+   "title": "Antes y ahora",
+   "emoji": "📻",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuando los abuelos eran pequeños",
+    "emoji": "📻",
+    "text": "Antes escribían cartas. Ahora mandamos mensajes.\nAntes lavaban a mano. Ahora hay lavadoras.\nPregunta a tus abuelos."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Antes o ahora?",
+     "g": [
+      [
+       "De antes",
+       [
+        "carro de caballos",
+        "vela",
+        "máquina de escribir",
+        "candil"
+       ]
+      ],
+      [
+       "De ahora",
+       [
+        "móvil",
+        "tableta",
+        "patinete eléctrico",
+        "ordenador"
+       ]
+      ]
+     ],
+     "e": "Las cosas cambian con el tiempo."
+    },
+    {
+     "t": "match",
+     "q": "Une lo de antes con lo de ahora.",
+     "p": [
+      [
+       "carta",
+       "mensaje"
+      ],
+      [
+       "vela",
+       "bombilla"
+      ],
+      [
+       "carro",
+       "coche"
+      ]
+     ],
+     "e": "Sirven para lo mismo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena, de más antiguo a más nuevo.",
+     "a": [
+      "vela",
+      "bombilla",
+      "tableta"
+     ],
+     "sep": " ",
+     "e": "Primero hubo velas, después bombillas y luego tabletas."
+    },
+    {
+     "q": "Antes de tener luz eléctrica usaban…",
+     "a": "velas",
+     "o": [
+      "linternas",
+      "móviles"
+     ],
+     "e": "Las velas daban luz."
+    },
+    {
+     "q": "Antes de tener coches viajaban…",
+     "a": "a caballo",
+     "o": [
+      "en avión",
+      "en metro"
+     ],
+     "e": "También en carros."
+    },
+    {
+     "q": "¿Quién te puede contar cómo era tu pueblo antes?",
+     "a": "mis abuelos",
+     "o": [
+      "un bebé",
+      "mi perro"
+     ],
+     "e": "Los mayores recuerdan muchas cosas."
+    },
+    {
+     "q": "¿Dónde ves cosas muy antiguas?",
+     "a": "en un museo",
+     "o": [
+      "en la piscina",
+      "en el cine"
+     ],
+     "e": "En los museos se guardan y se cuidan."
+    },
+    {
+     "q": "¿Quién vivía en los castillos?",
+     "a": "reyes y caballeros",
+     "o": [
+      "astronautas",
+      "futbolistas"
+     ],
+     "e": "Los castillos son muy antiguos."
+    },
+    {
+     "q": "Para ver cómo eras de bebé miras…",
+     "a": "fotos",
+     "o": [
+      "el reloj",
+      "el semáforo"
+     ],
+     "e": "Las fotos guardan recuerdos."
+    },
+    {
+     "t": "tf",
+     "q": "Tus abuelos fueron niños.",
+     "a": true,
+     "e": "Hace muchos años eran como tú."
+    },
+    {
+     "t": "tf",
+     "q": "Los caballeros de los castillos tenían móvil.",
+     "a": false,
+     "e": "Los móviles son de ahora."
+    },
+    {
+     "t": "tf",
+     "q": "Los dinosaurios vivieron antes que las personas.",
+     "a": true,
+     "e": "Desaparecieron hace muchísimo tiempo."
+    },
+    {
+     "t": "tf",
+     "q": "Siempre ha habido televisión.",
+     "a": false,
+     "e": "Antes la gente contaba historias o jugaba en la calle."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-tie-4",
+   "zone": "tierra",
+   "title": "¿De qué está hecho?",
+   "emoji": "🔨",
+   "reading": {
+    "kind": "ficha",
+    "title": "Los materiales",
+    "emoji": "🔨",
+    "text": "La mesa es de madera.\nLa llave es de metal.\nEl vaso es de cristal.\nLa camiseta es de tela."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿De qué está hecho?",
+     "g": [
+      [
+       "Tela",
+       [
+        "👗",
+        "👕",
+        "🧦",
+        "🚩"
+       ]
+      ],
+      [
+       "Metal",
+       [
+        "🔑",
+        "🔔",
+        "✂️",
+        "🔩"
+       ]
+      ]
+     ],
+     "e": "La ropa es de tela. La llave es de metal."
+    },
+    {
+     "t": "sort",
+     "q": "¿De qué está hecho?",
+     "g": [
+      [
+       "Papel",
+       [
+        "libro",
+        "cuaderno",
+        "periódico",
+        "sobre"
+       ]
+      ],
+      [
+       "Cristal",
+       [
+        "bombilla",
+        "ventana",
+        "espejo",
+        "copa"
+       ]
+      ]
+     ],
+     "e": "El papel se dobla. El cristal se rompe."
+    },
+    {
+     "t": "sort",
+     "q": "¿Duro o blando?",
+     "g": [
+      [
+       "Duro",
+       [
+        "🔨",
+        "🔑",
+        "🎲",
+        "🔩"
+       ]
+      ],
+      [
+       "Blando",
+       [
+        "algodón",
+        "almohada",
+        "esponja",
+        "peluche"
+       ]
+      ]
+     ],
+     "e": "Lo blando se aplasta con la mano."
+    },
+    {
+     "q": "¿De dónde sale la madera?",
+     "a": "de los árboles",
+     "o": [
+      "del mar",
+      "de las ovejas"
+     ],
+     "e": "La madera es el tronco del árbol."
+    },
+    {
+     "q": "¿De dónde sale la lana?",
+     "a": "de las ovejas",
+     "o": [
+      "de los peces",
+      "de las piedras"
+     ],
+     "e": "La lana es el pelo de la oveja."
+    },
+    {
+     "q": "¿Qué material se rompe fácil?",
+     "a": "el cristal",
+     "o": [
+      "el hierro",
+      "la goma"
+     ],
+     "e": "Cuidado: el cristal corta."
+    },
+    {
+     "q": "Un material que deja ver a través es…",
+     "a": "transparente",
+     "o": [
+      "duro",
+      "pesado"
+     ],
+     "e": "Como el cristal de la ventana."
+    },
+    {
+     "q": "¿Qué se pega a un imán?",
+     "a": "un clavo de hierro",
+     "o": [
+      "una hoja",
+      "un papel"
+     ],
+     "e": "El imán atrae el hierro."
+    },
+    {
+     "q": "Para que no te mojes, el paraguas es de tela…",
+     "a": "impermeable",
+     "o": [
+      "de papel",
+      "con agujeros"
+     ],
+     "e": "Impermeable quiere decir que no pasa el agua."
+    },
+    {
+     "q": "¿Cuál es de cristal?",
+     "a": "💡",
+     "o": [
+      "🧸",
+      "⚽"
+     ],
+     "e": "La bombilla es de cristal."
+    },
+    {
+     "q": "¿Cuál es de papel?",
+     "a": "📖",
+     "o": [
+      "🔑",
+      "👞"
+     ],
+     "e": "Las hojas del libro son de papel."
+    },
+    {
+     "q": "¿Cuál es de metal?",
+     "a": "🔔",
+     "o": [
+      "👕",
+      "🍞"
+     ],
+     "e": "La campana es de metal."
+    },
+    {
+     "t": "tf",
+     "q": "El papel se hace con madera.",
+     "a": true,
+     "e": "Por eso conviene gastar poco papel."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-tie-5",
+   "zone": "tierra",
+   "title": "Luz y sonido",
+   "emoji": "🔦",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo que brilla y lo que suena",
+    "emoji": "🔦",
+    "text": "El Sol da luz. La bombilla también.\nEl tambor suena cuando lo golpeas.\nSi algo tapa la luz, hace sombra."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Da luz o da sonido?",
+     "g": [
+      [
+       "Luz",
+       [
+        "☀️",
+        "💡",
+        "🕯️",
+        "🔦"
+       ]
+      ],
+      [
+       "Sonido",
+       [
+        "🥁",
+        "🔔",
+        "🎺",
+        "🎸"
+       ]
+      ]
+     ],
+     "e": "El Sol y la bombilla dan luz. La campana suena."
+    },
+    {
+     "t": "sort",
+     "q": "¿Suena fuerte o flojo?",
+     "g": [
+      [
+       "Fuerte",
+       [
+        "trueno",
+        "sirena",
+        "cohete",
+        "trompeta"
+       ]
+      ],
+      [
+       "Flojo",
+       [
+        "susurro",
+        "reloj",
+        "hoja que cae"
+       ]
+      ]
+     ],
+     "e": "Un trueno se oye desde muy lejos.",
+     "per": 3
+    },
+    {
+     "t": "sort",
+     "q": "¿Luz natural o de las personas?",
+     "g": [
+      [
+       "Natural",
+       [
+        "sol",
+        "relámpago",
+        "estrellas"
+       ]
+      ],
+      [
+       "De las personas",
+       [
+        "bombilla",
+        "linterna",
+        "farola"
+       ]
+      ]
+     ],
+     "e": "El Sol y las estrellas están en la naturaleza."
+    },
+    {
+     "q": "¿Qué se forma cuando tapas la luz?",
+     "a": "una sombra",
+     "o": [
+      "un ruido",
+      "un charco"
+     ],
+     "e": "Tu cuerpo tapa la luz y hace sombra."
+    },
+    {
+     "q": "¿Con qué ves en una cueva oscura?",
+     "a": "con una linterna",
+     "o": [
+      "con una flauta",
+      "con un libro"
+     ],
+     "e": "La linterna da luz."
+    },
+    {
+     "q": "Si un ruido es muy fuerte…",
+     "a": "me tapo los oídos",
+     "o": [
+      "me tapo los ojos",
+      "me acerco"
+     ],
+     "e": "Los ruidos fuertes hacen daño."
+    },
+    {
+     "q": "¿Qué color sale al mezclar azul y amarillo?",
+     "a": "verde",
+     "o": [
+      "rojo",
+      "negro"
+     ],
+     "e": "Pruébalo con pinturas."
+    },
+    {
+     "q": "¿Cuándo es más larga tu sombra?",
+     "a": "al atardecer",
+     "o": [
+      "a mediodía",
+      "a oscuras"
+     ],
+     "e": "Cuando el Sol está bajo, la sombra se alarga."
+    },
+    {
+     "q": "¿Cuál suena si lo golpeas?",
+     "a": "🥁",
+     "o": [
+      "☁️",
+      "🌸"
+     ],
+     "e": "El tambor vibra y suena."
+    },
+    {
+     "q": "¿Cuál da luz?",
+     "a": "🕯️",
+     "o": [
+      "👞",
+      "🍐"
+     ],
+     "e": "La llama de la vela da luz."
+    },
+    {
+     "t": "tf",
+     "q": "Sin luz podemos ver los colores.",
+     "a": false,
+     "e": "A oscuras no se ven."
+    },
+    {
+     "t": "tf",
+     "q": "El Sol da luz y calor.",
+     "a": true,
+     "e": "Gracias a él hay vida."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "c1-tie-6",
+   "zone": "tierra",
+   "title": "Reciclar",
+   "emoji": "♻️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cada cosa en su contenedor",
+    "emoji": "♻️",
+    "text": "Azul: papel y cartón.\nAmarillo: plástico y latas.\nVerde: vidrio.\nAsí se hacen cosas nuevas."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿A qué contenedor va?",
+     "g": [
+      [
+       "Azul",
+       [
+        "periódico",
+        "caja de cartón",
+        "folio",
+        "revista"
+       ]
+      ],
+      [
+       "Amarillo",
+       [
+        "lata",
+        "botella de plástico",
+        "brik de leche",
+        "bolsa"
+       ]
+      ],
+      [
+       "Verde",
+       [
+        "tarro de vidrio",
+        "botella de vidrio"
+       ]
+      ]
+     ],
+     "e": "Azul, papel. Amarillo, plástico y latas. Verde, vidrio."
+    },
+    {
+     "t": "sort",
+     "q": "¿A qué contenedor va?",
+     "g": [
+      [
+       "Azul",
+       [
+        "cuaderno usado",
+        "sobre",
+        "cartón",
+        "cómic"
+       ]
+      ],
+      [
+       "Amarillo",
+       [
+        "yogur",
+        "lata de atún",
+        "bandeja",
+        "brik de zumo"
+       ]
+      ]
+     ],
+     "e": "El papel va al azul. Los envases, al amarillo."
+    },
+    {
+     "q": "¿Dónde tiras un periódico?",
+     "a": "en el azul",
+     "o": [
+      "en el amarillo",
+      "en el verde"
+     ],
+     "e": "El papel va al azul."
+    },
+    {
+     "q": "¿Dónde tiras una lata?",
+     "a": "en el amarillo",
+     "o": [
+      "en el azul",
+      "en el verde"
+     ],
+     "e": "Las latas van al amarillo."
+    },
+    {
+     "q": "¿Dónde tiras un tarro de vidrio?",
+     "a": "en el verde",
+     "o": [
+      "en el azul",
+      "en el amarillo"
+     ],
+     "e": "El vidrio va al verde."
+    },
+    {
+     "q": "¿Dónde tiras una botella de plástico?",
+     "a": "en el amarillo",
+     "o": [
+      "en el verde",
+      "en el azul"
+     ],
+     "e": "Los envases de plástico van al amarillo."
+    },
+    {
+     "q": "¿Dónde se llevan las pilas gastadas?",
+     "a": "a un punto especial",
+     "o": [
+      "al río",
+      "al azul"
+     ],
+     "e": "Las pilas contaminan mucho."
+    },
+    {
+     "q": "Un folio usado por un lado…",
+     "a": "lo uso por el otro",
+     "o": [
+      "lo quemo",
+      "lo tiro al suelo"
+     ],
+     "e": "Reutilizar es usar otra vez."
+    },
+    {
+     "q": "Para ir a comprar llevo…",
+     "a": "una bolsa de tela",
+     "o": [
+      "diez de plástico",
+      "nada"
+     ],
+     "e": "La bolsa de tela se usa muchas veces."
+    },
+    {
+     "q": "Has comido en el campo. ¿Qué haces?",
+     "a": "me llevo la basura",
+     "o": [
+      "la dejo",
+      "la entierro"
+     ],
+     "e": "El campo se queda limpio."
+    },
+    {
+     "t": "tf",
+     "q": "Reciclar ayuda al planeta.",
+     "a": true,
+     "e": "Con lo viejo se hacen cosas nuevas."
+    },
+    {
+     "t": "tf",
+     "q": "La luz se deja encendida al salir.",
+     "a": false,
+     "e": "Hay que apagarla para ahorrar energía."
+    },
+    {
+     "t": "tf",
+     "q": "Los juguetes que no uso se pueden regalar.",
+     "a": true,
+     "e": "Otro niño puede jugar con ellos."
+    }
+   ],
+   "count": 6
+  }
+ ]
+}

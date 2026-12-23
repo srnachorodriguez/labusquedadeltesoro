@@ -1,0 +1,203 @@
+{
+  "info": "Índice del contenido de 1º (El tesoro encantado): lugares, mapa del reino, compañeros y personajes.",
+  "appVersion": "1.0.0",
+  "contentVersion": "2026.12.1",
+  "mascots": "content/mascots.json",
+  "avatar": "content/avatar.json",
+  "treasure": "content/treasure.json",
+  "islands": [
+    {
+      "id": "lengua",
+      "file": "content/islands1/lengua.json",
+      "art": "book",
+      "bg": "img/lugares/lengua.webp",
+      "bgH": "img/lugares/lengua-h.webp"
+    },
+    {
+      "id": "mates",
+      "file": "content/islands1/mates.json",
+      "art": "numbers",
+      "bg": "img/lugares/mates.webp",
+      "bgH": "img/lugares/mates-h.webp"
+    },
+    {
+      "id": "medio",
+      "file": "content/islands1/medio.json",
+      "art": "jungle",
+      "bg": "img/lugares/medio.webp",
+      "bgH": "img/lugares/medio-h.webp"
+    },
+    {
+      "id": "ingles",
+      "file": "content/islands1/ingles.json",
+      "art": "tower",
+      "bg": "img/lugares/ingles.webp",
+      "bgH": "img/lugares/ingles-h.webp"
+    }
+  ],
+  "map": {
+    "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; dock = desplazamiento del punto donde se para el dragón. labelScale y shipWidth ajustan el tamaño del cartel y del dragón. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 1º no se navega: el dragón vuela en arco de un sitio a otro.",
+    "ship": "img/map/dragon.webp",
+    "shipRatio": 0.677,
+    "layouts": {
+      "vertical": {
+        "image": "img/map/mapa-vertical.webp",
+        "w": 1530,
+        "h": 2720,
+        "labelScale": 1.25,
+        "shipWidth": 270,
+        "islands": {
+          "lengua": {
+            "x": 270,
+            "y": 830,
+            "s": 1.05,
+            "label": [
+              30,
+              300
+            ],
+            "dock": [
+              290,
+              -60
+            ]
+          },
+          "mates": {
+            "x": 1240,
+            "y": 750,
+            "s": 1.1,
+            "label": [
+              -50,
+              260
+            ],
+            "dock": [
+              -340,
+              -90
+            ]
+          },
+          "tesoro": {
+            "x": 780,
+            "y": 1200,
+            "s": 1.1,
+            "label": [
+              -40,
+              500
+            ],
+            "dock": [
+              460,
+              130
+            ]
+          },
+          "medio": {
+            "x": 330,
+            "y": 1920,
+            "s": 1.1,
+            "label": [
+              40,
+              310
+            ],
+            "dock": [
+              430,
+              40
+            ]
+          },
+          "ingles": {
+            "x": 1270,
+            "y": 1920,
+            "s": 1.1,
+            "label": [
+              -80,
+              340
+            ],
+            "dock": [
+              -340,
+              170
+            ]
+          }
+        }
+      },
+      "horizontal": {
+        "image": "img/map/mapa-horizontal.webp",
+        "w": 2720,
+        "h": 1530,
+        "labelScale": 1.05,
+        "shipWidth": 260,
+        "islands": {
+          "lengua": {
+            "x": 545,
+            "y": 440,
+            "s": 1.05,
+            "label": [
+              -5,
+              300
+            ],
+            "dock": [
+              355,
+              30
+            ]
+          },
+          "mates": {
+            "x": 2230,
+            "y": 400,
+            "s": 1.05,
+            "label": [
+              0,
+              280
+            ],
+            "dock": [
+              -360,
+              0
+            ]
+          },
+          "tesoro": {
+            "x": 1340,
+            "y": 720,
+            "s": 1.15,
+            "label": [
+              -10,
+              480
+            ],
+            "dock": [
+              460,
+              140
+            ]
+          },
+          "medio": {
+            "x": 330,
+            "y": 1110,
+            "s": 1.05,
+            "label": [
+              90,
+              290
+            ],
+            "dock": [
+              570,
+              70
+            ]
+          },
+          "ingles": {
+            "x": 2370,
+            "y": 1110,
+            "s": 1.05,
+            "label": [
+              -40,
+              290
+            ],
+            "dock": [
+              -410,
+              90
+            ]
+          }
+        }
+      }
+    }
+  },
+  "treasureBg": "img/lugares/tesoro.webp",
+  "donate": {
+    "info": "Enlace de donación de PayPal (por ejemplo https://www.paypal.com/donate/?hosted_button_id=XXXX o https://paypal.me/usuario). Si está vacío, no se muestra el botón. Solo aparece en la zona de padres.",
+    "paypal": "https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES"
+  },
+  "friends": {
+    "info": "Dirección de la página amigo.html de la web (carpeta docs, publicada con GitHub Pages), por ejemplo https://USUARIO.github.io/REPO/amigo.html. Si está vacía, el enlace compartido usa labusqueda://, que WhatsApp no deja tocar.",
+    "linkBase": "https://labusquedadeltesoro.com/amigo1.html"
+  },
+  "treasureBgH": "img/lugares/tesoro-h.webp"
+}

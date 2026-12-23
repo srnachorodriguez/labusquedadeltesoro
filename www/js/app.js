@@ -38,6 +38,8 @@ function applyTheme() {
   const t = save.settings.theme;
   const dark = t === 'system' ? matchMedia('(prefers-color-scheme: dark)').matches : t === 'dark';
   document.documentElement.dataset.theme = dark ? 'dark' : t === 'soft' ? 'soft' : 'light';
+  document.documentElement.classList.toggle('habla', !!T.habla);
+  document.documentElement.classList.toggle('mayus', !!(T.habla && save.settings.mayus));
 }
 
 
@@ -620,6 +622,7 @@ function parents() {
   wrap.append(h('div', { class: 'card set' }, h('h2', {}, '🔧 Ajustes'),
     S('Voz que lee en alto', seg([[true, 'Sí'], [false, 'No']], set.voice, v => { setting('voice', v); if (!v) stop(); })),
     S('Velocidad de la voz', seg([[0.8, 'Lenta'], [1, 'Normal'], [1.15, 'Rápida']], set.rate, v => { setting('rate', v); speak('Así sonará la voz.', 'es', true); }, true), true),
+    T.habla ? S('Letra de los textos', seg([[false, 'Minúsculas'], [true, 'TODO MAYÚSCULAS']], !!set.mayus, v => { setting('mayus', v); applyTheme(); }, true), true) : '',
     S('Efectos de sonido', seg([[true, 'Sí'], [false, 'No']], set.sfx, v => setting('sfx', v))),
     S('Música de fondo', seg([[true, 'Sí'], [false, 'No']], set.music, v => { setting('music', v); music(v); })),
     S('Colores', seg([['light', 'Claro'], ['soft', 'Suave'], ['dark', 'Oscuro'], ['system', 'Como el móvil']], set.theme, v => { setting('theme', v); applyTheme(); }, true), true),
@@ -677,7 +680,7 @@ function tutorial() {
       art: () => h('div', { class: 'tart tmap', style: `background-image:url(${L.image})` }, h('img', { class: 'tship', src: C.manifest.map.ship, alt: '' }), h('span', { class: 'tfinger' }, '👆')) },
     { text: T.say.tutoPath,
       art: () => h('div', { class: 'tart tpath', style: isl?.bg ? `background-image:url(${isl.bg})` : '' }, node('won', '🍌'), node('won', '🐉'), node('next', '🧀', h('span', { class: 'here-tag' }, '¡Aquí!'))) },
-    { text: 'Lee la pregunta y toca la respuesta correcta. ¡Tómate tu tiempo!',
+    { text: T.say.tutoPregunta || 'Lee la pregunta y toca la respuesta correcta. ¡Tómate tu tiempo!',
       art: () => h('div', { class: 'tart tq' }, h('div', { class: 'row', style: 'justify-content:center' }, h('b', { class: 'tqq' }, '¿Cuánto es 2 + 3?')),
         h('div', { class: 'opts' }, h('span', { class: 'op' }, '4'), h('span', { class: 'op ok pulse-me' }, '5'), h('span', { class: 'op' }, '6'))) },
     { text: 'Si aciertas, ganas estrellas y plantas tu bandera. Si fallas, ¡no pasa nada! Prueba otra vez.',

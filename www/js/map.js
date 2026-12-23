@@ -104,6 +104,18 @@ export const ESCENAS = {
       const dx = b.x - a.x, dy = b.y - a.y, k = .18;
       return [a, { x: (a.x + b.x) / 2 - dy * k, y: (a.y + b.y) / 2 + dx * k }, b];
     }
+  },
+  // Reino con castillo: el dragón vuela por encima, así que su sombra queda en el suelo, algo separada
+  castillo: {
+    fondo: '#9ed4ee',
+    sombra: w => `<ellipse cx="0" cy="${w * .16}" rx="${w * .3}" ry="${w * .05}" fill="#234018" opacity=".22"/>`,
+    detras: (W, H) => `<g class="twinkles">${twinkles(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="gulls">${gull(W * .3, H * .1, 1 * sc, 0)}${gull(W * .36, H * .12, .8 * sc, -.4)}${gull(W * .66, H * .08, .9 * sc, -.8)}</g>
+    <g class="clouds">${cloud(0, H * .03, 1.1 * sc)}${cloud(1, H * .1, .8 * sc)}</g>`,
+    ruta: (a, b) => {
+      const alto = Math.min(260, Math.hypot(b.x - a.x, b.y - a.y) * .22); // siempre hacia arriba, como al despegar
+      return [a, { x: (a.x + b.x) / 2, y: Math.min(a.y, b.y) + Math.abs(a.y - b.y) / 2 - alto }, b];
+    }
   }
 };
 const ESC = ESCENAS[T.escena] || ESCENAS.mar;

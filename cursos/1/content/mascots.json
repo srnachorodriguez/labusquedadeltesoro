@@ -1,0 +1,136 @@
+{
+  "info": "Compañeros de viaje de 1º (castillo). 'art' es el artículo de la especie para el saludo («Soy Duquesa, la gata»). En las frases, {name} es el nombre del niño o niña.",
+  "mascots": [
+    {
+      "id": "plumi",
+      "name": "Plumi",
+      "species": "búho",
+      "art": "el",
+      "img": "img/mascots/plumi.webp"
+    },
+    {
+      "id": "copito",
+      "name": "Copito",
+      "species": "conejo",
+      "art": "el",
+      "img": "img/mascots/copito.webp"
+    },
+    {
+      "id": "valiente",
+      "name": "Valiente",
+      "species": "perrito",
+      "art": "el",
+      "img": "img/mascots/valiente.webp"
+    },
+    {
+      "id": "nube",
+      "name": "Nube",
+      "species": "unicornio",
+      "art": "el",
+      "img": "img/mascots/nube.webp"
+    },
+    {
+      "id": "croac",
+      "name": "Rey Croac",
+      "species": "rana",
+      "art": "la",
+      "img": "img/mascots/croac.webp"
+    },
+    {
+      "id": "quesito",
+      "name": "Quesito",
+      "species": "ratón",
+      "art": "el",
+      "img": "img/mascots/quesito.webp"
+    },
+    {
+      "id": "duquesa",
+      "name": "Duquesa",
+      "species": "gata",
+      "art": "la",
+      "img": "img/mascots/duquesa.webp"
+    },
+    {
+      "id": "trote",
+      "name": "Trote",
+      "species": "poni",
+      "art": "el",
+      "img": "img/mascots/trote.webp"
+    },
+    {
+      "id": "perla",
+      "name": "Perla",
+      "species": "cisne",
+      "art": "el",
+      "img": "img/mascots/perla.webp"
+    }
+  ],
+  "phrases": {
+    "hello": [
+      "¡Hola, {name}! ¿Volamos en dragón?",
+      "¡Hola, {name}! El castillo nos espera.",
+      "¡Qué alegría verte, {name}!"
+    ],
+    "start": [
+      "¡Vamos allá!",
+      "¡A por el tesoro!",
+      "¡Tú puedes!",
+      "¡Con calma, que lo haces genial!"
+    ],
+    "ok": [
+      "¡Muy bien!",
+      "¡Genial!",
+      "¡Fantástico!",
+      "¡Así se hace!",
+      "¡Correcto!",
+      "¡Bravo!",
+      "¡Lo has clavado!",
+      "¡Estupendo!",
+      "¡Qué bien lo haces!",
+      "¡Magia pura!"
+    ],
+    "ko": [
+      "¡Casi! Escucha la explicación.",
+      "No pasa nada, así se aprende.",
+      "¡Uy! La próxima la aciertas.",
+      "Vamos a verlo juntos.",
+      "Equivocarse también es aprender."
+    ],
+    "streak": [
+      "¡Tres seguidas! ¡Qué racha!",
+      "¡Imparable!",
+      "¡Vuelas como un dragón!"
+    ],
+    "read": [
+      "Escucha con calma y mira las letras.",
+      "Primero escuchamos y luego jugamos.",
+      "Puedes oírlo otra vez con el altavoz."
+    ],
+    "win": [
+      "¡Nivel conquistado!",
+      "¡Bandera plantada!",
+      "¡Ya tienes otra parte del reino!"
+    ],
+    "perfect": [
+      "¡Tres estrellas! ¡Perfecto!",
+      "¡Sin fallos! ¡Es increíble!"
+    ],
+    "almost": [
+      "¡Casi lo tienes! Vuelve a intentarlo.",
+      "Un poquito más y lo consigues."
+    ],
+    "trophy": [
+      "¡Has ganado una pieza del tesoro!",
+      "¡Mira qué tesoro has conseguido!"
+    ],
+    "medal": [
+      "¡Lo has completado todo! ¡Medalla especial!"
+    ],
+    "rest": [
+      "¡Hora de descansar! Mañana seguimos."
+    ],
+    "unlock": [
+      "¡Nuevo premio para tu personaje!"
+    ]
+  }
+}

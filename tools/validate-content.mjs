@@ -13,7 +13,7 @@ const errors = [], warns = [];
 const m = read('content/manifest.json');
 const treasure = read(m.treasure), avatar = read(m.avatar), mascots = read(m.mascots);
 const TYPES = ['mc', 'tf', 'fill', 'order', 'match', 'num', 'clock', 'coins', 'setclock', 'pay', 'paint', 'sort'];
-const GENS = ['add', 'sub', 'mul', 'mulsum', 'emojimul', 'missing', 'compare', 'place', 'words', 'seq', 'neighbor', 'evenodd', 'double', 'sortnums', 'round10', 'clock', 'digital', 'coins', 'change', 'shape', 'problem', 'place4', 'roundto', 'mulx', 'div', 'by10', 'frac', 'roman', 'ordinal', 'units', 'perim', 'chart', 'check', 'setclock', 'pay', 'parity'];
+const GENS = ['add', 'sub', 'mul', 'mulsum', 'emojimul', 'missing', 'compare', 'place', 'words', 'seq', 'neighbor', 'evenodd', 'double', 'sortnums', 'round10', 'clock', 'digital', 'coins', 'change', 'shape', 'problem', 'place4', 'roundto', 'mulx', 'div', 'by10', 'frac', 'roman', 'ordinal', 'units', 'perim', 'chart', 'check', 'setclock', 'pay', 'parity', 'contar', 'oyenum', 'amigos', 'bloques', 'du', 'fila', 'sumadib', 'restadib', 'decenas', 'huecosuma', 'monedas', 'figura', 'patron', 'simetria', 'grafico', 'recuento'];
 const ids = new Set();
 let nLevels = 0, nItems = 0, nReadings = 0;
 for (const ref of m.islands) {

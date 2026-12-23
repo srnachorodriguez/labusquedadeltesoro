@@ -44,6 +44,27 @@ export async function reunirTextos(carpeta, nombre = null) {
   for (const [, t] of appJs.matchAll(/speak\('([^'\\]+)'/g)) add(t);
   const tuto = appJs.slice(appJs.indexOf('function tutorial()'), appJs.indexOf('let i = 0;', appJs.indexOf('function tutorial()')));
   for (const [, t] of tuto.matchAll(/(?:text|say): '([^'\\]+)'/g)) add(t);
+  // Cursos en los que las preguntas se oyen: se pregunta a habla.js, el mismo que usa el juego
+  const { diPregunta, diOpcion, diExplicacion, diPista, diLectura, trozos, PISTAS_FIJAS, FRASES } = await import(new URL('js/habla.js', root));
+  const { generate } = await import(new URL('js/generators.js', root));
+  const { words } = await import(new URL('js/numwords.js', root));
+  function hablado(isl) {
+    const di = partes => partes.forEach(([t, l]) => add(t, l));
+    const una = q => {
+      di(diPregunta(q)); di(diExplicacion(q));
+      if (q.hint) di(diPista(q, q.hint, isl.names));
+      const textos = [...(q.t === 'tf' ? ['Sí', 'No'] : []), q.a, ...(q.o || []), ...(q.fixed || []), ...(q.t === 'order' ? [...q.a, ...(q.x || [])] : []), ...(q.p || []).flat(), ...(q.g || []).flatMap(([n, l]) => [n, ...l])].filter(x => typeof x === 'string');
+      for (const t of textos) di(diOpcion(q, t, isl.names));
+      // Las pistas de unir y clasificar nombran las tarjetas aunque leerlas sea el ejercicio
+      if (['match', 'sort'].includes(q.t)) for (const t of textos) di(trozos(isl.names?.[t] || t));
+    };
+    for (let n = 0; n <= 100; n++) add(words(n));
+    for (const l of isl.levels) {
+      if (l.reading) di(diLectura(l.reading));
+      (l.items || []).forEach(una);
+      for (const g of l.gen || []) generate({ ...g, n: 3000 }).forEach(una); // tantas que salen todas las frases posibles
+    }
+  }
   for (const ref of m.islands) {
     const isl = read(ref.file);
     for (const l of isl.levels) {
@@ -55,9 +76,11 @@ export async function reunirTextos(carpeta, nombre = null) {
         if (it.enSide && it.p) for (const pr of it.p) add(pr[it.enSide === 'L' ? 0 : 1], 'en');
       }
     }
+    if (tema.habla) hablado(isl);
     // Aviso de premio bloqueado (debe coincidir con app.js y lockReason de avatar.js)
     for (const it of read(m.avatar).frames) if (it.unlock?.medal === ref.id || it.unlock?.medal === isl.id) add(`Este premio se consigue así: Conquista ${isl.name}.`);
   }
+  if (tema.habla) for (const t of [...PISTAS_FIJAS.flatMap(x => trozos(x)).map(([x]) => x), ...Object.values(FRASES)]) add(t);
   for (const it of [...read(m.avatar).frames, ...read(m.avatar).pets]) if (it.unlock?.trophies) add(`Este premio se consigue así: Consigue ${it.unlock.trophies} trofeos.`);
   return texts;
 }

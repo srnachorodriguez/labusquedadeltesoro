@@ -1,0 +1,20 @@
+/* Aspecto propio de 1º (castillo encantado): azul real, piedra clara y oro. Se carga después de app.css. */
+[data-curso="1"] .mapbox{background:#9ed4ee}
+[data-curso="1"] .wake-p{fill:#fff3b0}
+:root[data-curso="1"]{
+  --sea:#4f9fd8;--sea2:#2c5fb8;--sea3:#9ed4ee;--deep:#1b3a78;
+  --parch:#fffaf0;--parch2:#f3e6cc;--parch-line:#dcc7a0;--parch-hi:#ffffff;
+  --wood:#3a6bc4;--wood2:#274e9c;--wood3:#17326b;--wood-hi:#7fa6ea;--wood-txt:#fff9ea;
+  --ink:#1f2b4d;--ink2:#55618a;--soft:#e8effc;
+  --shadow:rgba(20,35,80,.28);--overlay:rgba(12,24,60,.68);
+  --waves:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='140'%3E%3Cg fill='%23fff' opacity='.35'%3E%3Cellipse cx='50' cy='40' rx='30' ry='10'/%3E%3Cellipse cx='68' cy='33' rx='18' ry='11'/%3E%3Cellipse cx='150' cy='104' rx='26' ry='9'/%3E%3Cellipse cx='136' cy='98' rx='15' ry='9'/%3E%3C/g%3E%3C/svg%3E");
+}
+:root[data-curso="1"][data-theme=dark]{
+  --sea:#1d3c70;--sea2:#12264d;--sea3:#2c5288;--deep:#0a1530;
+  --parch:#22304f;--parch2:#1a2541;--parch-line:#3a4d7c;--parch-hi:#2b3b61;
+  --wood:#2b4f94;--wood2:#1c3669;--wood3:#0f1f42;--wood-hi:#4a74c0;
+  --ink:#eef3ff;--ink2:#b7c5e8;--soft:#2b3b61;--shadow:rgba(0,0,0,.45);
+}
+:root[data-curso="1"][data-theme=soft]{
+  --sea:#a3c8e2;--sea2:#7fa3cf;--sea3:#c9e2f0;--deep:#54709f;--parch:#fdfaf3;--parch2:#f3ebdb;
+}
