@@ -35,6 +35,26 @@ const parada = D => `      <a class="card ccard" style="--c:${D.color}" href="${
       </a>
 `;
 
+// La portada cambia entre los diseños de las apps: cada una necesita sus dibujos y su bloque .temaN en docs/portada.css
+const estilos = readFileSync(docs('portada.css'), 'utf8');
+for (const D of lista) {
+  const falta = [`img/portada${D.curso}-ancha.webp`, `img/portada${D.curso}-alta.webp`].filter(f => !existsSync(docs(f)));
+  if (!estilos.includes(`.tema${D.curso}{`)) falta.push(`el bloque .tema${D.curso} de portada.css`);
+  if (falta.length) { console.error(`❌ Portada: al curso ${D.curso} le falta ${falta.join(', ')} (en docs/)`); process.exit(1); }
+}
+const escena = (D, i) => {
+  const dato = i ? 'data-' : ''; // solo se descarga de entrada el primer diseño
+  return `<picture class="fondo${i ? '' : ' ver'}" data-curso="${D.curso}" data-color="${D.color}">
+  <source media="(max-width:860px)" ${dato}srcset="img/portada${D.curso}-alta.webp">
+  <img ${dato}src="img/portada${D.curso}-ancha.webp" alt=""${i ? '' : ' fetchpriority="high"'} decoding="async">
+</picture>
+`;
+};
+const mandos = `<div class="mandos" role="group" aria-label="Diseño de la portada" hidden>
+${lista.map((D, i) => `  <button type="button" data-tema="${D.curso}" aria-pressed="${!i}" aria-label="Ver el diseño de ${D.curso}º">${D.curso}º</button>\n`).join('')}  <button type="button" class="pausa"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="alto" fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="ir" fill="currentColor" d="M7 4l13 8-13 8z"/></svg></button>
+</div>
+`;
+
 /** Cambia lo que hay entre la marca de inicio y la de fin; si la página no la tiene, avisa. */
 function poner(html, pagina, ini, fin, nuevo) {
   const a = html.indexOf(ini), b = html.indexOf(fin, a);
@@ -47,7 +67,10 @@ for (const [pagina, D] of [['index.html', null], ...lista.map(D => [D.pagina.arc
   let html = poner(antes, pagina, '<!-- auto:cursos -->', '<!-- /auto -->', texto);
   html = poner(html, pagina, '<!-- auto:tarjetas -->\n', '      <!-- /auto -->', lista.map(x => D ? tarjeta(x, D) : parada(x)).join(''));
   if (D) html = poner(html, pagina, '  // auto:descarga\n', '  // /auto', `  const APK_URL = '${D.apkUrl || D.apk}';\n  const VERSION = '${D.version.nombre}';\n`);
-  else html = html
+  else html = [['escenas', lista.map(escena).join('')], ['mandos', mandos]]
+    .reduce((h, [marca, nuevo]) => poner(h, pagina, `<!-- auto:${marca} -->\n`, '<!-- /auto -->', nuevo), html)
+    .replace(/<body class="general[^"]*">/, `<body class="general tema${lista[0].curso}">`)
+    .replace(/(<meta name="theme-color" content=")[^"]*/, `$1${lista[0].color}`)
     .replace(/<title>.*?<\/title>/, `<title>La Búsqueda del Tesoro · Apps educativas gratis para ${texto} (Android y iPhone)</title>`)
     .replace(/(<meta name="description" content=")[^"]*/, `$1Apps educativas para niños y niñas de ${texto} con el currículo de Andalucía. ${lista.map(x => `${x.curso}º: ${x.pagina.resumen}`).join(' ')} Gratis, sin anuncios y sin internet. Para Android y iPhone.`);
   if (html !== antes) writeFileSync(docs(pagina), html);

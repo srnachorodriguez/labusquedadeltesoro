@@ -2,7 +2,7 @@
 
 Esta carpeta es la web de La Búsqueda del Tesoro, lista para GitHub Pages:
 
-- `index.html`: portada con todos los cursos. Su diseño (`portada.css`, sobre las piezas de `estilo.css`) no depende de la temática de ninguno. Ilustraciones: `img/portada-ancha.webp`, `img/portada-alta.webp` (móvil) e `img/icono-general.webp`.
+- `index.html`: portada con todos los cursos. Su diseño (`portada.css`, sobre las piezas de `estilo.css`) va cambiando solo entre los de las apps publicadas. Cada curso necesita sus dibujos `img/portadaN-ancha.webp` (1920 × 1080) e `img/portadaN-alta.webp` (móvil, 1000 × 2229) y su bloque `.temaN` en `portada.css`; `tools/portada.mjs` lo comprueba y los añade. El icono es `img/icono-general.webp`. `img/portada-ancha.webp` y `img/portada-alta.webp` son el valle de la primera portada, que ya no se muestra.
 - `segundo.html` y `cuarto.html`: la página de cada curso, con descarga, guía de instalación, preguntas y donación. Su diseño está en `estilo.css`.
 - `jugar/` (2º) y `jugar4/` (4º): las apps para iPhone y navegador. `jugar2/` solo redirige a `jugar/`, que no se mueve para que nadie pierda su partida ni su icono.
 - `amigo.html`: página a la que apuntan los enlaces de "Compartir por WhatsApp".

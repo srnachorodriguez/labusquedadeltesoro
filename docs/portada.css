@@ -1,48 +1,74 @@
-/* Portada general de la web: el valle del tesoro. Usa las piezas de estilo.css (tarjetas, botones, barra) con sus
-   propios colores, sin la temática de ningún curso. El color de cada tarjeta sale de cursos/N/curso.json. */
-html{background:#4f8a2c}
-body.general{--ink:#40230d;--ink2:#6b4a2a;--wood:#c98f1d;--wood3:#7a4a0c;--deep:#2c5a18; background:none}
-.general main{padding:1px 0 48px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='170' fill='none' stroke-linecap='round'%3E%3Cg stroke='%23376b1f' stroke-width='3' opacity='.28'%3E%3Cpath d='M24 60q-1-11-7-17M29 60q1-13 5-20M34 60q4-8 10-11M150 140q-1-11-7-17M155 140q1-13 5-20M160 140q4-8 10-11'/%3E%3C/g%3E%3Cg fill='%23fff' opacity='.42'%3E%3Ccircle cx='118' cy='32' r='4'/%3E%3Ccircle cx='126' cy='38' r='4'/%3E%3Ccircle cx='123' cy='47' r='4'/%3E%3Ccircle cx='113' cy='47' r='4'/%3E%3Ccircle cx='110' cy='38' r='4'/%3E%3C/g%3E%3Ccircle cx='118' cy='40.5' r='3.5' fill='%23ffcf3a' opacity='.7'/%3E%3C/svg%3E") 0 -36px,linear-gradient(180deg,#8dbb45 0,#79ac3c 700px,#4f8a2c 100%)}
+/* Portada general de la web: va cambiando entre los diseños de las apps publicadas. Usa las piezas de estilo.css
+   (tarjetas, botones, barra). Cada curso tiene aquí su bloque .temaN con los colores, y sus dos dibujos en
+   img/portadaN-ancha.webp y img/portadaN-alta.webp. El color de cada tarjeta sale de cursos/N/curso.json. */
 
-/* Escena: la ilustración de fondo con la barra y el título en el cielo */
-.escena{position:relative;height:clamp(600px,56.25vw,920px);padding-top:10px;background:#bfe2eb}
-.valle{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.escena::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:90px;background:linear-gradient(rgba(141,187,69,0),#8dbb45)}
-.escena .top{position:relative;padding:4px 0}
-.general .bar{background:linear-gradient(#7cc243,#4f9a2b 55%,#3c7d20);color:#fff;border-color:#2c5a18;
-  box-shadow:inset 0 2px 0 rgba(255,255,255,.45),inset 0 0 0 3px #ffcf3a,0 5px 0 #2c5a18,0 10px 18px rgba(30,60,10,.3);padding:9px 14px 9px 10px}
-.general .bar img{border-radius:16px;border:3px solid #ffcf3a;box-shadow:0 0 0 2px #2c5a18}
-.general .bar b{text-shadow:0 2px 0 #2c5a18}
-.general .bar small{color:#fff3bf;text-shadow:0 1px 0 #2c5a18}
-.general .bar nav a{color:#fff;text-shadow:0 2px 0 #2c5a18}
-/* El texto empieza a la derecha de los lápices del dibujo */
-.titulo{position:relative;z-index:1;width:auto;margin:0 24px 0 max(15.5vw,(100vw - 1080px)/2);padding-top:clamp(22px,3.4vw,58px)}
-.titulo h1{max-width:9.5em;font-size:clamp(44px,6.4vw,92px);font-weight:700;line-height:.98;color:#8a3d10;
-  text-shadow:0 0 1px #fff,3px 0 0 #fff,-3px 0 0 #fff,0 3px 0 #fff,0 -3px 0 #fff,2px 2px 0 #fff,-2px 2px 0 #fff,2px -2px 0 #fff,-2px -2px 0 #fff,0 7px 0 rgba(122,74,12,.35)}
-.titulo p{max-width:23em;margin:clamp(14px,1.5vw,24px) 0;font-weight:800;font-size:clamp(18px,1.75vw,25px);line-height:1.35;color:#40230d}
+/* Registrados como color para que el paso de un diseño a otro sea suave */
+@property --b1{syntax:"<color>";inherits:true;initial-value:#2f9fdc}
+@property --b2{syntax:"<color>";inherits:true;initial-value:#1679b8}
+@property --b3{syntax:"<color>";inherits:true;initial-value:#0d5a92}
+@property --borde{syntax:"<color>";inherits:true;initial-value:#0a3f73}
+@property --s1{syntax:"<color>";inherits:true;initial-value:#2ba3c9}
+@property --s2{syntax:"<color>";inherits:true;initial-value:#1c80b4}
+@property --s3{syntax:"<color>";inherits:true;initial-value:#0f5f9e}
+@property --letra{syntax:"<color>";inherits:true;initial-value:#ffffff}
+
+/* 2º: el mar de los piratas */
+.tema2{--b1:#2f9fdc;--b2:#1679b8;--b3:#0d5a92;--borde:#0a3f73;--s1:#2ba3c9;--s2:#1c80b4;--s3:#0f5f9e;--letra:#fff;
+  --dibujo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='130'%3E%3Cg fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' opacity='.2'%3E%3Cpath d='M16 30q13-10 26 0t26 0'/%3E%3Cpath d='M128 92q13-10 26 0t26 0'/%3E%3C/g%3E%3C/svg%3E")}
+/* 4º: el espacio */
+.tema4{--b1:#6a5cc8;--b2:#43359a;--b3:#2a206b;--borde:#17123f;--s1:#1b1b4e;--s2:#2b2f7a;--s3:#0d0e2e;--letra:#ffdf73;
+  --dibujo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='170'%3E%3Cg fill='%23fff'%3E%3Ccircle cx='18' cy='26' r='1.8' opacity='.7'/%3E%3Ccircle cx='112' cy='16' r='1.3' opacity='.5'/%3E%3Ccircle cx='182' cy='74' r='2' opacity='.75'/%3E%3Ccircle cx='70' cy='108' r='1.4' opacity='.55'/%3E%3Ccircle cx='146' cy='150' r='1.6' opacity='.6'/%3E%3Cpath d='M84 48l3 8 8 3-8 3-3 8-3-8-8-3 8-3z' opacity='.5'/%3E%3C/g%3E%3C/svg%3E")}
+
+body.general{--ink:#40230d;--ink2:#6b4a2a;--wood:#c98f1d;--wood3:#7a4a0c;--deep:var(--borde);background:var(--s3);
+  transition:--b1 1.2s,--b2 1.2s,--b3 1.2s,--borde 1.2s,--s1 1.2s,--s2 1.2s,--s3 1.2s,--letra 1.2s}
+.general main{padding:1px 0 48px;background:var(--dibujo),linear-gradient(180deg,var(--s1) 0,var(--s2) 700px,var(--s3) 100%)}
+
+/* Escena: los dibujos, uno encima de otro, con la barra y el título en la parte despejada */
+.escena{position:relative;height:clamp(600px,56.25vw,920px);padding-top:10px;background:var(--s1);overflow:hidden}
+.fondo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.2s,visibility 1.2s}
+.fondo.ver{opacity:1;visibility:visible}
+.fondo img{display:block;width:100%;height:100%;object-fit:cover;object-position:100% 50%}
+.escena::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:90px;background:linear-gradient(transparent,var(--s1));pointer-events:none}
+.escena .top{position:relative;z-index:1;padding:4px 0}
+.general .bar{background:linear-gradient(var(--b1),var(--b2) 55%,var(--b3));color:#fff;border-color:var(--borde);
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.4),inset 0 0 0 3px #ffcf3a,0 5px 0 var(--borde),0 10px 18px rgba(5,15,50,.35);padding:9px 14px 9px 10px}
+.general .bar img{border-radius:16px;border:3px solid #ffcf3a;box-shadow:0 0 0 2px var(--borde)}
+.general .bar b{text-shadow:0 2px 0 var(--borde)}
+.general .bar small{color:#fff3bf;text-shadow:0 1px 0 var(--borde)}
+.general .bar nav a{color:#fff;text-shadow:0 2px 0 var(--borde)}
+.titulo{position:relative;z-index:1;width:auto;margin:0 24px 0 max(24px,(100vw - 1080px)/2);padding-top:clamp(22px,3.4vw,58px)}
+.titulo h1{max-width:9.5em;font-size:clamp(44px,6vw,88px);font-weight:700;line-height:1;color:var(--letra);
+  text-shadow:3px 0 0 var(--borde),-3px 0 0 var(--borde),0 3px 0 var(--borde),0 -3px 0 var(--borde),2px 2px 0 var(--borde),-2px 2px 0 var(--borde),2px -2px 0 var(--borde),-2px -2px 0 var(--borde),0 8px 0 var(--borde),0 14px 22px rgba(5,15,50,.4)}
+.titulo p{max-width:21em;margin:clamp(18px,1.8vw,28px) 0;font-weight:800;font-size:clamp(18px,1.7vw,24px);line-height:1.35;color:#fff;text-shadow:0 2px 0 var(--borde),0 0 10px var(--borde)}
+
+/* Mandos: elegir un diseño o parar el cambio */
+.mandos{position:absolute;z-index:2;left:max(24px,(100vw - 1080px)/2);bottom:34px;display:flex;gap:8px;align-items:center}
+.mandos[hidden]{display:none}
+.mandos button{display:grid;place-items:center;min-width:48px;height:44px;padding:0 12px;border:3px solid #ffcf3a;border-radius:99px;background:var(--b3);color:#fff;font:600 18px Fredoka,sans-serif;cursor:pointer}
+.mandos [aria-pressed=true]{background:#ffcf3a;color:#40230d}
+.mandos button:focus-visible{outline:4px solid #fff;outline-offset:2px}
+.mandos svg{width:20px;height:20px}
+.mandos .pausa:not(.parado) .ir,.mandos .pausa.parado .alto{display:none}
+
 @media (max-width:860px){
-  .escena{height:min(177.8vw,1080px)}
-  .valle{object-position:50% 0}
+  .escena{height:min(220vw,1240px)}
+  .fondo img{object-position:50% 0}
   .titulo{margin:0 14px;padding-top:clamp(18px,5vw,60px);text-align:center}
   .titulo h1{margin:0 auto;font-size:clamp(38px,11.4vw,88px)}
-  .titulo p{margin:12px auto 16px;font-size:clamp(17px,3.2vw,24px)}
+  .titulo p{margin:14px auto 16px;font-size:clamp(17px,3.2vw,24px)}
+  .mandos{left:0;right:0;justify-content:center;bottom:22px}
 }
-/* En el móvil el cielo se alarga un poco para que el botón no tape el cofre */
-@media (max-width:480px){
-  .escena{height:calc(177.8vw + 70px)}
-  .valle{top:auto;bottom:0;height:177.8vw}
-  .titulo p{margin:8px auto 12px}
-  .titulo .btn{min-height:58px}
-}
-
+@media (min-width:481px) and (max-width:860px){.fondo img{object-position:50% 35%}}
+@media (max-width:480px){.titulo p{margin:10px auto 12px}.titulo .btn{min-height:58px}}
 @media (max-width:360px){.titulo p{font-size:15.5px}.titulo .btn{min-height:50px;font-size:20px}}
+@media (prefers-reduced-motion:reduce){body.general,.fondo{transition:none}}
 
 /* Cursos: tarjetas grandes, cada una con el color de su app */
-.rotulo,.general .card h2.rotulo{margin:0 0 26px;text-align:center;font-size:clamp(30px,5vw,46px);font-weight:700;color:#fff;text-shadow:0 3px 0 #2c5a18,0 6px 14px rgba(20,50,5,.35)}
+.rotulo,.general .card h2.rotulo{margin:0 0 26px;text-align:center;font-size:clamp(30px,5vw,46px);font-weight:700;color:#fff;text-shadow:0 3px 0 var(--borde),0 6px 14px rgba(5,15,50,.35)}
 .general section.cursos{margin:24px auto 56px;scroll-margin-top:20px}
 .general .ccards{grid-template-columns:repeat(2,1fr);gap:30px 26px}
 .general .ccard{--c2:var(--c);grid-template-columns:148px 1fr;gap:22px;padding:28px 24px;border:5px solid var(--c);
-  box-shadow:inset 0 0 0 3px #ffcf3a,inset 0 -14px 30px rgba(170,110,40,.14),0 7px 0 var(--c2),0 16px 26px rgba(20,50,5,.32);transition:transform .15s}
+  box-shadow:inset 0 0 0 3px #ffcf3a,inset 0 -14px 30px rgba(170,110,40,.14),0 7px 0 var(--c2),0 16px 26px rgba(5,15,50,.32);transition:transform .15s}
 @supports (color:color-mix(in srgb,red,blue)){.general .ccard{--c2:color-mix(in srgb,var(--c) 66%,#0a0a1c)}}
 .general .ccard:hover{transform:translateY(-4px)}
 .general .ccard img{width:148px;height:148px;border-radius:32px;border:5px solid #ffcf3a;box-shadow:0 0 0 3px var(--c2),0 7px 0 3px var(--c2)}
@@ -50,8 +76,8 @@ body.general{--ink:#40230d;--ink2:#6b4a2a;--wood:#c98f1d;--wood3:#7a4a0c;--deep:
 .general .ccard h2{font-size:clamp(25px,3vw,32px);color:#40230d}
 .general .ccard p{color:#5d3d20}
 .general .ccard .btn{min-height:52px;font-size:20px;color:#fff;border-color:var(--c2);background:var(--c2);text-shadow:0 2px 0 rgba(0,0,0,.3);
-  box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 rgba(0,0,0,.45),0 9px 14px rgba(20,50,5,.25)}
-@supports (color:color-mix(in srgb,red,blue)){.general .ccard .btn{background:linear-gradient(color-mix(in srgb,var(--c) 88%,#fff),color-mix(in srgb,var(--c) 84%,#0a0a1c));box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 var(--c2),0 9px 14px rgba(20,50,5,.25)}}
+  box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 rgba(0,0,0,.45),0 9px 14px rgba(5,15,50,.25)}
+@supports (color:color-mix(in srgb,red,blue)){.general .ccard .btn{background:linear-gradient(color-mix(in srgb,var(--c) 88%,#fff),color-mix(in srgb,var(--c) 84%,#0a0a1c));box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 var(--c2),0 9px 14px rgba(5,15,50,.25)}}
 @media (max-width:980px){.general .ccards{grid-template-columns:1fr;max-width:640px;margin:0 auto}}
 @media (max-width:480px){.general .ccard{grid-template-columns:104px 1fr;gap:16px;padding:24px 16px}.general .ccard img{width:104px;height:104px;border-radius:24px}.general .ccard .tag{font-size:17px;padding:2px 12px}}
 @media (prefers-reduced-motion:reduce){.general .ccard{transition:none}}

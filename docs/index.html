@@ -23,18 +23,24 @@
 <meta property="og:site_name" content="La Búsqueda del Tesoro">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://labusquedadeltesoro.com/">
-<meta name="theme-color" content="#bfe3ee">
+<meta name="theme-color" content="#1f9ad8">
 <link rel="icon" href="img/favicon-general.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon-general.png">
 <link rel="stylesheet" href="estilo.css">
 <link rel="stylesheet" href="portada.css">
 </head>
-<body class="general">
+<body class="general tema2">
 <div class="escena">
-<picture>
-  <source media="(max-width:860px)" srcset="img/portada-alta.webp" width="1000" height="1778">
-  <img class="valle" src="img/portada-ancha.webp" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+<!-- auto:escenas -->
+<picture class="fondo ver" data-curso="2" data-color="#1f9ad8">
+  <source media="(max-width:860px)" srcset="img/portada2-alta.webp">
+  <img src="img/portada2-ancha.webp" alt="" fetchpriority="high" decoding="async">
 </picture>
+<picture class="fondo" data-curso="4" data-color="#2b2f7a">
+  <source media="(max-width:860px)" data-srcset="img/portada4-alta.webp">
+  <img data-src="img/portada4-ancha.webp" alt="" decoding="async">
+</picture>
+<!-- /auto -->
 <header class="top">
   <div class="wrap bar">
     <img src="img/icono-general.webp" alt="">
@@ -48,6 +54,13 @@
   <p>Apps gratis para aprender jugando, con el currículo de Primaria de Andalucía.</p>
   <a class="btn pri big" href="#cursos">Elegir curso</a>
 </div>
+<!-- auto:mandos -->
+<div class="mandos" role="group" aria-label="Diseño de la portada" hidden>
+  <button type="button" data-tema="2" aria-pressed="true" aria-label="Ver el diseño de 2º">2º</button>
+  <button type="button" data-tema="4" aria-pressed="false" aria-label="Ver el diseño de 4º">4º</button>
+  <button type="button" class="pausa"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="alto" fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/><path class="ir" fill="currentColor" d="M7 4l13 8-13 8z"/></svg></button>
+</div>
+<!-- /auto -->
 </div>
 
 <main>
@@ -103,6 +116,50 @@
 </footer>
 </main>
 <a class="arriba" id="arriba" href="#" aria-label="Ir arriba del todo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12z"/></svg></a>
+<script>
+  // La portada va cambiando entre los diseños de las apps publicadas (los pone tools/portada.mjs)
+  (function () {
+    var CADA = 8000; // milisegundos que se ve cada diseño
+    var escena = document.querySelector('.escena'), fondos = [].slice.call(escena.querySelectorAll('.fondo'));
+    var botones = [].slice.call(document.querySelectorAll('.mandos [data-tema]')), pausa = document.querySelector('.mandos .pausa');
+    var color = document.querySelector('meta[name=theme-color]');
+    var actual = 0, parado = matchMedia('(prefers-reduced-motion:reduce)').matches, visible = true, reloj = 0, pedido = 0;
+    if (fondos.length < 2) return;
+    document.querySelector('.mandos').hidden = false;
+
+    // Las imágenes de los demás diseños no se descargan hasta que hacen falta
+    function cargar(k) {
+      var img = fondos[k].querySelector('img'), src = fondos[k].querySelector('source');
+      if (img.dataset.src) { src.srcset = src.dataset.srcset; img.src = img.dataset.src; delete img.dataset.src; }
+      return img.decode ? img.decode() : Promise.resolve();
+    }
+    function programar() {
+      clearTimeout(reloj);
+      if (!parado && visible && !document.hidden) reloj = setTimeout(function () { ver((actual + 1) % fondos.length); }, CADA);
+    }
+    function ver(k) {
+      var este = ++pedido;
+      cargar(k).then(function () {
+        if (este !== pedido) return;
+        document.body.classList.replace('tema' + fondos[actual].dataset.curso, 'tema' + fondos[k].dataset.curso);
+        fondos.forEach(function (f, i) { f.classList.toggle('ver', i === k); });
+        botones.forEach(function (b, i) { b.setAttribute('aria-pressed', i === k); });
+        color.content = fondos[k].dataset.color;
+        actual = k;
+      }).catch(function () {}).then(programar); // si una imagen no carga, se queda el diseño que había
+    }
+    function pintarPausa() {
+      pausa.classList.toggle('parado', parado);
+      pausa.setAttribute('aria-label', parado ? 'Volver a cambiar de diseño automáticamente' : 'Parar el cambio de diseño');
+    }
+    botones.forEach(function (b, i) { b.addEventListener('click', function () { parado = true; pintarPausa(); ver(i); }); });
+    pausa.addEventListener('click', function () { parado = !parado; pintarPausa(); if (parado) programar(); else ver((actual + 1) % fondos.length); });
+    document.addEventListener('visibilitychange', programar);
+    // Al bajar a leer, el diseño se queda quieto
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; programar(); }, { threshold: .25 }).observe(escena);
+    pintarPausa(); programar();
+  })();
+</script>
 <script>
   (function () {
     var b = document.getElementById('arriba');
