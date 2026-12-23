@@ -49,8 +49,7 @@ ${de(/<link rel="apple-touch-icon"[^>]*>/)}
 ${de(/<body[^>]*>/)}
 <header class="top">
   <div class="wrap bar">
-    <img src="${D.pagina.icono}" alt="">
-    <b>La Búsqueda del Tesoro<small>${D.curso}º de Primaria</small></b>
+    <a class="marca" href="./" title="Ir al inicio"><img src="${D.pagina.icono}" alt=""><b>La Búsqueda del Tesoro<small>${D.curso}º de Primaria</small></b></a>
     <nav>${A.map(a => `<a href="#${a.id}">${esc(a.nombre)}</a>`).join('')}</nav>
   </div>
 </header>

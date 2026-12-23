@@ -26,7 +26,7 @@ const aviso = D => D.pagina.nueva ? `<span class="nuevo">¡Nueva${D.version.nomb
 
 // En las demás páginas solo va una fila de botones, para que la app elegida quede arriba del todo
 const selector = actual => `<nav class="wrap cursel" aria-label="Elegir curso">
-  <span>Curso:</span>
+${actual ? `  <a class="inicio" href="./" aria-label="Inicio: todos los cursos"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3l10 9h-3v8h-5v-6h-4v6H5v-8H2z"/></svg><span>Inicio</span></a>\n` : ''}  <span>Curso:</span>
 ${lista.map(D => `  <a href="${D.pagina.archivo}" style="--c:${D.color}"${D === actual ? ' aria-current="page"' : ''} aria-label="${D.curso}º de Primaria"><img src="${D.pagina.icono}" alt="">${D.curso}º</a>\n`).join('')}</nav>
 `;
 
