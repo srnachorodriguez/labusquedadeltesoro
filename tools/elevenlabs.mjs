@@ -18,6 +18,7 @@
 //               Abre build/comparar-voces-N/index.html para oírlas (no toca las voces del curso).
 //   --repetir   Archivo JSON con las claves de los audios que hay que grabar otra vez (se va vaciando según se graban, así que
 //               si se corta se vuelve a lanzar el mismo comando). El audio anterior se conserva hasta tener el nuevo.
+//   --tomas N   Con --repetir: graba N veces cada audio de la lista en build/tomas-voz-N/ para elegir la mejor (no toca las voces del curso).
 //   --dry       Solo cuenta textos y caracteres: no llama a la API ni copia nada.
 //
 // Los MP3 se guardan en www/audio/ (o cursos/N/audio/) y el índice en clips.json de esa carpeta.
@@ -167,6 +168,22 @@ if (has('--muestra')) {
 <style>body{font:18px system-ui;margin:24px;max-width:900px}td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}</style>
 <h1>Muestra de voz</h1><table>${filas.join('\n')}</table></html>`);
   console.log(`Muestra lista: abre ${join(dir, 'index.html')} (${lista.reduce((s, t) => s + t.text.length, 0)} caracteres).`);
+  process.exit(0);
+}
+
+if (opt('--tomas')) {
+  const dir = join(repo, 'build', `tomas-voz-${CURSO}`); mkdirSync(dir, { recursive: true });
+  for (const [k, { text, lang }] of todo) {
+    for (let i = 1; i <= +opt('--tomas'); i++) {
+      const f = join(dir, `${lang}-${k}-${i}.mp3`);
+      if (existsSync(f)) continue;
+      const r = await grabar(text, lang);
+      if (!r.ok) { console.error(`Error ${r.status}: ${await r.text()}`); process.exit(1); }
+      writeFileSync(f, Buffer.from(await r.arrayBuffer()));
+    }
+    console.log(`  ${text}`);
+  }
+  console.log(`Listo: tomas guardadas en ${dir}.`);
   process.exit(0);
 }
 
