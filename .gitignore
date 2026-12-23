@@ -18,5 +18,5 @@ android/keystore.properties
 build/
 
 
-# Originales de Gemini para 4º (las versiones listas para la app están en cursos/4/img)
-img4/
+# Originales de Gemini de cada curso (las versiones listas para la app están en cursos/N/img)
+img[1-9]/
