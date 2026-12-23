@@ -12,6 +12,9 @@
 @property --s3{syntax:"<color>";inherits:true;initial-value:#0f5f9e}
 @property --letra{syntax:"<color>";inherits:true;initial-value:#ffffff}
 
+/* 1º: el reino encantado */
+.tema1{--b1:#4a83dc;--b2:#2c5fb8;--b3:#234c98;--borde:#142f63;--s1:#96b95a;--s2:#5d9a4c;--s3:#2f6f45;--letra:#fff;
+  --dibujo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='150'%3E%3Cg fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' opacity='.2'%3E%3Cpath d='M30 44q2-12-4-18M36 44q0-14 2-22M42 44q0-10 6-16'/%3E%3Cpath d='M156 118q2-12-4-18M162 118q0-14 2-22M168 118q0-10 6-16'/%3E%3C/g%3E%3Cg fill='%23fff' opacity='.28'%3E%3Ccircle cx='98' cy='92' r='3'/%3E%3Ccircle cx='106' cy='92' r='3'/%3E%3Ccircle cx='102' cy='87' r='3'/%3E%3Ccircle cx='102' cy='97' r='3'/%3E%3Ccircle cx='206' cy='36' r='3'/%3E%3Ccircle cx='214' cy='36' r='3'/%3E%3Ccircle cx='210' cy='31' r='3'/%3E%3Ccircle cx='210' cy='41' r='3'/%3E%3C/g%3E%3C/svg%3E")}
 /* 2º: el mar de los piratas */
 .tema2{--b1:#2f9fdc;--b2:#1679b8;--b3:#0d5a92;--borde:#0a3f73;--s1:#2ba3c9;--s2:#1c80b4;--s3:#0f5f9e;--letra:#fff;
   --dibujo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='130'%3E%3Cg fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' opacity='.2'%3E%3Cpath d='M16 30q13-10 26 0t26 0'/%3E%3Cpath d='M128 92q13-10 26 0t26 0'/%3E%3C/g%3E%3C/svg%3E")}
@@ -78,6 +81,7 @@ body.general{--ink:#40230d;--ink2:#6b4a2a;--wood:#c98f1d;--wood3:#7a4a0c;--deep:
 .general .ccard .btn{min-height:52px;font-size:20px;color:#fff;border-color:var(--c2);background:var(--c2);text-shadow:0 2px 0 rgba(0,0,0,.3);
   box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 rgba(0,0,0,.45),0 9px 14px rgba(5,15,50,.25)}
 @supports (color:color-mix(in srgb,red,blue)){.general .ccard .btn{background:linear-gradient(color-mix(in srgb,var(--c) 88%,#fff),color-mix(in srgb,var(--c) 84%,#0a0a1c));box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 5px 0 var(--c2),0 9px 14px rgba(5,15,50,.25)}}
+@media (min-width:981px){.general .ccards .ccard:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 13px)}} /* si son impares, la última va centrada */
 @media (max-width:980px){.general .ccards{grid-template-columns:1fr;max-width:640px;margin:0 auto}}
 @media (max-width:480px){.general .ccard{grid-template-columns:104px 1fr;gap:16px;padding:24px 16px}.general .ccard img{width:104px;height:104px;border-radius:24px}.general .ccard .tag{font-size:17px;padding:2px 12px}}
 @media (prefers-reduced-motion:reduce){.general .ccard{transition:none}}

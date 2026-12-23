@@ -3,17 +3,17 @@
 Esta carpeta es la web de La Búsqueda del Tesoro, lista para GitHub Pages:
 
 - `index.html`: portada con todos los cursos. Su diseño (`portada.css`, sobre las piezas de `estilo.css`) va cambiando solo entre los de las apps publicadas. Cada curso necesita sus dibujos `img/portadaN-ancha.webp` (1920 × 1080) e `img/portadaN-alta.webp` (móvil, 1000 × 2229) y su bloque `.temaN` en `portada.css`; `tools/portada.mjs` lo comprueba y los añade. El icono es `img/icono-general.webp`. `img/portada-ancha.webp` y `img/portada-alta.webp` son el valle de la primera portada, que ya no se muestra.
-- `segundo.html` y `cuarto.html`: la página de cada curso, con descarga, guía de instalación, preguntas y donación. Su diseño está en `estilo.css`.
-- `jugar/` (2º) y `jugar4/` (4º): las apps para iPhone y navegador. `jugar2/` solo redirige a `jugar/`, que no se mueve para que nadie pierda su partida ni su icono.
-- `amigo.html`: página a la que apuntan los enlaces de "Compartir por WhatsApp".
-- `privacidad.html`: política de privacidad.
+- `primero.html`, `segundo.html` y `cuarto.html`: la página de cada curso, con descarga, guía de instalación, preguntas y donación. Su diseño está en `estilo.css`.
+- `jugar1/` (1º), `jugar/` (2º) y `jugar4/` (4º): las apps para iPhone y navegador. `jugar2/` solo redirige a `jugar/`, que no se mueve para que nadie pierda su partida ni su icono.
+- `amigo.html` (y `amigo1.html`, `amigo4.html`): página a la que apuntan los enlaces de "Compartir por WhatsApp".
+- `privacidad.html` (y `privacidad1.html`, `privacidad4.html`): política de privacidad.
 - `la-busqueda-del-tesoro.apk`: la copia el script `tools/instalar-android.ps1` cada vez que compila.
 
 Las siete preguntas que salen a la vez en la portada y en cada curso (gratis, seguridad, Google Play, móviles, internet, hermanos y datos) se escriben una sola vez en `tools/preguntas.mjs`; `npm run portada` las copia a todas las páginas. La página de un curso nuevo necesita sus marcas `auto:pregunta-…`, y su `curso.json`, el archivo de privacidad en `pagina.privacidad`. Las demás preguntas se escriben a mano en cada página.
 
 `npm run portada` (que también se lanza con `npm run web:todo`) genera además, sin tocar nada a mano:
 
-- `segundo-contenidos.html` y `cuarto-contenidos.html`: la lista de zonas y niveles de cada curso, sacada del contenido de la app (`tools/contenidos.mjs`).
+- `primero-contenidos.html`, `segundo-contenidos.html` y `cuarto-contenidos.html`: la lista de zonas y niveles de cada curso, sacada del contenido de la app (`tools/contenidos.mjs`).
 - La fila de botones para elegir curso, «Probar sin instalar» (abre `jugar/` o `jugar4/`), el tamaño del APK y el botón de WhatsApp de cada página.
 - `sitemap.xml` y los datos para buscadores (marca `auto:google`).
 

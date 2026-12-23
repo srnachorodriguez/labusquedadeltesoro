@@ -88,6 +88,10 @@ El comprobador da error si a una pregunta le falta la explicación, y avisa si h
 
 Códigos de amigo: la marca y la versión no se pueden repetir entre cursos ni cambiar en uno publicado. `TP1` es de 2º, así que 1º debe usar `TP0`. Versiones usadas: 1 y 2 (2º) y 3 (4º); libres: 4 a 7.
 
+### 1º · El tesoro encantado (castillos y dragones)
+
+Funciona igual que 4º, con lo suyo en `cursos/1/` (datos en `cursos/1/curso.json`, web en `docs/jugar1/`). Se prueba con `npm run serve1` y se compila con `tools\instalar-android.ps1 -Curso 1`. Es el único curso en el que se oyen también las preguntas, las respuestas, las pistas y las explicaciones: lo decide `www/js/habla.js`, y `tools/elevenlabs.mjs 1` graba esas mismas frases.
+
 ## Probar en el ordenador
 
 ```bash
