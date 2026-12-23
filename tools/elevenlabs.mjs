@@ -14,6 +14,8 @@
 //   --model     Modelo de ElevenLabs (por defecto eleven_multilingual_v2).
 //   --muestra   Graba solo unas pocas frases variadas en build/muestra-voz-N/ para oír cómo queda una voz antes de grabarlo todo
 //               (no toca las voces del curso).
+//   --comparar  Graba los textos que más le cuestan a la voz de tres maneras distintas, para elegir la que mejor pronuncia.
+//               Abre build/comparar-voces-N/index.html para oírlas (no toca las voces del curso).
 //   --dry       Solo cuenta textos y caracteres: no llama a la API ni copia nada.
 //
 // Los MP3 se guardan en www/audio/ (o cursos/N/audio/) y el índice en clips.json de esa carpeta.
@@ -62,11 +64,75 @@ if (DRY) process.exit(0);
 if (KEY && !KEY.startsWith('sk_')) { console.error('Esa no es la clave: las claves de ElevenLabs empiezan por sk_ y solo se ven al crearlas (Developers → API Keys → Create). Lo que has copiado parece el Id de la clave.'); process.exit(1); }
 if (!KEY || !VOICE) { console.error('Falta ELEVENLABS_API_KEY o --voice. Ejemplo: ELEVENLABS_API_KEY=xxx node tools/elevenlabs.mjs --voice ID'); process.exit(1); }
 
-const pedir = (text, lang) => fetch(`https://api.elevenlabs.io/v1/text-to-speech/${lang === 'en' ? VOICE_EN : VOICE}?output_format=mp3_44100_64`, {
+const pedir = (text, lang, extra = {}, ruta = '') => fetch(`https://api.elevenlabs.io/v1/text-to-speech/${lang === 'en' ? VOICE_EN : VOICE}${ruta}?output_format=mp3_44100_64`, {
   method: 'POST',
-  headers: { 'xi-api-key': KEY, 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
-  body: JSON.stringify({ text, model_id: MODEL, language_code: lang === 'en' ? 'en' : 'es', voice_settings: { stability: 0.55, similarity_boost: 0.75, style: 0.25, use_speaker_boost: true } })
+  headers: { 'xi-api-key': KEY, 'Content-Type': 'application/json', Accept: ruta ? 'application/json' : 'audio/mpeg' },
+  body: JSON.stringify({ text, model_id: MODEL, language_code: lang === 'en' ? 'en' : 'es', voice_settings: { stability: 0.55, similarity_boost: 0.75, style: 0.25, use_speaker_boost: true }, ...extra })
 });
+
+// Una palabra suelta («once», «quince», «sal») no le dice al modelo en qué idioma está, y a veces la lee en inglés.
+// Tres maneras de darle el idioma:
+const frase = t => { const x = t.charAt(0).toUpperCase() + t.slice(1); return /[.!?…]$/.test(x) ? x : x + '.'; };
+const MANERAS = {
+  A: { nombre: 'Con contexto', // se le cuenta lo que se acaba de decir, sin que lo diga
+    async graba(text, lang) {
+      return audioDe(await pedir(frase(text), lang, { previous_text: lang === 'en' ? 'Listen carefully to this word in English.' : 'Escucha con atención esta palabra en español.' }));
+    } },
+  B: { nombre: 'Modelo con idioma fijo', // este modelo obedece a language_code
+    async graba(text, lang) { return audioDe(await pedir(frase(text), lang, { model_id: 'eleven_flash_v2_5' })); } },
+  C: { nombre: 'Dentro de una frase', // se graba una frase entera y se recorta el final
+    async graba(text, lang) {
+      const antes = lang === 'en' ? 'Now listen carefully, and repeat after me... ' : 'Ahora escucha con atención, y repite conmigo... ';
+      const r = await pedir(antes + frase(text), lang, {}, '/with-timestamps');
+      if (!r.ok) throw new Error(`Error ${r.status}: ${await r.text()}`);
+      const { audio_base64, alignment: al } = await r.json();
+      if (!al || al.characters.length <= antes.length) throw new Error('ElevenLabs no ha devuelto los tiempos de la frase.');
+      const fin = al.character_end_times_seconds[antes.trimEnd().replace(/\.+$/, '').length - 1], ini = al.character_start_times_seconds[antes.length];
+      return recortaMp3(Buffer.from(audio_base64, 'base64'), Math.max(ini - 0.1, (fin + ini) / 2));
+    } }
+};
+async function audioDe(r) {
+  if (!r.ok) throw new Error(`Error ${r.status}: ${await r.text()}`);
+  return Buffer.from(await r.arrayBuffer());
+}
+
+/** Quita lo que suena antes de `desde` segundos. Corta entre tramas del MP3, así que no hace falta ffmpeg. */
+function recortaMp3(mp3, desde) {
+  const KBPS = [0, 32, 40, 48, 56, 64, 80, 96, 112, 128, 160, 192, 224, 256, 320], HZ = [44100, 48000, 32000];
+  let p = mp3.toString('latin1', 0, 3) === 'ID3' ? 10 + ((mp3[6] << 21) | (mp3[7] << 14) | (mp3[8] << 7) | mp3[9]) : 0, t = 0;
+  while (p + 4 < mp3.length) {
+    if (mp3[p] !== 0xff || (mp3[p + 1] & 0xfe) !== 0xfa) { p++; continue; } // MPEG-1 capa 3
+    const hz = HZ[(mp3[p + 2] >> 2) & 3], largo = Math.floor(144000 * KBPS[mp3[p + 2] >> 4] / hz) + ((mp3[p + 2] >> 1) & 1);
+    if (t >= desde) return mp3.subarray(p);
+    p += largo; t += 1152 / hz;
+  }
+  throw new Error('No se ha podido recortar el audio.');
+}
+
+if (has('--comparar')) {
+  const dificiles = ['once', 'doce', 'trece', 'quince', 'tres', 'pan', 'rana', 'cama', 'pies', 'boca', 'sal', 'ele', 'ai'].map(t => [t, 'es']).concat([['dog', 'en'], ['two', 'en']]);
+  const largas = [...texts.values()].filter(v => /Te voy a enseñar a jugar|^¡Hola! Soy Plumi, el búho del/.test(v.text)).map(v => [v.text, v.lang]);
+  const dir = join(repo, 'build', `comparar-voces-${CURSO}`); mkdirSync(dir, { recursive: true });
+  const filas = []; let n = 0;
+  for (const [text, lang] of [...dificiles, ...largas]) {
+    n++; const celdas = [];
+    for (const [letra, m] of Object.entries(MANERAS)) {
+      const f = `${String(n).padStart(2, '0')}-${letra}.mp3`;
+      try { writeFileSync(join(dir, f), await m.graba(text, lang)); celdas.push(`<td><audio controls preload="none" src="${f}"></audio></td>`); }
+      catch (e) {
+        console.error(`${letra} · «${text.slice(0, 30)}»: ${e.message}`); celdas.push('<td>No ha salido</td>');
+        if (/Error (401|429)|authentication_error|invalid_api_key|quota_exceeded/.test(e.message)) { console.error('Se para aquí: revisa la clave o los créditos y vuelve a ejecutarlo.'); process.exit(1); }
+      }
+    }
+    filas.push(`<tr><th>${text}</th>${celdas.join('')}</tr>`); console.log(`  ${n}. ${text}`);
+  }
+  writeFileSync(join(dir, 'index.html'), `<!doctype html><html lang="es"><meta charset="utf-8"><title>Comparar voces</title>
+<style>body{font:18px system-ui;margin:24px;max-width:1100px}td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}audio{width:230px}</style>
+<h1>¿Cuál pronuncia mejor?</h1><table><tr><th>Texto</th>${Object.entries(MANERAS).map(([l, m]) => `<th>${l} · ${m.nombre}</th>`).join('')}</tr>${filas.join('\n')}</table></html>`);
+  writeFileSync(join(dir, 'textos.json'), JSON.stringify([...dificiles, ...largas]));
+  console.log(`Listo. Abre ${join(dir, 'index.html')}`);
+  process.exit(0);
+}
 
 if (has('--muestra')) {
   // Un poco de todo: de lo más corto (letras, sílabas, números), que es lo más difícil para la voz, a lo más largo
