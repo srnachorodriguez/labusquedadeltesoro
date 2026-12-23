@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 1º: cielo azul, iconos de la barra del móvil claros -->
+    <bool name="fondo_oscuro">true</bool>
+</resources>

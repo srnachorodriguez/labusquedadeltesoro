@@ -12,11 +12,11 @@
       "face": "img/personajes/carla-cara.webp",
       "size": [
         440,
-        790
+        829
       ],
       "shoulder": [
-        110,
-        300
+        378,
+        365
       ]
     },
     {
@@ -25,11 +25,11 @@
       "face": "img/personajes/martin-cara.webp",
       "size": [
         440,
-        790
+        845
       ],
       "shoulder": [
-        110,
-        300
+        48,
+        372
       ]
     },
     {
@@ -38,11 +38,11 @@
       "face": "img/personajes/noa-cara.webp",
       "size": [
         440,
-        790
+        805
       ],
       "shoulder": [
-        110,
-        300
+        119,
+        378
       ]
     },
     {
@@ -51,11 +51,11 @@
       "face": "img/personajes/adam-cara.webp",
       "size": [
         440,
-        790
+        754
       ],
       "shoulder": [
-        110,
-        300
+        356,
+        332
       ]
     },
     {
@@ -67,8 +67,8 @@
         790
       ],
       "shoulder": [
-        110,
-        300
+        53,
+        352
       ]
     },
     {
@@ -77,11 +77,11 @@
       "face": "img/personajes/yusuf-cara.webp",
       "size": [
         440,
-        790
+        759
       ],
       "shoulder": [
-        110,
-        300
+        352,
+        349
       ]
     },
     {
@@ -90,11 +90,11 @@
       "face": "img/personajes/mei-cara.webp",
       "size": [
         440,
-        790
+        864
       ],
       "shoulder": [
-        110,
-        300
+        378,
+        393
       ]
     },
     {
@@ -103,11 +103,11 @@
       "face": "img/personajes/iker-cara.webp",
       "size": [
         440,
-        790
+        716
       ],
       "shoulder": [
-        110,
-        300
+        339,
+        351
       ]
     },
     {
@@ -116,11 +116,11 @@
       "face": "img/personajes/zoe-cara.webp",
       "size": [
         440,
-        790
+        745
       ],
       "shoulder": [
-        110,
-        300
+        370,
+        346
       ]
     },
     {
@@ -129,37 +129,37 @@
       "face": "img/personajes/pablo-cara.webp",
       "size": [
         440,
-        790
+        819
       ],
       "shoulder": [
-        110,
-        300
+        53,
+        344
       ]
     },
     {
-      "id": "triana",
-      "img": "img/personajes/triana.webp",
-      "face": "img/personajes/triana-cara.webp",
+      "id": "alba",
+      "img": "img/personajes/alba.webp",
+      "face": "img/personajes/alba-cara.webp",
       "size": [
         440,
-        790
+        808
       ],
       "shoulder": [
-        110,
-        300
+        370,
+        388
       ]
     },
     {
-      "id": "gael",
-      "img": "img/personajes/gael.webp",
-      "face": "img/personajes/gael-cara.webp",
+      "id": "mohamed",
+      "img": "img/personajes/mohamed.webp",
+      "face": "img/personajes/mohamed-cara.webp",
       "size": [
         440,
-        790
+        817
       ],
       "shoulder": [
-        110,
-        300
+        352,
+        404
       ]
     }
   ],
@@ -212,6 +212,12 @@
       "img": "img/premios/dragon.webp",
       "unlock": {
         "trophies": 10
+      },
+      "posa": {
+        "w": 0.32,
+        "ratio": 1.157,
+        "footX": 0.4,
+        "footY": 0.93
       }
     },
     {
@@ -220,6 +226,12 @@
       "img": "img/premios/fenix.webp",
       "unlock": {
         "trophies": 20
+      },
+      "posa": {
+        "w": 0.32,
+        "ratio": 1.25,
+        "footX": 0.36,
+        "footY": 0.93
       }
     }
   ]

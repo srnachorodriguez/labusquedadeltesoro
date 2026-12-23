@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">La Búsqueda del Tesoro (1º Primaria)</string>
+    <string name="title_activity_main">La Búsqueda del Tesoro (1º Primaria)</string>
+    <string name="package_name">es.eltesoropirata.primero</string>
+    <string name="custom_url_scheme">es.eltesoropirata.primero</string>
+</resources>
