@@ -12,6 +12,7 @@
   "apk": "la-busqueda-del-tesoro-1.apk",
   "apkUrl": "",
   "cache": "tesoro1-",
+  "vozPropia": true,
   "version": {
     "codigo": 1,
     "nombre": "1.0.0"

@@ -56,7 +56,7 @@ export async function reunirTextos(carpeta, nombre = null) {
       const textos = [...(q.t === 'tf' ? ['Sí', 'No'] : []), q.a, ...(q.o || []), ...(q.fixed || []), ...(q.t === 'order' ? [...q.a, ...(q.x || [])] : []), ...(q.p || []).flat(), ...(q.g || []).flatMap(([n, l]) => [n, ...l])].filter(x => typeof x === 'string');
       for (const t of textos) di(diOpcion(q, t, isl.names));
       // Las pistas de unir y clasificar nombran las tarjetas aunque leerlas sea el ejercicio
-      if (['match', 'sort'].includes(q.t)) for (const t of textos) di(trozos(isl.names?.[t] || t));
+      if (['match', 'sort'].includes(q.t)) for (const t of textos) di(diPista(q, isl.names?.[t] || t, isl.names));
     };
     for (let n = 0; n <= 100; n++) add(words(n));
     for (const l of isl.levels) {
@@ -68,7 +68,7 @@ export async function reunirTextos(carpeta, nombre = null) {
   for (const ref of m.islands) {
     const isl = read(ref.file);
     for (const l of isl.levels) {
-      if (l.reading) { const lang = l.reading.lang || 'es'; add(l.reading.title, lang); add(l.reading.text, lang); }
+      if (l.reading && !tema.habla) { const lang = l.reading.lang || 'es'; add(l.reading.title, lang); add(l.reading.text, lang); }
       // Audio en inglés de los ejercicios (escuchar, decir la palabra al acertar, relacionar)
       for (const it of l.items || []) {
         if (it.listen && it.en) add(it.en, 'en');

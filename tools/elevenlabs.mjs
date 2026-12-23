@@ -7,11 +7,13 @@
 //
 //   --curso     Curso (2 por defecto). 4º lee su contenido de cursos/4 y guarda las voces en cursos/4/audio;
 //               lo que ya esté locutado en 2º con el mismo texto se copia de www/audio sin gastar créditos
-//               (con --sin-reutilizar se genera todo de nuevo, por ejemplo si 4º usa otra voz).
+//               (con --sin-reutilizar, o con "vozPropia": true en curso.json, se genera todo de nuevo porque la voz es otra).
 //   --voice     Voz para español (cópiala de tu Voice Library en ElevenLabs).
 //   --voice-en  Voz para inglés británico (si no se indica, usa la misma).
 //   --nombre    Nombre del niño o niña para las frases con {name} (p. ej. --nombre Aitana).
 //   --model     Modelo de ElevenLabs (por defecto eleven_multilingual_v2).
+//   --muestra   Graba solo unas pocas frases variadas en build/muestra-voz-N/ para oír cómo queda una voz antes de grabarlo todo
+//               (no toca las voces del curso).
 //   --dry       Solo cuenta textos y caracteres: no llama a la API ni copia nada.
 //
 // Los MP3 se guardan en www/audio/ (o cursos/N/audio/) y el índice en clips.json de esa carpeta.
@@ -19,7 +21,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, copyFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
-import { root as repo, prepararCurso, carpetaPropia } from './curso.mjs';
+import { root as repo, prepararCurso, carpetaPropia, datosCurso } from './curso.mjs';
 import { reunirTextos } from './textos.mjs';
 
 const args = process.argv.slice(2);
@@ -39,9 +41,9 @@ const texts = await reunirTextos(carpeta, NAME); // clave -> { text, lang }
 
 const clipsPath = new URL('clips.json', audioDir);
 const clips = existsSync(clipsPath) ? JSON.parse(readFileSync(clipsPath)) : {};
-mkdirSync(audioDir, { recursive: true });
+if (!DRY && !has('--muestra')) mkdirSync(audioDir, { recursive: true });
 // En otros cursos, reutilizar lo que ya tiene 2º con el mismo texto
-if (CURSO !== '2' && !DRY && !has('--sin-reutilizar')) {
+if (CURSO !== '2' && !DRY && !has('--muestra') && !has('--sin-reutilizar') && !(await datosCurso(CURSO)).vozPropia) {
   const dir2 = pathToFileURL(join(repo, 'www', 'audio') + '/');
   const p2 = new URL('clips.json', dir2);
   const clips2 = existsSync(p2) ? JSON.parse(readFileSync(p2)) : {};
@@ -60,14 +62,35 @@ if (DRY) process.exit(0);
 if (KEY && !KEY.startsWith('sk_')) { console.error('Esa no es la clave: las claves de ElevenLabs empiezan por sk_ y solo se ven al crearlas (Developers → API Keys → Create). Lo que has copiado parece el Id de la clave.'); process.exit(1); }
 if (!KEY || !VOICE) { console.error('Falta ELEVENLABS_API_KEY o --voice. Ejemplo: ELEVENLABS_API_KEY=xxx node tools/elevenlabs.mjs --voice ID'); process.exit(1); }
 
+const pedir = (text, lang) => fetch(`https://api.elevenlabs.io/v1/text-to-speech/${lang === 'en' ? VOICE_EN : VOICE}?output_format=mp3_44100_64`, {
+  method: 'POST',
+  headers: { 'xi-api-key': KEY, 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
+  body: JSON.stringify({ text, model_id: MODEL, language_code: lang === 'en' ? 'en' : 'es', voice_settings: { stability: 0.55, similarity_boost: 0.75, style: 0.25, use_speaker_boost: true } })
+});
+
+if (has('--muestra')) {
+  // Un poco de todo: de lo más corto (letras, sílabas, números), que es lo más difícil para la voz, a lo más largo
+  const todos = [...texts.values()].sort((a, b) => a.text.length - b.text.length);
+  const reparte = (l, n) => Array.from({ length: Math.min(n, l.length) }, (_, i) => l[Math.floor(i * l.length / n)]);
+  const es = todos.filter(t => t.lang !== 'en');
+  const lista = [...reparte(es.filter(t => t.text.length <= 4), 5), ...reparte(es.filter(t => t.text.length > 4 && t.text.length < 120), 7), ...reparte(todos.filter(t => t.lang === 'en' && t.text.length < 60), 4)];
+  const dir = join(repo, 'build', `muestra-voz-${CURSO}`); mkdirSync(dir, { recursive: true });
+  let n = 0;
+  for (const { text, lang } of lista) {
+    const r = await pedir(text, lang);
+    if (!r.ok) { console.error(`Error ${r.status}: ${await r.text()}`); process.exit(1); }
+    writeFileSync(join(dir, `${String(++n).padStart(2, '0')}-${lang}.mp3`), Buffer.from(await r.arrayBuffer()));
+    console.log(`  ${String(n).padStart(2, '0')} [${lang}] ${text}`);
+  }
+  console.log(`Muestra lista en ${dir} (${lista.reduce((s, t) => s + t.text.length, 0)} caracteres).`);
+  process.exit(0);
+}
+
 let done = 0;
 for (const [k, { text, lang }] of todo) {
-  const voice = lang === 'en' ? VOICE_EN : VOICE;
-  const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_64`, {
-    method: 'POST',
-    headers: { 'xi-api-key': KEY, 'Content-Type': 'application/json', Accept: 'audio/mpeg' },
-    body: JSON.stringify({ text, model_id: MODEL, language_code: lang === 'en' ? 'en' : 'es', voice_settings: { stability: 0.55, similarity_boost: 0.75, style: 0.25, use_speaker_boost: true } })
-  });
+  let r;
+  try { r = await pedir(text, lang); }
+  catch (e) { console.error(`Se ha cortado la conexión (${e.message}). Vuelve a ejecutarlo: sigue por donde iba.`); break; }
   if (!r.ok) { const body = await r.text(); console.error(`Error ${r.status} con «${text.slice(0, 40)}…»: ${body}`); if (r.status === 401 || r.status === 429 || /authentication_error|invalid_api_key|quota_exceeded/.test(body)) { console.error('Se para aquí: revisa la clave o los créditos y vuelve a ejecutarlo.'); break; } continue; }
   const file = `${lang}-${k}.mp3`;
   writeFileSync(new URL(file, audioDir), Buffer.from(await r.arrayBuffer()));
