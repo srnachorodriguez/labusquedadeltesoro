@@ -1,0 +1,5 @@
+{
+  "info": "Opiniones reales de familias y profes que salen en la web. Solo con permiso de quien la escribe («permiso»: true). No pongas nombres de niños ni apellidos. «curso» es el número del curso, o null si habla de todas. La sección no aparece mientras la lista esté vacía. Al cambiarla, ejecuta npm run portada.",
+  "ejemplo": { "texto": "Lo que ha escrito, tal cual.", "quien": "Madre de una niña de 2º", "curso": 2, "permiso": true },
+  "opiniones": []
+}

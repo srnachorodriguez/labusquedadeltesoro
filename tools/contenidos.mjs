@@ -18,7 +18,7 @@ export function asignaturas(curso) {
 export const archivoContenidos = D => D.pagina.archivo.replace(/\.html$/, '-contenidos.html');
 
 /** La página usa el mismo diseño que la del curso, que se lee de su HTML. */
-export function paginaContenidos(D, htmlCurso, selector) {
+export function paginaContenidos(D, htmlCurso, selector, visitas = '') {
   const A = asignaturas(D.curso), total = A.reduce((s, a) => s + a.niveles, 0);
   const de = re => htmlCurso.match(re)?.[0] || '';
   const url = `https://labusquedadeltesoro.com/${archivoContenidos(D)}`;
@@ -60,7 +60,7 @@ ${selector}
   <section class="wrap contenidos">
     <h1>Contenidos de ${D.curso}º de Primaria</h1>
     <p>Todo lo que se trabaja en <b>${esc(D.pagina.titulo)}</b>: ${total} niveles de ${esc(nombres)}, basados en el currículo de Primaria de Andalucía (LOMLOE).</p>
-    <p class="botones"><a class="btn pri" href="${D.pagina.archivo}">Ver la app de ${D.curso}º</a><a class="btn" href="${D.web}/">Probar sin instalar</a></p>
+    <p class="botones"><a class="btn pri" href="${D.pagina.archivo}">Ver la app de ${D.curso}º</a><a class="btn" href="${D.web}/" data-goatcounter-click="probar-${D.curso}" data-goatcounter-title="Probar ${D.curso}º sin instalar">Probar sin instalar</a></p>
   </section>
 ${A.map(a => `  <section class="wrap" id="${a.id}">
     <div class="card">
@@ -73,7 +73,7 @@ ${a.zonas.map(z => `        <div class="zona"><h3>${z.emoji} ${esc(z.nombre)}</h
   </section>`).join('\n')}
   </div>
 </main>
-</body>
+${visitas}</body>
 </html>
 `;
 }

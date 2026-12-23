@@ -66,7 +66,7 @@ for (const D of lista) {
 const pregunta = (id, D) => `      <details><summary>${PREGUNTAS[id][D ? 'curso' : 'portada']}</summary><p>${PREGUNTAS[id].respuesta(D, lista)}</p></details>\n`;
 // Lo que ocupa la versión web, que se guarda entera la primera vez que se abre
 const pesoWeb = D => Math.round(readdirSync(docs(D.web), { recursive: true, withFileTypes: true }).reduce((s, e) => s + (e.isFile() ? statSync(join(e.parentPath || e.path, e.name)).size : 0), 0) / 1048576);
-const probar = D => `      <a class="btn big" href="${D.web}/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4l13 8-13 8z"/></svg> Probar sin instalar</a>
+const probar = D => `      <a class="btn big" href="${D.web}/" data-goatcounter-click="probar-${D.curso}" data-goatcounter-title="Probar ${D.curso}º sin instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4l13 8-13 8z"/></svg> Probar sin instalar</a>
       <p class="aviso">Se prueba en el navegador y su partida se guarda aparte de la app. La primera vez descarga unos ${pesoWeb(D)} MB: mejor con wifi.</p>
 `;
 const WEB = 'https://labusquedadeltesoro.com/';
@@ -79,11 +79,39 @@ const compartir = D => {
       <div>
         <h2>Pásalo al grupo de clase</h2>
         <p>¿Conoces a otra familia o a un profe a quien le pueda venir bien? Mándaselo con un toque.</p>
-        <a class="btn wa" href="https://wa.me/?text=${encodeURIComponent(`${texto} ${url}`)}" target="_blank" rel="noopener">Compartir por WhatsApp</a>
+        <a class="btn wa" data-goatcounter-click="compartir-${D ? D.curso : 'portada'}" data-goatcounter-title="Compartir por WhatsApp" href="https://wa.me/?text=${encodeURIComponent(`${texto} ${url}`)}" target="_blank" rel="noopener">Compartir por WhatsApp</a>
       </div>
     </div>
   </section>
 `;
+};
+
+// Contador de visitas (web/visitas.json): sin código no se carga nada. Solo va en la web, nunca en las apps
+const { codigo } = JSON.parse(readFileSync(join(root, 'web', 'visitas.json'), 'utf8'));
+if (codigo && !/^[a-z0-9-]+$/.test(codigo)) { console.error('❌ web/visitas.json: «codigo» es solo el nombre de la cuenta, sin https ni goatcounter.com'); process.exit(1); }
+const visitas = codigo ? `<script data-goatcounter="https://${codigo}.goatcounter.com/count" async src="js/visitas.js"></script>\n` : '';
+const visitasPrivacidad = codigo ? `    <h3>Visitas de la web</h3>
+    <p>La web labusquedadeltesoro.com cuenta sus visitas y las veces que se pulsan los botones de descargar, probar y compartir, para saber si resulta útil. Usa GoatCounter, un servicio que no pone cookies ni crea perfiles: anota la página, la web de la que se viene, el tipo de navegador, el tamaño de la pantalla y el país. <a href="https://www.goatcounter.com/privacy" target="_blank" rel="noopener">Más información</a> (en inglés). Las apps no lo usan, ni instaladas ni en el navegador.</p>
+` : '';
+
+// Opiniones reales y con permiso (web/opiniones.json). Sin opiniones, la sección no sale
+const escapar = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const opiniones = JSON.parse(readFileSync(join(root, 'web', 'opiniones.json'), 'utf8')).opiniones;
+for (const o of opiniones) if (!o.texto || !o.quien || o.permiso !== true) { console.error(`❌ web/opiniones.json: a una opinión le falta el texto, quién la escribe o el permiso: «${String(o.texto).slice(0, 40)}»`); process.exit(1); }
+const seccionOpiniones = D => {
+  const l = opiniones.filter(o => !D || !o.curso || o.curso === D.curso).slice(0, 6);
+  return l.length ? `  <section class="wrap" id="opiniones">
+    <div class="card">
+      <h2>💬 Lo que cuentan las familias y los profes</h2>
+      <div class="opiniones">
+${l.map(o => `        <figure><blockquote>${escapar(o.texto)}</blockquote><figcaption>${escapar(o.quien)}</figcaption></figure>\n`).join('')}      </div>
+    </div>
+  </section>
+` : '';
+};
+const opinar = D => {
+  const cuerpo = `Curso: ${D ? D.curso + 'º' : ''}\nSoy (madre, padre, profe...): \n\nMi opinión:\n\n\n¿Podemos publicarla en la web? (sí / no): \n¿Cómo quieres firmar? (por ejemplo, «Madre de una niña de ${D ? D.curso : 2}º»): `;
+  return `        <p class="opinar">¿Os está gustando? <a href="mailto:labusquedadeltesoro.primaria@gmail.com?subject=${encodeURIComponent('Mi opinión de La Búsqueda del Tesoro')}&amp;body=${encodeURIComponent(cuerpo.replace(/\n/g, '\r\n'))}">Cuéntanos vuestra experiencia</a>.</p>\n`;
 };
 
 // Datos para los buscadores (schema.org): qué es cada app, para quién y que es gratis
@@ -115,6 +143,9 @@ for (const [pagina, D] of [['index.html', null], ...lista.map(D => [D.pagina.arc
   let html = poner(antes, pagina, '<!-- auto:cursos -->', '<!-- /auto -->', texto);
   html = poner(html, pagina, '<!-- auto:google -->\n', '<!-- /auto -->', google(D));
   html = poner(html, pagina, '<!-- auto:compartir -->\n', '<!-- /auto -->', compartir(D));
+  html = poner(html, pagina, '<!-- auto:opiniones -->\n', '<!-- /auto -->', seccionOpiniones(D));
+  html = poner(html, pagina, '<!-- auto:opinar -->\n', '        <!-- /auto -->', opinar(D));
+  html = poner(html, pagina, '<!-- auto:visitas -->\n', '<!-- /auto -->', visitas);
   if (D) {
     html = poner(html, pagina, '<!-- auto:selector -->\n', '<!-- /auto -->', selector(D));
     html = poner(html, pagina, '<!-- auto:probar -->\n', '      <!-- /auto -->', probar(D));
@@ -135,7 +166,8 @@ for (const [pagina, D] of [['index.html', null], ...lista.map(D => [D.pagina.arc
     html = poner(html, pagina, '<!-- auto:temarios -->', '<!-- /auto -->', unir(lista.map(x => `<a href="${archivoContenidos(x)}">contenidos de ${x.curso}º</a>`)));
   }
   guardar(pagina, html);
-  if (D) guardar(archivoContenidos(D), paginaContenidos(D, html, selector(D)));
+  if (D) guardar(archivoContenidos(D), paginaContenidos(D, html, selector(D), visitas));
+  if (D) guardar(D.pagina.privacidad, poner(readFileSync(docs(D.pagina.privacidad), 'utf8').replace(/\r\n/g, '\n'), D.pagina.privacidad, '<!-- auto:visitas -->\n', '<!-- /auto -->', visitasPrivacidad));
 }
 guardar('404.html', poner(readFileSync(docs('404.html'), 'utf8').replace(/\r\n/g, '\n'), '404.html', '<!-- auto:selector -->\n', '<!-- /auto -->', selector(null)));
 const paginas = ['', ...lista.flatMap(D => [D.pagina.archivo, archivoContenidos(D), D.pagina.privacidad])];

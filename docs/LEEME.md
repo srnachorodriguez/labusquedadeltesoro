@@ -17,6 +17,11 @@ Las siete preguntas que salen a la vez en la portada y en cada curso (gratis, se
 - La fila de botones para elegir curso, «Probar sin instalar» (abre `jugar/` o `jugar4/`), el tamaño del APK y el botón de WhatsApp de cada página.
 - `sitemap.xml` y los datos para buscadores (marca `auto:google`).
 
+- El contador de visitas, si `web/visitas.json` tiene el código de la cuenta de GoatCounter (y su párrafo en las políticas de privacidad). Cuenta páginas y los botones con `data-goatcounter-click`. `js/visitas.js` es su script, copiado de GoatCounter.
+- La sección de opiniones, si hay alguna en `web/opiniones.json`. Solo opiniones reales y con permiso.
+
+`video/juegoN.mp4` es el vídeo de la app que sale arriba en cada curso (520 × 1124, sin sonido, unos 25 segundos), con su primera imagen en `video/juegoN.webp`. `js/video.js` lo reproduce mientras se ve.
+
 `404.html` es la página que muestra GitHub Pages cuando la dirección no existe, y `robots.txt` indica a los buscadores dónde está el mapa del sitio. Las guías de instalación son plegables (`.guia`): en el móvil se abre sola la de su sistema.
 
 Las tarjetas, la versión y el enlace de descarga salen de `cursos/N/curso.json`: cámbialos allí y ejecuta `npm run portada`. Lo que hay entre las marcas `auto:` no se edita a mano. El enlace de PayPal está al final de cada página.
