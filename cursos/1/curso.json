@@ -10,7 +10,7 @@
   "color": "#2c5fb8",
   "web": "jugar1",
   "apk": "la-busqueda-del-tesoro-1.apk",
-  "apkUrl": "",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/primero-1.0.0/la-busqueda-del-tesoro-1.apk",
   "cache": "tesoro1-",
   "vozPropia": true,
   "version": {
@@ -24,6 +24,6 @@
     "icono": "img/icono1.webp",
     "privacidad": "privacidad1.html",
     "nueva": true,
-    "megas": 68
+    "megas": 66
   }
 }
