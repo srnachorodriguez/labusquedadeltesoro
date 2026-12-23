@@ -76,7 +76,9 @@ const pedir = (text, lang, extra = {}, ruta = '') => fetch(`https://api.elevenla
 // Una palabra suelta («once», «quince», «sal») no le dice al modelo en qué idioma está, y a veces la lee en inglés.
 // Por eso los textos cortos se graban como frase y contándole lo que se acaba de decir (no se oye en el audio).
 const ANTES = { es: 'Escucha con atención esta palabra en español.', en: 'Listen carefully to this word in English.' };
-const grabar = (text, lang) => text.split(/\s+/).length <= 4 && !/[:,;]$|^¿[^?]*$|^¡[^!]*$/.test(text)
+// Los trozos que siguen en otro audio («es el…», «¿cuánto es…») se graban sin punto: con él sonarían a frase acabada («es él»).
+const SIGUE = /[:,;]$|^¿[^?]*$|^¡[^!]*$|(^|\s)(el|la|los|las|un|una|y|a|de|del|en|con|por|que|es|son)$/i;
+const grabar = (text, lang) => text.split(/\s+/).length <= 4 && !(lang !== 'en' && /\s/.test(text) && SIGUE.test(text))
   ? pedir(frase(text), lang, { previous_text: ANTES[lang] || ANTES.es })
   : pedir(text, lang, { previous_text: lang === 'en' ? 'Listen carefully.' : 'Escucha con atención.' });
 const frase = t => { const x = t.charAt(0).toUpperCase() + t.slice(1); return /[.!?…]$/.test(x) ? x : x + '.'; };
