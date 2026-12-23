@@ -149,16 +149,24 @@ if (has('--muestra')) {
   const todos = [...texts.values()].sort((a, b) => a.text.length - b.text.length);
   const reparte = (l, n) => Array.from({ length: Math.min(n, l.length) }, (_, i) => l[Math.floor(i * l.length / n)]);
   const es = todos.filter(t => t.lang !== 'en');
-  const lista = [...reparte(es.filter(t => t.text.length <= 4), 5), ...reparte(es.filter(t => t.text.length > 4 && t.text.length < 120), 7), ...reparte(todos.filter(t => t.lang === 'en' && t.text.length < 60), 4)];
+  // Las que peor han salido otras veces y, si el curso los tiene, los primeros textos que oye el niño
+  const fijas = ['e', 'u', 'ce', 'pez', 'once', 'quince', 'yegua', 'Es el', '¿Cuánto es', '¡Hola! Te voy a enseñar a jugar. ¡Es muy fácil!'];
+  const primeras = [...fijas.map(x => es.find(t => t.text === x)), es.find(t => /^¡Hola! Soy .{40}/.test(t.text))].filter(Boolean);
+  const lista = [...new Set([...primeras, ...reparte(es.filter(t => t.text.length <= 4), 5), ...reparte(es.filter(t => t.text.length > 4 && t.text.length < 120), 7), ...reparte(todos.filter(t => t.lang === 'en' && t.text.length < 60), 6)])];
   const dir = join(repo, 'build', `muestra-voz-${CURSO}`); mkdirSync(dir, { recursive: true });
-  let n = 0;
+  let n = 0; const filas = [];
   for (const { text, lang } of lista) {
     const r = await grabar(text, lang);
     if (!r.ok) { console.error(`Error ${r.status}: ${await r.text()}`); process.exit(1); }
-    writeFileSync(join(dir, `${String(++n).padStart(2, '0')}-${lang}.mp3`), Buffer.from(await r.arrayBuffer()));
+    const f = `${String(++n).padStart(2, '0')}-${lang}.mp3`;
+    writeFileSync(join(dir, f), Buffer.from(await r.arrayBuffer()));
+    filas.push(`<tr><th>${text}</th><td>${lang}</td><td><audio controls preload="none" src="${f}"></audio></td></tr>`);
     console.log(`  ${String(n).padStart(2, '0')} [${lang}] ${text}`);
   }
-  console.log(`Muestra lista en ${dir} (${lista.reduce((s, t) => s + t.text.length, 0)} caracteres).`);
+  writeFileSync(join(dir, 'index.html'), `<!doctype html><html lang="es"><meta charset="utf-8"><title>Muestra de voz</title>
+<style>body{font:18px system-ui;margin:24px;max-width:900px}td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}</style>
+<h1>Muestra de voz</h1><table>${filas.join('\n')}</table></html>`);
+  console.log(`Muestra lista: abre ${join(dir, 'index.html')} (${lista.reduce((s, t) => s + t.text.length, 0)} caracteres).`);
   process.exit(0);
 }
 
