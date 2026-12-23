@@ -11,4 +11,12 @@ Esta carpeta es la web de La Búsqueda del Tesoro, lista para GitHub Pages:
 
 Las siete preguntas que salen a la vez en la portada y en cada curso (gratis, seguridad, Google Play, móviles, internet, hermanos y datos) se escriben una sola vez en `tools/preguntas.mjs`; `npm run portada` las copia a todas las páginas. La página de un curso nuevo necesita sus marcas `auto:pregunta-…`, y su `curso.json`, el archivo de privacidad en `pagina.privacidad`. Las demás preguntas se escriben a mano en cada página.
 
+`npm run portada` (que también se lanza con `npm run web:todo`) genera además, sin tocar nada a mano:
+
+- `segundo-contenidos.html` y `cuarto-contenidos.html`: la lista de zonas y niveles de cada curso, sacada del contenido de la app (`tools/contenidos.mjs`).
+- La fila de botones para elegir curso, «Probar sin instalar» (abre `jugar/` o `jugar4/`), el tamaño del APK y el botón de WhatsApp de cada página.
+- `sitemap.xml` y los datos para buscadores (marca `auto:google`).
+
+`404.html` es la página que muestra GitHub Pages cuando la dirección no existe, y `robots.txt` indica a los buscadores dónde está el mapa del sitio. Las guías de instalación son plegables (`.guia`): en el móvil se abre sola la de su sistema.
+
 Las tarjetas, la versión y el enlace de descarga salen de `cursos/N/curso.json`: cámbialos allí y ejecuta `npm run portada`. Lo que hay entre las marcas `auto:` no se edita a mano. El enlace de PayPal está al final de cada página.

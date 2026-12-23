@@ -23,6 +23,9 @@
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="estilo.css">
+<!-- auto:google -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","@id":"https://labusquedadeltesoro.com/segundo.html#app","name":"La Búsqueda del Tesoro: El tesoro pirata (2º de Primaria)","url":"https://labusquedadeltesoro.com/segundo.html","description":"Aventura pirata para aprender Lengua, Matemáticas, Naturaleza e Inglés de 2º de Primaria.","image":"https://labusquedadeltesoro.com/img/icono.webp","applicationCategory":"EducationalApplication","operatingSystem":"Android 8, iOS 16.4","softwareVersion":"1.0.4","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"educationalLevel":"2º de Primaria","typicalAgeRange":"7-8","audience":{"@type":"EducationalAudience","educationalRole":"student"},"author":{"@type":"Person","name":"Nacho Rodríguez"}}]}</script>
+<!-- /auto -->
 </head>
 <body>
 <header class="top">
@@ -34,27 +37,13 @@
 </header>
 
 <main>
-  <section class="wrap cursos" id="cursos">
-    <div class="intro">
-      <h1>La Búsqueda del Tesoro</h1>
-      <p>Apps gratis para aprender jugando, con el currículo de Primaria de Andalucía. Elige el curso:</p>
-    </div>
-    <div class="ccards">
-      <!-- auto:tarjetas -->
-      <a class="card ccard c2 sel" href="segundo.html#app" aria-current="page">
-        <span class="viendo">Estás viendo</span>
-        <img src="img/icono.webp" alt="">
-        <div><span class="tag">2º de Primaria</span><span class="nuevo">¡Nueva versión 1.0.4!</span><h2>El tesoro pirata</h2><p>Lengua, Matemáticas, Naturaleza e Inglés navegando de isla en isla.</p><span class="btn pri">Ver la app de 2º</span></div>
-      </a>
-      <a class="card ccard c4" href="cuarto.html#app">
-        <span class="viendo">Estás viendo</span>
-        <img src="img/icono4.webp" alt="">
-        <div><span class="tag">4º de Primaria</span><span class="nuevo">¡Nueva versión 1.0.3!</span><h2>El tesoro galáctico</h2><p>Lengua, Matemáticas, Ciencias, Sociedad e Inglés viajando de planeta en planeta.</p><span class="btn pri">Ver la app de 4º</span></div>
-      </a>
-      <!-- /auto -->
-    </div>
-  </section>
-
+<!-- auto:selector -->
+<nav class="wrap cursel" aria-label="Elegir curso">
+  <span>Curso:</span>
+  <a href="segundo.html" style="--c:#1f9ad8" aria-current="page" aria-label="2º de Primaria"><img src="img/icono.webp" alt="">2º</a>
+  <a href="cuarto.html" style="--c:#2b2f7a" aria-label="4º de Primaria"><img src="img/icono4.webp" alt="">4º</a>
+</nav>
+<!-- /auto -->
   <div class="curso pirata" id="app">
   <div class="cbanner"><div class="wrap cb-in">
     <img src="img/icono.webp" alt="">
@@ -71,6 +60,10 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16l-5.7-5.7 1.4-1.4L11 12.2zM4 18h16v2H4z"/></svg>
         Descargar gratis
       </a>
+      <!-- auto:probar -->
+      <a class="btn big" href="jugar/"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4l13 8-13 8z"/></svg> Probar sin instalar</a>
+      <p class="aviso">Se prueba en el navegador y su partida se guarda aparte de la app. La primera vez descarga unos 25 MB: mejor con wifi.</p>
+      <!-- /auto -->
     </div>
     <div class="phone"><img src="img/captura-home.webp" alt="Mapa de las islas de la app" width="520" height="1125"></div>
   </section>
@@ -90,7 +83,7 @@
           Jugar en iPhone o iPad
         </a>
         </div>
-        <div class="meta"><span class="pill">Versión <span id="ver">1.0.4</span></span><span class="pill">Unos 38 MB</span><span class="pill" data-os="android">Android 8 o superior</span><span class="pill" data-os="ios">iPhone y iPad con iOS 16.4 o superior</span></div>
+        <div class="meta"><span class="pill">Versión <span id="ver">1.0.4</span></span><span class="pill" data-os="android">Unos <!-- auto:megas -->38<!-- /auto --> MB</span><span class="pill" data-os="android">Android 8 o superior</span><span class="pill" data-os="ios">iPhone y iPad con iOS 16.4 o superior</span></div>
         <p class="note" data-os="android">🔄 ¿Ya la tenías? Descarga la nueva versión e instálala encima de la anterior: no se pierde el progreso. <a href="#novedades">Ver novedades</a>.</p>
         <p class="note" data-os="android">📱 Descárgala desde el móvil o la tablet donde vaya a jugar. Al instalarla, Android hará un par de preguntas de seguridad: <a href="#instalar">aquí te explicamos cada paso</a>.</p>
         <p class="note" data-os="ios">📱 En iPhone no se descarga ningún archivo: se añade a la pantalla de inicio desde Safari y funciona como una app, también sin internet. <a href="#iphone">Son tres pasos</a>.</p>
@@ -106,7 +99,7 @@
   <section class="wrap">
     <div class="card">
       <h2>🗺️ ¿Qué tiene la app?</h2>
-      <div class="grid">
+      <div class="grid dos">
         <div class="feat"><span class="e">📚</span><div><h3>Lengua</h3><p>Ortografía, gramática, vocabulario y lecturas cortas con preguntas.</p></div></div>
         <div class="feat"><span class="e">🔢</span><div><h3>Matemáticas</h3><p>Números hasta el 999, sumas y restas, problemas, medidas y geometría.</p></div></div>
         <div class="feat"><span class="e">🌋</span><div><h3>Naturaleza</h3><p>Seres vivos, el cuerpo, el agua, el paisaje y la vida en sociedad.</p></div></div>
@@ -116,6 +109,9 @@
         <div class="feat"><span class="e">🔒</span><div><h3>Zona de padres</h3><p>Progreso, fallos frecuentes, límite de tiempo diario y PIN.</p></div></div>
         <div class="feat"><span class="e">✅</span><div><h3>Currículo LOMLOE</h3><p>Contenidos basados en el currículo de 2º de Primaria de Andalucía.</p></div></div>
       </div>
+      <!-- auto:contenidos -->
+      <p class="vertodo"><a class="btn" href="segundo-contenidos.html">Ver todos los contenidos de 2º</a></p>
+      <!-- /auto -->
     </div>
   </section>
 
@@ -139,8 +135,8 @@
   </section>
 
   <section class="wrap" id="instalar">
-    <div class="card">
-      <h2>🧭 Cómo instalarla en Android, paso a paso</h2>
+    <details class="card guia" data-guia="android">
+      <summary><h2>🧭 Cómo instalarla en Android, paso a paso</h2></summary>
       <p>La app no está en Google Play, así que se instala descargando el archivo. Son cuatro toques. Los avisos de Android son normales con cualquier app que no viene de la tienda. Los dibujos son orientativos: según la marca del móvil, los textos pueden cambiar un poco.</p>
       <div class="steps">
         <div class="step">
@@ -159,7 +155,7 @@
             <p class="tip">¿Lo cerraste sin querer? Búscalo en la app <b>Archivos</b>, carpeta <b>Descargas</b>: <i>la-busqueda-del-tesoro.apk</i>.</p>
           </div>
           <div class="mock" aria-hidden="true"><div class="scr"><div class="sb"></div>
-            <div class="notif"><b>Descarga completada</b><br><small>la-busqueda-del-tesoro.apk · 38 MB</small><div class="acts"><span class="hl">Abrir</span></div></div>
+            <div class="notif"><b>Descarga completada</b><br><small>la-busqueda-del-tesoro.apk · <!-- auto:megas -->38<!-- /auto --> MB</small><div class="acts"><span class="hl">Abrir</span></div></div>
           </div></div>
         </div>
         <div class="step">
@@ -185,12 +181,12 @@
           </div></div>
         </div>
       </div>
-    </div>
+    </details>
   </section>
 
   <section class="wrap" id="iphone">
-    <div class="card">
-      <h2>🍎 Cómo tenerla en iPhone o iPad</h2>
+    <details class="card guia" data-guia="ios">
+      <summary><h2>🍎 Cómo tenerla en iPhone o iPad</h2></summary>
       <p>En iPhone la app se añade a la pantalla de inicio desde <b>Safari</b>. Queda un icono como el de cualquier app, se abre a pantalla completa y, tras la primera vez, funciona sin internet. No hace falta App Store ni cuenta.</p>
       <div class="steps">
         <div class="step">
@@ -228,7 +224,7 @@
           </div></div>
         </div>
       </div>
-    </div>
+    </details>
   </section>
 
   <section class="wrap" id="novedades">
@@ -282,8 +278,7 @@
   <section class="wrap" id="preguntas">
     <div class="card">
       <h2>❓ Preguntas de las familias</h2>
-
-      <h3 class="faqh">🏝️ Sobre la app</h3>
+      <details class="grupo" open><summary><h3 class="faqh">🏝️ Sobre la app</h3></summary>
       <details><summary>¿Para qué edad es?</summary><p>Está pensada para 2º de Primaria (7 y 8 años) y sigue su currículo. También sirve para repasar al empezar 3º o para adelantar a final de 1º.</p></details>
       <details><summary>¿Qué contenidos trabaja?</summary><p>Hay cuatro islas: Lengua, Matemáticas, Naturaleza (Conocimiento del Medio) e Inglés. En total son 92 niveles, más de 1.200 preguntas y 85 lecturas y fichas. En Matemáticas, muchos ejercicios se generan cada vez, así que no se repiten. Los contenidos se basan en el currículo LOMLOE de Andalucía.</p></details>
       <details><summary>¿Cómo se juega?</summary><p>El barco navega de isla en isla. Cada isla tiene un camino de niveles: primero se lee una ficha corta con la explicación y luego se responden unas preguntas. Al terminar se ganan de 1 a 3 estrellas, un trofeo y una pieza para el cofre del tesoro. Completar una isla da su medalla.</p></details>
@@ -295,8 +290,8 @@
       <!-- auto:pregunta-internet -->
       <details><summary>¿Necesita internet?</summary><p>Solo para la descarga (en iPhone, para abrir la app la primera vez desde su icono). Después se puede jugar en el coche, en el parque o en modo avión.</p></details>
       <!-- /auto -->
-
-      <h3 class="faqh">📲 Instalación</h3>
+      </details>
+      <details class="grupo" open><summary><h3 class="faqh">📲 Instalación</h3></summary>
       <!-- auto:pregunta-segura -->
       <details><summary>¿Es segura? ¿Por qué sale un aviso?</summary><p>Android avisa siempre que una app no viene de Google Play, aunque sea segura. Nuestras apps no tienen anuncios, no piden cuenta, no recogen datos y funcionan sin internet. Solo piden la cámara para leer el QR de los amigos, y únicamente cuando se toca ese botón.</p></details>
       <!-- /auto -->
@@ -311,8 +306,8 @@
       <details><summary>Me dice «App no instalada» o no me deja instalarla</summary><p>Comprueba que hay espacio libre suficiente y que has dado el permiso del paso 3 al navegador con el que la descargaste. Si tenías una versión anterior conseguida por otro camino, desinstálala primero. En algunos Xiaomi hay que confirmar la instalación en un aviso que dura pocos segundos.</p></details>
       <details><summary>¿Cómo se actualiza?</summary><p>En Android las actualizaciones no llegan solas: cuando haya una versión nueva, vuelve a esta página, descárgala e instálala encima. En iPhone se actualiza sola al abrirla con internet. En los dos casos no se pierde el progreso.</p></details>
       <details><summary>¿Cómo la desinstalo?</summary><p>Como cualquier app: mantén pulsado su icono y elige «Desinstalar». Se borra todo lo guardado.</p></details>
-
-      <h3 class="faqh">👨‍👩‍👧 Para las familias</h3>
+      </details>
+      <details class="grupo" open><summary><h3 class="faqh">👨‍👩‍👧 Para las familias</h3></summary>
       <details><summary>¿Cómo entro en la Zona de padres?</summary><p>Toca el engranaje de arriba a la derecha en el mapa. Para entrar se pide resolver una multiplicación o, si lo creáis, un PIN de 4 cifras.</p></details>
       <details><summary>¿Qué puedo ver y ajustar ahí?</summary><p>El progreso por isla, el porcentaje de aciertos, los niveles donde más falla y el tiempo de juego de los últimos días. También podéis cambiar la voz y su velocidad, los sonidos, la música, los colores y el nombre, y borrar el progreso.</p></details>
       <details><summary>¿Puedo poner un límite de tiempo?</summary><p>Sí. En la Zona de padres se elige un límite diario de 5 a 60 minutos. Al llegar al límite, la app le invita a descansar, y solo un adulto puede darle 15 minutos más.</p></details>
@@ -324,8 +319,22 @@
       <!-- auto:pregunta-datos -->
       <details><summary>¿Qué datos guarda?</summary><p>Todo se queda en el propio dispositivo: el nombre que elijáis, las estrellas y los trofeos. No se envía nada a ningún servidor. <a href="privacidad.html">Política de privacidad</a>.</p></details>
       <!-- /auto -->
+      </details>
     </div>
   </section>
+
+<!-- auto:compartir -->
+  <section class="wrap" id="compartir">
+    <div class="card contact">
+      <div class="e" aria-hidden="true">📣</div>
+      <div>
+        <h2>Pásalo al grupo de clase</h2>
+        <p>¿Conoces a otra familia o a un profe a quien le pueda venir bien? Mándaselo con un toque.</p>
+        <a class="btn wa" href="https://wa.me/?text=He%20encontrado%20esta%20app%20gratis%20para%20repasar%202%C2%BA%20de%20Primaria%20jugando%3A%20El%20tesoro%20pirata.%20Sin%20anuncios%20y%20para%20Android%20y%20iPhone.%20https%3A%2F%2Flabusquedadeltesoro.com%2Fsegundo.html" target="_blank" rel="noopener">Compartir por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+<!-- /auto -->
 
   <section class="wrap" id="contacto">
     <div class="card contact">
@@ -376,6 +385,15 @@
   const os = ios ? 'ios' : /Android/i.test(ua) ? 'android' : 'pc';
   document.documentElement.dataset.os = os;
   if (ios && (/CriOS|FxiOS|EdgiOS|GSA\/|FBAN|FBAV|Instagram|Line\//.test(ua) || !/Safari\//.test(ua))) document.getElementById('safari').hidden = false;
+  // En el móvil, las preguntas salen plegadas por grupos
+  if (innerWidth < 760) document.querySelectorAll('.grupo').forEach(g => { g.open = false; });
+  // La guía de cada sistema se abre sola en su móvil; en el ordenador, al tocarla o al llegar desde un enlace
+  document.querySelectorAll('.guia').forEach(g => { g.open = g.dataset.guia === os; });
+  const abrirGuia = hash => { const g = /^#(instalar|iphone)$/.test(hash) && document.querySelector(hash + ' .guia'); if (g) g.open = true; return g; };
+  addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a) abrirGuia(a.hash); });
+  addEventListener('hashchange', () => abrirGuia(location.hash));
+  abrirGuia(location.hash);
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' }); // al plegar y desplegar se mueve la página
   if (ios) document.querySelectorAll('a[href="#instalar"]').forEach(a => { a.href = '#iphone'; });
   if (ios) document.querySelectorAll('a[href="#descargar"]').forEach(a => a.innerHTML = a.innerHTML.replace('Descargar gratis', 'Jugar gratis'));
   document.querySelectorAll('#paypal2').forEach(a => { a.href = PAYPAL_URL; });
