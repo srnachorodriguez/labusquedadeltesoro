@@ -13,7 +13,7 @@ const root = fileURLToPath(new URL(`../${dir}/`, import.meta.url));
 const types = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
   '.webmanifest': 'application/manifest+json', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg', '.svg': 'image/svg+xml', '.png': 'image/png',
-  '.webp': 'image/webp', '.jpg': 'image/jpeg', '.ico': 'image/x-icon', '.apk': 'application/vnd.android.package-archive'
+  '.webp': 'image/webp', '.jpg': 'image/jpeg', '.ico': 'image/x-icon', '.mp4': 'video/mp4', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.apk': 'application/vnd.android.package-archive'
 };
 const port = Number(process.env.PORT || (dir === 'www' ? 5173 : 8080));
 
@@ -36,7 +36,9 @@ createServer(async (req, res) => {
   } catch {
     // Una carpeta sin barra final (/jugar) se redirige a /jugar/
     try { await readFile(join(root, p, 'index.html')); res.writeHead(301, { Location: req.url.replace(/\/?(\?|$)/, '/$1') }); return res.end(); } catch {}
-    res.writeHead(404); res.end('No encontrado');
+    // Como GitHub Pages: si hay una página 404.html, sale en cualquier dirección que no existe
+    const pagina = await readFile(join(root, '404.html')).catch(() => null);
+    res.writeHead(404, { 'Content-Type': pagina ? types['.html'] : 'text/plain; charset=utf-8' }); res.end(pagina || 'No encontrado');
   }
 }).listen(port, () => {
   console.log(`La Búsqueda del Tesoro (${dir}) en http://localhost:${port}`);
