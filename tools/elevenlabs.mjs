@@ -16,6 +16,8 @@
 //               (no toca las voces del curso).
 //   --comparar  Graba los textos que más le cuestan a la voz de tres maneras distintas, para elegir la que mejor pronuncia.
 //               Abre build/comparar-voces-N/index.html para oírlas (no toca las voces del curso).
+//   --repetir   Archivo JSON con las claves de los audios que hay que grabar otra vez (se va vaciando según se graban, así que
+//               si se corta se vuelve a lanzar el mismo comando). El audio anterior se conserva hasta tener el nuevo.
 //   --dry       Solo cuenta textos y caracteres: no llama a la API ni copia nada.
 //
 // Los MP3 se guardan en www/audio/ (o cursos/N/audio/) y el índice en clips.json de esa carpeta.
@@ -56,7 +58,8 @@ if (CURSO !== '2' && !DRY && !has('--muestra') && !has('--sin-reutilizar') && !(
   }
   if (reused) { writeFileSync(clipsPath, JSON.stringify(clips, null, 1)); console.log(`Reutilizados de 2º: ${reused} audios.`); }
 }
-const todo = [...texts].filter(([k]) => !clips[k] || !existsSync(new URL(clips[k], audioDir)));
+const REPETIR = opt('--repetir'), repetir = new Set(REPETIR ? JSON.parse(readFileSync(REPETIR)) : []);
+const todo = [...texts].filter(([k]) => repetir.has(k) || !clips[k] || !existsSync(new URL(clips[k], audioDir)));
 const chars = todo.reduce((s, [, v]) => s + v.text.length, 0);
 console.log(`Curso ${CURSO} · textos: ${texts.size} · pendientes: ${todo.length} · caracteres a generar: ${chars}`);
 if (DRY) for (const [, v] of todo) console.log(`  · [${v.lang}] ${v.text}`);
@@ -71,12 +74,17 @@ const pedir = (text, lang, extra = {}, ruta = '') => fetch(`https://api.elevenla
 });
 
 // Una palabra suelta («once», «quince», «sal») no le dice al modelo en qué idioma está, y a veces la lee en inglés.
-// Tres maneras de darle el idioma:
+// Por eso los textos cortos se graban como frase y contándole lo que se acaba de decir (no se oye en el audio).
+const ANTES = { es: 'Escucha con atención esta palabra en español.', en: 'Listen carefully to this word in English.' };
+const grabar = (text, lang) => text.split(/\s+/).length <= 4 && !/[:,;]$|^¿[^?]*$|^¡[^!]*$/.test(text)
+  ? pedir(frase(text), lang, { previous_text: ANTES[lang] || ANTES.es })
+  : pedir(text, lang, { previous_text: lang === 'en' ? 'Listen carefully.' : 'Escucha con atención.' });
 const frase = t => { const x = t.charAt(0).toUpperCase() + t.slice(1); return /[.!?…]$/.test(x) ? x : x + '.'; };
+// Las tres maneras que se probaron con --comparar (se eligió la A, que es la que usa grabar)
 const MANERAS = {
   A: { nombre: 'Con contexto', // se le cuenta lo que se acaba de decir, sin que lo diga
     async graba(text, lang) {
-      return audioDe(await pedir(frase(text), lang, { previous_text: lang === 'en' ? 'Listen carefully to this word in English.' : 'Escucha con atención esta palabra en español.' }));
+      return audioDe(await pedir(frase(text), lang, { previous_text: ANTES[lang] }));
     } },
   B: { nombre: 'Modelo con idioma fijo', // este modelo obedece a language_code
     async graba(text, lang) { return audioDe(await pedir(frase(text), lang, { model_id: 'eleven_flash_v2_5' })); } },
@@ -143,7 +151,7 @@ if (has('--muestra')) {
   const dir = join(repo, 'build', `muestra-voz-${CURSO}`); mkdirSync(dir, { recursive: true });
   let n = 0;
   for (const { text, lang } of lista) {
-    const r = await pedir(text, lang);
+    const r = await grabar(text, lang);
     if (!r.ok) { console.error(`Error ${r.status}: ${await r.text()}`); process.exit(1); }
     writeFileSync(join(dir, `${String(++n).padStart(2, '0')}-${lang}.mp3`), Buffer.from(await r.arrayBuffer()));
     console.log(`  ${String(n).padStart(2, '0')} [${lang}] ${text}`);
@@ -155,12 +163,13 @@ if (has('--muestra')) {
 let done = 0;
 for (const [k, { text, lang }] of todo) {
   let r;
-  try { r = await pedir(text, lang); }
+  try { r = await grabar(text, lang); }
   catch (e) { console.error(`Se ha cortado la conexión (${e.message}). Vuelve a ejecutarlo: sigue por donde iba.`); break; }
   if (!r.ok) { const body = await r.text(); console.error(`Error ${r.status} con «${text.slice(0, 40)}…»: ${body}`); if (r.status === 401 || r.status === 429 || /authentication_error|invalid_api_key|quota_exceeded/.test(body)) { console.error('Se para aquí: revisa la clave o los créditos y vuelve a ejecutarlo.'); break; } continue; }
   const file = `${lang}-${k}.mp3`;
   writeFileSync(new URL(file, audioDir), Buffer.from(await r.arrayBuffer()));
   clips[k] = file; done++;
+  if (repetir.delete(k)) writeFileSync(REPETIR, JSON.stringify([...repetir]));
   if (done % 10 === 0) { writeFileSync(clipsPath, JSON.stringify(clips, null, 1)); console.log(`… ${done}/${todo.length}`); }
 }
 writeFileSync(clipsPath, JSON.stringify(clips, null, 1));

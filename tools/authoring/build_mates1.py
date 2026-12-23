@@ -5,14 +5,24 @@ Uso: python tools/authoring/build_mates1.py
 """
 from comun1 import *
 
+# Zonas y niveles van en el orden en que se dan a lo largo del curso, porque cada nivel abre el siguiente:
+# primero hasta el 10 y las formas, luego hasta el 20 y el 99, y las cuentas en vertical al final.
 zones = [
- {"id": "diez", "name": "La puerta del 10", "emoji": "🔟", "description": "Cuenta y conoce los números hasta el 10."},
- {"id": "noventa", "name": "La muralla del 99", "emoji": "🧱", "description": "Decenas, unidades, comparar y contar a saltos."},
- {"id": "cuentas", "name": "El patio de las cuentas", "emoji": "➕", "description": "Sumas y restas, también en vertical."},
+ {"id": "diez", "name": "La puerta del 10", "emoji": "🔟", "description": "Cuenta, suma y resta hasta el 10."},
+ {"id": "formas", "name": "El taller de las formas", "emoji": "🔷", "description": "Figuras, posiciones, series y gráficos."},
+ {"id": "noventa", "name": "La muralla del 99", "emoji": "🧱", "description": "Decenas, sumas y restas hasta 20, comparar y contar a saltos."},
  {"id": "problemas", "name": "La sala de los problemas", "emoji": "🤔", "description": "¿Sumo o resto?"},
  {"id": "medir", "name": "La torre del reloj", "emoji": "⏰", "description": "Largo, corto, peso, horas, días y monedas."},
- {"id": "formas", "name": "El taller de las formas", "emoji": "🔷", "description": "Figuras, posiciones, series y gráficos."},
+ {"id": "cuentas", "name": "El patio de las cuentas", "emoji": "➕", "description": "Decenas enteras, sumas y restas en vertical."},
 ]
+ORDEN = {
+ "diez": "diez-1 diez-2 diez-3 cta-1 cta-4 diez-4 cta-8",
+ "formas": "for-1 for-2 for-3 for-4 for-5",
+ "noventa": "cien-5 cien-1 cta-2 cta-5 cien-2 cien-3 cien-4",
+ "problemas": "prob-1 prob-2 prob-3",
+ "medir": "med-1 med-2 med-3 med-4 med-5 med-6",
+ "cuentas": "cta-7 cta-3 cta-6",
+}
 L = []
 def nivel(id, zone, title, emoji, reading, items=(), gen=(), **k):
     L.append({"id": f"m1-{id}", "zone": zone, "title": title, "emoji": emoji, "reading": reading, "items": list(items), "gen": list(gen), **k})
@@ -104,5 +114,9 @@ nivel("for-4", "formas", "Las dos mitades iguales", "🦋", ficha("Como en un es
  [tf("Las dos alas de una mariposa son iguales.", True, "Un ala es como la otra en un espejo.", pic="🦋"), tf("Si doblas un corazón de papel por el centro, las mitades coinciden.", True, "El corazón es simétrico.", pic="❤️"), mc("¿Qué usamos para ver algo al revés, como en la simetría?", "un espejo", ["un martillo", "una cuchara"], "En el espejo se ve la otra mitad.")], [G("simetria", 12)])
 nivel("for-5", "formas", "Cuenta y mira el gráfico", "📊", ficha("Un dibujo por cada uno", "En el gráfico, cada dibujo vale uno.\nLa fila más larga es la que más tiene.", "📊"), [], [G("grafico", 10), G("recuento", 5)])
 
+puesto = {f"m1-{i}": (n, z) for n, (z, i) in enumerate((z["id"], i) for z in zones for i in ORDEN[z["id"]].split())}
+assert puesto.keys() == {l["id"] for l in L}, "ORDEN no tiene los mismos niveles"
+for l in L: l["zone"] = puesto[l["id"]][1]
+L.sort(key=lambda l: puesto[l["id"]][0])
 guarda({"id": "mates", "name": "La fortaleza de los números", "short": "Matemáticas", "emoji": "🔢", "color": "#2f6fd0", "description": "Números hasta el 99, sumas y restas, problemas, medidas, formas y gráficos.", "zones": zones}, L,
  {"🍎🍎🍎🍎": "cuatro", "🍎🍎": "dos", "🍎🍎🍎": "tres", "⭐⭐": "dos", "⭐⭐⭐⭐": "cuatro", "⭐⭐⭐⭐⭐": "cinco", "🐟🐟🐟": "tres", "🐟🐟": "dos", "🐟🐟🐟🐟": "cuatro", "🎈🎈🎈🎈🎈": "cinco", "🎈🎈🎈🎈": "cuatro", "🎈🎈🎈": "tres", "🛁": "bañera", "🥛": "vaso", "💿": "disco", "🌕": "luna llena", "🔺": "triángulo", "📐": "escuadra", "⚠️": "señal de peligro", "⛺": "tienda de campaña", "−": "menos"})
