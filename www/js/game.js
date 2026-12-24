@@ -36,7 +36,7 @@ export function playLevel(screen, level, nav) {
   const readBtn = level.reading ? h('button', { class: 'ghost round', 'aria-label': 'Volver a leer el texto', svg: ICON.scroll, on: { click: () => showReading(true) } }) : null;
   const bar = h('div', { class: 'bar' },
     h('button', { class: 'ghost round backbtn', 'aria-label': `Volver ${T.toThePlace}`, svg: ICON.back, on: { click: () => { stop(); nav.island(isl.id); } } }),
-    h('span', { class: 'ttl' }, `${level.emoji || ''} ${level.title}`), readBtn, voiceBtn, S.dots);
+    h('span', { class: 'ttl' }, `${level.emoji || ''} ${level.title}`), readBtn, T.sinVoz ? null : voiceBtn, S.dots);
   S.card = h('div', { class: 'card qcard', 'aria-live': 'polite' });
   S.bubble = h('div', { class: 'bubble' }, phrase('start'));
   S.mascot = h('div', { class: 'mascot', svg: mascotSvg() });

@@ -1,0 +1,136 @@
+{
+  "info": "Compañeros de viaje de 3º (bosque). 'art' es el artículo de la especie para el saludo («Soy Canela, la zorrita»). En las frases, {name} es el nombre del niño o niña.",
+  "mascots": [
+    {
+      "id": "canela",
+      "name": "Canela",
+      "species": "zorrita",
+      "art": "la",
+      "img": "img/mascots/canela.webp"
+    },
+    {
+      "id": "pincho",
+      "name": "Pincho",
+      "species": "erizo",
+      "art": "el",
+      "img": "img/mascots/pincho.webp"
+    },
+    {
+      "id": "bellota",
+      "name": "Bellota",
+      "species": "ardilla",
+      "art": "la",
+      "img": "img/mascots/bellota.webp"
+    },
+    {
+      "id": "gotita",
+      "name": "Gotita",
+      "species": "nutria",
+      "art": "la",
+      "img": "img/mascots/gotita.webp"
+    },
+    {
+      "id": "lunares",
+      "name": "Lunares",
+      "species": "mariquita",
+      "art": "la",
+      "img": "img/mascots/lunares.webp"
+    },
+    {
+      "id": "musgo",
+      "name": "Musgo",
+      "species": "tortuga",
+      "art": "la",
+      "img": "img/mascots/musgo.webp"
+    },
+    {
+      "id": "tilo",
+      "name": "Tilo",
+      "species": "cervatillo",
+      "art": "el",
+      "img": "img/mascots/tilo.webp"
+    },
+    {
+      "id": "romero",
+      "name": "Romero",
+      "species": "lince ibérico",
+      "art": "el",
+      "img": "img/mascots/romero.webp"
+    },
+    {
+      "id": "zarza",
+      "name": "Zarza",
+      "species": "tejón",
+      "art": "el",
+      "img": "img/mascots/zarza.webp"
+    }
+  ],
+  "phrases": {
+    "hello": [
+      "¡Hola, {name}! ¿Subimos al globo?",
+      "¡Hola, {name}! El bosque nos espera.",
+      "¡Qué alegría verte, {name}!"
+    ],
+    "start": [
+      "¡Vamos allá!",
+      "¡A por el tesoro!",
+      "¡Tú puedes!",
+      "Con calma, que lo haces genial."
+    ],
+    "ok": [
+      "¡Muy bien!",
+      "¡Genial!",
+      "¡Fantástico!",
+      "¡Así se hace!",
+      "¡Correcto!",
+      "¡Bravo!",
+      "¡Lo has clavado!",
+      "¡Estupendo!",
+      "¡Qué bien lo haces!",
+      "¡Eres un lince!"
+    ],
+    "ko": [
+      "¡Casi! Lee la explicación.",
+      "No pasa nada, así se aprende.",
+      "¡Uy! La próxima la aciertas.",
+      "Vamos a verlo juntos.",
+      "Equivocarse también es aprender."
+    ],
+    "streak": [
+      "¡Tres seguidas! ¡Qué racha!",
+      "¡Imparable!",
+      "¡Subes más alto que el globo!"
+    ],
+    "read": [
+      "Lee con calma y fíjate en los detalles.",
+      "Primero leemos y luego jugamos.",
+      "Puedes volver a leer el texto cuando quieras."
+    ],
+    "win": [
+      "¡Nivel conquistado!",
+      "¡Bandera plantada!",
+      "¡Ya conoces otro rincón del bosque!"
+    ],
+    "perfect": [
+      "¡Tres estrellas! ¡Perfecto!",
+      "¡Sin fallos! ¡Es increíble!"
+    ],
+    "almost": [
+      "¡Casi lo tienes! Vuelve a intentarlo.",
+      "Un poquito más y lo consigues."
+    ],
+    "trophy": [
+      "¡Has ganado una pieza del tesoro!",
+      "¡Mira qué tesoro has encontrado!"
+    ],
+    "medal": [
+      "¡Lo has completado todo! ¡Medalla especial!"
+    ],
+    "rest": [
+      "¡Hora de descansar! Mañana seguimos."
+    ],
+    "unlock": [
+      "¡Nuevo premio para tu personaje!"
+    ]
+  }
+}

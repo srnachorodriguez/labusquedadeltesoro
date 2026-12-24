@@ -1,0 +1,29 @@
+{
+  "info": "Datos de la app de 3º (El tesoro del bosque). Se construye copiando el código de www/ y poniendo encima lo de esta carpeta (contenido, imágenes, voces e index.html).",
+  "curso": 3,
+  "appId": "es.eltesoropirata.tercero",
+  "flavor": "tercero",
+  "esquemaAmigo": "labusqueda3",
+  "nombre": "La Búsqueda del Tesoro (3º Primaria)",
+  "corto": "Tesoro 3º",
+  "descripcion": "Aventura en globo por un bosque mágico para aprender Lengua, Matemáticas, Ciencias de la Naturaleza, Ciencias Sociales e Inglés de 3º de Primaria.",
+  "color": "#c2527c",
+  "web": "jugar3",
+  "apk": "la-busqueda-del-tesoro-3.apk",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/tercero-1.0.0/la-busqueda-del-tesoro-3.apk",
+  "cache": "tesoro3-",
+  "vozPropia": true,
+  "version": {
+    "codigo": 1,
+    "nombre": "1.0.0"
+  },
+  "pagina": {
+    "archivo": "tercero.html",
+    "titulo": "El tesoro del bosque",
+    "resumen": "Lengua, Matemáticas, Ciencias, Sociales e Inglés volando en globo por un bosque mágico.",
+    "icono": "img/icono3.webp",
+    "privacidad": "privacidad3.html",
+    "nueva": true,
+    "megas": 30
+  }
+}

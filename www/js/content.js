@@ -1,6 +1,7 @@
 // Carga del contenido desde JSON (content/). La interfaz no conoce ninguna pregunta concreta.
 import { shuffle, hash } from './util.js';
 import { generate } from './generators.js';
+import { T } from './tema.js';
 
 export const C = { manifest: null, islands: [], byId: {}, levels: {}, mascots: [], avatar: null, treasure: null };
 
@@ -46,7 +47,7 @@ export function pieceFor(level) {
 /** Construye las preguntas de una partida: mezcla las del banco y las generadas. */
 export function buildRound(level) {
   const count = level.count ?? 8;
-  let pool = [...(level.items || [])];
+  let pool = (level.items || []).filter(it => !(T.sinVoz && it.listen)); // sin voces grabadas no se puede preguntar por lo que se oye
   for (const g of level.gen || []) pool.push(...generate(g));
   if (level.keepOrder) return pool.slice(0, count);
   pool = shuffle(pool);

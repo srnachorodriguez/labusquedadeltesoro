@@ -12,6 +12,7 @@
     "web4": "node tools/validate-content.mjs 4 && node tools/build-web.mjs 4",
     "serve4": "node tools/curso.mjs 4 && node tools/serve.mjs build/www4",
     "serve1": "node tools/curso.mjs 1 && node tools/serve.mjs build/www1",
+    "serve3": "node tools/curso.mjs 3 && node tools/serve.mjs build/www3",
     "serve:web": "node tools/serve.mjs docs",
     "validate:todo": "node tools/todo.mjs validar",
     "web:todo": "node tools/todo.mjs web",

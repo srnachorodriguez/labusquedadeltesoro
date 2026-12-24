@@ -1,0 +1,29 @@
+/* Aspecto propio de 3º (bosque mágico): rosa y verde claro. Se carga después de app.css. */
+[data-curso="3"] .mapbox{background:#cfe9b8}
+[data-curso="3"] .wake-p{fill:#ffd9e6}
+/* Pétalos que caen y luciérnagas del mapa (www/js/map.js › ESCENAS.bosque) */
+.petalo{animation:petalo 16s linear infinite}
+.petalo path{fill:#f7a8c4;stroke:#d9789c;stroke-width:1}
+@keyframes petalo{0%{transform:translate(0,-60px) rotate(0);opacity:0}8%{opacity:.95}50%{transform:translate(90px,calc(var(--cae)*.5)) rotate(200deg)}92%{opacity:.95}100%{transform:translate(20px,var(--cae)) rotate(420deg);opacity:0}}
+.luci{animation:luci 5s ease-in-out infinite}
+@keyframes luci{0%,100%{transform:translate(0,0);opacity:.15}35%{opacity:1}60%{transform:translate(26px,-34px);opacity:.35}80%{opacity:.95}}
+:root[data-curso="3"]{
+  --sea:#7fbd68;--sea2:#4f9150;--sea3:#d8efc4;--deep:#3f6b3a;
+  --parch:#fffaf6;--parch2:#fbe9ea;--parch-line:#eac3cd;--parch-hi:#ffffff;
+  --wood:#d4668f;--wood2:#b34a74;--wood3:#7d2c4e;--wood-hi:#f3a9c4;--wood-txt:#fffaf4;
+  --ink:#3c2a35;--ink2:#7a5c6b;--soft:#eaf6df;
+  --shadow:rgba(70,35,50,.26);--overlay:rgba(45,25,38,.66);
+  --waves:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='140'%3E%3Cg fill='%23fff' opacity='.32'%3E%3Cpath d='M40 48q4 -26 28 -30q0 26 -28 30zM40 48q14 -10 22 -22' /%3E%3Cpath d='M140 112q-22 -4 -26 -24q22 0 26 24z'/%3E%3Cg transform='translate(150 40)'%3E%3Ccircle cy='-7' r='5'/%3E%3Ccircle cx='7' cy='-2' r='5'/%3E%3Ccircle cx='4' cy='6' r='5'/%3E%3Ccircle cx='-4' cy='6' r='5'/%3E%3Ccircle cx='-7' cy='-2' r='5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+:root[data-curso="3"][data-theme=dark]{
+  --sea:#35573a;--sea2:#1f3a28;--sea3:#4c7550;--deep:#12241a;
+  --parch:#38293a;--parch2:#2c202f;--parch-line:#664a63;--parch-hi:#483548;
+  --wood:#a24369;--wood2:#7a2f50;--wood3:#431a2e;--wood-hi:#cf7a9c;
+  --ink:#fff1f5;--ink2:#e0c0cd;--soft:#453348;--shadow:rgba(0,0,0,.45);
+}
+:root[data-curso="3"][data-theme=soft]{
+  --sea:#c6dcb4;--sea2:#a6c394;--sea3:#dfebd3;--deep:#647d5c;--parch:#fdf9f5;--parch2:#f5e9e8;
+}
+/* Los nombres de los lugares son largos: caben en dos líneas en el móvil */
+[data-curso="3"] .ihead h1{font-size:clamp(21px,5.6vw,32px)}
+[data-curso="3"] .tstars .bigstars{font-size:clamp(40px,12vw,64px);white-space:nowrap}

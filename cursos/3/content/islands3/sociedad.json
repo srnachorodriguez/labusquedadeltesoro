@@ -1,0 +1,2307 @@
+{
+ "id": "sociedad",
+ "name": "La aldea de las setas",
+ "short": "Sociedad",
+ "emoji": "🏘️",
+ "color": "#c8553d",
+ "description": "El cielo y los planos, los paisajes, el pueblo y la ciudad, Andalucía y el paso del tiempo.",
+ "zones": [
+  {
+   "id": "lug",
+   "name": "El lugar donde vivo",
+   "emoji": "🧭",
+   "description": "El cielo, orientarse, planos, paisajes y el tiempo."
+  },
+  {
+   "id": "viv",
+   "name": "Vivir juntos",
+   "emoji": "🤝",
+   "description": "Pueblos y ciudades, normas, trabajos, compras y seguridad."
+  },
+  {
+   "id": "and",
+   "name": "Andalucía y el paso del tiempo",
+   "emoji": "🏛️",
+   "description": "Las provincias, las fiestas y cómo ha cambiado la vida."
+  }
+ ],
+ "levels": [
+  {
+   "id": "s3-lug-1",
+   "zone": "lug",
+   "title": "Sol, Tierra y Luna",
+   "emoji": "🌍",
+   "reading": {
+    "kind": "ficha",
+    "title": "Nuestro sitio en el cielo",
+    "emoji": "📘",
+    "text": "El Sol es una estrella: nos da luz y calor.\nLa Tierra gira sobre sí misma en 24 horas: por eso hay día y noche.\nTambién da la vuelta al Sol en un año: por eso hay estaciones.\nLa Luna da vueltas alrededor de la Tierra y cambia de aspecto."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada uno con lo que es",
+     "p": [
+      [
+       "el Sol",
+       "una estrella"
+      ],
+      [
+       "la Tierra",
+       "un planeta"
+      ],
+      [
+       "la Luna",
+       "un satélite"
+      ]
+     ],
+     "e": "El Sol es una estrella, la Tierra un planeta y la Luna, su satélite."
+    },
+    {
+     "t": "match",
+     "q": "Une cada giro con lo que tarda",
+     "p": [
+      [
+       "la Tierra sobre sí misma",
+       "1 día"
+      ],
+      [
+       "la Tierra al Sol",
+       "1 año"
+      ],
+      [
+       "la Luna a la Tierra",
+       "casi 1 mes"
+      ]
+     ],
+     "e": "Un día, un año y casi un mes."
+    },
+    {
+     "q": "¿Por qué hay día y noche?",
+     "a": "porque la Tierra gira sobre sí misma",
+     "o": [
+      "porque el Sol se apaga",
+      "porque la Luna tapa el Sol"
+     ],
+     "e": "Cuando nuestro lado mira al Sol, es de día.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuánto tarda la Tierra en dar la vuelta al Sol?",
+     "a": "un año",
+     "o": [
+      "un día",
+      "un mes"
+     ],
+     "e": "365 días y unas 6 horas."
+    },
+    {
+     "q": "En Andalucía, ¿en qué estación caen las hojas de muchos árboles?",
+     "a": "otoño",
+     "o": [
+      "primavera",
+      "verano"
+     ],
+     "e": "En otoño las hojas se secan y caen.",
+     "pic": "🍂"
+    },
+    {
+     "q": "¿Qué estación va después del invierno?",
+     "a": "primavera",
+     "o": [
+      "otoño",
+      "verano"
+     ],
+     "e": "Invierno, primavera, verano y otoño."
+    },
+    {
+     "q": "¿Cómo se llama la Luna cuando se ve entera?",
+     "a": "luna llena",
+     "o": [
+      "luna nueva",
+      "luna rota"
+     ],
+     "e": "Se ve redonda y muy brillante.",
+     "pic": "🌕"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las estaciones",
+     "a": [
+      "primavera",
+      "verano",
+      "otoño",
+      "invierno"
+     ],
+     "sep": " ",
+     "e": "Primavera, verano, otoño e invierno."
+    },
+    {
+     "t": "tf",
+     "q": "La Luna es más grande que la Tierra.",
+     "a": false,
+     "e": "Es más pequeña: dentro de la Tierra cabrían unas 50 lunas."
+    },
+    {
+     "t": "tf",
+     "q": "En verano los días son más largos.",
+     "a": true,
+     "e": "Anochece más tarde que en invierno.",
+     "pic": "☀️"
+    }
+   ]
+  },
+  {
+   "id": "s3-lug-2",
+   "zone": "lug",
+   "title": "Norte, sur, este y oeste",
+   "emoji": "🧭",
+   "reading": {
+    "kind": "ficha",
+    "title": "Los puntos cardinales",
+    "emoji": "📘",
+    "text": "El Sol sale por el este y se pone por el oeste.\nSi extiendes el brazo derecho hacia donde sale el Sol, delante tienes el norte y detrás, el sur.\nLa aguja de la brújula señala el norte. En casi todos los mapas, el norte está arriba."
+   },
+   "items": [
+    {
+     "q": "¿Qué punto cardinal falta?",
+     "a": "este",
+     "o": [
+      "norte",
+      "sur",
+      "oeste"
+     ],
+     "e": "El este está a la derecha.",
+     "fixed": [
+      "norte",
+      "sur",
+      "este",
+      "oeste"
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"62\" fill=\"#fff8e6\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M100 46L112 100H88Z\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M100 154L112 100H88Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"100\" y=\"30\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">N</text><text x=\"180\" y=\"108\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#d92662\">?</text><text x=\"100\" y=\"188\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">S</text><text x=\"20\" y=\"108\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">O</text></svg>"
+    },
+    {
+     "q": "¿Qué punto cardinal falta?",
+     "a": "oeste",
+     "o": [
+      "norte",
+      "sur",
+      "este"
+     ],
+     "e": "El oeste está a la izquierda.",
+     "fixed": [
+      "norte",
+      "sur",
+      "este",
+      "oeste"
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"62\" fill=\"#fff8e6\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M100 46L112 100H88Z\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M100 154L112 100H88Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"100\" y=\"30\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">N</text><text x=\"180\" y=\"108\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">E</text><text x=\"100\" y=\"188\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">S</text><text x=\"20\" y=\"108\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#d92662\">?</text></svg>"
+    },
+    {
+     "q": "¿Qué punto cardinal falta?",
+     "a": "sur",
+     "o": [
+      "norte",
+      "este",
+      "oeste"
+     ],
+     "e": "El sur está abajo, enfrente del norte.",
+     "fixed": [
+      "norte",
+      "sur",
+      "este",
+      "oeste"
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"62\" fill=\"#fff8e6\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M100 46L112 100H88Z\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M100 154L112 100H88Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"100\" y=\"30\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">N</text><text x=\"180\" y=\"108\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">E</text><text x=\"100\" y=\"188\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#d92662\">?</text><text x=\"20\" y=\"108\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">O</text></svg>"
+    },
+    {
+     "q": "¿Por dónde sale el Sol?",
+     "a": "este",
+     "o": [
+      "norte",
+      "sur",
+      "oeste"
+     ],
+     "e": "Sale por el este y se pone por el oeste.",
+     "fixed": [
+      "norte",
+      "sur",
+      "este",
+      "oeste"
+     ]
+    },
+    {
+     "q": "¿Por dónde se pone el Sol?",
+     "a": "oeste",
+     "o": [
+      "norte",
+      "sur",
+      "este"
+     ],
+     "e": "Al atardecer se esconde por el oeste.",
+     "fixed": [
+      "norte",
+      "sur",
+      "este",
+      "oeste"
+     ],
+     "pic": "🌇"
+    },
+    {
+     "q": "¿Qué señala la aguja de la brújula?",
+     "a": "norte",
+     "o": [
+      "sur",
+      "este",
+      "oeste"
+     ],
+     "e": "Siempre señala el norte.",
+     "fixed": [
+      "norte",
+      "sur",
+      "este",
+      "oeste"
+     ],
+     "pic": "🧭"
+    },
+    {
+     "q": "Desde la casa, ¿qué hay al norte?",
+     "a": "🏔️",
+     "o": [
+      "🏖️",
+      "🌳"
+     ],
+     "e": "El norte está arriba: la montaña.",
+     "picSvg": "<svg viewBox=\"0 0 220 220\"><rect width=\"220\" height=\"220\" rx=\"16\" fill=\"#9fd6ee\"/><path d=\"M110 12C170 10 212 50 208 116S160 212 106 208S8 168 12 108S56 14 110 12Z\" fill=\"#cdeab0\" stroke=\"#6a9a4a\" stroke-width=\"4\"/><text x=\"110\" y=\"124\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"110\" y=\"42\" font-size=\"30\" text-anchor=\"middle\">🏔️</text><text x=\"110\" y=\"196\" font-size=\"30\" text-anchor=\"middle\">🏖️</text><text x=\"188\" y=\"120\" font-size=\"30\" text-anchor=\"middle\">🌳</text><text x=\"32\" y=\"120\" font-size=\"30\" text-anchor=\"middle\">⛪</text></svg>"
+    },
+    {
+     "q": "Desde la casa, ¿qué hay al este?",
+     "a": "🌳",
+     "o": [
+      "⛪",
+      "🏖️"
+     ],
+     "e": "El este está a la derecha: el árbol.",
+     "picSvg": "<svg viewBox=\"0 0 220 220\"><rect width=\"220\" height=\"220\" rx=\"16\" fill=\"#9fd6ee\"/><path d=\"M110 12C170 10 212 50 208 116S160 212 106 208S8 168 12 108S56 14 110 12Z\" fill=\"#cdeab0\" stroke=\"#6a9a4a\" stroke-width=\"4\"/><text x=\"110\" y=\"124\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"110\" y=\"42\" font-size=\"30\" text-anchor=\"middle\">🏔️</text><text x=\"110\" y=\"196\" font-size=\"30\" text-anchor=\"middle\">🏖️</text><text x=\"188\" y=\"120\" font-size=\"30\" text-anchor=\"middle\">🌳</text><text x=\"32\" y=\"120\" font-size=\"30\" text-anchor=\"middle\">⛪</text></svg>"
+    },
+    {
+     "q": "Desde la casa, ¿qué hay al oeste?",
+     "a": "⛪",
+     "o": [
+      "🌳",
+      "🏔️"
+     ],
+     "e": "El oeste está a la izquierda: la iglesia.",
+     "picSvg": "<svg viewBox=\"0 0 220 220\"><rect width=\"220\" height=\"220\" rx=\"16\" fill=\"#9fd6ee\"/><path d=\"M110 12C170 10 212 50 208 116S160 212 106 208S8 168 12 108S56 14 110 12Z\" fill=\"#cdeab0\" stroke=\"#6a9a4a\" stroke-width=\"4\"/><text x=\"110\" y=\"124\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"110\" y=\"42\" font-size=\"30\" text-anchor=\"middle\">🏔️</text><text x=\"110\" y=\"196\" font-size=\"30\" text-anchor=\"middle\">🏖️</text><text x=\"188\" y=\"120\" font-size=\"30\" text-anchor=\"middle\">🌳</text><text x=\"32\" y=\"120\" font-size=\"30\" text-anchor=\"middle\">⛪</text></svg>"
+    },
+    {
+     "q": "¿Hacia dónde vas de la casa a la playa?",
+     "a": "sur",
+     "o": [
+      "norte",
+      "este",
+      "oeste"
+     ],
+     "e": "La playa está abajo: al sur.",
+     "fixed": [
+      "norte",
+      "sur",
+      "este",
+      "oeste"
+     ],
+     "picSvg": "<svg viewBox=\"0 0 220 220\"><rect width=\"220\" height=\"220\" rx=\"16\" fill=\"#9fd6ee\"/><path d=\"M110 12C170 10 212 50 208 116S160 212 106 208S8 168 12 108S56 14 110 12Z\" fill=\"#cdeab0\" stroke=\"#6a9a4a\" stroke-width=\"4\"/><text x=\"110\" y=\"124\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"110\" y=\"42\" font-size=\"30\" text-anchor=\"middle\">🏔️</text><text x=\"110\" y=\"196\" font-size=\"30\" text-anchor=\"middle\">🏖️</text><text x=\"188\" y=\"120\" font-size=\"30\" text-anchor=\"middle\">🌳</text><text x=\"32\" y=\"120\" font-size=\"30\" text-anchor=\"middle\">⛪</text></svg>"
+    },
+    {
+     "t": "tf",
+     "q": "El sur está enfrente del norte.",
+     "a": true,
+     "e": "Norte y sur son contrarios, igual que este y oeste."
+    }
+   ]
+  },
+  {
+   "id": "s3-lug-3",
+   "zone": "lug",
+   "title": "Leer un plano",
+   "emoji": "🗺️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Un barrio visto desde arriba",
+    "emoji": "📘",
+    "text": "Un plano dibuja un sitio pequeño desde arriba, como lo vería un pájaro.\nUsa símbolos: dibujos sencillos que representan cosas.\nLa leyenda explica qué significa cada símbolo. En este barrio: 🏥 hospital, 📚 biblioteca, 🛒 mercado, 🚌 parada."
+   },
+   "items": [
+    {
+     "q": "Desde la casa, ¿qué hay justo encima en el plano?",
+     "a": "el hospital",
+     "o": [
+      "la biblioteca",
+      "el mercado"
+     ],
+     "e": "Encima de la casa está el hospital.",
+     "picSvg": "<svg viewBox=\"0 0 280 236\"><rect width=\"280\" height=\"236\" rx=\"10\" fill=\"#e9f3da\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#b9c3a6\" stroke-width=\"2\" stroke-dasharray=\"9 8\"/><text x=\"40\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏫</text><text x=\"140\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏥</text><text x=\"234\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">⛲</text><text x=\"40\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🌳</text><text x=\"140\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"234\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">📚</text><text x=\"40\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">⚽</text><text x=\"140\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🛒</text><text x=\"234\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🚌</text></svg>",
+     "ancho": true
+    },
+    {
+     "q": "Desde la casa, ¿qué hay justo a la derecha?",
+     "a": "la biblioteca",
+     "o": [
+      "el parque",
+      "la fuente"
+     ],
+     "e": "A la derecha de la casa está la biblioteca.",
+     "picSvg": "<svg viewBox=\"0 0 280 236\"><rect width=\"280\" height=\"236\" rx=\"10\" fill=\"#e9f3da\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#b9c3a6\" stroke-width=\"2\" stroke-dasharray=\"9 8\"/><text x=\"40\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏫</text><text x=\"140\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏥</text><text x=\"234\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">⛲</text><text x=\"40\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🌳</text><text x=\"140\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"234\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">📚</text><text x=\"40\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">⚽</text><text x=\"140\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🛒</text><text x=\"234\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🚌</text></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué hay entre el campo de fútbol y la parada de autobús?",
+     "a": "el mercado",
+     "o": [
+      "la escuela",
+      "la fuente"
+     ],
+     "e": "En la fila de abajo, el mercado está en medio.",
+     "picSvg": "<svg viewBox=\"0 0 280 236\"><rect width=\"280\" height=\"236\" rx=\"10\" fill=\"#e9f3da\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#b9c3a6\" stroke-width=\"2\" stroke-dasharray=\"9 8\"/><text x=\"40\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏫</text><text x=\"140\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏥</text><text x=\"234\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">⛲</text><text x=\"40\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🌳</text><text x=\"140\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"234\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">📚</text><text x=\"40\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">⚽</text><text x=\"140\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🛒</text><text x=\"234\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🚌</text></svg>",
+     "ancho": true
+    },
+    {
+     "q": "Sales de la casa, cruzas la calle de la izquierda. ¿A dónde llegas?",
+     "a": "al parque",
+     "o": [
+      "a la biblioteca",
+      "al hospital"
+     ],
+     "e": "A la izquierda de la casa está el parque.",
+     "picSvg": "<svg viewBox=\"0 0 280 236\"><rect width=\"280\" height=\"236\" rx=\"10\" fill=\"#e9f3da\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#b9c3a6\" stroke-width=\"2\" stroke-dasharray=\"9 8\"/><text x=\"40\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏫</text><text x=\"140\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏥</text><text x=\"234\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">⛲</text><text x=\"40\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🌳</text><text x=\"140\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"234\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">📚</text><text x=\"40\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">⚽</text><text x=\"140\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🛒</text><text x=\"234\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🚌</text></svg>",
+     "ancho": true
+    },
+    {
+     "q": "Estás en la escuela y cruzas dos calles a la derecha. ¿A dónde llegas?",
+     "a": "a la fuente",
+     "o": [
+      "al hospital",
+      "a la parada"
+     ],
+     "e": "Primero pasas por el hospital y después llegas a la fuente.",
+     "picSvg": "<svg viewBox=\"0 0 280 236\"><rect width=\"280\" height=\"236\" rx=\"10\" fill=\"#e9f3da\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#b9c3a6\" stroke-width=\"2\" stroke-dasharray=\"9 8\"/><text x=\"40\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏫</text><text x=\"140\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏥</text><text x=\"234\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">⛲</text><text x=\"40\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🌳</text><text x=\"140\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"234\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">📚</text><text x=\"40\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">⚽</text><text x=\"140\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🛒</text><text x=\"234\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🚌</text></svg>",
+     "ancho": true
+    },
+    {
+     "q": "Desde el mercado, ¿por dónde llegas antes a la casa?",
+     "a": "cruzando la calle de arriba",
+     "o": [
+      "cruzando la de la derecha",
+      "cruzando la de abajo"
+     ],
+     "e": "La casa está justo encima del mercado.",
+     "wide": true,
+     "picSvg": "<svg viewBox=\"0 0 280 236\"><rect width=\"280\" height=\"236\" rx=\"10\" fill=\"#e9f3da\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#fff\" stroke-width=\"22\"/><path d=\"M0 84H280M0 164H280M92 0V236M186 0V236\" stroke=\"#b9c3a6\" stroke-width=\"2\" stroke-dasharray=\"9 8\"/><text x=\"40\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏫</text><text x=\"140\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">🏥</text><text x=\"234\" y=\"46\" font-size=\"34\" text-anchor=\"middle\">⛲</text><text x=\"40\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🌳</text><text x=\"140\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">🏠</text><text x=\"234\" y=\"134\" font-size=\"34\" text-anchor=\"middle\">📚</text><text x=\"40\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">⚽</text><text x=\"140\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🛒</text><text x=\"234\" y=\"214\" font-size=\"34\" text-anchor=\"middle\">🚌</text></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué explica la leyenda de un plano?",
+     "a": "qué significa cada símbolo",
+     "o": [
+      "un cuento antiguo",
+      "quién vive allí"
+     ],
+     "e": "En un plano, la leyenda es la lista de símbolos.",
+     "wide": true
+    },
+    {
+     "q": "¿Desde dónde se dibuja un plano?",
+     "a": "desde arriba",
+     "o": [
+      "desde dentro",
+      "desde abajo"
+     ],
+     "e": "Como lo vería un pájaro.",
+     "pic": "🐦"
+    },
+    {
+     "t": "match",
+     "q": "Une cada símbolo con su significado",
+     "p": [
+      [
+       "♿",
+       "acceso sin escalones"
+      ],
+      [
+       "🚻",
+       "aseos"
+      ],
+      [
+       "🅿️",
+       "aparcamiento"
+      ],
+      [
+       "🚰",
+       "agua potable"
+      ]
+     ],
+     "e": "Los símbolos se entienden sin leer."
+    },
+    {
+     "t": "tf",
+     "q": "En un plano se ve igual de grande que en la realidad.",
+     "a": false,
+     "e": "Se dibuja mucho más pequeño, para que quepa en el papel."
+    },
+    {
+     "q": "¿Qué usas para ver un país entero?",
+     "a": "un mapa",
+     "o": [
+      "el plano de una casa",
+      "una foto de tu calle"
+     ],
+     "e": "El plano es para sitios pequeños; el mapa, para sitios grandes."
+    }
+   ]
+  },
+  {
+   "id": "s3-lug-4",
+   "zone": "lug",
+   "title": "Montaña, valle y costa",
+   "emoji": "⛰️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Paisajes",
+    "emoji": "📘",
+    "text": "De interior: montañas, valles, llanuras. Lejos del mar.\nDe costa: playas y acantilados. Junto al mar.\nMontaña: muy alta. Valle: terreno bajo entre montañas. Llanura: terreno llano."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿De qué paisaje es?",
+     "g": [
+      [
+       "De costa",
+       [
+        "playa",
+        "puerto de mar",
+        "acantilado",
+        "faro"
+       ]
+      ],
+      [
+       "De interior",
+       [
+        "montaña",
+        "valle",
+        "llanura",
+        "dehesa"
+       ]
+      ]
+     ],
+     "e": "La costa está junto al mar. El interior, lejos de él."
+    },
+    {
+     "q": "¿Cómo se llama el terreno bajo entre montañas?",
+     "a": "valle",
+     "o": [
+      "cabo",
+      "playa"
+     ],
+     "e": "Por el valle suele pasar un río."
+    },
+    {
+     "q": "¿Cómo se llama un terreno grande y llano?",
+     "a": "llanura",
+     "o": [
+      "sierra",
+      "acantilado"
+     ],
+     "e": "En las llanuras es fácil cultivar."
+    },
+    {
+     "q": "¿Cómo se llama la parte más alta de una montaña?",
+     "a": "cima",
+     "o": [
+      "ladera",
+      "pie"
+     ],
+     "e": "Pie abajo, ladera en medio y cima arriba.",
+     "pic": "⛰️"
+    },
+    {
+     "q": "¿Qué es un conjunto de montañas?",
+     "a": "una sierra",
+     "o": [
+      "una llanura",
+      "una bahía"
+     ],
+     "e": "Como Sierra Nevada o Sierra Morena."
+    },
+    {
+     "q": "¿Qué es un acantilado?",
+     "a": "una pared de roca junto al mar",
+     "o": [
+      "una playa de arena",
+      "un río pequeño"
+     ],
+     "e": "Es una costa alta y rocosa.",
+     "wide": true
+    },
+    {
+     "q": "¿Dónde se puede esquiar en Andalucía?",
+     "a": "en Sierra Nevada",
+     "o": [
+      "en la playa de Cádiz",
+      "en Doñana"
+     ],
+     "e": "Está en Granada y Almería, y en invierno tiene nieve.",
+     "pic": "⛷️"
+    },
+    {
+     "q": "¿Cuál es la montaña más alta de Andalucía?",
+     "a": "el Mulhacén",
+     "o": [
+      "el Torcal",
+      "Despeñaperros"
+     ],
+     "e": "Mide 3479 metros y está en Sierra Nevada."
+    },
+    {
+     "q": "¿Qué paisaje está hecho por las personas?",
+     "a": "un campo de olivos",
+     "o": [
+      "una montaña",
+      "un acantilado"
+     ],
+     "e": "Los olivares se plantan: han cambiado el paisaje.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Todas las provincias andaluzas tienen costa.",
+     "a": false,
+     "e": "Córdoba y Jaén están en el interior, y Sevilla casi no toca el mar."
+    }
+   ]
+  },
+  {
+   "id": "s3-lug-5",
+   "zone": "lug",
+   "title": "Ríos, lagos y mares",
+   "emoji": "💧",
+   "reading": {
+    "kind": "ficha",
+    "title": "Agua dulce y agua salada",
+    "emoji": "📘",
+    "text": "Agua dulce: la de los ríos, lagos y fuentes. No tiene azúcar: se llama así porque no es salada.\nAgua salada: la de los mares y océanos.\nEl río nace en la montaña, recorre su camino y desemboca en el mar, en un lago o en otro río."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Dulce o salada?",
+     "g": [
+      [
+       "Agua dulce",
+       [
+        "río",
+        "lago",
+        "fuente",
+        "pozo"
+       ]
+      ],
+      [
+       "Agua salada",
+       [
+        "mar",
+        "océano",
+        "playa"
+       ]
+      ]
+     ],
+     "e": "Ríos, lagos, fuentes y pozos tienen agua dulce. Mares y océanos, salada."
+    },
+    {
+     "q": "¿Cuál es el río más largo de Andalucía?",
+     "a": "el Guadalquivir",
+     "o": [
+      "el Genil",
+      "el Tinto"
+     ],
+     "e": "Nace en Jaén, en la sierra de Cazorla, y llega al mar en Sanlúcar de Barrameda."
+    },
+    {
+     "q": "¿Qué mar baña Málaga y Almería?",
+     "a": "el Mediterráneo",
+     "o": [
+      "el Cantábrico",
+      "el mar Negro"
+     ],
+     "e": "La costa este de Andalucía da al Mediterráneo."
+    },
+    {
+     "q": "¿Qué océano baña Huelva?",
+     "a": "el Atlántico",
+     "o": [
+      "el Pacífico",
+      "el Índico"
+     ],
+     "e": "La costa de Huelva y parte de la de Cádiz dan al Atlántico."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino de un río",
+     "a": [
+      "nacimiento",
+      "recorrido",
+      "desembocadura"
+     ],
+     "sep": " ",
+     "e": "Nace, recorre su camino y desemboca."
+    },
+    {
+     "q": "¿Dónde termina un río que llega al mar?",
+     "a": "en la desembocadura",
+     "o": [
+      "en el nacimiento",
+      "en la cima"
+     ],
+     "e": "La desembocadura es el final del río."
+    },
+    {
+     "q": "¿Qué es un embalse?",
+     "a": "un lago hecho por las personas",
+     "o": [
+      "un río muy pequeño",
+      "una ola gigante"
+     ],
+     "e": "Se hace con una presa para guardar agua.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es más grande?",
+     "a": "un océano",
+     "o": [
+      "un mar",
+      "un lago"
+     ],
+     "e": "Los océanos son enormes: hay cinco."
+    },
+    {
+     "t": "tf",
+     "q": "El agua del mar se puede beber.",
+     "a": false,
+     "e": "Tiene mucha sal y hace daño."
+    },
+    {
+     "q": "¿Qué ríos crecen cuando llueve mucho?",
+     "a": "todos",
+     "o": [
+      "ninguno",
+      "solo los del norte"
+     ],
+     "e": "Por eso hay que alejarse de los ríos en las tormentas."
+    },
+    {
+     "t": "tf",
+     "q": "Hay que ahorrar agua también cuando ha llovido.",
+     "a": true,
+     "e": "El agua dulce es poca y la usamos todos."
+    }
+   ]
+  },
+  {
+   "id": "s3-lug-6",
+   "zone": "lug",
+   "title": "El tiempo que hace",
+   "emoji": "🌦️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Aparatos del tiempo",
+    "emoji": "📘",
+    "text": "Termómetro: mide la temperatura, en grados.\nVeleta: señala de dónde viene el viento.\nPluviómetro: mide cuánta lluvia ha caído.\nAnemómetro: mide lo fuerte que sopla el viento."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada aparato con lo que mide",
+     "p": [
+      [
+       "termómetro",
+       "temperatura"
+      ],
+      [
+       "veleta",
+       "dirección del viento"
+      ],
+      [
+       "pluviómetro",
+       "lluvia"
+      ],
+      [
+       "anemómetro",
+       "fuerza del viento"
+      ]
+     ],
+     "e": "Termómetro, temperatura; veleta, dirección; pluviómetro, lluvia; anemómetro, fuerza del viento."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos grados marca?",
+     "a": 30,
+     "e": "La línea roja llega al 30.",
+     "picSvg": "<svg viewBox=\"0 0 120 220\"><rect x=\"46\" y=\"14\" width=\"28\" height=\"170\" rx=\"14\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"190\" r=\"24\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M60 190V66\" stroke=\"#e5483f\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M74 144h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"150\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">0</text><path d=\"M74 118h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><path d=\"M74 92h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"98\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">20</text><path d=\"M74 66h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"72\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">30</text><path d=\"M74 40h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"46\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">40</text></svg>"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos grados marca?",
+     "a": 10,
+     "e": "La línea roja llega al 10.",
+     "picSvg": "<svg viewBox=\"0 0 120 220\"><rect x=\"46\" y=\"14\" width=\"28\" height=\"170\" rx=\"14\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"190\" r=\"24\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M60 190V118\" stroke=\"#e5483f\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M74 144h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"150\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">0</text><path d=\"M74 118h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><path d=\"M74 92h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"98\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">20</text><path d=\"M74 66h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"72\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">30</text><path d=\"M74 40h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"46\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">40</text></svg>"
+    },
+    {
+     "q": "Marca 0 grados. ¿Qué te pones?",
+     "a": "abrigo y gorro",
+     "o": [
+      "bañador",
+      "camiseta de manga corta"
+     ],
+     "e": "A 0 grados el agua se congela: hace mucho frío.",
+     "picSvg": "<svg viewBox=\"0 0 120 220\"><rect x=\"46\" y=\"14\" width=\"28\" height=\"170\" rx=\"14\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"190\" r=\"24\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M60 190V144\" stroke=\"#e5483f\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M74 144h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"150\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">0</text><path d=\"M74 118h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><path d=\"M74 92h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"98\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">20</text><path d=\"M74 66h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"72\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">30</text><path d=\"M74 40h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"46\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">40</text></svg>"
+    },
+    {
+     "q": "Marca 38 grados. ¿Qué haces?",
+     "a": "beber agua y buscar sombra",
+     "o": [
+      "ponerte un abrigo",
+      "correr al sol"
+     ],
+     "e": "Con tanto calor hay que protegerse.",
+     "picSvg": "<svg viewBox=\"0 0 120 220\"><rect x=\"46\" y=\"14\" width=\"28\" height=\"170\" rx=\"14\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"190\" r=\"24\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M60 190V45\" stroke=\"#e5483f\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M74 144h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"150\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">0</text><path d=\"M74 118h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"124\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><path d=\"M74 92h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"98\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">20</text><path d=\"M74 66h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"72\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">30</text><path d=\"M74 40h10\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"101\" y=\"46\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">40</text></svg>",
+     "wide": true
+    },
+    {
+     "q": "¿Qué símbolo pondrías si va a llover?",
+     "a": "🌧️",
+     "o": [
+      "☀️",
+      "❄️"
+     ],
+     "e": "La nube con gotas anuncia lluvia."
+    },
+    {
+     "q": "¿Qué símbolo pondrías si va a haber tormenta?",
+     "a": "⛈️",
+     "o": [
+      "☀️",
+      "🌤️"
+     ],
+     "e": "El rayo anuncia tormenta."
+    },
+    {
+     "q": "En una tormenta, ¿dónde NO te pones?",
+     "a": "debajo de un árbol solo",
+     "o": [
+      "dentro de casa",
+      "dentro del coche"
+     ],
+     "e": "Los rayos caen más en los sitios altos y solos.",
+     "pic": "⚡"
+    },
+    {
+     "t": "sort",
+     "q": "¿Hace frío o calor?",
+     "g": [
+      [
+       "Frío",
+       [
+        "nieva",
+        "hiela",
+        "hay escarcha"
+       ]
+      ],
+      [
+       "Calor",
+       [
+        "35 grados",
+        "vamos a la playa",
+        "sudamos"
+       ]
+      ]
+     ],
+     "e": "Con nieve, hielo y escarcha hace frío."
+    },
+    {
+     "t": "tf",
+     "q": "El tiempo puede cambiar en un mismo día.",
+     "a": true,
+     "e": "Puede llover por la mañana y hacer sol por la tarde.",
+     "pic": "🌦️"
+    },
+    {
+     "q": "¿De dónde viene el levante?",
+     "a": "del este",
+     "o": [
+      "del oeste",
+      "del norte"
+     ],
+     "e": "Es un viento muy conocido en Cádiz. Se llama así porque el Sol se levanta por el este."
+    }
+   ]
+  },
+  {
+   "id": "s3-viv-1",
+   "zone": "viv",
+   "title": "Pueblo y ciudad",
+   "emoji": "🏘️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dónde vivimos",
+    "emoji": "📘",
+    "text": "Pueblo: menos habitantes, casas bajas, el campo cerca.\nCiudad: muchos habitantes, edificios altos, más transporte y hospitales.\nUn barrio es una parte de la ciudad o del pueblo. En los dos sitios necesitamos lo mismo: casa, escuela, tiendas y amigos."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Dónde es más frecuente?",
+     "g": [
+      [
+       "En un pueblo",
+       [
+        "casas bajas",
+        "huertos",
+        "poco tráfico",
+        "corrales"
+       ]
+      ],
+      [
+       "En una ciudad",
+       [
+        "rascacielos",
+        "metro",
+        "semáforos",
+        "atascos"
+       ]
+      ]
+     ],
+     "e": "En la ciudad vive más gente, y hay edificios altos y más tráfico."
+    },
+    {
+     "q": "¿Cómo se llama cada parte de una ciudad?",
+     "a": "barrio",
+     "o": [
+      "país",
+      "provincia"
+     ],
+     "e": "Una ciudad tiene muchos barrios."
+    },
+    {
+     "q": "¿Dónde vive más gente?",
+     "a": "en una ciudad",
+     "o": [
+      "en una aldea",
+      "en un cortijo"
+     ],
+     "e": "Las ciudades tienen muchos habitantes."
+    },
+    {
+     "t": "order",
+     "q": "Ordena de menos a más habitantes",
+     "a": [
+      "aldea",
+      "pueblo",
+      "ciudad"
+     ],
+     "sep": " ",
+     "e": "La aldea es la más pequeña y la ciudad, la más grande."
+    },
+    {
+     "q": "¿Qué es un cortijo?",
+     "a": "una casa de campo andaluza",
+     "o": [
+      "un barco",
+      "un barrio de ciudad"
+     ],
+     "e": "Suele tener tierras y animales alrededor.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué transporte solo hay en ciudades grandes?",
+     "a": "el metro",
+     "o": [
+      "la bicicleta",
+      "el coche"
+     ],
+     "e": "En Andalucía hay metro en Sevilla, Málaga y Granada.",
+     "pic": "🚇"
+    },
+    {
+     "q": "¿Por qué muchos pueblos andaluces son blancos?",
+     "a": "la cal refleja el sol y da frescor",
+     "o": [
+      "por la nieve",
+      "por la harina"
+     ],
+     "e": "El blanco devuelve la luz del sol y las casas se calientan menos.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se llama a los que viven cerca de ti?",
+     "a": "vecinos",
+     "o": [
+      "turistas",
+      "pasajeros"
+     ],
+     "e": "Los vecinos comparten calle, edificio o barrio."
+    },
+    {
+     "t": "tf",
+     "q": "En los pueblos también hay escuela y tiendas.",
+     "a": true,
+     "e": "Los servicios más importantes están en pueblos y ciudades."
+    },
+    {
+     "t": "tf",
+     "q": "Todas las ciudades están junto al mar.",
+     "a": false,
+     "e": "Córdoba, Granada o Jaén están en el interior."
+    }
+   ]
+  },
+  {
+   "id": "s3-viv-2",
+   "zone": "viv",
+   "title": "El ayuntamiento",
+   "emoji": "🏛️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Quién organiza el municipio",
+    "emoji": "📘",
+    "text": "Cada municipio tiene un ayuntamiento.\nLo forman la alcaldesa o el alcalde y los concejales. Los vecinos adultos los eligen votando cada 4 años.\nSe ocupa de la limpieza, los parques, el agua, la luz de las calles, la policía local y la biblioteca. Se paga con los impuestos de todos."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada persona con su trabajo",
+     "p": [
+      [
+       "alcaldesa",
+       "dirige el municipio"
+      ],
+      [
+       "policía local",
+       "ordena el tráfico"
+      ],
+      [
+       "barrendero",
+       "limpia las calles"
+      ],
+      [
+       "bibliotecaria",
+       "cuida los libros"
+      ]
+     ],
+     "e": "Todos trabajan para que el municipio funcione."
+    },
+    {
+     "t": "match",
+     "q": "Une cada problema con quién ayuda",
+     "p": [
+      [
+       "un incendio",
+       "bomberos"
+      ],
+      [
+       "un atasco",
+       "policía local"
+      ],
+      [
+       "alguien enfermo",
+       "ambulancia"
+      ],
+      [
+       "basura en la calle",
+       "limpieza"
+      ]
+     ],
+     "e": "Cada servicio se ocupa de una cosa."
+    },
+    {
+     "q": "¿Quién dirige el ayuntamiento?",
+     "a": "la alcaldesa o el alcalde",
+     "o": [
+      "la directora del colegio",
+      "el rey"
+     ],
+     "e": "Con la ayuda de los concejales.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se elige al alcalde o alcaldesa?",
+     "a": "votando",
+     "o": [
+      "por sorteo",
+      "por altura"
+     ],
+     "e": "Los vecinos votan a los concejales y ellos eligen a la alcaldesa o el alcalde.",
+     "pic": "🗳️"
+    },
+    {
+     "q": "¿Cada cuántos años hay elecciones municipales?",
+     "a": "4",
+     "o": [
+      "1",
+      "20"
+     ],
+     "e": "Cada 4 años."
+    },
+    {
+     "q": "¿Qué número marcas en una emergencia?",
+     "a": "112",
+     "o": [
+      "100",
+      "999"
+     ],
+     "e": "El 112 es gratis y sirve en toda Europa.",
+     "pic": "☎️"
+    },
+    {
+     "q": "¿De dónde sale el dinero para arreglar una calle?",
+     "a": "de los impuestos",
+     "o": [
+      "del aire",
+      "de la lotería"
+     ],
+     "e": "Los pagamos entre todos."
+    },
+    {
+     "q": "Un columpio del parque está roto. ¿A quién se avisa?",
+     "a": "al ayuntamiento",
+     "o": [
+      "a la panadería",
+      "al aeropuerto"
+     ],
+     "e": "Los parques son del municipio."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es un servicio del municipio?",
+     "g": [
+      [
+       "Sí",
+       [
+        "alumbrado",
+        "parques",
+        "limpieza"
+       ]
+      ],
+      [
+       "No",
+       [
+        "tu cumpleaños",
+        "tu habitación",
+        "un videojuego"
+       ]
+      ]
+     ],
+     "e": "Los servicios son para todos los vecinos."
+    },
+    {
+     "t": "tf",
+     "q": "Los parques son de todos y todos debemos cuidarlos.",
+     "a": true,
+     "e": "Son un bien común."
+    }
+   ]
+  },
+  {
+   "id": "s3-viv-3",
+   "zone": "viv",
+   "title": "Normas y derechos",
+   "emoji": "🤝",
+   "reading": {
+    "kind": "ficha",
+    "title": "Convivir",
+    "emoji": "📘",
+    "text": "Las normas nos ayudan a vivir juntos: respetar turnos, escuchar, cuidar lo de todos.\nLos niños y las niñas tienen derechos: a una familia, a la escuela, a la salud, a jugar y a que se les escuche.\nSomos distintos y valemos lo mismo."
+   },
+   "items": [
+    {
+     "q": "Una niña nueva no habla español. ¿Qué haces?",
+     "a": "la invitas a jugar y le enseñas",
+     "o": [
+      "la dejas sola",
+      "te ríes"
+     ],
+     "e": "Con gestos y dibujos también se hacen amigos.",
+     "wide": true
+    },
+    {
+     "q": "Dos quieren el mismo columpio. ¿Qué es justo?",
+     "a": "hacer turnos",
+     "o": [
+      "empujar",
+      "que gane el más alto"
+     ],
+     "e": "Así juegan los dos."
+    },
+    {
+     "q": "Un compañero molesta a otro todos los días. ¿Qué haces?",
+     "a": "avisar a un adulto y apoyarlo",
+     "o": [
+      "mirar y callar",
+      "reírte"
+     ],
+     "e": "Contarlo no es chivarse: es ayudar.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es un derecho de los niños?",
+     "a": "ir a la escuela",
+     "o": [
+      "conducir",
+      "no dormir nunca"
+     ],
+     "e": "La educación es un derecho.",
+     "pic": "🏫"
+    },
+    {
+     "q": "¿Cuál es una responsabilidad en casa?",
+     "a": "recoger tu cuarto",
+     "o": [
+      "pagar la luz",
+      "conducir el coche"
+     ],
+     "e": "Cada uno ayuda según su edad."
+    },
+    {
+     "q": "¿Quién tiene que hacer las tareas de casa?",
+     "a": "todos",
+     "o": [
+      "solo las madres",
+      "solo las niñas"
+     ],
+     "e": "En casa se reparten entre todos.",
+     "pic": "🧹"
+    },
+    {
+     "q": "Rompes un cristal sin querer. ¿Qué haces?",
+     "a": "decirlo y pedir perdón",
+     "o": [
+      "culpar a otro",
+      "esconderte"
+     ],
+     "e": "Ser sincero ayuda a arreglarlo."
+    },
+    {
+     "t": "tf",
+     "q": "Una niña puede ser bombera y un niño, bailarín.",
+     "a": true,
+     "e": "Cada persona elige según lo que le gusta."
+    },
+    {
+     "t": "tf",
+     "q": "Las normas solo son para los niños.",
+     "a": false,
+     "e": "Son para todos, también para los adultos."
+    },
+    {
+     "t": "sort",
+     "q": "¿Ayuda a convivir?",
+     "g": [
+      [
+       "Sí",
+       [
+        "escuchar",
+        "pedir perdón",
+        "compartir",
+        "dar las gracias"
+       ]
+      ],
+      [
+       "No",
+       [
+        "gritar",
+        "insultar",
+        "colarse",
+        "empujar"
+       ]
+      ]
+     ],
+     "e": "Los buenos gestos hacen que todos estemos a gusto."
+    },
+    {
+     "q": "En una votación de clase gana otro juego. ¿Qué haces?",
+     "a": "aceptar lo que han votado",
+     "o": [
+      "enfadarte y no jugar",
+      "votar cinco veces"
+     ],
+     "e": "Votar es decidir entre todos y aceptar el resultado.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "s3-viv-4",
+   "zone": "viv",
+   "title": "Del campo a la mesa",
+   "emoji": "🌾",
+   "reading": {
+    "kind": "ficha",
+    "title": "Trabajos en cadena",
+    "emoji": "📘",
+    "text": "Unos sacan productos de la naturaleza: agricultora, ganadero, pescador.\nOtros los transforman: panadera, carpintero, obrera de fábrica.\nOtros dan un servicio: tendero, médica, conductor, maestra."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena el camino del pan",
+     "a": [
+      "sembrar trigo",
+      "moler el grano",
+      "hornear",
+      "vender el pan"
+     ],
+     "sep": " ",
+     "e": "Trigo, harina, pan y a la panadería."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino del aceite",
+     "a": [
+      "recoger aceitunas",
+      "llevarlas a la almazara",
+      "llenar botellas",
+      "venderlas"
+     ],
+     "sep": " ",
+     "e": "La almazara es el molino donde se saca el aceite."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino de la leche",
+     "a": [
+      "ordeñar la vaca",
+      "envasar la leche",
+      "llevarla a la tienda",
+      "beberla"
+     ],
+     "sep": " ",
+     "e": "De la granja a la fábrica, a la tienda y a casa."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué hace?",
+     "g": [
+      [
+       "Saca de la naturaleza",
+       [
+        "agricultora",
+        "pescador",
+        "ganadera"
+       ]
+      ],
+      [
+       "Lo transforma",
+       [
+        "panadero",
+        "carpintera",
+        "quesero"
+       ]
+      ],
+      [
+       "Da un servicio",
+       [
+        "médica",
+        "cartero",
+        "maestra"
+       ]
+      ]
+     ],
+     "e": "Unos sacan, otros transforman y otros dan servicios."
+    },
+    {
+     "q": "¿Cómo se llama el sitio donde se hace el aceite de oliva?",
+     "a": "almazara",
+     "o": [
+      "panadería",
+      "lonja"
+     ],
+     "e": "En Andalucía hay muchísimas."
+    },
+    {
+     "q": "¿Dónde se vende el pescado recién llegado del mar?",
+     "a": "en la lonja",
+     "o": [
+      "en la almazara",
+      "en la biblioteca"
+     ],
+     "e": "Los pescadores lo llevan allí cada día.",
+     "pic": "🐟"
+    },
+    {
+     "q": "¿Quién cultiva las fresas de Huelva?",
+     "a": "agricultores y agricultoras",
+     "o": [
+      "pescadores",
+      "carpinteros"
+     ],
+     "e": "Huelva es famosa por sus fresas.",
+     "pic": "🍓",
+     "wide": true
+    },
+    {
+     "q": "¿Qué se saca del trigo?",
+     "a": "harina",
+     "o": [
+      "aceite",
+      "leche"
+     ],
+     "e": "El trigo se muele y sale la harina.",
+     "pic": "🌾"
+    },
+    {
+     "q": "¿Quién lleva los productos a las tiendas?",
+     "a": "la transportista",
+     "o": [
+      "la dentista",
+      "el pintor"
+     ],
+     "e": "Conduce el camión que los reparte.",
+     "pic": "🚚"
+    },
+    {
+     "t": "tf",
+     "q": "Todos los trabajos son importantes.",
+     "a": true,
+     "e": "Nos necesitamos unos a otros."
+    }
+   ]
+  },
+  {
+   "id": "s3-viv-5",
+   "zone": "viv",
+   "title": "Comprar con cabeza",
+   "emoji": "🛒",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Lo necesito o lo quiero?",
+    "emoji": "📘",
+    "text": "Necesito: comida, agua, ropa, una casa.\nQuiero: juguetes, golosinas, otra camiseta de moda.\nAntes de comprar, compara precios y piensa si ya tienes algo igual. Ahorrar es guardar un poco para después."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Lo necesitas o lo quieres?",
+     "g": [
+      [
+       "Lo necesito",
+       [
+        "comida",
+        "agua",
+        "abrigo en invierno",
+        "medicinas"
+       ]
+      ],
+      [
+       "Lo quiero",
+       [
+        "un videojuego",
+        "golosinas",
+        "pegatinas",
+        "otro peluche"
+       ]
+      ]
+     ],
+     "e": "Sin comida, agua, abrigo o medicinas no podemos vivir bien."
+    },
+    {
+     "q": "Tienes 10 € y quieres un juego de 15 €. ¿Qué haces?",
+     "a": "ahorrar hasta tener 15 €",
+     "o": [
+      "cogerlo sin pagar",
+      "tirar los 10 €"
+     ],
+     "e": "Con paciencia lo consigues.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Ahorras 2 € cada semana. ¿Cuántos euros tienes en 6 semanas?",
+     "a": 12,
+     "e": "2 × 6 = 12 €."
+    },
+    {
+     "q": "Un anuncio dice que un juguete te hará volar. ¿Qué piensas?",
+     "a": "que exagera para venderlo",
+     "o": [
+      "que es verdad",
+      "que hay que comprar dos"
+     ],
+     "e": "Los anuncios quieren que compremos.",
+     "wide": true,
+     "pic": "📺"
+    },
+    {
+     "q": "¿Qué guardas por si hay que devolver algo?",
+     "a": "el tique",
+     "o": [
+      "la bolsa",
+      "el anuncio"
+     ],
+     "e": "El tique demuestra lo que pagaste."
+    },
+    {
+     "q": "¿Qué es comprar productos de temporada?",
+     "a": "los que da la tierra en esa época",
+     "o": [
+      "los más caros",
+      "los de plástico"
+     ],
+     "e": "Son más frescos y contaminan menos.",
+     "wide": true,
+     "pic": "🍊"
+    },
+    {
+     "q": "Dos zumos iguales: uno a 2 € y otro a 3 €. ¿Cuál compras?",
+     "a": "el de 2 €",
+     "o": [
+      "el de 3 €",
+      "los dos"
+     ],
+     "e": "Si son iguales, el barato es mejor compra."
+    },
+    {
+     "t": "tf",
+     "q": "Se puede arreglar o prestar algo en vez de comprarlo.",
+     "a": true,
+     "e": "Se ahorra y se genera menos basura."
+    },
+    {
+     "t": "tf",
+     "q": "Lo más caro siempre es lo mejor.",
+     "a": false,
+     "e": "Hay que comparar: a veces es igual."
+    },
+    {
+     "q": "¿Qué haces antes de ir a comprar?",
+     "a": "una lista",
+     "o": [
+      "una carrera",
+      "una siesta"
+     ],
+     "e": "Con la lista compras solo lo que falta.",
+     "pic": "📝"
+    }
+   ]
+  },
+  {
+   "id": "s3-viv-6",
+   "zone": "viv",
+   "title": "Me muevo con seguridad",
+   "emoji": "🚦",
+   "reading": {
+    "kind": "ficha",
+    "title": "Peatón, bici y coche",
+    "emoji": "📘",
+    "text": "A pie: por la acera, y se cruza por el paso de peatones mirando a los dos lados.\nEn bici: casco siempre, luces y por el carril bici.\nEn coche: sillita o elevador y cinturón, siempre en el asiento de atrás."
+   },
+   "items": [
+    {
+     "q": "El semáforo de peatones está en rojo y no viene nadie. ¿Qué haces?",
+     "a": "esperar al verde",
+     "o": [
+      "cruzar corriendo",
+      "cruzar despacio"
+     ],
+     "e": "Un coche puede aparecer de pronto.",
+     "pic": "🚦"
+    },
+    {
+     "q": "¿Por dónde caminas en la ciudad?",
+     "a": "por la acera",
+     "o": [
+      "por la carretera",
+      "por el carril bici"
+     ],
+     "e": "La acera es de los peatones."
+    },
+    {
+     "q": "¿Qué te pones siempre para ir en bici?",
+     "a": "el casco",
+     "o": [
+      "un gorro de lana",
+      "unos auriculares"
+     ],
+     "e": "El casco protege la cabeza si te caes.",
+     "pic": "🚲"
+    },
+    {
+     "q": "¿Dónde te sientas en el coche?",
+     "a": "detrás, con la sillita y el cinturón",
+     "o": [
+      "delante, en brazos",
+      "en el maletero"
+     ],
+     "e": "Es lo más seguro para ti.",
+     "pic": "🚗",
+     "wide": true
+    },
+    {
+     "q": "¿Qué miras antes de cruzar?",
+     "a": "a los dos lados",
+     "o": [
+      "al suelo",
+      "al móvil"
+     ],
+     "e": "Izquierda, derecha y otra vez izquierda."
+    },
+    {
+     "q": "El balón se va a la carretera. ¿Qué haces?",
+     "a": "parar y avisar a un adulto",
+     "o": [
+      "correr a por él",
+      "tirar otro balón"
+     ],
+     "e": "Nunca se corre detrás de un balón.",
+     "pic": "⚽",
+     "wide": true
+    },
+    {
+     "q": "Vas andando de noche por un camino. ¿Qué te pones?",
+     "a": "un chaleco reflectante",
+     "o": [
+      "ropa negra",
+      "gafas de sol"
+     ],
+     "e": "Así te ven los conductores."
+    },
+    {
+     "q": "¿Qué significa una señal redonda con el borde rojo?",
+     "a": "prohibido",
+     "o": [
+      "peligro",
+      "información"
+     ],
+     "e": "Las triangulares avisan de un peligro.",
+     "pic": "🚳"
+    },
+    {
+     "t": "sort",
+     "q": "¿Es seguro?",
+     "g": [
+      [
+       "Seguro",
+       [
+        "esperar en la acera",
+        "usar casco",
+        "cruzar en verde"
+       ]
+      ],
+      [
+       "Peligroso",
+       [
+        "cruzar con el móvil",
+        "bajar en marcha",
+        "jugar en la calzada"
+       ]
+      ]
+     ],
+     "e": "Estar atento evita la mayoría de los accidentes."
+    },
+    {
+     "t": "tf",
+     "q": "Las bicis también tienen que parar en los semáforos.",
+     "a": true,
+     "e": "Las normas son para todos los vehículos."
+    },
+    {
+     "t": "order",
+     "q": "Ordena cómo se cruza",
+     "a": [
+      "parar",
+      "mirar",
+      "escuchar",
+      "cruzar"
+     ],
+     "sep": " ",
+     "e": "Paro, miro, escucho y cruzo."
+    }
+   ]
+  },
+  {
+   "id": "s3-and-1",
+   "zone": "and",
+   "title": "Las ocho provincias",
+   "emoji": "🗺️",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Andalucía",
+    "emoji": "📘",
+    "text": "Tiene ocho provincias: Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla.\nAl oeste, Huelva, junto a Portugal. Al este, Almería. Al norte, Córdoba y Jaén. Al sur, Cádiz y Málaga.\nLa capital de Andalucía es Sevilla."
+   },
+   "items": [
+    {
+     "q": "¿Qué provincia está pintada de rosa?",
+     "a": "Huelva",
+     "o": [
+      "Sevilla",
+      "Cádiz"
+     ],
+     "e": "Es Huelva. Es la que está más al oeste, junto a Portugal.",
+     "picSvg": "<svg viewBox=\"0 0 300 180\"><path d=\"M113 166L112 166L112 165L111 164L109 164L109 165L108 166L108 167L109 168L108 168L109 169L109 171L108 171L108 172L107 172L102 174L101 174L100 175L99 173L97 172L96 171L94 171L93 170L91 170L89 168L86 164L82 164L79 163L78 162L76 158L73 156L73 154L72 153L72 152L70 150L69 147L68 146L67 143L66 143L66 142L67 142L69 144L68 144L69 145L69 146L70 146L70 145L71 145L72 143L71 144L69 142L70 141L69 139L67 137L63 137L62 136L61 136L61 133L60 132L60 131L59 130L59 129L61 127L63 126L64 126L64 120L66 119L69 119L73 120L76 122L82 123L84 122L86 123L87 121L87 120L89 119L90 118L95 118L96 116L97 115L98 116L101 118L103 118L106 115L106 111L107 110L108 110L109 111L109 113L108 115L108 116L109 116L115 112L116 112L118 116L120 116L123 113L125 116L126 118L126 120L125 121L124 123L122 124L121 124L117 121L115 121L114 123L113 124L114 125L115 127L115 129L114 130L113 134L113 135L111 136L108 137L107 139L106 140L105 140L101 142L100 142L100 143L102 145L103 145L105 143L109 143L110 144L111 146L113 148L114 151L114 155L116 154L118 157L117 157L117 158L116 158L116 159L115 160Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M11 101L10 98L10 97L11 96L10 94L10 89L9 87L9 85L8 84L8 82L6 80L6 79L5 78L6 78L6 76L7 76L8 74L9 73L9 70L10 68L15 63L16 60L17 58L18 55L18 52L23 52L25 50L25 49L26 49L29 50L30 50L31 48L31 47L32 46L33 44L33 42L34 41L34 39L35 38L42 40L42 42L41 42L41 44L42 45L50 45L50 46L51 46L52 48L52 49L53 50L57 50L59 48L60 48L62 49L63 50L63 51L65 51L71 54L72 55L73 57L75 57L74 61L75 63L74 64L72 63L70 65L70 68L69 68L68 67L68 66L66 66L59 68L58 68L56 71L55 72L55 74L56 75L59 74L61 76L61 77L62 79L63 82L65 86L65 87L64 88L63 88L63 91L62 92L62 93L64 94L64 96L63 98L63 99L64 102L63 104L63 106L62 108L62 110L63 114L62 117L64 119L63 121L64 124L63 125L62 125L60 123L59 119L58 117L56 116L44 107L43 106L42 106L41 105L39 104L38 103L37 103L36 101L36 99L37 99L38 96L35 99L33 99L35 101L35 102L34 103L30 100L29 100L27 99L25 100L27 100L15 101L14 102L12 102Z\" fill=\"#e8587a\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M296 89L295 90L295 91L294 91L293 92L293 94L287 100L286 103L286 105L285 107L285 108L284 112L282 114L282 115L283 115L283 117L281 117L280 118L278 119L278 120L277 123L275 125L275 127L273 127L273 128L271 130L270 130L266 128L265 126L264 125L262 124L261 123L259 123L257 125L256 124L250 124L249 125L248 127L247 130L244 133L241 133L239 132L238 131L237 131L237 132L236 132L236 131L234 130L233 129L222 129L222 126L227 123L226 121L226 120L225 120L225 118L229 115L229 113L228 111L228 108L229 107L231 107L231 106L232 104L232 103L234 103L234 102L235 97L236 97L236 96L238 96L241 99L243 99L245 100L245 95L246 94L246 89L254 83L260 81L259 75L262 75L262 69L264 67L264 58L268 56L269 58L272 57L272 58L274 58L279 59L279 60L278 61L278 74L286 85L286 86L288 86L288 85L291 86Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M222 129L221 129L217 128L212 129L210 131L208 132L205 132L203 130L202 131L200 130L199 129L196 129L195 130L190 130L190 128L191 125L188 122L185 122L172 116L166 112L166 110L164 102L167 99L166 97L168 95L168 92L169 91L171 92L172 91L173 91L176 88L179 88L182 90L187 89L190 84L195 81L198 80L204 75L206 76L208 78L209 78L213 77L214 77L215 75L216 74L218 73L219 74L224 76L225 75L227 75L229 76L230 74L233 72L234 67L234 65L239 57L243 53L244 53L245 54L248 51L248 47L251 46L255 48L260 50L261 50L261 49L264 52L266 56L268 56L264 58L264 67L262 69L262 75L259 75L260 81L254 83L246 89L246 94L245 95L245 100L243 99L241 99L238 96L236 96L236 97L235 97L234 102L234 103L232 103L232 104L231 106L231 107L229 107L228 108L228 111L229 113L229 115L225 118L225 120L226 120L226 121L227 123L222 126Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 130L189 129L187 128L185 129L181 130L177 129L175 129L174 130L170 131L168 131L159 130L158 131L157 133L156 134L156 135L155 136L155 137L153 139L150 140L149 142L147 143L147 144L146 144L144 145L142 144L134 144L130 147L127 147L125 149L122 149L121 150L120 150L119 153L119 154L118 156L118 157L116 154L114 155L114 151L113 148L111 146L110 144L109 143L105 143L103 145L102 145L100 143L100 142L101 142L105 140L106 140L107 139L108 137L111 136L113 135L113 134L114 130L115 129L115 127L114 125L113 124L114 123L115 121L117 121L121 124L122 124L124 123L125 121L126 120L126 118L125 116L123 113L134 106L135 105L133 103L132 103L132 102L134 102L136 103L137 102L137 101L138 101L140 103L141 103L143 102L144 101L144 100L143 98L144 97L149 97L150 99L153 100L156 98L157 96L160 96L161 100L163 101L164 102L166 110L166 112L172 116L185 122L188 122L191 125L190 128Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M69 119L70 119L71 117L70 118L69 118L68 119L67 118L65 119L64 119L62 117L63 114L62 110L62 108L63 106L63 104L64 102L63 99L63 98L64 96L64 94L62 93L62 92L63 91L63 88L64 88L65 87L65 86L63 82L62 79L61 77L61 76L59 74L56 75L55 74L55 72L56 71L58 68L59 68L66 66L68 66L68 67L69 68L70 68L70 65L72 63L74 64L75 63L74 61L75 57L73 57L72 55L72 54L74 53L75 52L80 52L82 51L83 51L84 50L84 49L85 47L85 44L87 42L88 42L88 41L89 40L90 40L94 39L96 41L96 42L95 42L95 43L94 43L94 45L95 46L96 45L97 45L98 44L98 43L101 43L101 44L106 48L107 52L109 55L110 56L110 59L113 62L113 64L114 64L115 65L115 70L111 70L110 71L110 74L111 75L113 75L116 74L121 72L124 72L125 70L128 69L130 69L131 70L132 72L132 75L133 75L133 76L134 77L133 80L133 81L135 82L136 84L136 86L137 88L139 91L141 93L142 93L144 91L145 91L146 92L146 95L147 96L147 97L144 97L143 98L144 100L144 101L143 102L141 103L140 103L138 101L137 101L137 102L136 103L134 102L132 102L132 103L133 103L135 105L134 106L123 113L120 116L118 116L116 112L115 112L109 116L108 116L108 115L109 113L109 111L108 110L107 110L106 111L106 115L103 118L101 118L98 116L97 115L96 116L95 118L90 118L89 119L87 120L87 121L86 123L84 122L82 123L76 122L73 120Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M179 88L176 88L173 91L172 91L171 92L169 91L168 92L168 95L166 97L167 99L164 102L163 101L161 100L160 96L157 96L156 98L153 100L150 99L149 97L147 97L147 96L146 95L146 92L145 91L144 91L142 93L141 93L139 91L137 88L136 86L136 84L135 82L133 81L133 80L134 77L133 76L133 75L132 75L132 72L131 70L130 69L128 69L125 70L124 72L121 72L116 74L113 75L111 75L110 74L110 71L111 70L115 70L115 65L114 64L113 64L113 62L110 59L110 56L109 55L107 52L106 48L101 44L101 43L104 41L104 38L105 37L105 36L104 35L104 33L103 33L103 31L102 31L102 28L102 28L102 24L103 24L105 23L109 19L110 19L110 17L111 17L111 16L112 15L115 15L115 14L117 12L120 10L121 10L122 9L122 7L126 7L127 6L128 6L131 8L133 9L137 9L137 12L139 14L141 14L143 15L144 16L145 16L148 19L149 19L149 20L150 21L152 21L155 24L156 26L157 26L157 27L159 28L161 28L164 29L166 29L167 30L169 33L169 37L170 38L171 40L171 43L170 43L167 47L167 50L166 50L165 51L166 53L165 62L166 63L166 64L167 64L168 65L168 68L169 69L170 69L171 70L171 72L169 73L169 75L170 75L172 77L174 80L175 82L175 83L177 85Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M251 46L248 47L248 51L245 54L244 53L243 53L239 57L234 65L234 67L233 72L230 74L229 76L227 75L225 75L224 76L219 74L218 73L216 74L215 75L214 77L213 77L209 78L208 78L206 76L204 75L198 80L195 81L190 84L187 89L182 90L179 88L177 85L175 83L175 82L174 80L172 77L170 75L169 75L169 73L171 72L171 70L170 69L169 69L168 68L168 65L167 64L166 64L166 63L165 62L166 53L165 51L166 50L167 50L167 47L170 43L171 43L171 40L170 38L169 37L169 33L167 30L166 29L166 26L169 26L171 27L187 27L188 26L188 25L195 25L196 26L200 26L200 24L201 23L202 23L202 25L203 25L205 26L207 26L208 25L209 25L210 24L210 22L211 22L212 21L214 21L215 22L217 22L220 23L223 23L225 21L226 21L226 22L228 24L229 24L229 23L230 22L234 22L234 23L235 23L235 22L236 22L236 21L238 20L239 20L241 18L242 19L245 20L246 20L247 19L248 20L250 20L250 25L254 26L254 32L256 34L257 34L257 36L256 36L256 39L253 43L252 44L252 45L251 45Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué provincia está pintada de rosa?",
+     "a": "Sevilla",
+     "o": [
+      "Córdoba",
+      "Huelva"
+     ],
+     "e": "Es Sevilla. Está entre Huelva y Córdoba, y es la capital de Andalucía.",
+     "picSvg": "<svg viewBox=\"0 0 300 180\"><path d=\"M113 166L112 166L112 165L111 164L109 164L109 165L108 166L108 167L109 168L108 168L109 169L109 171L108 171L108 172L107 172L102 174L101 174L100 175L99 173L97 172L96 171L94 171L93 170L91 170L89 168L86 164L82 164L79 163L78 162L76 158L73 156L73 154L72 153L72 152L70 150L69 147L68 146L67 143L66 143L66 142L67 142L69 144L68 144L69 145L69 146L70 146L70 145L71 145L72 143L71 144L69 142L70 141L69 139L67 137L63 137L62 136L61 136L61 133L60 132L60 131L59 130L59 129L61 127L63 126L64 126L64 120L66 119L69 119L73 120L76 122L82 123L84 122L86 123L87 121L87 120L89 119L90 118L95 118L96 116L97 115L98 116L101 118L103 118L106 115L106 111L107 110L108 110L109 111L109 113L108 115L108 116L109 116L115 112L116 112L118 116L120 116L123 113L125 116L126 118L126 120L125 121L124 123L122 124L121 124L117 121L115 121L114 123L113 124L114 125L115 127L115 129L114 130L113 134L113 135L111 136L108 137L107 139L106 140L105 140L101 142L100 142L100 143L102 145L103 145L105 143L109 143L110 144L111 146L113 148L114 151L114 155L116 154L118 157L117 157L117 158L116 158L116 159L115 160Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M11 101L10 98L10 97L11 96L10 94L10 89L9 87L9 85L8 84L8 82L6 80L6 79L5 78L6 78L6 76L7 76L8 74L9 73L9 70L10 68L15 63L16 60L17 58L18 55L18 52L23 52L25 50L25 49L26 49L29 50L30 50L31 48L31 47L32 46L33 44L33 42L34 41L34 39L35 38L42 40L42 42L41 42L41 44L42 45L50 45L50 46L51 46L52 48L52 49L53 50L57 50L59 48L60 48L62 49L63 50L63 51L65 51L71 54L72 55L73 57L75 57L74 61L75 63L74 64L72 63L70 65L70 68L69 68L68 67L68 66L66 66L59 68L58 68L56 71L55 72L55 74L56 75L59 74L61 76L61 77L62 79L63 82L65 86L65 87L64 88L63 88L63 91L62 92L62 93L64 94L64 96L63 98L63 99L64 102L63 104L63 106L62 108L62 110L63 114L62 117L64 119L63 121L64 124L63 125L62 125L60 123L59 119L58 117L56 116L44 107L43 106L42 106L41 105L39 104L38 103L37 103L36 101L36 99L37 99L38 96L35 99L33 99L35 101L35 102L34 103L30 100L29 100L27 99L25 100L27 100L15 101L14 102L12 102Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M296 89L295 90L295 91L294 91L293 92L293 94L287 100L286 103L286 105L285 107L285 108L284 112L282 114L282 115L283 115L283 117L281 117L280 118L278 119L278 120L277 123L275 125L275 127L273 127L273 128L271 130L270 130L266 128L265 126L264 125L262 124L261 123L259 123L257 125L256 124L250 124L249 125L248 127L247 130L244 133L241 133L239 132L238 131L237 131L237 132L236 132L236 131L234 130L233 129L222 129L222 126L227 123L226 121L226 120L225 120L225 118L229 115L229 113L228 111L228 108L229 107L231 107L231 106L232 104L232 103L234 103L234 102L235 97L236 97L236 96L238 96L241 99L243 99L245 100L245 95L246 94L246 89L254 83L260 81L259 75L262 75L262 69L264 67L264 58L268 56L269 58L272 57L272 58L274 58L279 59L279 60L278 61L278 74L286 85L286 86L288 86L288 85L291 86Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M222 129L221 129L217 128L212 129L210 131L208 132L205 132L203 130L202 131L200 130L199 129L196 129L195 130L190 130L190 128L191 125L188 122L185 122L172 116L166 112L166 110L164 102L167 99L166 97L168 95L168 92L169 91L171 92L172 91L173 91L176 88L179 88L182 90L187 89L190 84L195 81L198 80L204 75L206 76L208 78L209 78L213 77L214 77L215 75L216 74L218 73L219 74L224 76L225 75L227 75L229 76L230 74L233 72L234 67L234 65L239 57L243 53L244 53L245 54L248 51L248 47L251 46L255 48L260 50L261 50L261 49L264 52L266 56L268 56L264 58L264 67L262 69L262 75L259 75L260 81L254 83L246 89L246 94L245 95L245 100L243 99L241 99L238 96L236 96L236 97L235 97L234 102L234 103L232 103L232 104L231 106L231 107L229 107L228 108L228 111L229 113L229 115L225 118L225 120L226 120L226 121L227 123L222 126Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 130L189 129L187 128L185 129L181 130L177 129L175 129L174 130L170 131L168 131L159 130L158 131L157 133L156 134L156 135L155 136L155 137L153 139L150 140L149 142L147 143L147 144L146 144L144 145L142 144L134 144L130 147L127 147L125 149L122 149L121 150L120 150L119 153L119 154L118 156L118 157L116 154L114 155L114 151L113 148L111 146L110 144L109 143L105 143L103 145L102 145L100 143L100 142L101 142L105 140L106 140L107 139L108 137L111 136L113 135L113 134L114 130L115 129L115 127L114 125L113 124L114 123L115 121L117 121L121 124L122 124L124 123L125 121L126 120L126 118L125 116L123 113L134 106L135 105L133 103L132 103L132 102L134 102L136 103L137 102L137 101L138 101L140 103L141 103L143 102L144 101L144 100L143 98L144 97L149 97L150 99L153 100L156 98L157 96L160 96L161 100L163 101L164 102L166 110L166 112L172 116L185 122L188 122L191 125L190 128Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M69 119L70 119L71 117L70 118L69 118L68 119L67 118L65 119L64 119L62 117L63 114L62 110L62 108L63 106L63 104L64 102L63 99L63 98L64 96L64 94L62 93L62 92L63 91L63 88L64 88L65 87L65 86L63 82L62 79L61 77L61 76L59 74L56 75L55 74L55 72L56 71L58 68L59 68L66 66L68 66L68 67L69 68L70 68L70 65L72 63L74 64L75 63L74 61L75 57L73 57L72 55L72 54L74 53L75 52L80 52L82 51L83 51L84 50L84 49L85 47L85 44L87 42L88 42L88 41L89 40L90 40L94 39L96 41L96 42L95 42L95 43L94 43L94 45L95 46L96 45L97 45L98 44L98 43L101 43L101 44L106 48L107 52L109 55L110 56L110 59L113 62L113 64L114 64L115 65L115 70L111 70L110 71L110 74L111 75L113 75L116 74L121 72L124 72L125 70L128 69L130 69L131 70L132 72L132 75L133 75L133 76L134 77L133 80L133 81L135 82L136 84L136 86L137 88L139 91L141 93L142 93L144 91L145 91L146 92L146 95L147 96L147 97L144 97L143 98L144 100L144 101L143 102L141 103L140 103L138 101L137 101L137 102L136 103L134 102L132 102L132 103L133 103L135 105L134 106L123 113L120 116L118 116L116 112L115 112L109 116L108 116L108 115L109 113L109 111L108 110L107 110L106 111L106 115L103 118L101 118L98 116L97 115L96 116L95 118L90 118L89 119L87 120L87 121L86 123L84 122L82 123L76 122L73 120Z\" fill=\"#e8587a\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M179 88L176 88L173 91L172 91L171 92L169 91L168 92L168 95L166 97L167 99L164 102L163 101L161 100L160 96L157 96L156 98L153 100L150 99L149 97L147 97L147 96L146 95L146 92L145 91L144 91L142 93L141 93L139 91L137 88L136 86L136 84L135 82L133 81L133 80L134 77L133 76L133 75L132 75L132 72L131 70L130 69L128 69L125 70L124 72L121 72L116 74L113 75L111 75L110 74L110 71L111 70L115 70L115 65L114 64L113 64L113 62L110 59L110 56L109 55L107 52L106 48L101 44L101 43L104 41L104 38L105 37L105 36L104 35L104 33L103 33L103 31L102 31L102 28L102 28L102 24L103 24L105 23L109 19L110 19L110 17L111 17L111 16L112 15L115 15L115 14L117 12L120 10L121 10L122 9L122 7L126 7L127 6L128 6L131 8L133 9L137 9L137 12L139 14L141 14L143 15L144 16L145 16L148 19L149 19L149 20L150 21L152 21L155 24L156 26L157 26L157 27L159 28L161 28L164 29L166 29L167 30L169 33L169 37L170 38L171 40L171 43L170 43L167 47L167 50L166 50L165 51L166 53L165 62L166 63L166 64L167 64L168 65L168 68L169 69L170 69L171 70L171 72L169 73L169 75L170 75L172 77L174 80L175 82L175 83L177 85Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M251 46L248 47L248 51L245 54L244 53L243 53L239 57L234 65L234 67L233 72L230 74L229 76L227 75L225 75L224 76L219 74L218 73L216 74L215 75L214 77L213 77L209 78L208 78L206 76L204 75L198 80L195 81L190 84L187 89L182 90L179 88L177 85L175 83L175 82L174 80L172 77L170 75L169 75L169 73L171 72L171 70L170 69L169 69L168 68L168 65L167 64L166 64L166 63L165 62L166 53L165 51L166 50L167 50L167 47L170 43L171 43L171 40L170 38L169 37L169 33L167 30L166 29L166 26L169 26L171 27L187 27L188 26L188 25L195 25L196 26L200 26L200 24L201 23L202 23L202 25L203 25L205 26L207 26L208 25L209 25L210 24L210 22L211 22L212 21L214 21L215 22L217 22L220 23L223 23L225 21L226 21L226 22L228 24L229 24L229 23L230 22L234 22L234 23L235 23L235 22L236 22L236 21L238 20L239 20L241 18L242 19L245 20L246 20L247 19L248 20L250 20L250 25L254 26L254 32L256 34L257 34L257 36L256 36L256 39L253 43L252 44L252 45L251 45Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué provincia está pintada de rosa?",
+     "a": "Cádiz",
+     "o": [
+      "Málaga",
+      "Huelva"
+     ],
+     "e": "Es Cádiz. Está en el extremo sur.",
+     "picSvg": "<svg viewBox=\"0 0 300 180\"><path d=\"M113 166L112 166L112 165L111 164L109 164L109 165L108 166L108 167L109 168L108 168L109 169L109 171L108 171L108 172L107 172L102 174L101 174L100 175L99 173L97 172L96 171L94 171L93 170L91 170L89 168L86 164L82 164L79 163L78 162L76 158L73 156L73 154L72 153L72 152L70 150L69 147L68 146L67 143L66 143L66 142L67 142L69 144L68 144L69 145L69 146L70 146L70 145L71 145L72 143L71 144L69 142L70 141L69 139L67 137L63 137L62 136L61 136L61 133L60 132L60 131L59 130L59 129L61 127L63 126L64 126L64 120L66 119L69 119L73 120L76 122L82 123L84 122L86 123L87 121L87 120L89 119L90 118L95 118L96 116L97 115L98 116L101 118L103 118L106 115L106 111L107 110L108 110L109 111L109 113L108 115L108 116L109 116L115 112L116 112L118 116L120 116L123 113L125 116L126 118L126 120L125 121L124 123L122 124L121 124L117 121L115 121L114 123L113 124L114 125L115 127L115 129L114 130L113 134L113 135L111 136L108 137L107 139L106 140L105 140L101 142L100 142L100 143L102 145L103 145L105 143L109 143L110 144L111 146L113 148L114 151L114 155L116 154L118 157L117 157L117 158L116 158L116 159L115 160Z\" fill=\"#e8587a\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M11 101L10 98L10 97L11 96L10 94L10 89L9 87L9 85L8 84L8 82L6 80L6 79L5 78L6 78L6 76L7 76L8 74L9 73L9 70L10 68L15 63L16 60L17 58L18 55L18 52L23 52L25 50L25 49L26 49L29 50L30 50L31 48L31 47L32 46L33 44L33 42L34 41L34 39L35 38L42 40L42 42L41 42L41 44L42 45L50 45L50 46L51 46L52 48L52 49L53 50L57 50L59 48L60 48L62 49L63 50L63 51L65 51L71 54L72 55L73 57L75 57L74 61L75 63L74 64L72 63L70 65L70 68L69 68L68 67L68 66L66 66L59 68L58 68L56 71L55 72L55 74L56 75L59 74L61 76L61 77L62 79L63 82L65 86L65 87L64 88L63 88L63 91L62 92L62 93L64 94L64 96L63 98L63 99L64 102L63 104L63 106L62 108L62 110L63 114L62 117L64 119L63 121L64 124L63 125L62 125L60 123L59 119L58 117L56 116L44 107L43 106L42 106L41 105L39 104L38 103L37 103L36 101L36 99L37 99L38 96L35 99L33 99L35 101L35 102L34 103L30 100L29 100L27 99L25 100L27 100L15 101L14 102L12 102Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M296 89L295 90L295 91L294 91L293 92L293 94L287 100L286 103L286 105L285 107L285 108L284 112L282 114L282 115L283 115L283 117L281 117L280 118L278 119L278 120L277 123L275 125L275 127L273 127L273 128L271 130L270 130L266 128L265 126L264 125L262 124L261 123L259 123L257 125L256 124L250 124L249 125L248 127L247 130L244 133L241 133L239 132L238 131L237 131L237 132L236 132L236 131L234 130L233 129L222 129L222 126L227 123L226 121L226 120L225 120L225 118L229 115L229 113L228 111L228 108L229 107L231 107L231 106L232 104L232 103L234 103L234 102L235 97L236 97L236 96L238 96L241 99L243 99L245 100L245 95L246 94L246 89L254 83L260 81L259 75L262 75L262 69L264 67L264 58L268 56L269 58L272 57L272 58L274 58L279 59L279 60L278 61L278 74L286 85L286 86L288 86L288 85L291 86Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M222 129L221 129L217 128L212 129L210 131L208 132L205 132L203 130L202 131L200 130L199 129L196 129L195 130L190 130L190 128L191 125L188 122L185 122L172 116L166 112L166 110L164 102L167 99L166 97L168 95L168 92L169 91L171 92L172 91L173 91L176 88L179 88L182 90L187 89L190 84L195 81L198 80L204 75L206 76L208 78L209 78L213 77L214 77L215 75L216 74L218 73L219 74L224 76L225 75L227 75L229 76L230 74L233 72L234 67L234 65L239 57L243 53L244 53L245 54L248 51L248 47L251 46L255 48L260 50L261 50L261 49L264 52L266 56L268 56L264 58L264 67L262 69L262 75L259 75L260 81L254 83L246 89L246 94L245 95L245 100L243 99L241 99L238 96L236 96L236 97L235 97L234 102L234 103L232 103L232 104L231 106L231 107L229 107L228 108L228 111L229 113L229 115L225 118L225 120L226 120L226 121L227 123L222 126Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 130L189 129L187 128L185 129L181 130L177 129L175 129L174 130L170 131L168 131L159 130L158 131L157 133L156 134L156 135L155 136L155 137L153 139L150 140L149 142L147 143L147 144L146 144L144 145L142 144L134 144L130 147L127 147L125 149L122 149L121 150L120 150L119 153L119 154L118 156L118 157L116 154L114 155L114 151L113 148L111 146L110 144L109 143L105 143L103 145L102 145L100 143L100 142L101 142L105 140L106 140L107 139L108 137L111 136L113 135L113 134L114 130L115 129L115 127L114 125L113 124L114 123L115 121L117 121L121 124L122 124L124 123L125 121L126 120L126 118L125 116L123 113L134 106L135 105L133 103L132 103L132 102L134 102L136 103L137 102L137 101L138 101L140 103L141 103L143 102L144 101L144 100L143 98L144 97L149 97L150 99L153 100L156 98L157 96L160 96L161 100L163 101L164 102L166 110L166 112L172 116L185 122L188 122L191 125L190 128Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M69 119L70 119L71 117L70 118L69 118L68 119L67 118L65 119L64 119L62 117L63 114L62 110L62 108L63 106L63 104L64 102L63 99L63 98L64 96L64 94L62 93L62 92L63 91L63 88L64 88L65 87L65 86L63 82L62 79L61 77L61 76L59 74L56 75L55 74L55 72L56 71L58 68L59 68L66 66L68 66L68 67L69 68L70 68L70 65L72 63L74 64L75 63L74 61L75 57L73 57L72 55L72 54L74 53L75 52L80 52L82 51L83 51L84 50L84 49L85 47L85 44L87 42L88 42L88 41L89 40L90 40L94 39L96 41L96 42L95 42L95 43L94 43L94 45L95 46L96 45L97 45L98 44L98 43L101 43L101 44L106 48L107 52L109 55L110 56L110 59L113 62L113 64L114 64L115 65L115 70L111 70L110 71L110 74L111 75L113 75L116 74L121 72L124 72L125 70L128 69L130 69L131 70L132 72L132 75L133 75L133 76L134 77L133 80L133 81L135 82L136 84L136 86L137 88L139 91L141 93L142 93L144 91L145 91L146 92L146 95L147 96L147 97L144 97L143 98L144 100L144 101L143 102L141 103L140 103L138 101L137 101L137 102L136 103L134 102L132 102L132 103L133 103L135 105L134 106L123 113L120 116L118 116L116 112L115 112L109 116L108 116L108 115L109 113L109 111L108 110L107 110L106 111L106 115L103 118L101 118L98 116L97 115L96 116L95 118L90 118L89 119L87 120L87 121L86 123L84 122L82 123L76 122L73 120Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M179 88L176 88L173 91L172 91L171 92L169 91L168 92L168 95L166 97L167 99L164 102L163 101L161 100L160 96L157 96L156 98L153 100L150 99L149 97L147 97L147 96L146 95L146 92L145 91L144 91L142 93L141 93L139 91L137 88L136 86L136 84L135 82L133 81L133 80L134 77L133 76L133 75L132 75L132 72L131 70L130 69L128 69L125 70L124 72L121 72L116 74L113 75L111 75L110 74L110 71L111 70L115 70L115 65L114 64L113 64L113 62L110 59L110 56L109 55L107 52L106 48L101 44L101 43L104 41L104 38L105 37L105 36L104 35L104 33L103 33L103 31L102 31L102 28L102 28L102 24L103 24L105 23L109 19L110 19L110 17L111 17L111 16L112 15L115 15L115 14L117 12L120 10L121 10L122 9L122 7L126 7L127 6L128 6L131 8L133 9L137 9L137 12L139 14L141 14L143 15L144 16L145 16L148 19L149 19L149 20L150 21L152 21L155 24L156 26L157 26L157 27L159 28L161 28L164 29L166 29L167 30L169 33L169 37L170 38L171 40L171 43L170 43L167 47L167 50L166 50L165 51L166 53L165 62L166 63L166 64L167 64L168 65L168 68L169 69L170 69L171 70L171 72L169 73L169 75L170 75L172 77L174 80L175 82L175 83L177 85Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M251 46L248 47L248 51L245 54L244 53L243 53L239 57L234 65L234 67L233 72L230 74L229 76L227 75L225 75L224 76L219 74L218 73L216 74L215 75L214 77L213 77L209 78L208 78L206 76L204 75L198 80L195 81L190 84L187 89L182 90L179 88L177 85L175 83L175 82L174 80L172 77L170 75L169 75L169 73L171 72L171 70L170 69L169 69L168 68L168 65L167 64L166 64L166 63L165 62L166 53L165 51L166 50L167 50L167 47L170 43L171 43L171 40L170 38L169 37L169 33L167 30L166 29L166 26L169 26L171 27L187 27L188 26L188 25L195 25L196 26L200 26L200 24L201 23L202 23L202 25L203 25L205 26L207 26L208 25L209 25L210 24L210 22L211 22L212 21L214 21L215 22L217 22L220 23L223 23L225 21L226 21L226 22L228 24L229 24L229 23L230 22L234 22L234 23L235 23L235 22L236 22L236 21L238 20L239 20L241 18L242 19L245 20L246 20L247 19L248 20L250 20L250 25L254 26L254 32L256 34L257 34L257 36L256 36L256 39L253 43L252 44L252 45L251 45Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué provincia está pintada de rosa?",
+     "a": "Córdoba",
+     "o": [
+      "Jaén",
+      "Sevilla"
+     ],
+     "e": "Es Córdoba. Está al norte, entre Sevilla y Jaén.",
+     "picSvg": "<svg viewBox=\"0 0 300 180\"><path d=\"M113 166L112 166L112 165L111 164L109 164L109 165L108 166L108 167L109 168L108 168L109 169L109 171L108 171L108 172L107 172L102 174L101 174L100 175L99 173L97 172L96 171L94 171L93 170L91 170L89 168L86 164L82 164L79 163L78 162L76 158L73 156L73 154L72 153L72 152L70 150L69 147L68 146L67 143L66 143L66 142L67 142L69 144L68 144L69 145L69 146L70 146L70 145L71 145L72 143L71 144L69 142L70 141L69 139L67 137L63 137L62 136L61 136L61 133L60 132L60 131L59 130L59 129L61 127L63 126L64 126L64 120L66 119L69 119L73 120L76 122L82 123L84 122L86 123L87 121L87 120L89 119L90 118L95 118L96 116L97 115L98 116L101 118L103 118L106 115L106 111L107 110L108 110L109 111L109 113L108 115L108 116L109 116L115 112L116 112L118 116L120 116L123 113L125 116L126 118L126 120L125 121L124 123L122 124L121 124L117 121L115 121L114 123L113 124L114 125L115 127L115 129L114 130L113 134L113 135L111 136L108 137L107 139L106 140L105 140L101 142L100 142L100 143L102 145L103 145L105 143L109 143L110 144L111 146L113 148L114 151L114 155L116 154L118 157L117 157L117 158L116 158L116 159L115 160Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M11 101L10 98L10 97L11 96L10 94L10 89L9 87L9 85L8 84L8 82L6 80L6 79L5 78L6 78L6 76L7 76L8 74L9 73L9 70L10 68L15 63L16 60L17 58L18 55L18 52L23 52L25 50L25 49L26 49L29 50L30 50L31 48L31 47L32 46L33 44L33 42L34 41L34 39L35 38L42 40L42 42L41 42L41 44L42 45L50 45L50 46L51 46L52 48L52 49L53 50L57 50L59 48L60 48L62 49L63 50L63 51L65 51L71 54L72 55L73 57L75 57L74 61L75 63L74 64L72 63L70 65L70 68L69 68L68 67L68 66L66 66L59 68L58 68L56 71L55 72L55 74L56 75L59 74L61 76L61 77L62 79L63 82L65 86L65 87L64 88L63 88L63 91L62 92L62 93L64 94L64 96L63 98L63 99L64 102L63 104L63 106L62 108L62 110L63 114L62 117L64 119L63 121L64 124L63 125L62 125L60 123L59 119L58 117L56 116L44 107L43 106L42 106L41 105L39 104L38 103L37 103L36 101L36 99L37 99L38 96L35 99L33 99L35 101L35 102L34 103L30 100L29 100L27 99L25 100L27 100L15 101L14 102L12 102Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M296 89L295 90L295 91L294 91L293 92L293 94L287 100L286 103L286 105L285 107L285 108L284 112L282 114L282 115L283 115L283 117L281 117L280 118L278 119L278 120L277 123L275 125L275 127L273 127L273 128L271 130L270 130L266 128L265 126L264 125L262 124L261 123L259 123L257 125L256 124L250 124L249 125L248 127L247 130L244 133L241 133L239 132L238 131L237 131L237 132L236 132L236 131L234 130L233 129L222 129L222 126L227 123L226 121L226 120L225 120L225 118L229 115L229 113L228 111L228 108L229 107L231 107L231 106L232 104L232 103L234 103L234 102L235 97L236 97L236 96L238 96L241 99L243 99L245 100L245 95L246 94L246 89L254 83L260 81L259 75L262 75L262 69L264 67L264 58L268 56L269 58L272 57L272 58L274 58L279 59L279 60L278 61L278 74L286 85L286 86L288 86L288 85L291 86Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M222 129L221 129L217 128L212 129L210 131L208 132L205 132L203 130L202 131L200 130L199 129L196 129L195 130L190 130L190 128L191 125L188 122L185 122L172 116L166 112L166 110L164 102L167 99L166 97L168 95L168 92L169 91L171 92L172 91L173 91L176 88L179 88L182 90L187 89L190 84L195 81L198 80L204 75L206 76L208 78L209 78L213 77L214 77L215 75L216 74L218 73L219 74L224 76L225 75L227 75L229 76L230 74L233 72L234 67L234 65L239 57L243 53L244 53L245 54L248 51L248 47L251 46L255 48L260 50L261 50L261 49L264 52L266 56L268 56L264 58L264 67L262 69L262 75L259 75L260 81L254 83L246 89L246 94L245 95L245 100L243 99L241 99L238 96L236 96L236 97L235 97L234 102L234 103L232 103L232 104L231 106L231 107L229 107L228 108L228 111L229 113L229 115L225 118L225 120L226 120L226 121L227 123L222 126Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 130L189 129L187 128L185 129L181 130L177 129L175 129L174 130L170 131L168 131L159 130L158 131L157 133L156 134L156 135L155 136L155 137L153 139L150 140L149 142L147 143L147 144L146 144L144 145L142 144L134 144L130 147L127 147L125 149L122 149L121 150L120 150L119 153L119 154L118 156L118 157L116 154L114 155L114 151L113 148L111 146L110 144L109 143L105 143L103 145L102 145L100 143L100 142L101 142L105 140L106 140L107 139L108 137L111 136L113 135L113 134L114 130L115 129L115 127L114 125L113 124L114 123L115 121L117 121L121 124L122 124L124 123L125 121L126 120L126 118L125 116L123 113L134 106L135 105L133 103L132 103L132 102L134 102L136 103L137 102L137 101L138 101L140 103L141 103L143 102L144 101L144 100L143 98L144 97L149 97L150 99L153 100L156 98L157 96L160 96L161 100L163 101L164 102L166 110L166 112L172 116L185 122L188 122L191 125L190 128Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M69 119L70 119L71 117L70 118L69 118L68 119L67 118L65 119L64 119L62 117L63 114L62 110L62 108L63 106L63 104L64 102L63 99L63 98L64 96L64 94L62 93L62 92L63 91L63 88L64 88L65 87L65 86L63 82L62 79L61 77L61 76L59 74L56 75L55 74L55 72L56 71L58 68L59 68L66 66L68 66L68 67L69 68L70 68L70 65L72 63L74 64L75 63L74 61L75 57L73 57L72 55L72 54L74 53L75 52L80 52L82 51L83 51L84 50L84 49L85 47L85 44L87 42L88 42L88 41L89 40L90 40L94 39L96 41L96 42L95 42L95 43L94 43L94 45L95 46L96 45L97 45L98 44L98 43L101 43L101 44L106 48L107 52L109 55L110 56L110 59L113 62L113 64L114 64L115 65L115 70L111 70L110 71L110 74L111 75L113 75L116 74L121 72L124 72L125 70L128 69L130 69L131 70L132 72L132 75L133 75L133 76L134 77L133 80L133 81L135 82L136 84L136 86L137 88L139 91L141 93L142 93L144 91L145 91L146 92L146 95L147 96L147 97L144 97L143 98L144 100L144 101L143 102L141 103L140 103L138 101L137 101L137 102L136 103L134 102L132 102L132 103L133 103L135 105L134 106L123 113L120 116L118 116L116 112L115 112L109 116L108 116L108 115L109 113L109 111L108 110L107 110L106 111L106 115L103 118L101 118L98 116L97 115L96 116L95 118L90 118L89 119L87 120L87 121L86 123L84 122L82 123L76 122L73 120Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M179 88L176 88L173 91L172 91L171 92L169 91L168 92L168 95L166 97L167 99L164 102L163 101L161 100L160 96L157 96L156 98L153 100L150 99L149 97L147 97L147 96L146 95L146 92L145 91L144 91L142 93L141 93L139 91L137 88L136 86L136 84L135 82L133 81L133 80L134 77L133 76L133 75L132 75L132 72L131 70L130 69L128 69L125 70L124 72L121 72L116 74L113 75L111 75L110 74L110 71L111 70L115 70L115 65L114 64L113 64L113 62L110 59L110 56L109 55L107 52L106 48L101 44L101 43L104 41L104 38L105 37L105 36L104 35L104 33L103 33L103 31L102 31L102 28L102 28L102 24L103 24L105 23L109 19L110 19L110 17L111 17L111 16L112 15L115 15L115 14L117 12L120 10L121 10L122 9L122 7L126 7L127 6L128 6L131 8L133 9L137 9L137 12L139 14L141 14L143 15L144 16L145 16L148 19L149 19L149 20L150 21L152 21L155 24L156 26L157 26L157 27L159 28L161 28L164 29L166 29L167 30L169 33L169 37L170 38L171 40L171 43L170 43L167 47L167 50L166 50L165 51L166 53L165 62L166 63L166 64L167 64L168 65L168 68L169 69L170 69L171 70L171 72L169 73L169 75L170 75L172 77L174 80L175 82L175 83L177 85Z\" fill=\"#e8587a\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M251 46L248 47L248 51L245 54L244 53L243 53L239 57L234 65L234 67L233 72L230 74L229 76L227 75L225 75L224 76L219 74L218 73L216 74L215 75L214 77L213 77L209 78L208 78L206 76L204 75L198 80L195 81L190 84L187 89L182 90L179 88L177 85L175 83L175 82L174 80L172 77L170 75L169 75L169 73L171 72L171 70L170 69L169 69L168 68L168 65L167 64L166 64L166 63L165 62L166 53L165 51L166 50L167 50L167 47L170 43L171 43L171 40L170 38L169 37L169 33L167 30L166 29L166 26L169 26L171 27L187 27L188 26L188 25L195 25L196 26L200 26L200 24L201 23L202 23L202 25L203 25L205 26L207 26L208 25L209 25L210 24L210 22L211 22L212 21L214 21L215 22L217 22L220 23L223 23L225 21L226 21L226 22L228 24L229 24L229 23L230 22L234 22L234 23L235 23L235 22L236 22L236 21L238 20L239 20L241 18L242 19L245 20L246 20L247 19L248 20L250 20L250 25L254 26L254 32L256 34L257 34L257 36L256 36L256 39L253 43L252 44L252 45L251 45Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué provincia está pintada de rosa?",
+     "a": "Málaga",
+     "o": [
+      "Granada",
+      "Cádiz"
+     ],
+     "e": "Es Málaga. Está en la costa, entre Cádiz y Granada.",
+     "picSvg": "<svg viewBox=\"0 0 300 180\"><path d=\"M113 166L112 166L112 165L111 164L109 164L109 165L108 166L108 167L109 168L108 168L109 169L109 171L108 171L108 172L107 172L102 174L101 174L100 175L99 173L97 172L96 171L94 171L93 170L91 170L89 168L86 164L82 164L79 163L78 162L76 158L73 156L73 154L72 153L72 152L70 150L69 147L68 146L67 143L66 143L66 142L67 142L69 144L68 144L69 145L69 146L70 146L70 145L71 145L72 143L71 144L69 142L70 141L69 139L67 137L63 137L62 136L61 136L61 133L60 132L60 131L59 130L59 129L61 127L63 126L64 126L64 120L66 119L69 119L73 120L76 122L82 123L84 122L86 123L87 121L87 120L89 119L90 118L95 118L96 116L97 115L98 116L101 118L103 118L106 115L106 111L107 110L108 110L109 111L109 113L108 115L108 116L109 116L115 112L116 112L118 116L120 116L123 113L125 116L126 118L126 120L125 121L124 123L122 124L121 124L117 121L115 121L114 123L113 124L114 125L115 127L115 129L114 130L113 134L113 135L111 136L108 137L107 139L106 140L105 140L101 142L100 142L100 143L102 145L103 145L105 143L109 143L110 144L111 146L113 148L114 151L114 155L116 154L118 157L117 157L117 158L116 158L116 159L115 160Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M11 101L10 98L10 97L11 96L10 94L10 89L9 87L9 85L8 84L8 82L6 80L6 79L5 78L6 78L6 76L7 76L8 74L9 73L9 70L10 68L15 63L16 60L17 58L18 55L18 52L23 52L25 50L25 49L26 49L29 50L30 50L31 48L31 47L32 46L33 44L33 42L34 41L34 39L35 38L42 40L42 42L41 42L41 44L42 45L50 45L50 46L51 46L52 48L52 49L53 50L57 50L59 48L60 48L62 49L63 50L63 51L65 51L71 54L72 55L73 57L75 57L74 61L75 63L74 64L72 63L70 65L70 68L69 68L68 67L68 66L66 66L59 68L58 68L56 71L55 72L55 74L56 75L59 74L61 76L61 77L62 79L63 82L65 86L65 87L64 88L63 88L63 91L62 92L62 93L64 94L64 96L63 98L63 99L64 102L63 104L63 106L62 108L62 110L63 114L62 117L64 119L63 121L64 124L63 125L62 125L60 123L59 119L58 117L56 116L44 107L43 106L42 106L41 105L39 104L38 103L37 103L36 101L36 99L37 99L38 96L35 99L33 99L35 101L35 102L34 103L30 100L29 100L27 99L25 100L27 100L15 101L14 102L12 102Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M296 89L295 90L295 91L294 91L293 92L293 94L287 100L286 103L286 105L285 107L285 108L284 112L282 114L282 115L283 115L283 117L281 117L280 118L278 119L278 120L277 123L275 125L275 127L273 127L273 128L271 130L270 130L266 128L265 126L264 125L262 124L261 123L259 123L257 125L256 124L250 124L249 125L248 127L247 130L244 133L241 133L239 132L238 131L237 131L237 132L236 132L236 131L234 130L233 129L222 129L222 126L227 123L226 121L226 120L225 120L225 118L229 115L229 113L228 111L228 108L229 107L231 107L231 106L232 104L232 103L234 103L234 102L235 97L236 97L236 96L238 96L241 99L243 99L245 100L245 95L246 94L246 89L254 83L260 81L259 75L262 75L262 69L264 67L264 58L268 56L269 58L272 57L272 58L274 58L279 59L279 60L278 61L278 74L286 85L286 86L288 86L288 85L291 86Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M222 129L221 129L217 128L212 129L210 131L208 132L205 132L203 130L202 131L200 130L199 129L196 129L195 130L190 130L190 128L191 125L188 122L185 122L172 116L166 112L166 110L164 102L167 99L166 97L168 95L168 92L169 91L171 92L172 91L173 91L176 88L179 88L182 90L187 89L190 84L195 81L198 80L204 75L206 76L208 78L209 78L213 77L214 77L215 75L216 74L218 73L219 74L224 76L225 75L227 75L229 76L230 74L233 72L234 67L234 65L239 57L243 53L244 53L245 54L248 51L248 47L251 46L255 48L260 50L261 50L261 49L264 52L266 56L268 56L264 58L264 67L262 69L262 75L259 75L260 81L254 83L246 89L246 94L245 95L245 100L243 99L241 99L238 96L236 96L236 97L235 97L234 102L234 103L232 103L232 104L231 106L231 107L229 107L228 108L228 111L229 113L229 115L225 118L225 120L226 120L226 121L227 123L222 126Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 130L189 129L187 128L185 129L181 130L177 129L175 129L174 130L170 131L168 131L159 130L158 131L157 133L156 134L156 135L155 136L155 137L153 139L150 140L149 142L147 143L147 144L146 144L144 145L142 144L134 144L130 147L127 147L125 149L122 149L121 150L120 150L119 153L119 154L118 156L118 157L116 154L114 155L114 151L113 148L111 146L110 144L109 143L105 143L103 145L102 145L100 143L100 142L101 142L105 140L106 140L107 139L108 137L111 136L113 135L113 134L114 130L115 129L115 127L114 125L113 124L114 123L115 121L117 121L121 124L122 124L124 123L125 121L126 120L126 118L125 116L123 113L134 106L135 105L133 103L132 103L132 102L134 102L136 103L137 102L137 101L138 101L140 103L141 103L143 102L144 101L144 100L143 98L144 97L149 97L150 99L153 100L156 98L157 96L160 96L161 100L163 101L164 102L166 110L166 112L172 116L185 122L188 122L191 125L190 128Z\" fill=\"#e8587a\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M69 119L70 119L71 117L70 118L69 118L68 119L67 118L65 119L64 119L62 117L63 114L62 110L62 108L63 106L63 104L64 102L63 99L63 98L64 96L64 94L62 93L62 92L63 91L63 88L64 88L65 87L65 86L63 82L62 79L61 77L61 76L59 74L56 75L55 74L55 72L56 71L58 68L59 68L66 66L68 66L68 67L69 68L70 68L70 65L72 63L74 64L75 63L74 61L75 57L73 57L72 55L72 54L74 53L75 52L80 52L82 51L83 51L84 50L84 49L85 47L85 44L87 42L88 42L88 41L89 40L90 40L94 39L96 41L96 42L95 42L95 43L94 43L94 45L95 46L96 45L97 45L98 44L98 43L101 43L101 44L106 48L107 52L109 55L110 56L110 59L113 62L113 64L114 64L115 65L115 70L111 70L110 71L110 74L111 75L113 75L116 74L121 72L124 72L125 70L128 69L130 69L131 70L132 72L132 75L133 75L133 76L134 77L133 80L133 81L135 82L136 84L136 86L137 88L139 91L141 93L142 93L144 91L145 91L146 92L146 95L147 96L147 97L144 97L143 98L144 100L144 101L143 102L141 103L140 103L138 101L137 101L137 102L136 103L134 102L132 102L132 103L133 103L135 105L134 106L123 113L120 116L118 116L116 112L115 112L109 116L108 116L108 115L109 113L109 111L108 110L107 110L106 111L106 115L103 118L101 118L98 116L97 115L96 116L95 118L90 118L89 119L87 120L87 121L86 123L84 122L82 123L76 122L73 120Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M179 88L176 88L173 91L172 91L171 92L169 91L168 92L168 95L166 97L167 99L164 102L163 101L161 100L160 96L157 96L156 98L153 100L150 99L149 97L147 97L147 96L146 95L146 92L145 91L144 91L142 93L141 93L139 91L137 88L136 86L136 84L135 82L133 81L133 80L134 77L133 76L133 75L132 75L132 72L131 70L130 69L128 69L125 70L124 72L121 72L116 74L113 75L111 75L110 74L110 71L111 70L115 70L115 65L114 64L113 64L113 62L110 59L110 56L109 55L107 52L106 48L101 44L101 43L104 41L104 38L105 37L105 36L104 35L104 33L103 33L103 31L102 31L102 28L102 28L102 24L103 24L105 23L109 19L110 19L110 17L111 17L111 16L112 15L115 15L115 14L117 12L120 10L121 10L122 9L122 7L126 7L127 6L128 6L131 8L133 9L137 9L137 12L139 14L141 14L143 15L144 16L145 16L148 19L149 19L149 20L150 21L152 21L155 24L156 26L157 26L157 27L159 28L161 28L164 29L166 29L167 30L169 33L169 37L170 38L171 40L171 43L170 43L167 47L167 50L166 50L165 51L166 53L165 62L166 63L166 64L167 64L168 65L168 68L169 69L170 69L171 70L171 72L169 73L169 75L170 75L172 77L174 80L175 82L175 83L177 85Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M251 46L248 47L248 51L245 54L244 53L243 53L239 57L234 65L234 67L233 72L230 74L229 76L227 75L225 75L224 76L219 74L218 73L216 74L215 75L214 77L213 77L209 78L208 78L206 76L204 75L198 80L195 81L190 84L187 89L182 90L179 88L177 85L175 83L175 82L174 80L172 77L170 75L169 75L169 73L171 72L171 70L170 69L169 69L168 68L168 65L167 64L166 64L166 63L165 62L166 53L165 51L166 50L167 50L167 47L170 43L171 43L171 40L170 38L169 37L169 33L167 30L166 29L166 26L169 26L171 27L187 27L188 26L188 25L195 25L196 26L200 26L200 24L201 23L202 23L202 25L203 25L205 26L207 26L208 25L209 25L210 24L210 22L211 22L212 21L214 21L215 22L217 22L220 23L223 23L225 21L226 21L226 22L228 24L229 24L229 23L230 22L234 22L234 23L235 23L235 22L236 22L236 21L238 20L239 20L241 18L242 19L245 20L246 20L247 19L248 20L250 20L250 25L254 26L254 32L256 34L257 34L257 36L256 36L256 39L253 43L252 44L252 45L251 45Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué provincia está pintada de rosa?",
+     "a": "Jaén",
+     "o": [
+      "Córdoba",
+      "Granada"
+     ],
+     "e": "Es Jaén. Está al noreste, con sus olivares.",
+     "picSvg": "<svg viewBox=\"0 0 300 180\"><path d=\"M113 166L112 166L112 165L111 164L109 164L109 165L108 166L108 167L109 168L108 168L109 169L109 171L108 171L108 172L107 172L102 174L101 174L100 175L99 173L97 172L96 171L94 171L93 170L91 170L89 168L86 164L82 164L79 163L78 162L76 158L73 156L73 154L72 153L72 152L70 150L69 147L68 146L67 143L66 143L66 142L67 142L69 144L68 144L69 145L69 146L70 146L70 145L71 145L72 143L71 144L69 142L70 141L69 139L67 137L63 137L62 136L61 136L61 133L60 132L60 131L59 130L59 129L61 127L63 126L64 126L64 120L66 119L69 119L73 120L76 122L82 123L84 122L86 123L87 121L87 120L89 119L90 118L95 118L96 116L97 115L98 116L101 118L103 118L106 115L106 111L107 110L108 110L109 111L109 113L108 115L108 116L109 116L115 112L116 112L118 116L120 116L123 113L125 116L126 118L126 120L125 121L124 123L122 124L121 124L117 121L115 121L114 123L113 124L114 125L115 127L115 129L114 130L113 134L113 135L111 136L108 137L107 139L106 140L105 140L101 142L100 142L100 143L102 145L103 145L105 143L109 143L110 144L111 146L113 148L114 151L114 155L116 154L118 157L117 157L117 158L116 158L116 159L115 160Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M11 101L10 98L10 97L11 96L10 94L10 89L9 87L9 85L8 84L8 82L6 80L6 79L5 78L6 78L6 76L7 76L8 74L9 73L9 70L10 68L15 63L16 60L17 58L18 55L18 52L23 52L25 50L25 49L26 49L29 50L30 50L31 48L31 47L32 46L33 44L33 42L34 41L34 39L35 38L42 40L42 42L41 42L41 44L42 45L50 45L50 46L51 46L52 48L52 49L53 50L57 50L59 48L60 48L62 49L63 50L63 51L65 51L71 54L72 55L73 57L75 57L74 61L75 63L74 64L72 63L70 65L70 68L69 68L68 67L68 66L66 66L59 68L58 68L56 71L55 72L55 74L56 75L59 74L61 76L61 77L62 79L63 82L65 86L65 87L64 88L63 88L63 91L62 92L62 93L64 94L64 96L63 98L63 99L64 102L63 104L63 106L62 108L62 110L63 114L62 117L64 119L63 121L64 124L63 125L62 125L60 123L59 119L58 117L56 116L44 107L43 106L42 106L41 105L39 104L38 103L37 103L36 101L36 99L37 99L38 96L35 99L33 99L35 101L35 102L34 103L30 100L29 100L27 99L25 100L27 100L15 101L14 102L12 102Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M296 89L295 90L295 91L294 91L293 92L293 94L287 100L286 103L286 105L285 107L285 108L284 112L282 114L282 115L283 115L283 117L281 117L280 118L278 119L278 120L277 123L275 125L275 127L273 127L273 128L271 130L270 130L266 128L265 126L264 125L262 124L261 123L259 123L257 125L256 124L250 124L249 125L248 127L247 130L244 133L241 133L239 132L238 131L237 131L237 132L236 132L236 131L234 130L233 129L222 129L222 126L227 123L226 121L226 120L225 120L225 118L229 115L229 113L228 111L228 108L229 107L231 107L231 106L232 104L232 103L234 103L234 102L235 97L236 97L236 96L238 96L241 99L243 99L245 100L245 95L246 94L246 89L254 83L260 81L259 75L262 75L262 69L264 67L264 58L268 56L269 58L272 57L272 58L274 58L279 59L279 60L278 61L278 74L286 85L286 86L288 86L288 85L291 86Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M222 129L221 129L217 128L212 129L210 131L208 132L205 132L203 130L202 131L200 130L199 129L196 129L195 130L190 130L190 128L191 125L188 122L185 122L172 116L166 112L166 110L164 102L167 99L166 97L168 95L168 92L169 91L171 92L172 91L173 91L176 88L179 88L182 90L187 89L190 84L195 81L198 80L204 75L206 76L208 78L209 78L213 77L214 77L215 75L216 74L218 73L219 74L224 76L225 75L227 75L229 76L230 74L233 72L234 67L234 65L239 57L243 53L244 53L245 54L248 51L248 47L251 46L255 48L260 50L261 50L261 49L264 52L266 56L268 56L264 58L264 67L262 69L262 75L259 75L260 81L254 83L246 89L246 94L245 95L245 100L243 99L241 99L238 96L236 96L236 97L235 97L234 102L234 103L232 103L232 104L231 106L231 107L229 107L228 108L228 111L229 113L229 115L225 118L225 120L226 120L226 121L227 123L222 126Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 130L189 129L187 128L185 129L181 130L177 129L175 129L174 130L170 131L168 131L159 130L158 131L157 133L156 134L156 135L155 136L155 137L153 139L150 140L149 142L147 143L147 144L146 144L144 145L142 144L134 144L130 147L127 147L125 149L122 149L121 150L120 150L119 153L119 154L118 156L118 157L116 154L114 155L114 151L113 148L111 146L110 144L109 143L105 143L103 145L102 145L100 143L100 142L101 142L105 140L106 140L107 139L108 137L111 136L113 135L113 134L114 130L115 129L115 127L114 125L113 124L114 123L115 121L117 121L121 124L122 124L124 123L125 121L126 120L126 118L125 116L123 113L134 106L135 105L133 103L132 103L132 102L134 102L136 103L137 102L137 101L138 101L140 103L141 103L143 102L144 101L144 100L143 98L144 97L149 97L150 99L153 100L156 98L157 96L160 96L161 100L163 101L164 102L166 110L166 112L172 116L185 122L188 122L191 125L190 128Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M69 119L70 119L71 117L70 118L69 118L68 119L67 118L65 119L64 119L62 117L63 114L62 110L62 108L63 106L63 104L64 102L63 99L63 98L64 96L64 94L62 93L62 92L63 91L63 88L64 88L65 87L65 86L63 82L62 79L61 77L61 76L59 74L56 75L55 74L55 72L56 71L58 68L59 68L66 66L68 66L68 67L69 68L70 68L70 65L72 63L74 64L75 63L74 61L75 57L73 57L72 55L72 54L74 53L75 52L80 52L82 51L83 51L84 50L84 49L85 47L85 44L87 42L88 42L88 41L89 40L90 40L94 39L96 41L96 42L95 42L95 43L94 43L94 45L95 46L96 45L97 45L98 44L98 43L101 43L101 44L106 48L107 52L109 55L110 56L110 59L113 62L113 64L114 64L115 65L115 70L111 70L110 71L110 74L111 75L113 75L116 74L121 72L124 72L125 70L128 69L130 69L131 70L132 72L132 75L133 75L133 76L134 77L133 80L133 81L135 82L136 84L136 86L137 88L139 91L141 93L142 93L144 91L145 91L146 92L146 95L147 96L147 97L144 97L143 98L144 100L144 101L143 102L141 103L140 103L138 101L137 101L137 102L136 103L134 102L132 102L132 103L133 103L135 105L134 106L123 113L120 116L118 116L116 112L115 112L109 116L108 116L108 115L109 113L109 111L108 110L107 110L106 111L106 115L103 118L101 118L98 116L97 115L96 116L95 118L90 118L89 119L87 120L87 121L86 123L84 122L82 123L76 122L73 120Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M179 88L176 88L173 91L172 91L171 92L169 91L168 92L168 95L166 97L167 99L164 102L163 101L161 100L160 96L157 96L156 98L153 100L150 99L149 97L147 97L147 96L146 95L146 92L145 91L144 91L142 93L141 93L139 91L137 88L136 86L136 84L135 82L133 81L133 80L134 77L133 76L133 75L132 75L132 72L131 70L130 69L128 69L125 70L124 72L121 72L116 74L113 75L111 75L110 74L110 71L111 70L115 70L115 65L114 64L113 64L113 62L110 59L110 56L109 55L107 52L106 48L101 44L101 43L104 41L104 38L105 37L105 36L104 35L104 33L103 33L103 31L102 31L102 28L102 28L102 24L103 24L105 23L109 19L110 19L110 17L111 17L111 16L112 15L115 15L115 14L117 12L120 10L121 10L122 9L122 7L126 7L127 6L128 6L131 8L133 9L137 9L137 12L139 14L141 14L143 15L144 16L145 16L148 19L149 19L149 20L150 21L152 21L155 24L156 26L157 26L157 27L159 28L161 28L164 29L166 29L167 30L169 33L169 37L170 38L171 40L171 43L170 43L167 47L167 50L166 50L165 51L166 53L165 62L166 63L166 64L167 64L168 65L168 68L169 69L170 69L171 70L171 72L169 73L169 75L170 75L172 77L174 80L175 82L175 83L177 85Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M251 46L248 47L248 51L245 54L244 53L243 53L239 57L234 65L234 67L233 72L230 74L229 76L227 75L225 75L224 76L219 74L218 73L216 74L215 75L214 77L213 77L209 78L208 78L206 76L204 75L198 80L195 81L190 84L187 89L182 90L179 88L177 85L175 83L175 82L174 80L172 77L170 75L169 75L169 73L171 72L171 70L170 69L169 69L168 68L168 65L167 64L166 64L166 63L165 62L166 53L165 51L166 50L167 50L167 47L170 43L171 43L171 40L170 38L169 37L169 33L167 30L166 29L166 26L169 26L171 27L187 27L188 26L188 25L195 25L196 26L200 26L200 24L201 23L202 23L202 25L203 25L205 26L207 26L208 25L209 25L210 24L210 22L211 22L212 21L214 21L215 22L217 22L220 23L223 23L225 21L226 21L226 22L228 24L229 24L229 23L230 22L234 22L234 23L235 23L235 22L236 22L236 21L238 20L239 20L241 18L242 19L245 20L246 20L247 19L248 20L250 20L250 25L254 26L254 32L256 34L257 34L257 36L256 36L256 39L253 43L252 44L252 45L251 45Z\" fill=\"#e8587a\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué provincia está pintada de rosa?",
+     "a": "Granada",
+     "o": [
+      "Almería",
+      "Málaga"
+     ],
+     "e": "Es Granada. Está entre Málaga, Jaén y Almería, con Sierra Nevada.",
+     "picSvg": "<svg viewBox=\"0 0 300 180\"><path d=\"M113 166L112 166L112 165L111 164L109 164L109 165L108 166L108 167L109 168L108 168L109 169L109 171L108 171L108 172L107 172L102 174L101 174L100 175L99 173L97 172L96 171L94 171L93 170L91 170L89 168L86 164L82 164L79 163L78 162L76 158L73 156L73 154L72 153L72 152L70 150L69 147L68 146L67 143L66 143L66 142L67 142L69 144L68 144L69 145L69 146L70 146L70 145L71 145L72 143L71 144L69 142L70 141L69 139L67 137L63 137L62 136L61 136L61 133L60 132L60 131L59 130L59 129L61 127L63 126L64 126L64 120L66 119L69 119L73 120L76 122L82 123L84 122L86 123L87 121L87 120L89 119L90 118L95 118L96 116L97 115L98 116L101 118L103 118L106 115L106 111L107 110L108 110L109 111L109 113L108 115L108 116L109 116L115 112L116 112L118 116L120 116L123 113L125 116L126 118L126 120L125 121L124 123L122 124L121 124L117 121L115 121L114 123L113 124L114 125L115 127L115 129L114 130L113 134L113 135L111 136L108 137L107 139L106 140L105 140L101 142L100 142L100 143L102 145L103 145L105 143L109 143L110 144L111 146L113 148L114 151L114 155L116 154L118 157L117 157L117 158L116 158L116 159L115 160Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M11 101L10 98L10 97L11 96L10 94L10 89L9 87L9 85L8 84L8 82L6 80L6 79L5 78L6 78L6 76L7 76L8 74L9 73L9 70L10 68L15 63L16 60L17 58L18 55L18 52L23 52L25 50L25 49L26 49L29 50L30 50L31 48L31 47L32 46L33 44L33 42L34 41L34 39L35 38L42 40L42 42L41 42L41 44L42 45L50 45L50 46L51 46L52 48L52 49L53 50L57 50L59 48L60 48L62 49L63 50L63 51L65 51L71 54L72 55L73 57L75 57L74 61L75 63L74 64L72 63L70 65L70 68L69 68L68 67L68 66L66 66L59 68L58 68L56 71L55 72L55 74L56 75L59 74L61 76L61 77L62 79L63 82L65 86L65 87L64 88L63 88L63 91L62 92L62 93L64 94L64 96L63 98L63 99L64 102L63 104L63 106L62 108L62 110L63 114L62 117L64 119L63 121L64 124L63 125L62 125L60 123L59 119L58 117L56 116L44 107L43 106L42 106L41 105L39 104L38 103L37 103L36 101L36 99L37 99L38 96L35 99L33 99L35 101L35 102L34 103L30 100L29 100L27 99L25 100L27 100L15 101L14 102L12 102Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M296 89L295 90L295 91L294 91L293 92L293 94L287 100L286 103L286 105L285 107L285 108L284 112L282 114L282 115L283 115L283 117L281 117L280 118L278 119L278 120L277 123L275 125L275 127L273 127L273 128L271 130L270 130L266 128L265 126L264 125L262 124L261 123L259 123L257 125L256 124L250 124L249 125L248 127L247 130L244 133L241 133L239 132L238 131L237 131L237 132L236 132L236 131L234 130L233 129L222 129L222 126L227 123L226 121L226 120L225 120L225 118L229 115L229 113L228 111L228 108L229 107L231 107L231 106L232 104L232 103L234 103L234 102L235 97L236 97L236 96L238 96L241 99L243 99L245 100L245 95L246 94L246 89L254 83L260 81L259 75L262 75L262 69L264 67L264 58L268 56L269 58L272 57L272 58L274 58L279 59L279 60L278 61L278 74L286 85L286 86L288 86L288 85L291 86Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M222 129L221 129L217 128L212 129L210 131L208 132L205 132L203 130L202 131L200 130L199 129L196 129L195 130L190 130L190 128L191 125L188 122L185 122L172 116L166 112L166 110L164 102L167 99L166 97L168 95L168 92L169 91L171 92L172 91L173 91L176 88L179 88L182 90L187 89L190 84L195 81L198 80L204 75L206 76L208 78L209 78L213 77L214 77L215 75L216 74L218 73L219 74L224 76L225 75L227 75L229 76L230 74L233 72L234 67L234 65L239 57L243 53L244 53L245 54L248 51L248 47L251 46L255 48L260 50L261 50L261 49L264 52L266 56L268 56L264 58L264 67L262 69L262 75L259 75L260 81L254 83L246 89L246 94L245 95L245 100L243 99L241 99L238 96L236 96L236 97L235 97L234 102L234 103L232 103L232 104L231 106L231 107L229 107L228 108L228 111L229 113L229 115L225 118L225 120L226 120L226 121L227 123L222 126Z\" fill=\"#e8587a\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 130L189 129L187 128L185 129L181 130L177 129L175 129L174 130L170 131L168 131L159 130L158 131L157 133L156 134L156 135L155 136L155 137L153 139L150 140L149 142L147 143L147 144L146 144L144 145L142 144L134 144L130 147L127 147L125 149L122 149L121 150L120 150L119 153L119 154L118 156L118 157L116 154L114 155L114 151L113 148L111 146L110 144L109 143L105 143L103 145L102 145L100 143L100 142L101 142L105 140L106 140L107 139L108 137L111 136L113 135L113 134L114 130L115 129L115 127L114 125L113 124L114 123L115 121L117 121L121 124L122 124L124 123L125 121L126 120L126 118L125 116L123 113L134 106L135 105L133 103L132 103L132 102L134 102L136 103L137 102L137 101L138 101L140 103L141 103L143 102L144 101L144 100L143 98L144 97L149 97L150 99L153 100L156 98L157 96L160 96L161 100L163 101L164 102L166 110L166 112L172 116L185 122L188 122L191 125L190 128Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M69 119L70 119L71 117L70 118L69 118L68 119L67 118L65 119L64 119L62 117L63 114L62 110L62 108L63 106L63 104L64 102L63 99L63 98L64 96L64 94L62 93L62 92L63 91L63 88L64 88L65 87L65 86L63 82L62 79L61 77L61 76L59 74L56 75L55 74L55 72L56 71L58 68L59 68L66 66L68 66L68 67L69 68L70 68L70 65L72 63L74 64L75 63L74 61L75 57L73 57L72 55L72 54L74 53L75 52L80 52L82 51L83 51L84 50L84 49L85 47L85 44L87 42L88 42L88 41L89 40L90 40L94 39L96 41L96 42L95 42L95 43L94 43L94 45L95 46L96 45L97 45L98 44L98 43L101 43L101 44L106 48L107 52L109 55L110 56L110 59L113 62L113 64L114 64L115 65L115 70L111 70L110 71L110 74L111 75L113 75L116 74L121 72L124 72L125 70L128 69L130 69L131 70L132 72L132 75L133 75L133 76L134 77L133 80L133 81L135 82L136 84L136 86L137 88L139 91L141 93L142 93L144 91L145 91L146 92L146 95L147 96L147 97L144 97L143 98L144 100L144 101L143 102L141 103L140 103L138 101L137 101L137 102L136 103L134 102L132 102L132 103L133 103L135 105L134 106L123 113L120 116L118 116L116 112L115 112L109 116L108 116L108 115L109 113L109 111L108 110L107 110L106 111L106 115L103 118L101 118L98 116L97 115L96 116L95 118L90 118L89 119L87 120L87 121L86 123L84 122L82 123L76 122L73 120Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M179 88L176 88L173 91L172 91L171 92L169 91L168 92L168 95L166 97L167 99L164 102L163 101L161 100L160 96L157 96L156 98L153 100L150 99L149 97L147 97L147 96L146 95L146 92L145 91L144 91L142 93L141 93L139 91L137 88L136 86L136 84L135 82L133 81L133 80L134 77L133 76L133 75L132 75L132 72L131 70L130 69L128 69L125 70L124 72L121 72L116 74L113 75L111 75L110 74L110 71L111 70L115 70L115 65L114 64L113 64L113 62L110 59L110 56L109 55L107 52L106 48L101 44L101 43L104 41L104 38L105 37L105 36L104 35L104 33L103 33L103 31L102 31L102 28L102 28L102 24L103 24L105 23L109 19L110 19L110 17L111 17L111 16L112 15L115 15L115 14L117 12L120 10L121 10L122 9L122 7L126 7L127 6L128 6L131 8L133 9L137 9L137 12L139 14L141 14L143 15L144 16L145 16L148 19L149 19L149 20L150 21L152 21L155 24L156 26L157 26L157 27L159 28L161 28L164 29L166 29L167 30L169 33L169 37L170 38L171 40L171 43L170 43L167 47L167 50L166 50L165 51L166 53L165 62L166 63L166 64L167 64L168 65L168 68L169 69L170 69L171 70L171 72L169 73L169 75L170 75L172 77L174 80L175 82L175 83L177 85Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M251 46L248 47L248 51L245 54L244 53L243 53L239 57L234 65L234 67L233 72L230 74L229 76L227 75L225 75L224 76L219 74L218 73L216 74L215 75L214 77L213 77L209 78L208 78L206 76L204 75L198 80L195 81L190 84L187 89L182 90L179 88L177 85L175 83L175 82L174 80L172 77L170 75L169 75L169 73L171 72L171 70L170 69L169 69L168 68L168 65L167 64L166 64L166 63L165 62L166 53L165 51L166 50L167 50L167 47L170 43L171 43L171 40L170 38L169 37L169 33L167 30L166 29L166 26L169 26L171 27L187 27L188 26L188 25L195 25L196 26L200 26L200 24L201 23L202 23L202 25L203 25L205 26L207 26L208 25L209 25L210 24L210 22L211 22L212 21L214 21L215 22L217 22L220 23L223 23L225 21L226 21L226 22L228 24L229 24L229 23L230 22L234 22L234 23L235 23L235 22L236 22L236 21L238 20L239 20L241 18L242 19L245 20L246 20L247 19L248 20L250 20L250 25L254 26L254 32L256 34L257 34L257 36L256 36L256 39L253 43L252 44L252 45L251 45Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué provincia está pintada de rosa?",
+     "a": "Almería",
+     "o": [
+      "Granada",
+      "Jaén"
+     ],
+     "e": "Es Almería. Es la que está más al este.",
+     "picSvg": "<svg viewBox=\"0 0 300 180\"><path d=\"M113 166L112 166L112 165L111 164L109 164L109 165L108 166L108 167L109 168L108 168L109 169L109 171L108 171L108 172L107 172L102 174L101 174L100 175L99 173L97 172L96 171L94 171L93 170L91 170L89 168L86 164L82 164L79 163L78 162L76 158L73 156L73 154L72 153L72 152L70 150L69 147L68 146L67 143L66 143L66 142L67 142L69 144L68 144L69 145L69 146L70 146L70 145L71 145L72 143L71 144L69 142L70 141L69 139L67 137L63 137L62 136L61 136L61 133L60 132L60 131L59 130L59 129L61 127L63 126L64 126L64 120L66 119L69 119L73 120L76 122L82 123L84 122L86 123L87 121L87 120L89 119L90 118L95 118L96 116L97 115L98 116L101 118L103 118L106 115L106 111L107 110L108 110L109 111L109 113L108 115L108 116L109 116L115 112L116 112L118 116L120 116L123 113L125 116L126 118L126 120L125 121L124 123L122 124L121 124L117 121L115 121L114 123L113 124L114 125L115 127L115 129L114 130L113 134L113 135L111 136L108 137L107 139L106 140L105 140L101 142L100 142L100 143L102 145L103 145L105 143L109 143L110 144L111 146L113 148L114 151L114 155L116 154L118 157L117 157L117 158L116 158L116 159L115 160Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M11 101L10 98L10 97L11 96L10 94L10 89L9 87L9 85L8 84L8 82L6 80L6 79L5 78L6 78L6 76L7 76L8 74L9 73L9 70L10 68L15 63L16 60L17 58L18 55L18 52L23 52L25 50L25 49L26 49L29 50L30 50L31 48L31 47L32 46L33 44L33 42L34 41L34 39L35 38L42 40L42 42L41 42L41 44L42 45L50 45L50 46L51 46L52 48L52 49L53 50L57 50L59 48L60 48L62 49L63 50L63 51L65 51L71 54L72 55L73 57L75 57L74 61L75 63L74 64L72 63L70 65L70 68L69 68L68 67L68 66L66 66L59 68L58 68L56 71L55 72L55 74L56 75L59 74L61 76L61 77L62 79L63 82L65 86L65 87L64 88L63 88L63 91L62 92L62 93L64 94L64 96L63 98L63 99L64 102L63 104L63 106L62 108L62 110L63 114L62 117L64 119L63 121L64 124L63 125L62 125L60 123L59 119L58 117L56 116L44 107L43 106L42 106L41 105L39 104L38 103L37 103L36 101L36 99L37 99L38 96L35 99L33 99L35 101L35 102L34 103L30 100L29 100L27 99L25 100L27 100L15 101L14 102L12 102Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M296 89L295 90L295 91L294 91L293 92L293 94L287 100L286 103L286 105L285 107L285 108L284 112L282 114L282 115L283 115L283 117L281 117L280 118L278 119L278 120L277 123L275 125L275 127L273 127L273 128L271 130L270 130L266 128L265 126L264 125L262 124L261 123L259 123L257 125L256 124L250 124L249 125L248 127L247 130L244 133L241 133L239 132L238 131L237 131L237 132L236 132L236 131L234 130L233 129L222 129L222 126L227 123L226 121L226 120L225 120L225 118L229 115L229 113L228 111L228 108L229 107L231 107L231 106L232 104L232 103L234 103L234 102L235 97L236 97L236 96L238 96L241 99L243 99L245 100L245 95L246 94L246 89L254 83L260 81L259 75L262 75L262 69L264 67L264 58L268 56L269 58L272 57L272 58L274 58L279 59L279 60L278 61L278 74L286 85L286 86L288 86L288 85L291 86Z\" fill=\"#e8587a\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M222 129L221 129L217 128L212 129L210 131L208 132L205 132L203 130L202 131L200 130L199 129L196 129L195 130L190 130L190 128L191 125L188 122L185 122L172 116L166 112L166 110L164 102L167 99L166 97L168 95L168 92L169 91L171 92L172 91L173 91L176 88L179 88L182 90L187 89L190 84L195 81L198 80L204 75L206 76L208 78L209 78L213 77L214 77L215 75L216 74L218 73L219 74L224 76L225 75L227 75L229 76L230 74L233 72L234 67L234 65L239 57L243 53L244 53L245 54L248 51L248 47L251 46L255 48L260 50L261 50L261 49L264 52L266 56L268 56L264 58L264 67L262 69L262 75L259 75L260 81L254 83L246 89L246 94L245 95L245 100L243 99L241 99L238 96L236 96L236 97L235 97L234 102L234 103L232 103L232 104L231 106L231 107L229 107L228 108L228 111L229 113L229 115L225 118L225 120L226 120L226 121L227 123L222 126Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M190 130L189 129L187 128L185 129L181 130L177 129L175 129L174 130L170 131L168 131L159 130L158 131L157 133L156 134L156 135L155 136L155 137L153 139L150 140L149 142L147 143L147 144L146 144L144 145L142 144L134 144L130 147L127 147L125 149L122 149L121 150L120 150L119 153L119 154L118 156L118 157L116 154L114 155L114 151L113 148L111 146L110 144L109 143L105 143L103 145L102 145L100 143L100 142L101 142L105 140L106 140L107 139L108 137L111 136L113 135L113 134L114 130L115 129L115 127L114 125L113 124L114 123L115 121L117 121L121 124L122 124L124 123L125 121L126 120L126 118L125 116L123 113L134 106L135 105L133 103L132 103L132 102L134 102L136 103L137 102L137 101L138 101L140 103L141 103L143 102L144 101L144 100L143 98L144 97L149 97L150 99L153 100L156 98L157 96L160 96L161 100L163 101L164 102L166 110L166 112L172 116L185 122L188 122L191 125L190 128Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M69 119L70 119L71 117L70 118L69 118L68 119L67 118L65 119L64 119L62 117L63 114L62 110L62 108L63 106L63 104L64 102L63 99L63 98L64 96L64 94L62 93L62 92L63 91L63 88L64 88L65 87L65 86L63 82L62 79L61 77L61 76L59 74L56 75L55 74L55 72L56 71L58 68L59 68L66 66L68 66L68 67L69 68L70 68L70 65L72 63L74 64L75 63L74 61L75 57L73 57L72 55L72 54L74 53L75 52L80 52L82 51L83 51L84 50L84 49L85 47L85 44L87 42L88 42L88 41L89 40L90 40L94 39L96 41L96 42L95 42L95 43L94 43L94 45L95 46L96 45L97 45L98 44L98 43L101 43L101 44L106 48L107 52L109 55L110 56L110 59L113 62L113 64L114 64L115 65L115 70L111 70L110 71L110 74L111 75L113 75L116 74L121 72L124 72L125 70L128 69L130 69L131 70L132 72L132 75L133 75L133 76L134 77L133 80L133 81L135 82L136 84L136 86L137 88L139 91L141 93L142 93L144 91L145 91L146 92L146 95L147 96L147 97L144 97L143 98L144 100L144 101L143 102L141 103L140 103L138 101L137 101L137 102L136 103L134 102L132 102L132 103L133 103L135 105L134 106L123 113L120 116L118 116L116 112L115 112L109 116L108 116L108 115L109 113L109 111L108 110L107 110L106 111L106 115L103 118L101 118L98 116L97 115L96 116L95 118L90 118L89 119L87 120L87 121L86 123L84 122L82 123L76 122L73 120Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M179 88L176 88L173 91L172 91L171 92L169 91L168 92L168 95L166 97L167 99L164 102L163 101L161 100L160 96L157 96L156 98L153 100L150 99L149 97L147 97L147 96L146 95L146 92L145 91L144 91L142 93L141 93L139 91L137 88L136 86L136 84L135 82L133 81L133 80L134 77L133 76L133 75L132 75L132 72L131 70L130 69L128 69L125 70L124 72L121 72L116 74L113 75L111 75L110 74L110 71L111 70L115 70L115 65L114 64L113 64L113 62L110 59L110 56L109 55L107 52L106 48L101 44L101 43L104 41L104 38L105 37L105 36L104 35L104 33L103 33L103 31L102 31L102 28L102 28L102 24L103 24L105 23L109 19L110 19L110 17L111 17L111 16L112 15L115 15L115 14L117 12L120 10L121 10L122 9L122 7L126 7L127 6L128 6L131 8L133 9L137 9L137 12L139 14L141 14L143 15L144 16L145 16L148 19L149 19L149 20L150 21L152 21L155 24L156 26L157 26L157 27L159 28L161 28L164 29L166 29L167 30L169 33L169 37L170 38L171 40L171 43L170 43L167 47L167 50L166 50L165 51L166 53L165 62L166 63L166 64L167 64L168 65L168 68L169 69L170 69L171 70L171 72L169 73L169 75L170 75L172 77L174 80L175 82L175 83L177 85Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M251 46L248 47L248 51L245 54L244 53L243 53L239 57L234 65L234 67L233 72L230 74L229 76L227 75L225 75L224 76L219 74L218 73L216 74L215 75L214 77L213 77L209 78L208 78L206 76L204 75L198 80L195 81L190 84L187 89L182 90L179 88L177 85L175 83L175 82L174 80L172 77L170 75L169 75L169 73L171 72L171 70L170 69L169 69L168 68L168 65L167 64L166 64L166 63L165 62L166 53L165 51L166 50L167 50L167 47L170 43L171 43L171 40L170 38L169 37L169 33L167 30L166 29L166 26L169 26L171 27L187 27L188 26L188 25L195 25L196 26L200 26L200 24L201 23L202 23L202 25L203 25L205 26L207 26L208 25L209 25L210 24L210 22L211 22L212 21L214 21L215 22L217 22L220 23L223 23L225 21L226 21L226 22L228 24L229 24L229 23L230 22L234 22L234 23L235 23L235 22L236 22L236 21L238 20L239 20L241 18L242 19L245 20L246 20L247 19L248 20L250 20L250 25L254 26L254 32L256 34L257 34L257 36L256 36L256 39L253 43L252 44L252 45L251 45Z\" fill=\"#d9ecc4\" stroke=\"#4d6b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>",
+     "ancho": true
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas provincias tiene Andalucía?",
+     "a": 8,
+     "e": "Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla."
+    },
+    {
+     "q": "¿Cuál es la capital de Andalucía?",
+     "a": "Sevilla",
+     "o": [
+      "Córdoba",
+      "Málaga"
+     ],
+     "e": "Allí está el Parlamento de Andalucía."
+    },
+    {
+     "q": "¿Qué provincia no tiene costa?",
+     "a": "Jaén",
+     "o": [
+      "Huelva",
+      "Almería"
+     ],
+     "e": "Jaén está en el interior, igual que Córdoba."
+    },
+    {
+     "q": "¿De qué color es la bandera de Andalucía?",
+     "a": "verde y blanca",
+     "o": [
+      "roja y amarilla",
+      "azul y blanca"
+     ],
+     "e": "Dos franjas verdes y una blanca en medio."
+    }
+   ]
+  },
+  {
+   "id": "s3-and-2",
+   "zone": "and",
+   "title": "Fiestas y tradiciones",
+   "emoji": "💃",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo que celebramos",
+    "emoji": "📘",
+    "text": "El 28 de febrero es el Día de Andalucía.\nFerias, romerías, carnavales, Semana Santa y cruces de mayo.\nEl flamenco se canta, se toca y se baila. Es Patrimonio de la Humanidad.\nPlatos: gazpacho, salmorejo, pescaíto frito, migas."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada fiesta con su lugar",
+     "p": [
+      [
+       "Carnaval",
+       "Cádiz"
+      ],
+      [
+       "Feria de Abril",
+       "Sevilla"
+      ],
+      [
+       "Los Patios",
+       "Córdoba"
+      ],
+      [
+       "El Rocío",
+       "Huelva"
+      ]
+     ],
+     "e": "Carnaval en Cádiz, Feria de Abril en Sevilla, Patios en Córdoba y Rocío en Huelva."
+    },
+    {
+     "t": "match",
+     "q": "Une cada monumento con su ciudad",
+     "p": [
+      [
+       "La Alhambra",
+       "Granada"
+      ],
+      [
+       "La Giralda",
+       "Sevilla"
+      ],
+      [
+       "La Mezquita",
+       "Córdoba"
+      ],
+      [
+       "La Alcazaba",
+       "Almería"
+      ]
+     ],
+     "e": "Alhambra en Granada, Giralda en Sevilla, Mezquita en Córdoba y Alcazaba en Almería."
+    },
+    {
+     "q": "¿Cuándo es el Día de Andalucía?",
+     "a": "el 28 de febrero",
+     "o": [
+      "el 6 de enero",
+      "el 12 de octubre"
+     ],
+     "e": "Ese día de 1980 los andaluces votaron su autonomía."
+    },
+    {
+     "q": "¿Qué lleva el gazpacho?",
+     "a": "tomate, pepino y aceite",
+     "o": [
+      "chocolate y leche",
+      "arroz y pollo"
+     ],
+     "e": "Es una sopa fría, ideal para el verano.",
+     "pic": "🍅",
+     "wide": true
+    },
+    {
+     "q": "¿Qué instrumento acompaña al flamenco?",
+     "a": "la guitarra",
+     "o": [
+      "la gaita",
+      "el arpa"
+     ],
+     "e": "También las palmas y el cajón.",
+     "pic": "🎸"
+    },
+    {
+     "q": "¿Qué es una romería?",
+     "a": "un camino hasta una ermita, con fiesta",
+     "o": [
+      "una carrera de coches",
+      "una comida fría"
+     ],
+     "e": "La gente va andando, a caballo o en carreta.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué se baila en la Feria de Abril?",
+     "a": "sevillanas",
+     "o": [
+      "vals",
+      "ballet"
+     ],
+     "e": "Se bailan casi siempre en pareja.",
+     "pic": "💃"
+    },
+    {
+     "q": "¿En qué se parecen el gazpacho y el salmorejo?",
+     "a": "son fríos y llevan tomate",
+     "o": [
+      "llevan pescado",
+      "son postres"
+     ],
+     "e": "El salmorejo, típico de Córdoba, es más espeso.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "El flamenco es Patrimonio de la Humanidad.",
+     "a": true,
+     "e": "Lo reconoció la Unesco en 2010."
+    },
+    {
+     "t": "tf",
+     "q": "Todas las familias celebran las mismas fiestas.",
+     "a": false,
+     "e": "Cada familia tiene sus costumbres, y todas merecen respeto."
+    },
+    {
+     "t": "sort",
+     "q": "¿Fiesta o comida?",
+     "g": [
+      [
+       "Fiesta",
+       [
+        "Carnaval",
+        "Feria de Abril",
+        "El Rocío"
+       ]
+      ],
+      [
+       "Comida",
+       [
+        "salmorejo",
+        "migas",
+        "pescaíto frito"
+       ]
+      ]
+     ],
+     "e": "Las tradiciones se celebran y también se comen."
+    }
+   ]
+  },
+  {
+   "id": "s3-and-3",
+   "zone": "and",
+   "title": "Antes y ahora",
+   "emoji": "🕰️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cómo cambian las cosas",
+    "emoji": "📘",
+    "text": "Antes se lavaba a mano, se cocinaba con leña y se viajaba en carro.\nAhora hay lavadora, vitrocerámica, coche, tren y avión.\nAlgunas cosas siguen igual: jugar al escondite, contar cuentos, comer juntos."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿De antes o de ahora?",
+     "g": [
+      [
+       "Antes",
+       [
+        "carro de caballos",
+        "candil",
+        "lavadero",
+        "pluma y tintero"
+       ]
+      ],
+      [
+       "Ahora",
+       [
+        "coche eléctrico",
+        "bombilla LED",
+        "lavadora",
+        "tableta"
+       ]
+      ]
+     ],
+     "e": "Los inventos cambian la forma de vivir."
+    },
+    {
+     "t": "sort",
+     "q": "¿De antes o de ahora?",
+     "g": [
+      [
+       "Antes",
+       [
+        "telegrama",
+        "brasero",
+        "máquina de escribir"
+       ]
+      ],
+      [
+       "Ahora",
+       [
+        "mensaje de móvil",
+        "calefacción",
+        "ordenador"
+       ]
+      ]
+     ],
+     "e": "Un telegrama era un mensaje corto que se mandaba por cable."
+    },
+    {
+     "q": "¿Cómo se conservaba la comida cuando no había nevera?",
+     "a": "con sal o en un sitio fresco",
+     "o": [
+      "en el microondas",
+      "en la tele"
+     ],
+     "e": "La sal seca la comida y dura más.",
+     "wide": true
+    },
+    {
+     "q": "¿Con qué se alumbraban antes de la bombilla?",
+     "a": "con velas y candiles",
+     "o": [
+      "con linternas",
+      "con pantallas"
+     ],
+     "e": "El candil era una lámpara de aceite.",
+     "pic": "🕯️",
+     "wide": true
+    },
+    {
+     "q": "¿Dónde se lavaba la ropa antes de la lavadora?",
+     "a": "en el río o en el lavadero",
+     "o": [
+      "en la tintorería del metro",
+      "no se lavaba"
+     ],
+     "e": "En muchos pueblos andaluces aún se ven los lavaderos.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué juego se jugaba antes y se juega ahora?",
+     "a": "la rayuela",
+     "o": [
+      "los videojuegos",
+      "la tableta"
+     ],
+     "e": "La rayuela o el tejo se juega desde hace siglos."
+    },
+    {
+     "t": "order",
+     "q": "Ordena del más antiguo al más nuevo",
+     "a": [
+      "caballo",
+      "bicicleta",
+      "coche",
+      "nave espacial"
+     ],
+     "sep": " ",
+     "e": "Primero el caballo, luego la bici, el coche y, por último, la nave espacial."
+    },
+    {
+     "q": "¿Qué usaban las abuelas para hablar con alguien lejos?",
+     "a": "cartas y teléfono fijo",
+     "o": [
+      "videollamadas",
+      "robots"
+     ],
+     "e": "Las cartas tardaban días en llegar.",
+     "pic": "✉️"
+    },
+    {
+     "t": "tf",
+     "q": "Antes, muchas niñas no podían ir a la escuela.",
+     "a": true,
+     "e": "Hoy la escuela es un derecho para todos."
+    },
+    {
+     "t": "tf",
+     "q": "Todo lo de antes era mejor.",
+     "a": false,
+     "e": "Unas cosas eran mejores y otras peores: por eso las comparamos."
+    }
+   ]
+  },
+  {
+   "id": "s3-and-4",
+   "zone": "and",
+   "title": "Año, década y siglo",
+   "emoji": "⏳",
+   "reading": {
+    "kind": "ficha",
+    "title": "Medir mucho tiempo",
+    "emoji": "📘",
+    "text": "Año: 12 meses. Década: 10 años. Siglo: 100 años.\nEn una línea del tiempo ponemos los hechos en orden: lo más antiguo, a la izquierda."
+   },
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuántos años tiene una década?",
+     "a": 10,
+     "e": "Década: 10 años."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos años tiene un siglo?",
+     "a": 100,
+     "e": "Siglo: 100 años."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas décadas tiene un siglo?",
+     "a": 10,
+     "e": "10 décadas de 10 años son 100 años."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos años son 3 décadas?",
+     "a": 30,
+     "e": "3 × 10 = 30 años."
+    },
+    {
+     "t": "num",
+     "q": "Un árbol tiene 2 siglos. ¿Cuántos años tiene?",
+     "a": 200,
+     "e": "2 × 100 = 200 años.",
+     "pic": "🌳"
+    },
+    {
+     "t": "order",
+     "q": "Ordena de menos a más tiempo",
+     "a": [
+      "mes",
+      "año",
+      "década",
+      "siglo"
+     ],
+     "sep": " ",
+     "e": "Mes, año, década y siglo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la vida de una persona",
+     "a": [
+      "bebé",
+      "niña",
+      "adulta",
+      "anciana"
+     ],
+     "sep": " ",
+     "e": "Bebé, niña, adulta y anciana."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los años del más antiguo al más nuevo",
+     "a": [
+      "1890",
+      "1950",
+      "1999",
+      "2020"
+     ],
+     "sep": " ",
+     "e": "Cuanto más pequeño es el número, más antiguo."
+    },
+    {
+     "q": "La abuela nació en 1955 y mamá en 1985. ¿Quién nació antes?",
+     "a": "la abuela",
+     "o": [
+      "mamá",
+      "a la vez"
+     ],
+     "e": "1955 es antes que 1985."
+    },
+    {
+     "q": "En una línea del tiempo, ¿dónde va lo más antiguo?",
+     "a": "a la izquierda",
+     "o": [
+      "a la derecha",
+      "en el centro"
+     ],
+     "e": "Se lee de izquierda a derecha."
+    },
+    {
+     "q": "¿En qué siglo vivimos?",
+     "a": "en el siglo XXI",
+     "o": [
+      "en el siglo X",
+      "en el siglo I"
+     ],
+     "e": "Empezó en 2001. XXI es 21 en números romanos."
+    },
+    {
+     "t": "tf",
+     "q": "Un siglo es más largo que una década.",
+     "a": true,
+     "e": "Un siglo son 100 años y una década, 10."
+    }
+   ]
+  },
+  {
+   "id": "s3-and-5",
+   "zone": "and",
+   "title": "Pistas del pasado",
+   "emoji": "🏺",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cómo sabemos lo que pasó",
+    "emoji": "📘",
+    "text": "Con pistas que nos llegan de antes. Se llaman fuentes.\nObjetos: una vasija, una moneda. Edificios: un castillo.\nEscritos e imágenes: cartas, periódicos, fotos.\nOrales: lo que nos cuentan las personas mayores."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Qué clase de pista es?",
+     "g": [
+      [
+       "Objeto",
+       [
+        "moneda",
+        "vasija",
+        "juguete antiguo"
+       ]
+      ],
+      [
+       "Escrito o imagen",
+       [
+        "carta",
+        "periódico",
+        "foto"
+       ]
+      ],
+      [
+       "Lo que nos cuentan",
+       [
+        "relato de la abuela",
+        "entrevista",
+        "canción popular"
+       ]
+      ]
+     ],
+     "e": "Hay pistas que se tocan, que se leen y que se escuchan."
+    },
+    {
+     "q": "¿Quién busca restos antiguos bajo la tierra?",
+     "a": "la arqueóloga",
+     "o": [
+      "la astronauta",
+      "la dentista"
+     ],
+     "e": "Excava con mucho cuidado, con pinceles y palas pequeñas.",
+     "pic": "🏺"
+    },
+    {
+     "q": "¿Dónde se guardan y se enseñan los objetos antiguos?",
+     "a": "en un museo",
+     "o": [
+      "en un supermercado",
+      "en una piscina"
+     ],
+     "e": "Así todos podemos verlos y aprender."
+    },
+    {
+     "q": "Encuentras una vasija antigua en el campo. ¿Qué haces?",
+     "a": "no tocarla y avisar",
+     "o": [
+      "llevártela",
+      "romperla"
+     ],
+     "e": "Es patrimonio de todos y los expertos deben estudiarla.",
+     "wide": true
+    },
+    {
+     "q": "Quieres saber cómo era tu barrio hace 50 años. ¿Qué haces?",
+     "a": "preguntar a una vecina mayor y ver fotos",
+     "o": [
+      "mirar el tiempo de mañana",
+      "adivinarlo"
+     ],
+     "e": "Los recuerdos y las fotos son pistas estupendas.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué nos cuenta un castillo?",
+     "a": "cómo se defendía la gente",
+     "o": [
+      "el tiempo de mañana",
+      "el precio del pan de hoy"
+     ],
+     "e": "Tiene murallas y torres para vigilar.",
+     "pic": "🏰"
+    },
+    {
+     "q": "¿Qué pueblo antiguo construyó el teatro de Itálica, cerca de Sevilla?",
+     "a": "los romanos",
+     "o": [
+      "los piratas",
+      "los astronautas"
+     ],
+     "e": "Itálica fue una ciudad romana, en Santiponce.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se llama el dibujo con todos los miembros de tu familia?",
+     "a": "árbol genealógico",
+     "o": [
+      "línea del metro",
+      "mapa del tesoro"
+     ],
+     "e": "Muestra a los abuelos, padres, hijos y hermanos."
+    },
+    {
+     "t": "tf",
+     "q": "Una foto antigua es una pista del pasado.",
+     "a": true,
+     "e": "Enseña cómo vestían y cómo eran las calles.",
+     "pic": "📷"
+    },
+    {
+     "t": "tf",
+     "q": "Todos los edificios antiguos se tienen que derribar.",
+     "a": false,
+     "e": "Hay que conservarlos: cuentan nuestra historia."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el trabajo de la arqueóloga",
+     "a": [
+      "excavar",
+      "limpiar",
+      "estudiar",
+      "enseñar en el museo"
+     ],
+     "sep": " ",
+     "e": "Excava, limpia, estudia y enseña."
+    }
+   ]
+  }
+ ]
+}

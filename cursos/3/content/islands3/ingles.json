@@ -1,0 +1,8291 @@
+{
+ "id": "ingles",
+ "name": "The Garden Cottage",
+ "short": "Inglés",
+ "emoji": "☕",
+ "color": "#b04a8f",
+ "lang": "en",
+ "description": "Palabras, frases y cuentos en inglés: la familia, la casa, los animales y el día a día.",
+ "zones": [
+  {
+   "id": "wor",
+   "name": "Words",
+   "emoji": "🌹",
+   "description": "Números, familia, casa, comida, ropa, animales y el tiempo."
+  },
+  {
+   "id": "sen",
+   "name": "Sentences",
+   "emoji": "💬",
+   "description": "Frases para decir dónde, qué hora es y qué haces."
+  },
+  {
+   "id": "sto",
+   "name": "Stories",
+   "emoji": "📖",
+   "description": "Cuentos cortos en inglés."
+  }
+ ],
+ "levels": [
+  {
+   "id": "i3-wor-1",
+   "zone": "wor",
+   "title": "Numbers 1 to 50",
+   "emoji": "🔢",
+   "reading": {
+    "kind": "ficha",
+    "title": "Numbers 1 to 50",
+    "emoji": "📘",
+    "text": "11 eleven, 12 twelve, 13 thirteen, 15 fifteen, 20 twenty.\n30 thirty, 40 forty, 50 fifty.\n21 se escribe con guion: twenty-one.\nOjo: thirteen es 13 y thirty es 30."
+   },
+   "items": [
+    {
+     "q": "¿Qué número es?",
+     "a": "12",
+     "o": [
+      "20",
+      "2"
+     ],
+     "e": "twelve = 12.",
+     "show": "twelve",
+     "en": "twelve"
+    },
+    {
+     "q": "¿Cómo se escribe 12 en inglés?",
+     "a": "twelve",
+     "o": [
+      "twenty",
+      "two"
+     ],
+     "e": "12 = twelve.",
+     "sayAfter": "twelve",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "12",
+     "o": [
+      "20",
+      "2"
+     ],
+     "e": "twelve = 12.",
+     "en": "twelve",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "13",
+     "o": [
+      "30",
+      "3"
+     ],
+     "e": "thirteen = 13.",
+     "show": "thirteen",
+     "en": "thirteen"
+    },
+    {
+     "q": "¿Cómo se escribe 13 en inglés?",
+     "a": "thirteen",
+     "o": [
+      "thirty",
+      "three"
+     ],
+     "e": "13 = thirteen.",
+     "sayAfter": "thirteen",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "13",
+     "o": [
+      "30",
+      "3"
+     ],
+     "e": "thirteen = 13.",
+     "en": "thirteen",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "15",
+     "o": [
+      "50",
+      "5"
+     ],
+     "e": "fifteen = 15.",
+     "show": "fifteen",
+     "en": "fifteen"
+    },
+    {
+     "q": "¿Cómo se escribe 15 en inglés?",
+     "a": "fifteen",
+     "o": [
+      "fifty",
+      "five"
+     ],
+     "e": "15 = fifteen.",
+     "sayAfter": "fifteen",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "15",
+     "o": [
+      "50",
+      "5"
+     ],
+     "e": "fifteen = 15.",
+     "en": "fifteen",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "30",
+     "o": [
+      "13",
+      "3"
+     ],
+     "e": "thirty = 30.",
+     "show": "thirty",
+     "en": "thirty"
+    },
+    {
+     "q": "¿Cómo se escribe 30 en inglés?",
+     "a": "thirty",
+     "o": [
+      "thirteen",
+      "three"
+     ],
+     "e": "30 = thirty.",
+     "sayAfter": "thirty",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "30",
+     "o": [
+      "13",
+      "3"
+     ],
+     "e": "thirty = 30.",
+     "en": "thirty",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "40",
+     "o": [
+      "14",
+      "4"
+     ],
+     "e": "forty = 40.",
+     "show": "forty",
+     "en": "forty"
+    },
+    {
+     "q": "¿Cómo se escribe 40 en inglés?",
+     "a": "forty",
+     "o": [
+      "fourteen",
+      "four"
+     ],
+     "e": "40 = forty.",
+     "sayAfter": "forty",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "40",
+     "o": [
+      "14",
+      "4"
+     ],
+     "e": "forty = 40.",
+     "en": "forty",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "50",
+     "o": [
+      "15",
+      "5"
+     ],
+     "e": "fifty = 50.",
+     "show": "fifty",
+     "en": "fifty"
+    },
+    {
+     "q": "¿Cómo se escribe 50 en inglés?",
+     "a": "fifty",
+     "o": [
+      "fifteen",
+      "five"
+     ],
+     "e": "50 = fifty.",
+     "sayAfter": "fifty",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "50",
+     "o": [
+      "15",
+      "5"
+     ],
+     "e": "fifty = 50.",
+     "en": "fifty",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "21",
+     "o": [
+      "12",
+      "20"
+     ],
+     "e": "twenty-one = 21.",
+     "show": "twenty-one",
+     "en": "twenty-one"
+    },
+    {
+     "q": "¿Cómo se escribe 21 en inglés?",
+     "a": "twenty-one",
+     "o": [
+      "twelve",
+      "twenty"
+     ],
+     "e": "21 = twenty-one.",
+     "sayAfter": "twenty-one",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "21",
+     "o": [
+      "12",
+      "20"
+     ],
+     "e": "twenty-one = 21.",
+     "en": "twenty-one",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "34",
+     "o": [
+      "43",
+      "24"
+     ],
+     "e": "thirty-four = 34.",
+     "show": "thirty-four",
+     "en": "thirty-four"
+    },
+    {
+     "q": "¿Cómo se escribe 34 en inglés?",
+     "a": "thirty-four",
+     "o": [
+      "forty-three",
+      "twenty-four"
+     ],
+     "e": "34 = thirty-four.",
+     "sayAfter": "thirty-four",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "34",
+     "o": [
+      "43",
+      "24"
+     ],
+     "e": "thirty-four = 34.",
+     "en": "thirty-four",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "46",
+     "o": [
+      "36",
+      "47"
+     ],
+     "e": "forty-six = 46.",
+     "show": "forty-six",
+     "en": "forty-six"
+    },
+    {
+     "q": "¿Cómo se escribe 46 en inglés?",
+     "a": "forty-six",
+     "o": [
+      "thirty-six",
+      "forty-seven"
+     ],
+     "e": "46 = forty-six.",
+     "sayAfter": "forty-six",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "46",
+     "o": [
+      "36",
+      "47"
+     ],
+     "e": "forty-six = 46.",
+     "en": "forty-six",
+     "listen": true
+    },
+    {
+     "q": "¿Qué número es?",
+     "a": "28",
+     "o": [
+      "38",
+      "27"
+     ],
+     "e": "twenty-eight = 28.",
+     "show": "twenty-eight",
+     "en": "twenty-eight"
+    },
+    {
+     "q": "¿Cómo se escribe 28 en inglés?",
+     "a": "twenty-eight",
+     "o": [
+      "thirty-eight",
+      "twenty-seven"
+     ],
+     "e": "28 = twenty-eight.",
+     "sayAfter": "twenty-eight",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "28",
+     "o": [
+      "38",
+      "27"
+     ],
+     "e": "twenty-eight = 28.",
+     "en": "twenty-eight",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada número con su nombre",
+     "p": [
+      [
+       "11",
+       "eleven"
+      ],
+      [
+       "12",
+       "twelve"
+      ],
+      [
+       "20",
+       "twenty"
+      ],
+      [
+       "50",
+       "fifty"
+      ]
+     ],
+     "e": "11 eleven, 12 twelve, 20 twenty, 50 fifty.",
+     "enSide": "R"
+    },
+    {
+     "t": "order",
+     "q": "Ordena de menor a mayor",
+     "a": [
+      "ten",
+      "twenty",
+      "thirty",
+      "forty"
+     ],
+     "sep": " ",
+     "e": "10, 20, 30, 40."
+    },
+    {
+     "t": "num",
+     "q": "How much is ten plus five?",
+     "a": 15,
+     "e": "Ten plus five is fifteen: 10 + 5 = 15.",
+     "show": "ten + five",
+     "small": true
+    },
+    {
+     "t": "num",
+     "q": "How much is twenty plus twenty?",
+     "a": 40,
+     "e": "Twenty plus twenty is forty: 20 + 20 = 40.",
+     "show": "twenty + twenty",
+     "small": true
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-2",
+   "zone": "wor",
+   "title": "Days and months",
+   "emoji": "📅",
+   "reading": {
+    "kind": "ficha",
+    "title": "Days and months",
+    "emoji": "📘",
+    "text": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.\nJanuary, February, March, April, May, June, July, August, September, October, November, December.\nEn inglés, los días y los meses se escriben con mayúscula."
+   },
+   "items": [
+    {
+     "q": "¿Qué significa?",
+     "a": "lunes",
+     "o": [
+      "sábado",
+      "miércoles"
+     ],
+     "e": "Monday = lunes.",
+     "show": "Monday",
+     "en": "Monday"
+    },
+    {
+     "q": "¿Cómo se dice «lunes» en inglés?",
+     "a": "Monday",
+     "o": [
+      "Saturday",
+      "Wednesday"
+     ],
+     "e": "«lunes» es «Monday».",
+     "sayAfter": "Monday",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "lunes",
+     "o": [
+      "sábado",
+      "miércoles"
+     ],
+     "e": "Monday = lunes.",
+     "en": "Monday",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "martes",
+     "o": [
+      "domingo",
+      "miércoles"
+     ],
+     "e": "Tuesday = martes.",
+     "show": "Tuesday",
+     "en": "Tuesday"
+    },
+    {
+     "q": "¿Cómo se dice «martes» en inglés?",
+     "a": "Tuesday",
+     "o": [
+      "Sunday",
+      "Wednesday"
+     ],
+     "e": "«martes» es «Tuesday».",
+     "sayAfter": "Tuesday",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "martes",
+     "o": [
+      "domingo",
+      "miércoles"
+     ],
+     "e": "Tuesday = martes.",
+     "en": "Tuesday",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "miércoles",
+     "o": [
+      "jueves",
+      "viernes"
+     ],
+     "e": "Wednesday = miércoles.",
+     "show": "Wednesday",
+     "en": "Wednesday"
+    },
+    {
+     "q": "¿Cómo se dice «miércoles» en inglés?",
+     "a": "Wednesday",
+     "o": [
+      "Thursday",
+      "Friday"
+     ],
+     "e": "«miércoles» es «Wednesday».",
+     "sayAfter": "Wednesday",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "miércoles",
+     "o": [
+      "jueves",
+      "viernes"
+     ],
+     "e": "Wednesday = miércoles.",
+     "en": "Wednesday",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "jueves",
+     "o": [
+      "domingo",
+      "sábado"
+     ],
+     "e": "Thursday = jueves.",
+     "show": "Thursday",
+     "en": "Thursday"
+    },
+    {
+     "q": "¿Cómo se dice «jueves» en inglés?",
+     "a": "Thursday",
+     "o": [
+      "Sunday",
+      "Saturday"
+     ],
+     "e": "«jueves» es «Thursday».",
+     "sayAfter": "Thursday",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "jueves",
+     "o": [
+      "domingo",
+      "sábado"
+     ],
+     "e": "Thursday = jueves.",
+     "en": "Thursday",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "viernes",
+     "o": [
+      "sábado",
+      "martes"
+     ],
+     "e": "Friday = viernes.",
+     "show": "Friday",
+     "en": "Friday"
+    },
+    {
+     "q": "¿Cómo se dice «viernes» en inglés?",
+     "a": "Friday",
+     "o": [
+      "Saturday",
+      "Tuesday"
+     ],
+     "e": "«viernes» es «Friday».",
+     "sayAfter": "Friday",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "viernes",
+     "o": [
+      "sábado",
+      "martes"
+     ],
+     "e": "Friday = viernes.",
+     "en": "Friday",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "sábado",
+     "o": [
+      "domingo",
+      "viernes"
+     ],
+     "e": "Saturday = sábado.",
+     "show": "Saturday",
+     "en": "Saturday"
+    },
+    {
+     "q": "¿Cómo se dice «sábado» en inglés?",
+     "a": "Saturday",
+     "o": [
+      "Sunday",
+      "Friday"
+     ],
+     "e": "«sábado» es «Saturday».",
+     "sayAfter": "Saturday",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "sábado",
+     "o": [
+      "domingo",
+      "viernes"
+     ],
+     "e": "Saturday = sábado.",
+     "en": "Saturday",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "domingo",
+     "o": [
+      "viernes",
+      "miércoles"
+     ],
+     "e": "Sunday = domingo.",
+     "show": "Sunday",
+     "en": "Sunday"
+    },
+    {
+     "q": "¿Cómo se dice «domingo» en inglés?",
+     "a": "Sunday",
+     "o": [
+      "Friday",
+      "Wednesday"
+     ],
+     "e": "«domingo» es «Sunday».",
+     "sayAfter": "Sunday",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "domingo",
+     "o": [
+      "viernes",
+      "miércoles"
+     ],
+     "e": "Sunday = domingo.",
+     "en": "Sunday",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas",
+     "p": [
+      [
+       "Monday",
+       "lunes"
+      ],
+      [
+       "Tuesday",
+       "martes"
+      ],
+      [
+       "Wednesday",
+       "miércoles"
+      ],
+      [
+       "Thursday",
+       "jueves"
+      ]
+     ],
+     "e": "Monday = lunes, Tuesday = martes, Wednesday = miércoles, Thursday = jueves.",
+     "enSide": "L"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "enero",
+     "o": [
+      "octubre",
+      "agosto"
+     ],
+     "e": "January = enero.",
+     "show": "January",
+     "en": "January"
+    },
+    {
+     "q": "¿Cómo se dice «enero» en inglés?",
+     "a": "January",
+     "o": [
+      "October",
+      "August"
+     ],
+     "e": "«enero» es «January».",
+     "sayAfter": "January",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "enero",
+     "o": [
+      "octubre",
+      "agosto"
+     ],
+     "e": "January = enero.",
+     "en": "January",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "febrero",
+     "o": [
+      "junio",
+      "diciembre"
+     ],
+     "e": "February = febrero.",
+     "show": "February",
+     "en": "February"
+    },
+    {
+     "q": "¿Cómo se dice «febrero» en inglés?",
+     "a": "February",
+     "o": [
+      "June",
+      "December"
+     ],
+     "e": "«febrero» es «February».",
+     "sayAfter": "February",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "febrero",
+     "o": [
+      "junio",
+      "diciembre"
+     ],
+     "e": "February = febrero.",
+     "en": "February",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "marzo",
+     "o": [
+      "abril",
+      "octubre"
+     ],
+     "e": "March = marzo.",
+     "show": "March",
+     "en": "March"
+    },
+    {
+     "q": "¿Cómo se dice «marzo» en inglés?",
+     "a": "March",
+     "o": [
+      "April",
+      "October"
+     ],
+     "e": "«marzo» es «March».",
+     "sayAfter": "March",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "marzo",
+     "o": [
+      "abril",
+      "octubre"
+     ],
+     "e": "March = marzo.",
+     "en": "March",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "abril",
+     "o": [
+      "octubre",
+      "enero"
+     ],
+     "e": "April = abril.",
+     "show": "April",
+     "en": "April"
+    },
+    {
+     "q": "¿Cómo se dice «abril» en inglés?",
+     "a": "April",
+     "o": [
+      "October",
+      "January"
+     ],
+     "e": "«abril» es «April».",
+     "sayAfter": "April",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "abril",
+     "o": [
+      "octubre",
+      "enero"
+     ],
+     "e": "April = abril.",
+     "en": "April",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "junio",
+     "o": [
+      "marzo",
+      "abril"
+     ],
+     "e": "June = junio.",
+     "show": "June",
+     "en": "June"
+    },
+    {
+     "q": "¿Cómo se dice «junio» en inglés?",
+     "a": "June",
+     "o": [
+      "March",
+      "April"
+     ],
+     "e": "«junio» es «June».",
+     "sayAfter": "June",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "junio",
+     "o": [
+      "marzo",
+      "abril"
+     ],
+     "e": "June = junio.",
+     "en": "June",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "agosto",
+     "o": [
+      "marzo",
+      "junio"
+     ],
+     "e": "August = agosto.",
+     "show": "August",
+     "en": "August"
+    },
+    {
+     "q": "¿Cómo se dice «agosto» en inglés?",
+     "a": "August",
+     "o": [
+      "March",
+      "June"
+     ],
+     "e": "«agosto» es «August».",
+     "sayAfter": "August",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "agosto",
+     "o": [
+      "marzo",
+      "junio"
+     ],
+     "e": "August = agosto.",
+     "en": "August",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "octubre",
+     "o": [
+      "abril",
+      "enero"
+     ],
+     "e": "October = octubre.",
+     "show": "October",
+     "en": "October"
+    },
+    {
+     "q": "¿Cómo se dice «octubre» en inglés?",
+     "a": "October",
+     "o": [
+      "April",
+      "January"
+     ],
+     "e": "«octubre» es «October».",
+     "sayAfter": "October",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "octubre",
+     "o": [
+      "abril",
+      "enero"
+     ],
+     "e": "October = octubre.",
+     "en": "October",
+     "listen": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "diciembre",
+     "o": [
+      "agosto",
+      "junio"
+     ],
+     "e": "December = diciembre.",
+     "show": "December",
+     "en": "December"
+    },
+    {
+     "q": "¿Cómo se dice «diciembre» en inglés?",
+     "a": "December",
+     "o": [
+      "August",
+      "June"
+     ],
+     "e": "«diciembre» es «December».",
+     "sayAfter": "December",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "diciembre",
+     "o": [
+      "agosto",
+      "junio"
+     ],
+     "e": "December = diciembre.",
+     "en": "December",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas",
+     "p": [
+      [
+       "January",
+       "enero"
+      ],
+      [
+       "February",
+       "febrero"
+      ],
+      [
+       "March",
+       "marzo"
+      ],
+      [
+       "April",
+       "abril"
+      ]
+     ],
+     "e": "January = enero, February = febrero, March = marzo, April = abril.",
+     "enSide": "L"
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas",
+     "p": [
+      [
+       "June",
+       "junio"
+      ],
+      [
+       "August",
+       "agosto"
+      ],
+      [
+       "October",
+       "octubre"
+      ],
+      [
+       "December",
+       "diciembre"
+      ]
+     ],
+     "e": "June = junio, August = agosto, October = octubre, December = diciembre.",
+     "enSide": "L"
+    },
+    {
+     "t": "order",
+     "q": "Ordena los días",
+     "a": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+     ],
+     "sep": " ",
+     "e": "Monday, Tuesday, Wednesday, Thursday.",
+     "sayAfter": "Monday, Tuesday, Wednesday, Thursday.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena los días",
+     "a": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+     ],
+     "sep": " ",
+     "e": "Thursday, Friday, Saturday, Sunday.",
+     "sayAfter": "Thursday, Friday, Saturday, Sunday.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena los meses",
+     "a": [
+      "January",
+      "February",
+      "March",
+      "April"
+     ],
+     "sep": " ",
+     "e": "January, February, March, April.",
+     "sayAfter": "January, February, March, April.",
+     "sayLang": "en"
+    },
+    {
+     "q": "What day is after Friday?",
+     "a": "Saturday",
+     "o": [
+      "Thursday",
+      "Monday"
+     ],
+     "e": "Después del viernes va el sábado: Saturday."
+    },
+    {
+     "q": "¿Cuál está bien escrito?",
+     "a": "Sunday",
+     "o": [
+      "sunday",
+      "Sonday"
+     ],
+     "e": "Los días llevan mayúscula en inglés."
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-3",
+   "zone": "wor",
+   "title": "My family",
+   "emoji": "👨‍👩‍👧",
+   "reading": {
+    "kind": "ficha",
+    "title": "My family",
+    "emoji": "📘",
+    "text": "mother (mum) madre, father (dad) padre, sister hermana, brother hermano.\ngrandmother abuela, grandfather abuelo, grandparents abuelos.\nuncle tío, aunt tía, cousin primo o prima, parents padres."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👩",
+     "o": [
+      "👶",
+      "👵"
+     ],
+     "e": "mother = madre.",
+     "show": "mother",
+     "en": "mother"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "mother",
+     "o": [
+      "baby",
+      "grandmother"
+     ],
+     "e": "mother = madre.",
+     "pic": "👩",
+     "sayAfter": "mother",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «madre» en inglés?",
+     "a": "mother",
+     "o": [
+      "baby",
+      "grandmother"
+     ],
+     "e": "«madre» es «mother».",
+     "sayAfter": "mother",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👩",
+     "o": [
+      "👶",
+      "👵"
+     ],
+     "e": "mother = madre.",
+     "en": "mother",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👨",
+     "o": [
+      "👦",
+      "👶"
+     ],
+     "e": "father = padre.",
+     "show": "father",
+     "en": "father"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "father",
+     "o": [
+      "brother",
+      "baby"
+     ],
+     "e": "father = padre.",
+     "pic": "👨",
+     "sayAfter": "father",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «padre» en inglés?",
+     "a": "father",
+     "o": [
+      "brother",
+      "baby"
+     ],
+     "e": "«padre» es «father».",
+     "sayAfter": "father",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👨",
+     "o": [
+      "👦",
+      "👶"
+     ],
+     "e": "father = padre.",
+     "en": "father",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👧",
+     "o": [
+      "👴",
+      "👨"
+     ],
+     "e": "sister = hermana.",
+     "show": "sister",
+     "en": "sister"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "sister",
+     "o": [
+      "grandfather",
+      "father"
+     ],
+     "e": "sister = hermana.",
+     "pic": "👧",
+     "sayAfter": "sister",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «hermana» en inglés?",
+     "a": "sister",
+     "o": [
+      "grandfather",
+      "father"
+     ],
+     "e": "«hermana» es «sister».",
+     "sayAfter": "sister",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👧",
+     "o": [
+      "👴",
+      "👨"
+     ],
+     "e": "sister = hermana.",
+     "en": "sister",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👦",
+     "o": [
+      "👩",
+      "👶"
+     ],
+     "e": "brother = hermano.",
+     "show": "brother",
+     "en": "brother"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "brother",
+     "o": [
+      "mother",
+      "baby"
+     ],
+     "e": "brother = hermano.",
+     "pic": "👦",
+     "sayAfter": "brother",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «hermano» en inglés?",
+     "a": "brother",
+     "o": [
+      "mother",
+      "baby"
+     ],
+     "e": "«hermano» es «brother».",
+     "sayAfter": "brother",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👦",
+     "o": [
+      "👩",
+      "👶"
+     ],
+     "e": "brother = hermano.",
+     "en": "brother",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👵",
+     "o": [
+      "👧",
+      "👶"
+     ],
+     "e": "grandmother = abuela.",
+     "show": "grandmother",
+     "en": "grandmother"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "grandmother",
+     "o": [
+      "sister",
+      "baby"
+     ],
+     "e": "grandmother = abuela.",
+     "pic": "👵",
+     "sayAfter": "grandmother",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «abuela» en inglés?",
+     "a": "grandmother",
+     "o": [
+      "sister",
+      "baby"
+     ],
+     "e": "«abuela» es «grandmother».",
+     "sayAfter": "grandmother",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👵",
+     "o": [
+      "👧",
+      "👶"
+     ],
+     "e": "grandmother = abuela.",
+     "en": "grandmother",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👴",
+     "o": [
+      "👨",
+      "👩"
+     ],
+     "e": "grandfather = abuelo.",
+     "show": "grandfather",
+     "en": "grandfather"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "grandfather",
+     "o": [
+      "father",
+      "mother"
+     ],
+     "e": "grandfather = abuelo.",
+     "pic": "👴",
+     "sayAfter": "grandfather",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «abuelo» en inglés?",
+     "a": "grandfather",
+     "o": [
+      "father",
+      "mother"
+     ],
+     "e": "«abuelo» es «grandfather».",
+     "sayAfter": "grandfather",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👴",
+     "o": [
+      "👨",
+      "👩"
+     ],
+     "e": "grandfather = abuelo.",
+     "en": "grandfather",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👶",
+     "o": [
+      "👴",
+      "👧"
+     ],
+     "e": "baby = bebé.",
+     "show": "baby",
+     "en": "baby"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "baby",
+     "o": [
+      "grandfather",
+      "sister"
+     ],
+     "e": "baby = bebé.",
+     "pic": "👶",
+     "sayAfter": "baby",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «bebé» en inglés?",
+     "a": "baby",
+     "o": [
+      "grandfather",
+      "sister"
+     ],
+     "e": "«bebé» es «baby».",
+     "sayAfter": "baby",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👶",
+     "o": [
+      "👴",
+      "👧"
+     ],
+     "e": "baby = bebé.",
+     "en": "baby",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "mother",
+       "👩"
+      ],
+      [
+       "father",
+       "👨"
+      ],
+      [
+       "sister",
+       "👧"
+      ],
+      [
+       "brother",
+       "👦"
+      ]
+     ],
+     "e": "mother = madre, father = padre, sister = hermana, brother = hermano.",
+     "enSide": "L"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "tío",
+     "o": [
+      "tía",
+      "abuelos"
+     ],
+     "e": "uncle = tío.",
+     "show": "uncle",
+     "en": "uncle"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "tía",
+     "o": [
+      "abuelos",
+      "tío"
+     ],
+     "e": "aunt = tía.",
+     "show": "aunt",
+     "en": "aunt"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "primo o prima",
+     "o": [
+      "abuelos",
+      "tía"
+     ],
+     "e": "cousin = primo o prima.",
+     "show": "cousin",
+     "en": "cousin"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "abuelos",
+     "o": [
+      "tío",
+      "tía"
+     ],
+     "e": "grandparents = abuelos.",
+     "show": "grandparents",
+     "en": "grandparents"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "padres",
+     "o": [
+      "primo o prima",
+      "abuelos"
+     ],
+     "e": "parents = padres.",
+     "show": "parents",
+     "en": "parents"
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas",
+     "p": [
+      [
+       "uncle",
+       "tío"
+      ],
+      [
+       "aunt",
+       "tía"
+      ],
+      [
+       "cousin",
+       "primo o prima"
+      ],
+      [
+       "grandparents",
+       "abuelos"
+      ]
+     ],
+     "e": "uncle = tío, aunt = tía, cousin = primo o prima, grandparents = abuelos.",
+     "enSide": "L"
+    },
+    {
+     "q": "My mother's sister is my…",
+     "a": "aunt",
+     "o": [
+      "uncle",
+      "cousin"
+     ],
+     "e": "La hermana de mi madre es mi tía: aunt.",
+     "sayAfter": "aunt",
+     "sayLang": "en"
+    },
+    {
+     "q": "My uncle's son is my…",
+     "a": "cousin",
+     "o": [
+      "brother",
+      "father"
+     ],
+     "e": "El hijo de mi tío es mi primo: cousin.",
+     "sayAfter": "cousin",
+     "sayLang": "en"
+    },
+    {
+     "q": "My father's father is my…",
+     "a": "grandfather",
+     "o": [
+      "uncle",
+      "brother"
+     ],
+     "e": "El padre de mi padre es mi abuelo: grandfather.",
+     "sayAfter": "grandfather",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Este es mi primo.",
+     "o": [
+      "Esta es mi tía.",
+      "Este es mi hermano."
+     ],
+     "e": "This is my cousin. = Este es mi primo.",
+     "show": "This is my cousin.",
+     "en": "This is my cousin.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-4",
+   "zone": "wor",
+   "title": "My face and body",
+   "emoji": "🙂",
+   "reading": {
+    "kind": "ficha",
+    "title": "My face and body",
+    "emoji": "📘",
+    "text": "head cabeza, hair pelo, eyes ojos, ears orejas, nose nariz, mouth boca, teeth dientes.\nshoulders hombros, arms brazos, hands manos, legs piernas, knees rodillas, feet pies.\nHe has got brown hair. Tiene el pelo castaño.\nShe has got green eyes. Tiene los ojos verdes."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👁️",
+     "o": [
+      "✋",
+      "💪"
+     ],
+     "e": "eye = ojo.",
+     "show": "eye",
+     "en": "eye"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "eye",
+     "o": [
+      "hand",
+      "arm"
+     ],
+     "e": "eye = ojo.",
+     "pic": "👁️",
+     "sayAfter": "eye",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «ojo» en inglés?",
+     "a": "eye",
+     "o": [
+      "hand",
+      "arm"
+     ],
+     "e": "«ojo» es «eye».",
+     "sayAfter": "eye",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👁️",
+     "o": [
+      "✋",
+      "💪"
+     ],
+     "e": "eye = ojo.",
+     "en": "eye",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👂",
+     "o": [
+      "👃",
+      "🦵"
+     ],
+     "e": "ear = oreja.",
+     "show": "ear",
+     "en": "ear"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "ear",
+     "o": [
+      "nose",
+      "leg"
+     ],
+     "e": "ear = oreja.",
+     "pic": "👂",
+     "sayAfter": "ear",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «oreja» en inglés?",
+     "a": "ear",
+     "o": [
+      "nose",
+      "leg"
+     ],
+     "e": "«oreja» es «ear».",
+     "sayAfter": "ear",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👂",
+     "o": [
+      "👃",
+      "🦵"
+     ],
+     "e": "ear = oreja.",
+     "en": "ear",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👃",
+     "o": [
+      "👁️",
+      "💪"
+     ],
+     "e": "nose = nariz.",
+     "show": "nose",
+     "en": "nose"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "nose",
+     "o": [
+      "eye",
+      "arm"
+     ],
+     "e": "nose = nariz.",
+     "pic": "👃",
+     "sayAfter": "nose",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «nariz» en inglés?",
+     "a": "nose",
+     "o": [
+      "eye",
+      "arm"
+     ],
+     "e": "«nariz» es «nose».",
+     "sayAfter": "nose",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👃",
+     "o": [
+      "👁️",
+      "💪"
+     ],
+     "e": "nose = nariz.",
+     "en": "nose",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👄",
+     "o": [
+      "👃",
+      "🦵"
+     ],
+     "e": "mouth = boca.",
+     "show": "mouth",
+     "en": "mouth"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "mouth",
+     "o": [
+      "nose",
+      "leg"
+     ],
+     "e": "mouth = boca.",
+     "pic": "👄",
+     "sayAfter": "mouth",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «boca» en inglés?",
+     "a": "mouth",
+     "o": [
+      "nose",
+      "leg"
+     ],
+     "e": "«boca» es «mouth».",
+     "sayAfter": "mouth",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👄",
+     "o": [
+      "👃",
+      "🦵"
+     ],
+     "e": "mouth = boca.",
+     "en": "mouth",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "✋",
+     "o": [
+      "🦵",
+      "💪"
+     ],
+     "e": "hand = mano.",
+     "show": "hand",
+     "en": "hand"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "hand",
+     "o": [
+      "leg",
+      "arm"
+     ],
+     "e": "hand = mano.",
+     "pic": "✋",
+     "sayAfter": "hand",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «mano» en inglés?",
+     "a": "hand",
+     "o": [
+      "leg",
+      "arm"
+     ],
+     "e": "«mano» es «hand».",
+     "sayAfter": "hand",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "✋",
+     "o": [
+      "🦵",
+      "💪"
+     ],
+     "e": "hand = mano.",
+     "en": "hand",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🦶",
+     "o": [
+      "✋",
+      "👁️"
+     ],
+     "e": "foot = pie.",
+     "show": "foot",
+     "en": "foot"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "foot",
+     "o": [
+      "hand",
+      "eye"
+     ],
+     "e": "foot = pie.",
+     "pic": "🦶",
+     "sayAfter": "foot",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «pie» en inglés?",
+     "a": "foot",
+     "o": [
+      "hand",
+      "eye"
+     ],
+     "e": "«pie» es «foot».",
+     "sayAfter": "foot",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🦶",
+     "o": [
+      "✋",
+      "👁️"
+     ],
+     "e": "foot = pie.",
+     "en": "foot",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🦵",
+     "o": [
+      "👁️",
+      "👂"
+     ],
+     "e": "leg = pierna.",
+     "show": "leg",
+     "en": "leg"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "leg",
+     "o": [
+      "eye",
+      "ear"
+     ],
+     "e": "leg = pierna.",
+     "pic": "🦵",
+     "sayAfter": "leg",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «pierna» en inglés?",
+     "a": "leg",
+     "o": [
+      "eye",
+      "ear"
+     ],
+     "e": "«pierna» es «leg».",
+     "sayAfter": "leg",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🦵",
+     "o": [
+      "👁️",
+      "👂"
+     ],
+     "e": "leg = pierna.",
+     "en": "leg",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "💪",
+     "o": [
+      "👁️",
+      "🦵"
+     ],
+     "e": "arm = brazo.",
+     "show": "arm",
+     "en": "arm"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "arm",
+     "o": [
+      "eye",
+      "leg"
+     ],
+     "e": "arm = brazo.",
+     "pic": "💪",
+     "sayAfter": "arm",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «brazo» en inglés?",
+     "a": "arm",
+     "o": [
+      "eye",
+      "leg"
+     ],
+     "e": "«brazo» es «arm».",
+     "sayAfter": "arm",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "💪",
+     "o": [
+      "👁️",
+      "🦵"
+     ],
+     "e": "arm = brazo.",
+     "en": "arm",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "eye",
+       "👁️"
+      ],
+      [
+       "ear",
+       "👂"
+      ],
+      [
+       "nose",
+       "👃"
+      ],
+      [
+       "mouth",
+       "👄"
+      ]
+     ],
+     "e": "eye = ojo, ear = oreja, nose = nariz, mouth = boca.",
+     "enSide": "L"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "hand",
+       "✋"
+      ],
+      [
+       "foot",
+       "🦶"
+      ],
+      [
+       "leg",
+       "🦵"
+      ],
+      [
+       "arm",
+       "💪"
+      ]
+     ],
+     "e": "hand = mano, foot = pie, leg = pierna, arm = brazo.",
+     "enSide": "L"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "pelo",
+     "o": [
+      "cabeza",
+      "hombros"
+     ],
+     "e": "hair = pelo.",
+     "show": "hair",
+     "en": "hair"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "hombros",
+     "o": [
+      "pelo",
+      "rodillas"
+     ],
+     "e": "shoulders = hombros.",
+     "show": "shoulders",
+     "en": "shoulders"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "rodillas",
+     "o": [
+      "cabeza",
+      "hombros"
+     ],
+     "e": "knees = rodillas.",
+     "show": "knees",
+     "en": "knees"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "cabeza",
+     "o": [
+      "hombros",
+      "pelo"
+     ],
+     "e": "head = cabeza.",
+     "show": "head",
+     "en": "head"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "dientes",
+     "o": [
+      "cabeza",
+      "hombros"
+     ],
+     "e": "teeth = dientes.",
+     "show": "teeth",
+     "en": "teeth"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Tiene los ojos verdes.",
+     "o": [
+      "Tiene el pelo verde.",
+      "Tiene los ojos azules."
+     ],
+     "e": "She has got green eyes. = Tiene los ojos verdes.",
+     "show": "She has got green eyes.",
+     "en": "She has got green eyes.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Tiene el pelo largo.",
+     "o": [
+      "Tiene el pelo corto.",
+      "Tiene los pies largos."
+     ],
+     "e": "He has got long hair. = Tiene el pelo largo.",
+     "show": "He has got long hair.",
+     "en": "He has got long hair.",
+     "wide": true
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I ___ got brown eyes.",
+     "a": "have",
+     "o": [
+      "has",
+      "am"
+     ],
+     "e": "Con I se usa have: I have got.",
+     "en": "I have got brown eyes.",
+     "sayAfter": "I have got brown eyes.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ got curly hair.",
+     "a": "has",
+     "o": [
+      "have",
+      "is"
+     ],
+     "e": "Con she se usa has: she has got.",
+     "en": "She has got curly hair.",
+     "sayAfter": "She has got curly hair.",
+     "sayLang": "en"
+    },
+    {
+     "q": "One foot, two…",
+     "a": "feet",
+     "o": [
+      "foots",
+      "feets"
+     ],
+     "e": "El plural de foot es feet.",
+     "sayAfter": "feet",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-5",
+   "zone": "wor",
+   "title": "Rooms at home",
+   "emoji": "🏡",
+   "reading": {
+    "kind": "ficha",
+    "title": "Rooms at home",
+    "emoji": "📘",
+    "text": "kitchen cocina, bedroom dormitorio, bathroom baño, living room salón, garden jardín, garage garaje.\nWhere are you? I'm in the kitchen. ¿Dónde estás? Estoy en la cocina."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🍳",
+     "o": [
+      "🚪",
+      "🌷"
+     ],
+     "e": "kitchen = cocina.",
+     "show": "kitchen",
+     "en": "kitchen"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "kitchen",
+     "o": [
+      "door",
+      "garden"
+     ],
+     "e": "kitchen = cocina.",
+     "pic": "🍳",
+     "sayAfter": "kitchen",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «cocina» en inglés?",
+     "a": "kitchen",
+     "o": [
+      "door",
+      "garden"
+     ],
+     "e": "«cocina» es «kitchen».",
+     "sayAfter": "kitchen",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🍳",
+     "o": [
+      "🚪",
+      "🌷"
+     ],
+     "e": "kitchen = cocina.",
+     "en": "kitchen",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🛏️",
+     "o": [
+      "🛋️",
+      "🚪"
+     ],
+     "e": "bedroom = dormitorio.",
+     "show": "bedroom",
+     "en": "bedroom"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "bedroom",
+     "o": [
+      "living room",
+      "door"
+     ],
+     "e": "bedroom = dormitorio.",
+     "pic": "🛏️",
+     "sayAfter": "bedroom",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «dormitorio» en inglés?",
+     "a": "bedroom",
+     "o": [
+      "living room",
+      "door"
+     ],
+     "e": "«dormitorio» es «bedroom».",
+     "sayAfter": "bedroom",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🛏️",
+     "o": [
+      "🛋️",
+      "🚪"
+     ],
+     "e": "bedroom = dormitorio.",
+     "en": "bedroom",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🛁",
+     "o": [
+      "🚪",
+      "🌷"
+     ],
+     "e": "bathroom = baño.",
+     "show": "bathroom",
+     "en": "bathroom"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "bathroom",
+     "o": [
+      "door",
+      "garden"
+     ],
+     "e": "bathroom = baño.",
+     "pic": "🛁",
+     "sayAfter": "bathroom",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «baño» en inglés?",
+     "a": "bathroom",
+     "o": [
+      "door",
+      "garden"
+     ],
+     "e": "«baño» es «bathroom».",
+     "sayAfter": "bathroom",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🛁",
+     "o": [
+      "🚪",
+      "🌷"
+     ],
+     "e": "bathroom = baño.",
+     "en": "bathroom",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🛋️",
+     "o": [
+      "🛁",
+      "🌷"
+     ],
+     "e": "living room = salón.",
+     "show": "living room",
+     "en": "living room"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "living room",
+     "o": [
+      "bathroom",
+      "garden"
+     ],
+     "e": "living room = salón.",
+     "pic": "🛋️",
+     "sayAfter": "living room",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «salón» en inglés?",
+     "a": "living room",
+     "o": [
+      "bathroom",
+      "garden"
+     ],
+     "e": "«salón» es «living room».",
+     "sayAfter": "living room",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🛋️",
+     "o": [
+      "🛁",
+      "🌷"
+     ],
+     "e": "living room = salón.",
+     "en": "living room",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🌷",
+     "o": [
+      "🍳",
+      "🚗"
+     ],
+     "e": "garden = jardín.",
+     "show": "garden",
+     "en": "garden"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "garden",
+     "o": [
+      "kitchen",
+      "garage"
+     ],
+     "e": "garden = jardín.",
+     "pic": "🌷",
+     "sayAfter": "garden",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «jardín» en inglés?",
+     "a": "garden",
+     "o": [
+      "kitchen",
+      "garage"
+     ],
+     "e": "«jardín» es «garden».",
+     "sayAfter": "garden",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🌷",
+     "o": [
+      "🍳",
+      "🚗"
+     ],
+     "e": "garden = jardín.",
+     "en": "garden",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🚪",
+     "o": [
+      "🛋️",
+      "🚗"
+     ],
+     "e": "door = puerta.",
+     "show": "door",
+     "en": "door"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "door",
+     "o": [
+      "living room",
+      "garage"
+     ],
+     "e": "door = puerta.",
+     "pic": "🚪",
+     "sayAfter": "door",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «puerta» en inglés?",
+     "a": "door",
+     "o": [
+      "living room",
+      "garage"
+     ],
+     "e": "«puerta» es «door».",
+     "sayAfter": "door",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🚪",
+     "o": [
+      "🛋️",
+      "🚗"
+     ],
+     "e": "door = puerta.",
+     "en": "door",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🚗",
+     "o": [
+      "🛋️",
+      "🛁"
+     ],
+     "e": "garage = garaje.",
+     "show": "garage",
+     "en": "garage"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "garage",
+     "o": [
+      "living room",
+      "bathroom"
+     ],
+     "e": "garage = garaje.",
+     "pic": "🚗",
+     "sayAfter": "garage",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «garaje» en inglés?",
+     "a": "garage",
+     "o": [
+      "living room",
+      "bathroom"
+     ],
+     "e": "«garaje» es «garage».",
+     "sayAfter": "garage",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🚗",
+     "o": [
+      "🛋️",
+      "🛁"
+     ],
+     "e": "garage = garaje.",
+     "en": "garage",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "kitchen",
+       "🍳"
+      ],
+      [
+       "bedroom",
+       "🛏️"
+      ],
+      [
+       "bathroom",
+       "🛁"
+      ],
+      [
+       "living room",
+       "🛋️"
+      ]
+     ],
+     "e": "kitchen = cocina, bedroom = dormitorio, bathroom = baño, living room = salón.",
+     "enSide": "L"
+    },
+    {
+     "q": "I sleep in the…",
+     "a": "bedroom",
+     "o": [
+      "kitchen",
+      "garage"
+     ],
+     "e": "Duermo en el dormitorio: bedroom.",
+     "sayAfter": "I sleep in the bedroom.",
+     "sayLang": "en"
+    },
+    {
+     "q": "I cook in the…",
+     "a": "kitchen",
+     "o": [
+      "bathroom",
+      "garden"
+     ],
+     "e": "Cocino en la cocina: kitchen.",
+     "sayAfter": "I cook in the kitchen.",
+     "sayLang": "en"
+    },
+    {
+     "q": "I wash my hands in the…",
+     "a": "bathroom",
+     "o": [
+      "bedroom",
+      "garage"
+     ],
+     "e": "Me lavo las manos en el baño: bathroom.",
+     "sayAfter": "I wash my hands in the bathroom.",
+     "sayLang": "en"
+    },
+    {
+     "q": "The flowers are in the…",
+     "a": "garden",
+     "o": [
+      "bathroom",
+      "kitchen"
+     ],
+     "e": "Las flores están en el jardín: garden.",
+     "sayAfter": "The flowers are in the garden.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "El sofá está en el salón.",
+     "o": [
+      "El sofá está en la cocina.",
+      "La cama está en el salón."
+     ],
+     "e": "The sofa is in the living room. = El sofá está en el salón.",
+     "show": "The sofa is in the living room.",
+     "en": "The sofa is in the living room.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "I'm",
+      "in",
+      "the",
+      "garden."
+     ],
+     "sep": " ",
+     "e": "I'm in the garden. = Estoy en el jardín.",
+     "sayAfter": "I'm in the garden.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-6",
+   "zone": "wor",
+   "title": "At school",
+   "emoji": "🏫",
+   "reading": {
+    "kind": "ficha",
+    "title": "At school",
+    "emoji": "📘",
+    "text": "pencil lápiz, book libro, ruler regla, scissors tijeras, backpack mochila, crayon cera, computer ordenador.\nSubjects: Maths, Art, Music, Science, English, PE (Educación Física).\nMy favourite subject is Art. Mi asignatura favorita es Plástica."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "✏️",
+     "o": [
+      "📖",
+      "📏"
+     ],
+     "e": "pencil = lápiz.",
+     "show": "pencil",
+     "en": "pencil"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "pencil",
+     "o": [
+      "book",
+      "ruler"
+     ],
+     "e": "pencil = lápiz.",
+     "pic": "✏️",
+     "sayAfter": "pencil",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «lápiz» en inglés?",
+     "a": "pencil",
+     "o": [
+      "book",
+      "ruler"
+     ],
+     "e": "«lápiz» es «pencil».",
+     "sayAfter": "pencil",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "✏️",
+     "o": [
+      "📖",
+      "📏"
+     ],
+     "e": "pencil = lápiz.",
+     "en": "pencil",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "📖",
+     "o": [
+      "✏️",
+      "🖍️"
+     ],
+     "e": "book = libro.",
+     "show": "book",
+     "en": "book"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "book",
+     "o": [
+      "pencil",
+      "crayon"
+     ],
+     "e": "book = libro.",
+     "pic": "📖",
+     "sayAfter": "book",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «libro» en inglés?",
+     "a": "book",
+     "o": [
+      "pencil",
+      "crayon"
+     ],
+     "e": "«libro» es «book».",
+     "sayAfter": "book",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "📖",
+     "o": [
+      "✏️",
+      "🖍️"
+     ],
+     "e": "book = libro.",
+     "en": "book",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "📏",
+     "o": [
+      "💻",
+      "🎒"
+     ],
+     "e": "ruler = regla.",
+     "show": "ruler",
+     "en": "ruler"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "ruler",
+     "o": [
+      "computer",
+      "backpack"
+     ],
+     "e": "ruler = regla.",
+     "pic": "📏",
+     "sayAfter": "ruler",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «regla» en inglés?",
+     "a": "ruler",
+     "o": [
+      "computer",
+      "backpack"
+     ],
+     "e": "«regla» es «ruler».",
+     "sayAfter": "ruler",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "📏",
+     "o": [
+      "💻",
+      "🎒"
+     ],
+     "e": "ruler = regla.",
+     "en": "ruler",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "✂️",
+     "o": [
+      "💻",
+      "📏"
+     ],
+     "e": "scissors = tijeras.",
+     "show": "scissors",
+     "en": "scissors"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "scissors",
+     "o": [
+      "computer",
+      "ruler"
+     ],
+     "e": "scissors = tijeras.",
+     "pic": "✂️",
+     "sayAfter": "scissors",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «tijeras» en inglés?",
+     "a": "scissors",
+     "o": [
+      "computer",
+      "ruler"
+     ],
+     "e": "«tijeras» es «scissors».",
+     "sayAfter": "scissors",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "✂️",
+     "o": [
+      "💻",
+      "📏"
+     ],
+     "e": "scissors = tijeras.",
+     "en": "scissors",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🎒",
+     "o": [
+      "💻",
+      "📖"
+     ],
+     "e": "backpack = mochila.",
+     "show": "backpack",
+     "en": "backpack"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "backpack",
+     "o": [
+      "computer",
+      "book"
+     ],
+     "e": "backpack = mochila.",
+     "pic": "🎒",
+     "sayAfter": "backpack",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «mochila» en inglés?",
+     "a": "backpack",
+     "o": [
+      "computer",
+      "book"
+     ],
+     "e": "«mochila» es «backpack».",
+     "sayAfter": "backpack",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🎒",
+     "o": [
+      "💻",
+      "📖"
+     ],
+     "e": "backpack = mochila.",
+     "en": "backpack",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🖍️",
+     "o": [
+      "✂️",
+      "🎒"
+     ],
+     "e": "crayon = cera de colores.",
+     "show": "crayon",
+     "en": "crayon"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "crayon",
+     "o": [
+      "scissors",
+      "backpack"
+     ],
+     "e": "crayon = cera de colores.",
+     "pic": "🖍️",
+     "sayAfter": "crayon",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «cera de colores» en inglés?",
+     "a": "crayon",
+     "o": [
+      "scissors",
+      "backpack"
+     ],
+     "e": "«cera de colores» es «crayon».",
+     "sayAfter": "crayon",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🖍️",
+     "o": [
+      "✂️",
+      "🎒"
+     ],
+     "e": "crayon = cera de colores.",
+     "en": "crayon",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "💻",
+     "o": [
+      "✂️",
+      "✏️"
+     ],
+     "e": "computer = ordenador.",
+     "show": "computer",
+     "en": "computer"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "computer",
+     "o": [
+      "scissors",
+      "pencil"
+     ],
+     "e": "computer = ordenador.",
+     "pic": "💻",
+     "sayAfter": "computer",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «ordenador» en inglés?",
+     "a": "computer",
+     "o": [
+      "scissors",
+      "pencil"
+     ],
+     "e": "«ordenador» es «computer».",
+     "sayAfter": "computer",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "💻",
+     "o": [
+      "✂️",
+      "✏️"
+     ],
+     "e": "computer = ordenador.",
+     "en": "computer",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "pencil",
+       "✏️"
+      ],
+      [
+       "book",
+       "📖"
+      ],
+      [
+       "ruler",
+       "📏"
+      ],
+      [
+       "scissors",
+       "✂️"
+      ]
+     ],
+     "e": "pencil = lápiz, book = libro, ruler = regla, scissors = tijeras.",
+     "enSide": "L"
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "➗",
+     "o": [
+      "🎨",
+      "🔬"
+     ],
+     "e": "Maths = Matemáticas.",
+     "show": "Maths",
+     "en": "Maths"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "Maths",
+     "o": [
+      "Art",
+      "Science"
+     ],
+     "e": "Maths = Matemáticas.",
+     "pic": "➗",
+     "sayAfter": "Maths",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «Matemáticas» en inglés?",
+     "a": "Maths",
+     "o": [
+      "Art",
+      "Science"
+     ],
+     "e": "«Matemáticas» es «Maths».",
+     "sayAfter": "Maths",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "➗",
+     "o": [
+      "🎨",
+      "🔬"
+     ],
+     "e": "Maths = Matemáticas.",
+     "en": "Maths",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🎨",
+     "o": [
+      "🔬",
+      "🎵"
+     ],
+     "e": "Art = Plástica.",
+     "show": "Art",
+     "en": "Art"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "Art",
+     "o": [
+      "Science",
+      "Music"
+     ],
+     "e": "Art = Plástica.",
+     "pic": "🎨",
+     "sayAfter": "Art",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «Plástica» en inglés?",
+     "a": "Art",
+     "o": [
+      "Science",
+      "Music"
+     ],
+     "e": "«Plástica» es «Art».",
+     "sayAfter": "Art",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🎨",
+     "o": [
+      "🔬",
+      "🎵"
+     ],
+     "e": "Art = Plástica.",
+     "en": "Art",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🎵",
+     "o": [
+      "🔬",
+      "🎨"
+     ],
+     "e": "Music = Música.",
+     "show": "Music",
+     "en": "Music"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "Music",
+     "o": [
+      "Science",
+      "Art"
+     ],
+     "e": "Music = Música.",
+     "pic": "🎵",
+     "sayAfter": "Music",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «Música» en inglés?",
+     "a": "Music",
+     "o": [
+      "Science",
+      "Art"
+     ],
+     "e": "«Música» es «Music».",
+     "sayAfter": "Music",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🎵",
+     "o": [
+      "🔬",
+      "🎨"
+     ],
+     "e": "Music = Música.",
+     "en": "Music",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🔬",
+     "o": [
+      "🏃",
+      "🎨"
+     ],
+     "e": "Science = Ciencias.",
+     "show": "Science",
+     "en": "Science"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "Science",
+     "o": [
+      "PE",
+      "Art"
+     ],
+     "e": "Science = Ciencias.",
+     "pic": "🔬",
+     "sayAfter": "Science",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «Ciencias» en inglés?",
+     "a": "Science",
+     "o": [
+      "PE",
+      "Art"
+     ],
+     "e": "«Ciencias» es «Science».",
+     "sayAfter": "Science",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🔬",
+     "o": [
+      "🏃",
+      "🎨"
+     ],
+     "e": "Science = Ciencias.",
+     "en": "Science",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏃",
+     "o": [
+      "🔬",
+      "🎵"
+     ],
+     "e": "PE = Educación Física.",
+     "show": "PE",
+     "en": "PE"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "PE",
+     "o": [
+      "Science",
+      "Music"
+     ],
+     "e": "PE = Educación Física.",
+     "pic": "🏃",
+     "sayAfter": "PE",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «Educación Física» en inglés?",
+     "a": "PE",
+     "o": [
+      "Science",
+      "Music"
+     ],
+     "e": "«Educación Física» es «PE».",
+     "sayAfter": "PE",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏃",
+     "o": [
+      "🔬",
+      "🎵"
+     ],
+     "e": "PE = Educación Física.",
+     "en": "PE",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "Maths",
+       "➗"
+      ],
+      [
+       "Art",
+       "🎨"
+      ],
+      [
+       "Music",
+       "🎵"
+      ],
+      [
+       "Science",
+       "🔬"
+      ]
+     ],
+     "e": "Maths = Matemáticas, Art = Plástica, Music = Música, Science = Ciencias.",
+     "enSide": "L"
+    },
+    {
+     "q": "I paint and draw in…",
+     "a": "Art",
+     "o": [
+      "Maths",
+      "PE"
+     ],
+     "e": "Se pinta y se dibuja en Plástica: Art.",
+     "sayAfter": "I paint and draw in Art.",
+     "sayLang": "en"
+    },
+    {
+     "q": "I run and jump in…",
+     "a": "PE",
+     "o": [
+      "Music",
+      "Science"
+     ],
+     "e": "Se corre y se salta en Educación Física: PE.",
+     "sayAfter": "I run and jump in PE.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Mi asignatura favorita es Música.",
+     "o": [
+      "No me gusta la Música.",
+      "Mi canción favorita es larga."
+     ],
+     "e": "My favourite subject is Music. = Mi asignatura favorita es Música.",
+     "show": "My favourite subject is Music.",
+     "en": "My favourite subject is Music.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-7",
+   "zone": "wor",
+   "title": "Food and drinks",
+   "emoji": "🍓",
+   "reading": {
+    "kind": "ficha",
+    "title": "Food and drinks",
+    "emoji": "📘",
+    "text": "bread pan, cheese queso, egg huevo, apple manzana, carrot zanahoria, strawberry fresa, cake tarta, milk leche, water agua.\nI like cheese. Me gusta el queso.\nI don't like carrots. No me gustan las zanahorias.\nDo you like milk? Yes, I do. No, I don't."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🍎",
+     "o": [
+      "💧",
+      "🥚"
+     ],
+     "e": "apple = manzana.",
+     "show": "apple",
+     "en": "apple"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "apple",
+     "o": [
+      "water",
+      "egg"
+     ],
+     "e": "apple = manzana.",
+     "pic": "🍎",
+     "sayAfter": "apple",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «manzana» en inglés?",
+     "a": "apple",
+     "o": [
+      "water",
+      "egg"
+     ],
+     "e": "«manzana» es «apple».",
+     "sayAfter": "apple",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🍎",
+     "o": [
+      "💧",
+      "🥚"
+     ],
+     "e": "apple = manzana.",
+     "en": "apple",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🍞",
+     "o": [
+      "🍎",
+      "🎂"
+     ],
+     "e": "bread = pan.",
+     "show": "bread",
+     "en": "bread"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "bread",
+     "o": [
+      "apple",
+      "cake"
+     ],
+     "e": "bread = pan.",
+     "pic": "🍞",
+     "sayAfter": "bread",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «pan» en inglés?",
+     "a": "bread",
+     "o": [
+      "apple",
+      "cake"
+     ],
+     "e": "«pan» es «bread».",
+     "sayAfter": "bread",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🍞",
+     "o": [
+      "🍎",
+      "🎂"
+     ],
+     "e": "bread = pan.",
+     "en": "bread",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🧀",
+     "o": [
+      "🎂",
+      "🥛"
+     ],
+     "e": "cheese = queso.",
+     "show": "cheese",
+     "en": "cheese"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "cheese",
+     "o": [
+      "cake",
+      "milk"
+     ],
+     "e": "cheese = queso.",
+     "pic": "🧀",
+     "sayAfter": "cheese",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «queso» en inglés?",
+     "a": "cheese",
+     "o": [
+      "cake",
+      "milk"
+     ],
+     "e": "«queso» es «cheese».",
+     "sayAfter": "cheese",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🧀",
+     "o": [
+      "🎂",
+      "🥛"
+     ],
+     "e": "cheese = queso.",
+     "en": "cheese",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🥛",
+     "o": [
+      "🍓",
+      "🍞"
+     ],
+     "e": "milk = leche.",
+     "show": "milk",
+     "en": "milk"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "milk",
+     "o": [
+      "strawberry",
+      "bread"
+     ],
+     "e": "milk = leche.",
+     "pic": "🥛",
+     "sayAfter": "milk",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «leche» en inglés?",
+     "a": "milk",
+     "o": [
+      "strawberry",
+      "bread"
+     ],
+     "e": "«leche» es «milk».",
+     "sayAfter": "milk",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🥛",
+     "o": [
+      "🍓",
+      "🍞"
+     ],
+     "e": "milk = leche.",
+     "en": "milk",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🥚",
+     "o": [
+      "🍞",
+      "💧"
+     ],
+     "e": "egg = huevo.",
+     "show": "egg",
+     "en": "egg"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "egg",
+     "o": [
+      "bread",
+      "water"
+     ],
+     "e": "egg = huevo.",
+     "pic": "🥚",
+     "sayAfter": "egg",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «huevo» en inglés?",
+     "a": "egg",
+     "o": [
+      "bread",
+      "water"
+     ],
+     "e": "«huevo» es «egg».",
+     "sayAfter": "egg",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🥚",
+     "o": [
+      "🍞",
+      "💧"
+     ],
+     "e": "egg = huevo.",
+     "en": "egg",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🥕",
+     "o": [
+      "🍓",
+      "🥚"
+     ],
+     "e": "carrot = zanahoria.",
+     "show": "carrot",
+     "en": "carrot"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "carrot",
+     "o": [
+      "strawberry",
+      "egg"
+     ],
+     "e": "carrot = zanahoria.",
+     "pic": "🥕",
+     "sayAfter": "carrot",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «zanahoria» en inglés?",
+     "a": "carrot",
+     "o": [
+      "strawberry",
+      "egg"
+     ],
+     "e": "«zanahoria» es «carrot».",
+     "sayAfter": "carrot",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🥕",
+     "o": [
+      "🍓",
+      "🥚"
+     ],
+     "e": "carrot = zanahoria.",
+     "en": "carrot",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🍓",
+     "o": [
+      "🥚",
+      "💧"
+     ],
+     "e": "strawberry = fresa.",
+     "show": "strawberry",
+     "en": "strawberry"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "strawberry",
+     "o": [
+      "egg",
+      "water"
+     ],
+     "e": "strawberry = fresa.",
+     "pic": "🍓",
+     "sayAfter": "strawberry",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «fresa» en inglés?",
+     "a": "strawberry",
+     "o": [
+      "egg",
+      "water"
+     ],
+     "e": "«fresa» es «strawberry».",
+     "sayAfter": "strawberry",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🍓",
+     "o": [
+      "🥚",
+      "💧"
+     ],
+     "e": "strawberry = fresa.",
+     "en": "strawberry",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🎂",
+     "o": [
+      "🧀",
+      "🍓"
+     ],
+     "e": "cake = tarta.",
+     "show": "cake",
+     "en": "cake"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "cake",
+     "o": [
+      "cheese",
+      "strawberry"
+     ],
+     "e": "cake = tarta.",
+     "pic": "🎂",
+     "sayAfter": "cake",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «tarta» en inglés?",
+     "a": "cake",
+     "o": [
+      "cheese",
+      "strawberry"
+     ],
+     "e": "«tarta» es «cake».",
+     "sayAfter": "cake",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🎂",
+     "o": [
+      "🧀",
+      "🍓"
+     ],
+     "e": "cake = tarta.",
+     "en": "cake",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "💧",
+     "o": [
+      "🥕",
+      "🍓"
+     ],
+     "e": "water = agua.",
+     "show": "water",
+     "en": "water"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "water",
+     "o": [
+      "carrot",
+      "strawberry"
+     ],
+     "e": "water = agua.",
+     "pic": "💧",
+     "sayAfter": "water",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «agua» en inglés?",
+     "a": "water",
+     "o": [
+      "carrot",
+      "strawberry"
+     ],
+     "e": "«agua» es «water».",
+     "sayAfter": "water",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "💧",
+     "o": [
+      "🥕",
+      "🍓"
+     ],
+     "e": "water = agua.",
+     "en": "water",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "apple",
+       "🍎"
+      ],
+      [
+       "bread",
+       "🍞"
+      ],
+      [
+       "cheese",
+       "🧀"
+      ],
+      [
+       "milk",
+       "🥛"
+      ]
+     ],
+     "e": "apple = manzana, bread = pan, cheese = queso, milk = leche.",
+     "enSide": "L"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "egg",
+       "🥚"
+      ],
+      [
+       "carrot",
+       "🥕"
+      ],
+      [
+       "strawberry",
+       "🍓"
+      ],
+      [
+       "cake",
+       "🎂"
+      ]
+     ],
+     "e": "egg = huevo, carrot = zanahoria, strawberry = fresa, cake = tarta.",
+     "enSide": "L"
+    },
+    {
+     "t": "sort",
+     "q": "Food or drinks?",
+     "g": [
+      [
+       "Food",
+       [
+        "bread",
+        "cheese",
+        "cake",
+        "egg"
+       ]
+      ],
+      [
+       "Drinks",
+       [
+        "milk",
+        "water",
+        "orange juice",
+        "tea"
+       ]
+      ]
+     ],
+     "e": "Food es comida y drinks son bebidas."
+    },
+    {
+     "t": "sort",
+     "q": "Fruit or vegetables?",
+     "g": [
+      [
+       "Fruit",
+       [
+        "apple",
+        "banana",
+        "strawberry"
+       ]
+      ],
+      [
+       "Vegetables",
+       [
+        "carrot",
+        "lettuce",
+        "onion"
+       ]
+      ]
+     ],
+     "e": "Fruit es fruta y vegetables son verduras."
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "No me gusta el queso.",
+     "o": [
+      "Me gusta el queso.",
+      "No tengo queso."
+     ],
+     "e": "I don't like cheese. = No me gusta el queso.",
+     "show": "I don't like cheese.",
+     "en": "I don't like cheese.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Me gustan las fresas.",
+     "o": [
+      "No me gustan las fresas.",
+      "Tengo fresas."
+     ],
+     "e": "I like strawberries. = Me gustan las fresas.",
+     "show": "I like strawberries.",
+     "en": "I like strawberries.",
+     "wide": true
+    },
+    {
+     "q": "Elige la respuesta",
+     "a": "Yes, I do.",
+     "o": [
+      "Yes, I am.",
+      "Yes, I can."
+     ],
+     "e": "Do you like…? Yes, I do.",
+     "show": "Do you like milk?",
+     "en": "Do you like milk?",
+     "wide": true,
+     "sayAfter": "Yes, I do.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "a": "No, I don't.",
+     "o": [
+      "No, I'm not.",
+      "No, I can't."
+     ],
+     "e": "Do you like…? No, I don't.",
+     "show": "Do you like carrots?",
+     "en": "Do you like carrots?",
+     "wide": true,
+     "sayAfter": "No, I don't.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "I",
+      "like",
+      "bread",
+      "and",
+      "cheese."
+     ],
+     "sep": " ",
+     "e": "I like bread and cheese. = Me gusta el pan con queso.",
+     "sayAfter": "I like bread and cheese.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-8",
+   "zone": "wor",
+   "title": "Clothes",
+   "emoji": "🧣",
+   "reading": {
+    "kind": "ficha",
+    "title": "Clothes",
+    "emoji": "📘",
+    "text": "T-shirt camiseta, trousers pantalones, dress vestido, coat abrigo, scarf bufanda, hat sombrero, shoes zapatos, socks calcetines, gloves guantes.\nI'm wearing a red scarf. Llevo una bufanda roja.\nEl color va delante: a red scarf."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👕",
+     "o": [
+      "🧦",
+      "👒"
+     ],
+     "e": "T-shirt = camiseta.",
+     "show": "T-shirt",
+     "en": "T-shirt"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "T-shirt",
+     "o": [
+      "socks",
+      "hat"
+     ],
+     "e": "T-shirt = camiseta.",
+     "pic": "👕",
+     "sayAfter": "T-shirt",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «camiseta» en inglés?",
+     "a": "T-shirt",
+     "o": [
+      "socks",
+      "hat"
+     ],
+     "e": "«camiseta» es «T-shirt».",
+     "sayAfter": "T-shirt",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👕",
+     "o": [
+      "🧦",
+      "👒"
+     ],
+     "e": "T-shirt = camiseta.",
+     "en": "T-shirt",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👖",
+     "o": [
+      "🧣",
+      "🧤"
+     ],
+     "e": "trousers = pantalones.",
+     "show": "trousers",
+     "en": "trousers"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "trousers",
+     "o": [
+      "scarf",
+      "gloves"
+     ],
+     "e": "trousers = pantalones.",
+     "pic": "👖",
+     "sayAfter": "trousers",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «pantalones» en inglés?",
+     "a": "trousers",
+     "o": [
+      "scarf",
+      "gloves"
+     ],
+     "e": "«pantalones» es «trousers».",
+     "sayAfter": "trousers",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👖",
+     "o": [
+      "🧣",
+      "🧤"
+     ],
+     "e": "trousers = pantalones.",
+     "en": "trousers",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👗",
+     "o": [
+      "🧣",
+      "🧦"
+     ],
+     "e": "dress = vestido.",
+     "show": "dress",
+     "en": "dress"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "dress",
+     "o": [
+      "scarf",
+      "socks"
+     ],
+     "e": "dress = vestido.",
+     "pic": "👗",
+     "sayAfter": "dress",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «vestido» en inglés?",
+     "a": "dress",
+     "o": [
+      "scarf",
+      "socks"
+     ],
+     "e": "«vestido» es «dress».",
+     "sayAfter": "dress",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👗",
+     "o": [
+      "🧣",
+      "🧦"
+     ],
+     "e": "dress = vestido.",
+     "en": "dress",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👞",
+     "o": [
+      "👕",
+      "🧦"
+     ],
+     "e": "shoes = zapatos.",
+     "show": "shoes",
+     "en": "shoes"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "shoes",
+     "o": [
+      "T-shirt",
+      "socks"
+     ],
+     "e": "shoes = zapatos.",
+     "pic": "👞",
+     "sayAfter": "shoes",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «zapatos» en inglés?",
+     "a": "shoes",
+     "o": [
+      "T-shirt",
+      "socks"
+     ],
+     "e": "«zapatos» es «shoes».",
+     "sayAfter": "shoes",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👞",
+     "o": [
+      "👕",
+      "🧦"
+     ],
+     "e": "shoes = zapatos.",
+     "en": "shoes",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "👒",
+     "o": [
+      "👕",
+      "👖"
+     ],
+     "e": "hat = sombrero.",
+     "show": "hat",
+     "en": "hat"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "hat",
+     "o": [
+      "T-shirt",
+      "trousers"
+     ],
+     "e": "hat = sombrero.",
+     "pic": "👒",
+     "sayAfter": "hat",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «sombrero» en inglés?",
+     "a": "hat",
+     "o": [
+      "T-shirt",
+      "trousers"
+     ],
+     "e": "«sombrero» es «hat».",
+     "sayAfter": "hat",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "👒",
+     "o": [
+      "👕",
+      "👖"
+     ],
+     "e": "hat = sombrero.",
+     "en": "hat",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🧥",
+     "o": [
+      "🧤",
+      "👕"
+     ],
+     "e": "coat = abrigo.",
+     "show": "coat",
+     "en": "coat"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "coat",
+     "o": [
+      "gloves",
+      "T-shirt"
+     ],
+     "e": "coat = abrigo.",
+     "pic": "🧥",
+     "sayAfter": "coat",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «abrigo» en inglés?",
+     "a": "coat",
+     "o": [
+      "gloves",
+      "T-shirt"
+     ],
+     "e": "«abrigo» es «coat».",
+     "sayAfter": "coat",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🧥",
+     "o": [
+      "🧤",
+      "👕"
+     ],
+     "e": "coat = abrigo.",
+     "en": "coat",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🧣",
+     "o": [
+      "👒",
+      "🧦"
+     ],
+     "e": "scarf = bufanda.",
+     "show": "scarf",
+     "en": "scarf"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "scarf",
+     "o": [
+      "hat",
+      "socks"
+     ],
+     "e": "scarf = bufanda.",
+     "pic": "🧣",
+     "sayAfter": "scarf",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «bufanda» en inglés?",
+     "a": "scarf",
+     "o": [
+      "hat",
+      "socks"
+     ],
+     "e": "«bufanda» es «scarf».",
+     "sayAfter": "scarf",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🧣",
+     "o": [
+      "👒",
+      "🧦"
+     ],
+     "e": "scarf = bufanda.",
+     "en": "scarf",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🧦",
+     "o": [
+      "👖",
+      "👒"
+     ],
+     "e": "socks = calcetines.",
+     "show": "socks",
+     "en": "socks"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "socks",
+     "o": [
+      "trousers",
+      "hat"
+     ],
+     "e": "socks = calcetines.",
+     "pic": "🧦",
+     "sayAfter": "socks",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «calcetines» en inglés?",
+     "a": "socks",
+     "o": [
+      "trousers",
+      "hat"
+     ],
+     "e": "«calcetines» es «socks».",
+     "sayAfter": "socks",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🧦",
+     "o": [
+      "👖",
+      "👒"
+     ],
+     "e": "socks = calcetines.",
+     "en": "socks",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🧤",
+     "o": [
+      "👖",
+      "🧦"
+     ],
+     "e": "gloves = guantes.",
+     "show": "gloves",
+     "en": "gloves"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "gloves",
+     "o": [
+      "trousers",
+      "socks"
+     ],
+     "e": "gloves = guantes.",
+     "pic": "🧤",
+     "sayAfter": "gloves",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «guantes» en inglés?",
+     "a": "gloves",
+     "o": [
+      "trousers",
+      "socks"
+     ],
+     "e": "«guantes» es «gloves».",
+     "sayAfter": "gloves",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🧤",
+     "o": [
+      "👖",
+      "🧦"
+     ],
+     "e": "gloves = guantes.",
+     "en": "gloves",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "T-shirt",
+       "👕"
+      ],
+      [
+       "trousers",
+       "👖"
+      ],
+      [
+       "dress",
+       "👗"
+      ],
+      [
+       "shoes",
+       "👞"
+      ]
+     ],
+     "e": "T-shirt = camiseta, trousers = pantalones, dress = vestido, shoes = zapatos.",
+     "enSide": "L"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "hat",
+       "👒"
+      ],
+      [
+       "coat",
+       "🧥"
+      ],
+      [
+       "scarf",
+       "🧣"
+      ],
+      [
+       "socks",
+       "🧦"
+      ]
+     ],
+     "e": "hat = sombrero, coat = abrigo, scarf = bufanda, socks = calcetines.",
+     "enSide": "L"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Llevo una bufanda roja.",
+     "o": [
+      "Quiero una bufanda roja.",
+      "Llevo un abrigo rojo."
+     ],
+     "e": "I'm wearing a red scarf. = Llevo una bufanda roja.",
+     "show": "I'm wearing a red scarf.",
+     "en": "I'm wearing a red scarf.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se dice «un vestido verde»?",
+     "a": "a green dress",
+     "o": [
+      "a dress green",
+      "a red dress"
+     ],
+     "e": "a green dress = un vestido verde",
+     "wide": true,
+     "sayAfter": "a green dress",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «zapatos negros»?",
+     "a": "black shoes",
+     "o": [
+      "shoes blacks",
+      "blue shoes"
+     ],
+     "e": "black shoes = zapatos negros",
+     "wide": true,
+     "sayAfter": "black shoes",
+     "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "Hot or cold?",
+     "g": [
+      [
+       "It's hot",
+       [
+        "T-shirt",
+        "shorts",
+        "sandals"
+       ]
+      ],
+      [
+       "It's cold",
+       [
+        "coat",
+        "scarf",
+        "gloves"
+       ]
+      ]
+     ],
+     "e": "Con calor, camiseta, pantalón corto y sandalias. Con frío, abrigo, bufanda y guantes."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "I'm",
+      "wearing",
+      "a",
+      "blue",
+      "coat."
+     ],
+     "sep": " ",
+     "e": "I'm wearing a blue coat. = Llevo un abrigo azul.",
+     "sayAfter": "I'm wearing a blue coat.",
+     "sayLang": "en"
+    },
+    {
+     "q": "It's cold! Put on your…",
+     "a": "coat",
+     "o": [
+      "shorts",
+      "sandals"
+     ],
+     "e": "Hace frío: ponte el abrigo.",
+     "sayAfter": "Put on your coat.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-9",
+   "zone": "wor",
+   "title": "Forest animals",
+   "emoji": "🦊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Forest animals",
+    "emoji": "📘",
+    "text": "fox zorro, hedgehog erizo, squirrel ardilla, owl búho, frog rana, rabbit conejo.\nbee abeja, snail caracol, butterfly mariposa, ladybird mariquita.\nThe owl can fly. El búho puede volar."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🦊",
+     "o": [
+      "🐸",
+      "🐞"
+     ],
+     "e": "fox = zorro.",
+     "show": "fox",
+     "en": "fox"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "fox",
+     "o": [
+      "frog",
+      "ladybird"
+     ],
+     "e": "fox = zorro.",
+     "pic": "🦊",
+     "sayAfter": "fox",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «zorro» en inglés?",
+     "a": "fox",
+     "o": [
+      "frog",
+      "ladybird"
+     ],
+     "e": "«zorro» es «fox».",
+     "sayAfter": "fox",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🦊",
+     "o": [
+      "🐸",
+      "🐞"
+     ],
+     "e": "fox = zorro.",
+     "en": "fox",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🦔",
+     "o": [
+      "🐿️",
+      "🐞"
+     ],
+     "e": "hedgehog = erizo.",
+     "show": "hedgehog",
+     "en": "hedgehog"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "hedgehog",
+     "o": [
+      "squirrel",
+      "ladybird"
+     ],
+     "e": "hedgehog = erizo.",
+     "pic": "🦔",
+     "sayAfter": "hedgehog",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «erizo» en inglés?",
+     "a": "hedgehog",
+     "o": [
+      "squirrel",
+      "ladybird"
+     ],
+     "e": "«erizo» es «hedgehog».",
+     "sayAfter": "hedgehog",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🦔",
+     "o": [
+      "🐿️",
+      "🐞"
+     ],
+     "e": "hedgehog = erizo.",
+     "en": "hedgehog",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🐿️",
+     "o": [
+      "🦊",
+      "🐌"
+     ],
+     "e": "squirrel = ardilla.",
+     "show": "squirrel",
+     "en": "squirrel"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "squirrel",
+     "o": [
+      "fox",
+      "snail"
+     ],
+     "e": "squirrel = ardilla.",
+     "pic": "🐿️",
+     "sayAfter": "squirrel",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «ardilla» en inglés?",
+     "a": "squirrel",
+     "o": [
+      "fox",
+      "snail"
+     ],
+     "e": "«ardilla» es «squirrel».",
+     "sayAfter": "squirrel",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🐿️",
+     "o": [
+      "🦊",
+      "🐌"
+     ],
+     "e": "squirrel = ardilla.",
+     "en": "squirrel",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🦉",
+     "o": [
+      "🐞",
+      "🐝"
+     ],
+     "e": "owl = búho.",
+     "show": "owl",
+     "en": "owl"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "owl",
+     "o": [
+      "ladybird",
+      "bee"
+     ],
+     "e": "owl = búho.",
+     "pic": "🦉",
+     "sayAfter": "owl",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «búho» en inglés?",
+     "a": "owl",
+     "o": [
+      "ladybird",
+      "bee"
+     ],
+     "e": "«búho» es «owl».",
+     "sayAfter": "owl",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🦉",
+     "o": [
+      "🐞",
+      "🐝"
+     ],
+     "e": "owl = búho.",
+     "en": "owl",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🐸",
+     "o": [
+      "🦊",
+      "🐿️"
+     ],
+     "e": "frog = rana.",
+     "show": "frog",
+     "en": "frog"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "frog",
+     "o": [
+      "fox",
+      "squirrel"
+     ],
+     "e": "frog = rana.",
+     "pic": "🐸",
+     "sayAfter": "frog",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «rana» en inglés?",
+     "a": "frog",
+     "o": [
+      "fox",
+      "squirrel"
+     ],
+     "e": "«rana» es «frog».",
+     "sayAfter": "frog",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🐸",
+     "o": [
+      "🦊",
+      "🐿️"
+     ],
+     "e": "frog = rana.",
+     "en": "frog",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🐰",
+     "o": [
+      "🐌",
+      "🦊"
+     ],
+     "e": "rabbit = conejo.",
+     "show": "rabbit",
+     "en": "rabbit"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "rabbit",
+     "o": [
+      "snail",
+      "fox"
+     ],
+     "e": "rabbit = conejo.",
+     "pic": "🐰",
+     "sayAfter": "rabbit",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «conejo» en inglés?",
+     "a": "rabbit",
+     "o": [
+      "snail",
+      "fox"
+     ],
+     "e": "«conejo» es «rabbit».",
+     "sayAfter": "rabbit",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🐰",
+     "o": [
+      "🐌",
+      "🦊"
+     ],
+     "e": "rabbit = conejo.",
+     "en": "rabbit",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🐝",
+     "o": [
+      "🦔",
+      "🐿️"
+     ],
+     "e": "bee = abeja.",
+     "show": "bee",
+     "en": "bee"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "bee",
+     "o": [
+      "hedgehog",
+      "squirrel"
+     ],
+     "e": "bee = abeja.",
+     "pic": "🐝",
+     "sayAfter": "bee",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «abeja» en inglés?",
+     "a": "bee",
+     "o": [
+      "hedgehog",
+      "squirrel"
+     ],
+     "e": "«abeja» es «bee».",
+     "sayAfter": "bee",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🐝",
+     "o": [
+      "🦔",
+      "🐿️"
+     ],
+     "e": "bee = abeja.",
+     "en": "bee",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🐌",
+     "o": [
+      "🦋",
+      "🦊"
+     ],
+     "e": "snail = caracol.",
+     "show": "snail",
+     "en": "snail"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "snail",
+     "o": [
+      "butterfly",
+      "fox"
+     ],
+     "e": "snail = caracol.",
+     "pic": "🐌",
+     "sayAfter": "snail",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «caracol» en inglés?",
+     "a": "snail",
+     "o": [
+      "butterfly",
+      "fox"
+     ],
+     "e": "«caracol» es «snail».",
+     "sayAfter": "snail",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🐌",
+     "o": [
+      "🦋",
+      "🦊"
+     ],
+     "e": "snail = caracol.",
+     "en": "snail",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🦋",
+     "o": [
+      "🦊",
+      "🦉"
+     ],
+     "e": "butterfly = mariposa.",
+     "show": "butterfly",
+     "en": "butterfly"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "butterfly",
+     "o": [
+      "fox",
+      "owl"
+     ],
+     "e": "butterfly = mariposa.",
+     "pic": "🦋",
+     "sayAfter": "butterfly",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «mariposa» en inglés?",
+     "a": "butterfly",
+     "o": [
+      "fox",
+      "owl"
+     ],
+     "e": "«mariposa» es «butterfly».",
+     "sayAfter": "butterfly",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🦋",
+     "o": [
+      "🦊",
+      "🦉"
+     ],
+     "e": "butterfly = mariposa.",
+     "en": "butterfly",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🐞",
+     "o": [
+      "🦋",
+      "🦉"
+     ],
+     "e": "ladybird = mariquita.",
+     "show": "ladybird",
+     "en": "ladybird"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "ladybird",
+     "o": [
+      "butterfly",
+      "owl"
+     ],
+     "e": "ladybird = mariquita.",
+     "pic": "🐞",
+     "sayAfter": "ladybird",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «mariquita» en inglés?",
+     "a": "ladybird",
+     "o": [
+      "butterfly",
+      "owl"
+     ],
+     "e": "«mariquita» es «ladybird».",
+     "sayAfter": "ladybird",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🐞",
+     "o": [
+      "🦋",
+      "🦉"
+     ],
+     "e": "ladybird = mariquita.",
+     "en": "ladybird",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "fox",
+       "🦊"
+      ],
+      [
+       "hedgehog",
+       "🦔"
+      ],
+      [
+       "squirrel",
+       "🐿️"
+      ],
+      [
+       "owl",
+       "🦉"
+      ]
+     ],
+     "e": "fox = zorro, hedgehog = erizo, squirrel = ardilla, owl = búho.",
+     "enSide": "L"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "frog",
+       "🐸"
+      ],
+      [
+       "rabbit",
+       "🐰"
+      ],
+      [
+       "bee",
+       "🐝"
+      ],
+      [
+       "snail",
+       "🐌"
+      ]
+     ],
+     "e": "frog = rana, rabbit = conejo, bee = abeja, snail = caracol.",
+     "enSide": "L"
+    },
+    {
+     "q": "It's green and it can jump. What is it?",
+     "a": "🐸",
+     "o": [
+      "🐌",
+      "🦔"
+     ],
+     "e": "Es verde y salta: it's a frog."
+    },
+    {
+     "q": "It's orange and it has got a big tail. What is it?",
+     "a": "🦊",
+     "o": [
+      "🐝",
+      "🦉"
+     ],
+     "e": "Es naranja y tiene una cola grande: it's a fox."
+    },
+    {
+     "q": "It's very slow and it has got a shell. What is it?",
+     "a": "🐌",
+     "o": [
+      "🐰",
+      "🦋"
+     ],
+     "e": "Es muy lento y tiene concha: it's a snail."
+    },
+    {
+     "t": "sort",
+     "q": "Can it fly?",
+     "g": [
+      [
+       "Yes, it can",
+       [
+        "owl",
+        "bee",
+        "butterfly"
+       ]
+      ],
+      [
+       "No, it can't",
+       [
+        "fox",
+        "snail",
+        "hedgehog"
+       ]
+      ]
+     ],
+     "e": "El búho, la abeja y la mariposa vuelan. El zorro, el caracol y el erizo, no."
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-10",
+   "zone": "wor",
+   "title": "Weather and seasons",
+   "emoji": "🌦️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Weather and seasons",
+    "emoji": "📘",
+    "text": "What's the weather like? ¿Qué tiempo hace?\nIt's sunny, rainy, cloudy, windy, snowy, stormy.\nIt's hot: hace calor. It's cold: hace frío.\nspring primavera, summer verano, autumn otoño, winter invierno."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "☀️",
+     "o": [
+      "🌧️",
+      "☁️"
+     ],
+     "e": "sunny = soleado.",
+     "show": "sunny",
+     "en": "sunny"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "sunny",
+     "o": [
+      "rainy",
+      "cloudy"
+     ],
+     "e": "sunny = soleado.",
+     "pic": "☀️",
+     "sayAfter": "sunny",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «soleado» en inglés?",
+     "a": "sunny",
+     "o": [
+      "rainy",
+      "cloudy"
+     ],
+     "e": "«soleado» es «sunny».",
+     "sayAfter": "sunny",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "☀️",
+     "o": [
+      "🌧️",
+      "☁️"
+     ],
+     "e": "sunny = soleado.",
+     "en": "sunny",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🌧️",
+     "o": [
+      "☁️",
+      "☀️"
+     ],
+     "e": "rainy = lluvioso.",
+     "show": "rainy",
+     "en": "rainy"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "rainy",
+     "o": [
+      "cloudy",
+      "sunny"
+     ],
+     "e": "rainy = lluvioso.",
+     "pic": "🌧️",
+     "sayAfter": "rainy",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «lluvioso» en inglés?",
+     "a": "rainy",
+     "o": [
+      "cloudy",
+      "sunny"
+     ],
+     "e": "«lluvioso» es «rainy».",
+     "sayAfter": "rainy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🌧️",
+     "o": [
+      "☁️",
+      "☀️"
+     ],
+     "e": "rainy = lluvioso.",
+     "en": "rainy",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "❄️",
+     "o": [
+      "💨",
+      "☁️"
+     ],
+     "e": "snowy = nevado.",
+     "show": "snowy",
+     "en": "snowy"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "snowy",
+     "o": [
+      "windy",
+      "cloudy"
+     ],
+     "e": "snowy = nevado.",
+     "pic": "❄️",
+     "sayAfter": "snowy",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «nevado» en inglés?",
+     "a": "snowy",
+     "o": [
+      "windy",
+      "cloudy"
+     ],
+     "e": "«nevado» es «snowy».",
+     "sayAfter": "snowy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "❄️",
+     "o": [
+      "💨",
+      "☁️"
+     ],
+     "e": "snowy = nevado.",
+     "en": "snowy",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "☁️",
+     "o": [
+      "☀️",
+      "⛈️"
+     ],
+     "e": "cloudy = nublado.",
+     "show": "cloudy",
+     "en": "cloudy"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "cloudy",
+     "o": [
+      "sunny",
+      "stormy"
+     ],
+     "e": "cloudy = nublado.",
+     "pic": "☁️",
+     "sayAfter": "cloudy",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «nublado» en inglés?",
+     "a": "cloudy",
+     "o": [
+      "sunny",
+      "stormy"
+     ],
+     "e": "«nublado» es «cloudy».",
+     "sayAfter": "cloudy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "☁️",
+     "o": [
+      "☀️",
+      "⛈️"
+     ],
+     "e": "cloudy = nublado.",
+     "en": "cloudy",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "💨",
+     "o": [
+      "☀️",
+      "☁️"
+     ],
+     "e": "windy = con viento.",
+     "show": "windy",
+     "en": "windy"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "windy",
+     "o": [
+      "sunny",
+      "cloudy"
+     ],
+     "e": "windy = con viento.",
+     "pic": "💨",
+     "sayAfter": "windy",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «con viento» en inglés?",
+     "a": "windy",
+     "o": [
+      "sunny",
+      "cloudy"
+     ],
+     "e": "«con viento» es «windy».",
+     "sayAfter": "windy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "💨",
+     "o": [
+      "☀️",
+      "☁️"
+     ],
+     "e": "windy = con viento.",
+     "en": "windy",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "⛈️",
+     "o": [
+      "❄️",
+      "💨"
+     ],
+     "e": "stormy = tormentoso.",
+     "show": "stormy",
+     "en": "stormy"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "stormy",
+     "o": [
+      "snowy",
+      "windy"
+     ],
+     "e": "stormy = tormentoso.",
+     "pic": "⛈️",
+     "sayAfter": "stormy",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «tormentoso» en inglés?",
+     "a": "stormy",
+     "o": [
+      "snowy",
+      "windy"
+     ],
+     "e": "«tormentoso» es «stormy».",
+     "sayAfter": "stormy",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "⛈️",
+     "o": [
+      "❄️",
+      "💨"
+     ],
+     "e": "stormy = tormentoso.",
+     "en": "stormy",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "sunny",
+       "☀️"
+      ],
+      [
+       "rainy",
+       "🌧️"
+      ],
+      [
+       "snowy",
+       "❄️"
+      ],
+      [
+       "cloudy",
+       "☁️"
+      ]
+     ],
+     "e": "sunny = soleado, rainy = lluvioso, snowy = nevado, cloudy = nublado.",
+     "enSide": "L"
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🌷",
+     "o": [
+      "🍂",
+      "🏖️"
+     ],
+     "e": "spring = primavera.",
+     "show": "spring",
+     "en": "spring"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "spring",
+     "o": [
+      "autumn",
+      "summer"
+     ],
+     "e": "spring = primavera.",
+     "pic": "🌷",
+     "sayAfter": "spring",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «primavera» en inglés?",
+     "a": "spring",
+     "o": [
+      "autumn",
+      "summer"
+     ],
+     "e": "«primavera» es «spring».",
+     "sayAfter": "spring",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🌷",
+     "o": [
+      "🍂",
+      "🏖️"
+     ],
+     "e": "spring = primavera.",
+     "en": "spring",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏖️",
+     "o": [
+      "⛄",
+      "🍂"
+     ],
+     "e": "summer = verano.",
+     "show": "summer",
+     "en": "summer"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "summer",
+     "o": [
+      "winter",
+      "autumn"
+     ],
+     "e": "summer = verano.",
+     "pic": "🏖️",
+     "sayAfter": "summer",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «verano» en inglés?",
+     "a": "summer",
+     "o": [
+      "winter",
+      "autumn"
+     ],
+     "e": "«verano» es «summer».",
+     "sayAfter": "summer",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏖️",
+     "o": [
+      "⛄",
+      "🍂"
+     ],
+     "e": "summer = verano.",
+     "en": "summer",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🍂",
+     "o": [
+      "🌷",
+      "🏖️"
+     ],
+     "e": "autumn = otoño.",
+     "show": "autumn",
+     "en": "autumn"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "autumn",
+     "o": [
+      "spring",
+      "summer"
+     ],
+     "e": "autumn = otoño.",
+     "pic": "🍂",
+     "sayAfter": "autumn",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «otoño» en inglés?",
+     "a": "autumn",
+     "o": [
+      "spring",
+      "summer"
+     ],
+     "e": "«otoño» es «autumn».",
+     "sayAfter": "autumn",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🍂",
+     "o": [
+      "🌷",
+      "🏖️"
+     ],
+     "e": "autumn = otoño.",
+     "en": "autumn",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "⛄",
+     "o": [
+      "🏖️",
+      "🍂"
+     ],
+     "e": "winter = invierno.",
+     "show": "winter",
+     "en": "winter"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "winter",
+     "o": [
+      "summer",
+      "autumn"
+     ],
+     "e": "winter = invierno.",
+     "pic": "⛄",
+     "sayAfter": "winter",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «invierno» en inglés?",
+     "a": "winter",
+     "o": [
+      "summer",
+      "autumn"
+     ],
+     "e": "«invierno» es «winter».",
+     "sayAfter": "winter",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "⛄",
+     "o": [
+      "🏖️",
+      "🍂"
+     ],
+     "e": "winter = invierno.",
+     "en": "winter",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "spring",
+       "🌷"
+      ],
+      [
+       "summer",
+       "🏖️"
+      ],
+      [
+       "autumn",
+       "🍂"
+      ],
+      [
+       "winter",
+       "⛄"
+      ]
+     ],
+     "e": "spring = primavera, summer = verano, autumn = otoño, winter = invierno.",
+     "enSide": "L"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "En verano hace sol.",
+     "o": [
+      "En invierno hace sol.",
+      "En verano llueve."
+     ],
+     "e": "It's sunny in summer. = En verano hace sol.",
+     "show": "It's sunny in summer.",
+     "en": "It's sunny in summer.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "¿Qué tiempo hace?",
+     "o": [
+      "¿Qué hora es?",
+      "¿Te gusta el tiempo?"
+     ],
+     "e": "What's the weather like? = ¿Qué tiempo hace?",
+     "show": "What's the weather like?",
+     "en": "What's the weather like?",
+     "wide": true
+    },
+    {
+     "q": "It's rainy. Take your…",
+     "a": "umbrella",
+     "o": [
+      "sunglasses",
+      "sandals"
+     ],
+     "e": "Llueve: coge el paraguas.",
+     "pic": "🌧️",
+     "sayAfter": "Take your umbrella.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena las estaciones",
+     "a": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+     ],
+     "sep": " ",
+     "e": "Spring, summer, autumn, winter.",
+     "sayAfter": "Spring, summer, autumn, winter.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-wor-11",
+   "zone": "wor",
+   "title": "Places in town",
+   "emoji": "🏙️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Places in town",
+    "emoji": "📘",
+    "text": "park parque, shop tienda, library biblioteca, school colegio, hospital hospital, cinema cine, bus stop parada de autobús, train station estación de tren.\nOjo: library es biblioteca, no librería. La librería es bookshop.\nThere is a park in my town. Hay un parque en mi pueblo."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🌳",
+     "o": [
+      "🚉",
+      "🚏"
+     ],
+     "e": "park = parque.",
+     "show": "park",
+     "en": "park"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "park",
+     "o": [
+      "train station",
+      "bus stop"
+     ],
+     "e": "park = parque.",
+     "pic": "🌳",
+     "sayAfter": "park",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «parque» en inglés?",
+     "a": "park",
+     "o": [
+      "train station",
+      "bus stop"
+     ],
+     "e": "«parque» es «park».",
+     "sayAfter": "park",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🌳",
+     "o": [
+      "🚉",
+      "🚏"
+     ],
+     "e": "park = parque.",
+     "en": "park",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "📚",
+     "o": [
+      "🏥",
+      "🏫"
+     ],
+     "e": "library = biblioteca.",
+     "show": "library",
+     "en": "library"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "library",
+     "o": [
+      "hospital",
+      "school"
+     ],
+     "e": "library = biblioteca.",
+     "pic": "📚",
+     "sayAfter": "library",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «biblioteca» en inglés?",
+     "a": "library",
+     "o": [
+      "hospital",
+      "school"
+     ],
+     "e": "«biblioteca» es «library».",
+     "sayAfter": "library",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "📚",
+     "o": [
+      "🏥",
+      "🏫"
+     ],
+     "e": "library = biblioteca.",
+     "en": "library",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏫",
+     "o": [
+      "🚉",
+      "🌳"
+     ],
+     "e": "school = colegio.",
+     "show": "school",
+     "en": "school"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "school",
+     "o": [
+      "train station",
+      "park"
+     ],
+     "e": "school = colegio.",
+     "pic": "🏫",
+     "sayAfter": "school",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «colegio» en inglés?",
+     "a": "school",
+     "o": [
+      "train station",
+      "park"
+     ],
+     "e": "«colegio» es «school».",
+     "sayAfter": "school",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏫",
+     "o": [
+      "🚉",
+      "🌳"
+     ],
+     "e": "school = colegio.",
+     "en": "school",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏥",
+     "o": [
+      "🏪",
+      "📚"
+     ],
+     "e": "hospital = hospital.",
+     "show": "hospital",
+     "en": "hospital"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "hospital",
+     "o": [
+      "shop",
+      "library"
+     ],
+     "e": "hospital = hospital.",
+     "pic": "🏥",
+     "sayAfter": "hospital",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «hospital» en inglés?",
+     "a": "hospital",
+     "o": [
+      "shop",
+      "library"
+     ],
+     "e": "«hospital» es «hospital».",
+     "sayAfter": "hospital",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏥",
+     "o": [
+      "🏪",
+      "📚"
+     ],
+     "e": "hospital = hospital.",
+     "en": "hospital",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🚏",
+     "o": [
+      "🚉",
+      "📚"
+     ],
+     "e": "bus stop = parada de autobús.",
+     "show": "bus stop",
+     "en": "bus stop"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "bus stop",
+     "o": [
+      "train station",
+      "library"
+     ],
+     "e": "bus stop = parada de autobús.",
+     "pic": "🚏",
+     "sayAfter": "bus stop",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «parada de autobús» en inglés?",
+     "a": "bus stop",
+     "o": [
+      "train station",
+      "library"
+     ],
+     "e": "«parada de autobús» es «bus stop».",
+     "sayAfter": "bus stop",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🚏",
+     "o": [
+      "🚉",
+      "📚"
+     ],
+     "e": "bus stop = parada de autobús.",
+     "en": "bus stop",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏪",
+     "o": [
+      "🏫",
+      "🌳"
+     ],
+     "e": "shop = tienda.",
+     "show": "shop",
+     "en": "shop"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "shop",
+     "o": [
+      "school",
+      "park"
+     ],
+     "e": "shop = tienda.",
+     "pic": "🏪",
+     "sayAfter": "shop",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «tienda» en inglés?",
+     "a": "shop",
+     "o": [
+      "school",
+      "park"
+     ],
+     "e": "«tienda» es «shop».",
+     "sayAfter": "shop",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏪",
+     "o": [
+      "🏫",
+      "🌳"
+     ],
+     "e": "shop = tienda.",
+     "en": "shop",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🎬",
+     "o": [
+      "📚",
+      "🏥"
+     ],
+     "e": "cinema = cine.",
+     "show": "cinema",
+     "en": "cinema"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "cinema",
+     "o": [
+      "library",
+      "hospital"
+     ],
+     "e": "cinema = cine.",
+     "pic": "🎬",
+     "sayAfter": "cinema",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «cine» en inglés?",
+     "a": "cinema",
+     "o": [
+      "library",
+      "hospital"
+     ],
+     "e": "«cine» es «cinema».",
+     "sayAfter": "cinema",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🎬",
+     "o": [
+      "📚",
+      "🏥"
+     ],
+     "e": "cinema = cine.",
+     "en": "cinema",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🚉",
+     "o": [
+      "🚏",
+      "📚"
+     ],
+     "e": "train station = estación de tren.",
+     "show": "train station",
+     "en": "train station"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "train station",
+     "o": [
+      "bus stop",
+      "library"
+     ],
+     "e": "train station = estación de tren.",
+     "pic": "🚉",
+     "sayAfter": "train station",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «estación de tren» en inglés?",
+     "a": "train station",
+     "o": [
+      "bus stop",
+      "library"
+     ],
+     "e": "«estación de tren» es «train station».",
+     "sayAfter": "train station",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🚉",
+     "o": [
+      "🚏",
+      "📚"
+     ],
+     "e": "train station = estación de tren.",
+     "en": "train station",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "park",
+       "🌳"
+      ],
+      [
+       "library",
+       "📚"
+      ],
+      [
+       "school",
+       "🏫"
+      ],
+      [
+       "hospital",
+       "🏥"
+      ]
+     ],
+     "e": "park = parque, library = biblioteca, school = colegio, hospital = hospital.",
+     "enSide": "L"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "bus stop",
+       "🚏"
+      ],
+      [
+       "shop",
+       "🏪"
+      ],
+      [
+       "cinema",
+       "🎬"
+      ],
+      [
+       "train station",
+       "🚉"
+      ]
+     ],
+     "e": "bus stop = parada de autobús, shop = tienda, cinema = cine, train station = estación de tren.",
+     "enSide": "L"
+    },
+    {
+     "q": "I read books in the…",
+     "a": "library",
+     "o": [
+      "cinema",
+      "bus stop"
+     ],
+     "e": "Leo libros en la biblioteca: library.",
+     "sayAfter": "I read books in the library.",
+     "sayLang": "en"
+    },
+    {
+     "q": "I play in the…",
+     "a": "park",
+     "o": [
+      "hospital",
+      "bus stop"
+     ],
+     "e": "Juego en el parque: park.",
+     "sayAfter": "I play in the park.",
+     "sayLang": "en"
+    },
+    {
+     "q": "I watch a film at the…",
+     "a": "cinema",
+     "o": [
+      "library",
+      "train station"
+     ],
+     "e": "Veo una película en el cine: cinema.",
+     "sayAfter": "I watch a film at the cinema.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué es a «library»?",
+     "a": "una biblioteca",
+     "o": [
+      "una librería",
+      "un libro"
+     ],
+     "e": "Library es biblioteca. La librería es bookshop."
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Hay un parque en mi pueblo.",
+     "o": [
+      "Voy al parque.",
+      "Mi pueblo no tiene parque."
+     ],
+     "e": "There is a park in my town. = Hay un parque en mi pueblo.",
+     "show": "There is a park in my town.",
+     "en": "There is a park in my town.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "i3-sen-1",
+   "zone": "sen",
+   "title": "In, on, under, next to",
+   "emoji": "📦",
+   "reading": {
+    "kind": "ficha",
+    "title": "Where is it?",
+    "emoji": "📘",
+    "text": "in: dentro. The ball is in the box.\non: encima. The ball is on the box.\nunder: debajo. The ball is under the table.\nnext to: al lado. The ball is next to the box."
+   },
+   "items": [
+    {
+     "q": "Where is the ball?",
+     "a": "It's on the box.",
+     "o": [
+      "It's under the table.",
+      "It's next to the box."
+     ],
+     "e": "La pelota está encima de la caja: on the box.",
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><rect x=\"52\" y=\"76\" width=\"96\" height=\"78\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M100 76v30\" stroke=\"#f6dcae\" stroke-width=\"14\"/><circle cx=\"100\" cy=\"52\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 52Q100 64 121 52\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's on the box.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "<svg viewBox=\"0 0 200 206\"><rect x=\"52\" y=\"76\" width=\"96\" height=\"78\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M100 76v30\" stroke=\"#f6dcae\" stroke-width=\"14\"/><circle cx=\"100\" cy=\"52\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 52Q100 64 121 52\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 206\"><rect x=\"34\" y=\"66\" width=\"132\" height=\"16\" rx=\"4\" fill=\"#c98a4b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M48 82V196M152 82V196\" stroke=\"#1b2a38\" stroke-width=\"16\"/><path d=\"M48 82V194M152 82V194\" stroke=\"#c98a4b\" stroke-width=\"8\"/><circle cx=\"100\" cy=\"176\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 176Q100 188 121 176\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/></svg>",
+      "<svg viewBox=\"0 0 200 206\"><rect x=\"48\" y=\"78\" width=\"96\" height=\"74\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M48 98H144\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"128\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M151 128Q172 140 193 128\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+     ],
+     "e": "on the box = encima de la caja.",
+     "show": "The ball is on the box.",
+     "en": "The ball is on the box."
+    },
+    {
+     "q": "Where is the ball?",
+     "a": "It's under the table.",
+     "o": [
+      "It's on the box.",
+      "It's next to the box."
+     ],
+     "e": "La pelota está debajo de la mesa: under the table.",
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><rect x=\"34\" y=\"66\" width=\"132\" height=\"16\" rx=\"4\" fill=\"#c98a4b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M48 82V196M152 82V196\" stroke=\"#1b2a38\" stroke-width=\"16\"/><path d=\"M48 82V194M152 82V194\" stroke=\"#c98a4b\" stroke-width=\"8\"/><circle cx=\"100\" cy=\"176\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 176Q100 188 121 176\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's under the table.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "<svg viewBox=\"0 0 200 206\"><rect x=\"34\" y=\"66\" width=\"132\" height=\"16\" rx=\"4\" fill=\"#c98a4b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M48 82V196M152 82V196\" stroke=\"#1b2a38\" stroke-width=\"16\"/><path d=\"M48 82V194M152 82V194\" stroke=\"#c98a4b\" stroke-width=\"8\"/><circle cx=\"100\" cy=\"176\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 176Q100 188 121 176\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 206\"><rect x=\"52\" y=\"76\" width=\"96\" height=\"78\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M100 76v30\" stroke=\"#f6dcae\" stroke-width=\"14\"/><circle cx=\"100\" cy=\"52\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 52Q100 64 121 52\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+      "<svg viewBox=\"0 0 200 206\"><rect x=\"48\" y=\"78\" width=\"96\" height=\"74\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M48 98H144\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"128\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M151 128Q172 140 193 128\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+     ],
+     "e": "under the table = debajo de la mesa.",
+     "show": "The ball is under the table.",
+     "en": "The ball is under the table."
+    },
+    {
+     "q": "Where is the ball?",
+     "a": "It's next to the box.",
+     "o": [
+      "It's on the box.",
+      "It's under the table."
+     ],
+     "e": "La pelota está al lado de la caja: next to the box.",
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><rect x=\"48\" y=\"78\" width=\"96\" height=\"74\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M48 98H144\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"128\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M151 128Q172 140 193 128\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's next to the box.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "<svg viewBox=\"0 0 200 206\"><rect x=\"48\" y=\"78\" width=\"96\" height=\"74\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M48 98H144\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"172\" cy=\"128\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M151 128Q172 140 193 128\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 206\"><rect x=\"52\" y=\"76\" width=\"96\" height=\"78\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M100 76v30\" stroke=\"#f6dcae\" stroke-width=\"14\"/><circle cx=\"100\" cy=\"52\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 52Q100 64 121 52\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+      "<svg viewBox=\"0 0 200 206\"><rect x=\"34\" y=\"66\" width=\"132\" height=\"16\" rx=\"4\" fill=\"#c98a4b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M48 82V196M152 82V196\" stroke=\"#1b2a38\" stroke-width=\"16\"/><path d=\"M48 82V194M152 82V194\" stroke=\"#c98a4b\" stroke-width=\"8\"/><circle cx=\"100\" cy=\"176\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 176Q100 188 121 176\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     ],
+     "e": "next to the box = al lado de la caja.",
+     "show": "The ball is next to the box.",
+     "en": "The ball is next to the box."
+    },
+    {
+     "q": "Where is the ball?",
+     "a": "It's in the box.",
+     "o": [
+      "It's on the box.",
+      "It's under the table."
+     ],
+     "e": "La pelota está dentro de la caja: in the box.",
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><circle cx=\"100\" cy=\"78\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 78Q100 90 121 78\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M48 90L26 68M144 90L166 68\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"48\" y=\"88\" width=\"96\" height=\"66\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's in the box.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "<svg viewBox=\"0 0 200 206\"><circle cx=\"100\" cy=\"78\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 78Q100 90 121 78\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M48 90L26 68M144 90L166 68\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"48\" y=\"88\" width=\"96\" height=\"66\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 206\"><rect x=\"52\" y=\"76\" width=\"96\" height=\"78\" fill=\"#e0a865\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M100 76v30\" stroke=\"#f6dcae\" stroke-width=\"14\"/><circle cx=\"100\" cy=\"52\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 52Q100 64 121 52\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M14 155H190\" stroke=\"#7a9a5a\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+      "<svg viewBox=\"0 0 200 206\"><rect x=\"34\" y=\"66\" width=\"132\" height=\"16\" rx=\"4\" fill=\"#c98a4b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M48 82V196M152 82V196\" stroke=\"#1b2a38\" stroke-width=\"16\"/><path d=\"M48 82V194M152 82V194\" stroke=\"#c98a4b\" stroke-width=\"8\"/><circle cx=\"100\" cy=\"176\" r=\"22\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M79 176Q100 188 121 176\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/></svg>"
+     ],
+     "e": "in the box = dentro de la caja.",
+     "show": "The ball is in the box.",
+     "en": "The ball is in the box."
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas",
+     "p": [
+      [
+       "in",
+       "dentro de"
+      ],
+      [
+       "on",
+       "encima de"
+      ],
+      [
+       "under",
+       "debajo de"
+      ],
+      [
+       "next to",
+       "al lado de"
+      ]
+     ],
+     "e": "in = dentro de, on = encima de, under = debajo de, next to = al lado de.",
+     "enSide": "L"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "El zorro está debajo del árbol.",
+     "o": [
+      "El zorro está encima del árbol.",
+      "El zorro está al lado del árbol."
+     ],
+     "e": "The fox is under the tree. = El zorro está debajo del árbol.",
+     "show": "The fox is under the tree.",
+     "en": "The fox is under the tree.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "El búho está encima del tejado.",
+     "o": [
+      "El búho está dentro de casa.",
+      "El búho está debajo del tejado."
+     ],
+     "e": "The owl is on the roof. = El búho está encima del tejado.",
+     "show": "The owl is on the roof.",
+     "en": "The owl is on the roof.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "The",
+      "cat",
+      "is",
+      "on",
+      "the",
+      "chair."
+     ],
+     "sep": " ",
+     "e": "The cat is on the chair. = El gato está encima de la silla.",
+     "sayAfter": "The cat is on the chair.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "Where",
+      "is",
+      "my",
+      "book?"
+     ],
+     "sep": " ",
+     "e": "Where is my book? = ¿Dónde está mi libro?",
+     "sayAfter": "Where is my book?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "The fish is ___ the water.",
+     "a": "in",
+     "o": [
+      "on",
+      "next"
+     ],
+     "e": "Está dentro del agua: in the water.",
+     "en": "The fish is in the water.",
+     "sayAfter": "The fish is in the water.",
+     "sayLang": "en",
+     "pic": "🐟"
+    }
+   ]
+  },
+  {
+   "id": "i3-sen-2",
+   "zone": "sen",
+   "title": "This, that, these, those",
+   "emoji": "👉",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cerca y lejos",
+    "emoji": "📘",
+    "text": "This: uno, cerca. This is my hat.\nThat: uno, lejos. That is a star.\nThese: varios, cerca. These are my shoes.\nThose: varios, lejos. Those are birds."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "___ is my pencil.",
+     "a": "This",
+     "o": [
+      "These",
+      "Those"
+     ],
+     "e": "Es uno: this. These y those son para varios.",
+     "en": "This is my pencil.",
+     "sayAfter": "This is my pencil.",
+     "sayLang": "en",
+     "pic": "✏️"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "___ are my shoes.",
+     "a": "These",
+     "o": [
+      "This",
+      "That"
+     ],
+     "e": "Son varios: these.",
+     "en": "These are my shoes.",
+     "sayAfter": "These are my shoes.",
+     "sayLang": "en",
+     "pic": "👞"
+    },
+    {
+     "q": "La estrella está muy lejos. ¿Qué dices?",
+     "a": "That is a star.",
+     "o": [
+      "This is a star.",
+      "Those are a star."
+     ],
+     "e": "Una y lejos: that.",
+     "pic": "⭐",
+     "wide": true,
+     "sayAfter": "That is a star.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Los pájaros están lejos, en el cielo. ¿Qué dices?",
+     "a": "Those are birds.",
+     "o": [
+      "These are birds.",
+      "That are birds."
+     ],
+     "e": "Varios y lejos: those.",
+     "wide": true,
+     "sayAfter": "Those are birds.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Tienes un libro en la mano. ¿Qué dices?",
+     "a": "This is a book.",
+     "o": [
+      "That is a book.",
+      "These are a book."
+     ],
+     "e": "Uno y cerca: this.",
+     "pic": "📖",
+     "wide": true,
+     "sayAfter": "This is a book.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Tienes unas flores en la mano. ¿Qué dices?",
+     "a": "These are flowers.",
+     "o": [
+      "Those are flowers.",
+      "This is flowers."
+     ],
+     "e": "Varias y cerca: these.",
+     "pic": "🌷",
+     "wide": true,
+     "sayAfter": "These are flowers.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas",
+     "p": [
+      [
+       "this",
+       "este, esta"
+      ],
+      [
+       "that",
+       "aquel, aquella"
+      ],
+      [
+       "these",
+       "estos, estas"
+      ],
+      [
+       "those",
+       "aquellos, aquellas"
+      ]
+     ],
+     "e": "this = este, that = aquel, these = estos, those = aquellos.",
+     "enSide": "L"
+    },
+    {
+     "t": "sort",
+     "q": "One or many?",
+     "g": [
+      [
+       "One",
+       [
+        "this cat",
+        "that tree",
+        "this apple"
+       ]
+      ],
+      [
+       "Many",
+       [
+        "these cats",
+        "those trees",
+        "these apples"
+       ]
+      ]
+     ],
+     "e": "This y that, uno. These y those, varios."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "These",
+      "are",
+      "my",
+      "friends."
+     ],
+     "sep": " ",
+     "e": "These are my friends. = Estos son mis amigos.",
+     "sayAfter": "These are my friends.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "That",
+      "is",
+      "my",
+      "house."
+     ],
+     "sep": " ",
+     "e": "That is my house. = Aquella es mi casa.",
+     "sayAfter": "That is my house.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Aquellos son mis calcetines.",
+     "o": [
+      "Este es mi calcetín.",
+      "No tengo calcetines."
+     ],
+     "e": "Those are my socks. = Aquellos son mis calcetines.",
+     "show": "Those are my socks.",
+     "en": "Those are my socks.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "i3-sen-3",
+   "zone": "sen",
+   "title": "I am, you are, she is",
+   "emoji": "🙋",
+   "reading": {
+    "kind": "ficha",
+    "title": "The verb to be",
+    "emoji": "📘",
+    "text": "I am (I'm), you are (you're), he is (he's), she is (she's), it is (it's).\nwe are (we're), they are (they're).\nEn inglés siempre se dice quién: She is happy. Está contenta."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I ___ eight years old.",
+     "a": "am",
+     "o": [
+      "is",
+      "are"
+     ],
+     "e": "Con I, am. Y la edad se dice con to be.",
+     "en": "I am eight years old.",
+     "sayAfter": "I am eight years old.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ my sister.",
+     "a": "is",
+     "o": [
+      "am",
+      "are"
+     ],
+     "e": "Con she, is.",
+     "en": "She is my sister.",
+     "sayAfter": "She is my sister.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "They ___ my friends.",
+     "a": "are",
+     "o": [
+      "is",
+      "am"
+     ],
+     "e": "Con they, are.",
+     "en": "They are my friends.",
+     "sayAfter": "They are my friends.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "You ___ very kind.",
+     "a": "are",
+     "o": [
+      "is",
+      "am"
+     ],
+     "e": "Con you, are.",
+     "en": "You are very kind.",
+     "sayAfter": "You are very kind.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "The fox ___ orange.",
+     "a": "is",
+     "o": [
+      "are",
+      "am"
+     ],
+     "e": "The fox es it: is.",
+     "en": "The fox is orange.",
+     "sayAfter": "The fox is orange.",
+     "sayLang": "en",
+     "pic": "🦊"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "We ___ in the garden.",
+     "a": "are",
+     "o": [
+      "is",
+      "am"
+     ],
+     "e": "Con we, are.",
+     "en": "We are in the garden.",
+     "sayAfter": "We are in the garden.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une las parejas",
+     "p": [
+      [
+       "I",
+       "am"
+      ],
+      [
+       "she",
+       "is"
+      ],
+      [
+       "they",
+       "are"
+      ]
+     ],
+     "e": "I am, she is, they are."
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Está cansado.",
+     "o": [
+      "Está cansada.",
+      "Estoy cansado."
+     ],
+     "e": "He is tired. = Está cansado.",
+     "show": "He is tired.",
+     "en": "He is tired.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Estamos contentos.",
+     "o": [
+      "Están contentos.",
+      "Estoy contento."
+     ],
+     "e": "We are happy. = Estamos contentos.",
+     "show": "We are happy.",
+     "en": "We are happy.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se dice «Tengo nueve años»?",
+     "a": "I'm nine years old.",
+     "o": [
+      "I have nine years.",
+      "I has nine old."
+     ],
+     "e": "I'm nine years old. = Tengo nueve años",
+     "wide": true,
+     "sayAfter": "I'm nine years old.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "She",
+      "is",
+      "my",
+      "friend."
+     ],
+     "sep": " ",
+     "e": "She is my friend. = Ella es mi amiga.",
+     "sayAfter": "She is my friend.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "a": "Yes, I am.",
+     "o": [
+      "Yes, I do.",
+      "Yes, I can."
+     ],
+     "e": "Are you…? Yes, I am.",
+     "show": "Are you happy?",
+     "en": "Are you happy?",
+     "wide": true,
+     "sayAfter": "Yes, I am.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "a": "Yes, it is.",
+     "o": [
+      "Yes, it has.",
+      "Yes, I am."
+     ],
+     "e": "Is it…? Yes, it is.",
+     "show": "Is it a frog?",
+     "en": "Is it a frog?",
+     "wide": true,
+     "sayAfter": "Yes, it is.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-sen-4",
+   "zone": "sen",
+   "title": "Have you got a pet?",
+   "emoji": "🐶",
+   "reading": {
+    "kind": "ficha",
+    "title": "Have got",
+    "emoji": "📘",
+    "text": "I have got (I've got) a dog. Tengo un perro.\nShe has got (she's got) a cat. Tiene un gato.\nHave you got a pet? ¿Tienes una mascota?\nYes, I have. No, I haven't."
+   },
+   "items": [
+    {
+     "q": "Elige la respuesta",
+     "a": "Yes, I have.",
+     "o": [
+      "Yes, I am.",
+      "Yes, I like."
+     ],
+     "e": "Have you got…? Yes, I have.",
+     "show": "Have you got a pet?",
+     "en": "Have you got a pet?",
+     "wide": true,
+     "sayAfter": "Yes, I have.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "a": "No, I haven't.",
+     "o": [
+      "No, I don't.",
+      "No, I'm not."
+     ],
+     "e": "Have you got…? No, I haven't.",
+     "show": "Have you got a brother?",
+     "en": "Have you got a brother?",
+     "wide": true,
+     "sayAfter": "No, I haven't.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada pregunta con su respuesta",
+     "p": [
+      [
+       "Have you got a pet?",
+       "Yes, a dog."
+      ],
+      [
+       "What's its name?",
+       "Its name is Max."
+      ],
+      [
+       "What colour is it?",
+       "It's brown."
+      ]
+     ],
+     "e": "Un perro que se llama Max y es marrón.",
+     "enSide": "L"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I ___ got a rabbit.",
+     "a": "have",
+     "o": [
+      "has",
+      "am"
+     ],
+     "e": "Con I, have got.",
+     "en": "I have got a rabbit.",
+     "sayAfter": "I have got a rabbit.",
+     "sayLang": "en",
+     "pic": "🐰"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "He ___ got a tortoise.",
+     "a": "has",
+     "o": [
+      "have",
+      "is"
+     ],
+     "e": "Con he, has got.",
+     "en": "He has got a tortoise.",
+     "sayAfter": "He has got a tortoise.",
+     "sayLang": "en",
+     "pic": "🐢"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "___ you got a fish?",
+     "a": "Have",
+     "o": [
+      "Has",
+      "Are"
+     ],
+     "e": "La pregunta empieza por Have.",
+     "en": "Have you got a fish?",
+     "sayAfter": "Have you got a fish?",
+     "sayLang": "en",
+     "pic": "🐟"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "No tengo gato.",
+     "o": [
+      "Tengo un gato.",
+      "No me gustan los gatos."
+     ],
+     "e": "I haven't got a cat. = No tengo gato.",
+     "show": "I haven't got a cat.",
+     "en": "I haven't got a cat.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Ella tiene dos perros.",
+     "o": [
+      "Él tiene dos perros.",
+      "Ella quiere dos perros."
+     ],
+     "e": "She has got two dogs. = Ella tiene dos perros.",
+     "show": "She has got two dogs.",
+     "en": "She has got two dogs.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se dice «Tengo una mascota»?",
+     "a": "I have got a pet.",
+     "o": [
+      "I am a pet.",
+      "I has a pet."
+     ],
+     "e": "I have got a pet. = Tengo una mascota",
+     "wide": true,
+     "sayAfter": "I have got a pet.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "Have",
+      "you",
+      "got",
+      "a",
+      "pet?"
+     ],
+     "sep": " ",
+     "e": "Have you got a pet? = ¿Tienes una mascota?",
+     "sayAfter": "Have you got a pet?",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "I",
+      "have",
+      "got",
+      "a",
+      "kitten."
+     ],
+     "sep": " ",
+     "e": "I have got a kitten. = Tengo un gatito.",
+     "sayAfter": "I have got a kitten.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-sen-5",
+   "zone": "sen",
+   "title": "Can you swim?",
+   "emoji": "🏊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Can",
+    "emoji": "📘",
+    "text": "I can swim. Sé nadar.\nI can't fly. No puedo volar.\nCan you swim? Yes, I can. No, I can't.\nCan no cambia nunca: I can, she can, they can."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏊",
+     "o": [
+      "🚴",
+      "✏️"
+     ],
+     "e": "swim = nadar.",
+     "show": "swim",
+     "en": "swim"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "swim",
+     "o": [
+      "ride a bike",
+      "draw"
+     ],
+     "e": "swim = nadar.",
+     "pic": "🏊",
+     "sayAfter": "swim",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «nadar» en inglés?",
+     "a": "swim",
+     "o": [
+      "ride a bike",
+      "draw"
+     ],
+     "e": "«nadar» es «swim».",
+     "sayAfter": "swim",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏊",
+     "o": [
+      "🚴",
+      "✏️"
+     ],
+     "e": "swim = nadar.",
+     "en": "swim",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏃",
+     "o": [
+      "💃",
+      "✏️"
+     ],
+     "e": "run = correr.",
+     "show": "run",
+     "en": "run"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "run",
+     "o": [
+      "dance",
+      "draw"
+     ],
+     "e": "run = correr.",
+     "pic": "🏃",
+     "sayAfter": "run",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «correr» en inglés?",
+     "a": "run",
+     "o": [
+      "dance",
+      "draw"
+     ],
+     "e": "«correr» es «run».",
+     "sayAfter": "run",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏃",
+     "o": [
+      "💃",
+      "✏️"
+     ],
+     "e": "run = correr.",
+     "en": "run",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🚴",
+     "o": [
+      "✏️",
+      "🎤"
+     ],
+     "e": "ride a bike = montar en bici.",
+     "show": "ride a bike",
+     "en": "ride a bike"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "ride a bike",
+     "o": [
+      "draw",
+      "sing"
+     ],
+     "e": "ride a bike = montar en bici.",
+     "pic": "🚴",
+     "sayAfter": "ride a bike",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «montar en bici» en inglés?",
+     "a": "ride a bike",
+     "o": [
+      "draw",
+      "sing"
+     ],
+     "e": "«montar en bici» es «ride a bike».",
+     "sayAfter": "ride a bike",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🚴",
+     "o": [
+      "✏️",
+      "🎤"
+     ],
+     "e": "ride a bike = montar en bici.",
+     "en": "ride a bike",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🎤",
+     "o": [
+      "🏃",
+      "🏊"
+     ],
+     "e": "sing = cantar.",
+     "show": "sing",
+     "en": "sing"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "sing",
+     "o": [
+      "run",
+      "swim"
+     ],
+     "e": "sing = cantar.",
+     "pic": "🎤",
+     "sayAfter": "sing",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «cantar» en inglés?",
+     "a": "sing",
+     "o": [
+      "run",
+      "swim"
+     ],
+     "e": "«cantar» es «sing».",
+     "sayAfter": "sing",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🎤",
+     "o": [
+      "🏃",
+      "🏊"
+     ],
+     "e": "sing = cantar.",
+     "en": "sing",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "✏️",
+     "o": [
+      "🏊",
+      "💃"
+     ],
+     "e": "draw = dibujar.",
+     "show": "draw",
+     "en": "draw"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "draw",
+     "o": [
+      "swim",
+      "dance"
+     ],
+     "e": "draw = dibujar.",
+     "pic": "✏️",
+     "sayAfter": "draw",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «dibujar» en inglés?",
+     "a": "draw",
+     "o": [
+      "swim",
+      "dance"
+     ],
+     "e": "«dibujar» es «draw».",
+     "sayAfter": "draw",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "✏️",
+     "o": [
+      "🏊",
+      "💃"
+     ],
+     "e": "draw = dibujar.",
+     "en": "draw",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "💃",
+     "o": [
+      "🏊",
+      "🏃"
+     ],
+     "e": "dance = bailar.",
+     "show": "dance",
+     "en": "dance"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "dance",
+     "o": [
+      "swim",
+      "run"
+     ],
+     "e": "dance = bailar.",
+     "pic": "💃",
+     "sayAfter": "dance",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «bailar» en inglés?",
+     "a": "dance",
+     "o": [
+      "swim",
+      "run"
+     ],
+     "e": "«bailar» es «dance».",
+     "sayAfter": "dance",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "💃",
+     "o": [
+      "🏊",
+      "🏃"
+     ],
+     "e": "dance = bailar.",
+     "en": "dance",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "swim",
+       "🏊"
+      ],
+      [
+       "run",
+       "🏃"
+      ],
+      [
+       "ride a bike",
+       "🚴"
+      ],
+      [
+       "sing",
+       "🎤"
+      ]
+     ],
+     "e": "swim = nadar, run = correr, ride a bike = montar en bici, sing = cantar.",
+     "enSide": "L"
+    },
+    {
+     "q": "Elige la respuesta",
+     "a": "Yes, I can.",
+     "o": [
+      "Yes, I do.",
+      "Yes, I am."
+     ],
+     "e": "Can you…? Yes, I can.",
+     "show": "Can you swim?",
+     "en": "Can you swim?",
+     "wide": true,
+     "sayAfter": "Yes, I can.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "a": "No, it can't.",
+     "o": [
+      "Yes, it can.",
+      "No, it isn't."
+     ],
+     "e": "El caracol es muy lento: no, it can't.",
+     "show": "Can a snail run fast?",
+     "en": "Can a snail run fast?",
+     "wide": true,
+     "sayAfter": "No, it can't.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "No puedo volar.",
+     "o": [
+      "Puedo volar.",
+      "No me gusta volar."
+     ],
+     "e": "I can't fly. = No puedo volar.",
+     "show": "I can't fly.",
+     "en": "I can't fly.",
+     "wide": true
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ sing.",
+     "a": "can",
+     "o": [
+      "cans",
+      "is"
+     ],
+     "e": "Can no lleva s nunca: she can.",
+     "en": "She can sing.",
+     "sayAfter": "She can sing.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "I",
+      "can",
+      "ride",
+      "a",
+      "bike."
+     ],
+     "sep": " ",
+     "e": "I can ride a bike. = Sé montar en bici.",
+     "sayAfter": "I can ride a bike.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada animal con lo que sabe hacer",
+     "p": [
+      [
+       "A fish",
+       "can swim."
+      ],
+      [
+       "A bird",
+       "can fly."
+      ],
+      [
+       "A frog",
+       "can jump."
+      ]
+     ],
+     "e": "El pez nada, el pájaro vuela y la rana salta.",
+     "enSide": "L"
+    }
+   ]
+  },
+  {
+   "id": "i3-sen-6",
+   "zone": "sen",
+   "title": "What time is it?",
+   "emoji": "🕒",
+   "reading": {
+    "kind": "ficha",
+    "title": "What time is it?",
+    "emoji": "📘",
+    "text": "It's three o'clock: las tres en punto.\nIt's half past three: las tres y media.\nHalf quiere decir mitad: ha pasado media hora."
+   },
+   "items": [
+    {
+     "q": "What time is it?",
+     "a": "It's three o'clock.",
+     "o": [
+      "It's half past three.",
+      "It's four o'clock."
+     ],
+     "e": "Son las tres en punto: It's three o'clock.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"92\" fill=\"#fff\" stroke=\"#b04a8f\" stroke-width=\"10\"/><text x=\"137\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">1</text><text x=\"164\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">2</text><text x=\"174\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">3</text><text x=\"164\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">4</text><text x=\"137\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">5</text><text x=\"100\" y=\"181\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">6</text><text x=\"63\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">7</text><text x=\"36\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8</text><text x=\"26\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">9</text><text x=\"36\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><text x=\"63\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">11</text><text x=\"100\" y=\"33\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">12</text><path d=\"M100 100L140 100\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M100 100L100 40\" stroke=\"#1f6fd1\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"7\" fill=\"#b04a8f\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's three o'clock.",
+     "sayLang": "en"
+    },
+    {
+     "q": "What time is it?",
+     "a": "It's half past seven.",
+     "o": [
+      "It's seven o'clock.",
+      "It's half past eight."
+     ],
+     "e": "Son las siete y media: It's half past seven.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"92\" fill=\"#fff\" stroke=\"#b04a8f\" stroke-width=\"10\"/><text x=\"137\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">1</text><text x=\"164\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">2</text><text x=\"174\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">3</text><text x=\"164\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">4</text><text x=\"137\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">5</text><text x=\"100\" y=\"181\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">6</text><text x=\"63\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">7</text><text x=\"36\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8</text><text x=\"26\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">9</text><text x=\"36\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><text x=\"63\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">11</text><text x=\"100\" y=\"33\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">12</text><path d=\"M100 100L72 128\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M100 100L100 160\" stroke=\"#1f6fd1\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"7\" fill=\"#b04a8f\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's half past seven.",
+     "sayLang": "en"
+    },
+    {
+     "q": "What time is it?",
+     "a": "It's nine o'clock.",
+     "o": [
+      "It's half past nine.",
+      "It's ten o'clock."
+     ],
+     "e": "Son las nueve en punto: It's nine o'clock.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"92\" fill=\"#fff\" stroke=\"#b04a8f\" stroke-width=\"10\"/><text x=\"137\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">1</text><text x=\"164\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">2</text><text x=\"174\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">3</text><text x=\"164\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">4</text><text x=\"137\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">5</text><text x=\"100\" y=\"181\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">6</text><text x=\"63\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">7</text><text x=\"36\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8</text><text x=\"26\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">9</text><text x=\"36\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><text x=\"63\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">11</text><text x=\"100\" y=\"33\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">12</text><path d=\"M100 100L60 100\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M100 100L100 40\" stroke=\"#1f6fd1\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"7\" fill=\"#b04a8f\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's nine o'clock.",
+     "sayLang": "en"
+    },
+    {
+     "q": "What time is it?",
+     "a": "It's half past four.",
+     "o": [
+      "It's four o'clock.",
+      "It's half past five."
+     ],
+     "e": "Son las cuatro y media: It's half past four.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"92\" fill=\"#fff\" stroke=\"#b04a8f\" stroke-width=\"10\"/><text x=\"137\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">1</text><text x=\"164\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">2</text><text x=\"174\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">3</text><text x=\"164\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">4</text><text x=\"137\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">5</text><text x=\"100\" y=\"181\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">6</text><text x=\"63\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">7</text><text x=\"36\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8</text><text x=\"26\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">9</text><text x=\"36\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><text x=\"63\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">11</text><text x=\"100\" y=\"33\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">12</text><path d=\"M100 100L128 128\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M100 100L100 160\" stroke=\"#1f6fd1\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"7\" fill=\"#b04a8f\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's half past four.",
+     "sayLang": "en"
+    },
+    {
+     "q": "What time is it?",
+     "a": "It's twelve o'clock.",
+     "o": [
+      "It's half past twelve.",
+      "It's one o'clock."
+     ],
+     "e": "Son las doce en punto: It's twelve o'clock.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"92\" fill=\"#fff\" stroke=\"#b04a8f\" stroke-width=\"10\"/><text x=\"137\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">1</text><text x=\"164\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">2</text><text x=\"174\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">3</text><text x=\"164\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">4</text><text x=\"137\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">5</text><text x=\"100\" y=\"181\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">6</text><text x=\"63\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">7</text><text x=\"36\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8</text><text x=\"26\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">9</text><text x=\"36\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><text x=\"63\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">11</text><text x=\"100\" y=\"33\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">12</text><path d=\"M100 100L100 60\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M100 100L100 40\" stroke=\"#1f6fd1\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"7\" fill=\"#b04a8f\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's twelve o'clock.",
+     "sayLang": "en"
+    },
+    {
+     "q": "What time is it?",
+     "a": "It's half past one.",
+     "o": [
+      "It's one o'clock.",
+      "It's half past two."
+     ],
+     "e": "Es la una y media: It's half past one.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"92\" fill=\"#fff\" stroke=\"#b04a8f\" stroke-width=\"10\"/><text x=\"137\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">1</text><text x=\"164\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">2</text><text x=\"174\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">3</text><text x=\"164\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">4</text><text x=\"137\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">5</text><text x=\"100\" y=\"181\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">6</text><text x=\"63\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">7</text><text x=\"36\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8</text><text x=\"26\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">9</text><text x=\"36\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><text x=\"63\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">11</text><text x=\"100\" y=\"33\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">12</text><path d=\"M100 100L128 72\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M100 100L100 160\" stroke=\"#1f6fd1\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"7\" fill=\"#b04a8f\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's half past one.",
+     "sayLang": "en"
+    },
+    {
+     "q": "What time is it?",
+     "a": "It's eight o'clock.",
+     "o": [
+      "It's half past eight.",
+      "It's nine o'clock."
+     ],
+     "e": "Son las ocho en punto: It's eight o'clock.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><circle cx=\"100\" cy=\"100\" r=\"92\" fill=\"#fff\" stroke=\"#b04a8f\" stroke-width=\"10\"/><text x=\"137\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">1</text><text x=\"164\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">2</text><text x=\"174\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">3</text><text x=\"164\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">4</text><text x=\"137\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">5</text><text x=\"100\" y=\"181\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">6</text><text x=\"63\" y=\"171\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">7</text><text x=\"36\" y=\"144\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8</text><text x=\"26\" y=\"107\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">9</text><text x=\"36\" y=\"70\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">10</text><text x=\"63\" y=\"43\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">11</text><text x=\"100\" y=\"33\" font-size=\"19\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">12</text><path d=\"M100 100L65 120\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M100 100L100 40\" stroke=\"#1f6fd1\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"100\" r=\"7\" fill=\"#b04a8f\"/></svg>",
+     "wide": true,
+     "sayAfter": "It's eight o'clock.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué hora es?",
+     "a": "las dos en punto",
+     "o": [
+      "las dos y media",
+      "las tres en punto"
+     ],
+     "e": "It's two o'clock. = las dos en punto.",
+     "show": "It's two o'clock.",
+     "en": "It's two o'clock."
+    },
+    {
+     "q": "¿Qué hora es?",
+     "a": "las seis y media",
+     "o": [
+      "las seis en punto",
+      "las siete y media"
+     ],
+     "e": "It's half past six. = las seis y media.",
+     "show": "It's half past six.",
+     "en": "It's half past six."
+    },
+    {
+     "q": "¿Qué hora es?",
+     "a": "las diez en punto",
+     "o": [
+      "las diez y media",
+      "las once en punto"
+     ],
+     "e": "It's ten o'clock. = las diez en punto.",
+     "show": "It's ten o'clock.",
+     "en": "It's ten o'clock."
+    },
+    {
+     "q": "¿Qué hora es?",
+     "a": "las once y media",
+     "o": [
+      "las once en punto",
+      "las doce y media"
+     ],
+     "e": "It's half past eleven. = las once y media.",
+     "show": "It's half past eleven.",
+     "en": "It's half past eleven."
+    },
+    {
+     "t": "match",
+     "q": "Une las horas iguales",
+     "p": [
+      [
+       "5:00",
+       "five o'clock"
+      ],
+      [
+       "5:30",
+       "half past five"
+      ],
+      [
+       "6:00",
+       "six o'clock"
+      ],
+      [
+       "6:30",
+       "half past six"
+      ]
+     ],
+     "e": "O'clock es en punto y half past, y media.",
+     "enSide": "R"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "What",
+      "time",
+      "is",
+      "it?"
+     ],
+     "sep": " ",
+     "e": "What time is it? = ¿Qué hora es?",
+     "sayAfter": "What time is it?",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-sen-7",
+   "zone": "sen",
+   "title": "My day",
+   "emoji": "🌞",
+   "reading": {
+    "kind": "ficha",
+    "title": "My day",
+    "emoji": "📘",
+    "text": "I get up. Me levanto. I have breakfast. Desayuno. I go to school. Voy al colegio.\nI have lunch. Como. I do my homework. Hago los deberes.\nI have a shower. Me ducho. I go to bed. Me acuesto."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🛏️",
+     "o": [
+      "🍽️",
+      "🏫"
+     ],
+     "e": "get up = levantarse.",
+     "show": "get up",
+     "en": "get up"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "get up",
+     "o": [
+      "have lunch",
+      "go to school"
+     ],
+     "e": "get up = levantarse.",
+     "pic": "🛏️",
+     "sayAfter": "get up",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «levantarse» en inglés?",
+     "a": "get up",
+     "o": [
+      "have lunch",
+      "go to school"
+     ],
+     "e": "«levantarse» es «get up».",
+     "sayAfter": "get up",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🛏️",
+     "o": [
+      "🍽️",
+      "🏫"
+     ],
+     "e": "get up = levantarse.",
+     "en": "get up",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🥣",
+     "o": [
+      "🍽️",
+      "🌙"
+     ],
+     "e": "have breakfast = desayunar.",
+     "show": "have breakfast",
+     "en": "have breakfast"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "have breakfast",
+     "o": [
+      "have lunch",
+      "go to bed"
+     ],
+     "e": "have breakfast = desayunar.",
+     "pic": "🥣",
+     "sayAfter": "have breakfast",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «desayunar» en inglés?",
+     "a": "have breakfast",
+     "o": [
+      "have lunch",
+      "go to bed"
+     ],
+     "e": "«desayunar» es «have breakfast».",
+     "sayAfter": "have breakfast",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🥣",
+     "o": [
+      "🍽️",
+      "🌙"
+     ],
+     "e": "have breakfast = desayunar.",
+     "en": "have breakfast",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏫",
+     "o": [
+      "🥣",
+      "🍽️"
+     ],
+     "e": "go to school = ir al colegio.",
+     "show": "go to school",
+     "en": "go to school"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "go to school",
+     "o": [
+      "have breakfast",
+      "have lunch"
+     ],
+     "e": "go to school = ir al colegio.",
+     "pic": "🏫",
+     "sayAfter": "go to school",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «ir al colegio» en inglés?",
+     "a": "go to school",
+     "o": [
+      "have breakfast",
+      "have lunch"
+     ],
+     "e": "«ir al colegio» es «go to school».",
+     "sayAfter": "go to school",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏫",
+     "o": [
+      "🥣",
+      "🍽️"
+     ],
+     "e": "go to school = ir al colegio.",
+     "en": "go to school",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🍽️",
+     "o": [
+      "🚿",
+      "🛏️"
+     ],
+     "e": "have lunch = comer.",
+     "show": "have lunch",
+     "en": "have lunch"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "have lunch",
+     "o": [
+      "have a shower",
+      "get up"
+     ],
+     "e": "have lunch = comer.",
+     "pic": "🍽️",
+     "sayAfter": "have lunch",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «comer» en inglés?",
+     "a": "have lunch",
+     "o": [
+      "have a shower",
+      "get up"
+     ],
+     "e": "«comer» es «have lunch».",
+     "sayAfter": "have lunch",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🍽️",
+     "o": [
+      "🚿",
+      "🛏️"
+     ],
+     "e": "have lunch = comer.",
+     "en": "have lunch",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "📝",
+     "o": [
+      "🍽️",
+      "🌙"
+     ],
+     "e": "do my homework = hacer los deberes.",
+     "show": "do my homework",
+     "en": "do my homework"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "do my homework",
+     "o": [
+      "have lunch",
+      "go to bed"
+     ],
+     "e": "do my homework = hacer los deberes.",
+     "pic": "📝",
+     "sayAfter": "do my homework",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «hacer los deberes» en inglés?",
+     "a": "do my homework",
+     "o": [
+      "have lunch",
+      "go to bed"
+     ],
+     "e": "«hacer los deberes» es «do my homework».",
+     "sayAfter": "do my homework",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "📝",
+     "o": [
+      "🍽️",
+      "🌙"
+     ],
+     "e": "do my homework = hacer los deberes.",
+     "en": "do my homework",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🚿",
+     "o": [
+      "📝",
+      "🍽️"
+     ],
+     "e": "have a shower = ducharse.",
+     "show": "have a shower",
+     "en": "have a shower"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "have a shower",
+     "o": [
+      "do my homework",
+      "have lunch"
+     ],
+     "e": "have a shower = ducharse.",
+     "pic": "🚿",
+     "sayAfter": "have a shower",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «ducharse» en inglés?",
+     "a": "have a shower",
+     "o": [
+      "do my homework",
+      "have lunch"
+     ],
+     "e": "«ducharse» es «have a shower».",
+     "sayAfter": "have a shower",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🚿",
+     "o": [
+      "📝",
+      "🍽️"
+     ],
+     "e": "have a shower = ducharse.",
+     "en": "have a shower",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🌙",
+     "o": [
+      "📝",
+      "🏫"
+     ],
+     "e": "go to bed = acostarse.",
+     "show": "go to bed",
+     "en": "go to bed"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "go to bed",
+     "o": [
+      "do my homework",
+      "go to school"
+     ],
+     "e": "go to bed = acostarse.",
+     "pic": "🌙",
+     "sayAfter": "go to bed",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «acostarse» en inglés?",
+     "a": "go to bed",
+     "o": [
+      "do my homework",
+      "go to school"
+     ],
+     "e": "«acostarse» es «go to bed».",
+     "sayAfter": "go to bed",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🌙",
+     "o": [
+      "📝",
+      "🏫"
+     ],
+     "e": "go to bed = acostarse.",
+     "en": "go to bed",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "get up",
+       "🛏️"
+      ],
+      [
+       "have breakfast",
+       "🥣"
+      ],
+      [
+       "go to school",
+       "🏫"
+      ],
+      [
+       "have lunch",
+       "🍽️"
+      ]
+     ],
+     "e": "get up = levantarse, have breakfast = desayunar, go to school = ir al colegio, have lunch = comer.",
+     "enSide": "L"
+    },
+    {
+     "t": "order",
+     "q": "Ordena el día",
+     "a": [
+      "get up",
+      "have breakfast",
+      "go to school"
+     ],
+     "sep": " ",
+     "e": "Me levanto, desayuno y voy al colegio.",
+     "sayAfter": "Get up, have breakfast, go to school.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena el día",
+     "a": [
+      "have lunch",
+      "do my homework",
+      "go to bed"
+     ],
+     "sep": " ",
+     "e": "Como, hago los deberes y me acuesto.",
+     "sayAfter": "Have lunch, do my homework, go to bed.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "I",
+      "get",
+      "up",
+      "at",
+      "seven",
+      "o'clock."
+     ],
+     "sep": " ",
+     "e": "I get up at seven o'clock. = Me levanto a las siete.",
+     "sayAfter": "I get up at seven o'clock.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Me acuesto a las nueve.",
+     "o": [
+      "Me levanto a las nueve.",
+      "Voy al colegio a las nueve."
+     ],
+     "e": "I go to bed at nine o'clock. = Me acuesto a las nueve.",
+     "show": "I go to bed at nine o'clock.",
+     "en": "I go to bed at nine o'clock.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "Morning or night?",
+     "g": [
+      [
+       "In the morning",
+       [
+        "get up",
+        "have breakfast",
+        "go to school"
+       ]
+      ],
+      [
+       "At night",
+       [
+        "have dinner",
+        "put on pyjamas",
+        "go to bed"
+       ]
+      ]
+     ],
+     "e": "Por la mañana te levantas y desayunas. Por la noche cenas y te acuestas."
+    }
+   ]
+  },
+  {
+   "id": "i3-sen-8",
+   "zone": "sen",
+   "title": "What are you doing?",
+   "emoji": "🏃",
+   "reading": {
+    "kind": "ficha",
+    "title": "Ahora mismo",
+    "emoji": "📘",
+    "text": "What are you doing? ¿Qué estás haciendo?\nI'm reading. Estoy leyendo.\nShe's running. Está corriendo.\nSe añade -ing al verbo: read, reading."
+   },
+   "items": [
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏃",
+     "o": [
+      "🎨",
+      "😴"
+     ],
+     "e": "running = corriendo.",
+     "show": "running",
+     "en": "running"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "running",
+     "o": [
+      "painting",
+      "sleeping"
+     ],
+     "e": "running = corriendo.",
+     "pic": "🏃",
+     "sayAfter": "running",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «corriendo» en inglés?",
+     "a": "running",
+     "o": [
+      "painting",
+      "sleeping"
+     ],
+     "e": "«corriendo» es «running».",
+     "sayAfter": "running",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏃",
+     "o": [
+      "🎨",
+      "😴"
+     ],
+     "e": "running = corriendo.",
+     "en": "running",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🏊",
+     "o": [
+      "📖",
+      "🏃"
+     ],
+     "e": "swimming = nadando.",
+     "show": "swimming",
+     "en": "swimming"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "swimming",
+     "o": [
+      "reading",
+      "running"
+     ],
+     "e": "swimming = nadando.",
+     "pic": "🏊",
+     "sayAfter": "swimming",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «nadando» en inglés?",
+     "a": "swimming",
+     "o": [
+      "reading",
+      "running"
+     ],
+     "e": "«nadando» es «swimming».",
+     "sayAfter": "swimming",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🏊",
+     "o": [
+      "📖",
+      "🏃"
+     ],
+     "e": "swimming = nadando.",
+     "en": "swimming",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "📖",
+     "o": [
+      "😴",
+      "🏊"
+     ],
+     "e": "reading = leyendo.",
+     "show": "reading",
+     "en": "reading"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "reading",
+     "o": [
+      "sleeping",
+      "swimming"
+     ],
+     "e": "reading = leyendo.",
+     "pic": "📖",
+     "sayAfter": "reading",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «leyendo» en inglés?",
+     "a": "reading",
+     "o": [
+      "sleeping",
+      "swimming"
+     ],
+     "e": "«leyendo» es «reading».",
+     "sayAfter": "reading",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "📖",
+     "o": [
+      "😴",
+      "🏊"
+     ],
+     "e": "reading = leyendo.",
+     "en": "reading",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "😴",
+     "o": [
+      "💃",
+      "🏃"
+     ],
+     "e": "sleeping = durmiendo.",
+     "show": "sleeping",
+     "en": "sleeping"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "sleeping",
+     "o": [
+      "dancing",
+      "running"
+     ],
+     "e": "sleeping = durmiendo.",
+     "pic": "😴",
+     "sayAfter": "sleeping",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «durmiendo» en inglés?",
+     "a": "sleeping",
+     "o": [
+      "dancing",
+      "running"
+     ],
+     "e": "«durmiendo» es «sleeping».",
+     "sayAfter": "sleeping",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "😴",
+     "o": [
+      "💃",
+      "🏃"
+     ],
+     "e": "sleeping = durmiendo.",
+     "en": "sleeping",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "💃",
+     "o": [
+      "📖",
+      "🏃"
+     ],
+     "e": "dancing = bailando.",
+     "show": "dancing",
+     "en": "dancing"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "dancing",
+     "o": [
+      "reading",
+      "running"
+     ],
+     "e": "dancing = bailando.",
+     "pic": "💃",
+     "sayAfter": "dancing",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «bailando» en inglés?",
+     "a": "dancing",
+     "o": [
+      "reading",
+      "running"
+     ],
+     "e": "«bailando» es «dancing».",
+     "sayAfter": "dancing",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "💃",
+     "o": [
+      "📖",
+      "🏃"
+     ],
+     "e": "dancing = bailando.",
+     "en": "dancing",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🍳",
+     "o": [
+      "🏃",
+      "🏊"
+     ],
+     "e": "cooking = cocinando.",
+     "show": "cooking",
+     "en": "cooking"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "cooking",
+     "o": [
+      "running",
+      "swimming"
+     ],
+     "e": "cooking = cocinando.",
+     "pic": "🍳",
+     "sayAfter": "cooking",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «cocinando» en inglés?",
+     "a": "cooking",
+     "o": [
+      "running",
+      "swimming"
+     ],
+     "e": "«cocinando» es «cooking».",
+     "sayAfter": "cooking",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🍳",
+     "o": [
+      "🏃",
+      "🏊"
+     ],
+     "e": "cooking = cocinando.",
+     "en": "cooking",
+     "listen": true
+    },
+    {
+     "q": "Lee y toca el dibujo",
+     "a": "🎨",
+     "o": [
+      "🍳",
+      "😴"
+     ],
+     "e": "painting = pintando.",
+     "show": "painting",
+     "en": "painting"
+    },
+    {
+     "q": "¿Qué es?",
+     "a": "painting",
+     "o": [
+      "cooking",
+      "sleeping"
+     ],
+     "e": "painting = pintando.",
+     "pic": "🎨",
+     "sayAfter": "painting",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «pintando» en inglés?",
+     "a": "painting",
+     "o": [
+      "cooking",
+      "sleeping"
+     ],
+     "e": "«pintando» es «painting».",
+     "sayAfter": "painting",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "a": "🎨",
+     "o": [
+      "🍳",
+      "😴"
+     ],
+     "e": "painting = pintando.",
+     "en": "painting",
+     "listen": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo",
+     "p": [
+      [
+       "running",
+       "🏃"
+      ],
+      [
+       "swimming",
+       "🏊"
+      ],
+      [
+       "reading",
+       "📖"
+      ],
+      [
+       "sleeping",
+       "😴"
+      ]
+     ],
+     "e": "running = corriendo, swimming = nadando, reading = leyendo, sleeping = durmiendo.",
+     "enSide": "L"
+    },
+    {
+     "q": "Elige la respuesta",
+     "a": "I'm reading.",
+     "o": [
+      "I'm eight.",
+      "I'm happy and tired."
+     ],
+     "e": "Pregunta qué haces ahora: I'm reading.",
+     "show": "What are you doing?",
+     "en": "What are you doing?",
+     "wide": true,
+     "sayAfter": "I'm reading.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ sleeping.",
+     "a": "is",
+     "o": [
+      "are",
+      "am"
+     ],
+     "e": "Con she, is: she is sleeping.",
+     "en": "She is sleeping.",
+     "sayAfter": "She is sleeping.",
+     "sayLang": "en",
+     "pic": "😴"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I am ___",
+     "a": "singing",
+     "o": [
+      "sing",
+      "sings"
+     ],
+     "e": "Para lo que haces ahora, -ing: singing.",
+     "en": "I am singing.",
+     "sayAfter": "I am singing.",
+     "sayLang": "en",
+     "pic": "🎤"
+    },
+    {
+     "q": "¿Qué significa?",
+     "a": "Están jugando en el parque.",
+     "o": [
+      "Juegan en casa.",
+      "Les gusta el parque."
+     ],
+     "e": "They are playing in the park. = Están jugando en el parque.",
+     "show": "They are playing in the park.",
+     "en": "They are playing in the park.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "I",
+      "am",
+      "painting",
+      "a",
+      "flower."
+     ],
+     "sep": " ",
+     "e": "I am painting a flower. = Estoy pintando una flor.",
+     "sayAfter": "I am painting a flower.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «Estoy cocinando»?",
+     "a": "I'm cooking.",
+     "o": [
+      "I cooking.",
+      "I'm cook."
+     ],
+     "e": "I'm cooking. = Estoy cocinando",
+     "wide": true,
+     "sayAfter": "I'm cooking.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i3-sto-1",
+   "zone": "sto",
+   "title": "The Little Fox and the Balloon",
+   "emoji": "🦊",
+   "reading": {
+    "kind": "lectura",
+    "title": "The Little Fox and the Balloon",
+    "emoji": "🦊",
+    "text": "Ruby is a little fox. She lives in the forest. She has got a red scarf.\nOne sunny morning, Ruby sees a big balloon in the sky. \"I want to fly!\" she says.\nThe owl is in the balloon. \"Come with me!\" says the owl.\nRuby gets in. She can see the river, the trees and her house. Her house is very small!\n\"Are you scared?\" asks the owl. \"No, I'm not. I'm happy!\" says Ruby.\nIn the evening, Ruby goes home. \"Good night, owl. Thank you!\"",
+    "lang": "en",
+    "es": "Ruby es una zorrita. Vive en el bosque. Tiene una bufanda roja. Una mañana de sol, Ruby ve un globo grande en el cielo. «¡Quiero volar!», dice. El búho está en el globo. «¡Ven conmigo!», dice el búho. Ruby se sube. Puede ver el río, los árboles y su casa. ¡Su casa es muy pequeña! «¿Tienes miedo?», pregunta el búho. «No. ¡Estoy contenta!», dice Ruby. Por la tarde, Ruby vuelve a casa. «Buenas noches, búho. ¡Gracias!»"
+   },
+   "items": [
+    {
+     "q": "What animal is Ruby?",
+     "a": "🦊",
+     "o": [
+      "🦉",
+      "🐰"
+     ],
+     "e": "Ruby is a little fox: una zorrita."
+    },
+    {
+     "q": "Where does Ruby live?",
+     "a": "in the forest",
+     "o": [
+      "in the town",
+      "in the sea"
+     ],
+     "e": "She lives in the forest: vive en el bosque."
+    },
+    {
+     "q": "What colour is her scarf?",
+     "a": "red",
+     "o": [
+      "blue",
+      "green"
+     ],
+     "e": "She has got a red scarf: una bufanda roja."
+    },
+    {
+     "q": "What is the weather like?",
+     "a": "☀️",
+     "o": [
+      "🌧️",
+      "❄️"
+     ],
+     "e": "One sunny morning: una mañana de sol."
+    },
+    {
+     "q": "Who is in the balloon?",
+     "a": "🦉",
+     "o": [
+      "🐸",
+      "🐰"
+     ],
+     "e": "The owl is in the balloon: el búho."
+    },
+    {
+     "q": "What does Ruby want?",
+     "a": "to fly",
+     "o": [
+      "to sleep",
+      "to eat"
+     ],
+     "e": "«I want to fly!»: quiere volar."
+    },
+    {
+     "q": "How is her house from the balloon?",
+     "a": "very small",
+     "o": [
+      "very big",
+      "very old"
+     ],
+     "e": "Desde arriba se ve muy pequeña: very small."
+    },
+    {
+     "q": "How is Ruby in the balloon?",
+     "a": "happy",
+     "o": [
+      "sad",
+      "scared"
+     ],
+     "e": "«I'm happy!»: está contenta."
+    },
+    {
+     "t": "tf",
+     "q": "Ruby is scared.",
+     "a": false,
+     "e": "«No, I'm not»: no tiene miedo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la historia",
+     "a": [
+      "Ruby sees a balloon.",
+      "Ruby flies with the owl.",
+      "Ruby goes home."
+     ],
+     "sep": " ",
+     "e": "Ve el globo, vuela con el búho y vuelve a casa."
+    }
+   ]
+  },
+  {
+   "id": "i3-sto-2",
+   "zone": "sto",
+   "title": "Tea at the Cottage",
+   "emoji": "☕",
+   "reading": {
+    "kind": "lectura",
+    "title": "Tea at the Cottage",
+    "emoji": "☕",
+    "text": "Grandma: Hello, Tom! Come in. It's cold today.\nTom: Hello, Grandma! Is it tea time?\nGrandma: Yes, it is. It's four o'clock. Do you like tea?\nTom: No, I don't. Can I have milk, please?\nGrandma: Of course! And I've got a strawberry cake.\nTom: Yummy! I love cake. Where is the cat?\nGrandma: She's under the table. She's sleeping.\nTom: Thank you for the cake, Grandma!",
+    "lang": "en",
+    "es": "Abuela: ¡Hola, Tom! Pasa. Hoy hace frío. Tom: ¡Hola, abuela! ¿Es la hora del té? Abuela: Sí. Son las cuatro. ¿Te gusta el té? Tom: No. ¿Puedo tomar leche, por favor? Abuela: ¡Claro! Y tengo una tarta de fresa. Tom: ¡Qué rica! Me encanta la tarta. ¿Dónde está la gata? Abuela: Está debajo de la mesa. Está durmiendo. Tom: ¡Gracias por la tarta, abuela!"
+   },
+   "items": [
+    {
+     "q": "Who is Tom talking to?",
+     "a": "his grandma",
+     "o": [
+      "his teacher",
+      "his sister"
+     ],
+     "e": "Habla con su abuela: Grandma."
+    },
+    {
+     "q": "What time is it?",
+     "a": "four o'clock",
+     "o": [
+      "five o'clock",
+      "half past four"
+     ],
+     "e": "«It's four o'clock»: las cuatro."
+    },
+    {
+     "q": "What is the weather like?",
+     "a": "It's cold.",
+     "o": [
+      "It's hot.",
+      "It's sunny."
+     ],
+     "e": "«It's cold today»: hoy hace frío."
+    },
+    {
+     "q": "What does Tom drink?",
+     "a": "🥛",
+     "o": [
+      "☕",
+      "💧"
+     ],
+     "e": "«Can I have milk, please?»: leche."
+    },
+    {
+     "q": "What cake has Grandma got?",
+     "a": "🍓",
+     "o": [
+      "🍎",
+      "🍋"
+     ],
+     "e": "A strawberry cake: tarta de fresa."
+    },
+    {
+     "q": "Where is the cat?",
+     "a": "under the table",
+     "o": [
+      "on the table",
+      "in the garden"
+     ],
+     "e": "«She's under the table»: debajo de la mesa."
+    },
+    {
+     "q": "What is the cat doing?",
+     "a": "sleeping",
+     "o": [
+      "eating",
+      "running"
+     ],
+     "e": "«She's sleeping»: está durmiendo."
+    },
+    {
+     "t": "tf",
+     "q": "Tom likes tea.",
+     "a": false,
+     "e": "«No, I don't»: no le gusta el té."
+    },
+    {
+     "q": "¿Cómo pide Tom la leche con educación?",
+     "a": "Can I have milk, please?",
+     "o": [
+      "Milk!",
+      "I'm milk."
+     ],
+     "e": "«Please» quiere decir por favor.",
+     "wide": true
+    },
+    {
+     "q": "What does Tom say at the end?",
+     "a": "Thank you",
+     "o": [
+      "Goodbye",
+      "Sorry"
+     ],
+     "e": "«Thank you»: gracias."
+    }
+   ]
+  }
+ ]
+}
