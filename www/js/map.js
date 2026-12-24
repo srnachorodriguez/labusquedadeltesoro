@@ -156,7 +156,8 @@ function islandGroup(id) {
   const label = isTreasure ? T.treasurePlace : (isl.short || isl.name);
   const sub = isTreasure ? `${T.coinEmoji} ${pieces} ${pieces === 1 ? 'pieza' : 'piezas'}` : `🏆 ${st.won}/${st.total}`;
   const aria = isTreasure ? `${T.treasurePlace}: tus trofeos, medallas y amigos` : `${isl.name}: ${st.won} de ${st.total} niveles conquistados`;
-  const { hit } = LOCAL;
+  // Zona táctil: la general o la de su ficha (hit, en píxeles del mapa desde el centro de la isla)
+  const hit = p.hit ? { x: p.hit[0] / p.s, y: p.hit[1] / p.s, w: p.hit[2] / p.s, h: p.hit[3] / p.s } : LOCAL.hit;
   labels.push(ribbon(id, label, sub, done));
   return `<g class="isle${done ? ' done' : ''}${isTreasure ? ' tr' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="${esc(aria)}" transform="translate(${p.x} ${p.y}) scale(${p.s})">
     <rect class="hit" x="${hit.x}" y="${hit.y}" width="${hit.w}" height="${hit.h}" rx="60"/>

@@ -36,7 +36,7 @@
     }
   ],
   "map": {
-    "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; dock = desplazamiento del punto donde se para el dragón. labelScale y shipWidth ajustan el tamaño del cartel y del dragón. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 1º no se navega: el dragón vuela en arco de un sitio a otro.",
+    "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; hit = zona táctil propia, si la general no cubre el dibujo (x, y desde el centro, ancho y alto); dock = desplazamiento del punto donde se para el dragón. labelScale y shipWidth ajustan el tamaño del cartel y del dragón. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 1º no se navega: el dragón vuela en arco de un sitio a otro.",
     "ship": "img/map/dragon-{personaje}.webp",
     "shipRatio": 0.718,
     "layouts": {
@@ -84,6 +84,12 @@
             "dock": [
               460,
               130
+            ],
+            "hit": [
+              -290,
+              -350,
+              620,
+              900
             ]
           },
           "medio": {
@@ -110,6 +116,12 @@
             "dock": [
               -340,
               170
+            ],
+            "hit": [
+              -285,
+              -195,
+              540,
+              415
             ]
           }
         }
@@ -158,6 +170,12 @@
             "dock": [
               460,
               140
+            ],
+            "hit": [
+              -300,
+              -390,
+              650,
+              875
             ]
           },
           "medio": {
