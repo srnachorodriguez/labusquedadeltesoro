@@ -210,4 +210,6 @@ L.guarda({
   (zona("voc5", "Mirador de la Ropa", "🧣", "Clothes and what I'm wearing."), "ing-clo-1 ing-clo-2 ing-red-4"),
   (zona("voc1", "Parque del Tiempo Libre", "🪁", "Toys, food and what I'm doing."), "ing-toy-1 ing-foo-1 ing-act-1"),
   (zona("red", "Casa del Inglés", "🏡", "My home and where things are."), "ing-hou-1 ing-pre-1")],
+}, voz={
+ "len-orto-9": "Con letras formamos sílabas: eme y a, ma.\nCon sílabas formamos palabras: me, sa, mesa.\nCon palabras formamos oraciones: La mesa es grande.\nPara contar las sílabas, da una palmada con cada golpe de voz: ma, ri, po, sa, cuatro.",
 })

@@ -105,7 +105,8 @@
     "kind": "ficha",
     "title": "De los miles al millón",
     "emoji": "📘",
-    "text": "10 000: una decena de millar. 100 000: una centena de millar. 1 000 000: un millón.\nPara leerlos, haz grupos de tres cifras desde la derecha: 45 320 se lee «cuarenta y cinco mil trescientos veinte».\nCada cifra vale según su sitio: en 52 000, el 5 vale 50 000."
+    "text": "10 000: una decena de millar. 100 000: una centena de millar. 1 000 000: un millón.\nPara leerlos, haz grupos de tres cifras desde la derecha: 45 320 se lee «cuarenta y cinco mil trescientos veinte».\nCada cifra vale según su sitio: en 52 000, el 5 vale 50 000.",
+    "voz": "Diez mil es una decena de millar. Cien mil, una centena de millar. Y mil veces mil, un millón.\nPara leerlos, haz grupos de tres cifras desde la derecha. Por ejemplo: cuarenta y cinco mil trescientos veinte.\nCada cifra vale según su sitio: en cincuenta y dos mil, el cinco vale cincuenta mil."
    },
    "gen": [
     {
@@ -240,7 +241,8 @@
     "kind": "ficha",
     "title": "¿Qué va primero?",
     "emoji": "📘",
-    "text": "Primero, lo que está entre paréntesis.\nDespués, las multiplicaciones y divisiones.\nAl final, sumas y restas, de izquierda a derecha.\n3 + 2 × 4 = 3 + 8 = 11.\n(3 + 2) × 4 = 5 × 4 = 20."
+    "text": "Primero, lo que está entre paréntesis.\nDespués, las multiplicaciones y divisiones.\nAl final, sumas y restas, de izquierda a derecha.\n3 + 2 × 4 = 3 + 8 = 11.\n(3 + 2) × 4 = 5 × 4 = 20.",
+    "voz": "Primero, lo que está entre paréntesis.\nDespués, las multiplicaciones y divisiones.\nAl final, sumas y restas, de izquierda a derecha.\nPor ejemplo, tres más dos por cuatro: primero, dos por cuatro, ocho. Y tres más ocho, once.\nPero si tres más dos va entre paréntesis, primero son cinco. Y cinco por cuatro, veinte."
    },
    "gen": [
     {
@@ -498,7 +500,8 @@
     "kind": "ficha",
     "title": "Grados y transportador",
     "emoji": "📘",
-    "text": "Los ángulos se miden en grados (°) con el transportador.\nAgudo: menos de 90°. Recto: 90°. Obtuso: más de 90°. Llano: 180°.\nCuanto más se abren los lados, mayor es el ángulo."
+    "text": "Los ángulos se miden en grados (°) con el transportador.\nAgudo: menos de 90°. Recto: 90°. Obtuso: más de 90°. Llano: 180°.\nCuanto más se abren los lados, mayor es el ángulo.",
+    "voz": "Los ángulos se miden en grados con el transportador.\nAgudo: menos de noventa grados. Recto: noventa grados. Obtuso: más de noventa. Llano: ciento ochenta grados.\nCuanto más se abren los lados, mayor es el ángulo."
    },
    "gen": [
     {
@@ -651,7 +654,8 @@
     "kind": "ficha",
     "title": "Mira de izquierda a derecha",
     "emoji": "📘",
-    "text": "Gana el que tiene más cifras. Si tienen las mismas, compara desde la izquierda.\nPara redondear, mira la cifra que va a la derecha: menos de 5, se queda; 5 o más, sube.\n47 800 al millar: 48 000."
+    "text": "Gana el que tiene más cifras. Si tienen las mismas, compara desde la izquierda.\nPara redondear, mira la cifra que va a la derecha: menos de 5, se queda; 5 o más, sube.\n47 800 al millar: 48 000.",
+    "voz": "Gana el que tiene más cifras. Si tienen las mismas, compara desde la izquierda.\nPara redondear, mira la cifra que va a la derecha: menos de cinco, se queda; cinco o más, sube.\nPor ejemplo, cuarenta y siete mil ochocientos, redondeado al millar, es cuarenta y ocho mil."
    },
    "gen": [
     {
@@ -840,7 +844,8 @@
     "kind": "ficha",
     "title": "Trucos para multiplicar",
     "emoji": "📘",
-    "text": "Conmutativa: el orden no importa. 4 × 7 = 7 × 4.\nAsociativa: puedes agrupar como quieras. (2 × 5) × 8 = 2 × (5 × 8).\nPara multiplicar por 10, 100 o 1000, añade 1, 2 o 3 ceros.\nPara 30 × 20: 3 × 2 = 6 y dos ceros: 600."
+    "text": "Conmutativa: el orden no importa. 4 × 7 = 7 × 4.\nAsociativa: puedes agrupar como quieras. (2 × 5) × 8 = 2 × (5 × 8).\nPara multiplicar por 10, 100 o 1000, añade 1, 2 o 3 ceros.\nPara 30 × 20: 3 × 2 = 6 y dos ceros: 600.",
+    "voz": "Conmutativa: el orden no importa. Cuatro por siete es lo mismo que siete por cuatro.\nAsociativa: puedes agrupar como quieras. Dos por cinco, y luego por ocho, es lo mismo que cinco por ocho, y luego por dos.\nPara multiplicar por diez, por cien o por mil, añade uno, dos o tres ceros.\nPara treinta por veinte: tres por dos, seis, y dos ceros. Seiscientos."
    },
    "gen": [
     {
@@ -1127,7 +1132,8 @@
     "kind": "ficha",
     "title": "Divisor de dos cifras",
     "emoji": "📘",
-    "text": "Para 96 : 24 busca cuántas veces cabe el 24 en el 96.\nTruco: tapa la última cifra. 9 : 2 son 4. Prueba: 24 × 4 = 96.\nSi te pasas, baja uno.\nPara dividir entre 10, 100 o 1000, quita ceros: 4500 : 100 = 45."
+    "text": "Para 96 : 24 busca cuántas veces cabe el 24 en el 96.\nTruco: tapa la última cifra. 9 : 2 son 4. Prueba: 24 × 4 = 96.\nSi te pasas, baja uno.\nPara dividir entre 10, 100 o 1000, quita ceros: 4500 : 100 = 45.",
+    "voz": "Para dividir noventa y seis entre veinticuatro, busca cuántas veces cabe el veinticuatro en el noventa y seis.\nTruco: tapa la última cifra. Nueve entre dos son cuatro. Prueba: veinticuatro por cuatro, noventa y seis.\nSi te pasas, baja uno.\nPara dividir entre diez, cien o mil, quita ceros. Cuatro mil quinientos entre cien son cuarenta y cinco."
    },
    "gen": [
     {
@@ -1450,7 +1456,8 @@
     "kind": "ficha",
     "title": "¿Cuánto ocupa por dentro?",
     "emoji": "📘",
-    "text": "El área es lo que ocupa una figura por dentro. Se mide en cuadraditos o en centímetros cuadrados (cm²).\nÁrea del rectángulo: base × altura.\nÁrea del cuadrado: lado × lado.\nNo es lo mismo que el perímetro, que es la vuelta por fuera."
+    "text": "El área es lo que ocupa una figura por dentro. Se mide en cuadraditos o en centímetros cuadrados (cm²).\nÁrea del rectángulo: base × altura.\nÁrea del cuadrado: lado × lado.\nNo es lo mismo que el perímetro, que es la vuelta por fuera.",
+    "voz": "El área es lo que ocupa una figura por dentro. Se mide en cuadraditos o en centímetros cuadrados.\nÁrea del rectángulo: base por altura.\nÁrea del cuadrado: lado por lado.\nNo es lo mismo que el perímetro, que es la vuelta por fuera."
    },
    "gen": [
     {
@@ -1887,7 +1894,8 @@
     "kind": "ficha",
     "title": "Partes más pequeñas que uno",
     "emoji": "📘",
-    "text": "Si partes la unidad en 10 partes, cada una es una décima: 0,1.\nSi la partes en 100, cada una es una centésima: 0,01.\nEn 3,25 hay 3 unidades, 2 décimas y 5 centésimas.\nLa coma separa la parte entera de la decimal."
+    "text": "Si partes la unidad en 10 partes, cada una es una décima: 0,1.\nSi la partes en 100, cada una es una centésima: 0,01.\nEn 3,25 hay 3 unidades, 2 décimas y 5 centésimas.\nLa coma separa la parte entera de la decimal.",
+    "voz": "Si partes la unidad en diez partes, cada una es una décima. Se escribe cero coma uno.\nSi la partes en cien, cada una es una centésima. Se escribe cero coma cero uno.\nEn tres coma veinticinco hay tres unidades, dos décimas y cinco centésimas.\nLa coma separa la parte entera de la decimal."
    },
    "gen": [
     {
@@ -1946,7 +1954,8 @@
     "kind": "ficha",
     "title": "¿Cuál es mayor?",
     "emoji": "📘",
-    "text": "Primero compara la parte entera.\nSi es igual, compara las décimas y después las centésimas.\n2,5 es mayor que 2,35, porque 5 décimas son más que 3.\n2,5 y 2,50 son el mismo número."
+    "text": "Primero compara la parte entera.\nSi es igual, compara las décimas y después las centésimas.\n2,5 es mayor que 2,35, porque 5 décimas son más que 3.\n2,5 y 2,50 son el mismo número.",
+    "voz": "Primero compara la parte entera.\nSi es igual, compara las décimas y después las centésimas.\nDos coma cinco es mayor que dos coma treinta y cinco, porque cinco décimas son más que tres.\nDos coma cinco y dos coma cincuenta son el mismo número."
    },
    "gen": [
     {
@@ -1997,7 +2006,8 @@
     "kind": "ficha",
     "title": "La coma debajo de la coma",
     "emoji": "📘",
-    "text": "Coloca los números con las comas en la misma columna.\nSi faltan cifras, puedes poner ceros: 4,5 = 4,50.\nSuma o resta como siempre y baja la coma a su sitio."
+    "text": "Coloca los números con las comas en la misma columna.\nSi faltan cifras, puedes poner ceros: 4,5 = 4,50.\nSuma o resta como siempre y baja la coma a su sitio.",
+    "voz": "Coloca los números con las comas en la misma columna.\nSi faltan cifras, puedes poner ceros: cuatro coma cinco es igual que cuatro coma cincuenta.\nSuma o resta como siempre y baja la coma a su sitio."
    },
    "gen": [
     {
@@ -2034,7 +2044,8 @@
     "kind": "ficha",
     "title": "Multiplica y pon la coma",
     "emoji": "📘",
-    "text": "Multiplica como si no hubiera coma.\nDespués cuenta las cifras decimales y pon la coma: 2,4 × 3 = 7,2.\nPara multiplicar por 10, la coma se mueve un lugar a la derecha: 3,45 × 10 = 34,5."
+    "text": "Multiplica como si no hubiera coma.\nDespués cuenta las cifras decimales y pon la coma: 2,4 × 3 = 7,2.\nPara multiplicar por 10, la coma se mueve un lugar a la derecha: 3,45 × 10 = 34,5.",
+    "voz": "Multiplica como si no hubiera coma.\nDespués cuenta las cifras decimales y pon la coma: dos coma cuatro por tres son siete coma dos.\nPara multiplicar por diez, la coma se mueve un lugar a la derecha: tres coma cuarenta y cinco por diez son treinta y cuatro coma cinco."
    },
    "gen": [
     {
@@ -2728,7 +2739,8 @@
     "kind": "ficha",
     "title": "Horas, minutos y segundos",
     "emoji": "📘",
-    "text": "1 hora son 60 minutos. 1 minuto son 60 segundos. 1 día son 24 horas.\nPara saber cuánto dura algo, cuenta desde que empieza hasta que acaba.\nDe 5:40 a 6:00 van 20 minutos; de 6:00 a 6:15, otros 15. En total, 35."
+    "text": "1 hora son 60 minutos. 1 minuto son 60 segundos. 1 día son 24 horas.\nPara saber cuánto dura algo, cuenta desde que empieza hasta que acaba.\nDe 5:40 a 6:00 van 20 minutos; de 6:00 a 6:15, otros 15. En total, 35.",
+    "voz": "Una hora son sesenta minutos. Un minuto son sesenta segundos. Un día son veinticuatro horas.\nPara saber cuánto dura algo, cuenta desde que empieza hasta que acaba.\nDe las seis menos veinte a las seis van veinte minutos. De las seis a las seis y cuarto, otros quince. En total, treinta y cinco."
    },
    "items": [
     {

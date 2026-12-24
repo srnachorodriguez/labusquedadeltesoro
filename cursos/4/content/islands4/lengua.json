@@ -5173,7 +5173,8 @@
     "kind": "ficha",
     "title": "Escribir más corto",
     "emoji": "📘",
-    "text": "Las abreviaturas acortan una palabra y llevan punto: Sr. (señor), pág. (página), C/ (calle).\nLas siglas se forman con la primera letra de varias palabras y no llevan puntos: ONU (Organización de las Naciones Unidas).\nLos símbolos, como km o kg, no llevan punto."
+    "text": "Las abreviaturas acortan una palabra y llevan punto: Sr. (señor), pág. (página), C/ (calle).\nLas siglas se forman con la primera letra de varias palabras y no llevan puntos: ONU (Organización de las Naciones Unidas).\nLos símbolos, como km o kg, no llevan punto.",
+    "voz": "Las abreviaturas acortan una palabra y llevan punto. Por ejemplo, las de señor, página y calle.\nLas siglas se forman con la primera letra de varias palabras y no llevan puntos. La ONU es la Organización de las Naciones Unidas.\nLos símbolos, como el de kilómetro o el de kilo, no llevan punto."
    },
    "items": [
     {
