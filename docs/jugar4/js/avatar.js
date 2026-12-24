@@ -8,6 +8,8 @@ export const avatarCfg = (cfg = save.profile?.avatar) => {
   const c = { ...C.avatar.default, ...(cfg || {}) };
   return { pirate: pick('pirates', c.pirate).id, frame: pick('frames', c.frame).id, pet: pick('pets', c.pet).id };
 };
+/** Dibujo del transporte del mapa. Si su nombre lleva {personaje}, va montado el que ha elegido el niño. */
+export const shipImg = () => (C.manifest.map.ship || '').replace('{personaje}', avatarCfg().pirate);
 const esc = s => String(s).replace(/"/g, '&quot;');
 
 /** Retrato redondo (cara + marco de premio + compañero). Ocupa todo su contenedor. */
@@ -20,16 +22,19 @@ export function avatarSvg(cfg, { pet = true } = {}) {
 }
 
 /** Pirata de cuerpo entero con su compañero. El loro se posa en el hombro: cada pirata trae en avatar.json
- *  el tamaño de su imagen y el punto del hombro, y la caja .pfull tiene justo la forma de la imagen. */
+ *  el tamaño de su imagen y el punto del hombro, y la caja .pfull tiene justo la forma de la imagen.
+ *  En los demás cursos, los compañeros que se posan llevan sus medidas en avatar.json («posa») y miran hacia la izquierda:
+ *  en el hombro izquierdo del dibujo se les da la vuelta para que miren a la cara. */
 const LORO = { w: .27, ratio: 324 / 300, footX: .4, footY: .88 }; // dónde tiene las patas el loro dentro de su imagen
 export function pirateFull(cfg) {
   const c = avatarCfg(cfg);
   const p = pick('pirates', c.pirate), q = pick('pets', c.pet);
   const [iw, ih] = p.size || [440, 740], [sx, sy] = p.shoulder || [110, 300];
   let petStyle = '';
-  if (q.id === 'loro') {
-    const pw = LORO.w * iw, ph = pw * LORO.ratio;
-    petStyle = ` style="width:${LORO.w * 100}%;left:${((sx - LORO.footX * pw) / iw * 100).toFixed(2)}%;top:${((sy - LORO.footY * ph) / ih * 100).toFixed(2)}%"`;
+  const L = q.posa || (q.id === 'loro' && LORO);
+  if (L) {
+    const pw = L.w * iw, ph = pw * L.ratio, gira = q.posa && sx < iw / 2, footX = gira ? 1 - L.footX : L.footX;
+    petStyle = ` style="width:${L.w * 100}%;left:${((sx - footX * pw) / iw * 100).toFixed(2)}%;top:${((sy - L.footY * ph) / ih * 100).toFixed(2)}%${gira ? ';transform:scaleX(-1)' : ''}"`;
   }
   return `<span class="pfull" style="aspect-ratio:${iw}/${ih}"><img class="pf-body" src="${esc(p.img)}" alt="" draggable="false">` +
     (q.img ? `<img class="pf-pet pet-${q.id}"${petStyle} src="${esc(q.img)}" alt="" draggable="false">` : '') + '</span>';

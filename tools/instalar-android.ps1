@@ -187,7 +187,7 @@ if (-not $SoloInstalar) {
   Copy-Item $apk "dist\$NombreApk" -Force
   $mb = [math]::Round((Get-Item $apk).Length / 1MB, 1)
   Ok "APK listo (curso $Curso): dist\$NombreApk ($mb MB)"
-  # Copia para la web de descarga (carpeta docs): súbela con la web cuando quieras publicar esta versión
+  # Copia en docs para probar la web en el ordenador. No se sube con git: el APK se publica en GitHub Releases
   Copy-Item $apk "docs\$NombreApk" -Force
 } elseif (-not (Test-Path $apk)) { Fallo "Aun no hay ningun APK compilado: lanza el script sin -SoloInstalar." }
 

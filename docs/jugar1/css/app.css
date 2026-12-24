@@ -462,6 +462,7 @@ button.chip:active{transform:scale(.95);box-shadow:inset 0 2px 3px rgba(0,0,0,.2
 .pinpad button{font-size:28px;min-height:64px}
 .linkbtn{background:none;border:0;box-shadow:none;color:var(--ink2);text-decoration:underline;font-size:16px;min-height:44px}
 .linkbtn:active{transform:none;box-shadow:none}
+.correos{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .donate{display:grid;gap:10px;justify-items:center;margin:6px 0;padding:12px;border:2px dashed var(--parch-line);border-radius:18px;width:100%}
 .paypal{background:linear-gradient(#ffd85c,#ffc439);border-color:#d9a400;color:#253b80;box-shadow:inset 0 3px 0 rgba(255,255,255,.5),0 5px 0 #a87e00;font:700 20px Nunito,sans-serif;gap:0}
 .paypal b{font-style:italic;font-weight:800;color:#253b80}.paypal .pal{color:#179bd7;margin-right:6px}

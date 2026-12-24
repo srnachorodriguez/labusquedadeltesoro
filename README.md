@@ -133,7 +133,7 @@ Con el móvil conectado por USB y la **Depuración USB** activada (Ajustes → I
 powershell -ExecutionPolicy Bypass -File tools\instalar-android.ps1
 ```
 
-El script busca solo Node 24, el Android SDK (`ANDROID_HOME` o `%LOCALAPPDATA%\Android\Sdk`) y un JDK 21 (el de Android Studio vale), valida el contenido, hace `cap sync`, compila con Gradle una versión firmada con tu clave propia, deja una copia en `dist\la-busqueda-del-tesoro.apk` y otra en `docs\` (para la web), la instala con `adb` y abre la app. Cada instalación **desinstala la versión anterior y borra sus datos**, para probar siempre desde la bienvenida. La primera vez crea la clave en la carpeta `La Busqueda del Tesoro - clave`, al lado de la del proyecto, con su contraseña al lado: **guarda una copia de esa carpeta**, porque sin ella las nuevas versiones no se instalan encima de las anteriores. Opciones: `-ConservarDatos` (mantiene la partida), `-SoloCompilar`, `-Limpio`, `-Dispositivo <serial>`, `-SinAbrir`.
+El script busca solo Node 24, el Android SDK (`ANDROID_HOME` o `%LOCALAPPDATA%\Android\Sdk`) y un JDK 21 (el de Android Studio vale), valida el contenido, hace `cap sync`, compila con Gradle una versión firmada con tu clave propia, deja una copia en `dist\la-busqueda-del-tesoro.apk` y otra en `docs\` (que git no sube), la instala con `adb` y abre la app. Cada instalación **desinstala la versión anterior y borra sus datos**, para probar siempre desde la bienvenida. La primera vez crea la clave en la carpeta `La Busqueda del Tesoro - clave`, al lado de la del proyecto, con su contraseña al lado: **guarda una copia de esa carpeta**, porque sin ella las nuevas versiones no se instalan encima de las anteriores. Opciones: `-ConservarDatos` (mantiene la partida), `-SoloCompilar`, `-Limpio`, `-Dispositivo <serial>`, `-SinAbrir`.
 
 ## Actualizaciones
 
@@ -141,7 +141,7 @@ Todas las versiones se firman con la **misma clave propia** (carpeta `La Busqued
 
 ## La web
 
-La carpeta `docs/` es la web pública, publicada con GitHub Pages desde la rama `main` en **https://labusquedadeltesoro.com** (con HTTPS). Tiene la portada con capturas y descarga del APK, la guía de instalación, preguntas frecuentes, el donativo, la política de privacidad (`privacidad.html`) y `amigo.html`, la página que abren los enlaces de «Compartir mi tesoro» por WhatsApp. Al compartir la web se muestra una vista previa con el mapa de islas (`img/compartir-islas.jpg`). El script de Windows copia cada APK nuevo a `docs/la-busqueda-del-tesoro.apk`; para publicarlo basta con subir el cambio a GitHub. Más detalles en `docs/LEEME.md`.
+La carpeta `docs/` es la web pública, publicada con GitHub Pages desde la rama `main` en **https://labusquedadeltesoro.com** (con HTTPS). Tiene la portada con capturas y descarga del APK, la guía de instalación, preguntas frecuentes, el donativo, la política de privacidad (`privacidad.html`) y `amigo.html`, la página que abren los enlaces de «Compartir mi tesoro» por WhatsApp. Al compartir la web se muestra una vista previa con el mapa de islas (`img/compartir-islas.jpg`). Los APK se publican en GitHub Releases, con su enlace en `apkUrl` de `cursos/N/curso.json`. Más detalles en `docs/LEEME.md`.
 
 ## Versión para iPhone y iPad (web instalable)
 

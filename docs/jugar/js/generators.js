@@ -138,7 +138,7 @@ export const GEN = {
     const h = rand(1, 12);
     const m = { oclock: 0, half: 30, quarter: 15, quarterto: 45, five: rand(1, 11) * 5 }[mode];
     const a = timeWords(h, m);
-    const alt = uniq([timeWords(h % 12 + 1, m), timeWords(h, (m + 30) % 60), timeWords((h + 5) % 12 + 1, m), timeWords(h, m === 15 ? 45 : 15)]).filter(x => x !== a);
+    const alt = uniq([timeWords(h % 12 + 1, m), timeWords(h, (m + 30) % 60), timeWords((h + 5) % 12 + 1, m), timeWords(h, m === 15 ? 45 : 15)]).filter(x => x !== a && !(p.facil && /cuarto/.test(x)));
     return { t: 'clock', q: '¿Qué hora marca el reloj?', h, m, a, o: shuffle(alt).slice(0, 2), wide: true, e: `La aguja corta (horas) señala el ${m > 30 ? (h % 12) + 1 : h} y la larga (minutos) ${m === 0 ? 'el 12' : m === 30 ? 'el 6' : m === 15 ? 'el 3' : m === 45 ? 'el 9' : 'el ' + m / 5}. ${a}.` };
   },
   /** Poner el reloj en hora moviendo las agujas. { modes } como en «clock» */
@@ -371,8 +371,152 @@ Object.assign(GEN, {
   }
 });
 
+// ---------- 1º de Primaria ----------
+// En 1º las preguntas se oyen: «say» es lo que se dice cuando no coincide con lo que se ve. Los dibujos que se nombran van en NOMBRES.
+export const NOMBRES = {
+  '🍎': 'manzana', '🍌': 'plátano', '🍓': 'fresa', '🍊': 'naranja', '🐶': 'perro', '🐱': 'gato', '🐰': 'conejo', '🐟': 'pez', '⚽': 'fútbol', '🏀': 'baloncesto', '🚲': 'bici', '🎾': 'tenis',
+  '🐭': 'ratón', '🦊': 'zorro', '🐸': 'rana', '🐵': 'mono', '🐷': 'cerdo', '🐔': 'gallina', '🔴': 'círculo rojo', '🔵': 'círculo azul', '⭐': 'estrella', '🌙': 'luna', '❤️': 'corazón', '🔺': 'triángulo rojo', '🌸': 'flor', '☀️': 'sol', '🔷': 'rombo azul', '🎈': 'globo'
+};
+const CONTAR = ['🍎', '⭐', '🐟', '🎈', '🌸', '🐶', '🍓', '🐸'];
+const LAPIZ = '#1b2a38';
+/** Dibujos en filas de 5. «fuera»: cuántos del final van tachados. */
+function filas(list, fuera = 0) {
+  const rows = Math.ceil(list.length / 5), cols = Math.min(5, list.length), w = cols * 40;
+  return `<svg viewBox="0 0 ${Math.max(w, 120)} ${rows * 42 + 4}">${list.map((e, i) => {
+    const x = (Math.max(w, 120) - w) / 2 + (i % 5) * 40 + 20, y = Math.floor(i / 5) * 42 + 22;
+    return `<text x="${x}" y="${y + 11}" font-size="31" text-anchor="middle"${i >= list.length - fuera ? ' opacity=".45"' : ''}>${e}</text>${i >= list.length - fuera ? `<path d="M${x - 15} ${y - 15}L${x + 15} ${y + 15}M${x + 15} ${y - 15}L${x - 15} ${y + 15}" stroke="#d92626" stroke-width="5" stroke-linecap="round"/>` : ''}`;
+  }).join('')}</svg>`;
+}
+/** Barras de diez y cuadraditos sueltos. */
+function bloques(n) {
+  const d = Math.floor(n / 10), u = n % 10, W = Math.max(110, d * 22 + (u ? 14 + Math.ceil(u / 5) * 22 : 0));
+  let out = '';
+  const x0 = (W - (d * 22 + (u ? 14 + Math.ceil(u / 5) * 22 : 0))) / 2;
+  for (let i = 0; i < d; i++) for (let k = 0; k < 10; k++) out += `<rect x="${x0 + i * 22}" y="${k * 15 + 3}" width="17" height="15" fill="#3f8ae0" stroke="${LAPIZ}" stroke-width="1.6"/>`;
+  for (let i = 0; i < u; i++) out += `<rect x="${x0 + d * 22 + 12 + Math.floor(i / 5) * 22}" y="${136 - (i % 5) * 19}" width="16" height="16" rx="2" fill="#f2b705" stroke="${LAPIZ}" stroke-width="1.6"/>`;
+  return `<svg viewBox="0 0 ${W} 158">${out}</svg>`;
+}
+const opciones1 = (a, lo, hi, n = 2) => { const s = new Set(); let g = 0; while (s.size < n && g++ < 200) { const x = a + rand(1, 3) * (Math.random() < .5 ? -1 : 1); if (x >= lo && x <= hi && x !== a) s.add(x); } return [...s].map(String); };
+const FIG = {
+  'círculo': c => `<circle cx="100" cy="100" r="72" fill="${c}" stroke="${LAPIZ}" stroke-width="6"/>`,
+  'cuadrado': c => `<path d="M36 36H164V164H36Z" fill="${c}" stroke="${LAPIZ}" stroke-width="6" stroke-linejoin="round"/>`,
+  'triángulo': c => `<path d="M100 28L176 162H24Z" fill="${c}" stroke="${LAPIZ}" stroke-width="6" stroke-linejoin="round"/>`,
+  'rectángulo': c => `<path d="M14 58H186V142H14Z" fill="${c}" stroke="${LAPIZ}" stroke-width="6" stroke-linejoin="round"/>`
+};
+const LADOS_1 = { 'círculo': 'es redondo y no tiene lados', 'cuadrado': 'tiene 4 lados iguales', 'triángulo': 'tiene 3 lados', 'rectángulo': 'tiene 4 lados, dos largos y dos cortos' };
+/** Mitad izquierda de figuras con eje de simetría en x = 100. */
+const MEDIAS = [
+  'M100 60C84 26 30 30 30 78C30 116 70 142 100 170', 'M100 24L30 88H48V170H100', 'M100 22L80 74L26 78L68 112L54 166L100 136', 'M100 40C60 14 18 40 34 82C10 100 30 158 100 128', 'M100 26L58 78H78L42 126H86V172H100'];
+const espejo = d => `<path d="${d}" transform="matrix(-1 0 0 1 200 0)"/>`;
+const mitad = (d, c, der) => `<svg viewBox="${der ? '94 10 106 172' : '0 10 106 172'}"><g fill="${c}" stroke="${LAPIZ}" stroke-width="6" stroke-linejoin="round">${der ? espejo(d) : `<path d="${d}"/>`}</g><path d="M100 14V178" stroke="#d92626" stroke-width="4" stroke-dasharray="8 7"/></svg>`;
+const sinRepetir = a => { let last = null; return () => { let x, g = 0; do { x = pick(a); } while (x === last && g++ < 9); last = x; return x; }; };
+const otraMedia = sinRepetir(MEDIAS);
+
+Object.assign(GEN, {
+  /** Contar dibujos. { min, max } */
+  contar(p) {
+    const n = rand(p.min ?? 1, p.max ?? 10), q = '¿Cuántos hay?', e = `Hay ${n}.`, picSvg = filas(Array(n).fill(pick(CONTAR)));
+    return Math.random() < .5 ? { t: 'num', q, picSvg, a: n, e } : { t: 'mc', q, picSvg, a: String(n), o: opciones1(n, 0, p.max ?? 10), e };
+  },
+  /** Se oye un número y se toca su cifra. */
+  oyenum(p) {
+    const lo = p.min ?? 0, hi = p.max ?? 99, n = rand(lo, hi), rev = Number(String(n).split('').reverse().join(''));
+    const o = uniq([rev, n + 10, n - 10, n + 1, n - 1].filter(x => x !== n && x >= Math.min(lo, 1) && x <= hi)).slice(0, 2);
+    return { t: 'mc', q: 'Escucha y toca el número.', say: `Toca el número: ${n}`, mudo: true, a: String(n), o: (o.length < 2 ? opciones1(n, lo, hi) : o.map(String)), e: `Es el ${n}.` };
+  },
+  /** Amigos del 10. */
+  amigos() {
+    const a = rand(1, 9);
+    return { t: 'num', q: '¿Cuánto falta para llegar a 10?', show: `${a} + ? = 10`, say: `Tienes ${a}. ¿Cuánto falta para llegar a: 10`, a: 10 - a, e: `${a} + ${10 - a} = 10.` };
+  },
+  /** Leer un número con barras de diez y cuadraditos. */
+  bloques(p) {
+    const n = rand(p.min ?? 11, p.max ?? 59), d = Math.floor(n / 10), u = n % 10, picSvg = bloques(n), q = '¿Qué número es?';
+    const e = `${d} ${d === 1 ? 'decena' : 'decenas'} y ${u} ${u === 1 ? 'unidad' : 'unidades'}: ${n}.`;
+    return Math.random() < .5 ? { t: 'num', q, picSvg, a: n, e } : { t: 'mc', q, picSvg, a: String(n), o: opciones1(n, 10, 99), e };
+  },
+  /** Decenas y unidades. */
+  du(p) {
+    const n = rand(p.min ?? 20, p.max ?? 99), d = Math.floor(n / 10), u = n % 10, U = u === 1 ? 'unidad' : 'unidades', e = `El ${n} tiene ${d} decenas y ${u} ${U}.`;
+    if (Math.random() < .5) return { t: 'num', q: '¿Qué número es?', show: `${d} decenas y ${u} ${U}`, small: true, say: `¿Qué número es? ${d} decenas y ${u} ${U}`, a: n, e };
+    const k = pick(['decenas', 'unidades']), a = k === 'decenas' ? d : u;
+    return { t: 'mc', q: `¿Cuántas ${k} tiene el ${n}?`, show: String(n), say: `¿Cuántas ${k} tiene el ${n}`, a: String(a), o: uniq([d, u, d + 1, u + 2].filter(x => x !== a)).slice(0, 2).map(String), e };
+  },
+  /** Quién va en cada puesto de una fila. */
+  fila() {
+    const f = shuffle(['🐶', '🐱', '🐰', '🐭', '🦊', '🐸', '🐵', '🐷', '🐔']).slice(0, 5), i = rand(0, 4), P = ['primer', 'segundo', 'tercer', 'cuarto', 'quinto'][i];
+    return { t: 'mc', q: `¿Quién va en ${P} lugar?`, picSvg: `<svg viewBox="0 0 250 50"><text x="22" y="37" font-size="32" text-anchor="middle">🏁</text>${f.map((x, k) => `<text x="${66 + k * 41}" y="37" font-size="32" text-anchor="middle">${x}</text>`).join('')}</svg>`, ancho: true, a: f[i], o: shuffle(f.filter(x => x !== f[i])).slice(0, 2), e: `${i ? 'Cuenta desde la bandera' : 'Es el que está junto a la bandera'}: ${f[i]}.` };
+  },
+  /** Suma con dibujos, hasta 10. */
+  sumadib() {
+    const a = rand(1, 8), b = rand(1, 10 - a), [x, y] = shuffle(CONTAR);
+    return { t: 'num', q: '¿Cuántos hay en total?', picSvg: filas([...Array(a).fill(x), ...Array(b).fill(y)]), show: `${a} + ${b}`, say: `¿Cuánto es ${a} + ${b}`, a: a + b, e: `${a} + ${b} = ${a + b}.` };
+  },
+  /** Resta con dibujos tachados, hasta 10. */
+  restadib() {
+    const a = rand(2, 10), b = rand(1, a - 1);
+    return { t: 'num', q: '¿Cuántos quedan?', picSvg: filas(Array(a).fill(pick(CONTAR)), b), show: `${a} − ${b}`, say: `¿Cuánto es ${a} − ${b}`, a: a - b, e: `${a} − ${b} = ${a - b}.` };
+  },
+  /** Sumar y restar decenas enteras. */
+  decenas() {
+    const x = rand(1, 8), y = rand(1, 9 - x), mas = Math.random() < .5, [a, b, r] = mas ? [x, y, x + y] : [x + y, y, x], s = mas ? '+' : '−';
+    return { t: 'num', q: '¿Cuánto es?', show: `${a * 10} ${s} ${b * 10}`, say: `¿Cuánto es ${a * 10} ${s} ${b * 10}`, a: r * 10, e: `${a} ${s} ${b} = ${r}. Así que ${a * 10} ${s} ${b * 10} = ${r * 10}.` };
+  },
+  /** El sumando que falta, hasta 10. */
+  huecosuma() {
+    const c = rand(3, 10), a = rand(1, c - 1), b = c - a, primero = Math.random() < .3;
+    return { t: 'num', q: '¿Qué número falta?', show: primero ? `? + ${a} = ${c}` : `${a} + ? = ${c}`, say: `Tienes ${a}. ¿Cuánto falta para llegar a: ${c}`, a: b, e: `${primero ? `${b} + ${a}` : `${a} + ${b}`} = ${c}.` };
+  },
+  /** Contar euros enteros. { values, maxCoins } */
+  monedas(p) {
+    const c = Array.from({ length: rand(2, p.maxCoins ?? 3) }, () => pick(p.values || [100, 200])).sort((a, b) => b - a), n = c.reduce((x, y) => x + y, 0) / 100;
+    return { t: 'coins', q: '¿Cuánto dinero hay?', coins: c, a: `${n} €`, o: opciones1(n, 1, 40).map(x => `${x} €`), e: `${c.map(x => x / 100).join(' + ')} = ${n} €.` };
+  },
+  /** Círculo, cuadrado, triángulo y rectángulo. */
+  figura() {
+    const k = pick(Object.keys(FIG)), c = pick(COLORS), fig = (n, col) => `<svg viewBox="0 0 200 200">${FIG[n](col)}</svg>`, e = `El ${k} ${LADOS_1[k]}.`, otras = shuffle(Object.keys(FIG).filter(x => x !== k)), m = Math.random();
+    if (m < .45) return { t: 'mc', q: '¿Qué figura es?', picSvg: fig(k, c), a: k, o: otras.slice(0, 2), e };
+    if (m < .8) return { t: 'mc', q: `Toca el ${k}.`, a: fig(k, c), o: otras.slice(0, 2).map(x => fig(x, c)), e };
+    const f = k === 'círculo' ? 'triángulo' : k;
+    return { t: 'num', q: `¿Cuántos lados tiene el ${f}?`, picSvg: fig(f, c), a: f === 'triángulo' ? 3 : 4, e: `El ${f} ${LADOS_1[f]}.` };
+  },
+  /** Seguir una serie de dibujos. */
+  patron() {
+    const [a, b, c] = shuffle(['🔴', '🔵', '⭐', '🌙', '❤️', '🔺', '🌸', '☀️', '🔷']), M = pick([[a, b], [a, b], [a, a, b], [a, b, b], [a, b, c]]), n = M.length === 2 ? rand(4, 5) : rand(5, 7);
+    const s = Array.from({ length: n + 1 }, (_, i) => M[i % M.length]), W = (n + 1) * 40;
+    return { t: 'mc', q: '¿Qué dibujo sigue?', ancho: true, picSvg: `<svg viewBox="0 0 ${W} 50">${s.slice(0, n).map((x, i) => `<text x="${20 + i * 40}" y="36" font-size="30" text-anchor="middle">${x}</text>`).join('')}<rect x="${n * 40 + 3}" y="6" width="34" height="38" rx="8" fill="none" stroke="#d92626" stroke-width="3" stroke-dasharray="5 4"/></svg>`, a: s[n], o: [a, b, c].filter(x => x !== s[n]), e: `Se repite: ${M.join(', ')}. Sigue: ${s[n]}.` };
+  },
+  /** Simetría: elegir la mitad que falta o decir si la línea parte la figura en dos mitades iguales. */
+  simetria() {
+    const d = otraMedia(), c = pick(COLORS);
+    if (Math.random() < .5) return { t: 'mc', q: '¿Cuál es la otra mitad?', picSvg: mitad(d, c), a: mitad(d, c, true), o: shuffle(MEDIAS.filter(x => x !== d)).slice(0, 2).map(x => mitad(x, c, true)), e: 'Es igual que la primera, como en un espejo.' };
+    const si = Math.random() < .5, x = si ? 100 : pick([62, 138]);
+    return { t: 'tf', q: '¿La línea parte el dibujo en dos mitades iguales?', picSvg: `<svg viewBox="0 0 200 190"><g fill="${c}" stroke="${c}" stroke-width="5" stroke-linejoin="round"><path d="${d}Z"/>${espejo(`${d}Z`)}</g><path d="M${x} 6V186" stroke="${LAPIZ}" stroke-width="5" stroke-dasharray="10 8"/></svg>`, a: si, e: si ? 'Los dos lados son iguales.' : 'Un lado es más grande que el otro.' };
+  },
+  /** Gráfico de dibujos: cada dibujo es un voto. */
+  grafico() {
+    const L = pick([['🍎', '🍌', '🍓'], ['🐶', '🐱', '🐰'], ['⚽', '🏀', '🚲']]);
+    let v; do { v = L.map(() => rand(1, 6)); } while (new Set(v).size < 3);
+    const picSvg = `<svg viewBox="0 0 250 132">${L.map((x, i) => `<rect x="2" y="${i * 44 + 2}" width="38" height="40" rx="8" fill="#ffe9b0" stroke="${LAPIZ}" stroke-width="2"/><text x="21" y="${i * 44 + 32}" font-size="25" text-anchor="middle">${x}</text>${Array.from({ length: v[i] }, (_, k) => `<text x="${62 + k * 34}" y="${i * 44 + 32}" font-size="27" text-anchor="middle">${x}</text>`).join('')}`).join('')}<path d="M44 0V132" stroke="${LAPIZ}" stroke-width="3"/></svg>`;
+    const i = rand(0, 2), k = pick(['lee', 'lee', 'max', 'min', 'total']), hi = L[v.indexOf(Math.max(...v))], lo = L[v.indexOf(Math.min(...v))], g = { ancho: true, picSvg };
+    if (k === 'lee') return { t: 'num', q: `¿Cuántos votos tiene ${L[i]}?`, ...g, a: v[i], e: `Tiene ${v[i]} ${v[i] === 1 ? 'voto' : 'votos'}.` };
+    if (k === 'total') return { t: 'num', q: '¿Cuántos votos hay en total?', ...g, a: v[0] + v[1] + v[2], e: `${v.join(' + ')} = ${v[0] + v[1] + v[2]}.` };
+    return { t: 'mc', q: k === 'max' ? '¿Cuál tiene más votos?' : '¿Cuál tiene menos votos?', ...g, a: k === 'max' ? hi : lo, o: L.filter(x => x !== (k === 'max' ? hi : lo)), e: k === 'max' ? 'Es la fila más larga.' : 'Es la fila más corta.' };
+  },
+  /** Contar solo un tipo de dibujo entre otros. */
+  recuento() {
+    const [a, b] = shuffle(CONTAR.filter(x => NOMBRES[x])), n = rand(2, 7), m = rand(2, 10 - n);
+    return { t: 'num', q: `Cuenta solo este dibujo: ${a}`, picSvg: filas(shuffle([...Array(n).fill(a), ...Array(m).fill(b)])), a: n, e: `Hay ${n}.` };
+  }
+});
+/** Qué se oye en los generadores que ya existían, para que no repita la cuenta ni lea lo que hay que averiguar. */
+const DECIR = {
+  add: q => `¿Cuánto es ${q.show}`, sub: q => `¿Cuánto es ${q.show}`, setclock: q => `${q.q}. ${q.show}`, seq: q => `${q.q} ${q.show}`,
+  compare: q => `${q.q} ${q.show.replace('___', '…')}`, pay: q => q.q
+};
+
 export function generate(spec) {
   const fn = GEN[spec.g];
   if (!fn) { console.warn('Generador desconocido', spec.g); return []; }
-  return Array.from({ length: spec.n ?? 4 }, () => { const q = fn(spec); return { ...q, hint: pistaDe(spec.g, q) }; });
+  return Array.from({ length: spec.n ?? 4 }, () => { const q = fn(spec), say = q.say || DECIR[spec.g]?.(q); return { ...q, ...(say ? { say } : {}), gen: spec.g, hint: pistaDe(spec.g, q) }; });
 }

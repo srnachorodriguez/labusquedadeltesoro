@@ -1,6 +1,6 @@
 // Ejercicios que se hacen con las manos: poner el reloj en hora, pagar, colorear fracciones y clasificar.
 // game.js los une a los demás tipos. «juego» le da a cada uno: done() si ya se ha respondido, finish(acierto, pregunta, respuesta, aviso)
-// para responder y hint(fn) para su pista (fn devuelve el texto, o null si ya no hace falta ayuda).
+// para responder, hint(fn) para su pista (fn devuelve el texto, o null si ya no hace falta ayuda) y di(pregunta, texto) para oír una tarjeta.
 import { h, shuffle } from './util.js';
 import { sfx } from './audio.js';
 import { euros } from './numwords.js';
@@ -156,13 +156,13 @@ export const manipular = juego => ({
     const left = () => items.filter(x => x.in == null);
     const put = (x, g) => { x.in = g; sel = left()[0] || null; };
     const draw = () => {
-      const chip = x => h('button', { class: 'tile' + (x === sel && !juego.done() ? ' sel' : '') + (juego.done() ? (x.in === x.g ? ' ok' : ' ko') : ''), disabled: juego.done(), on: { click: e => {
+      const chip = x => h('button', { class: 'tile' + (x === sel && !juego.done() ? ' sel' : '') + (juego.done() ? (x.in === x.g ? ' ok' : ' ko') : '') + (/^\p{Extended_Pictographic}/u.test(x.t) ? ' emoji' : ''), disabled: juego.done(), on: { click: e => {
         e.stopPropagation(); if (juego.done()) return;
-        sfx('tap'); x.in = null; sel = x; draw();
+        sfx('tap'); juego.di(q, x.t); x.in = null; sel = x; draw();
       } } }, x.t);
       pool.replaceChildren(...left().map(chip));
       pool.hidden = !left().length;
-      groups.replaceChildren(...q.g.map(([name], g) => h('div', { class: 'grp', on: { click: () => { if (!sel || juego.done()) return; sfx('tap'); put(sel, g); draw(); } } },
+      groups.replaceChildren(...q.g.map(([name], g) => h('div', { class: 'grp', on: { click: () => { if (!sel || juego.done()) return; sfx('tap'); put(sel, g); if (sel) juego.di(q, sel.t); draw(); } } },
         h('button', { class: 'ghd', disabled: juego.done() }, name), ...items.filter(x => x.in === g).map(chip))));
       check.disabled = !!left().length;
     };

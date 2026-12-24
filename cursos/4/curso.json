@@ -10,11 +10,11 @@
   "color": "#2b2f7a",
   "web": "jugar4",
   "apk": "la-busqueda-del-tesoro-4.apk",
-  "apkUrl": "",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/cuarto-1.0.4/la-busqueda-del-tesoro-4.apk",
   "cache": "tesoro4-",
   "version": {
-    "codigo": 4,
-    "nombre": "1.0.3"
+    "codigo": 5,
+    "nombre": "1.0.4"
   },
   "pagina": {
     "archivo": "cuarto.html",
@@ -22,6 +22,7 @@
     "resumen": "Lengua, Matemáticas, Ciencias, Sociedad e Inglés viajando de planeta en planeta.",
     "icono": "img/icono4.webp",
     "privacidad": "privacidad4.html",
-    "nueva": true
+    "nueva": true,
+    "megas": 45
   }
 }

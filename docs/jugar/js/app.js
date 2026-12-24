@@ -7,7 +7,7 @@ import { native } from './platform.js';
 import { renderMap } from './map.js';
 import { playLevel } from './game.js';
 import { T, artOf } from './tema.js';
-import { avatarSvg, pirateFull, avatarCfg, lockReason, mascotSvg, mascot, mascotName, phrase, trophiesCount } from './avatar.js';
+import { avatarSvg, pirateFull, avatarCfg, shipImg, lockReason, mascotSvg, mascot, mascotName, phrase, trophiesCount } from './avatar.js';
 import { encode, decode, mySummary, treasureValue, qrText, parseQr, findFriend, friendLink, tagOf, myTag, otherCourse, QR_TAG } from './friends.js';
 import { scanQr, qrSvg } from './scan.js';
 import qrcode from './vendor/qrcode.js';
@@ -38,6 +38,8 @@ function applyTheme() {
   const t = save.settings.theme;
   const dark = t === 'system' ? matchMedia('(prefers-color-scheme: dark)').matches : t === 'dark';
   document.documentElement.dataset.theme = dark ? 'dark' : t === 'soft' ? 'soft' : 'light';
+  document.documentElement.classList.toggle('habla', !!T.habla);
+  document.documentElement.classList.toggle('mayus', !!(T.habla && save.settings.mayus));
 }
 
 
@@ -620,6 +622,7 @@ function parents() {
   wrap.append(h('div', { class: 'card set' }, h('h2', {}, '🔧 Ajustes'),
     S('Voz que lee en alto', seg([[true, 'Sí'], [false, 'No']], set.voice, v => { setting('voice', v); if (!v) stop(); })),
     S('Velocidad de la voz', seg([[0.8, 'Lenta'], [1, 'Normal'], [1.15, 'Rápida']], set.rate, v => { setting('rate', v); speak('Así sonará la voz.', 'es', true); }, true), true),
+    T.habla ? S('Letra de los textos', seg([[false, 'Minúsculas'], [true, 'TODO MAYÚSCULAS']], !!set.mayus, v => { setting('mayus', v); applyTheme(); }, true), true) : '',
     S('Efectos de sonido', seg([[true, 'Sí'], [false, 'No']], set.sfx, v => setting('sfx', v))),
     S('Música de fondo', seg([[true, 'Sí'], [false, 'No']], set.music, v => { setting('music', v); music(v); })),
     S('Colores', seg([['light', 'Claro'], ['soft', 'Suave'], ['dark', 'Oscuro'], ['system', 'Como el móvil']], set.theme, v => { setting('theme', v); applyTheme(); }, true), true),
@@ -674,10 +677,10 @@ function tutorial() {
     { text: `¡Hola, ${titleOf()} ${save.profile.name}! Soy ${mascotName()}. Te enseño a jugar. ¡Es muy fácil!`, say: '¡Hola! Te voy a enseñar a jugar. ¡Es muy fácil!',
       art: () => h('div', { class: 'tart tmascot' }, h('div', { class: 'mascot hop', svg: mascotSvg() })) },
     { text: T.say.tutoMap,
-      art: () => h('div', { class: 'tart tmap', style: `background-image:url(${L.image})` }, h('img', { class: 'tship', src: C.manifest.map.ship, alt: '' }), h('span', { class: 'tfinger' }, '👆')) },
+      art: () => h('div', { class: 'tart tmap', style: `background-image:url(${L.image})` }, h('img', { class: 'tship', src: shipImg(), alt: '' }), h('span', { class: 'tfinger' }, '👆')) },
     { text: T.say.tutoPath,
       art: () => h('div', { class: 'tart tpath', style: isl?.bg ? `background-image:url(${isl.bg})` : '' }, node('won', '🍌'), node('won', '🐉'), node('next', '🧀', h('span', { class: 'here-tag' }, '¡Aquí!'))) },
-    { text: 'Lee la pregunta y toca la respuesta correcta. ¡Tómate tu tiempo!',
+    { text: T.say.tutoPregunta || 'Lee la pregunta y toca la respuesta correcta. ¡Tómate tu tiempo!',
       art: () => h('div', { class: 'tart tq' }, h('div', { class: 'row', style: 'justify-content:center' }, h('b', { class: 'tqq' }, '¿Cuánto es 2 + 3?')),
         h('div', { class: 'opts' }, h('span', { class: 'op' }, '4'), h('span', { class: 'op ok pulse-me' }, '5'), h('span', { class: 'op' }, '6'))) },
     { text: 'Si aciertas, ganas estrellas y plantas tu bandera. Si fallas, ¡no pasa nada! Prueba otra vez.',
@@ -709,6 +712,13 @@ function tutorial() {
 }
 
 // ---------- Créditos ----------
+// Correo de opinión ya preparado, igual que el de la web (tools/portada.mjs › opinar). El curso sale de la ficha.
+const CORREO = 'labusquedadeltesoro.primaria@gmail.com';
+function correoOpinion() {
+  const n = T.curso.split(' ')[0];
+  const cuerpo = `Curso: ${n}\nSoy (madre, padre, profe...): \n\nMi opinión:\n\n\n¿Podemos publicarla en la web? (sí / no): \n¿Cómo quieres firmar? (por ejemplo, «Madre de una niña de ${n}»): `;
+  return `mailto:${CORREO}?subject=${encodeURIComponent('Mi opinión de La Búsqueda del Tesoro')}&body=${encodeURIComponent(cuerpo.replace(/\n/g, '\r\n'))}`;
+}
 function creditsBody(inParents = false) {
   const url = C.manifest.donate?.paypal;
   return h('div', { class: 'credits' },
@@ -717,10 +727,14 @@ function creditsBody(inParents = false) {
     h('p', { style: 'margin:0;font-size:20px' }, 'App desarrollada por ', h('b', {}, 'Nacho Rodríguez'), ', alias ', h('b', {}, '«el papá de Aitana»'), '.'),
     h('p', { class: 'small muted', style: 'margin:0' }, T.curriculum),
     h('p', { class: 'small muted', style: 'margin:0' }, 'Tipografías Fredoka y Nunito (SIL Open Font License). Hecha con Capacitor.'),
-    h('button', { class: 'gold', style: 'justify-self:center', on: { click: () => {
-      const go = () => { location.href = 'mailto:labusquedadeltesoro.primaria@gmail.com?subject=' + encodeURIComponent('La Búsqueda del Tesoro'); };
+    // Los correos los escribe un adulto: fuera de la zona de padres piden antes el control de adultos
+    h('div', { class: 'correos' }, ...[
+      ['💬 Contar mi opinión', correoOpinion()],
+      ['✉️ Escribir un correo', `mailto:${CORREO}?subject=${encodeURIComponent('La Búsqueda del Tesoro')}`]
+    ].map(([texto, url]) => h('button', { class: 'gold', on: { click: () => {
+      const go = () => { location.href = url; };
       if (inParents) go(); else parentsGate(go);
-    } } }, '✉️ Escribir un correo'),
+    } } }, texto))),
     // Donativo: fuera de la zona de padres pide antes el control de adultos (norma de Google Play para apps infantiles)
     h('div', { class: 'donate' },
       h('p', { style: 'margin:0' }, '¿Os gusta la app? Podéis apoyar su desarrollo con un donativo.'),

@@ -10,11 +10,11 @@
   "color": "#1f9ad8",
   "web": "jugar",
   "apk": "la-busqueda-del-tesoro.apk",
-  "apkUrl": "",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/segundo-1.0.5/la-busqueda-del-tesoro.apk",
   "cache": "tesoro-",
   "version": {
-    "codigo": 6,
-    "nombre": "1.0.4"
+    "codigo": 7,
+    "nombre": "1.0.5"
   },
   "pagina": {
     "archivo": "segundo.html",
@@ -22,6 +22,7 @@
     "resumen": "Lengua, Matemáticas, Naturaleza e Inglés navegando de isla en isla.",
     "icono": "img/icono.webp",
     "privacidad": "privacidad.html",
-    "nueva": true
+    "nueva": true,
+    "megas": 38
   }
 }

@@ -21,5 +21,5 @@ build/
 # Originales de Gemini de cada curso (las versiones listas para la app están en cursos/N/img)
 img[1-9]/
 
-# El APK de 1º se descarga desde GitHub Releases (apkUrl en cursos/1/curso.json), no desde docs/
-docs/la-busqueda-del-tesoro-1.apk
+# Los APK se descargan desde GitHub Releases (apkUrl en cursos/N/curso.json), no desde docs/
+docs/*.apk

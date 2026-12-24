@@ -36,7 +36,24 @@ const PISTAS = {
   units: q => (q.t === 'num' ? 'Piensa primero cuántas unidades pequeñas caben en una grande. Después multiplica.' : null),
   perim: () => 'Suma todos los lados, también los que no llevan número: los que están enfrente miden lo mismo.',
   chart: q => (/moda/.test(q.q) ? 'Busca la barra más alta.' : /total/.test(q.q) ? 'Suma los votos de todas las barras, de una en una.' : /más tiene/.test(q.q) ? 'Lee las dos barras y resta la pequeña de la grande.' : 'Busca su dibujo abajo y sube hasta el final de la barra.'),
-  check: q => (/ [+-] /.test(q.show) ? 'Haz la cuenta contraria: si suma, resta; y si resta, suma. ¿Vuelves al primer número?' : 'Haz la cuenta contraria: si multiplica, divide; y si divide, multiplica. ¿Vuelves al primer número?')
+  check: q => (/ [+-] /.test(q.show) ? 'Haz la cuenta contraria: si suma, resta; y si resta, suma. ¿Vuelves al primer número?' : 'Haz la cuenta contraria: si multiplica, divide; y si divide, multiplica. ¿Vuelves al primer número?'),
+  // 1º
+  contar: () => 'Señala cada dibujo con el dedo y cuenta en voz alta.',
+  recuento: () => 'Señala solo los que son iguales al de la pregunta.',
+  oyenum: () => 'Pulsa el altavoz y escucha otra vez. ¿Qué cifra suena primero?',
+  amigos: () => 'Levanta los diez dedos y baja los que ya tienes. ¿Cuántos quedan?',
+  bloques: () => 'Cada barra azul vale 10. Cuenta las barras y después los cuadrados amarillos.',
+  du: () => 'La primera cifra son las decenas. La segunda, las unidades.',
+  fila: () => 'El primero es el que está junto a la bandera. Cuenta desde ahí.',
+  sumadib: () => 'Cuenta todos los dibujos seguidos.',
+  restadib: () => 'Los tachados ya no están. Cuenta solo los demás.',
+  decenas: () => 'Quita los ceros, haz la cuenta y vuelve a ponerlos.',
+  huecosuma: () => 'Empieza en el número que tienes y cuenta con los dedos hasta llegar al resultado.',
+  monedas: () => 'Empieza por lo que más vale y ve sumando.',
+  figura: q => (q.t === 'num' ? LADOS : 'Fíjate en los lados. ¿Cuántos hay? ¿Son iguales?'),
+  patron: () => 'Di los dibujos en voz alta, uno a uno. ¿Qué trozo se repite?',
+  simetria: () => 'Imagina que doblas el papel por la línea. ¿Coinciden los dos lados?',
+  grafico: () => 'Cada dibujo vale uno. Mira bien la fila y cuenta.'
 };
 
 /** Primer paso de una cuenta en vertical: solo las unidades. */
