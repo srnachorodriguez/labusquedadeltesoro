@@ -10,6 +10,7 @@ import { mascotSvg, phrase, newUnlocks } from './avatar.js';
 import { manipular, clockSvg, coinSvg } from './manipular.js';
 import { pistaNumero } from './pistas.js';
 import { ICON } from './icons.js';
+import { diPregunta, diOpcion, diExplicacion, diPista, diLectura, FRASES } from './habla.js';
 
 export const STAR_RULES = [[0.85, 3], [0.7, 2], [0.6, 1]];
 const starsFor = pct => (STAR_RULES.find(([p]) => pct >= p) || [0, 0])[1];
@@ -18,6 +19,12 @@ const starsFor = pct => (STAR_RULES.find(([p]) => pct >= p) || [0, 0])[1];
 const HINTS = 3, HINT_VALUE = 0.5;
 
 let S = null; // estado de la partida
+
+/** Dice algo solo en los cursos en los que las preguntas se oyen (T.habla) y con la voz activada. force: aunque esté desactivada. */
+const di = (partes, force = false) => { if (T.habla && partes.length && (force || save.settings.voice)) return speak(partes, 'es', force); };
+const nombres = () => S.isl.names || {};
+/** Texto de una opción: puede ser un dibujo hecho por la app (figuras, mitades…) */
+const pinta = (el, t) => { if (String(t).startsWith('<svg')) { el.innerHTML = t; el.classList.add('dib'); } else { el.textContent = t; if (/^[\p{Extended_Pictographic}\uFE0F\u200D\p{Emoji_Modifier}]+$/u.test(t)) el.classList.add('emoji'); } return el; };
 
 export function playLevel(screen, level, nav) {
   stop();
@@ -58,7 +65,7 @@ function showReading(again) {
   const r = S.level.reading;
   const lang = r.lang || 'es';
   const wrap = h('div', { class: 'card qcard' });
-  const parts = [[r.title, lang], [r.text, lang]];
+  const parts = T.habla ? diLectura(r) : [[r.title, lang], [r.text, lang]];
   wrap.append(
     h('div', { class: 'ask' }, h('h2', {}, `${r.emoji || '📜'} ${r.title}`), spkBtn(parts, lang === 'en')),
     h('p', { class: 'reading' + (lang === 'en' ? ' en' : '') }, r.text),
@@ -87,9 +94,10 @@ function question() {
   S.answered = false; S.hinted = false; S.hint = null; S.blank = null;
   // Las preguntas se leen en pantalla; solo las de escuchar en inglés tienen audio.
   if (S.review) card.append(h('p', { class: 'reviewtag' }, '🔁 Repaso: aquí no pierdes estrellas'));
-  card.append(h('div', { class: 'ask' }, h('h2', {}, q.q), q.listen ? spkBtn([[q.en, 'en']], true) : null));
+  card.classList.toggle('tal', !!q.tal || S.isl.lang === 'en');
+  card.append(h('div', { class: 'ask' }, h('h2', {}, q.q), T.habla ? spkBtn(diPregunta(q)) : q.listen ? spkBtn([[q.en, 'en']], true) : null));
   if (q.pic) card.append(h('div', { class: 'pic', 'aria-hidden': 'true' }, q.pic));
-  if (q.picSvg) card.append(h('div', { class: 'pic', svg: q.picSvg }));
+  if (q.picSvg) card.append(h('div', { class: 'pic' + (q.ancho ? ' ancho' : ''), svg: q.picSvg }));
   if (q.show && !q.listen && !q.col && !q.div) {
     const show = h('div', { class: 'show' + (q.en ? ' en' : ''), style: q.small || q.show.length > 22 ? 'font-size:clamp(22px,4.6vw,34px)' : '' });
     if (q.t === 'fill' || q.show.includes('___')) {
@@ -105,7 +113,8 @@ function question() {
   S.next = h('button', { class: 'pri big-btn', hidden: true, on: { click: nextQ } });
   const body = (RENDER[q.t] || RENDER.mc)(q);
   card.append(body, S.hint ? hintBtn() : '', S.tip, S.next);
-  if (q.listen) speak(q.en, 'en', true);
+  if (T.habla) { if (q.listen) speak(diPregunta(q), 'es', true); else di(diPregunta(q)); }
+  else if (q.listen) speak(q.en, 'en', true);
 }
 
 /** Botón de pista. En el repaso es gratis; en el nivel hay unas pocas. */
@@ -119,6 +128,7 @@ function hintBtn() {
     if (!text) return say('start', '¡Ya casi lo tienes! Esta parte puedes hacerla sin pista.');
     if (!free) { S.hinted = true; S.hintsLeft--; }
     S.hintBox.replaceChildren(h('p', { class: 'tip hint', role: 'status' }, `💡 ${text}`));
+    di(diPista(S.qs[S.i], text, nombres()));
   } } }, '💡 Pista', free ? '' : left), free ? '' : h('small', {}, S.hintsLeft ? 'Con pista, el acierto vale la mitad' : 'Ya has usado las pistas de este nivel'));
   return S.hintBox;
 }
@@ -136,7 +146,8 @@ function finish(correct, q, shown, note = '') {
     if (!S.review) save.stats.correct++;
     sfx('ok'); vibrate('light');
     say('ok', S.streak >= 3 && S.streak % 3 === 0 ? phrase('streak') : phrase('ok'));
-    if (save.settings.voice) speak(S.bubble.textContent);
+    if (T.habla) di([[S.bubble.textContent, 'es'], ...diExplicacion(q)]);
+    else if (save.settings.voice) speak(S.bubble.textContent);
     S.tip.className = 'tip good';
     S.tip.textContent = q.e || '¡Respuesta correcta!';
     S.card.classList.add('pop');
@@ -152,7 +163,8 @@ function finish(correct, q, shown, note = '') {
     say('ko', ko);
     S.tip.className = 'tip bad';
     S.tip.textContent = note + (shown ? `La respuesta es: ${shown}. ` : '') + (q.e || '');
-    if (save.settings.voice) speak(S.bubble.textContent);
+    if (T.habla) di([[S.bubble.textContent, 'es'], ...diExplicacion(q)]);
+    else if (save.settings.voice) speak(S.bubble.textContent);
   }
   S.next.textContent = S.i + 1 < S.qs.length ? 'Siguiente ›' : !S.review && S.missed.length ? 'Seguir ›' : 'Ver resultado ›';
   S.tip.hidden = false; S.next.hidden = false;
@@ -182,11 +194,14 @@ function reviewIntro() {
   S.card.replaceWith(card); S.card = card;
   drawDots();
   say('start', 'De los fallos también se aprende.');
+  di([[FRASES.repaso, 'es']]);
 }
 
 const optClass = opts => {
   const allEmoji = opts.every(o => /^\p{Extended_Pictographic}/u.test(o) && o.length <= 8);
   if (allEmoji) return 'opts emo';
+  if (opts.every(o => o.startsWith('<svg'))) return 'opts dibs';
+  if (opts.every(o => /^[\p{Extended_Pictographic}\uFE0F]+$/u.test(o))) return 'opts grupos'; // varios dibujos por opción, para contar
   return opts.some(o => o.length > 14) ? 'opts wide' : 'opts';
 };
 
@@ -247,26 +262,34 @@ const RENDER = {
     const box = h('div', { class: q.wide ? 'opts wide' : optClass(opts) });
     if (q.hint) S.hint = () => q.hint;
     else if (opts.length > 2) S.hint = () => {
-      const b = shuffle([...box.children].filter(x => x.textContent !== q.a))[0];
+      const b = shuffle(btns.filter(x => x.valor !== q.a))[0];
       b.disabled = true; b.classList.add('out');
       return 'He quitado una que no es. Compara despacio las que quedan.';
     };
-    for (const o of opts) {
-      box.append(h('button', { class: 'op', on: { click: e => {
+    const btns = opts.map(o => {
+      const b = pinta(h('button', { class: 'op', on: { click: () => {
         const ok = o === q.a;
-        box.querySelectorAll('button').forEach(b => { b.disabled = true; if (b.textContent === q.a) b.classList.add('ok'); });
-        if (!ok) e.currentTarget.classList.add('ko');
+        btns.forEach(x => { x.disabled = true; if (x.valor === q.a) x.classList.add('ok'); });
+        if (!ok) b.classList.add('ko');
         if (S.blank) { S.blank.textContent = q.a; }
         if (q.sayAfter) speak(q.sayAfter, q.sayLang || 'es');
-        finish(ok, q, ok ? null : q.a);
-      } } }, o));
-    }
+        finish(ok, q, ok || String(q.a).startsWith('<svg') ? null : q.a);
+      } } }), o);
+      b.valor = o;
+      return b;
+    });
+    // Donde las preguntas se oyen, cada opción lleva su altavoz, salvo que leerla sea el ejercicio
+    box.append(...btns.map(b => {
+      const voz = T.habla ? diOpcion(q, b.valor, nombres()) : [];
+      return voz.length ? h('div', { class: 'opv' }, b, h('button', { class: 'oir', 'aria-label': 'Escuchar esta opción', svg: SPEAKER_SVG, on: { click: () => speak(voz, 'es', true) } })) : b;
+    }));
     return box;
   },
   fill(q) { return RENDER.mc(q); },
   tf(q) {
-    const ans = q.a === true || q.a === 'true' || q.a === 'Verdadero' ? 'Verdadero' : 'Falso';
-    return RENDER.mc({ ...q, a: ans, fixed: ['Verdadero', 'Falso'] });
+    const [si, no] = T.habla ? ['Sí', 'No'] : ['Verdadero', 'Falso'];
+    const ans = q.a === true || q.a === 'true' || q.a === 'Verdadero' ? si : no;
+    return RENDER.mc({ ...q, a: ans, fixed: [si, no] });
   },
   order(q) {
     const sep = q.sep ?? '';
@@ -295,7 +318,7 @@ const RENDER = {
     for (const tile of tiles) {
       const b = h('button', { class: 'op', on: { click: () => {
         if (placed.length >= q.a.length) return;
-        sfx('tap'); placed.push({ ...tile, btn: b }); b.disabled = true; draw();
+        sfx('tap'); di(diOpcion(q, tile.t, nombres())); placed.push({ ...tile, btn: b }); b.disabled = true; draw();
       } } }, tile.t);
       pool.append(b);
     }
@@ -315,9 +338,10 @@ const RENDER = {
     let sel = null, mistakes = 0, done = 0;
     const colL = h('div', { class: 'col' }), colR = h('div', { class: 'col' });
     const mk = (item, side) => {
-      const b = h('button', { on: { click: () => {
+      const b = pinta(h('button', { on: { click: () => {
         if (b.classList.contains('ok') || S.answered) return;
         if (q.enSide === side) speak(item.t, 'en');
+        else if (!q.enSide) di(diOpcion(q, item.t, nombres()));
         if (!sel || sel.side === side) {
           colL.querySelectorAll('.sel').forEach(x => x.classList.remove('sel'));
           colR.querySelectorAll('.sel').forEach(x => x.classList.remove('sel'));
@@ -333,7 +357,7 @@ const RENDER = {
           b.classList.add('shake'); setTimeout(() => b.classList.remove('shake'), 450);
           sel.b.classList.remove('sel'); sel = null;
         }
-      } } }, item.t);
+      } } }), item.t);
       return b;
     };
     L.forEach(x => colL.append(mk(x, 'L'))); R.forEach(x => colR.append(mk(x, 'R')));
@@ -427,7 +451,7 @@ const RENDER = {
     const row = h('div', { class: 'row', style: 'justify-content:center;gap:8px', svg: q.coins.map(coinSvg).join('') });
     return h('div', { style: 'display:grid;gap:14px;justify-items:center;width:100%' }, row, RENDER.mc(q));
   },
-  ...manipular({ done: () => S.answered, finish, hint: fn => { S.hint = fn; } })
+  ...manipular({ done: () => S.answered, finish, hint: fn => { S.hint = fn; }, di: (q, t) => di(diOpcion(q, t, nombres())) })
 };
 
 // ---------- Final del nivel ----------

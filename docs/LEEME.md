@@ -7,8 +7,7 @@ Esta carpeta es la web de La Búsqueda del Tesoro, lista para GitHub Pages:
 - `jugar1/` (1º), `jugar/` (2º) y `jugar4/` (4º): las apps para iPhone y navegador. `jugar2/` solo redirige a `jugar/`, que no se mueve para que nadie pierda su partida ni su icono.
 - `amigo.html` (y `amigo1.html`, `amigo4.html`): página a la que apuntan los enlaces de "Compartir por WhatsApp".
 - `privacidad.html` (y `privacidad1.html`, `privacidad4.html`): política de privacidad.
-- El APK de 1º no está en esta carpeta: se sube a GitHub Releases y su enlace va en `apkUrl` de `cursos/1/curso.json` (con el tamaño en `pagina.megas`). En cada versión nueva: primero se sube el APK a una publicación nueva (`primero-1.0.1`…), después se cambia el enlace y al final se publica la web.
-- `la-busqueda-del-tesoro.apk`: la copia el script `tools/instalar-android.ps1` cada vez que compila.
+- Los APK no se suben con esta carpeta: van a GitHub Releases y su enlace está en `apkUrl` de `cursos/N/curso.json` (con el tamaño en `pagina.megas`). En cada versión nueva: primero se sube el APK a una publicación nueva (`primero-1.0.1`, `segundo-1.0.5`…), después se cambia el enlace y al final se publica la web. `tools/instalar-android.ps1` deja aquí una copia al compilar, que git no sube.
 
 Las siete preguntas que salen a la vez en la portada y en cada curso (gratis, seguridad, Google Play, móviles, internet, hermanos y datos) se escriben una sola vez en `tools/preguntas.mjs`; `npm run portada` las copia a todas las páginas. La página de un curso nuevo necesita sus marcas `auto:pregunta-…`, y su `curso.json`, el archivo de privacidad en `pagina.privacidad`. Las demás preguntas se escriben a mano en cada página.
 

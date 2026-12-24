@@ -6,6 +6,7 @@ import { save, persist } from './store.js';
 import { sfx } from './audio.js';
 import { esc } from './util.js';
 import { T } from './tema.js';
+import { shipImg } from './avatar.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 export const TREASURE = 'tesoro';
@@ -24,7 +25,7 @@ function shipMarkup() {
   if (!C.manifest.map.ship) return '';
   const shadow = ESC.sombra(w, hgt);
   return `<g class="bob">${shadow}
-    <image href="${esc(C.manifest.map.ship)}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
+    <image href="${esc(shipImg())}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
 }
 
 let labels = [];
@@ -104,6 +105,18 @@ export const ESCENAS = {
       const dx = b.x - a.x, dy = b.y - a.y, k = .18;
       return [a, { x: (a.x + b.x) / 2 - dy * k, y: (a.y + b.y) / 2 + dx * k }, b];
     }
+  },
+  // Reino con castillo: el dragón vuela por encima, así que su sombra queda en el suelo, algo separada
+  castillo: {
+    fondo: '#9ed4ee',
+    sombra: w => `<ellipse cx="0" cy="${w * .16}" rx="${w * .3}" ry="${w * .05}" fill="#234018" opacity=".22"/>`,
+    detras: (W, H) => `<g class="twinkles">${twinkles(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="gulls">${gull(W * .3, H * .1, 1 * sc, 0)}${gull(W * .36, H * .12, .8 * sc, -.4)}${gull(W * .66, H * .08, .9 * sc, -.8)}</g>
+    <g class="clouds">${cloud(0, H * .03, 1.1 * sc)}${cloud(1, H * .1, .8 * sc)}</g>`,
+    ruta: (a, b) => {
+      const alto = Math.min(260, Math.hypot(b.x - a.x, b.y - a.y) * .22); // siempre hacia arriba, como al despegar
+      return [a, { x: (a.x + b.x) / 2, y: Math.min(a.y, b.y) + Math.abs(a.y - b.y) / 2 - alto }, b];
+    }
   }
 };
 const ESC = ESCENAS[T.escena] || ESCENAS.mar;
@@ -143,7 +156,8 @@ function islandGroup(id) {
   const label = isTreasure ? T.treasurePlace : (isl.short || isl.name);
   const sub = isTreasure ? `${T.coinEmoji} ${pieces} ${pieces === 1 ? 'pieza' : 'piezas'}` : `🏆 ${st.won}/${st.total}`;
   const aria = isTreasure ? `${T.treasurePlace}: tus trofeos, medallas y amigos` : `${isl.name}: ${st.won} de ${st.total} niveles conquistados`;
-  const { hit } = LOCAL;
+  // Zona táctil: la general o la de su ficha (hit, en píxeles del mapa desde el centro de la isla)
+  const hit = p.hit ? { x: p.hit[0] / p.s, y: p.hit[1] / p.s, w: p.hit[2] / p.s, h: p.hit[3] / p.s } : LOCAL.hit;
   labels.push(ribbon(id, label, sub, done));
   return `<g class="isle${done ? ' done' : ''}${isTreasure ? ' tr' : ''}" data-id="${esc(id)}" tabindex="0" role="button" aria-label="${esc(aria)}" transform="translate(${p.x} ${p.y}) scale(${p.s})">
     <rect class="hit" x="${hit.x}" y="${hit.y}" width="${hit.w}" height="${hit.h}" rx="60"/>

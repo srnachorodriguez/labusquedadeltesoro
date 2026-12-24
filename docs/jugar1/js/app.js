@@ -712,6 +712,13 @@ function tutorial() {
 }
 
 // ---------- Créditos ----------
+// Correo de opinión ya preparado, igual que el de la web (tools/portada.mjs › opinar). El curso sale de la ficha.
+const CORREO = 'labusquedadeltesoro.primaria@gmail.com';
+function correoOpinion() {
+  const n = T.curso.split(' ')[0];
+  const cuerpo = `Curso: ${n}\nSoy (madre, padre, profe...): \n\nMi opinión:\n\n\n¿Podemos publicarla en la web? (sí / no): \n¿Cómo quieres firmar? (por ejemplo, «Madre de una niña de ${n}»): `;
+  return `mailto:${CORREO}?subject=${encodeURIComponent('Mi opinión de La Búsqueda del Tesoro')}&body=${encodeURIComponent(cuerpo.replace(/\n/g, '\r\n'))}`;
+}
 function creditsBody(inParents = false) {
   const url = C.manifest.donate?.paypal;
   return h('div', { class: 'credits' },
@@ -720,10 +727,14 @@ function creditsBody(inParents = false) {
     h('p', { style: 'margin:0;font-size:20px' }, 'App desarrollada por ', h('b', {}, 'Nacho Rodríguez'), ', alias ', h('b', {}, '«el papá de Aitana»'), '.'),
     h('p', { class: 'small muted', style: 'margin:0' }, T.curriculum),
     h('p', { class: 'small muted', style: 'margin:0' }, 'Tipografías Fredoka y Nunito (SIL Open Font License). Hecha con Capacitor.'),
-    h('button', { class: 'gold', style: 'justify-self:center', on: { click: () => {
-      const go = () => { location.href = 'mailto:labusquedadeltesoro.primaria@gmail.com?subject=' + encodeURIComponent('La Búsqueda del Tesoro'); };
+    // Los correos los escribe un adulto: fuera de la zona de padres piden antes el control de adultos
+    h('div', { class: 'correos' }, ...[
+      ['💬 Contar mi opinión', correoOpinion()],
+      ['✉️ Escribir un correo', `mailto:${CORREO}?subject=${encodeURIComponent('La Búsqueda del Tesoro')}`]
+    ].map(([texto, url]) => h('button', { class: 'gold', on: { click: () => {
+      const go = () => { location.href = url; };
       if (inParents) go(); else parentsGate(go);
-    } } }, '✉️ Escribir un correo'),
+    } } }, texto))),
     // Donativo: fuera de la zona de padres pide antes el control de adultos (norma de Google Play para apps infantiles)
     h('div', { class: 'donate' },
       h('p', { style: 'margin:0' }, '¿Os gusta la app? Podéis apoyar su desarrollo con un donativo.'),
