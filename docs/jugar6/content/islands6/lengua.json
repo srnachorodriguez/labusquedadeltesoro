@@ -4322,7 +4322,7 @@
     "title": "Más corto",
     "emoji": "📘",
     "text": "Sigla: las iniciales, sin puntos. ONU, DNI. En plural no cambia: los DNI.\nAcrónimo: se lee como una palabra. Ovni, láser, renfe.\nAbreviatura: acaba en punto. Sra., pág., etc. C/ es una excepción.\nSímbolo: sin punto ni plural. km, kg, h.",
-    "voz": "Sigla: las iniciales, sin puntos. ONU, DNI. En plural no cambia: los DNI.\nAcrónimo: se lee como una palabra. Ovni, láser, renfe.\nAbreviatura: acaba en punto. Sra., pág., etc. C/ es una excepción.\nSímbolo: sin punto ni plural. Km, kg, h."
+    "voz": "Sigla: las iniciales, sin puntos. ONU, DNI. En plural no cambia: los DNI.\nAcrónimo: se lee como una palabra. Ovni, láser, renfe.\nAbreviatura: acaba en punto. Sra., pág., etc. La de calle es una excepción.\nSímbolo: sin punto ni plural. El de kilómetro, el de kilo y el de hora."
    },
    "items": [
     {
@@ -4563,7 +4563,7 @@
     "title": "Grupos de versos",
     "emoji": "📘",
     "text": "Pareado: 2 versos. Terceto: 3.\nCuarteto y redondilla: 4 versos, ABBA; el cuarteto de arte mayor y la redondilla de arte menor.\nRomance: muchos versos de 8 sílabas, y riman los pares en asonante.\nSoneto: 14 versos, dos cuartetos y dos tercetos. Haiku: 5, 7 y 5 sílabas.",
-    "voz": "Pareado: dos versos. Terceto: tres.\nCuarteto y redondilla: cuatro versos, ABBA; el cuarteto de arte mayor y la redondilla de arte menor.\nRomance: muchos versos de ocho sílabas, y riman los pares en asonante.\nSoneto: catorce versos, dos cuartetos y dos tercetos. Haiku: cinco, siete y cinco sílabas."
+    "voz": "Pareado: dos versos. Terceto: tres.\nCuarteto y redondilla: cuatro versos, a, be, be, a; el cuarteto de arte mayor y la redondilla de arte menor.\nRomance: muchos versos de ocho sílabas, y riman los pares en asonante.\nSoneto: catorce versos, dos cuartetos y dos tercetos. Haiku: cinco, siete y cinco sílabas."
    },
    "items": [
     {
@@ -6101,7 +6101,7 @@
     "title": "Datos y palabras ajenas",
     "emoji": "📘",
     "text": "Los paréntesis añaden un dato: Lorca (1898-1936), o una acotación de teatro.\nLas comillas encierran lo que dijo alguien, un título de poema o capítulo, o una palabra usada con ironía.\nPrimero se usan las españolas, « ». Los títulos de libros van en cursiva.\nEl punto va detrás de las comillas.",
-    "voz": "Los paréntesis añaden un dato: Lorca (mil ochocientos noventa y ocho-mil novecientos treinta y seis), o una acotación de teatro.\nLas comillas encierran lo que dijo alguien, un título de poema o capítulo, o una palabra usada con ironía.\nPrimero se usan las españolas, « ». Los títulos de libros van en cursiva.\nEl punto va detrás de las comillas."
+    "voz": "Los paréntesis añaden un dato: Lorca (de mil ochocientos noventa y ocho a mil novecientos treinta y seis), o una acotación de teatro.\nLas comillas encierran lo que dijo alguien, un título de poema o capítulo, o una palabra usada con ironía.\nPrimero se usan las españolas, « ». Los títulos de libros van en cursiva.\nEl punto va detrás de las comillas."
    },
    "items": [
     {

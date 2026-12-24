@@ -132,7 +132,7 @@
     "title": "Siete letras",
     "emoji": "📘",
     "text": "I = 1, V = 5, X = 10, L = 50, C = 100, D = 500 y M = 1000.\nSi una letra menor va delante, se resta: IX = 9, XL = 40, CM = 900.\nNunca se repite una letra más de tres veces, y V, L y D no se repiten.\nEl año 2027 es MMXXVII.",
-    "voz": "I es igual a uno, V es igual a cinco, X es igual a diez, L es igual a cincuenta, C es igual a cien, D es igual a quinientos y M es igual a mil.\nSi una letra menor va delante, se resta: IX es igual a nueve, XL es igual a cuarenta, CM es igual a novecientos.\nNunca se repite una letra más de tres veces, y V, L y D no se repiten.\nEl año dos mil veintisiete es MMXXVII."
+    "voz": "I es igual a uno, V es igual a cinco, X es igual a diez, L es igual a cincuenta, C es igual a cien, D es igual a quinientos y M es igual a mil.\nSi una letra menor va delante, se resta: I, equis: nueve. Equis, ele: cuarenta. Ce, eme: novecientos.\nNunca se repite una letra más de tres veces, y V, L y D no se repiten.\nEl año dos mil veintisiete es eme, eme, equis, equis, uve, i, i."
    },
    "items": [
     {
@@ -1017,7 +1017,7 @@
     "title": "El primer múltiplo que comparten",
     "emoji": "📘",
     "text": "Múltiplos de 4: 4, 8, 12, 16… Múltiplos de 6: 6, 12, 18…\nEl primero que está en las dos listas es 12: m.c.m. de 4 y 6 = 12.\nCon factores primos: se cogen todos, y los repetidos con el exponente mayor.\n4 = 2² y 6 = 2 × 3. Sale 2² × 3 = 12.",
-    "voz": "Múltiplos de cuatro: cuatro, ocho, doce, dieciséis… Múltiplos de seis: seis, doce, dieciocho…\nEl primero que está en las dos listas es doce: m.c.m. De cuatro y seis es igual a doce.\nCon factores primos: se cogen todos, y los repetidos con el exponente mayor.\nCuatro es igual a dos al cuadrado y seis es igual a dos por tres. Sale dos al cuadrado por tres es igual a doce."
+    "voz": "Múltiplos de cuatro: cuatro, ocho, doce, dieciséis… Múltiplos de seis: seis, doce, dieciocho…\nEl primero que está en las dos listas es doce: mínimo común múltiplo de cuatro y seis es igual a doce.\nCon factores primos: se cogen todos, y los repetidos con el exponente mayor.\nCuatro es igual a dos al cuadrado y seis es igual a dos por tres. Sale dos al cuadrado por tres es igual a doce."
    },
    "gen": [
     {
@@ -1058,7 +1058,7 @@
     "title": "El divisor más grande que comparten",
     "emoji": "📘",
     "text": "Divisores de 12: 1, 2, 3, 4, 6, 12. Divisores de 18: 1, 2, 3, 6, 9, 18.\nEl mayor que está en las dos listas es 6: m.c.d. de 12 y 18 = 6.\nCon factores primos: se cogen solo los comunes, con el exponente menor.\n12 = 2² × 3 y 18 = 2 × 3². Sale 2 × 3 = 6.",
-    "voz": "Divisores de doce: uno, dos, tres, cuatro, seis, doce. Divisores de dieciocho: uno, dos, tres, seis, nueve, dieciocho.\nEl mayor que está en las dos listas es seis: m.c.d. De doce y dieciocho es igual a seis.\nCon factores primos: se cogen solo los comunes, con el exponente menor.\nDoce es igual a dos al cuadrado por tres y dieciocho es igual a dos por tres al cuadrado. Sale dos por tres es igual a seis."
+    "voz": "Divisores de doce: uno, dos, tres, cuatro, seis, doce. Divisores de dieciocho: uno, dos, tres, seis, nueve, dieciocho.\nEl mayor que está en las dos listas es seis: máximo común divisor de doce y dieciocho es igual a seis.\nCon factores primos: se cogen solo los comunes, con el exponente menor.\nDoce es igual a dos al cuadrado por tres y dieciocho es igual a dos por tres al cuadrado. Sale dos por tres es igual a seis."
    },
    "gen": [
     {
@@ -1097,7 +1097,7 @@
     "title": "¿Coincidir o repartir?",
     "emoji": "📘",
     "text": "Si algo se repite y buscas cuándo coincide, es el m.c.m.: autobuses, luces, turnos.\nSi quieres hacer grupos iguales lo más grandes posible, sin que sobre nada, es el m.c.d.: bolsas, lotes, trozos.\nEl m.c.m. es igual o mayor que los números. El m.c.d. es igual o menor.",
-    "voz": "Si algo se repite y buscas cuándo coincide, es el m.c.m.: autobuses, luces, turnos.\nSi quieres hacer grupos iguales lo más grandes posible, sin que sobre nada, es el m.c.d.: bolsas, lotes, trozos.\nEl m.c.m. Es igual o mayor que los números. El m.c.d. Es igual o menor."
+    "voz": "Si algo se repite y buscas cuándo coincide, es el mínimo común múltiplo: autobuses, luces, turnos.\nSi quieres hacer grupos iguales lo más grandes posible, sin que sobre nada, es el máximo común divisor: bolsas, lotes, trozos.\nEl mínimo común múltiplo es igual o mayor que los números. El máximo común divisor es igual o menor."
    },
    "items": [
     {
@@ -1754,7 +1754,7 @@
     "title": "Hacerla pequeña",
     "emoji": "📘",
     "text": "Dos fracciones son equivalentes si en cruz dan lo mismo: 2/3 y 8/12, porque 2 × 12 = 3 × 8.\nSimplificar: dividir arriba y abajo entre el mismo número.\nCuando ya no se puede más, es irreducible. Se llega de golpe dividiendo entre el m.c.d.",
-    "voz": "Dos fracciones son equivalentes si en cruz dan lo mismo: dos tercios y ocho doceavos, porque dos por doce es igual a tres por ocho.\nSimplificar: dividir arriba y abajo entre el mismo número.\nCuando ya no se puede más, es irreducible. Se llega de golpe dividiendo entre el m.c.d."
+    "voz": "Dos fracciones son equivalentes si en cruz dan lo mismo: dos tercios y ocho doceavos, porque dos por doce es igual a tres por ocho.\nSimplificar: dividir arriba y abajo entre el mismo número.\nCuando ya no se puede más, es irreducible. Se llega de golpe dividiendo entre el máximo común divisor."
    },
    "gen": [
     {
@@ -1823,7 +1823,7 @@
     "title": "Trozos del mismo tamaño",
     "emoji": "📘",
     "text": "Para comparar 2/3 y 3/4, busca el m.c.m. de 3 y 4: 12.\n2/3 = 8/12 y 3/4 = 9/12.\nAhora los trozos son iguales: 9 es más que 8, así que 3/4 es mayor.",
-    "voz": "Para comparar dos tercios y tres cuartos, busca el m.c.m. De tres y cuatro: doce.\nDos tercios es igual a ocho doceavos y tres cuartos es igual a nueve doceavos.\nAhora los trozos son iguales: nueve es más que ocho, así que tres cuartos es mayor."
+    "voz": "Para comparar dos tercios y tres cuartos, busca el mínimo común múltiplo de tres y cuatro: doce.\nDos tercios es igual a ocho doceavos y tres cuartos es igual a nueve doceavos.\nAhora los trozos son iguales: nueve es más que ocho, así que tres cuartos es mayor."
    },
    "gen": [
     {
@@ -1879,7 +1879,7 @@
     "title": "Primero, el mismo denominador",
     "emoji": "📘",
     "text": "1/2 + 1/3: el m.c.m. de 2 y 3 es 6.\n1/2 = 3/6 y 1/3 = 2/6.\n3/6 + 2/6 = 5/6.\nAl final, simplifica si se puede. Un número entero se pone sobre 1: 2 = 2/1.",
-    "voz": "Un medio más un tercio: el m.c.m. De dos y tres es seis.\nUn medio es igual a tres sextos y un tercio es igual a dos sextos.\nTres sextos más dos sextos es igual a cinco sextos.\nAl final, simplifica si se puede. Un número entero se pone sobre uno: dos es igual a dos unoavos."
+    "voz": "Un medio más un tercio: el mínimo común múltiplo de dos y tres es seis.\nUn medio es igual a tres sextos y un tercio es igual a dos sextos.\nTres sextos más dos sextos es igual a cinco sextos.\nAl final, simplifica si se puede. Un número entero se pone sobre uno: dos es dos partido por uno."
    },
    "gen": [
     {
@@ -2122,7 +2122,7 @@
     "title": "Tres trajes para el mismo número",
     "emoji": "📘",
     "text": "3/4 = 0,75 = 75 %.\nDe fracción a decimal: divide el de arriba entre el de abajo.\nDe decimal a porcentaje: multiplica por 100.\nAlgunas divisiones no acaban nunca: 1/3 = 0,333… Son decimales periódicos.",
-    "voz": "Tres cuartos es igual a cero coma setenta y cinco es igual a setenta y cinco por ciento.\nDe fracción a decimal: divide el de arriba entre el de abajo.\nDe decimal a porcentaje: multiplica por cien.\nAlgunas divisiones no acaban nunca: un tercio es igual a cero coma trescientos treinta y tres… Son decimales periódicos."
+    "voz": "Tres cuartos es igual a cero coma setenta y cinco es igual a setenta y cinco por ciento.\nDe fracción a decimal: divide el de arriba entre el de abajo.\nDe decimal a porcentaje: multiplica por cien.\nAlgunas divisiones no acaban nunca: un tercio es igual a cero coma tres tres tres, y así sin acabar. Son decimales periódicos."
    },
    "gen": [
     {
