@@ -440,8 +440,7 @@
      "q": "Un patio cuadrado tiene 81 baldosas. ¿Cuántas hay en cada lado?",
      "a": 9,
      "e": "√81 = 9.",
-     "long": true,
-     "picSvg": "<svg viewBox=\"0 0 110 110\"><rect x=\"4\" y=\"4\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"38\" y=\"4\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"72\" y=\"4\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"4\" y=\"38\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"38\" y=\"38\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"72\" y=\"38\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"4\" y=\"72\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"38\" y=\"72\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"72\" y=\"72\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/></svg>"
+     "long": true
     },
     {
      "t": "match",
