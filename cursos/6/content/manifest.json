@@ -1,0 +1,236 @@
+{
+  "info": "Índice del contenido de 6º (El tesoro milenario): épocas, mapa del tiempo, compañeros y personajes.",
+  "appVersion": "1.0.0",
+  "contentVersion": "2026.12.1",
+  "mascots": "content/mascots.json",
+  "avatar": "content/avatar.json",
+  "treasure": "content/treasure.json",
+  "islands": [
+    {
+      "id": "lengua",
+      "file": "content/islands6/lengua.json",
+      "art": "book",
+      "bg": "img/lugares/lengua.webp",
+      "bgH": "img/lugares/lengua-h.webp"
+    },
+    {
+      "id": "mates",
+      "file": "content/islands6/mates.json",
+      "art": "numbers",
+      "bg": "img/lugares/mates.webp",
+      "bgH": "img/lugares/mates-h.webp"
+    },
+    {
+      "id": "ciencias",
+      "file": "content/islands6/ciencias.json",
+      "art": "jungle",
+      "bg": "img/lugares/ciencias.webp",
+      "bgH": "img/lugares/ciencias-h.webp"
+    },
+    {
+      "id": "sociedad",
+      "file": "content/islands6/sociedad.json",
+      "art": "tower",
+      "bg": "img/lugares/sociedad.webp",
+      "bgH": "img/lugares/sociedad-h.webp"
+    },
+    {
+      "id": "ingles",
+      "file": "content/islands6/ingles.json",
+      "art": "tower",
+      "bg": "img/lugares/ingles.webp",
+      "bgH": "img/lugares/ingles-h.webp"
+    }
+  ],
+  "map": {
+    "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; hit = zona táctil propia, si la general no cubre el dibujo (x, y desde el centro, ancho y alto); dock = desplazamiento del punto donde se para la nave, o \"cartel\" para que se pose encima de su cartel. labelScale y shipWidth ajustan el tamaño del cartel y dla nave. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 6º la nave vuela libre: no hay rejilla.",
+    "ship": "img/map/nave-{personaje}.webp",
+    "shipRatio": 0.729,
+    "layouts": {
+      "vertical": {
+        "image": "img/map/mapa-vertical.webp",
+        "w": 1530,
+        "h": 2720,
+        "labelScale": 1.1,
+        "shipWidth": 210,
+        "islands": {
+          "lengua": {
+            "x": 390,
+            "y": 600,
+            "s": 1.05,
+            "label": [
+              0,
+              250
+            ],
+            "dock": [
+              -210,
+              170
+            ]
+          },
+          "mates": {
+            "x": 1150,
+            "y": 640,
+            "s": 1.05,
+            "label": [
+              0,
+              250
+            ],
+            "dock": [
+              -210,
+              170
+            ]
+          },
+          "tesoro": {
+            "x": 765,
+            "y": 1240,
+            "s": 1.05,
+            "label": [
+              0,
+              250
+            ],
+            "dock": [
+              -210,
+              170
+            ]
+          },
+          "ciencias": {
+            "x": 330,
+            "y": 1560,
+            "s": 1.05,
+            "label": [
+              0,
+              250
+            ],
+            "dock": [
+              -210,
+              170
+            ]
+          },
+          "sociedad": {
+            "x": 1200,
+            "y": 1700,
+            "s": 1.05,
+            "label": [
+              0,
+              250
+            ],
+            "dock": [
+              -210,
+              170
+            ]
+          },
+          "ingles": {
+            "x": 1090,
+            "y": 2260,
+            "s": 1.05,
+            "label": [
+              0,
+              250
+            ],
+            "dock": [
+              -210,
+              170
+            ]
+          }
+        }
+      },
+      "horizontal": {
+        "image": "img/map/mapa-horizontal.webp",
+        "w": 2720,
+        "h": 1530,
+        "labelScale": 1.05,
+        "shipWidth": 210,
+        "islands": {
+          "lengua": {
+            "x": 560,
+            "y": 440,
+            "s": 1,
+            "label": [
+              0,
+              220
+            ],
+            "dock": [
+              -230,
+              140
+            ]
+          },
+          "mates": {
+            "x": 2120,
+            "y": 430,
+            "s": 1,
+            "label": [
+              0,
+              220
+            ],
+            "dock": [
+              -230,
+              140
+            ]
+          },
+          "tesoro": {
+            "x": 1360,
+            "y": 760,
+            "s": 1,
+            "label": [
+              0,
+              220
+            ],
+            "dock": [
+              -230,
+              140
+            ]
+          },
+          "ciencias": {
+            "x": 420,
+            "y": 1050,
+            "s": 1,
+            "label": [
+              0,
+              220
+            ],
+            "dock": [
+              -230,
+              140
+            ]
+          },
+          "sociedad": {
+            "x": 1980,
+            "y": 900,
+            "s": 1,
+            "label": [
+              0,
+              220
+            ],
+            "dock": [
+              -230,
+              140
+            ]
+          },
+          "ingles": {
+            "x": 2300,
+            "y": 1220,
+            "s": 1,
+            "label": [
+              0,
+              220
+            ],
+            "dock": [
+              -230,
+              140
+            ]
+          }
+        }
+      }
+    }
+  },
+  "treasureBg": "img/lugares/tesoro.webp",
+  "donate": {
+    "info": "Enlace de donación de PayPal (por ejemplo https://www.paypal.com/donate/?hosted_button_id=XXXX o https://paypal.me/usuario). Si está vacío, no se muestra el botón. Solo aparece en la zona de padres.",
+    "paypal": "https://www.paypal.com/donate/?hosted_button_id=LSCTE4QZNRHSE&locale.x=es_ES"
+  },
+  "friends": {
+    "info": "Dirección de la página amigo.html de la web (carpeta docs, publicada con GitHub Pages), por ejemplo https://USUARIO.github.io/REPO/amigo.html. Si está vacía, el enlace compartido usa labusqueda://, que WhatsApp no deja tocar.",
+    "linkBase": "https://labusquedadeltesoro.com/amigo5.html"
+  },
+  "treasureBgH": "img/lugares/tesoro-h.webp"
+}

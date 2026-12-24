@@ -545,14 +545,16 @@
        "Bien",
        [
         "brilliant at",
-        "great at"
+        "great at",
+        "good at"
        ]
       ],
       [
        "Mal",
        [
         "bad at",
-        "terrible at"
+        "terrible at",
+        "not good at"
        ]
       ]
      ],
@@ -779,14 +781,16 @@
        "/t/",
        [
         "helped",
-        "danced"
+        "danced",
+        "watched"
        ]
       ],
       [
        "/d/",
        [
         "lived",
-        "played"
+        "played",
+        "opened"
        ]
       ]
      ],
@@ -1291,14 +1295,16 @@
        "Looks",
        [
         "tall",
-        "blond hair"
+        "blond hair",
+        "a beard"
        ]
       ],
       [
        "Personality",
        [
         "patient",
-        "funny"
+        "funny",
+        "shy"
        ]
       ]
      ],
@@ -1721,7 +1727,8 @@
       [
        "Glass",
        [
-        "glass jar"
+        "glass jar",
+        "glass bottle"
        ]
       ]
      ],
@@ -1875,14 +1882,16 @@
        "You should",
        [
         "plant trees",
-        "recycle paper"
+        "recycle paper",
+        "save water"
        ]
       ],
       [
        "You shouldn't",
        [
         "waste water",
-        "throw rubbish on the beach"
+        "drop litter",
+        "leave lights on"
        ]
       ]
      ],
@@ -2994,7 +3003,8 @@
       [
        "Water",
        [
-        "ferry"
+        "ferry",
+        "ship"
        ]
       ],
       [
@@ -3096,14 +3106,16 @@
        "There were",
        [
         "horses",
-        "candles"
+        "candles",
+        "markets"
        ]
       ],
       [
        "There weren't",
        [
         "mobile phones",
-        "electric cars"
+        "electric cars",
+        "computers"
        ]
       ]
      ],
@@ -3117,14 +3129,16 @@
        "There was",
        [
         "a river",
-        "a fountain"
+        "a fountain",
+        "an old mill"
        ]
       ],
       [
        "There were",
        [
         "many trees",
-        "three shops"
+        "three shops",
+        "some horses"
        ]
       ]
      ],
@@ -3194,14 +3208,16 @@
        "You must",
        [
         "wear a helmet",
-        "stop at a red light"
+        "stop at red",
+        "look both ways"
        ]
       ],
       [
        "You mustn't",
        [
-        "use your phone while driving",
-        "run across the road"
+        "text and drive",
+        "run across the road",
+        "cycle with no hands"
        ]
       ]
      ],
@@ -3799,14 +3815,16 @@
        "Adjective",
        [
         "loud",
-        "beautiful"
+        "beautiful",
+        "slow"
        ]
       ],
       [
        "Adverb",
        [
         "loudly",
-        "beautifully"
+        "beautifully",
+        "slowly"
        ]
       ]
      ],
@@ -4839,14 +4857,16 @@
        "Good",
        [
         "trees",
-        "bikes"
+        "bikes",
+        "solar panels"
        ]
       ],
       [
        "Bad",
        [
         "smoke",
-        "traffic jams"
+        "traffic jams",
+        "forest fires"
        ]
       ]
      ],
@@ -5408,14 +5428,16 @@
        "Safe",
        [
         "ask an adult",
-        "log out"
+        "log out",
+        "use a long password"
        ]
       ],
       [
        "Not safe",
        [
         "share your address",
-        "chat with strangers"
+        "chat with strangers",
+        "open strange links"
        ]
       ]
      ],
@@ -5548,14 +5570,16 @@
        "Past",
        [
         "yesterday",
-        "last year"
+        "last year",
+        "two days ago"
        ]
       ],
       [
        "Future",
        [
         "tomorrow",
-        "in 2090"
+        "in 2090",
+        "next week"
        ]
       ]
      ],
@@ -5722,14 +5746,16 @@
        "Polite",
        [
         "Could I…, please?",
-        "Excuse me."
+        "Excuse me.",
+        "Thank you."
        ]
       ],
       [
        "Not polite",
        [
         "Give me that!",
-        "Move!"
+        "Move!",
+        "Hurry up!"
        ]
       ]
      ],

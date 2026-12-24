@@ -14,6 +14,7 @@
     "serve1": "node tools/curso.mjs 1 && node tools/serve.mjs build/www1",
     "serve3": "node tools/curso.mjs 3 && node tools/serve.mjs build/www3",
     "serve5": "node tools/curso.mjs 5 && node tools/serve.mjs build/www5",
+    "serve6": "node tools/curso.mjs 6 && node tools/serve.mjs build/www6",
     "serve:web": "node tools/serve.mjs docs",
     "validate:todo": "node tools/todo.mjs validar",
     "web:todo": "node tools/todo.mjs web",

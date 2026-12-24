@@ -1,0 +1,29 @@
+{
+  "info": "Datos de la app de 6º (El tesoro milenario). Se construye copiando el código de www/ y poniendo encima lo de esta carpeta (contenido, imágenes, voces e index.html).",
+  "curso": 6,
+  "appId": "es.eltesoropirata.sexto",
+  "flavor": "sexto",
+  "esquemaAmigo": "labusqueda6",
+  "nombre": "La Búsqueda del Tesoro (6º Primaria)",
+  "corto": "Tesoro 6º",
+  "descripcion": "Aventura en una nave de época por el tiempo para aprender Lengua, Matemáticas, Ciencias de la Naturaleza, Ciencias Sociales e Inglés de 6º de Primaria.",
+  "color": "#6a4a9c",
+  "web": "jugar6",
+  "apk": "la-busqueda-del-tesoro-6.apk",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/sexto-1.0.0/la-busqueda-del-tesoro-6.apk",
+  "cache": "tesoro6-",
+  "vozPropia": true,
+  "version": {
+    "codigo": 1,
+    "nombre": "1.0.0"
+  },
+  "pagina": {
+    "archivo": "sexto.html",
+    "titulo": "El tesoro milenario",
+    "resumen": "Lengua, Matemáticas, Ciencias, Sociales e Inglés en una nave de época, de viaje por el tiempo.",
+    "icono": "img/icono6.webp",
+    "privacidad": "privacidad6.html",
+    "nueva": true,
+    "megas": 44
+  }
+}

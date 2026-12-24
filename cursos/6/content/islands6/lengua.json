@@ -21,7 +21,7 @@
   {
    "id": "con",
    "name": "El scriptorium de las vidas",
-   "emoji": "🪶",
+   "emoji": "🖋️",
    "description": "Las lenguas de España, el andaluz, biografías, recursos literarios, el indicativo y la tilde diacrítica."
   },
   {
@@ -610,14 +610,16 @@
        "Sinónimos",
        [
         "bello y hermoso",
-        "acabar y terminar"
+        "acabar y terminar",
+        "enfadado y furioso"
        ]
       ],
       [
        "Antónimos",
        [
         "útil e inútil",
-        "ganar y perder"
+        "ganar y perder",
+        "subir y bajar"
        ]
       ]
      ],
@@ -1498,15 +1500,17 @@
       [
        "Estereotipo",
        [
-        "los mayores no entienden de móviles",
-        "a los chicos no les gusta bailar"
+        "los mayores no usan móvil",
+        "a los chicos no les gusta bailar",
+        "las niñas no saben jugar al fútbol"
        ]
       ],
       [
        "Hecho",
        [
         "mi abuelo tiene 70 años",
-        "en clase somos 24"
+        "en clase somos 24",
+        "Lucía juega de portera"
        ]
       ]
      ],
@@ -1648,14 +1652,16 @@
        "Hecho",
        [
         "el agua hierve a 100 °C",
-        "el patio mide 400 m²"
+        "el patio mide 400 m²",
+        "un año tiene 12 meses"
        ]
       ],
       [
        "Opinión",
        [
         "el patio es feo",
-        "la lluvia es bonita"
+        "la lluvia es bonita",
+        "leer es divertido"
        ]
       ]
      ],
@@ -1980,14 +1986,16 @@
        "Determinante",
        [
         "esta casa",
-        "algún día"
+        "algún día",
+        "muchos libros"
        ]
       ],
       [
        "Pronombre",
        [
         "quiero esta",
-        "vino alguien"
+        "vino alguien",
+        "no falta nada"
        ]
       ]
      ],
@@ -2614,14 +2622,16 @@
        "Con h",
        [
         "_ice la cama",
-        "un _echo real"
+        "un _echo real",
+        "está bien _echo"
        ]
       ],
       [
        "Sin h",
        [
         "_eché agua",
-        "_echa una mano"
+        "_echa una mano",
+        "te _echo de menos"
        ]
       ]
      ],
@@ -3177,14 +3187,16 @@
        "Comparación",
        [
         "blanco como la nieve",
-        "igual que un rayo"
+        "igual que un rayo",
+        "lento como un caracol"
        ]
       ],
       [
        "Metáfora",
        [
         "las perlas de tu boca",
-        "su pelo es oro"
+        "su pelo es oro",
+        "tus ojos son dos soles"
        ]
       ]
      ],
@@ -3284,14 +3296,16 @@
        "Frase",
        [
         "¡Hasta luego!",
-        "Prohibido el paso"
+        "Prohibido el paso",
+        "¡Qué calor!"
        ]
       ],
       [
        "Oración",
        [
         "Llueve mucho.",
-        "Cierra la puerta."
+        "Cierra la puerta.",
+        "¿Vienes hoy?"
        ]
       ]
      ],
@@ -3662,7 +3676,7 @@
    "id": "l6-con-8",
    "zone": "con",
    "title": "La tilde que distingue",
-   "emoji": "🪞",
+   "emoji": "🎭",
    "reading": {
     "kind": "ficha",
     "title": "Tilde diacrítica",
@@ -3891,14 +3905,16 @@
        "A ver",
        [
         "voy … a mi abuela",
-        "… qué pasa"
+        "… qué pasa",
+        "vamos … el mar"
        ]
       ],
       [
        "Haber",
        [
         "tiene que … leche",
-        "sin … comido"
+        "sin … comido",
+        "puede … gente"
        ]
       ]
      ],
@@ -4181,15 +4197,17 @@
       [
        "Noticia",
        [
-        "ayer se inauguró el puente",
-        "un incendio esta madrugada"
+        "ayer abrió el puente",
+        "un incendio esta madrugada",
+        "gana el equipo local"
        ]
       ],
       [
        "Reportaje",
        [
-        "así viven las abejas en la ciudad",
-        "un año entre faros"
+        "las abejas en la ciudad",
+        "un año entre faros",
+        "cómo se hace un violín"
        ]
       ]
      ],
@@ -4512,14 +4530,16 @@
        "Rima",
        [
         "cuento",
-        "lento"
+        "lento",
+        "momento"
        ]
       ],
       [
        "No rima",
        [
         "viejo",
-        "tiempo"
+        "tiempo",
+        "cielo"
        ]
       ]
      ],
@@ -4792,14 +4812,16 @@
        "CD",
        [
         "come UNA PERA",
-        "vi A TU MADRE"
+        "vi A TU MADRE",
+        "abre LA PUERTA"
        ]
       ],
       [
        "CI",
        [
         "habla A SU PERRO",
-        "da agua A LAS PLANTAS"
+        "da agua A LAS PLANTAS",
+        "escribe A SU TÍA"
        ]
       ]
      ],
@@ -5146,14 +5168,16 @@
        "Hay",
        [
         "… mucha gente",
-        "… que irse"
+        "… que irse",
+        "no … pan"
        ]
       ],
       [
        "Ahí",
        [
         "está …",
-        "mira …"
+        "mira …",
+        "ponlo …"
        ]
       ]
      ],
@@ -5388,14 +5412,16 @@
        "Hecho",
        [
         "viven 300 vecinos",
-        "limpian cada primavera"
+        "limpian cada primavera",
+        "se secaron tres fuentes"
        ]
       ],
       [
        "Opinión",
        [
-        "puede ayudar en las sequías",
-        "pensé que venía a mover piedras"
+        "puede ayudar en sequías",
+        "creí que movería piedras",
+        "es un trabajo precioso"
        ]
       ]
      ],
@@ -5423,14 +5449,16 @@
        "Formal",
        [
         "Le saluda atentamente",
-        "¿Sería tan amable?"
+        "¿Sería tan amable?",
+        "Estimado señor"
        ]
       ],
       [
        "Informal",
        [
         "¡Hasta luego!",
-        "¿Me pasas eso?"
+        "¿Me pasas eso?",
+        "¿Qué pasa, tío?"
        ]
       ]
      ],
@@ -5543,14 +5571,16 @@
        "Comedia",
        [
         "final feliz",
-        "enredos y risas"
+        "enredos y risas",
+        "gente corriente"
        ]
       ],
       [
        "Tragedia",
        [
         "final triste",
-        "destino terrible"
+        "destino terrible",
+        "héroes que sufren"
        ]
       ]
      ],
@@ -5750,14 +5780,16 @@
        "Eufemismo",
        [
         "tercera edad",
-        "fallecer"
+        "fallecer",
+        "dar a luz"
        ]
       ],
       [
        "Directa",
        [
         "vejez",
-        "morir"
+        "morir",
+        "parir"
        ]
       ]
      ],
@@ -6109,14 +6141,16 @@
        "Paréntesis",
        [
         "una acotación",
-        "un dato extra"
+        "un dato extra",
+        "unos años de vida"
        ]
       ],
       [
        "Comillas",
        [
         "unas palabras exactas",
-        "un verso citado"
+        "un verso citado",
+        "el título de un poema"
        ]
       ]
      ],
@@ -6529,14 +6563,16 @@
        "Homónimas",
        [
         "tubo y tuvo",
-        "hola y ola"
+        "hola y ola",
+        "vaca y baca"
        ]
       ],
       [
        "Parónimas",
        [
         "hombre y hambre",
-        "efecto y afecto"
+        "efecto y afecto",
+        "actitud y aptitud"
        ]
       ]
      ],
@@ -6571,7 +6607,7 @@
    "id": "l6-poe-2",
    "zone": "poe",
    "title": "El atributo",
-   "emoji": "🪞",
+   "emoji": "🎭",
    "reading": {
     "kind": "ficha",
     "title": "Ser, estar y parecer",
@@ -6587,14 +6623,16 @@
        "Nominal",
        [
         "Leo es músico.",
-        "El cielo está gris."
+        "El cielo está gris.",
+        "Eva parece feliz."
        ]
       ],
       [
        "Verbal",
        [
         "Leo toca el piano.",
-        "El cielo se nubla."
+        "El cielo se nubla.",
+        "Eva se ríe."
        ]
       ]
      ],
@@ -6709,15 +6747,17 @@
       [
        "Activa",
        [
-        "El gato rompió el jarrón.",
-        "Llegaron tarde."
+        "El gato rompió un vaso.",
+        "Llegaron tarde.",
+        "Ana pinta un cuadro."
        ]
       ],
       [
        "Pasiva",
        [
         "El jarrón fue roto.",
-        "La ley fue aprobada."
+        "La ley fue aprobada.",
+        "El gol fue anulado."
        ]
       ]
      ],
@@ -7047,14 +7087,16 @@
        "Dos puntos",
        [
         "antes de una cita",
-        "tras «Estimado señor»"
+        "tras «Estimado señor»",
+        "antes de una lista"
        ]
       ],
       [
        "Suspensivos",
        [
         "una frase sin acabar",
-        "una duda"
+        "una duda",
+        "un momento de intriga"
        ]
       ]
      ],
@@ -7208,8 +7250,8 @@
     "kind": "lectura",
     "title": "Receta para parar el tiempo",
     "emoji": "⏳",
-    "text": "Coge un trozo de tarde,\nel más azul que haya,\ny ponlo en la ventana\na que le dé la calma.\n\nAñade dos silencios,\nla risa de tu hermana,\nun grillo que se olvida\nde que la noche acaba.\n\nEl viento, que es curioso,\nvendrá a meter la pata:\ndile que no hay relojes,\nque aquí no pasa nada.\n\nY cuando el sol se esconda\ndetrás de aquella tapia,\nabre las manos, mira:\nel tiempo es lo que guardas.",
-    "voz": "Coge un trozo de tarde,\nEl más azul que haya,\nY ponlo en la ventana\nA que le dé la calma.\n\nAñade dos silencios,\nLa risa de tu hermana,\nUn grillo que se olvida\nDe que la noche acaba.\n\nEl viento, que es curioso,\nVendrá a meter la pata:\nDile que no hay relojes,\nQue aquí no pasa nada.\n\nY cuando el sol se esconda\nDetrás de aquella tapia,\nAbre las manos, mira:\nEl tiempo es lo que guardas."
+    "text": "Coge un trozo de tarde,\nel más azul del agua,\ny ponlo en la ventana\na que le dé la calma.\n\nAñade dos silencios,\nla risa de tu hermana,\nun grillo que se olvida\nde que la noche acaba.\n\nEl viento, que es curioso,\nvendrá a meter la pata:\ndile que no hay relojes,\nque aquí no pasa nada.\n\nY cuando el sol se esconda\ndetrás de aquella tapia,\nabre las manos, mira:\nel tiempo es lo que guardas.",
+    "voz": "Coge un trozo de tarde,\nEl más azul del agua,\nY ponlo en la ventana\nA que le dé la calma.\n\nAñade dos silencios,\nLa risa de tu hermana,\nUn grillo que se olvida\nDe que la noche acaba.\n\nEl viento, que es curioso,\nVendrá a meter la pata:\nDile que no hay relojes,\nQue aquí no pasa nada.\n\nY cuando el sol se esconda\nDetrás de aquella tapia,\nAbre las manos, mira:\nEl tiempo es lo que guardas."
    },
    "items": [
     {
@@ -7240,7 +7282,7 @@
       "un grillo",
       "un reloj"
      ],
-     "e": "«El más azul que haya.»"
+     "e": "«El más azul del agua.»"
     },
     {
      "q": "«El viento, que es curioso» es…",
@@ -7258,7 +7300,7 @@
       "todos, en consonante",
       "ninguno"
      ],
-     "e": "haya, calma, hermana, acaba: a-a.",
+     "e": "agua, calma, hermana, acaba: a-a.",
      "wide": true
     },
     {

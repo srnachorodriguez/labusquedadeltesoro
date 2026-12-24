@@ -1,0 +1,24 @@
+/* Aspecto propio de 6º (viaje en el tiempo): cielo lila y turquesa, ciruela y latón. Se carga después de app.css. */
+[data-curso="6"] .mapbox{background:#9fd8e6}
+[data-curso="6"] .wake-p{fill:#ffe9a8}
+[data-curso="6"] .twk{fill:#fff3c4}
+:root[data-curso="6"]{
+  --sea:#8a86cf;--sea2:#4f4a94;--sea3:#d9ecf6;--deep:#3b3370;
+  --parch:#fffdf8;--parch2:#f4eefb;--parch-line:#d8c79f;--parch-hi:#ffffff;
+  --wood:#7a55ac;--wood2:#5d3d8c;--wood3:#392358;--wood-hi:#e6c374;--wood-txt:#fffdf6;
+  --ink:#2c2344;--ink2:#61567c;--soft:#e2f4f6;
+  --shadow:rgba(40,28,80,.26);--overlay:rgba(28,20,56,.68);
+  --waves:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='150'%3E%3Cg fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' opacity='.28'%3E%3Ccircle cx='54' cy='52' r='26'/%3E%3Cpath d='M54 36v16l11 8'/%3E%3Ccircle cx='160' cy='100' r='18'/%3E%3Ccircle cx='160' cy='100' r='6'/%3E%3Cpath d='M160 82v-7M160 118v7M142 100h-7M178 100h7M147 87l-5-5M173 113l5 5M173 87l5-5M147 113l-5 5'/%3E%3Cpath d='M20 126q12-9 24 0t24 0M140 30q12-9 24 0t24 0'/%3E%3C/g%3E%3C/svg%3E");
+}
+:root[data-curso="6"][data-theme=dark]{
+  --sea:#48427c;--sea2:#262148;--sea3:#6c66a8;--deep:#16122c;
+  --parch:#2c2643;--parch2:#231e37;--parch-line:#5d5378;--parch-hi:#3b3456;
+  --wood:#694795;--wood2:#4b3070;--wood3:#251739;--wood-hi:#c9a558;
+  --ink:#f7f2ff;--ink2:#cfc5e4;--soft:#24434d;--shadow:rgba(0,0,0,.45);
+}
+:root[data-curso="6"][data-theme=soft]{
+  --sea:#cfcbe8;--sea2:#a29cc8;--sea3:#e4eef4;--deep:#676092;--parch:#fcfaf6;--parch2:#f2eef6;
+}
+/* Los nombres de las épocas son largos: caben en dos líneas en el móvil */
+[data-curso="6"] .ihead h1{font-size:clamp(21px,5.6vw,32px)}
+[data-curso="6"] .tstars .bigstars{font-size:clamp(40px,12vw,64px);white-space:nowrap}

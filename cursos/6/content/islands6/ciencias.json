@@ -36,7 +36,7 @@
    "id": "c6-tie-1",
    "zone": "tie",
    "title": "Rocas",
-   "emoji": "🪨",
+   "emoji": "🗿",
    "reading": {
     "kind": "ficha",
     "title": "Tres familias",
@@ -415,7 +415,8 @@
        "De dentro",
        [
         "volcán",
-        "terremoto"
+        "terremoto",
+        "choque de placas"
        ]
       ],
       [
@@ -656,14 +657,16 @@
        "Más",
        [
         "web de una universidad",
-        "museo de ciencias"
+        "museo de ciencias",
+        "enciclopedia"
        ]
       ],
       [
        "Menos",
        [
         "cadena de mensajes",
-        "vídeo sin autor"
+        "vídeo sin autor",
+        "anuncio"
        ]
       ]
      ],
@@ -783,8 +786,9 @@
       [
        "Sí",
        [
-        "un dibujo tuyo sin firmar",
-        "una receta"
+        "un dibujo sin firmar",
+        "una receta",
+        "una foto del mar"
        ]
       ],
       [
@@ -792,7 +796,7 @@
        [
         "tu dirección",
         "tu contraseña",
-        "la foto de otro sin permiso"
+        "la foto de un amigo"
        ]
       ]
      ],
@@ -930,15 +934,17 @@
       [
        "Hipótesis",
        [
-        "creo que el hielo tardará más a la sombra",
-        "quizás la sal ayude"
+        "creo que tardará más",
+        "quizás la sal ayude",
+        "seguro que flota"
        ]
       ],
       [
        "Dato",
        [
         "tardó 12 minutos",
-        "midió 8 cm"
+        "midió 8 cm",
+        "pesó 40 gramos"
        ]
       ]
      ],
@@ -1533,14 +1539,16 @@
        "Menor",
        [
         "va a los pulmones",
-        "coge oxígeno"
+        "coge oxígeno",
+        "es la vuelta corta"
        ]
       ],
       [
        "Mayor",
        [
         "va a todo el cuerpo",
-        "reparte oxígeno"
+        "reparte oxígeno",
+        "es la vuelta larga"
        ]
       ]
      ],
@@ -1706,26 +1714,20 @@
      "e": "O se hace un trasplante."
     },
     {
-     "t": "sort",
-     "q": "¿Por dónde sale?",
-     "g": [
+     "t": "match",
+     "q": "¿Quién echa cada cosa?",
+     "p": [
       [
-       "Riñones",
-       [
-        "orina"
-       ]
+       "riñones",
+       "orina"
       ],
       [
-       "Piel",
-       [
-        "sudor"
-       ]
+       "piel",
+       "sudor"
       ],
       [
-       "Pulmones",
-       [
-        "dióxido de carbono"
-       ]
+       "pulmones",
+       "dióxido de carbono"
       ]
      ],
      "e": "Son tres salidas distintas."
@@ -1775,7 +1777,8 @@
        "Masculino",
        [
         "testículos",
-        "pene"
+        "pene",
+        "próstata"
        ]
       ]
      ],
@@ -2006,15 +2009,11 @@
        ]
       ],
       [
-       "Sobre todo en chicos",
+       "Solo en chicas o en chicos",
        [
-        "voz más grave"
-       ]
-      ],
-      [
-       "En chicas",
-       [
-        "menstruación"
+        "menstruación",
+        "nuez marcada",
+        "crecen los pechos"
        ]
       ]
      ],
@@ -2398,14 +2397,16 @@
        "Tabaco",
        [
         "pulmones",
-        "aliento"
+        "aliento",
+        "dientes amarillos"
        ]
       ],
       [
        "Alcohol",
        [
         "hígado",
-        "reflejos"
+        "reflejos",
+        "equilibrio"
        ]
       ]
      ],
@@ -2632,14 +2633,16 @@
        "Flota",
        [
         "corcho, 0,2",
-        "hielo, 0,9"
+        "hielo, 0,9",
+        "aceite, 0,9"
        ]
       ],
       [
        "Se hunde",
        [
         "hierro, 7,9",
-        "vidrio, 2,5"
+        "vidrio, 2,5",
+        "oro, 19,3"
        ]
       ]
      ],
@@ -3406,14 +3409,16 @@
        "Sensor",
        [
         "de luz",
-        "de temperatura"
+        "de temperatura",
+        "de distancia"
        ]
       ],
       [
        "Actuador",
        [
         "motor",
-        "altavoz"
+        "altavoz",
+        "bombilla"
        ]
       ]
      ],

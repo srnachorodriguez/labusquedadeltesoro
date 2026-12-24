@@ -141,24 +141,26 @@
     },
     {
      "t": "sort",
-     "q": "¿Dentro o fuera de la Meseta?",
+     "q": "¿Bordea la Meseta o está lejos?",
      "g": [
       [
-       "Dentro",
+       "La bordea",
        [
-        "Sistema Central",
-        "Montes de Toledo"
+        "Sierra Morena",
+        "Sistema Ibérico",
+        "Cordillera Cantábrica"
        ]
       ],
       [
-       "Fuera",
+       "Está lejos",
        [
         "Pirineos",
-        "Sistemas Béticos"
+        "Sistemas Béticos",
+        "Teide"
        ]
       ]
      ],
-     "e": "Dos la cruzan."
+     "e": "Cuatro sierras la rodean."
     }
    ]
   },
@@ -198,19 +200,15 @@
       [
        "Azul",
        [
-        "caja de cartón"
-       ]
-      ],
-      [
-       "Verde",
-       [
-        "frasco de vidrio"
+        "caja de cartón",
+        "periódico"
        ]
       ],
       [
        "Marrón",
        [
-        "restos de fruta"
+        "restos de fruta",
+        "cáscara de huevo"
        ]
       ]
      ],
@@ -480,14 +478,16 @@
        "Derecho",
        [
         "educación",
-        "libertad de expresión"
+        "libertad de expresión",
+        "salud"
        ]
       ],
       [
        "Deber",
        [
         "pagar impuestos",
-        "cumplir las leyes"
+        "cumplir las leyes",
+        "respetar a los demás"
        ]
       ]
      ],
@@ -646,14 +646,16 @@
        "Junta",
        [
         "colegios",
-        "centros de salud"
+        "centros de salud",
+        "parques naturales"
        ]
       ],
       [
        "Ayuntamiento",
        [
         "farolas",
-        "recogida de basura"
+        "recogida de basura",
+        "columpios del parque"
        ]
       ]
      ],
@@ -859,7 +861,8 @@
      "a": "Copenhague",
      "o": [
       "Oslo",
-      "Helsinki"
+      "Helsinki",
+      "Estocolmo"
      ],
      "e": "Allí está la Sirenita."
     },
@@ -907,14 +910,16 @@
        "Norte",
        [
         "Oslo",
-        "Helsinki"
+        "Helsinki",
+        "Estocolmo"
        ]
       ],
       [
        "Sur",
        [
         "Atenas",
-        "Lisboa"
+        "Lisboa",
+        "Roma"
        ]
       ]
      ],
@@ -1123,14 +1128,16 @@
        "Unión Europea",
        [
         "euro",
-        "normas de seguridad de juguetes"
+        "juguetes seguros",
+        "programa Erasmus"
        ]
       ],
       [
        "Ayuntamiento",
        [
         "parques",
-        "farolas"
+        "farolas",
+        "autobús urbano"
        ]
       ]
      ],
@@ -1327,14 +1334,16 @@
        "Bien",
        [
         "una mesa",
-        "un libro"
+        "un libro",
+        "una bici"
        ]
       ],
       [
        "Servicio",
        [
         "un corte de pelo",
-        "una clase"
+        "una clase",
+        "un viaje en taxi"
        ]
       ]
      ],
@@ -1394,14 +1403,16 @@
        "Pública",
        [
         "un hospital del SAS",
-        "Correos"
+        "Correos",
+        "una escuela pública"
        ]
       ],
       [
        "Privada",
        [
         "una panadería",
-        "un taller"
+        "un taller",
+        "una tienda de ropa"
        ]
       ]
      ],
@@ -1839,15 +1850,17 @@
       [
        "Justo",
        [
-        "mismo sueldo por el mismo trabajo",
-        "elegir a quien mejor lo hace"
+        "mismo trabajo, mismo sueldo",
+        "elegir al mejor",
+        "descanso para todos"
        ]
       ],
       [
        "Injusto",
        [
-        "no contratarla porque es madre",
-        "preguntarle si es de aquí"
+        "despedir por ser madre",
+        "pagar menos a una mujer",
+        "burlarse de un acento"
        ]
       ]
      ],
@@ -2573,14 +2586,16 @@
        "Causa",
        [
         "quemar petróleo",
-        "talar bosques"
+        "talar bosques",
+        "gastar sin parar"
        ]
       ],
       [
        "Consecuencia",
        [
         "deshielo",
-        "sube el mar"
+        "sube el mar",
+        "sequías"
        ]
       ]
      ],
@@ -2937,14 +2952,16 @@
        "Antes",
        [
         "taller artesano",
-        "casi todos en el campo"
+        "casi todos en el campo",
+        "viajar en carro"
        ]
       ],
       [
        "Después",
        [
         "trabajo en cadena",
-        "ciudades con humo"
+        "ciudades con humo",
+        "viajar en tren"
        ]
       ]
      ],
@@ -3105,14 +3122,16 @@
        "Burguesía",
        [
         "dueño de la fábrica",
-        "banquero"
+        "banquero",
+        "gran comerciante"
        ]
       ],
       [
        "Clase obrera",
        [
         "minero",
-        "hilandera"
+        "hilandera",
+        "obrero del puerto"
        ]
       ]
      ],
@@ -3215,15 +3234,17 @@
       [
        "Romanticismo",
        [
-        "una tormenta y un castillo",
-        "un amor imposible"
+        "un castillo en ruinas",
+        "un amor imposible",
+        "una noche de tormenta"
        ]
       ],
       [
        "Realismo",
        [
         "una mujer lavando ropa",
-        "obreros cansados"
+        "obreros cansados",
+        "un mercado"
        ]
       ]
      ],
@@ -3350,14 +3371,16 @@
        "Democracia",
        [
         "elecciones libres",
-        "varios partidos"
+        "varios partidos",
+        "libertad de prensa"
        ]
       ],
       [
        "Dictadura",
        [
         "censura",
-        "un solo partido"
+        "un solo partido",
+        "presos por opinar"
        ]
       ]
      ],
@@ -3549,7 +3572,8 @@
        "Sí",
        [
         "ir al cine censurado",
-        "emigrar a Alemania"
+        "emigrar a Alemania",
+        "ir a la playa"
        ]
       ]
      ],
@@ -3927,14 +3951,16 @@
        "Avance",
        [
         "poder votar",
-        "poder estudiar"
+        "poder estudiar",
+        "poder ser jueza"
        ]
       ],
       [
        "Retroceso",
        [
         "pedir permiso al marido",
-        "cobrar menos"
+        "cobrar menos",
+        "no poder votar"
        ]
       ]
      ],
@@ -4123,13 +4149,15 @@
       [
        "Toque",
        [
-        "Paco de Lucía"
+        "Paco de Lucía",
+        "Vicente Amigo"
        ]
       ],
       [
        "Baile",
        [
-        "Carmen Amaya"
+        "Carmen Amaya",
+        "Matilde Coral"
        ]
       ]
      ],
