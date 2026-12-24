@@ -1,0 +1,136 @@
+{
+  "info": "Compañeros de viaje de 5º (Egipto). 'art' es el artículo de la especie para el saludo («Soy Nefer, la gata»). En las frases, {name} es el nombre del niño o niña.",
+  "mascots": [
+    {
+      "id": "nefer",
+      "name": "Nefer",
+      "species": "gata",
+      "art": "la",
+      "img": "img/mascots/nefer.webp"
+    },
+    {
+      "id": "duna",
+      "name": "Duna",
+      "species": "camella",
+      "art": "la",
+      "img": "img/mascots/duna.webp"
+    },
+    {
+      "id": "ibi",
+      "name": "Ibi",
+      "species": "ibis",
+      "art": "el",
+      "img": "img/mascots/ibi.webp"
+    },
+    {
+      "id": "coco",
+      "name": "Coco",
+      "species": "cocodrilo",
+      "art": "el",
+      "img": "img/mascots/coco.webp"
+    },
+    {
+      "id": "hapi",
+      "name": "Hapi",
+      "species": "hipopótamo",
+      "art": "el",
+      "img": "img/mascots/hapi.webp"
+    },
+    {
+      "id": "zerda",
+      "name": "Zerda",
+      "species": "zorrita del desierto",
+      "art": "la",
+      "img": "img/mascots/zerda.webp"
+    },
+    {
+      "id": "ra",
+      "name": "Ra",
+      "species": "halcón",
+      "art": "el",
+      "img": "img/mascots/ra.webp"
+    },
+    {
+      "id": "brinco",
+      "name": "Brinco",
+      "species": "jerbo",
+      "art": "el",
+      "img": "img/mascots/brinco.webp"
+    },
+    {
+      "id": "tuta",
+      "name": "Tuta",
+      "species": "tortuga",
+      "art": "la",
+      "img": "img/mascots/tuta.webp"
+    }
+  ],
+  "phrases": {
+    "hello": [
+      "¡Hola, {name}! ¿Subimos al coche?",
+      "¡Hola, {name}! Las pirámides nos esperan.",
+      "¡Qué bien verte, {name}!"
+    ],
+    "start": [
+      "¡En marcha!",
+      "¡A por el tesoro!",
+      "¡Tú puedes!",
+      "Con calma, que lo haces genial."
+    ],
+    "ok": [
+      "¡Muy bien!",
+      "¡Genial!",
+      "¡Fantástico!",
+      "¡Así se hace!",
+      "¡Correcto!",
+      "¡Bravo!",
+      "¡Lo has clavado!",
+      "¡Estupendo!",
+      "¡Buen trabajo!",
+      "¡Digno de un faraón!"
+    ],
+    "ko": [
+      "¡Casi! Lee la explicación.",
+      "No pasa nada, así se aprende.",
+      "¡Uy! La próxima la aciertas.",
+      "Vamos a verlo juntos.",
+      "Equivocarse también es aprender."
+    ],
+    "streak": [
+      "¡Tres seguidas! ¡Qué racha!",
+      "¡Imparable!",
+      "¡Vas a toda velocidad!"
+    ],
+    "read": [
+      "Lee con calma y fíjate en los detalles.",
+      "Primero leemos y luego jugamos.",
+      "Puedes volver a leer el texto cuando quieras."
+    ],
+    "win": [
+      "¡Nivel conquistado!",
+      "¡Bandera plantada!",
+      "¡Has descifrado otro secreto!"
+    ],
+    "perfect": [
+      "¡Tres estrellas! ¡Perfecto!",
+      "¡Sin fallos! ¡Es increíble!"
+    ],
+    "almost": [
+      "¡Casi lo tienes! Vuelve a intentarlo.",
+      "Un poquito más y lo consigues."
+    ],
+    "trophy": [
+      "¡Has ganado una pieza del tesoro!",
+      "¡Mira qué tesoro has encontrado!"
+    ],
+    "medal": [
+      "¡Lo has completado todo! ¡Medalla especial!"
+    ],
+    "rest": [
+      "¡Hora de descansar! Mañana seguimos."
+    ],
+    "unlock": [
+      "¡Nuevo premio para tu personaje!"
+    ]
+  }
+}

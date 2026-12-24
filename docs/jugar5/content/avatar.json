@@ -1,0 +1,246 @@
+{
+  "info": "Galería de personajes de 5º. 'pirates' (se llama así en el código): personajes elegibles (img cuerpo entero, face retrato redondo). 'frames' y 'pets': premios. 'unlock' puede ser {\"medal\":\"lugar\"} o {\"trophies\":N}. El orden importa: el código de tesoro guarda la posición.",
+  "default": {
+    "pirate": "valeria",
+    "frame": "ninguno",
+    "pet": "ninguno"
+  },
+  "pirates": [
+    {
+      "id": "valeria",
+      "img": "img/personajes/valeria.webp",
+      "face": "img/personajes/valeria-cara.webp",
+      "size": [
+        440,
+        940
+      ],
+      "shoulder": [
+        361,
+        414
+      ]
+    },
+    {
+      "id": "gael",
+      "img": "img/personajes/gael.webp",
+      "face": "img/personajes/gael-cara.webp",
+      "size": [
+        440,
+        898
+      ],
+      "shoulder": [
+        361,
+        377
+      ]
+    },
+    {
+      "id": "nour",
+      "img": "img/personajes/nour.webp",
+      "face": "img/personajes/nour-cara.webp",
+      "size": [
+        440,
+        937
+      ],
+      "shoulder": [
+        361,
+        394
+      ]
+    },
+    {
+      "id": "karim",
+      "img": "img/personajes/karim.webp",
+      "face": "img/personajes/karim-cara.webp",
+      "size": [
+        440,
+        943
+      ],
+      "shoulder": [
+        370,
+        405
+      ]
+    },
+    {
+      "id": "candela",
+      "img": "img/personajes/candela.webp",
+      "face": "img/personajes/candela-cara.webp",
+      "size": [
+        440,
+        866
+      ],
+      "shoulder": [
+        352,
+        364
+      ]
+    },
+    {
+      "id": "nicolas",
+      "img": "img/personajes/nicolas.webp",
+      "face": "img/personajes/nicolas-cara.webp",
+      "size": [
+        440,
+        862
+      ],
+      "shoulder": [
+        62,
+        371
+      ]
+    },
+    {
+      "id": "aisha",
+      "img": "img/personajes/aisha.webp",
+      "face": "img/personajes/aisha-cara.webp",
+      "size": [
+        440,
+        908
+      ],
+      "shoulder": [
+        361,
+        381
+      ]
+    },
+    {
+      "id": "marcos",
+      "img": "img/personajes/marcos.webp",
+      "face": "img/personajes/marcos-cara.webp",
+      "size": [
+        440,
+        929
+      ],
+      "shoulder": [
+        370,
+        409
+      ]
+    },
+    {
+      "id": "emma",
+      "img": "img/personajes/emma.webp",
+      "face": "img/personajes/emma-cara.webp",
+      "size": [
+        440,
+        899
+      ],
+      "shoulder": [
+        378,
+        387
+      ]
+    },
+    {
+      "id": "haru",
+      "img": "img/personajes/haru.webp",
+      "face": "img/personajes/haru-cara.webp",
+      "size": [
+        440,
+        940
+      ],
+      "shoulder": [
+        361,
+        404
+      ]
+    },
+    {
+      "id": "triana",
+      "img": "img/personajes/triana.webp",
+      "face": "img/personajes/triana-cara.webp",
+      "size": [
+        440,
+        853
+      ],
+      "shoulder": [
+        343,
+        358
+      ]
+    },
+    {
+      "id": "elias",
+      "img": "img/personajes/elias.webp",
+      "face": "img/personajes/elias-cara.webp",
+      "size": [
+        440,
+        945
+      ],
+      "shoulder": [
+        370,
+        397
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "ninguno",
+      "name": "Sin marco"
+    },
+    {
+      "id": "lengua",
+      "name": "Marco de los Papiros",
+      "img": "img/premios/marco-lengua.webp",
+      "unlock": {
+        "medal": "lengua"
+      }
+    },
+    {
+      "id": "mates",
+      "name": "Marco de los Constructores",
+      "img": "img/premios/marco-mates.webp",
+      "unlock": {
+        "medal": "mates"
+      }
+    },
+    {
+      "id": "ciencias",
+      "name": "Marco del Oasis",
+      "img": "img/premios/marco-ciencias.webp",
+      "unlock": {
+        "medal": "ciencias"
+      }
+    },
+    {
+      "id": "sociedad",
+      "name": "Marco de la Esfinge",
+      "img": "img/premios/marco-sociedad.webp",
+      "unlock": {
+        "medal": "sociedad"
+      }
+    },
+    {
+      "id": "ingles",
+      "name": "Marco de los Exploradores",
+      "img": "img/premios/marco-ingles.webp",
+      "unlock": {
+        "medal": "ingles"
+      }
+    }
+  ],
+  "pets": [
+    {
+      "id": "ninguno",
+      "name": "Nadie"
+    },
+    {
+      "id": "escarabajo",
+      "name": "Escarabajo azul",
+      "img": "img/premios/escarabajo.webp",
+      "unlock": {
+        "trophies": 10
+      },
+      "posa": {
+        "w": 0.27,
+        "ratio": 0.89,
+        "footX": 0.5,
+        "footY": 0.95
+      }
+    },
+    {
+      "id": "esfinge",
+      "name": "Cachorro de esfinge",
+      "img": "img/premios/esfinge.webp",
+      "unlock": {
+        "trophies": 20
+      },
+      "posa": {
+        "w": 0.27,
+        "ratio": 1.227,
+        "footX": 0.5,
+        "footY": 0.95
+      }
+    }
+  ]
+}

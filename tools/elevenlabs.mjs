@@ -276,3 +276,12 @@ for (const [k, { text, lang }] of todo) {
 }
 writeFileSync(clipsPath, JSON.stringify(clips, null, 1));
 console.log(`Listo: ${done} audios nuevos. Total en clips.json: ${Object.keys(clips).length}.`);
+
+// Un curso nuevo se monta sin voces (`sinVoz` en su tema-curso.js). Cuando ya no falta ninguna, se quita solo.
+const tema = join(repo, 'cursos', CURSO, 'js', 'tema-curso.js');
+const quedan = todo.filter(([k]) => !clips[k]).length;
+if (quedan) console.log(`Faltan ${quedan}: vuelve a lanzar el mismo comando.`);
+else if (existsSync(tema)) {
+  const antes = readFileSync(tema, 'utf8'), despues = antes.replace(/^[ \t]*sinVoz: true,.*\r?\n/m, '');
+  if (despues !== antes) { writeFileSync(tema, despues); console.log(`Voces activadas en ${CURSO}º: ya no falta ninguna.`); }
+}

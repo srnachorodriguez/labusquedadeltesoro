@@ -86,7 +86,7 @@ El comprobador da error si a una pregunta le falta la explicación, y avisa si h
 5. `android/app/src/<flavor>/res/`: iconos y pantalla de inicio. El nombre de la app va en `values/strings.xml` (`npm run validate` avisa si falta). Si el fondo es oscuro, `values/curso.xml` como el de `cuarto`.
 6. `docs/<página>.html`, `docs/amigoN.html` y `docs/privacidadN.html`, y los colores de su tarjeta en `docs/estilo.css`.
 
-Códigos de amigo: la marca y la versión no se pueden repetir entre cursos ni cambiar en uno publicado. `TP1` es de 2º, así que 1º debe usar `TP0`. Versiones usadas: 1 y 2 (2º), 3 (4º), 4 (1º) y 5 (3º); libres: 6 y 7.
+Códigos de amigo: la marca y la versión no se pueden repetir entre cursos ni cambiar en uno publicado. `TP1` es de 2º, así que 1º debe usar `TP0`. Versiones usadas: 1 y 2 (2º), 3 (4º), 4 (1º), 5 (3º) y 6 (5º); reservada para 6º: 7.
 
 ### 1º · El tesoro encantado (castillos y dragones)
 
@@ -95,6 +95,10 @@ Funciona igual que 4º, con lo suyo en `cursos/1/` (datos en `cursos/1/curso.jso
 ### 3º · El tesoro silvestre (bosque mágico)
 
 Lo suyo está en `cursos/3/` y su web en `docs/jugar3/`. Se prueba con `npm run serve3` y se compila con `tools\compilar-todo.ps1 -Cursos 3`. El personaje elegido viaja dentro del globo (`cursos/3/img/map/globo-{personaje}.webp`). El contenido se genera con `tools/authoring/build_*3.py`; ahí se escribe también lo que debe decir la voz cuando el texto de la ficha no se puede leer tal cual (`VOZ` en `comun3.py`).
+
+### 5º · El tesoro faraónico (antiguo Egipto)
+
+Lo suyo está en `cursos/5/` y su web en `docs/jugar5/`. Se prueba con `npm run serve5` y se compila con `tools\compilar-todo.ps1 -Cursos 5`. El coche va siempre por la carretera: su trazado está en `layout` (`cursos/5/content/manifest.json`) y se calcula con `tools/authoring/carretera5.py`. Si cambian los mapas, hay que volver a lanzarlo. Las imágenes se preparan con `tools/authoring/procesar_img5.py`.
 
 ## Probar en el ordenador
 

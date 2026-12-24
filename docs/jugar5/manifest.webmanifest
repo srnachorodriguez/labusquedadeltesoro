@@ -1,0 +1,24 @@
+{
+  "name": "La Búsqueda del Tesoro (5º Primaria)",
+  "short_name": "Tesoro 5º",
+  "description": "Aventura en coche de exploradores por el antiguo Egipto para aprender Lengua, Matemáticas, Ciencias de la Naturaleza, Ciencias Sociales e Inglés de 5º de Primaria.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#b5532b",
+  "theme_color": "#b5532b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

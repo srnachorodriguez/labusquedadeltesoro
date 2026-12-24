@@ -1,0 +1,5695 @@
+{
+ "id": "ingles",
+ "name": "The Explorers' Camp",
+ "short": "English",
+ "emoji": "⛺",
+ "color": "#7a4fb5",
+ "lang": "en",
+ "description": "Rutinas, naturaleza, comparar, el pasado, los viajes y los planes, con historias del desierto.",
+ "zones": [
+  {
+   "id": "sch",
+   "name": "The school tent",
+   "emoji": "🏫",
+   "description": "Números, tiempo libre, el día de clase, rutinas y preguntas."
+  },
+  {
+   "id": "nat",
+   "name": "The river path",
+   "emoji": "🏞️",
+   "description": "Naturaleza, el cuerpo, comparar cosas y una historia en el desierto."
+  },
+  {
+   "id": "car",
+   "name": "The market square",
+   "emoji": "🎭",
+   "description": "El carnaval, la compra, las cantidades y el pasado de to be."
+  },
+  {
+   "id": "ani",
+   "name": "The wild animals' river",
+   "emoji": "🐊",
+   "description": "Animales salvajes, el más de todos y un texto sobre la piedra de Rosetta."
+  },
+  {
+   "id": "pas",
+   "name": "The campfire",
+   "emoji": "🔥",
+   "description": "Contar lo que hiciste ayer y entender un correo."
+  },
+  {
+   "id": "adv",
+   "name": "The adventure gate",
+   "emoji": "🧗",
+   "description": "El equipo, los transportes, dar direcciones, las normas y los planes."
+  }
+ ],
+ "levels": [
+  {
+   "id": "i5-sch-1",
+   "zone": "sch",
+   "title": "Numbers to 1,000",
+   "emoji": "🔢",
+   "reading": {
+    "kind": "ficha",
+    "title": "Hundreds and years",
+    "emoji": "📘",
+    "text": "One hundred, two hundred… one thousand: cien, doscientos… mil.\nDetrás de las centenas, los británicos dicen and: three hundred and forty-five, 345.\nLos años se leen de dos en dos: 1984, nineteen eighty-four. 2026, twenty twenty-six.\nPrecios: £2.50, two pounds fifty.",
+    "voz": "One hundred es cien, two hundred es doscientos y one thousand es mil.\nDetrás de las centenas, los británicos dicen and: three hundred and forty-five.\nLos años se leen de dos en dos: nineteen eighty-four, twenty twenty-six.\nLos precios: two pounds fifty."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "three hundred and twelve",
+     "listen": true,
+     "a": "312",
+     "o": [
+      "320",
+      "302"
+     ],
+     "e": "Three hundred, 300. Twelve, 12."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "one hundred and fifty",
+     "listen": true,
+     "a": "150",
+     "o": [
+      "115",
+      "105"
+     ],
+     "e": "Fifty es 50. Fifteen es 15."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "six hundred and seventeen",
+     "listen": true,
+     "a": "617",
+     "o": [
+      "670",
+      "607"
+     ],
+     "e": "Seventeen es 17."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "nine hundred and ninety",
+     "listen": true,
+     "a": "990",
+     "o": [
+      "919",
+      "909"
+     ],
+     "e": "Ninety es 90."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "one thousand",
+     "listen": true,
+     "a": "1000",
+     "o": [
+      "100",
+      "10 000"
+     ],
+     "e": "One thousand son mil."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "four hundred and thirteen",
+     "listen": true,
+     "a": "413",
+     "o": [
+      "430",
+      "403"
+     ],
+     "e": "Thirteen es 13. Thirty es 30."
+    },
+    {
+     "q": "¿Cómo se dice 245?",
+     "a": "two hundred and forty-five",
+     "o": [
+      "two hundred forteen-five",
+      "twenty-four five"
+     ],
+     "e": "Two hundred and forty-five.",
+     "sayAfter": "two hundred and forty-five",
+     "sayLang": "en",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se lee el año 1922?",
+     "a": "nineteen twenty-two",
+     "o": [
+      "one nine two two hundred",
+      "nineteen two"
+     ],
+     "e": "Se lee de dos en dos: 19 y 22.",
+     "sayAfter": "nineteen twenty-two",
+     "sayLang": "en",
+     "wide": true
+    },
+    {
+     "q": "¿Cuánto es £3.20?",
+     "a": "three pounds twenty",
+     "o": [
+      "three twenty hundred",
+      "thirty pounds two"
+     ],
+     "e": "Three pounds twenty.",
+     "sayAfter": "three pounds twenty",
+     "sayLang": "en",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada número con su nombre",
+     "p": [
+      [
+       "500",
+       "five hundred"
+      ],
+      [
+       "505",
+       "five hundred and five"
+      ],
+      [
+       "550",
+       "five hundred and fifty"
+      ],
+      [
+       "515",
+       "five hundred and fifteen"
+      ]
+     ],
+     "e": "Fíjate en fifteen y fifty.",
+     "enSide": "R"
+    },
+    {
+     "t": "order",
+     "q": "Ordena de menor a mayor",
+     "a": [
+      "fifteen",
+      "fifty",
+      "one hundred",
+      "one thousand"
+     ],
+     "e": "15, 50, 100 y 1000."
+    },
+    {
+     "t": "tf",
+     "q": "«Two hundreds» es la forma correcta de decir 200.",
+     "a": false,
+     "e": "Es two hundred, sin s."
+    }
+   ]
+  },
+  {
+   "id": "i5-sch-2",
+   "zone": "sch",
+   "title": "Free time",
+   "emoji": "🏊",
+   "reading": {
+    "kind": "ficha",
+    "title": "I like swimming",
+    "emoji": "📘",
+    "text": "Detrás de like, love, enjoy y hate, la actividad lleva -ing.\nI love reading: me encanta leer. She likes swimming: a ella le gusta nadar.\nI don't like running: no me gusta correr. He hates cleaning: odia limpiar.\nDo you like dancing? Yes, I do. / No, I don't."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "swimming",
+     "listen": true,
+     "a": "🏊",
+     "o": [
+      "📖",
+      "🎨"
+     ],
+     "e": "swimming = nadar 🏊"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "swimming",
+     "show": "swimming",
+     "a": "nadar",
+     "o": [
+      "leer",
+      "pintar"
+     ],
+     "e": "swimming significa «nadar»."
+    },
+    {
+     "q": "¿Cómo se dice «nadar» en inglés?",
+     "pic": "🏊",
+     "a": "swimming",
+     "o": [
+      "reading",
+      "painting"
+     ],
+     "e": "«nadar» en inglés es «swimming».",
+     "sayAfter": "swimming",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "reading",
+     "listen": true,
+     "a": "📖",
+     "o": [
+      "🎨",
+      "🎣"
+     ],
+     "e": "reading = leer 📖"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "reading",
+     "show": "reading",
+     "a": "leer",
+     "o": [
+      "pintar",
+      "pescar"
+     ],
+     "e": "reading significa «leer»."
+    },
+    {
+     "q": "¿Cómo se dice «leer» en inglés?",
+     "pic": "📖",
+     "a": "reading",
+     "o": [
+      "painting",
+      "fishing"
+     ],
+     "e": "«leer» en inglés es «reading».",
+     "sayAfter": "reading",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "painting",
+     "listen": true,
+     "a": "🎨",
+     "o": [
+      "🎣",
+      "🍳"
+     ],
+     "e": "painting = pintar 🎨"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "painting",
+     "show": "painting",
+     "a": "pintar",
+     "o": [
+      "pescar",
+      "cocinar"
+     ],
+     "e": "painting significa «pintar»."
+    },
+    {
+     "q": "¿Cómo se dice «pintar» en inglés?",
+     "pic": "🎨",
+     "a": "painting",
+     "o": [
+      "fishing",
+      "cooking"
+     ],
+     "e": "«pintar» en inglés es «painting».",
+     "sayAfter": "painting",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "fishing",
+     "listen": true,
+     "a": "🎣",
+     "o": [
+      "🍳",
+      "🛹"
+     ],
+     "e": "fishing = pescar 🎣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "fishing",
+     "show": "fishing",
+     "a": "pescar",
+     "o": [
+      "cocinar",
+      "montar en monopatín"
+     ],
+     "e": "fishing significa «pescar»."
+    },
+    {
+     "q": "¿Cómo se dice «pescar» en inglés?",
+     "pic": "🎣",
+     "a": "fishing",
+     "o": [
+      "cooking",
+      "skateboarding"
+     ],
+     "e": "«pescar» en inglés es «fishing».",
+     "sayAfter": "fishing",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ dancing.",
+     "a": "loves",
+     "o": [
+      "love",
+      "loving"
+     ],
+     "e": "Con she, el verbo lleva s: loves.",
+     "sayAfter": "She loves dancing.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I like ___ chess.",
+     "a": "playing",
+     "o": [
+      "play",
+      "plays"
+     ],
+     "e": "Detrás de like, -ing.",
+     "sayAfter": "I like playing chess.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Do you like camping?",
+     "en": "Do you like camping?",
+     "a": "Yes, I do.",
+     "o": [
+      "Yes, I am.",
+      "Yes, I like."
+     ],
+     "wide": true,
+     "e": "Do you…? Yes, I do.",
+     "sayAfter": "Yes, I do.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «No me gusta correr»",
+     "a": [
+      "I",
+      "don't",
+      "like",
+      "running"
+     ],
+     "sep": " ",
+     "e": "I don't like running",
+     "sayAfter": "I don't like running",
+     "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "¿Cómo escribes el -ing?",
+     "g": [
+      [
+       "Doblas la letra",
+       [
+        "swim",
+        "run",
+        "get"
+       ]
+      ],
+      [
+       "Quitas la e",
+       [
+        "dance",
+        "ride",
+        "write"
+       ]
+      ]
+     ],
+     "e": "Swimming, running, getting. Dancing, riding, writing."
+    },
+    {
+     "t": "tf",
+     "q": "«I like read» está bien.",
+     "a": false,
+     "e": "I like reading."
+    }
+   ]
+  },
+  {
+   "id": "i5-sch-3",
+   "zone": "sch",
+   "title": "My school day",
+   "emoji": "🎒",
+   "reading": {
+    "kind": "ficha",
+    "title": "Subjects, times and clubs",
+    "emoji": "📘",
+    "text": "Maths, Science, History, Geography, Art, PE (educación física), Music, ICT (informática).\nThe lesson starts at nine o'clock. It finishes at quarter past three.\nHalf past ten: 10:30. Quarter to four: 3:45.\nAfter school: drama club, chess club, science fair.",
+    "voz": "Maths, Science, History, Geography, Art y Music son asignaturas. P E es educación física, e I C T, informática.\nThe lesson starts at nine o'clock. It finishes at quarter past three.\nHalf past ten son las diez y media. Quarter to four son las cuatro menos cuarto.\nDespués de clase: drama club, chess club, science fair."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "half past ten",
+     "listen": true,
+     "a": "10:30",
+     "o": [
+      "10:15",
+      "9:30"
+     ],
+     "e": "Half past, y media."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "quarter to four",
+     "listen": true,
+     "a": "3:45",
+     "o": [
+      "4:15",
+      "4:45"
+     ],
+     "e": "Quarter to, menos cuarto."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "quarter past eight",
+     "listen": true,
+     "a": "8:15",
+     "o": [
+      "7:45",
+      "8:45"
+     ],
+     "e": "Quarter past, y cuarto."
+    },
+    {
+     "q": "We use computers in…",
+     "a": "ICT",
+     "o": [
+      "PE",
+      "History"
+     ],
+     "e": "Es informática.",
+     "pic": "💻"
+    },
+    {
+     "q": "We run and jump in…",
+     "a": "PE",
+     "o": [
+      "Maths",
+      "Art"
+     ],
+     "e": "Educación física.",
+     "pic": "🏃"
+    },
+    {
+     "q": "We learn about maps in…",
+     "a": "Geography",
+     "o": [
+      "Music",
+      "Maths"
+     ],
+     "e": "Geografía.",
+     "pic": "🗺️"
+    },
+    {
+     "q": "¿Qué significa «The science fair is on Friday»?",
+     "en": "The science fair is on Friday.",
+     "a": "La feria de ciencias es el viernes.",
+     "o": [
+      "La clase de ciencias es el jueves.",
+      "El viernes no hay clase."
+     ],
+     "wide": true,
+     "e": "«The science fair is on Friday» significa «La feria de ciencias es el viernes.»."
+    },
+    {
+     "q": "Lee: «Haru has Maths at nine, History at ten and drama club at four.» What does Haru do at four?",
+     "a": "drama club",
+     "o": [
+      "Maths",
+      "History"
+     ],
+     "e": "At four, a las cuatro.",
+     "wide": true
+    },
+    {
+     "q": "Lee: «School starts at nine and finishes at three.» When does it finish?",
+     "a": "at three",
+     "o": [
+      "at nine",
+      "at ten"
+     ],
+     "e": "Finish es acabar.",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada asignatura con su significado",
+     "p": [
+      [
+       "Science",
+       "Ciencias"
+      ],
+      [
+       "History",
+       "Historia"
+      ],
+      [
+       "Art",
+       "Plástica"
+      ],
+      [
+       "Maths",
+       "Matemáticas"
+      ]
+     ],
+     "e": "Se escriben con mayúscula.",
+     "enSide": "L"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "The lesson ___ at nine.",
+     "a": "starts",
+     "o": [
+      "start",
+      "starting"
+     ],
+     "e": "The lesson, it: starts.",
+     "sayAfter": "The lesson starts at nine.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena el día",
+     "a": [
+      "get up",
+      "go to school",
+      "have lunch",
+      "go to chess club",
+      "go to bed"
+     ],
+     "e": "De la mañana a la noche."
+    },
+    {
+     "t": "tf",
+     "q": "Quarter past two son las 2:15.",
+     "a": true,
+     "e": "Past, después de."
+    }
+   ]
+  },
+  {
+   "id": "i5-sch-4",
+   "zone": "sch",
+   "title": "I always get up early",
+   "emoji": "⏰",
+   "reading": {
+    "kind": "ficha",
+    "title": "How often?",
+    "emoji": "📘",
+    "text": "Always: siempre. Usually: casi siempre. Often: a menudo. Sometimes: a veces. Never: nunca.\nVan delante del verbo: I always get up early.\nPero detrás de to be: She is never late.\nHow often do you swim? Once a week, twice a month, every day."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena de más a menos",
+     "a": [
+      "always",
+      "usually",
+      "sometimes",
+      "never"
+     ],
+     "e": "Siempre, casi siempre, a veces y nunca."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Siempre desayuno»",
+     "a": [
+      "I",
+      "always",
+      "have",
+      "breakfast"
+     ],
+     "sep": " ",
+     "e": "I always have breakfast",
+     "sayAfter": "I always have breakfast",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Él nunca llega tarde»",
+     "a": [
+      "He",
+      "is",
+      "never",
+      "late"
+     ],
+     "sep": " ",
+     "e": "He is never late",
+     "sayAfter": "He is never late",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «A veces vamos al parque»",
+     "a": [
+      "We",
+      "sometimes",
+      "go",
+      "to",
+      "the",
+      "park"
+     ],
+     "sep": " ",
+     "e": "We sometimes go to the park",
+     "sayAfter": "We sometimes go to the park",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Dónde va always? «I ___ brush my teeth.»",
+     "a": "I always brush my teeth.",
+     "o": [
+      "I brush always my teeth.",
+      "Always brush I my teeth."
+     ],
+     "e": "Delante del verbo.",
+     "wide": true
+    },
+    {
+     "q": "¿Dónde va usually? «They are happy.»",
+     "a": "They are usually happy.",
+     "o": [
+      "They usually are happy they.",
+      "Usually they happy are."
+     ],
+     "e": "Detrás de to be.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa «I never eat sweets at night»?",
+     "en": "I never eat sweets at night.",
+     "a": "Nunca como dulces por la noche.",
+     "o": [
+      "Siempre como dulces por la noche.",
+      "A veces como dulces por el día."
+     ],
+     "wide": true,
+     "e": "«I never eat sweets at night» significa «Nunca como dulces por la noche.»."
+    },
+    {
+     "q": "¿Qué significa «She plays tennis twice a week»?",
+     "en": "She plays tennis twice a week.",
+     "a": "Juega al tenis dos veces a la semana.",
+     "o": [
+      "Juega al tenis todos los días.",
+      "Juega al tenis una vez al mes."
+     ],
+     "wide": true,
+     "e": "«She plays tennis twice a week» significa «Juega al tenis dos veces a la semana.»."
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "How often do you read?",
+     "en": "How often do you read?",
+     "a": "Every day.",
+     "o": [
+      "At home.",
+      "A book."
+     ],
+     "wide": true,
+     "e": "How often, ¿con qué frecuencia?",
+     "sayAfter": "Every day.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "How ___ do you swim?",
+     "a": "often",
+     "o": [
+      "always",
+      "much"
+     ],
+     "e": "How often…?",
+     "sayAfter": "How often do you swim?",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "p": [
+      [
+       "always",
+       "siempre"
+      ],
+      [
+       "often",
+       "a menudo"
+      ],
+      [
+       "never",
+       "nunca"
+      ],
+      [
+       "once",
+       "una vez"
+      ]
+     ],
+     "e": "Dicen cada cuánto.",
+     "enSide": "L"
+    },
+    {
+     "t": "sort",
+     "q": "¿Mucho o poco?",
+     "g": [
+      [
+       "Mucho",
+       [
+        "always",
+        "every day",
+        "usually"
+       ]
+      ],
+      [
+       "Poco",
+       [
+        "never",
+        "once a year",
+        "hardly ever"
+       ]
+      ]
+     ],
+     "e": "Hardly ever, casi nunca."
+    }
+   ]
+  },
+  {
+   "id": "i5-sch-5",
+   "zone": "sch",
+   "title": "Now or every day",
+   "emoji": "📖",
+   "reading": {
+    "kind": "ficha",
+    "title": "I read y I'm reading",
+    "emoji": "📘",
+    "text": "Presente simple, lo de siempre: I read every day. She reads.\nPresente continuo, lo de ahora: I'm reading now. She is reading.\nPistas de siempre: every day, always, on Mondays.\nPistas de ahora: now, at the moment, today, look!"
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Ahora o cada día?",
+     "g": [
+      [
+       "Ahora",
+       [
+        "now",
+        "at the moment",
+        "Look!"
+       ]
+      ],
+      [
+       "Cada día",
+       [
+        "every day",
+        "always",
+        "on Mondays"
+       ]
+      ]
+     ],
+     "e": "Las pistas dicen qué tiempo usar."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Look! The camel ___.",
+     "a": "is running",
+     "o": [
+      "runs",
+      "run"
+     ],
+     "e": "Look!: está pasando ahora.",
+     "sayAfter": "Look! The camel is running.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ to school every day.",
+     "a": "walks",
+     "o": [
+      "is walking",
+      "walk"
+     ],
+     "e": "Every day: presente simple.",
+     "sayAfter": "She walks to school every day.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I ___ TV at the moment.",
+     "a": "am watching",
+     "o": [
+      "watch",
+      "watches"
+     ],
+     "e": "At the moment: ahora.",
+     "sayAfter": "I am watching TV at the moment.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "They ___ football on Sundays.",
+     "a": "play",
+     "o": [
+      "are playing",
+      "plays"
+     ],
+     "e": "On Sundays: cada domingo.",
+     "sayAfter": "They play football on Sundays.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «He is sleeping now»?",
+     "en": "He is sleeping now.",
+     "a": "Está durmiendo ahora.",
+     "o": [
+      "Duerme siempre.",
+      "Durmió ayer."
+     ],
+     "wide": true,
+     "e": "«He is sleeping now» significa «Está durmiendo ahora.»."
+    },
+    {
+     "q": "¿Qué significa «We always drink water»?",
+     "en": "We always drink water.",
+     "a": "Siempre bebemos agua.",
+     "o": [
+      "Estamos bebiendo agua.",
+      "Nunca bebemos agua."
+     ],
+     "wide": true,
+     "e": "«We always drink water» significa «Siempre bebemos agua.»."
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "What are you doing?",
+     "en": "What are you doing?",
+     "a": "I'm drawing a map.",
+     "o": [
+      "I draw every day.",
+      "I'm ten."
+     ],
+     "wide": true,
+     "e": "Pregunta por ahora.",
+     "sayAfter": "I'm drawing a map.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "What do you do on Saturdays?",
+     "en": "What do you do on Saturdays?",
+     "a": "I visit my grandma.",
+     "o": [
+      "I'm visiting now.",
+      "It's Saturday."
+     ],
+     "wide": true,
+     "e": "Pregunta por lo de cada semana.",
+     "sayAfter": "I visit my grandma.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Está lloviendo»",
+     "a": [
+      "It",
+      "is",
+      "raining"
+     ],
+     "sep": " ",
+     "e": "It is raining",
+     "sayAfter": "It is raining",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Estás escuchando?»",
+     "a": [
+      "Are",
+      "you",
+      "listening?"
+     ],
+     "sep": " ",
+     "e": "Are you listening?",
+     "sayAfter": "Are you listening?",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "«I am go to school every day» está bien.",
+     "a": false,
+     "e": "I go to school every day."
+    }
+   ]
+  },
+  {
+   "id": "i5-sch-6",
+   "zone": "sch",
+   "title": "Who, what, when, where, why",
+   "emoji": "❓",
+   "reading": {
+    "kind": "ficha",
+    "title": "Question words",
+    "emoji": "📘",
+    "text": "Who: quién. What: qué. When: cuándo. Where: dónde. Why: por qué. Which: cuál. How: cómo.\nOrden: la palabra para preguntar, do o does, la persona y el verbo. Where do you live?\nCon to be, se gira: Where are you from?\nWhy se contesta con because."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "p": [
+      [
+       "who",
+       "quién"
+      ],
+      [
+       "where",
+       "dónde"
+      ],
+      [
+       "when",
+       "cuándo"
+      ],
+      [
+       "why",
+       "por qué"
+      ]
+     ],
+     "e": "Son las palabras para preguntar.",
+     "enSide": "L"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "___ do you live?",
+     "a": "Where",
+     "o": [
+      "Who",
+      "Why"
+     ],
+     "e": "Pregunta por el lugar.",
+     "sayAfter": "Where do you live?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "___ is that man?",
+     "a": "Who",
+     "o": [
+      "When",
+      "Where"
+     ],
+     "e": "Pregunta por una persona.",
+     "sayAfter": "Who is that man?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "___ is your birthday?",
+     "a": "When",
+     "o": [
+      "Who",
+      "Where"
+     ],
+     "e": "Pregunta por la fecha.",
+     "sayAfter": "When is your birthday?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "What time ___ she get up?",
+     "a": "does",
+     "o": [
+      "do",
+      "is"
+     ],
+     "e": "Con she, does.",
+     "sayAfter": "What time does she get up?",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Why are you happy?",
+     "en": "Why are you happy?",
+     "a": "Because it's my birthday.",
+     "o": [
+      "In the park.",
+      "At six."
+     ],
+     "wide": true,
+     "e": "Why, because.",
+     "sayAfter": "Because it's my birthday.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Where is the cat?",
+     "en": "Where is the cat?",
+     "a": "Under the table.",
+     "o": [
+      "At seven o'clock.",
+      "My sister."
+     ],
+     "wide": true,
+     "e": "Where, un lugar.",
+     "sayAfter": "Under the table.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Who is your teacher?",
+     "en": "Who is your teacher?",
+     "a": "Mrs Green.",
+     "o": [
+      "In class 5.",
+      "On Monday."
+     ],
+     "wide": true,
+     "e": "Who, una persona.",
+     "sayAfter": "Mrs Green.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "How do you go to school?",
+     "en": "How do you go to school?",
+     "a": "By bus.",
+     "o": [
+      "At nine.",
+      "Because it's far."
+     ],
+     "wide": true,
+     "e": "How, de qué manera.",
+     "sayAfter": "By bus.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Qué quieres?»",
+     "a": [
+      "What",
+      "do",
+      "you",
+      "want?"
+     ],
+     "sep": " ",
+     "e": "What do you want?",
+     "sayAfter": "What do you want?",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Dónde vive él?»",
+     "a": [
+      "Where",
+      "does",
+      "he",
+      "live?"
+     ],
+     "sep": " ",
+     "e": "Where does he live?",
+     "sayAfter": "Where does he live?",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "When do we start?",
+     "listen": true,
+     "a": "¿Cuándo empezamos?",
+     "o": [
+      "¿Dónde empezamos?",
+      "¿Quién empieza?"
+     ],
+     "e": "When, cuándo."
+    }
+   ]
+  },
+  {
+   "id": "i5-nat-1",
+   "zone": "nat",
+   "title": "In nature",
+   "emoji": "🏞️",
+   "reading": {
+    "kind": "ficha",
+    "title": "River, desert, waterfall",
+    "emoji": "📘",
+    "text": "River: río. Lake: lago. Waterfall: cascada. Forest: bosque. Desert: desierto. Island: isla. Volcano: volcán. Beach: playa.\nDeep: profundo. Wide: ancho. High: alto. Long: largo.\nCuidado: desert es desierto; dessert, postre."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "desert",
+     "listen": true,
+     "a": "🏜️",
+     "o": [
+      "🌋",
+      "🏝️"
+     ],
+     "e": "desert = desierto 🏜️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "desert",
+     "show": "desert",
+     "a": "desierto",
+     "o": [
+      "volcán",
+      "isla"
+     ],
+     "e": "desert significa «desierto»."
+    },
+    {
+     "q": "¿Cómo se dice «desierto» en inglés?",
+     "pic": "🏜️",
+     "a": "desert",
+     "o": [
+      "volcano",
+      "island"
+     ],
+     "e": "«desierto» en inglés es «desert».",
+     "sayAfter": "desert",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "volcano",
+     "listen": true,
+     "a": "🌋",
+     "o": [
+      "🏝️",
+      "🌳"
+     ],
+     "e": "volcano = volcán 🌋"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "volcano",
+     "show": "volcano",
+     "a": "volcán",
+     "o": [
+      "isla",
+      "bosque"
+     ],
+     "e": "volcano significa «volcán»."
+    },
+    {
+     "q": "¿Cómo se dice «volcán» en inglés?",
+     "pic": "🌋",
+     "a": "volcano",
+     "o": [
+      "island",
+      "forest"
+     ],
+     "e": "«volcán» en inglés es «volcano».",
+     "sayAfter": "volcano",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "island",
+     "listen": true,
+     "a": "🏝️",
+     "o": [
+      "🌳",
+      "🏖️"
+     ],
+     "e": "island = isla 🏝️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "island",
+     "show": "island",
+     "a": "isla",
+     "o": [
+      "bosque",
+      "playa"
+     ],
+     "e": "island significa «isla»."
+    },
+    {
+     "q": "¿Cómo se dice «isla» en inglés?",
+     "pic": "🏝️",
+     "a": "island",
+     "o": [
+      "forest",
+      "beach"
+     ],
+     "e": "«isla» en inglés es «island».",
+     "sayAfter": "island",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "forest",
+     "listen": true,
+     "a": "🌳",
+     "o": [
+      "🏖️",
+      "🏜️"
+     ],
+     "e": "forest = bosque 🌳"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "forest",
+     "show": "forest",
+     "a": "bosque",
+     "o": [
+      "playa",
+      "desierto"
+     ],
+     "e": "forest significa «bosque»."
+    },
+    {
+     "q": "¿Cómo se dice «bosque» en inglés?",
+     "pic": "🌳",
+     "a": "forest",
+     "o": [
+      "beach",
+      "desert"
+     ],
+     "e": "«bosque» en inglés es «forest».",
+     "sayAfter": "forest",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "beach",
+     "listen": true,
+     "a": "🏖️",
+     "o": [
+      "🏜️",
+      "🌋"
+     ],
+     "e": "beach = playa 🏖️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "beach",
+     "show": "beach",
+     "a": "playa",
+     "o": [
+      "desierto",
+      "volcán"
+     ],
+     "e": "beach significa «playa»."
+    },
+    {
+     "q": "¿Cómo se dice «playa» en inglés?",
+     "pic": "🏖️",
+     "a": "beach",
+     "o": [
+      "desert",
+      "volcano"
+     ],
+     "e": "«playa» en inglés es «beach».",
+     "sayAfter": "beach",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "waterfall",
+       "cascada"
+      ],
+      [
+       "lake",
+       "lago"
+      ],
+      [
+       "river",
+       "río"
+      ],
+      [
+       "cave",
+       "cueva"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "deep",
+       "profundo"
+      ],
+      [
+       "wide",
+       "ancho"
+      ],
+      [
+       "high",
+       "alto"
+      ],
+      [
+       "long",
+       "largo"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "q": "Lee: «The Nile is very long and wide.» What is the Nile?",
+     "a": "a river",
+     "o": [
+      "a lake",
+      "an island"
+     ],
+     "e": "The Nile, el Nilo.",
+     "wide": true
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "The sea is very ___.",
+     "a": "deep",
+     "o": [
+      "high",
+      "old"
+     ],
+     "e": "Deep, profundo.",
+     "sayAfter": "The sea is very deep.",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "«Dessert» significa desierto.",
+     "a": false,
+     "e": "Dessert es postre. Desert, desierto.",
+     "pic": "🍰"
+    }
+   ]
+  },
+  {
+   "id": "i5-nat-2",
+   "zone": "nat",
+   "title": "I've got a headache",
+   "emoji": "🤒",
+   "reading": {
+    "kind": "ficha",
+    "title": "What's the matter?",
+    "emoji": "📘",
+    "text": "What's the matter? ¿Qué te pasa?\nI've got a headache: me duele la cabeza. Stomach ache: dolor de tripa. Toothache: dolor de muelas. A cold: un resfriado. A temperature: fiebre. A cough: tos.\nMy leg hurts: me duele la pierna.\nYou should rest: deberías descansar."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "headache",
+       "dolor de cabeza"
+      ],
+      [
+       "toothache",
+       "dolor de muelas"
+      ],
+      [
+       "cold",
+       "resfriado"
+      ],
+      [
+       "cough",
+       "tos"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "shoulder",
+       "hombro"
+      ],
+      [
+       "knee",
+       "rodilla"
+      ],
+      [
+       "ankle",
+       "tobillo"
+      ],
+      [
+       "elbow",
+       "codo"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "neck",
+       "cuello"
+      ],
+      [
+       "wrist",
+       "muñeca"
+      ],
+      [
+       "back",
+       "espalda"
+      ],
+      [
+       "chest",
+       "pecho"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "What's the matter?",
+     "en": "What's the matter?",
+     "a": "I've got a cough.",
+     "o": [
+      "I'm from Spain.",
+      "It's Monday."
+     ],
+     "wide": true,
+     "e": "¿Qué te pasa? Tengo tos.",
+     "sayAfter": "I've got a cough.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "I've got a toothache.",
+     "en": "I've got a toothache.",
+     "a": "You should go to the dentist.",
+     "o": [
+      "You should eat sweets.",
+      "You should run."
+     ],
+     "wide": true,
+     "e": "Dentist, dentista.",
+     "sayAfter": "You should go to the dentist.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "I've got a temperature.",
+     "en": "I've got a temperature.",
+     "a": "You should stay in bed.",
+     "o": [
+      "You should go swimming.",
+      "You should shout."
+     ],
+     "wide": true,
+     "e": "Stay in bed, quedarse en la cama.",
+     "sayAfter": "You should stay in bed.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «My knee hurts»?",
+     "en": "My knee hurts.",
+     "a": "Me duele la rodilla.",
+     "o": [
+      "Me duele el codo.",
+      "Tengo tos."
+     ],
+     "wide": true,
+     "e": "«My knee hurts» significa «Me duele la rodilla.»."
+    },
+    {
+     "q": "¿Qué significa «She has got a stomach ache»?",
+     "en": "She has got a stomach ache.",
+     "a": "Le duele la tripa.",
+     "o": [
+      "Le duele la cabeza.",
+      "Tiene fiebre."
+     ],
+     "wide": true,
+     "e": "«She has got a stomach ache» significa «Le duele la tripa.»."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "I've got a cold.",
+     "listen": true,
+     "a": "Tengo un resfriado.",
+     "o": [
+      "Tengo hambre.",
+      "Tengo una idea."
+     ],
+     "e": "A cold, un resfriado."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "My feet ___.",
+     "a": "hurt",
+     "o": [
+      "hurts",
+      "hurting"
+     ],
+     "e": "Feet es plural: hurt.",
+     "sayAfter": "My feet hurt.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "You ___ drink water.",
+     "a": "should",
+     "o": [
+      "shoulder",
+      "are"
+     ],
+     "e": "Should, deberías.",
+     "sayAfter": "You should drink water.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Me duele la cabeza»",
+     "a": [
+      "I've",
+      "got",
+      "a",
+      "headache"
+     ],
+     "sep": " ",
+     "e": "I've got a headache",
+     "sayAfter": "I've got a headache",
+     "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "¿Parte del cuerpo o malestar?",
+     "g": [
+      [
+       "Body",
+       [
+        "elbow",
+        "chest",
+        "ankle"
+       ]
+      ],
+      [
+       "Problem",
+       [
+        "cough",
+        "cold",
+        "earache"
+       ]
+      ]
+     ],
+     "e": "Body, cuerpo."
+    }
+   ]
+  },
+  {
+   "id": "i5-nat-3",
+   "zone": "nat",
+   "title": "Bigger and faster",
+   "emoji": "📏",
+   "reading": {
+    "kind": "ficha",
+    "title": "Comparing two things",
+    "emoji": "📘",
+    "text": "Palabras cortas: -er y than. Tall, taller than. Fast, faster than.\nBig, bigger; hot, hotter: se dobla la letra.\nAcabadas en y: happy, happier.\nPalabras largas: more. More beautiful than, more dangerous than."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "A cheetah is ___ than a camel.",
+     "a": "faster",
+     "o": [
+      "fast",
+      "fastest"
+     ],
+     "e": "Fast, faster.",
+     "sayAfter": "A cheetah is faster than a camel.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "An elephant is ___ than a lion.",
+     "a": "bigger",
+     "o": [
+      "biger",
+      "more big"
+     ],
+     "e": "Big dobla la g: bigger.",
+     "sayAfter": "An elephant is bigger than a lion.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Gold is ___ expensive than wood.",
+     "a": "more",
+     "o": [
+      "much",
+      "most"
+     ],
+     "e": "Expensive es larga: more expensive.",
+     "sayAfter": "Gold is more expensive than wood.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Summer is hotter ___ winter.",
+     "a": "than",
+     "o": [
+      "that",
+      "then"
+     ],
+     "e": "Se compara con than.",
+     "sayAfter": "Summer is hotter than winter.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Emma is ___ than Leo today.",
+     "a": "happier",
+     "o": [
+      "happyer",
+      "more happy"
+     ],
+     "e": "La y cambia a i: happier.",
+     "sayAfter": "Emma is happier than Leo today.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cuál está bien?",
+     "a": "The Nile is longer than the Thames.",
+     "o": [
+      "The Nile is long than the Thames.",
+      "The Nile is more long the Thames."
+     ],
+     "e": "Longer than.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál está bien?",
+     "a": "Snakes are more dangerous than cats.",
+     "o": [
+      "Snakes are dangerouser than cats.",
+      "Snakes are more dangerous that cats."
+     ],
+     "e": "Dangerous es larga: more.",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada adjetivo con su comparativo",
+     "p": [
+      [
+       "small",
+       "smaller"
+      ],
+      [
+       "big",
+       "bigger"
+      ],
+      [
+       "heavy",
+       "heavier"
+      ],
+      [
+       "modern",
+       "more modern"
+      ]
+     ],
+     "e": "Corta, -er. Larga, more."
+    },
+    {
+     "t": "sort",
+     "q": "¿-er o more?",
+     "g": [
+      [
+       "-er",
+       [
+        "old",
+        "tall",
+        "cold"
+       ]
+      ],
+      [
+       "more",
+       [
+        "beautiful",
+        "interesting",
+        "difficult"
+       ]
+      ]
+     ],
+     "e": "Depende de lo larga que sea."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Mi hermano es más alto que yo»",
+     "a": [
+      "My",
+      "brother",
+      "is",
+      "taller",
+      "than",
+      "me"
+     ],
+     "sep": " ",
+     "e": "My brother is taller than me",
+     "sayAfter": "My brother is taller than me",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «This map is older than that one»?",
+     "en": "This map is older than that one.",
+     "a": "Este mapa es más antiguo que ese.",
+     "o": [
+      "Este mapa es más nuevo que ese.",
+      "Este mapa es igual que ese."
+     ],
+     "wide": true,
+     "e": "«This map is older than that one» significa «Este mapa es más antiguo que ese.»."
+    },
+    {
+     "t": "tf",
+     "q": "«More bigger» está bien.",
+     "a": false,
+     "e": "Solo bigger: ya compara."
+    }
+   ]
+  },
+  {
+   "id": "i5-nat-4",
+   "zone": "nat",
+   "title": "In the desert",
+   "emoji": "🐫",
+   "reading": {
+    "kind": "ficha",
+    "title": "Explorers' words",
+    "emoji": "📘",
+    "text": "Pyramid: pirámide. Sand: arena. Map: mapa. Torch: linterna. Treasure: tesoro. Camel: camello. Tomb: tumba. Mummy: momia. Pharaoh: faraón.\nThere is one: There is a tomb. There are many: There are two camels.\nIs there a map? Yes, there is."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "camel",
+     "listen": true,
+     "a": "🐫",
+     "o": [
+      "🗺️",
+      "🔦"
+     ],
+     "e": "camel = camello 🐫"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "camel",
+     "show": "camel",
+     "a": "camello",
+     "o": [
+      "mapa",
+      "linterna"
+     ],
+     "e": "camel significa «camello»."
+    },
+    {
+     "q": "¿Cómo se dice «camello» en inglés?",
+     "pic": "🐫",
+     "a": "camel",
+     "o": [
+      "map",
+      "torch"
+     ],
+     "e": "«camello» en inglés es «camel».",
+     "sayAfter": "camel",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "map",
+     "listen": true,
+     "a": "🗺️",
+     "o": [
+      "🔦",
+      "👑"
+     ],
+     "e": "map = mapa 🗺️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "map",
+     "show": "map",
+     "a": "mapa",
+     "o": [
+      "linterna",
+      "corona"
+     ],
+     "e": "map significa «mapa»."
+    },
+    {
+     "q": "¿Cómo se dice «mapa» en inglés?",
+     "pic": "🗺️",
+     "a": "map",
+     "o": [
+      "torch",
+      "crown"
+     ],
+     "e": "«mapa» en inglés es «map».",
+     "sayAfter": "map",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "torch",
+     "listen": true,
+     "a": "🔦",
+     "o": [
+      "👑",
+      "🐍"
+     ],
+     "e": "torch = linterna 🔦"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "torch",
+     "show": "torch",
+     "a": "linterna",
+     "o": [
+      "corona",
+      "serpiente"
+     ],
+     "e": "torch significa «linterna»."
+    },
+    {
+     "q": "¿Cómo se dice «linterna» en inglés?",
+     "pic": "🔦",
+     "a": "torch",
+     "o": [
+      "crown",
+      "snake"
+     ],
+     "e": "«linterna» en inglés es «torch».",
+     "sayAfter": "torch",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "crown",
+     "listen": true,
+     "a": "👑",
+     "o": [
+      "🐍",
+      "🐫"
+     ],
+     "e": "crown = corona 👑"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "crown",
+     "show": "crown",
+     "a": "corona",
+     "o": [
+      "serpiente",
+      "camello"
+     ],
+     "e": "crown significa «corona»."
+    },
+    {
+     "q": "¿Cómo se dice «corona» en inglés?",
+     "pic": "👑",
+     "a": "crown",
+     "o": [
+      "snake",
+      "camel"
+     ],
+     "e": "«corona» en inglés es «crown».",
+     "sayAfter": "crown",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "snake",
+     "listen": true,
+     "a": "🐍",
+     "o": [
+      "🐫",
+      "🗺️"
+     ],
+     "e": "snake = serpiente 🐍"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "snake",
+     "show": "snake",
+     "a": "serpiente",
+     "o": [
+      "camello",
+      "mapa"
+     ],
+     "e": "snake significa «serpiente»."
+    },
+    {
+     "q": "¿Cómo se dice «serpiente» en inglés?",
+     "pic": "🐍",
+     "a": "snake",
+     "o": [
+      "camel",
+      "map"
+     ],
+     "e": "«serpiente» en inglés es «snake».",
+     "sayAfter": "snake",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "sand",
+       "arena"
+      ],
+      [
+       "tomb",
+       "tumba"
+      ],
+      [
+       "treasure",
+       "tesoro"
+      ],
+      [
+       "pharaoh",
+       "faraón"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "There ___ two camels.",
+     "a": "are",
+     "o": [
+      "is",
+      "am"
+     ],
+     "e": "Son dos: there are.",
+     "sayAfter": "There are two camels.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Is there a torch in the bag?",
+     "en": "Is there a torch in the bag?",
+     "a": "Yes, there is.",
+     "o": [
+      "Yes, there are.",
+      "Yes, it does."
+     ],
+     "wide": true,
+     "e": "Is there…? Yes, there is.",
+     "sayAfter": "Yes, there is.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Lee: «The treasure is behind the statue.» Where is the treasure?",
+     "a": "behind the statue",
+     "o": [
+      "in the tent",
+      "under the sand"
+     ],
+     "e": "Behind, detrás de.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Hay un mapa en la tienda»",
+     "a": [
+      "There",
+      "is",
+      "a",
+      "map",
+      "in",
+      "the",
+      "tent"
+     ],
+     "sep": " ",
+     "e": "There is a map in the tent",
+     "sayAfter": "There is a map in the tent",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i5-nat-5",
+   "zone": "nat",
+   "title": "Story: The Cat and the Golden Scarab",
+   "emoji": "🐈",
+   "reading": {
+    "kind": "lectura",
+    "title": "The Cat and the Golden Scarab",
+    "emoji": "🐈",
+    "text": "It is a hot night in the camp. Nefer the cat can't sleep. She sees a small light in the sand.\nIt is a golden scarab! It walks to the old temple. Nefer follows it.\nInside, it is dark and cold. The scarab stops in front of a wall. Nefer touches the wall with her paw and… it moves!\nThere is a little room with a blue bowl. In the bowl there is water, clean and fresh.\nNefer is very happy. She runs back and wakes up her friends. Now everybody has water.",
+    "lang": "en",
+    "es": "Es una noche calurosa en el campamento. La gata Nefer no puede dormir. Ve una lucecita en la arena. ¡Es un escarabajo de oro! Camina hacia el templo antiguo. Nefer lo sigue. Dentro está oscuro y hace frío. El escarabajo se para delante de una pared. Nefer toca la pared con la pata y… ¡se mueve! Hay una salita con un cuenco azul. En el cuenco hay agua limpia y fresca. Nefer está muy contenta. Vuelve corriendo y despierta a sus amigos. Ahora todos tienen agua."
+   },
+   "items": [
+    {
+     "q": "Why can't Nefer sleep?",
+     "a": "It is hot.",
+     "o": [
+      "It is cold.",
+      "She is hungry."
+     ],
+     "e": "It is a hot night.",
+     "wide": true
+    },
+    {
+     "q": "What does she see in the sand?",
+     "a": "a small light",
+     "o": [
+      "a snake",
+      "a map"
+     ],
+     "e": "Small light, lucecita.",
+     "wide": true
+    },
+    {
+     "q": "What is the light?",
+     "a": "a golden scarab",
+     "o": [
+      "a torch",
+      "a star"
+     ],
+     "e": "Scarab, escarabajo.",
+     "wide": true
+    },
+    {
+     "q": "Where does the scarab go?",
+     "a": "to the old temple",
+     "o": [
+      "to the river",
+      "to the tent"
+     ],
+     "e": "It walks to the old temple.",
+     "wide": true
+    },
+    {
+     "q": "What is it like inside the temple?",
+     "a": "dark and cold",
+     "o": [
+      "hot and light",
+      "blue and noisy"
+     ],
+     "e": "Inside, it is dark and cold.",
+     "wide": true
+    },
+    {
+     "q": "What happens when Nefer touches the wall?",
+     "a": "It moves.",
+     "o": [
+      "It falls on her.",
+      "It speaks."
+     ],
+     "e": "Move, moverse.",
+     "wide": true
+    },
+    {
+     "q": "What is in the bowl?",
+     "a": "water",
+     "o": [
+      "gold",
+      "milk"
+     ],
+     "e": "Bowl, cuenco.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa «She wakes up her friends»?",
+     "en": "She wakes up her friends.",
+     "a": "Despierta a sus amigos.",
+     "o": [
+      "Sus amigos se duermen.",
+      "Busca a sus amigos."
+     ],
+     "wide": true,
+     "e": "«She wakes up her friends» significa «Despierta a sus amigos.»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la historia",
+     "a": [
+      "Nefer sees a light.",
+      "She follows the scarab.",
+      "The wall moves.",
+      "She finds water."
+     ],
+     "e": "Así pasa."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "sand",
+       "arena"
+      ],
+      [
+       "wall",
+       "pared"
+      ],
+      [
+       "paw",
+       "pata"
+      ],
+      [
+       "fresh",
+       "fresco"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "tf",
+     "q": "Nefer finds a lot of money.",
+     "a": false,
+     "e": "She finds water."
+    },
+    {
+     "t": "tf",
+     "q": "At the end, everybody has water.",
+     "a": true,
+     "e": "Everybody, todos."
+    }
+   ]
+  },
+  {
+   "id": "i5-car-1",
+   "zone": "car",
+   "title": "At the carnival",
+   "emoji": "🎭",
+   "reading": {
+    "kind": "ficha",
+    "title": "Costumes and feelings",
+    "emoji": "📘",
+    "text": "Costume: disfraz. Mask: máscara. Parade: desfile. Float: carroza. Band: banda. Crowd: multitud.\nConfident: seguro de sí. Nervous: nervioso. Excited: con ilusión. Proud: orgulloso. Shy: tímido.\nShe's wearing a mask: lleva una máscara."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "mask",
+     "listen": true,
+     "a": "🎭",
+     "o": [
+      "🥁",
+      "🎺"
+     ],
+     "e": "mask = máscara 🎭"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "mask",
+     "show": "mask",
+     "a": "máscara",
+     "o": [
+      "tambor",
+      "trompeta"
+     ],
+     "e": "mask significa «máscara»."
+    },
+    {
+     "q": "¿Cómo se dice «máscara» en inglés?",
+     "pic": "🎭",
+     "a": "mask",
+     "o": [
+      "drum",
+      "trumpet"
+     ],
+     "e": "«máscara» en inglés es «mask».",
+     "sayAfter": "mask",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "drum",
+     "listen": true,
+     "a": "🥁",
+     "o": [
+      "🎺",
+      "🎈"
+     ],
+     "e": "drum = tambor 🥁"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "drum",
+     "show": "drum",
+     "a": "tambor",
+     "o": [
+      "trompeta",
+      "globo"
+     ],
+     "e": "drum significa «tambor»."
+    },
+    {
+     "q": "¿Cómo se dice «tambor» en inglés?",
+     "pic": "🥁",
+     "a": "drum",
+     "o": [
+      "trumpet",
+      "balloon"
+     ],
+     "e": "«tambor» en inglés es «drum».",
+     "sayAfter": "drum",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "trumpet",
+     "listen": true,
+     "a": "🎺",
+     "o": [
+      "🎈",
+      "🎭"
+     ],
+     "e": "trumpet = trompeta 🎺"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "trumpet",
+     "show": "trumpet",
+     "a": "trompeta",
+     "o": [
+      "globo",
+      "máscara"
+     ],
+     "e": "trumpet significa «trompeta»."
+    },
+    {
+     "q": "¿Cómo se dice «trompeta» en inglés?",
+     "pic": "🎺",
+     "a": "trumpet",
+     "o": [
+      "balloon",
+      "mask"
+     ],
+     "e": "«trompeta» en inglés es «trumpet».",
+     "sayAfter": "trumpet",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "balloon",
+     "listen": true,
+     "a": "🎈",
+     "o": [
+      "🎭",
+      "🥁"
+     ],
+     "e": "balloon = globo 🎈"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "balloon",
+     "show": "balloon",
+     "a": "globo",
+     "o": [
+      "máscara",
+      "tambor"
+     ],
+     "e": "balloon significa «globo»."
+    },
+    {
+     "q": "¿Cómo se dice «globo» en inglés?",
+     "pic": "🎈",
+     "a": "balloon",
+     "o": [
+      "mask",
+      "drum"
+     ],
+     "e": "«globo» en inglés es «balloon».",
+     "sayAfter": "balloon",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "costume",
+       "disfraz"
+      ],
+      [
+       "parade",
+       "desfile"
+      ],
+      [
+       "float",
+       "carroza"
+      ],
+      [
+       "crowd",
+       "multitud"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "nervous",
+       "nervioso"
+      ],
+      [
+       "excited",
+       "ilusionado"
+      ],
+      [
+       "proud",
+       "orgulloso"
+      ],
+      [
+       "shy",
+       "tímido"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "q": "¿Qué significa «She is wearing a pirate costume»?",
+     "en": "She is wearing a pirate costume.",
+     "a": "Lleva un disfraz de pirata.",
+     "o": [
+      "Compra un disfraz de pirata.",
+      "Es una pirata de verdad."
+     ],
+     "wide": true,
+     "e": "«She is wearing a pirate costume» significa «Lleva un disfraz de pirata.»."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "He ___ wearing a mask.",
+     "a": "is",
+     "o": [
+      "has",
+      "does"
+     ],
+     "e": "Está pasando ahora: is wearing.",
+     "sayAfter": "He is wearing a mask.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Lee: «Triana won the costume contest. She is very…»",
+     "a": "proud",
+     "o": [
+      "shy",
+      "sad"
+     ],
+     "e": "Proud, orgullosa.",
+     "wide": true
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Are you nervous?",
+     "en": "Are you nervous?",
+     "a": "Yes, a little.",
+     "o": [
+      "Yes, it is.",
+      "It's a mask."
+     ],
+     "wide": true,
+     "e": "A little, un poco.",
+     "sayAfter": "Yes, a little.",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i5-car-2",
+   "zone": "car",
+   "title": "At the market",
+   "emoji": "🧺",
+   "reading": {
+    "kind": "ficha",
+    "title": "Some and any",
+    "emoji": "📘",
+    "text": "Some: en frases afirmativas. There are some dates. There is some milk.\nAny: en negativas y preguntas. There isn't any bread. Are there any eggs?\nSe cuentan: apples, eggs. No se cuentan: milk, rice, bread, water.\nA, an: para uno. An apple."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Se puede contar?",
+     "g": [
+      [
+       "Countable",
+       [
+        "egg",
+        "tomato",
+        "carrot"
+       ]
+      ],
+      [
+       "Uncountable",
+       [
+        "rice",
+        "milk",
+        "bread"
+       ]
+      ]
+     ],
+     "e": "Countable, que se cuenta."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "There are ___ oranges.",
+     "a": "some",
+     "o": [
+      "any",
+      "a"
+     ],
+     "e": "Afirmativa: some.",
+     "sayAfter": "There are some oranges.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "There isn't ___ cheese.",
+     "a": "any",
+     "o": [
+      "some",
+      "a"
+     ],
+     "e": "Negativa: any.",
+     "sayAfter": "There isn't any cheese.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Are there ___ eggs?",
+     "a": "any",
+     "o": [
+      "some an",
+      "a"
+     ],
+     "e": "Pregunta: any.",
+     "sayAfter": "Are there any eggs?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I want ___ apple.",
+     "a": "an",
+     "o": [
+      "a",
+      "any"
+     ],
+     "e": "Delante de vocal, an.",
+     "sayAfter": "I want an apple.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "There ___ some water.",
+     "a": "is",
+     "o": [
+      "are",
+      "be"
+     ],
+     "e": "Water no se cuenta: is.",
+     "sayAfter": "There is some water.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Is there any milk?",
+     "en": "Is there any milk?",
+     "a": "No, there isn't.",
+     "o": [
+      "No, there aren't.",
+      "No, I don't."
+     ],
+     "wide": true,
+     "e": "Is there…? No, there isn't.",
+     "sayAfter": "No, there isn't.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "grapes",
+       "uvas"
+      ],
+      [
+       "lettuce",
+       "lechuga"
+      ],
+      [
+       "chicken",
+       "pollo"
+      ],
+      [
+       "dates",
+       "dátiles"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "onion",
+       "cebolla"
+      ],
+      [
+       "garlic",
+       "ajo"
+      ],
+      [
+       "pepper",
+       "pimiento"
+      ],
+      [
+       "flour",
+       "harina"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «No hay pan»",
+     "a": [
+      "There",
+      "isn't",
+      "any",
+      "bread"
+     ],
+     "sep": " ",
+     "e": "There isn't any bread",
+     "sayAfter": "There isn't any bread",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «There are some carrots in the bag»?",
+     "en": "There are some carrots in the bag.",
+     "a": "Hay unas zanahorias en la bolsa.",
+     "o": [
+      "No hay zanahorias.",
+      "Hay una zanahoria en la mesa."
+     ],
+     "wide": true,
+     "e": "«There are some carrots in the bag» significa «Hay unas zanahorias en la bolsa.»."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "There is some rice.",
+     "listen": true,
+     "a": "Hay arroz.",
+     "o": [
+      "No hay arroz.",
+      "Hay huevos."
+     ],
+     "e": "Rice, arroz."
+    },
+    {
+     "t": "tf",
+     "q": "«Are there any tomatoes?» es una pregunta correcta.",
+     "a": true,
+     "e": "Con preguntas, any."
+    }
+   ]
+  },
+  {
+   "id": "i5-car-3",
+   "zone": "car",
+   "title": "How much? How many?",
+   "emoji": "💷",
+   "reading": {
+    "kind": "ficha",
+    "title": "Quantities and prices",
+    "emoji": "📘",
+    "text": "How many: para lo que se cuenta. How many apples?\nHow much: para lo que no se cuenta. How much water?\nHow much is it? It's £2. How much are they? They're £5.\nA bottle of water, a loaf of bread, a kilo of rice, a bar of chocolate.",
+    "voz": "How many: para lo que se cuenta. How many apples?\nHow much: para lo que no se cuenta. How much water?\nHow much is it? It's two pounds. How much are they? They're five pounds.\nA bottle of water, a loaf of bread, a kilo of rice, a bar of chocolate."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "How ___ eggs do you want?",
+     "a": "many",
+     "o": [
+      "much",
+      "often"
+     ],
+     "e": "Se cuentan: many.",
+     "sayAfter": "How many eggs do you want?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "How ___ milk do we need?",
+     "a": "much",
+     "o": [
+      "many",
+      "old"
+     ],
+     "e": "No se cuenta: much.",
+     "sayAfter": "How much milk do we need?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "How much ___ these shoes?",
+     "a": "are",
+     "o": [
+      "is",
+      "do"
+     ],
+     "e": "Shoes es plural: are.",
+     "sayAfter": "How much are these shoes?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "How much ___ this lamp?",
+     "a": "is",
+     "o": [
+      "are",
+      "does"
+     ],
+     "e": "Uno: is.",
+     "sayAfter": "How much is this lamp?",
+     "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "¿How much o how many?",
+     "g": [
+      [
+       "How much",
+       [
+        "sugar",
+        "water",
+        "money"
+       ]
+      ],
+      [
+       "How many",
+       [
+        "coins",
+        "bottles",
+        "friends"
+       ]
+      ]
+     ],
+     "e": "Money no se cuenta; coins, sí."
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "How much is it?",
+     "en": "How much is it?",
+     "a": "It's four pounds.",
+     "o": [
+      "It's four o'clock.",
+      "Four apples."
+     ],
+     "wide": true,
+     "e": "Pregunta el precio.",
+     "sayAfter": "It's four pounds.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "How many brothers have you got?",
+     "en": "How many brothers have you got?",
+     "a": "Two.",
+     "o": [
+      "Two pounds.",
+      "At two."
+     ],
+     "wide": true,
+     "e": "Pregunta cuántos.",
+     "sayAfter": "Two.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Can I help you?",
+     "en": "Can I help you?",
+     "a": "Yes, I'd like a map, please.",
+     "o": [
+      "Yes, I'm a map.",
+      "No, I can't."
+     ],
+     "wide": true,
+     "e": "I'd like, quisiera.",
+     "sayAfter": "Yes, I'd like a map, please.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "a bottle of",
+       "una botella de"
+      ],
+      [
+       "a slice of",
+       "una rebanada de"
+      ],
+      [
+       "a cup of",
+       "una taza de"
+      ],
+      [
+       "a bag of",
+       "una bolsa de"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "It's three pounds fifty.",
+     "listen": true,
+     "a": "£3.50",
+     "o": [
+      "£3.15",
+      "£5.30"
+     ],
+     "e": "Fifty, cincuenta."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Cuánto cuesta?»",
+     "a": [
+      "How",
+      "much",
+      "is",
+      "it?"
+     ],
+     "sep": " ",
+     "e": "How much is it?",
+     "sayAfter": "How much is it?",
+     "sayLang": "en"
+    },
+    {
+     "q": "Lee: «A torch is £6. A map is £2.» How much are the two?",
+     "a": "£8",
+     "o": [
+      "£4",
+      "£12"
+     ],
+     "e": "6 + 2 = 8.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "«How many water?» está bien.",
+     "a": false,
+     "e": "How much water?"
+    }
+   ]
+  },
+  {
+   "id": "i5-car-4",
+   "zone": "car",
+   "title": "I was, you were",
+   "emoji": "🕰️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Yesterday",
+    "emoji": "📘",
+    "text": "I was, he was, she was, it was. You were, we were, they were.\nI was at home: estaba en casa.\nNo: wasn't, weren't. Pregunta: Was she tired? Yes, she was.\nThere was a palace: había un palacio. There were two towers: había dos torres."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I ___ in London last week.",
+     "a": "was",
+     "o": [
+      "were",
+      "am"
+     ],
+     "e": "I was.",
+     "sayAfter": "I was in London last week.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "They ___ tired yesterday.",
+     "a": "were",
+     "o": [
+      "was",
+      "are"
+     ],
+     "e": "They were.",
+     "sayAfter": "They were tired yesterday.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "There ___ a big party.",
+     "a": "was",
+     "o": [
+      "were",
+      "are"
+     ],
+     "e": "Una: there was.",
+     "sayAfter": "There was a big party.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "There ___ many people.",
+     "a": "were",
+     "o": [
+      "was",
+      "is"
+     ],
+     "e": "Muchas: there were.",
+     "sayAfter": "There were many people.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ at school. She was ill.",
+     "a": "wasn't",
+     "o": [
+      "weren't",
+      "isn't"
+     ],
+     "e": "No estaba: wasn't.",
+     "sayAfter": "She wasn't at school. She was ill.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Were you at home?",
+     "en": "Were you at home?",
+     "a": "Yes, I was.",
+     "o": [
+      "Yes, I were.",
+      "Yes, I am."
+     ],
+     "wide": true,
+     "e": "Were you…? Yes, I was.",
+     "sayAfter": "Yes, I was.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Where was the cat?",
+     "en": "Where was the cat?",
+     "a": "It was under the bed.",
+     "o": [
+      "It is a cat.",
+      "They were cats."
+     ],
+     "wide": true,
+     "e": "Where was, ¿dónde estaba?",
+     "sayAfter": "It was under the bed.",
+     "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "¿Was o were?",
+     "g": [
+      [
+       "was",
+       [
+        "I",
+        "she",
+        "the camel"
+       ]
+      ],
+      [
+       "were",
+       [
+        "you",
+        "we",
+        "the camels"
+       ]
+      ]
+     ],
+     "e": "Uno, was. Varios y you, were."
+    },
+    {
+     "t": "match",
+     "q": "Une presente y pasado",
+     "p": [
+      [
+       "am",
+       "was"
+      ],
+      [
+       "are",
+       "were"
+      ],
+      [
+       "isn't",
+       "wasn't"
+      ],
+      [
+       "aren't",
+       "weren't"
+      ]
+     ],
+     "e": "Today y yesterday."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Ayer estaba contento»",
+     "a": [
+      "I",
+      "was",
+      "happy",
+      "yesterday"
+     ],
+     "sep": " ",
+     "e": "I was happy yesterday",
+     "sayAfter": "I was happy yesterday",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «There were two old towers»?",
+     "en": "There were two old towers.",
+     "a": "Había dos torres antiguas.",
+     "o": [
+      "Hay dos torres nuevas.",
+      "Había una torre."
+     ],
+     "wide": true,
+     "e": "«There were two old towers» significa «Había dos torres antiguas.»."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "We were in the desert.",
+     "listen": true,
+     "a": "Estábamos en el desierto.",
+     "o": [
+      "Estamos en el desierto.",
+      "Estábamos en casa."
+     ],
+     "e": "We were, estábamos."
+    },
+    {
+     "t": "tf",
+     "q": "«You was» está bien.",
+     "a": false,
+     "e": "You were."
+    }
+   ]
+  },
+  {
+   "id": "i5-ani-1",
+   "zone": "ani",
+   "title": "Wild animals",
+   "emoji": "🐊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Who lives there?",
+    "emoji": "📘",
+    "text": "Camel, crocodile, hippo, lion, elephant, giraffe, monkey.\nCheetah: guepardo. Hyena: hiena. Eagle: águila.\nThey have got feathers (plumas), fur (pelo), scales (escamas), claws (garras), wings (alas), a tail (cola).\nIt can run, climb, swim, fly."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "crocodile",
+     "listen": true,
+     "a": "🐊",
+     "o": [
+      "🦁",
+      "🦅"
+     ],
+     "e": "crocodile = cocodrilo 🐊"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "crocodile",
+     "show": "crocodile",
+     "a": "cocodrilo",
+     "o": [
+      "león",
+      "águila"
+     ],
+     "e": "crocodile significa «cocodrilo»."
+    },
+    {
+     "q": "¿Cómo se dice «cocodrilo» en inglés?",
+     "pic": "🐊",
+     "a": "crocodile",
+     "o": [
+      "lion",
+      "eagle"
+     ],
+     "e": "«cocodrilo» en inglés es «crocodile».",
+     "sayAfter": "crocodile",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "lion",
+     "listen": true,
+     "a": "🦁",
+     "o": [
+      "🦅",
+      "🐒"
+     ],
+     "e": "lion = león 🦁"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "lion",
+     "show": "lion",
+     "a": "león",
+     "o": [
+      "águila",
+      "mono"
+     ],
+     "e": "lion significa «león»."
+    },
+    {
+     "q": "¿Cómo se dice «león» en inglés?",
+     "pic": "🦁",
+     "a": "lion",
+     "o": [
+      "eagle",
+      "monkey"
+     ],
+     "e": "«león» en inglés es «lion».",
+     "sayAfter": "lion",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "eagle",
+     "listen": true,
+     "a": "🦅",
+     "o": [
+      "🐒",
+      "🐘"
+     ],
+     "e": "eagle = águila 🦅"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "eagle",
+     "show": "eagle",
+     "a": "águila",
+     "o": [
+      "mono",
+      "elefante"
+     ],
+     "e": "eagle significa «águila»."
+    },
+    {
+     "q": "¿Cómo se dice «águila» en inglés?",
+     "pic": "🦅",
+     "a": "eagle",
+     "o": [
+      "monkey",
+      "elephant"
+     ],
+     "e": "«águila» en inglés es «eagle».",
+     "sayAfter": "eagle",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "monkey",
+     "listen": true,
+     "a": "🐒",
+     "o": [
+      "🐘",
+      "🐊"
+     ],
+     "e": "monkey = mono 🐒"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "monkey",
+     "show": "monkey",
+     "a": "mono",
+     "o": [
+      "elefante",
+      "cocodrilo"
+     ],
+     "e": "monkey significa «mono»."
+    },
+    {
+     "q": "¿Cómo se dice «mono» en inglés?",
+     "pic": "🐒",
+     "a": "monkey",
+     "o": [
+      "elephant",
+      "crocodile"
+     ],
+     "e": "«mono» en inglés es «monkey».",
+     "sayAfter": "monkey",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "elephant",
+     "listen": true,
+     "a": "🐘",
+     "o": [
+      "🐊",
+      "🦁"
+     ],
+     "e": "elephant = elefante 🐘"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "elephant",
+     "show": "elephant",
+     "a": "elefante",
+     "o": [
+      "cocodrilo",
+      "león"
+     ],
+     "e": "elephant significa «elefante»."
+    },
+    {
+     "q": "¿Cómo se dice «elefante» en inglés?",
+     "pic": "🐘",
+     "a": "elephant",
+     "o": [
+      "crocodile",
+      "lion"
+     ],
+     "e": "«elefante» en inglés es «elephant».",
+     "sayAfter": "elephant",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "fur",
+       "pelo"
+      ],
+      [
+       "feathers",
+       "plumas"
+      ],
+      [
+       "claws",
+       "garras"
+      ],
+      [
+       "wings",
+       "alas"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "q": "It is very fast and it has got spots. What is it?",
+     "a": "a cheetah",
+     "o": [
+      "a hippo",
+      "a camel"
+     ],
+     "e": "Spots, manchas."
+    },
+    {
+     "q": "It has got big teeth and scales. It lives in the Nile. What is it?",
+     "a": "a crocodile",
+     "o": [
+      "an eagle",
+      "a giraffe"
+     ],
+     "e": "Scales, escamas.",
+     "wide": true
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Eagles ___ fly.",
+     "a": "can",
+     "o": [
+      "can't",
+      "are"
+     ],
+     "e": "Las águilas vuelan.",
+     "sayAfter": "Eagles can fly.",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "A camel can live many days without water.",
+     "a": true,
+     "e": "Without, sin.",
+     "pic": "🐫"
+    }
+   ]
+  },
+  {
+   "id": "i5-ani-2",
+   "zone": "ani",
+   "title": "The tallest pyramid",
+   "emoji": "🔺",
+   "reading": {
+    "kind": "ficha",
+    "title": "The most of all",
+    "emoji": "📘",
+    "text": "Palabras cortas: the y -est. Tall, the tallest. Big, the biggest. Happy, the happiest.\nPalabras largas: the most. The most famous.\nThe tallest pyramid in Egypt: la pirámide más alta de Egipto.\nCompara con todos los demás, no con uno."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "The cheetah is the ___ land animal.",
+     "a": "fastest",
+     "o": [
+      "faster",
+      "most fast"
+     ],
+     "e": "Fast, the fastest.",
+     "sayAfter": "The cheetah is the fastest land animal.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "It is the ___ pyramid in Egypt.",
+     "a": "tallest",
+     "o": [
+      "taller",
+      "tall"
+     ],
+     "e": "Tall, the tallest.",
+     "sayAfter": "It is the tallest pyramid in Egypt.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "August is ___ hottest month.",
+     "a": "the",
+     "o": [
+      "a",
+      "than"
+     ],
+     "e": "Siempre con the.",
+     "sayAfter": "August is the hottest month.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "It's the ___ famous mask in the world.",
+     "a": "most",
+     "o": [
+      "more",
+      "much"
+     ],
+     "e": "Famous es larga: the most famous.",
+     "sayAfter": "It's the most famous mask in the world.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Today is the ___ day of my life!",
+     "a": "happiest",
+     "o": [
+      "happyest",
+      "happier"
+     ],
+     "e": "La y cambia a i.",
+     "sayAfter": "Today is the happiest day of my life!",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada adjetivo con su superlativo",
+     "p": [
+      [
+       "big",
+       "the biggest"
+      ],
+      [
+       "old",
+       "the oldest"
+      ],
+      [
+       "easy",
+       "the easiest"
+      ],
+      [
+       "difficult",
+       "the most difficult"
+      ]
+     ],
+     "e": "Corta, -est. Larga, most."
+    },
+    {
+     "t": "sort",
+     "q": "¿Dos o todos?",
+     "g": [
+      [
+       "Compara dos",
+       [
+        "taller than",
+        "more expensive than",
+        "smaller than"
+       ]
+      ],
+      [
+       "De todos",
+       [
+        "the tallest",
+        "the most expensive",
+        "the smallest"
+       ]
+      ]
+     ],
+     "e": "Than para dos. The, de todos."
+    },
+    {
+     "q": "¿Cuál es el animal más grande del mundo?",
+     "a": "the blue whale",
+     "o": [
+      "the elephant",
+      "the giraffe"
+     ],
+     "e": "Blue whale, ballena azul.",
+     "pic": "🐋"
+    },
+    {
+     "q": "¿Qué significa «What is the longest river in Spain?»?",
+     "en": "What is the longest river in Spain?",
+     "a": "¿Cuál es el río más largo de España?",
+     "o": [
+      "¿Es largo ese río?",
+      "¿Qué río es más ancho?"
+     ],
+     "wide": true,
+     "e": "«What is the longest river in Spain?» significa «¿Cuál es el río más largo de España?»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Es la casa más antigua»",
+     "a": [
+      "It",
+      "is",
+      "the",
+      "oldest",
+      "house"
+     ],
+     "sep": " ",
+     "e": "It is the oldest house",
+     "sayAfter": "It is the oldest house",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "She is the youngest.",
+     "listen": true,
+     "a": "Es la más joven.",
+     "o": [
+      "Es más joven que yo.",
+      "Es muy joven."
+     ],
+     "e": "The youngest, la más joven."
+    },
+    {
+     "t": "tf",
+     "q": "«The most tall» está bien.",
+     "a": false,
+     "e": "The tallest."
+    }
+   ]
+  },
+  {
+   "id": "i5-ani-3",
+   "zone": "ani",
+   "title": "Good, better, the best",
+   "emoji": "🏆",
+   "reading": {
+    "kind": "ficha",
+    "title": "The special ones",
+    "emoji": "📘",
+    "text": "Good, better, the best: bueno, mejor, el mejor.\nBad, worse, the worst: malo, peor, el peor.\nFar, further, the furthest: lejos, más lejos, el más lejano.\nLos largos: beautiful, more beautiful, the most beautiful."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada palabra con su comparativo",
+     "p": [
+      [
+       "good",
+       "better"
+      ],
+      [
+       "bad",
+       "worse"
+      ],
+      [
+       "far",
+       "further"
+      ],
+      [
+       "beautiful",
+       "more beautiful"
+      ]
+     ],
+     "e": "Son especiales."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su superlativo",
+     "p": [
+      [
+       "good",
+       "the best"
+      ],
+      [
+       "bad",
+       "the worst"
+      ],
+      [
+       "big",
+       "the biggest"
+      ],
+      [
+       "famous",
+       "the most famous"
+      ]
+     ],
+     "e": "The best, el mejor."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "My cold is ___ today.",
+     "a": "worse",
+     "o": [
+      "badder",
+      "more bad"
+     ],
+     "e": "Bad, worse.",
+     "sayAfter": "My cold is worse today.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "You are my ___ friend.",
+     "a": "best",
+     "o": [
+      "better",
+      "goodest"
+     ],
+     "e": "Good, the best.",
+     "sayAfter": "You are my best friend.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "This film is ___ than that one.",
+     "a": "better",
+     "o": [
+      "gooder",
+      "best"
+     ],
+     "e": "Con than, better.",
+     "sayAfter": "This film is better than that one.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "It was the ___ day of the trip.",
+     "a": "worst",
+     "o": [
+      "worse",
+      "baddest"
+     ],
+     "e": "El peor: the worst.",
+     "sayAfter": "It was the worst day of the trip.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena de peor a mejor",
+     "a": [
+      "the worst",
+      "bad",
+      "good",
+      "the best"
+     ],
+     "e": "El peor, malo, bueno y el mejor."
+    },
+    {
+     "q": "¿Qué significa «Your idea is better than mine»?",
+     "en": "Your idea is better than mine.",
+     "a": "Tu idea es mejor que la mía.",
+     "o": [
+      "Mi idea es la mejor.",
+      "Tu idea es peor."
+     ],
+     "wide": true,
+     "e": "«Your idea is better than mine» significa «Tu idea es mejor que la mía.»."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "That's the best!",
+     "listen": true,
+     "a": "¡Es el mejor!",
+     "o": [
+      "¡Es el peor!",
+      "¡Es mejor que ayer!"
+     ],
+     "e": "The best, el mejor."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Hoy hace peor tiempo»",
+     "a": [
+      "The",
+      "weather",
+      "is",
+      "worse",
+      "today"
+     ],
+     "sep": " ",
+     "e": "The weather is worse today",
+     "sayAfter": "The weather is worse today",
+     "sayLang": "en"
+    },
+    {
+     "q": "Lee: «Leo has 7 points, Haru has 9 and Emma has 10.» Who has got the best score?",
+     "a": "Emma",
+     "o": [
+      "Leo",
+      "Haru"
+     ],
+     "e": "Score, puntuación.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "«More good» está bien.",
+     "a": false,
+     "e": "Better."
+    }
+   ]
+  },
+  {
+   "id": "i5-ani-4",
+   "zone": "ani",
+   "title": "Story: The Rosetta Stone",
+   "emoji": "🏺",
+   "reading": {
+    "kind": "lectura",
+    "title": "The Rosetta Stone",
+    "emoji": "🏺",
+    "text": "The Rosetta Stone is a big black stone from Egypt. A French soldier found it in 1799, near the town of Rosetta.\nThere are three kinds of writing on the stone, but it is the same text: one part is in Greek and the other two are in Egyptian.\nPeople could read Greek, but they couldn't read hieroglyphs. A Frenchman, Champollion, compared the texts for many years. In 1822 he understood the secret!\nToday the stone is in the British Museum in London. It is one of the most popular objects there.",
+    "voz": "The Rosetta Stone is a big black stone from Egypt. A French soldier found it in seventeen ninety-nine, near the town of Rosetta.\nThere are three kinds of writing on the stone, but it is the same text: one part is in Greek and the other two are in Egyptian.\nPeople could read Greek, but they couldn't read hieroglyphs. A Frenchman, Champollion, compared the texts for many years. In eighteen twenty-two he understood the secret!\nToday the stone is in the British Museum in London. It is one of the most popular objects there.",
+    "lang": "en",
+    "es": "La piedra de Rosetta es una gran piedra negra de Egipto. Un soldado francés la encontró en 1799, cerca de la ciudad de Rosetta. En la piedra hay tres tipos de escritura, pero es el mismo texto: una parte está en griego y las otras dos, en egipcio. La gente sabía leer griego, pero no jeroglíficos. Un francés, Champollion, comparó los textos durante muchos años. ¡En 1822 entendió el secreto! Hoy la piedra está en el Museo Británico de Londres. Es uno de los objetos más populares."
+   },
+   "items": [
+    {
+     "q": "What colour is the stone?",
+     "a": "black",
+     "o": [
+      "white",
+      "red"
+     ],
+     "e": "A big black stone.",
+     "wide": true
+    },
+    {
+     "q": "Who found it?",
+     "a": "a French soldier",
+     "o": [
+      "a queen",
+      "a cat"
+     ],
+     "e": "Soldier, soldado.",
+     "wide": true
+    },
+    {
+     "q": "When did they find it?",
+     "a": "in 1799",
+     "o": [
+      "in 1822",
+      "in 1922"
+     ],
+     "e": "In 1799.",
+     "wide": true
+    },
+    {
+     "q": "How many kinds of writing are there?",
+     "a": "three",
+     "o": [
+      "two",
+      "ten"
+     ],
+     "e": "Three kinds of writing.",
+     "wide": true
+    },
+    {
+     "q": "Which writing could people read?",
+     "a": "Greek",
+     "o": [
+      "hieroglyphs",
+      "none"
+     ],
+     "e": "Greek, griego.",
+     "wide": true
+    },
+    {
+     "q": "Who understood the hieroglyphs?",
+     "a": "Champollion",
+     "o": [
+      "Tutankhamun",
+      "Shakespeare"
+     ],
+     "e": "In 1822.",
+     "wide": true
+    },
+    {
+     "q": "Where is the stone now?",
+     "a": "in London",
+     "o": [
+      "in Cairo",
+      "in Madrid"
+     ],
+     "e": "In the British Museum.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa «It is the same text»?",
+     "en": "It is the same text.",
+     "a": "Es el mismo texto.",
+     "o": [
+      "Son textos distintos.",
+      "Es un texto corto."
+     ],
+     "wide": true,
+     "e": "«It is the same text» significa «Es el mismo texto.»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los hechos",
+     "a": [
+      "A soldier finds the stone.",
+      "Champollion studies the texts.",
+      "He understands the secret."
+     ],
+     "e": "1799, muchos años y 1822."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "stone",
+       "piedra"
+      ],
+      [
+       "writing",
+       "escritura"
+      ],
+      [
+       "soldier",
+       "soldado"
+      ],
+      [
+       "secret",
+       "secreto"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "tf",
+     "q": "Champollion understood the texts in one day.",
+     "a": false,
+     "e": "For many years."
+    },
+    {
+     "t": "tf",
+     "q": "The stone is very popular in the museum.",
+     "a": true,
+     "e": "One of the most popular objects."
+    }
+   ]
+  },
+  {
+   "id": "i5-pas-1",
+   "zone": "pas",
+   "title": "Yesterday we visited a museum",
+   "emoji": "🏛️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Regular verbs: -ed",
+    "emoji": "📘",
+    "text": "Para el pasado se añade -ed: visit, visited. Play, played.\nAcaba en e, solo d: dance, danced.\nConsonante e y: study, studied.\nCortas, doblan: stop, stopped.\nEs igual con todas las personas: I visited, she visited.\nPistas: yesterday, last week, two days ago."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Yesterday we ___ a museum.",
+     "a": "visited",
+     "o": [
+      "visit",
+      "visits"
+     ],
+     "e": "Yesterday: pasado.",
+     "sayAfter": "Yesterday we visited a museum.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ for the exam last night.",
+     "a": "studied",
+     "o": [
+      "studyed",
+      "studies"
+     ],
+     "e": "La y cambia a i: studied.",
+     "sayAfter": "She studied for the exam last night.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "The car ___ near the river.",
+     "a": "stopped",
+     "o": [
+      "stoped",
+      "stop"
+     ],
+     "e": "Se dobla la p.",
+     "sayAfter": "The car stopped near the river.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "They ___ all night.",
+     "a": "danced",
+     "o": [
+      "danceed",
+      "dancing"
+     ],
+     "e": "Acaba en e: solo d.",
+     "sayAfter": "They danced all night.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une presente y pasado",
+     "p": [
+      [
+       "play",
+       "played"
+      ],
+      [
+       "cook",
+       "cooked"
+      ],
+      [
+       "carry",
+       "carried"
+      ],
+      [
+       "like",
+       "liked"
+      ]
+     ],
+     "e": "Todos acaban en -ed."
+    },
+    {
+     "t": "sort",
+     "q": "¿Pasado o ahora?",
+     "g": [
+      [
+       "Past",
+       [
+        "yesterday",
+        "last year",
+        "two days ago"
+       ]
+      ],
+      [
+       "Present",
+       [
+        "now",
+        "every day",
+        "today"
+       ]
+      ]
+     ],
+     "e": "Ago, hace."
+    },
+    {
+     "q": "¿Qué significa «I watched a film last night»?",
+     "en": "I watched a film last night.",
+     "a": "Anoche vi una película.",
+     "o": [
+      "Veo una película ahora.",
+      "Esta noche veré una película."
+     ],
+     "wide": true,
+     "e": "«I watched a film last night» significa «Anoche vi una película.»."
+    },
+    {
+     "q": "¿Qué significa «He cleaned his boots»?",
+     "en": "He cleaned his boots.",
+     "a": "Limpió sus botas.",
+     "o": [
+      "Limpia sus botas.",
+      "Perdió sus botas."
+     ],
+     "wide": true,
+     "e": "«He cleaned his boots» significa «Limpió sus botas.»."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "We played cards.",
+     "listen": true,
+     "a": "Jugamos a las cartas.",
+     "o": [
+      "Jugamos ahora al fútbol.",
+      "Compramos cartas."
+     ],
+     "e": "Played, jugamos."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Ayer llamé a mi abuela»",
+     "a": [
+      "I",
+      "phoned",
+      "my",
+      "grandma",
+      "yesterday"
+     ],
+     "sep": " ",
+     "e": "I phoned my grandma yesterday",
+     "sayAfter": "I phoned my grandma yesterday",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Llegaron tarde»",
+     "a": [
+      "They",
+      "arrived",
+      "late"
+     ],
+     "sep": " ",
+     "e": "They arrived late",
+     "sayAfter": "They arrived late",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "«She visiteds» está bien, porque es she.",
+     "a": false,
+     "e": "En pasado no se añade s: she visited."
+    }
+   ]
+  },
+  {
+   "id": "i5-pas-2",
+   "zone": "pas",
+   "title": "I went, I saw, I bought",
+   "emoji": "🛍️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Irregular verbs",
+    "emoji": "📘",
+    "text": "No llevan -ed y hay que aprenderlos.\nGo, went. See, saw. Buy, bought. Have, had. Eat, ate. Drink, drank. Make, made. Take, took. Find, found. Write, wrote. Come, came. Get, got.\nI went to the beach: fui a la playa."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une presente y pasado",
+     "p": [
+      [
+       "go",
+       "went"
+      ],
+      [
+       "see",
+       "saw"
+      ],
+      [
+       "buy",
+       "bought"
+      ],
+      [
+       "eat",
+       "ate"
+      ]
+     ],
+     "e": "No siguen la regla."
+    },
+    {
+     "t": "match",
+     "q": "Une presente y pasado",
+     "p": [
+      [
+       "have",
+       "had"
+      ],
+      [
+       "find",
+       "found"
+      ],
+      [
+       "take",
+       "took"
+      ],
+      [
+       "write",
+       "wrote"
+      ]
+     ],
+     "e": "No siguen la regla."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I ___ to the pyramids last year.",
+     "a": "went",
+     "o": [
+      "goed",
+      "go"
+     ],
+     "e": "Go, went.",
+     "sayAfter": "I went to the pyramids last year.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ a golden ring.",
+     "a": "found",
+     "o": [
+      "finded",
+      "find"
+     ],
+     "e": "Find, found.",
+     "sayAfter": "She found a golden ring.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "We ___ ice cream.",
+     "a": "ate",
+     "o": [
+      "eated",
+      "eat did"
+     ],
+     "e": "Eat, ate.",
+     "sayAfter": "We ate ice cream.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "He ___ a photo.",
+     "a": "took",
+     "o": [
+      "taked",
+      "takes did"
+     ],
+     "e": "Take, took.",
+     "sayAfter": "He took a photo.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «They saw a crocodile»?",
+     "en": "They saw a crocodile.",
+     "a": "Vieron un cocodrilo.",
+     "o": [
+      "Ven un cocodrilo.",
+      "Buscan un cocodrilo."
+     ],
+     "wide": true,
+     "e": "«They saw a crocodile» significa «Vieron un cocodrilo.»."
+    },
+    {
+     "q": "¿Qué significa «I bought a present for my mum»?",
+     "en": "I bought a present for my mum.",
+     "a": "Compré un regalo para mi madre.",
+     "o": [
+      "Mi madre compró un regalo.",
+      "Hice un regalo para mi madre."
+     ],
+     "wide": true,
+     "e": "«I bought a present for my mum» significa «Compré un regalo para mi madre.»."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "She wrote a letter.",
+     "listen": true,
+     "a": "Escribió una carta.",
+     "o": [
+      "Leyó una carta.",
+      "Escribe una carta."
+     ],
+     "e": "Write, wrote."
+    },
+    {
+     "t": "sort",
+     "q": "¿Regular o irregular?",
+     "g": [
+      [
+       "Regular",
+       [
+        "walk",
+        "play",
+        "open"
+       ]
+      ],
+      [
+       "Irregular",
+       [
+        "drink",
+        "come",
+        "make"
+       ]
+      ]
+     ],
+     "e": "Walked, played, opened. Drank, came, made."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Tuvimos un buen día»",
+     "a": [
+      "We",
+      "had",
+      "a",
+      "good",
+      "day"
+     ],
+     "sep": " ",
+     "e": "We had a good day",
+     "sayAfter": "We had a good day",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "El pasado de «drink» es «drinked».",
+     "a": false,
+     "e": "Es drank."
+    }
+   ]
+  },
+  {
+   "id": "i5-pas-3",
+   "zone": "pas",
+   "title": "Did you have a nice weekend?",
+   "emoji": "💬",
+   "reading": {
+    "kind": "ficha",
+    "title": "Asking about the past",
+    "emoji": "📘",
+    "text": "Pregunta: Did, la persona y el verbo normal. Did you go to the park?\nYes, I did. No, I didn't.\nNegativa: didn't y el verbo normal. I didn't go.\nWhere did you go? What did you do?\nEl verbo vuelve a su forma normal, porque did ya dice que es pasado."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "___ you see the match?",
+     "a": "Did",
+     "o": [
+      "Do",
+      "Was"
+     ],
+     "e": "Pasado: did.",
+     "sayAfter": "Did you see the match?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Did she ___ the train?",
+     "a": "catch",
+     "o": [
+      "caught",
+      "catches"
+     ],
+     "e": "Con did, el verbo normal.",
+     "sayAfter": "Did she catch the train?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I ___ go to school on Friday.",
+     "a": "didn't",
+     "o": [
+      "don't was",
+      "wasn't"
+     ],
+     "e": "No fui: didn't go.",
+     "sayAfter": "I didn't go to school on Friday.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Where ___ you go?",
+     "a": "did",
+     "o": [
+      "were",
+      "are"
+     ],
+     "e": "Where did you go?",
+     "sayAfter": "Where did you go?",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Did you have a nice weekend?",
+     "en": "Did you have a nice weekend?",
+     "a": "Yes, I did. I went to the beach.",
+     "o": [
+      "Yes, I do.",
+      "Yes, I am."
+     ],
+     "wide": true,
+     "e": "Did you…? Yes, I did.",
+     "sayAfter": "Yes, I did. I went to the beach.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "What did you eat?",
+     "en": "What did you eat?",
+     "a": "I ate pizza.",
+     "o": [
+      "I eat every day.",
+      "At home."
+     ],
+     "wide": true,
+     "e": "What, qué.",
+     "sayAfter": "I ate pizza.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Where did they stay?",
+     "en": "Where did they stay?",
+     "a": "In a small hotel.",
+     "o": [
+      "For two days.",
+      "By car."
+     ],
+     "wide": true,
+     "e": "Where, dónde.",
+     "sayAfter": "In a small hotel.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "When did you arrive?",
+     "en": "When did you arrive?",
+     "a": "Two days ago.",
+     "o": [
+      "By plane.",
+      "With my dad."
+     ],
+     "wide": true,
+     "e": "When, cuándo.",
+     "sayAfter": "Two days ago.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Qué hiciste ayer?»",
+     "a": [
+      "What",
+      "did",
+      "you",
+      "do",
+      "yesterday?"
+     ],
+     "sep": " ",
+     "e": "What did you do yesterday?",
+     "sayAfter": "What did you do yesterday?",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «No vimos el río»",
+     "a": [
+      "We",
+      "didn't",
+      "see",
+      "the",
+      "river"
+     ],
+     "sep": " ",
+     "e": "We didn't see the river",
+     "sayAfter": "We didn't see the river",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cuál está bien?",
+     "a": "Did he buy a map?",
+     "o": [
+      "Did he bought a map?",
+      "Does he bought a map?"
+     ],
+     "e": "Did + buy.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa «They didn't find the door»?",
+     "en": "They didn't find the door.",
+     "a": "No encontraron la puerta.",
+     "o": [
+      "Encontraron la puerta.",
+      "No buscan la puerta."
+     ],
+     "wide": true,
+     "e": "«They didn't find the door» significa «No encontraron la puerta.»."
+    },
+    {
+     "t": "tf",
+     "q": "Con did, el verbo también va en pasado.",
+     "a": false,
+     "e": "Did ya lleva el pasado."
+    }
+   ]
+  },
+  {
+   "id": "i5-pas-4",
+   "zone": "pas",
+   "title": "Story: An Email from London",
+   "emoji": "📧",
+   "reading": {
+    "kind": "lectura",
+    "title": "An Email from London",
+    "emoji": "📧",
+    "text": "Hi Candela!\nHow are you? I'm in London with my dad. We arrived on Friday by train.\nOn Saturday we went to the British Museum. I saw a real mummy of a cat! It was amazing, but a bit sad.\nThen we had fish and chips in a park. A squirrel took one of my chips!\nOn Sunday it rained all day, so we didn't go out. We played cards in the hotel.\nI bought you a present. It is small and blue. Can you guess?\nSee you on Tuesday!\nMarcos",
+    "lang": "en",
+    "es": "¡Hola, Candela! ¿Cómo estás? Estoy en Londres con mi padre. Llegamos el viernes en tren. El sábado fuimos al Museo Británico. ¡Vi una momia de gato de verdad! Fue increíble, pero un poco triste. Luego comimos pescado con patatas en un parque. ¡Una ardilla se llevó una de mis patatas! El domingo llovió todo el día, así que no salimos. Jugamos a las cartas en el hotel. Te compré un regalo. Es pequeño y azul. ¿Lo adivinas? ¡Nos vemos el martes! Marcos"
+   },
+   "items": [
+    {
+     "q": "Who wrote the email?",
+     "a": "Marcos",
+     "o": [
+      "Candela",
+      "his dad"
+     ],
+     "e": "El nombre va al final.",
+     "wide": true
+    },
+    {
+     "q": "How did they travel?",
+     "a": "by train",
+     "o": [
+      "by plane",
+      "by car"
+     ],
+     "e": "We arrived by train.",
+     "wide": true
+    },
+    {
+     "q": "What did they do on Saturday?",
+     "a": "They went to a museum.",
+     "o": [
+      "They played cards.",
+      "They arrived."
+     ],
+     "e": "To the British Museum.",
+     "wide": true
+    },
+    {
+     "q": "What did Marcos see?",
+     "a": "a mummy of a cat",
+     "o": [
+      "a dinosaur",
+      "a queen"
+     ],
+     "e": "Mummy, momia.",
+     "wide": true
+    },
+    {
+     "q": "What did they eat?",
+     "a": "fish and chips",
+     "o": [
+      "pizza",
+      "soup"
+     ],
+     "e": "Pescado con patatas fritas.",
+     "wide": true
+    },
+    {
+     "q": "Who took a chip?",
+     "a": "a squirrel",
+     "o": [
+      "a dog",
+      "his dad"
+     ],
+     "e": "Squirrel, ardilla.",
+     "wide": true
+    },
+    {
+     "q": "What was the weather like on Sunday?",
+     "a": "rainy",
+     "o": [
+      "sunny",
+      "snowy"
+     ],
+     "e": "It rained all day.",
+     "wide": true
+    },
+    {
+     "q": "Why didn't they go out on Sunday?",
+     "a": "because it rained",
+     "o": [
+      "because they were ill",
+      "because it was late"
+     ],
+     "e": "So, así que.",
+     "wide": true
+    },
+    {
+     "q": "What is the present like?",
+     "a": "small and blue",
+     "o": [
+      "big and red",
+      "long and green"
+     ],
+     "e": "It is small and blue.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena el viaje",
+     "a": [
+      "They arrived by train.",
+      "They went to the museum.",
+      "They ate in the park.",
+      "They played cards."
+     ],
+     "e": "Friday, Saturday y Sunday."
+    },
+    {
+     "q": "¿Qué significa «Can you guess?»?",
+     "en": "Can you guess?",
+     "a": "¿Lo adivinas?",
+     "o": [
+      "¿Puedes venir?",
+      "¿Te gusta?"
+     ],
+     "wide": true,
+     "e": "«Can you guess?» significa «¿Lo adivinas?»."
+    },
+    {
+     "t": "tf",
+     "q": "Marcos comes back on Tuesday.",
+     "a": true,
+     "e": "See you on Tuesday!"
+    },
+    {
+     "t": "tf",
+     "q": "They stayed in a tent.",
+     "a": false,
+     "e": "In a hotel."
+    }
+   ]
+  },
+  {
+   "id": "i5-adv-1",
+   "zone": "adv",
+   "title": "Adventure kit",
+   "emoji": "🧗",
+   "reading": {
+    "kind": "ficha",
+    "title": "Pack your bag",
+    "emoji": "📘",
+    "text": "Rope: cuerda. Helmet: casco. Tent: tienda. Sleeping bag: saco de dormir. Compass: brújula. Boots: botas. Backpack: mochila. First aid kit: botiquín.\nClimb: escalar. Explore: explorar. Dive: bucear. Hike: hacer senderismo.\nI need a rope: necesito una cuerda."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "compass",
+     "listen": true,
+     "a": "🧭",
+     "o": [
+      "⛺",
+      "🥾"
+     ],
+     "e": "compass = brújula 🧭"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "compass",
+     "show": "compass",
+     "a": "brújula",
+     "o": [
+      "tienda de campaña",
+      "botas"
+     ],
+     "e": "compass significa «brújula»."
+    },
+    {
+     "q": "¿Cómo se dice «brújula» en inglés?",
+     "pic": "🧭",
+     "a": "compass",
+     "o": [
+      "tent",
+      "boots"
+     ],
+     "e": "«brújula» en inglés es «compass».",
+     "sayAfter": "compass",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "tent",
+     "listen": true,
+     "a": "⛺",
+     "o": [
+      "🥾",
+      "🎒"
+     ],
+     "e": "tent = tienda de campaña ⛺"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "tent",
+     "show": "tent",
+     "a": "tienda de campaña",
+     "o": [
+      "botas",
+      "mochila"
+     ],
+     "e": "tent significa «tienda de campaña»."
+    },
+    {
+     "q": "¿Cómo se dice «tienda de campaña» en inglés?",
+     "pic": "⛺",
+     "a": "tent",
+     "o": [
+      "boots",
+      "backpack"
+     ],
+     "e": "«tienda de campaña» en inglés es «tent».",
+     "sayAfter": "tent",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "boots",
+     "listen": true,
+     "a": "🥾",
+     "o": [
+      "🎒",
+      "🧭"
+     ],
+     "e": "boots = botas 🥾"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "boots",
+     "show": "boots",
+     "a": "botas",
+     "o": [
+      "mochila",
+      "brújula"
+     ],
+     "e": "boots significa «botas»."
+    },
+    {
+     "q": "¿Cómo se dice «botas» en inglés?",
+     "pic": "🥾",
+     "a": "boots",
+     "o": [
+      "backpack",
+      "compass"
+     ],
+     "e": "«botas» en inglés es «boots».",
+     "sayAfter": "boots",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "backpack",
+     "listen": true,
+     "a": "🎒",
+     "o": [
+      "🧭",
+      "⛺"
+     ],
+     "e": "backpack = mochila 🎒"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "backpack",
+     "show": "backpack",
+     "a": "mochila",
+     "o": [
+      "brújula",
+      "tienda de campaña"
+     ],
+     "e": "backpack significa «mochila»."
+    },
+    {
+     "q": "¿Cómo se dice «mochila» en inglés?",
+     "pic": "🎒",
+     "a": "backpack",
+     "o": [
+      "compass",
+      "tent"
+     ],
+     "e": "«mochila» en inglés es «backpack».",
+     "sayAfter": "backpack",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "rope",
+       "cuerda"
+      ],
+      [
+       "helmet",
+       "casco"
+      ],
+      [
+       "gloves",
+       "guantes"
+      ],
+      [
+       "sleeping bag",
+       "saco de dormir"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "climb",
+       "escalar"
+      ],
+      [
+       "dive",
+       "bucear"
+      ],
+      [
+       "hike",
+       "hacer senderismo"
+      ],
+      [
+       "explore",
+       "explorar"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "q": "It's dark in the cave. What do you need?",
+     "a": "a torch",
+     "o": [
+      "an umbrella",
+      "a spoon"
+     ],
+     "e": "Dark, oscuro.",
+     "pic": "🔦"
+    },
+    {
+     "q": "You climb a rock. What do you wear on your head?",
+     "a": "a helmet",
+     "o": [
+      "boots",
+      "gloves"
+     ],
+     "e": "Head, cabeza.",
+     "wide": true
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I ___ a map.",
+     "a": "need",
+     "o": [
+      "needs",
+      "needing"
+     ],
+     "e": "I need.",
+     "sayAfter": "I need a map.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Necesitamos una cuerda larga»",
+     "a": [
+      "We",
+      "need",
+      "a",
+      "long",
+      "rope"
+     ],
+     "sep": " ",
+     "e": "We need a long rope",
+     "sayAfter": "We need a long rope",
+     "sayLang": "en"
+    }
+   ]
+  },
+  {
+   "id": "i5-adv-2",
+   "zone": "adv",
+   "title": "Travel and transport",
+   "emoji": "✈️",
+   "reading": {
+    "kind": "ficha",
+    "title": "By train, by plane, on foot",
+    "emoji": "📘",
+    "text": "By car, by bus, by train, by plane, by boat, by bike. Pero on foot: a pie.\nTicket: billete. Platform: andén. Airport: aeropuerto. Station: estación. Suitcase: maleta. Passport: pasaporte.\nHow do you travel? I travel by train.\nThe train leaves at six: el tren sale a las seis."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "plane",
+     "listen": true,
+     "a": "✈️",
+     "o": [
+      "⛵",
+      "🧳"
+     ],
+     "e": "plane = avión ✈️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "plane",
+     "show": "plane",
+     "a": "avión",
+     "o": [
+      "barco",
+      "maleta"
+     ],
+     "e": "plane significa «avión»."
+    },
+    {
+     "q": "¿Cómo se dice «avión» en inglés?",
+     "pic": "✈️",
+     "a": "plane",
+     "o": [
+      "boat",
+      "suitcase"
+     ],
+     "e": "«avión» en inglés es «plane».",
+     "sayAfter": "plane",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "boat",
+     "listen": true,
+     "a": "⛵",
+     "o": [
+      "🧳",
+      "🎫"
+     ],
+     "e": "boat = barco ⛵"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "boat",
+     "show": "boat",
+     "a": "barco",
+     "o": [
+      "maleta",
+      "billete"
+     ],
+     "e": "boat significa «barco»."
+    },
+    {
+     "q": "¿Cómo se dice «barco» en inglés?",
+     "pic": "⛵",
+     "a": "boat",
+     "o": [
+      "suitcase",
+      "ticket"
+     ],
+     "e": "«barco» en inglés es «boat».",
+     "sayAfter": "boat",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "suitcase",
+     "listen": true,
+     "a": "🧳",
+     "o": [
+      "🎫",
+      "🚇"
+     ],
+     "e": "suitcase = maleta 🧳"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "suitcase",
+     "show": "suitcase",
+     "a": "maleta",
+     "o": [
+      "billete",
+      "metro"
+     ],
+     "e": "suitcase significa «maleta»."
+    },
+    {
+     "q": "¿Cómo se dice «maleta» en inglés?",
+     "pic": "🧳",
+     "a": "suitcase",
+     "o": [
+      "ticket",
+      "underground"
+     ],
+     "e": "«maleta» en inglés es «suitcase».",
+     "sayAfter": "suitcase",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "ticket",
+     "listen": true,
+     "a": "🎫",
+     "o": [
+      "🚇",
+      "✈️"
+     ],
+     "e": "ticket = billete 🎫"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "ticket",
+     "show": "ticket",
+     "a": "billete",
+     "o": [
+      "metro",
+      "avión"
+     ],
+     "e": "ticket significa «billete»."
+    },
+    {
+     "q": "¿Cómo se dice «billete» en inglés?",
+     "pic": "🎫",
+     "a": "ticket",
+     "o": [
+      "underground",
+      "plane"
+     ],
+     "e": "«billete» en inglés es «ticket».",
+     "sayAfter": "ticket",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "underground",
+     "listen": true,
+     "a": "🚇",
+     "o": [
+      "✈️",
+      "⛵"
+     ],
+     "e": "underground = metro 🚇"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "underground",
+     "show": "underground",
+     "a": "metro",
+     "o": [
+      "avión",
+      "barco"
+     ],
+     "e": "underground significa «metro»."
+    },
+    {
+     "q": "¿Cómo se dice «metro» en inglés?",
+     "pic": "🚇",
+     "a": "underground",
+     "o": [
+      "plane",
+      "boat"
+     ],
+     "e": "«metro» en inglés es «underground».",
+     "sayAfter": "underground",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "airport",
+       "aeropuerto"
+      ],
+      [
+       "station",
+       "estación"
+      ],
+      [
+       "platform",
+       "andén"
+      ],
+      [
+       "passport",
+       "pasaporte"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "We go to school ___ foot.",
+     "a": "on",
+     "o": [
+      "by",
+      "in"
+     ],
+     "e": "On foot, a pie.",
+     "sayAfter": "We go to school on foot.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "They went to Cairo ___ plane.",
+     "a": "by",
+     "o": [
+      "on",
+      "with"
+     ],
+     "e": "By plane.",
+     "sayAfter": "They went to Cairo by plane.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "What time does the train leave?",
+     "en": "What time does the train leave?",
+     "a": "At half past six.",
+     "o": [
+      "From platform 2.",
+      "By train."
+     ],
+     "wide": true,
+     "e": "What time, a qué hora.",
+     "sayAfter": "At half past six.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «The plane is late»?",
+     "en": "The plane is late.",
+     "a": "El avión llega con retraso.",
+     "o": [
+      "El avión es grande.",
+      "El avión ya ha salido."
+     ],
+     "wide": true,
+     "e": "«The plane is late» significa «El avión llega con retraso.»."
+    }
+   ]
+  },
+  {
+   "id": "i5-adv-3",
+   "zone": "adv",
+   "title": "Turn left, go straight on",
+   "emoji": "🧭",
+   "reading": {
+    "kind": "ficha",
+    "title": "Asking the way",
+    "emoji": "📘",
+    "text": "Excuse me, how do I get to the museum? Perdone, ¿cómo llego al museo?\nGo straight on: sigue recto. Turn left: gira a la izquierda. Turn right: a la derecha.\nCross the bridge: cruza el puente. Take the second street: coge la segunda calle.\nIt's next to, opposite, between: al lado, enfrente, entre."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Start at the robot: go right, right, down. Where are you?",
+     "svg": "<svg viewBox=\"0 0 158 158\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"A\"><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"29\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"B\"><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">B</text></g><g><rect x=\"4\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"C\"><rect x=\"104\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">C</text></g></svg>",
+     "a": "B",
+     "e": "Right, derecha. Down, abajo."
+    },
+    {
+     "t": "tap",
+     "q": "Start at the robot: go down, down, right, right. Where are you?",
+     "svg": "<svg viewBox=\"0 0 158 158\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"A\"><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"29\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"B\"><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">B</text></g><g><rect x=\"4\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"C\"><rect x=\"104\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">C</text></g></svg>",
+     "a": "C",
+     "e": "Down, abajo. Right, derecha."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "turn left",
+       "gira a la izquierda"
+      ],
+      [
+       "turn right",
+       "gira a la derecha"
+      ],
+      [
+       "go straight on",
+       "sigue recto"
+      ],
+      [
+       "cross",
+       "cruza"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "next to",
+       "al lado de"
+      ],
+      [
+       "opposite",
+       "enfrente de"
+      ],
+      [
+       "between",
+       "entre"
+      ],
+      [
+       "behind",
+       "detrás de"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "How do I get to the station?",
+     "en": "How do I get to the station?",
+     "a": "Go straight on and turn left.",
+     "o": [
+      "It's six o'clock.",
+      "By train."
+     ],
+     "wide": true,
+     "e": "Pide el camino.",
+     "sayAfter": "Go straight on and turn left.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "Turn right.",
+     "listen": true,
+     "a": "➡️",
+     "o": [
+      "⬅️",
+      "⬆️"
+     ],
+     "e": "Right, derecha."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "Turn left.",
+     "listen": true,
+     "a": "⬅️",
+     "o": [
+      "➡️",
+      "⬆️"
+     ],
+     "e": "Left, izquierda."
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "Go straight on.",
+     "listen": true,
+     "a": "⬆️",
+     "o": [
+      "➡️",
+      "⬅️"
+     ],
+     "e": "Straight on, recto."
+    },
+    {
+     "q": "¿Qué significa «Take the second street on the right»?",
+     "en": "Take the second street on the right.",
+     "a": "Coge la segunda calle a la derecha.",
+     "o": [
+      "Coge la primera calle a la izquierda.",
+      "Cruza dos calles."
+     ],
+     "wide": true,
+     "e": "«Take the second street on the right» significa «Coge la segunda calle a la derecha.»."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "The bank is ___ the café and the library.",
+     "a": "between",
+     "o": [
+      "behind",
+      "in"
+     ],
+     "e": "Entre dos sitios: between.",
+     "sayAfter": "The bank is between the café and the library.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Cruza el puente»",
+     "a": [
+      "Cross",
+      "the",
+      "bridge"
+     ],
+     "sep": " ",
+     "e": "Cross the bridge",
+     "sayAfter": "Cross the bridge",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «El museo está enfrente del parque»",
+     "a": [
+      "The",
+      "museum",
+      "is",
+      "opposite",
+      "the",
+      "park"
+     ],
+     "sep": " ",
+     "e": "The museum is opposite the park",
+     "sayAfter": "The museum is opposite the park",
+     "sayLang": "en"
+    },
+    {
+     "t": "tf",
+     "q": "«Turn left» es girar a la derecha.",
+     "a": false,
+     "e": "Left es izquierda."
+    }
+   ]
+  },
+  {
+   "id": "i5-adv-4",
+   "zone": "adv",
+   "title": "You must, you mustn't",
+   "emoji": "🚫",
+   "reading": {
+    "kind": "ficha",
+    "title": "Camp rules",
+    "emoji": "📘",
+    "text": "Must: hay que, tienes que. You must wear a helmet.\nMustn't: está prohibido. You mustn't run near the fire.\nCan y can't: se puede y no se puede.\nDetrás va el verbo normal, sin to: You must go."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "Camp rules: must o mustn't?",
+     "g": [
+      [
+       "You must",
+       [
+        "drink water",
+        "wear boots",
+        "listen to the guide"
+       ]
+      ],
+      [
+       "You mustn't",
+       [
+        "touch the snakes",
+        "drop litter",
+        "go out alone"
+       ]
+      ]
+     ],
+     "e": "Litter, basura. Alone, solo."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "You ___ wear a helmet. It's dangerous.",
+     "a": "must",
+     "o": [
+      "mustn't",
+      "can't"
+     ],
+     "e": "Es obligatorio.",
+     "sayAfter": "You must wear a helmet. It's dangerous.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "You ___ touch that painting!",
+     "a": "mustn't",
+     "o": [
+      "must",
+      "have"
+     ],
+     "e": "Está prohibido.",
+     "sayAfter": "You mustn't touch that painting!",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "You must ___ quiet.",
+     "a": "be",
+     "o": [
+      "to be",
+      "are"
+     ],
+     "e": "Detrás de must, sin to.",
+     "sayAfter": "You must be quiet.",
+     "sayLang": "en"
+    },
+    {
+     "q": "🚭 What does it mean?",
+     "a": "You mustn't smoke.",
+     "o": [
+      "You must smoke.",
+      "You can smoke."
+     ],
+     "e": "Prohibido fumar.",
+     "wide": true
+    },
+    {
+     "q": "🚯 What does it mean?",
+     "a": "You mustn't drop litter.",
+     "o": [
+      "You must drop litter.",
+      "You mustn't walk."
+     ],
+     "e": "Prohibido tirar basura.",
+     "wide": true
+    },
+    {
+     "q": "🚳 What does it mean?",
+     "a": "You can't ride a bike here.",
+     "o": [
+      "You must ride a bike.",
+      "Bikes are free."
+     ],
+     "e": "No se puede ir en bici.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa «You mustn't swim in this river»?",
+     "en": "You mustn't swim in this river.",
+     "a": "Está prohibido nadar en este río.",
+     "o": [
+      "Hay que nadar en este río.",
+      "Este río es bonito."
+     ],
+     "wide": true,
+     "e": "«You mustn't swim in this river» significa «Está prohibido nadar en este río.»."
+    },
+    {
+     "q": "¿Qué significa «We must leave before six»?",
+     "en": "We must leave before six.",
+     "a": "Tenemos que irnos antes de las seis.",
+     "o": [
+      "No podemos irnos.",
+      "Llegamos a las seis."
+     ],
+     "wide": true,
+     "e": "«We must leave before six» significa «Tenemos que irnos antes de las seis.»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «No debes correr»",
+     "a": [
+      "You",
+      "mustn't",
+      "run"
+     ],
+     "sep": " ",
+     "e": "You mustn't run",
+     "sayAfter": "You mustn't run",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Tienes que lavarte las manos»",
+     "a": [
+      "You",
+      "must",
+      "wash",
+      "your",
+      "hands"
+     ],
+     "sep": " ",
+     "e": "You must wash your hands",
+     "sayAfter": "You must wash your hands",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "You must stay with the group.",
+     "listen": true,
+     "a": "Tienes que quedarte con el grupo.",
+     "o": [
+      "Puedes dejar el grupo.",
+      "No hay grupo."
+     ],
+     "e": "Stay, quedarse."
+    },
+    {
+     "t": "tf",
+     "q": "«You must to go» está bien.",
+     "a": false,
+     "e": "You must go, sin to."
+    }
+   ]
+  },
+  {
+   "id": "i5-adv-5",
+   "zone": "adv",
+   "title": "We're going to explore",
+   "emoji": "🗓️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Plans",
+    "emoji": "📘",
+    "text": "Para contar planes: to be, going to y el verbo.\nI'm going to visit my cousins: voy a visitar a mis primos.\nShe's going to swim. They're going to camp.\nNo: I'm not going to study. Pregunta: Are you going to travel? Yes, I am.\nPistas: tomorrow, next week, this summer."
+   },
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "I'm ___ to visit London.",
+     "a": "going",
+     "o": [
+      "go",
+      "went"
+     ],
+     "e": "Be going to.",
+     "sayAfter": "I'm going to visit London.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ going to swim.",
+     "a": "is",
+     "o": [
+      "are",
+      "does"
+     ],
+     "e": "She is.",
+     "sayAfter": "She is going to swim.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "They ___ going to camp.",
+     "a": "are",
+     "o": [
+      "is",
+      "do"
+     ],
+     "e": "They are.",
+     "sayAfter": "They are going to camp.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "We are going to ___ a pyramid.",
+     "a": "explore",
+     "o": [
+      "explored",
+      "exploring"
+     ],
+     "e": "Detrás de to, el verbo normal.",
+     "sayAfter": "We are going to explore a pyramid.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "What are you going to do this summer?",
+     "en": "What are you going to do this summer?",
+     "a": "I'm going to learn to sail.",
+     "o": [
+      "I went to the beach.",
+      "I like summer."
+     ],
+     "wide": true,
+     "e": "Pregunta por un plan.",
+     "sayAfter": "I'm going to learn to sail.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Elige la respuesta",
+     "show": "Are you going to come?",
+     "en": "Are you going to come?",
+     "a": "Yes, I am.",
+     "o": [
+      "Yes, I do.",
+      "Yes, I did."
+     ],
+     "wide": true,
+     "e": "Are you…? Yes, I am.",
+     "sayAfter": "Yes, I am.",
+     "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "¿Pasado o plan?",
+     "g": [
+      [
+       "Past",
+       [
+        "yesterday",
+        "last month",
+        "I went"
+       ]
+      ],
+      [
+       "Plan",
+       [
+        "tomorrow",
+        "next month",
+        "I'm going to go"
+       ]
+      ]
+     ],
+     "e": "Next, próximo."
+    },
+    {
+     "q": "¿Qué significa «It's going to rain»?",
+     "en": "It's going to rain.",
+     "a": "Va a llover.",
+     "o": [
+      "Está lloviendo.",
+      "Ha llovido."
+     ],
+     "wide": true,
+     "e": "«It's going to rain» significa «Va a llover.»."
+    },
+    {
+     "q": "¿Qué significa «I'm not going to eat that»?",
+     "en": "I'm not going to eat that.",
+     "a": "No voy a comerme eso.",
+     "o": [
+      "No me comí eso.",
+      "Voy a comerme eso."
+     ],
+     "wide": true,
+     "e": "«I'm not going to eat that» significa «No voy a comerme eso.»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Voy a comprar un mapa»",
+     "a": [
+      "I'm",
+      "going",
+      "to",
+      "buy",
+      "a",
+      "map"
+     ],
+     "sep": " ",
+     "e": "I'm going to buy a map",
+     "sayAfter": "I'm going to buy a map",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Vas a jugar mañana?»",
+     "a": [
+      "Are",
+      "you",
+      "going",
+      "to",
+      "play",
+      "tomorrow?"
+     ],
+     "sep": " ",
+     "e": "Are you going to play tomorrow?",
+     "sayAfter": "Are you going to play tomorrow?",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "We're going to get up early.",
+     "listen": true,
+     "a": "Vamos a madrugar.",
+     "o": [
+      "Nos levantamos tarde.",
+      "Madrugamos ayer."
+     ],
+     "e": "Get up early, madrugar."
+    },
+    {
+     "t": "tf",
+     "q": "«I going to play» está bien.",
+     "a": false,
+     "e": "Falta am: I'm going to play."
+    }
+   ]
+  },
+  {
+   "id": "i5-adv-6",
+   "zone": "adv",
+   "title": "Story: Lost in the Pyramid",
+   "emoji": "🔦",
+   "reading": {
+    "kind": "lectura",
+    "title": "Lost in the Pyramid",
+    "emoji": "🔦",
+    "text": "Nour: Where are we? I can't see anything!\nGael: Don't worry. I've got a torch. Oh no, it doesn't work!\nNour: We must stay calm. Listen! Can you hear that?\nGael: Yes, it's a cat. It's Nefer!\nNour: She knows the way out. Let's follow her.\nGael: She's turning left. Now she's going up the stairs.\nNour: Look, a light! It's the door!\nGael: Thank you, Nefer! You're the best guide in Egypt.\nNour: I'm going to give her a big fish tonight.",
+    "lang": "en",
+    "es": "Nour: ¿Dónde estamos? ¡No veo nada! Gael: No te preocupes. Tengo una linterna. ¡Oh, no, no funciona! Nour: Debemos mantener la calma. ¡Escucha! ¿Oyes eso? Gael: Sí, es un gato. ¡Es Nefer! Nour: Sabe la salida. Vamos a seguirla. Gael: Gira a la izquierda. Ahora sube las escaleras. Nour: ¡Mira, una luz! ¡Es la puerta! Gael: ¡Gracias, Nefer! Eres la mejor guía de Egipto. Nour: Esta noche le voy a dar un pescado enorme."
+   },
+   "items": [
+    {
+     "q": "Where are Nour and Gael?",
+     "a": "in a pyramid",
+     "o": [
+      "in a tent",
+      "in a school"
+     ],
+     "e": "Lost in the Pyramid.",
+     "wide": true
+    },
+    {
+     "q": "What is the problem with the torch?",
+     "a": "It doesn't work.",
+     "o": [
+      "It is too big.",
+      "It is hot."
+     ],
+     "e": "Work, funcionar.",
+     "wide": true
+    },
+    {
+     "q": "What do they hear?",
+     "a": "a cat",
+     "o": [
+      "a snake",
+      "a phone"
+     ],
+     "e": "Hear, oír.",
+     "wide": true
+    },
+    {
+     "q": "Who knows the way out?",
+     "a": "Nefer",
+     "o": [
+      "Gael",
+      "nobody"
+     ],
+     "e": "She knows the way out.",
+     "wide": true
+    },
+    {
+     "q": "Where does Nefer go?",
+     "a": "left and up the stairs",
+     "o": [
+      "right and down",
+      "to the river"
+     ],
+     "e": "Stairs, escaleras.",
+     "wide": true
+    },
+    {
+     "q": "What do they see at the end?",
+     "a": "a light",
+     "o": [
+      "a mummy",
+      "a map"
+     ],
+     "e": "It's the door!",
+     "wide": true
+    },
+    {
+     "q": "What is Nour going to give Nefer?",
+     "a": "a big fish",
+     "o": [
+      "a hat",
+      "a torch"
+     ],
+     "e": "Tonight, esta noche.",
+     "wide": true,
+     "pic": "🐟"
+    },
+    {
+     "q": "¿Qué significa «We must stay calm»?",
+     "en": "We must stay calm.",
+     "a": "Debemos mantener la calma.",
+     "o": [
+      "Debemos correr.",
+      "No hay calma."
+     ],
+     "wide": true,
+     "e": "«We must stay calm» significa «Debemos mantener la calma.»."
+    },
+    {
+     "q": "¿Qué significa «Let's follow her»?",
+     "en": "Let's follow her.",
+     "a": "Vamos a seguirla.",
+     "o": [
+      "Vamos a llamarla.",
+      "Nos sigue."
+     ],
+     "wide": true,
+     "e": "«Let's follow her» significa «Vamos a seguirla.»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la historia",
+     "a": [
+      "The torch doesn't work.",
+      "They hear a cat.",
+      "They follow Nefer.",
+      "They find the door."
+     ],
+     "e": "Así pasa."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "lost",
+       "perdido"
+      ],
+      [
+       "way out",
+       "salida"
+      ],
+      [
+       "stairs",
+       "escaleras"
+      ],
+      [
+       "guide",
+       "guía"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    },
+    {
+     "t": "tf",
+     "q": "Nefer is a good guide.",
+     "a": true,
+     "e": "The best guide in Egypt."
+    },
+    {
+     "t": "tf",
+     "q": "Gael's torch is very good.",
+     "a": false,
+     "e": "It doesn't work."
+    }
+   ]
+  }
+ ]
+}
