@@ -2,7 +2,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { cursoArg, prepararCurso, carpetaPropia, datosCurso, cursos } from './curso.mjs';
+import { root, cursoArg, prepararCurso, carpetaPropia, datosCurso, cursos } from './curso.mjs';
 import { reunirTextos } from './textos.mjs';
 import { emojisNuevos } from './emojis-nuevos.mjs';
 const curso = cursoArg();
@@ -100,6 +100,9 @@ if (parseInt(tema.curso) !== D.curso || String(D.curso) !== curso) errors.push(`
 const enIndex = readFileSync(at('index.html'), 'utf8').match(/<html[^>]*data-curso="(\d)"/)?.[1] || '2';   // el de 2º no lo lleva
 if (enIndex !== curso) errors.push(`index.html: es de ${enIndex}º (falta data-curso="${curso}" en cursos/${curso}/index.html)`);
 if (D.version.nombre !== m.appVersion) errors.push(`versión: curso.json dice ${D.version.nombre} y content/manifest.json ${m.appVersion}`);
+// El nombre que sale bajo el icono en Android: si falta el archivo, la app se instala con el nombre de la de 2º
+const cadenas = join(root, 'android', 'app', 'src', curso === '2' ? 'main' : D.flavor, 'res', 'values', 'strings.xml');
+if (!existsSync(cadenas) || !readFileSync(cadenas, 'utf8').includes(`"app_name">${D.nombre}<`)) errors.push(`Android: «app_name» no es «${D.nombre}» en android/app/src/${curso === '2' ? 'main' : D.flavor}/res/values/strings.xml`);
 // Las opciones de escena y música son las de map.js y audio.js (se leen del código porque esos módulos necesitan el navegador)
 const opciones = (f, nombre) => {
   const bloque = readFileSync(at(f), 'utf8').split(`export const ${nombre} = {`)[1]?.split('\n};')[0] || '';
