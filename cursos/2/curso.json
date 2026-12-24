@@ -10,11 +10,11 @@
   "color": "#1f9ad8",
   "web": "jugar",
   "apk": "la-busqueda-del-tesoro.apk",
-  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/segundo-1.0.5/la-busqueda-del-tesoro.apk",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/segundo-1.1.0/la-busqueda-del-tesoro.apk",
   "cache": "tesoro-",
   "version": {
-    "codigo": 7,
-    "nombre": "1.0.5"
+    "codigo": 8,
+    "nombre": "1.1.0"
   },
   "pagina": {
     "archivo": "segundo.html",
