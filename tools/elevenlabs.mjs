@@ -86,7 +86,9 @@ const SIGUE = /[:,;]$|^¿[^?]*$|^¡[^!]*$|(^|\s)(el|la|los|las|un|una|y|a|de|del
 const grabar = (text, lang) => text.split(/\s+/).length <= 4 && !(lang !== 'en' && /\s/.test(text) && SIGUE.test(text))
   ? pedir(frase(text), lang, { previous_text: ANTES[lang] || ANTES.es })
   : pedir(text, lang, { previous_text: lang === 'en' ? 'Listen carefully.' : 'Escucha con atención.' });
-const frase = t => { const x = t.charAt(0).toUpperCase() + t.slice(1); return /[.!?…]$/.test(x) ? x : x + '.'; };
+// Palabras que con punto detrás parecen una abreviatura («Art.» lo lee «Article»): se graban con exclamación.
+const SIN_PUNTO = new Set(['Art']);
+const frase = t => { if (SIN_PUNTO.has(t)) return t + '!'; const x = t.charAt(0).toUpperCase() + t.slice(1); return /[.!?…]$/.test(x) ? x : x + '.'; };
 // Las tres maneras que se probaron con --comparar (se eligió la A, que es la que usa grabar)
 const MANERAS = {
   A: { nombre: 'Con contexto', // se le cuenta lo que se acaba de decir, sin que lo diga
