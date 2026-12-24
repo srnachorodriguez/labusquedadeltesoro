@@ -29,6 +29,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, copyFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
+import { spawnSync } from 'node:child_process';
 import { root as repo, prepararCurso, carpetaPropia, datosCurso } from './curso.mjs';
 import { reunirTextos } from './textos.mjs';
 
@@ -105,6 +106,11 @@ const MANERAS = {
       return recortaMp3(Buffer.from(audio_base64, 'base64'), Math.max(ini - 0.1, (fin + ini) / 2));
     } }
 };
+/** Abre la página de audios en el navegador. Si no se puede, queda la ruta escrita en la pantalla. */
+function abrir(pagina) {
+  const [orden, ...resto] = process.platform === 'win32' ? ['cmd', '/c', 'start', '', pagina] : [process.platform === 'darwin' ? 'open' : 'xdg-open', pagina];
+  spawnSync(orden, resto, { stdio: 'ignore', timeout: 10000 });
+}
 async function audioDe(r) {
   if (!r.ok) throw new Error(`Error ${r.status}: ${await r.text()}`);
   return Buffer.from(await r.arrayBuffer());
@@ -145,6 +151,7 @@ if (has('--comparar')) {
 <h1>¿Cuál pronuncia mejor?</h1><table><tr><th>Texto</th>${Object.entries(MANERAS).map(([l, m]) => `<th>${l} · ${m.nombre}</th>`).join('')}</tr>${filas.join('\n')}</table></html>`);
   writeFileSync(join(dir, 'textos.json'), JSON.stringify([...dificiles, ...largas]));
   console.log(`Listo. Abre ${join(dir, 'index.html')}`);
+  abrir(join(dir, 'index.html'));
   process.exit(0);
 }
 
@@ -206,6 +213,7 @@ if (has('--modelos')) {
 <style>body{font:18px system-ui;margin:24px;max-width:1300px}td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}th{max-width:420px;font-weight:500}audio{width:230px}</style>
 <h1>¿Qué modelo suena mejor?</h1><table><tr><th>Texto</th>${ids.map(i => `<th>${i}</th>`).join('')}</tr>${filas.join('\n')}</table><h2>Coste</h2><ul>${resumen.map(x => `<li>${x}</li>`).join('')}</ul></html>`);
   console.log(`\n${resumen.join('\n')}\n\nListo. Abre ${join(dir, 'index.html')}`);
+  abrir(join(dir, 'index.html'));
   process.exit(0);
 }
 
@@ -232,6 +240,7 @@ if (has('--muestra')) {
 <style>body{font:18px system-ui;margin:24px;max-width:900px}td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}</style>
 <h1>Muestra de voz</h1><table>${filas.join('\n')}</table></html>`);
   console.log(`Muestra lista: abre ${join(dir, 'index.html')} (${lista.reduce((s, t) => s + t.text.length, 0)} caracteres).`);
+  abrir(join(dir, 'index.html'));
   process.exit(0);
 }
 
