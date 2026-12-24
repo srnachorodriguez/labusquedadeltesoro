@@ -16,6 +16,9 @@
 //               (no toca las voces del curso).
 //   --comparar  Graba los textos que más le cuestan a la voz de tres maneras distintas, para elegir la que mejor pronuncia.
 //               Abre build/comparar-voces-N/index.html para oírlas (no toca las voces del curso).
+//   --modelos   Graba las mismas frases con v4 Turbo, v4 y v2 para elegir modelo, y dice cuántos créditos descuenta cada uno.
+//               Abre build/comparar-modelos-N/index.html para oírlas (no toca las voces del curso). Busca los modelos en tu cuenta;
+//               también se le pueden dar: --modelos eleven_v3,eleven_multilingual_v2
 //   --repetir   Archivo JSON con las claves de los audios que hay que grabar otra vez (se va vaciando según se graban, así que
 //               si se corta se vuelve a lanzar el mismo comando). El audio anterior se conserva hasta tener el nuevo.
 //   --tomas N   Con --repetir: graba N veces cada audio de la lista en build/tomas-voz-N/ para elegir la mejor (no toca las voces del curso).
@@ -46,9 +49,9 @@ const texts = await reunirTextos(carpeta, NAME); // clave -> { text, lang }
 
 const clipsPath = new URL('clips.json', audioDir);
 const clips = existsSync(clipsPath) ? JSON.parse(readFileSync(clipsPath)) : {};
-if (!DRY && !has('--muestra')) mkdirSync(audioDir, { recursive: true });
+if (!DRY && !has('--muestra') && !has('--modelos')) mkdirSync(audioDir, { recursive: true });
 // En otros cursos, reutilizar lo que ya tiene 2º con el mismo texto
-if (CURSO !== '2' && !DRY && !has('--muestra') && !has('--sin-reutilizar') && !(await datosCurso(CURSO)).vozPropia) {
+if (CURSO !== '2' && !DRY && !has('--muestra') && !has('--modelos') && !has('--sin-reutilizar') && !(await datosCurso(CURSO)).vozPropia) {
   const dir2 = pathToFileURL(join(repo, 'www', 'audio') + '/');
   const p2 = new URL('clips.json', dir2);
   const clips2 = existsSync(p2) ? JSON.parse(readFileSync(p2)) : {};
@@ -142,6 +145,67 @@ if (has('--comparar')) {
 <h1>¿Cuál pronuncia mejor?</h1><table><tr><th>Texto</th>${Object.entries(MANERAS).map(([l, m]) => `<th>${l} · ${m.nombre}</th>`).join('')}</tr>${filas.join('\n')}</table></html>`);
   writeFileSync(join(dir, 'textos.json'), JSON.stringify([...dificiles, ...largas]));
   console.log(`Listo. Abre ${join(dir, 'index.html')}`);
+  process.exit(0);
+}
+
+if (has('--modelos')) {
+  const dados = opt('--modelos') && !opt('--modelos').startsWith('--') ? opt('--modelos').split(',') : null;
+  let ids = dados;
+  if (!ids) {
+    // El nombre exacto de cada modelo se pregunta a la cuenta, para no depender de una lista escrita aquí
+    const r = await fetch('https://api.elevenlabs.io/v1/models', { headers: { 'xi-api-key': KEY } });
+    if (!r.ok) { console.error(`No se ha podido leer la lista de modelos (error ${r.status}): ${(await r.text()).slice(0, 300)}\nSi la clave tiene permisos limitados, activa el de leer modelos (Models).`); process.exit(1); }
+    const lista = (await r.json()).filter(m => m.can_do_text_to_speech !== false), es4 = m => /v4/i.test(`${m.model_id} ${m.name}`);
+    const turbo = lista.find(m => es4(m) && /turbo/i.test(`${m.model_id} ${m.name}`)), v4 = lista.find(m => es4(m) && !/turbo|convers|flash/i.test(`${m.model_id} ${m.name}`));
+    console.log(`Modelos de tu cuenta: ${lista.map(m => m.model_id).join(', ')}`);
+    if (!turbo) { console.error('No encuentro v4 Turbo en esa lista. No se ha gastado nada: copia esta línea y avisa.'); process.exit(1); }
+    ids = [turbo.model_id, v4?.model_id, 'eleven_multilingual_v2'].filter(Boolean);
+  }
+  const todos = [...texts.values()], busca = re => todos.find(v => re.test(v.text));
+  const lista = [
+    ...['once', 'quince', 'tres', 'pan', 'sal'].map(text => ({ text, lang: 'es' })),
+    ...[/^¡Hola! Soy Canela.*(globo|tesoro)/, /^¡Tres seguidas/, /^¡Casi! /, /^Con calma/, /^Ga, go, gu/, /^Las preguntas llevan|^La coma separa/].map(busca),
+    todos.find(v => v.lang === 'es' && /\d/.test(v.text) && /[×€]/.test(v.text) && v.text.length < 220),
+    ...['twelve', 'bread', 'rabbit', "I'm in the garden.", 'Have you got a pet?'].map(text => ({ text, lang: 'en' })),
+    todos.find(v => v.lang === 'en' && v.text.length > 80 && v.text.length < 400)
+  ].filter(Boolean);
+  // Los modelos nuevos no admiten todos los ajustes: se prueba con todos y se van quitando hasta que lo acepta
+  const AJUSTES = [
+    ['con contexto', lang => ({ previous_text: ANTES[lang] })],
+    ['sin contexto', () => ({})],
+    ['sin contexto ni ajustes de voz', () => ({ voice_settings: undefined })],
+    ['solo el texto', () => ({ voice_settings: undefined, language_code: undefined })]
+  ];
+  const dir = join(repo, 'build', `comparar-modelos-${CURSO}`); mkdirSync(dir, { recursive: true });
+  const datos = ids.map(id => ({ id, modo: 0, creditos: 0, letras: 0, sabe: true })), filas = [];
+  console.log(`Se graban ${lista.length} textos con ${ids.length} modelos: ${ids.join(', ')}`);
+  for (const [n, { text, lang }] of lista.entries()) {
+    const celdas = [];
+    for (const [k, d] of datos.entries()) {
+      let r, error = '';
+      const corto = text.split(/\s+/).length <= 4 ? frase(text) : text;
+      for (; d.modo < AJUSTES.length; d.modo++) {
+        r = await pedir(corto, lang, { model_id: d.id, ...AJUSTES[d.modo][1](lang) });
+        if (r.ok) break;
+        error = `Error ${r.status}: ${await r.text()}`;
+        if (/quota_exceeded|invalid_api_key|authentication_error|missing_permissions/.test(error) || [401, 402, 429].includes(r.status)) { console.error(`${error}\nSe para aquí: revisa la clave o los créditos.`); process.exit(1); }
+      }
+      if (!r?.ok) { if (error) console.error(`${d.id}: ${error.slice(0, 300)}`); celdas.push('<td>No ha salido</td>'); continue; }
+      const f = `${String(n + 1).padStart(2, '0')}-${k + 1}.mp3`, coste = Number(r.headers.get('character-cost'));
+      if (r.headers.get('character-cost') == null) d.sabe = false;
+      d.creditos += coste || 0; d.letras += corto.length;
+      writeFileSync(join(dir, f), Buffer.from(await r.arrayBuffer()));
+      celdas.push(`<td><audio controls preload="none" src="${f}"></audio></td>`);
+    }
+    const ver = String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
+    filas.push(`<tr><th>${ver}</th>${celdas.join('')}</tr>`); console.log(`  ${n + 1}. [${lang}] ${text.split('\n')[0].slice(0, 60)}`);
+  }
+  const total = todos.reduce((a, v) => a + v.text.length, 0);
+  const resumen = datos.map(d => `${d.id}: ${!d.letras ? 'no ha funcionado' : `${AJUSTES[d.modo][0]}, ${d.sabe ? `${d.creditos} créditos por ${d.letras} caracteres (el curso entero, unos ${Math.round(total * d.creditos / d.letras)})` : `${d.letras} caracteres (la API no dice cuánto descuenta: míralo en tu cuenta)`}`}`);
+  writeFileSync(join(dir, 'index.html'), `<!doctype html><html lang="es"><meta charset="utf-8"><title>Comparar modelos</title>
+<style>body{font:18px system-ui;margin:24px;max-width:1300px}td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}th{max-width:420px;font-weight:500}audio{width:230px}</style>
+<h1>¿Qué modelo suena mejor?</h1><table><tr><th>Texto</th>${ids.map(i => `<th>${i}</th>`).join('')}</tr>${filas.join('\n')}</table><h2>Coste</h2><ul>${resumen.map(x => `<li>${x}</li>`).join('')}</ul></html>`);
+  console.log(`\n${resumen.join('\n')}\n\nListo. Abre ${join(dir, 'index.html')}`);
   process.exit(0);
 }
 
