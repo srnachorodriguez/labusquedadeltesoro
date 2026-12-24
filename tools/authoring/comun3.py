@@ -31,7 +31,24 @@ def lectura(title, emoji, *parrafos, **k): return {"kind": "lectura", "title": t
 def nivel(id, zone, title, emoji, reading, items=(), gen=None, count=None):
     return limpia({"id": id, "zone": zone, "title": title, "emoji": emoji, "count": count, "reading": reading, "items": list(items) or None, "gen": gen})
 
+# Lo que se oye cuando el texto escrito no se puede leer tal cual («1.º primero» sonaría «primero, primero»): nivel -> (título, texto)
+VOZ = {
+    "l3-sil-5": ("La ge suave", None),
+    "l3-ort-4": ("¿Con elle o con i griega?", None),
+    "m3-num-1": (None, "Diez unidades forman una decena. Diez decenas forman una centena.\nPor ejemplo, trescientos cuarenta y siete tiene tres centenas, cuatro decenas y siete unidades."),
+    "m3-num-2": ("El número mil", "Diez centenas forman una unidad de millar.\nMil se escribe con un uno y tres ceros.\nDespués vienen dos mil, tres mil, y así hasta nueve mil."),
+    "m3-num-3": (None, "Primero los miles y después el resto.\nPor ejemplo: cuatro mil trescientos ochenta y dos. O cinco mil seis.\nLos ceros no se dicen, pero ocupan su sitio."),
+    "m3-num-7": (None, "Dicen en qué orden va algo: primero, segundo, tercero, cuarto, quinto, sexto, séptimo, octavo, noveno y décimo.\nDespués vienen undécimo, duodécimo y decimotercero. Y el veinte es el vigésimo."),
+    "m3-med-2": (None, "Peso: un kilo son mil gramos. Medio kilo son quinientos gramos.\nCapacidad, lo que cabe: un litro son mil mililitros. Medio litro son quinientos mililitros."),
+    "m3-rep-5": (None, "Al partir algo en partes iguales salen fracciones: un medio, un tercio, un cuarto, tres cuartos.\nAbajo, el denominador: en cuántas partes se divide. Arriba, el numerador: cuántas cogemos."),
+    "i3-wor-1": ("Numbers one to fifty", "Once, eleven. Doce, twelve. Trece, thirteen. Quince, fifteen. Veinte, twenty.\nTreinta, thirty. Cuarenta, forty. Cincuenta, fifty.\nVeintiuno se escribe con guion: twenty-one.\nOjo: thirteen es trece y thirty es treinta."),
+}
+
 def guarda(island, L):
+    for n in L:
+        titulo, texto = VOZ.get(n["id"], (None, None))
+        if titulo: n["reading"]["vozTitulo"] = titulo
+        if texto: n["reading"]["voz"] = texto
     zonas = [z['id'] for z in island['zones']]; orden = []
     for l in L:
         assert l['zone'] in zonas, l['id']

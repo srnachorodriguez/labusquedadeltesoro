@@ -1,6 +1,6 @@
 """Genera cursos/3/content/islands3/ingles.json (The Garden Cottage, 3º de Primaria). Inglés británico.
 Basado en los saberes básicos LEX.2.* de la Orden de 30 de mayo de 2023 (Andalucía).
-Las preguntas de escuchar («listen») se quedan preparadas: mientras la ficha del curso diga sinVoz, la app no las saca.
+Las preguntas de escuchar («listen») se quedan preparadas: mientras un curso diga sinVoz, la app no las saca.
 Los id de nivel no deben cambiar nunca (el progreso guardado depende de ellos).
 Uso: python tools/authoring/build_ingles3.py
 """

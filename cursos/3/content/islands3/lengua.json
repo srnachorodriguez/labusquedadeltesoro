@@ -724,7 +724,8 @@
     "kind": "ficha",
     "title": "La g suave",
     "emoji": "📘",
-    "text": "Ga, go, gu: gato, goma, gusano.\nCon e, i se añade una u que no suena: gue, gui. Guerra, guitarra.\nSi la u suena, lleva dos puntitos encima (diéresis): pingüino, cigüeña."
+    "text": "Ga, go, gu: gato, goma, gusano.\nCon e, i se añade una u que no suena: gue, gui. Guerra, guitarra.\nSi la u suena, lleva dos puntitos encima (diéresis): pingüino, cigüeña.",
+    "vozTitulo": "La ge suave"
    },
    "items": [
     {
@@ -4026,7 +4027,8 @@
     "kind": "ficha",
     "title": "Ll o y",
     "emoji": "📘",
-    "text": "Acaban en -illo, -illa con ll: castillo, ardilla, silla.\nAl final de palabra, y: rey, hoy, ley, muy.\nMuchas se aprenden de verlas: lluvia, llave, calle; yogur, rayo, mayo."
+    "text": "Acaban en -illo, -illa con ll: castillo, ardilla, silla.\nAl final de palabra, y: rey, hoy, ley, muy.\nMuchas se aprenden de verlas: lluvia, llave, calle; yogur, rayo, mayo.",
+    "vozTitulo": "¿Con elle o con i griega?"
    },
    "items": [
     {

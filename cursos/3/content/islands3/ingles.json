@@ -36,7 +36,9 @@
     "kind": "ficha",
     "title": "Numbers 1 to 50",
     "emoji": "📘",
-    "text": "11 eleven, 12 twelve, 13 thirteen, 15 fifteen, 20 twenty.\n30 thirty, 40 forty, 50 fifty.\n21 se escribe con guion: twenty-one.\nOjo: thirteen es 13 y thirty es 30."
+    "text": "11 eleven, 12 twelve, 13 thirteen, 15 fifteen, 20 twenty.\n30 thirty, 40 forty, 50 fifty.\n21 se escribe con guion: twenty-one.\nOjo: thirteen es 13 y thirty es 30.",
+    "vozTitulo": "Numbers one to fifty",
+    "voz": "Once, eleven. Doce, twelve. Trece, thirteen. Quince, fifteen. Veinte, twenty.\nTreinta, thirty. Cuarenta, forty. Cincuenta, fifty.\nVeintiuno se escribe con guion: twenty-one.\nOjo: thirteen es trece y thirty es treinta."
    },
    "items": [
     {

@@ -59,7 +59,8 @@
     "kind": "ficha",
     "title": "Centenas, decenas y unidades",
     "emoji": "📘",
-    "text": "10 unidades forman 1 decena. 10 decenas forman 1 centena.\n347 = 3 centenas, 4 decenas y 7 unidades.\n347 = 300 + 40 + 7. Se lee trescientos cuarenta y siete."
+    "text": "10 unidades forman 1 decena. 10 decenas forman 1 centena.\n347 = 3 centenas, 4 decenas y 7 unidades.\n347 = 300 + 40 + 7. Se lee trescientos cuarenta y siete.",
+    "voz": "Diez unidades forman una decena. Diez decenas forman una centena.\nPor ejemplo, trescientos cuarenta y siete tiene tres centenas, cuatro decenas y siete unidades."
    },
    "gen": [
     {
@@ -95,7 +96,9 @@
     "kind": "ficha",
     "title": "Mil",
     "emoji": "📘",
-    "text": "10 centenas forman una unidad de millar.\n1000 se lee mil. Se escribe con un 1 y tres ceros.\n2000 dos mil, 3000 tres mil, 9000 nueve mil."
+    "text": "10 centenas forman una unidad de millar.\n1000 se lee mil. Se escribe con un 1 y tres ceros.\n2000 dos mil, 3000 tres mil, 9000 nueve mil.",
+    "vozTitulo": "El número mil",
+    "voz": "Diez centenas forman una unidad de millar.\nMil se escribe con un uno y tres ceros.\nDespués vienen dos mil, tres mil, y así hasta nueve mil."
    },
    "items": [
     {
@@ -235,7 +238,8 @@
     "kind": "ficha",
     "title": "Leer números de cuatro cifras",
     "emoji": "📘",
-    "text": "Primero los miles y después el resto.\n4382: cuatro mil trescientos ochenta y dos.\n5006: cinco mil seis. Los ceros no se dicen, pero ocupan su sitio."
+    "text": "Primero los miles y después el resto.\n4382: cuatro mil trescientos ochenta y dos.\n5006: cinco mil seis. Los ceros no se dicen, pero ocupan su sitio.",
+    "voz": "Primero los miles y después el resto.\nPor ejemplo: cuatro mil trescientos ochenta y dos. O cinco mil seis.\nLos ceros no se dicen, pero ocupan su sitio."
    },
    "items": [
     {
@@ -704,7 +708,8 @@
     "kind": "ficha",
     "title": "Los ordinales",
     "emoji": "📘",
-    "text": "Dicen en qué orden va algo: 1.º primero, 2.º segundo, 3.º tercero, 4.º cuarto, 5.º quinto.\n6.º sexto, 7.º séptimo, 8.º octavo, 9.º noveno, 10.º décimo.\n11.º undécimo, 12.º duodécimo, 13.º decimotercero, 20.º vigésimo."
+    "text": "Dicen en qué orden va algo: 1.º primero, 2.º segundo, 3.º tercero, 4.º cuarto, 5.º quinto.\n6.º sexto, 7.º séptimo, 8.º octavo, 9.º noveno, 10.º décimo.\n11.º undécimo, 12.º duodécimo, 13.º decimotercero, 20.º vigésimo.",
+    "voz": "Dicen en qué orden va algo: primero, segundo, tercero, cuarto, quinto, sexto, séptimo, octavo, noveno y décimo.\nDespués vienen undécimo, duodécimo y decimotercero. Y el veinte es el vigésimo."
    },
    "items": [
     {
@@ -1892,7 +1897,8 @@
     "kind": "ficha",
     "title": "Peso y capacidad",
     "emoji": "📘",
-    "text": "Peso: 1 kilo (kg) = 1000 gramos (g). Medio kilo = 500 g.\nCapacidad, lo que cabe: 1 litro (l) = 1000 mililitros (ml). Medio litro = 500 ml."
+    "text": "Peso: 1 kilo (kg) = 1000 gramos (g). Medio kilo = 500 g.\nCapacidad, lo que cabe: 1 litro (l) = 1000 mililitros (ml). Medio litro = 500 ml.",
+    "voz": "Peso: un kilo son mil gramos. Medio kilo son quinientos gramos.\nCapacidad, lo que cabe: un litro son mil mililitros. Medio litro son quinientos mililitros."
    },
    "items": [
     {
@@ -2709,7 +2715,8 @@
     "kind": "ficha",
     "title": "Las fracciones",
     "emoji": "📘",
-    "text": "Al partir algo en partes iguales salen fracciones.\n1/2 un medio, 1/3 un tercio, 1/4 un cuarto, 3/4 tres cuartos.\nAbajo, el denominador: en cuántas partes se divide. Arriba, el numerador: cuántas cogemos."
+    "text": "Al partir algo en partes iguales salen fracciones.\n1/2 un medio, 1/3 un tercio, 1/4 un cuarto, 3/4 tres cuartos.\nAbajo, el denominador: en cuántas partes se divide. Arriba, el numerador: cuántas cogemos.",
+    "voz": "Al partir algo en partes iguales salen fracciones: un medio, un tercio, un cuarto, tres cuartos.\nAbajo, el denominador: en cuántas partes se divide. Arriba, el numerador: cuántas cogemos."
    },
    "items": [
     {

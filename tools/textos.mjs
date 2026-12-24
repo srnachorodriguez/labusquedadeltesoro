@@ -68,7 +68,7 @@ export async function reunirTextos(carpeta, nombre = null) {
   for (const ref of m.islands) {
     const isl = read(ref.file);
     for (const l of isl.levels) {
-      if (l.reading && !tema.habla) { const lang = l.reading.lang || 'es'; add(l.reading.title, lang); add(l.reading.text, lang); }
+      if (l.reading && !tema.habla) { const lang = l.reading.lang || 'es'; add(l.reading.vozTitulo || l.reading.title, lang); add(l.reading.voz || l.reading.text, lang); }
       // Audio en inglés de los ejercicios (escuchar, decir la palabra al acertar, relacionar)
       for (const it of l.items || []) {
         if (it.listen && it.en) add(it.en, 'en');

@@ -65,7 +65,7 @@ function showReading(again) {
   const r = S.level.reading;
   const lang = r.lang || 'es';
   const wrap = h('div', { class: 'card qcard' });
-  const parts = T.habla ? diLectura(r) : [[r.title, lang], [r.text, lang]];
+  const parts = T.habla ? diLectura(r) : [[r.vozTitulo || r.title, lang], [r.voz || r.text, lang]]; // voz: lo mismo dicho sin cifras ni abreviaturas repetidas
   wrap.append(
     h('div', { class: 'ask' }, h('h2', {}, `${r.emoji || '📜'} ${r.title}`), spkBtn(parts, lang === 'en')),
     h('p', { class: 'reading' + (lang === 'en' ? ' en' : '') }, r.text),

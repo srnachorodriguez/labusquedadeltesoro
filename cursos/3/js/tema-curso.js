@@ -3,7 +3,6 @@
 // Lo que va en «say» se oye en voz alta: tools/elevenlabs.mjs lo locuta para cada curso.
 export default {
   curso: '3º de Primaria',
-  sinVoz: true, // todavía no hay voces grabadas: se esconden los altavoces y no salen las preguntas de escuchar. Quitar esta línea al grabarlas.
   titles: ['Exploradora', 'Explorador', 'Guardabosques', 'Hada', 'Duende'],
   titleDefault: 'Guardabosques',
   kidDefault: 'amigo',
