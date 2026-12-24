@@ -28,7 +28,7 @@ function shipMarkup() {
     <image href="${esc(shipImg())}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
 }
 
-let labels = [];
+let labels = [], movido = {}; // movido: lo que fitLabels ha corrido cada cartel
 let svgEl, shipEl, shipPos = null, sailing = false, wakeG, layout, onOpenCb, roObs, lastKind;
 
 function pickLayout(box) {
@@ -41,6 +41,8 @@ const center = () => place(TREASURE) || { x: layout.w / 2, y: layout.h / 2, s: 1
 
 function anchor(id) {
   const p = place(id) || center();
+  // dock: 'cartel' → se posa justo encima de su cartel, también cuando fitLabels lo ha corrido para que quepa
+  if (p.dock === 'cartel') { const l = labelPos(p), m = movido[id] || [0, 0]; return { x: l.x + m[0], y: l.y + m[1] - LOCAL.label.h / 2 * (layout.labelScale || 1) - 4 }; }
   if (p.dock) return { x: p.x + p.dock[0], y: p.y + p.dock[1] };
   const c = center();
   const side = id === TREASURE ? 1 : (c.x >= p.x ? 1 : -1);
@@ -202,7 +204,7 @@ export function renderMap(container, onOpen) {
   const { w: W, h: H } = layout;
   const ids = [TREASURE, ...C.islands.map(i => i.id)].filter(place);
   const sc = W / 1200;
-  labels = [];
+  labels = []; movido = {};
   const isles = ids.map(islandGroup).join('');
   const debug = /[?&]mapa\b/.test(location.search);
   const dbg = debug ? ids.map(id => { const a = anchor(id); return `<g opacity=".55" transform="translate(${a.x} ${a.y})">${shipMarkup()}</g><circle cx="${a.x}" cy="${a.y}" r="10" fill="red"/>`; }).join('') : '';
@@ -261,12 +263,14 @@ function fitLabels() {
     let dx = 0, dy = 0;
     if (r.top < minY) dy = minY - r.top; else if (r.bottom > maxY) dy = Math.max(maxY - r.bottom, minY - r.top);
     if (r.left < minX) dx = minX - r.left; else if (r.right > maxX) dx = maxX - r.right;
+    movido[g.dataset.id] = [dx / m.a, dy / m.d];
     if (dx || dy) g.setAttribute('transform', `translate(${dx / m.a} ${dy / m.d}) ${g.dataset.tf}`);
   });
+  if (!sailing && place(save.ship)?.dock === 'cartel') { shipPos = anchor(save.ship); placeShip(shipPos.x, shipPos.y, shipDir(save.ship)); }
 }
 
 const shipScale = () => (layout.shipWidth || 200) / 130;
-function shipDir(id) { const p = place(id) || center(); return anchor(id).x >= p.x ? -1 : 1; }
+function shipDir(id) { const p = place(id) || center(); if (p.dock === 'cartel') return 1; return anchor(id).x >= p.x ? -1 : 1; }
 function placeShip(x, y, dir) {
   shipEl.setAttribute('transform', `translate(${x} ${y}) scale(${dir} 1)`);
 }

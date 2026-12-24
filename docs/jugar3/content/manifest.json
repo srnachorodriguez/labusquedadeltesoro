@@ -43,7 +43,7 @@
     }
   ],
   "map": {
-    "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; hit = zona táctil propia, si la general no cubre el dibujo (x, y desde el centro, ancho y alto); dock = desplazamiento del punto donde se para el globo. labelScale y shipWidth ajustan el tamaño del cartel y del globo. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 3º no se navega: el globo vuela en arco de un sitio a otro.",
+    "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; hit = zona táctil propia, si la general no cubre el dibujo (x, y desde el centro, ancho y alto); dock = desplazamiento del punto donde se para el globo, o \"cartel\" para que se pose encima de su cartel. labelScale y shipWidth ajustan el tamaño del cartel y del globo. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 3º no se navega: el globo vuela en arco de un sitio a otro.",
     "ship": "img/map/globo-{personaje}.webp",
     "shipRatio": 1.858,
     "layouts": {
@@ -88,10 +88,7 @@
               30,
               540
             ],
-            "dock": [
-              400,
-              240
-            ],
+            "dock": "cartel",
             "hit": [
               -300,
               -480,
@@ -120,10 +117,7 @@
               -60,
               270
             ],
-            "dock": [
-              -280,
-              330
-            ]
+            "dock": "cartel"
           },
           "ingles": {
             "x": 1190,
@@ -165,8 +159,8 @@
             "y": 360,
             "s": 1.05,
             "label": [
-              0,
-              260
+              -60,
+              225
             ],
             "dock": [
               -340,
@@ -181,10 +175,7 @@
               0,
               420
             ],
-            "dock": [
-              420,
-              200
-            ],
+            "dock": "cartel",
             "hit": [
               -260,
               -420,
@@ -211,12 +202,9 @@
             "s": 1.05,
             "label": [
               140,
-              250
+              312
             ],
-            "dock": [
-              -330,
-              140
-            ]
+            "dock": "cartel"
           },
           "ingles": {
             "x": 2280,
