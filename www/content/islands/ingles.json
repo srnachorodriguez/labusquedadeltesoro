@@ -8214,7 +8214,8 @@
     "kind": "ficha",
     "title": "What are you doing?",
     "emoji": "📘",
-    "text": "What are you doing? (¿Qué estás haciendo?)\nI'm reading. (Estoy leyendo.)\nI'm not eating. (No estoy comiendo.)\nLet's play football! (¡Vamos a jugar al fútbol!) OK! / No, thank you."
+    "text": "What are you doing? (¿Qué estás haciendo?)\nI'm reading. (Estoy leyendo.)\nI'm not eating. (No estoy comiendo.)\nLet's play football! (¡Vamos a jugar al fútbol!) OK! / No, thank you.",
+    "voz": "What are you doing? ¿Qué estás haciendo?\nI'm reading. Estoy leyendo.\nI'm not eating. No estoy comiendo.\nLet's play football! ¡Vamos a jugar al fútbol! OK! O también: No, thank you."
    },
    "items": [
     {
@@ -8601,7 +8602,8 @@
     "kind": "ficha",
     "title": "My home",
     "emoji": "📘",
-    "text": "living room (salón), dining room (comedor), bedroom (dormitorio), bathroom (baño), kitchen (cocina), garden (jardín), house (casa), flat (piso).\nIs he in the kitchen? (¿Está en la cocina?) Yes, he is. / No, he isn't.\nThere's a tree. (Hay un árbol.)"
+    "text": "living room (salón), dining room (comedor), bedroom (dormitorio), bathroom (baño), kitchen (cocina), garden (jardín), house (casa), flat (piso).\nIs he in the kitchen? (¿Está en la cocina?) Yes, he is. / No, he isn't.\nThere's a tree. (Hay un árbol.)",
+    "voz": "living room, salón. dining room, comedor. bedroom, dormitorio. bathroom, baño. kitchen, cocina. garden, jardín. house, casa. flat, piso.\nIs he in the kitchen? ¿Está en la cocina? Yes, he is. No, he isn't.\nThere's a tree. Hay un árbol."
    },
    "items": [
     {
