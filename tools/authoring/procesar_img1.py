@@ -98,6 +98,8 @@ CERCA = [(500, 440), (556, 365), (640, 350), (740, 352), (900, 390), (1000, 433)
          (1462, 690), (1473, 685), (1543, 695), (1573, 667), (1523, 637), (1493, 573), (1493, 540), (1507, 520), (1530, 540), (1580, 570), (1640, 500), (1700, 500), (2336, 600), (2336, 1752), (0, 1752), (0, 900)]
 # Centro de la cara de cada personaje, de 0 a 1 a lo ancho de su imagen
 CARA_X = dict(adam=.52, alba=.47, carla=.56, iker=.5, martin=.41, mei=.55, mohamed=.55, noa=.47, olivia=.52, pablo=.43, yusuf=.55, zoe=.49)
+# Los que en su dibujo miran a la izquierda se montan invertidos, para que miren hacia donde vuela el dragón
+INVERTIDOS = {'adam', 'alba', 'mei', 'mohamed', 'yusuf', 'zoe'}
 if im := abre('dragon'):
     d = recorta(im); k = d.width / 2336
     m = Image.new('L', (d.width * 2, d.height * 2)); ImageDraw.Draw(m).polygon([(x * k * 2, y * k * 2) for x, y in CERCA], fill=255)
@@ -107,6 +109,7 @@ if im := abre('dragon'):
         f = OUT / f'personajes/{n}.webp'
         if not f.exists(): continue
         q = Image.open(f).convert('RGBA'); q = q.crop((0, 0, q.width, round(q.height * .6)))
+        if n in INVERTIDOS: q, cara = q.transpose(Image.FLIP_LEFT_RIGHT), 1 - cara
         ancho = round(594 * k); q = q.resize((ancho, round(q.height * ancho / q.width)), Image.LANCZOS)
         c = d.copy(); c.alpha_composite(q, (round(1335 * k - ancho * cara), round(900 * k) - q.height)); c.alpha_composite(cerca); lienzos[n] = c
     # Todas con el mismo encuadre, para que el dragón no cambie de sitio al cambiar de personaje
