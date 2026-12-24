@@ -1,0 +1,3451 @@
+{
+ "id": "ciencias",
+ "name": "El valle de los dinosaurios",
+ "short": "Ciencias",
+ "emoji": "🔬",
+ "color": "#2f9e4f",
+ "description": "Rocas y volcanes, el cuerpo humano a fondo, salud, materia, energía, máquinas y programación.",
+ "zones": [
+  {
+   "id": "tie",
+   "name": "La cueva de los volcanes",
+   "emoji": "🌋",
+   "description": "Rocas, minerales, volcanes, terremotos, el relieve, los recursos y cómo moverse por internet."
+  },
+  {
+   "id": "cue",
+   "name": "El río de la vida",
+   "emoji": "❤️",
+   "description": "El método científico y el cuerpo humano: nutrición, reproducción y crecimiento."
+  },
+  {
+   "id": "sal",
+   "name": "La fuente de la salud",
+   "emoji": "🍏",
+   "description": "Menús, prevención, drogas y primeros auxilios."
+  },
+  {
+   "id": "tal",
+   "name": "El taller de los inventos",
+   "emoji": "⚙️",
+   "description": "Densidad, cambios de la materia, electricidad, energía, máquinas, proyectos y programación."
+  }
+ ],
+ "levels": [
+  {
+   "id": "c6-tie-1",
+   "zone": "tie",
+   "title": "Rocas",
+   "emoji": "🪨",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tres familias",
+    "emoji": "📘",
+    "text": "Magmáticas: se forman al enfriarse el magma. Granito, despacio y bajo tierra; basalto, deprisa y fuera.\nSedimentarias: capas de arena, barro o conchas que se aplastan durante millones de años. Arenisca, caliza, arcilla. En ellas hay fósiles.\nMetamórficas: otras rocas cambiadas por el calor y la presión. Mármol, pizarra."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Cómo se formó?",
+     "g": [
+      [
+       "Magmática",
+       [
+        "granito",
+        "basalto"
+       ]
+      ],
+      [
+       "Sedimentaria",
+       [
+        "arenisca",
+        "caliza"
+       ]
+      ],
+      [
+       "Metamórfica",
+       [
+        "mármol",
+        "pizarra"
+       ]
+      ]
+     ],
+     "e": "Del magma, por capas o cambiando."
+    },
+    {
+     "q": "¿En qué rocas hay más fósiles?",
+     "a": "en las sedimentarias",
+     "o": [
+      "en las magmáticas",
+      "en el basalto"
+     ],
+     "e": "Los restos quedan entre las capas.",
+     "pic": "🦴",
+     "wide": true
+    },
+    {
+     "q": "El mármol nació de otra roca, la…",
+     "a": "caliza",
+     "o": [
+      "arcilla",
+      "pizarra"
+     ],
+     "e": "Con calor y presión se transforma."
+    },
+    {
+     "q": "¿Qué roca flota porque está llena de burbujas?",
+     "a": "la piedra pómez",
+     "o": [
+      "el granito",
+      "el mármol"
+     ],
+     "e": "Sale de los volcanes."
+    },
+    {
+     "q": "La Alhambra y muchos cortijos usan barro cocido: ladrillos. ¿De qué roca sale?",
+     "a": "de la arcilla",
+     "o": [
+      "del basalto",
+      "del granito"
+     ],
+     "e": "Mojada se moldea y al cocerla se endurece."
+    },
+    {
+     "t": "order",
+     "q": "Ordena cómo se forma una arenisca",
+     "a": [
+      "el agua arrastra arena",
+      "la arena se deposita",
+      "se acumulan capas",
+      "se aplasta y endurece"
+     ],
+     "e": "Tarda millones de años."
+    },
+    {
+     "q": "¿Cómo se llama la roca fundida bajo tierra?",
+     "a": "magma",
+     "o": [
+      "lava",
+      "ceniza"
+     ],
+     "e": "Cuando sale fuera es lava."
+    },
+    {
+     "t": "tf",
+     "q": "Las rocas pueden transformarse unas en otras.",
+     "a": true,
+     "e": "Se llama ciclo de las rocas."
+    },
+    {
+     "q": "El granito se enfrió despacio y por eso…",
+     "a": "sus granos se ven a simple vista",
+     "o": [
+      "es de cristal liso",
+      "flota"
+     ],
+     "e": "Cuarzo, feldespato y mica.",
+     "wide": true
+    },
+    {
+     "q": "¿Con qué se hacen los tejados negros de la sierra?",
+     "a": "con pizarra",
+     "o": [
+      "con pómez",
+      "con arenisca"
+     ],
+     "e": "Se rompe en láminas planas."
+    }
+   ]
+  },
+  {
+   "id": "c6-tie-2",
+   "zone": "tie",
+   "title": "Minerales",
+   "emoji": "💎",
+   "reading": {
+    "kind": "ficha",
+    "title": "De qué están hechas las rocas",
+    "emoji": "📘",
+    "text": "Las rocas están formadas por minerales. Cada mineral tiene su composición.\nSe distinguen por su dureza, brillo, color y raya. La escala de Mohs va del 1, talco, al 10, diamante.\nMenas: los minerales de los que se saca metal. De la hematites, hierro; de la calcopirita, cobre.\nEn Riotinto, Huelva, hay minas desde hace 5000 años.",
+    "voz": "Las rocas están formadas por minerales. Cada mineral tiene su composición.\nSe distinguen por su dureza, brillo, color y raya. La escala de Mohs va del uno, talco, al diez, diamante.\nMenas: los minerales de los que se saca metal. De la hematites, hierro; de la calcopirita, cobre.\nEn Riotinto, Huelva, hay minas desde hace cinco mil años."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es el mineral más duro?",
+     "a": "el diamante",
+     "o": [
+      "el talco",
+      "el yeso"
+     ],
+     "e": "Es el 10 de la escala de Mohs.",
+     "pic": "💎"
+    },
+    {
+     "q": "¿Cuál se raya con la uña?",
+     "a": "el yeso",
+     "o": [
+      "el cuarzo",
+      "el diamante"
+     ],
+     "e": "Su dureza es 2."
+    },
+    {
+     "q": "Si el cuarzo raya al vidrio, el cuarzo es…",
+     "a": "más duro",
+     "o": [
+      "más blando",
+      "más pesado"
+     ],
+     "e": "El duro raya al blando."
+    },
+    {
+     "t": "sort",
+     "q": "¿Roca o mineral?",
+     "g": [
+      [
+       "Roca",
+       [
+        "granito",
+        "pizarra",
+        "caliza"
+       ]
+      ],
+      [
+       "Mineral",
+       [
+        "cuarzo",
+        "yeso",
+        "talco"
+       ]
+      ]
+     ],
+     "e": "El granito tiene varios minerales."
+    },
+    {
+     "t": "match",
+     "q": "Une cada mineral con su uso",
+     "p": [
+      [
+       "halita",
+       "sal de mesa"
+      ],
+      [
+       "yeso",
+       "escayola y paredes"
+      ],
+      [
+       "grafito",
+       "mina del lápiz"
+      ],
+      [
+       "cuarzo",
+       "vidrio y relojes"
+      ]
+     ],
+     "e": "Los usamos cada día."
+    },
+    {
+     "q": "¿Dónde están las minas de Riotinto?",
+     "a": "en Huelva",
+     "o": [
+      "en Almería",
+      "en Cádiz"
+     ],
+     "e": "El río tiene color rojo por el hierro."
+    },
+    {
+     "q": "¿Qué metal se saca de la hematites?",
+     "a": "hierro",
+     "o": [
+      "oro",
+      "aluminio"
+     ],
+     "e": "Es de color rojizo."
+    },
+    {
+     "t": "tf",
+     "q": "El grafito y el diamante están hechos de lo mismo: carbono.",
+     "a": true,
+     "e": "Cambia cómo está ordenado."
+    },
+    {
+     "q": "Una mina a cielo abierto daña sobre todo…",
+     "a": "el paisaje",
+     "o": [
+      "la Luna",
+      "el tiempo"
+     ],
+     "e": "Por eso después hay que restaurarlo."
+    },
+    {
+     "q": "¿Qué propiedad miras con una lupa y luz?",
+     "a": "el brillo",
+     "o": [
+      "la dureza",
+      "el peso"
+     ],
+     "e": "Puede ser metálico o vítreo."
+    }
+   ]
+  },
+  {
+   "id": "c6-tie-3",
+   "zone": "tie",
+   "title": "Volcanes y terremotos",
+   "emoji": "🌋",
+   "reading": {
+    "kind": "ficha",
+    "title": "La Tierra se mueve por dentro",
+    "emoji": "📘",
+    "text": "La corteza está partida en placas que se mueven unos centímetros al año.\nDonde chocan o se separan hay volcanes y terremotos.\nVolcán: cámara de magma, chimenea, cráter y cono. Hipocentro: donde nace el terremoto. Epicentro: el punto de la superficie justo encima.\nLos sismógrafos lo miden."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca la cámara de magma",
+     "svg": "<svg viewBox=\"0 0 260 200\"><rect width=\"260\" height=\"200\" rx=\"8\" fill=\"#d8ecf7\"/><path d=\"M0 150H260V200H0Z\" fill=\"#c79a6b\"/><g data-z=\"cámara de magma\"><ellipse cx=\"130\" cy=\"176\" rx=\"62\" ry=\"20\" fill=\"#e8481f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M20 152L104 52H156L240 152Z\" fill=\"#8d6e5a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"chimenea\"><path d=\"M120 164V58H140V164Z\" fill=\"#ff8a1f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"lava\"><path d=\"M146 54L168 60L206 132L190 140L158 84Z\" fill=\"#f2411d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"cráter\"><ellipse cx=\"130\" cy=\"53\" rx=\"30\" ry=\"9\" fill=\"#5a3a2a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"nube de ceniza\"><path transform=\"translate(0 7)\" d=\"M92 34a16 16 0 0 1 14-24a22 22 0 0 1 42-2a16 16 0 0 1 20 24a14 14 0 0 1-22 8h-36a13 13 0 0 1-18-6Z\" fill=\"#9aa3ad\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "cámara de magma",
+     "e": "Está abajo, llena de roca fundida."
+    },
+    {
+     "t": "tap",
+     "q": "Toca la chimenea",
+     "svg": "<svg viewBox=\"0 0 260 200\"><rect width=\"260\" height=\"200\" rx=\"8\" fill=\"#d8ecf7\"/><path d=\"M0 150H260V200H0Z\" fill=\"#c79a6b\"/><g data-z=\"cámara de magma\"><ellipse cx=\"130\" cy=\"176\" rx=\"62\" ry=\"20\" fill=\"#e8481f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M20 152L104 52H156L240 152Z\" fill=\"#8d6e5a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"chimenea\"><path d=\"M120 164V58H140V164Z\" fill=\"#ff8a1f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"lava\"><path d=\"M146 54L168 60L206 132L190 140L158 84Z\" fill=\"#f2411d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"cráter\"><ellipse cx=\"130\" cy=\"53\" rx=\"30\" ry=\"9\" fill=\"#5a3a2a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"nube de ceniza\"><path transform=\"translate(0 7)\" d=\"M92 34a16 16 0 0 1 14-24a22 22 0 0 1 42-2a16 16 0 0 1 20 24a14 14 0 0 1-22 8h-36a13 13 0 0 1-18-6Z\" fill=\"#9aa3ad\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "chimenea",
+     "e": "Por ella sube el magma."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el cráter",
+     "svg": "<svg viewBox=\"0 0 260 200\"><rect width=\"260\" height=\"200\" rx=\"8\" fill=\"#d8ecf7\"/><path d=\"M0 150H260V200H0Z\" fill=\"#c79a6b\"/><g data-z=\"cámara de magma\"><ellipse cx=\"130\" cy=\"176\" rx=\"62\" ry=\"20\" fill=\"#e8481f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M20 152L104 52H156L240 152Z\" fill=\"#8d6e5a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"chimenea\"><path d=\"M120 164V58H140V164Z\" fill=\"#ff8a1f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"lava\"><path d=\"M146 54L168 60L206 132L190 140L158 84Z\" fill=\"#f2411d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"cráter\"><ellipse cx=\"130\" cy=\"53\" rx=\"30\" ry=\"9\" fill=\"#5a3a2a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"nube de ceniza\"><path transform=\"translate(0 7)\" d=\"M92 34a16 16 0 0 1 14-24a22 22 0 0 1 42-2a16 16 0 0 1 20 24a14 14 0 0 1-22 8h-36a13 13 0 0 1-18-6Z\" fill=\"#9aa3ad\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "cráter",
+     "e": "Es la boca del volcán."
+    },
+    {
+     "t": "tap",
+     "q": "Toca la lava",
+     "svg": "<svg viewBox=\"0 0 260 200\"><rect width=\"260\" height=\"200\" rx=\"8\" fill=\"#d8ecf7\"/><path d=\"M0 150H260V200H0Z\" fill=\"#c79a6b\"/><g data-z=\"cámara de magma\"><ellipse cx=\"130\" cy=\"176\" rx=\"62\" ry=\"20\" fill=\"#e8481f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M20 152L104 52H156L240 152Z\" fill=\"#8d6e5a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"chimenea\"><path d=\"M120 164V58H140V164Z\" fill=\"#ff8a1f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"lava\"><path d=\"M146 54L168 60L206 132L190 140L158 84Z\" fill=\"#f2411d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"cráter\"><ellipse cx=\"130\" cy=\"53\" rx=\"30\" ry=\"9\" fill=\"#5a3a2a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"nube de ceniza\"><path transform=\"translate(0 7)\" d=\"M92 34a16 16 0 0 1 14-24a22 22 0 0 1 42-2a16 16 0 0 1 20 24a14 14 0 0 1-22 8h-36a13 13 0 0 1-18-6Z\" fill=\"#9aa3ad\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "lava",
+     "e": "Es el magma que ha salido."
+    },
+    {
+     "q": "¿Cómo se llama el punto de la superficie justo encima del terremoto?",
+     "a": "epicentro",
+     "o": [
+      "hipocentro",
+      "cráter"
+     ],
+     "e": "Epi quiere decir encima."
+    },
+    {
+     "q": "¿Qué volcán entró en erupción en 2021 en España?",
+     "a": "el de La Palma",
+     "o": [
+      "el Teide",
+      "el Etna"
+     ],
+     "e": "Duró 85 días.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué haces en un terremoto si estás en clase?",
+     "a": "meterme debajo de la mesa",
+     "o": [
+      "bajar en ascensor",
+      "asomarme a la ventana"
+     ],
+     "e": "Agáchate, cúbrete y agárrate.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se llama el aparato que lo registra?",
+     "a": "sismógrafo",
+     "o": [
+      "termómetro",
+      "barómetro"
+     ],
+     "e": "Dibuja las sacudidas."
+    },
+    {
+     "t": "tf",
+     "q": "Un terremoto bajo el mar puede provocar un tsunami.",
+     "a": true,
+     "e": "Ocurrió en Cádiz y Huelva en 1755."
+    },
+    {
+     "q": "¿Por qué hay terremotos en el sur de España?",
+     "a": "está cerca del choque de dos placas",
+     "o": [
+      "porque hace calor",
+      "por las olas"
+     ],
+     "e": "La africana y la euroasiática.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c6-tie-4",
+   "zone": "tie",
+   "title": "Cómo cambia el relieve",
+   "emoji": "🏜️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Fuerzas de dentro y de fuera",
+    "emoji": "📘",
+    "text": "Desde dentro se levantan montañas y nacen volcanes.\nDesde fuera, el agua, el viento, el hielo y los cambios de temperatura las desgastan.\nMeteorización: la roca se rompe. Erosión: se la llevan. Transporte: viaja. Sedimentación: se queda en otro sitio.\nLos árboles sujetan el suelo."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena el proceso",
+     "a": [
+      "meteorización",
+      "erosión",
+      "transporte",
+      "sedimentación"
+     ],
+     "e": "Se rompe, se arranca, viaja y se posa."
+    },
+    {
+     "t": "sort",
+     "q": "¿De dentro o de fuera?",
+     "g": [
+      [
+       "De dentro",
+       [
+        "volcán",
+        "terremoto"
+       ]
+      ],
+      [
+       "De fuera",
+       [
+        "viento",
+        "río",
+        "hielo"
+       ]
+      ]
+     ],
+     "e": "Unas construyen y otras desgastan."
+    },
+    {
+     "t": "match",
+     "q": "Une cada forma con quien la hizo",
+     "p": [
+      [
+       "duna",
+       "el viento"
+      ],
+      [
+       "cueva caliza",
+       "el agua que disuelve"
+      ],
+      [
+       "acantilado",
+       "las olas"
+      ],
+      [
+       "valle en U",
+       "un glaciar"
+      ]
+     ],
+     "e": "Cada agente deja su huella."
+    },
+    {
+     "q": "El Torcal de Antequera es de caliza. ¿Qué le dio esas formas?",
+     "a": "la lluvia y el hielo",
+     "o": [
+      "un volcán",
+      "las personas"
+     ],
+     "e": "Disuelven y rompen la roca.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo rompe el agua una roca al helarse?",
+     "a": "ocupa más y hace cuña en las grietas",
+     "o": [
+      "la quema",
+      "la disuelve"
+     ],
+     "e": "El hielo ocupa más que el agua.",
+     "wide": true
+    },
+    {
+     "q": "Un río arrastra arena y la deja en la desembocadura. Se forma…",
+     "a": "un delta",
+     "o": [
+      "un volcán",
+      "un cañón"
+     ],
+     "e": "Como el del Ebro."
+    },
+    {
+     "q": "Tras un incendio, si llueve fuerte…",
+     "a": "el suelo se va con el agua",
+     "o": [
+      "crecen montañas",
+      "sale lava"
+     ],
+     "e": "Faltan raíces que lo sujeten.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué ayuda a frenar la erosión?",
+     "a": "plantar árboles",
+     "o": [
+      "quitar la hierba",
+      "hacer más cuestas"
+     ],
+     "e": "Las raíces sujetan el suelo."
+    },
+    {
+     "t": "tf",
+     "q": "Las montañas de cima redondeada suelen ser más viejas.",
+     "a": true,
+     "e": "Llevan más tiempo desgastándose."
+    },
+    {
+     "q": "¿Cuánto tarda en cambiar una montaña?",
+     "a": "millones de años",
+     "o": [
+      "una semana",
+      "un verano"
+     ],
+     "e": "Es muy lento."
+    }
+   ]
+  },
+  {
+   "id": "c6-tie-5",
+   "zone": "tie",
+   "title": "Los recursos de la Tierra",
+   "emoji": "⛏️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo que tomamos prestado",
+    "emoji": "📘",
+    "text": "Renovables: no se gastan al usarlos, o se recuperan pronto. Sol, viento, agua, madera si se replanta.\nNo renovables: tardan millones de años en formarse. Petróleo, carbón, gas, minerales.\nUn suelo fértil también es un recurso: un centímetro tarda siglos en formarse."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Renovable o no?",
+     "g": [
+      [
+       "Renovable",
+       [
+        "sol",
+        "viento",
+        "mareas"
+       ]
+      ],
+      [
+       "No renovable",
+       [
+        "petróleo",
+        "carbón",
+        "gas natural"
+       ]
+      ]
+     ],
+     "e": "¿Se acaba?"
+    },
+    {
+     "q": "¿De qué se formó el petróleo?",
+     "a": "de seres diminutos enterrados",
+     "o": [
+      "de basura",
+      "de lava"
+     ],
+     "e": "Hace millones de años, en el fondo del mar.",
+     "wide": true
+    },
+    {
+     "q": "¿Y el carbón?",
+     "a": "de bosques enterrados",
+     "o": [
+      "de arena",
+      "de hielo"
+     ],
+     "e": "De plantas de hace unos 300 millones de años.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué se fabrica con petróleo?",
+     "a": "plásticos",
+     "o": [
+      "ladrillos",
+      "cristal"
+     ],
+     "e": "Y gasolina."
+    },
+    {
+     "q": "¿Cómo se ahorra más agua?",
+     "a": "duchándose en vez de bañarse",
+     "o": [
+      "dejando el grifo abierto",
+      "regando a mediodía"
+     ],
+     "e": "Un baño gasta unas tres veces más.",
+     "wide": true
+    },
+    {
+     "q": "¿A qué hora se riega para gastar menos?",
+     "a": "al anochecer",
+     "o": [
+      "a mediodía"
+     ],
+     "e": "Se evapora menos."
+    },
+    {
+     "q": "¿Qué hay en un móvil?",
+     "a": "decenas de minerales",
+     "o": [
+      "solo plástico",
+      "solo vidrio"
+     ],
+     "e": "Por eso hay que reciclarlo.",
+     "pic": "📱",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "La madera es renovable si se plantan más árboles de los que se cortan.",
+     "a": true,
+     "e": "Si no, el bosque desaparece."
+    },
+    {
+     "q": "El agua que está bajo tierra se guarda en…",
+     "a": "acuíferos",
+     "o": [
+      "volcanes",
+      "nubes"
+     ],
+     "e": "Doñana depende de uno."
+    },
+    {
+     "q": "Si se saca de un acuífero más agua de la que entra…",
+     "a": "se seca",
+     "o": [
+      "se llena",
+      "no pasa nada"
+     ],
+     "e": "Sufren las plantas, los animales y las personas."
+    }
+   ]
+  },
+  {
+   "id": "c6-tie-6",
+   "zone": "tie",
+   "title": "¿De dónde sale este dato?",
+   "emoji": "🔎",
+   "reading": {
+    "kind": "ficha",
+    "title": "Fuentes de fiar",
+    "emoji": "📘",
+    "text": "Pregúntate: ¿quién lo escribe?, ¿cuándo?, ¿por qué lo escribe?, ¿lo dicen otros?\nUna palabra exacta en el buscador ahorra tiempo. Las comillas buscan la frase tal cual.\nLas respuestas de una inteligencia artificial también pueden tener errores: compruébalas.\nApunta siempre de dónde lo sacaste."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Es de fiar?",
+     "g": [
+      [
+       "Más",
+       [
+        "web de una universidad",
+        "museo de ciencias"
+       ]
+      ],
+      [
+       "Menos",
+       [
+        "cadena de mensajes",
+        "vídeo sin autor"
+       ]
+      ]
+     ],
+     "e": "¿Se sabe quién responde de ello?"
+    },
+    {
+     "q": "Buscas la altura del Teide. ¿Qué escribes?",
+     "a": "altura Teide metros",
+     "o": [
+      "quiero saber cosas de montañas",
+      "montaña muy alta"
+     ],
+     "e": "Pocas palabras y exactas.",
+     "wide": true
+    },
+    {
+     "q": "Dos webs dan datos distintos. ¿Qué haces?",
+     "a": "busco una tercera fuente",
+     "o": [
+      "elijo la más bonita",
+      "invento una media"
+     ],
+     "e": "Mejor si es oficial.",
+     "wide": true
+    },
+    {
+     "q": "Una inteligencia artificial te da una fecha. ¿Qué haces?",
+     "a": "la compruebo en otra fuente",
+     "o": [
+      "la copio sin más"
+     ],
+     "e": "A veces se equivoca con mucha seguridad.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué indica que una página puede estar anticuada?",
+     "a": "la fecha de publicación",
+     "o": [
+      "el color",
+      "el tamaño de letra"
+     ],
+     "e": "Búscala siempre."
+    },
+    {
+     "q": "«¡CURA MILAGROSA que los médicos ocultan!» es…",
+     "a": "un engaño",
+     "o": [
+      "una noticia fiable"
+     ],
+     "e": "Exagera y no da pruebas."
+    },
+    {
+     "q": "¿Puedes usar cualquier foto de internet?",
+     "a": "no, hay que mirar su licencia",
+     "o": [
+      "sí, todas son gratis"
+     ],
+     "e": "Tienen autor.",
+     "wide": true
+    },
+    {
+     "q": "Para guardar datos de un experimento va muy bien…",
+     "a": "una hoja de cálculo",
+     "o": [
+      "un reproductor de música",
+      "un juego"
+     ],
+     "e": "Hace tablas y gráficos.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Un anuncio puede parecer una noticia.",
+     "a": true,
+     "e": "Busca las palabras «publicidad» o «patrocinado»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los pasos",
+     "a": [
+      "pensar qué busco",
+      "buscar",
+      "comparar fuentes",
+      "escribirlo con mis palabras"
+     ],
+     "e": "Y citar de dónde sale."
+    }
+   ]
+  },
+  {
+   "id": "c6-tie-7",
+   "zone": "tie",
+   "title": "Seguridad y bienestar digital",
+   "emoji": "🔐",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuidarte en la red",
+    "emoji": "📘",
+    "text": "Contraseñas largas, distintas y secretas. No compartas tu dirección, tu colegio ni tu horario.\nLa huella digital: lo que subes puede quedarse para siempre.\nCiberacoso: molestar a alguien por la red una y otra vez. No respondas, guarda pruebas, bloquea y cuéntalo.\nTeléfono de ayuda: 017, y para niños, 116 111.",
+    "voz": "Contraseñas largas, distintas y secretas. No compartas tu dirección, tu colegio ni tu horario.\nLa huella digital: lo que subes puede quedarse para siempre.\nCiberacoso: molestar a alguien por la red una y otra vez. No respondas, guarda pruebas, bloquea y cuéntalo.\nTeléfono de ayuda: diecisiete, y para niños, uno, uno, seis, uno, uno, uno."
+   },
+   "items": [
+    {
+     "q": "Un desconocido te pide una foto. ¿Qué haces?",
+     "a": "no la mando y se lo cuento a un adulto",
+     "o": [
+      "la mando",
+      "le pido otra"
+     ],
+     "e": "Aunque diga tener tu edad.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Lo puedes publicar?",
+     "g": [
+      [
+       "Sí",
+       [
+        "un dibujo tuyo sin firmar",
+        "una receta"
+       ]
+      ],
+      [
+       "No",
+       [
+        "tu dirección",
+        "tu contraseña",
+        "la foto de otro sin permiso"
+       ]
+      ]
+     ],
+     "e": "Protege tus datos y los de los demás."
+    },
+    {
+     "q": "Un compañero recibe insultos en un chat. ¿Qué haces?",
+     "a": "le apoyo y aviso a un adulto",
+     "o": [
+      "pongo un emoji de risa",
+      "no me meto"
+     ],
+     "e": "Callar ayuda a quien acosa.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "¿Qué haces si te acosan por la red?",
+     "a": [
+      "no responder",
+      "guardar capturas",
+      "bloquear",
+      "contarlo"
+     ],
+     "e": "Las capturas son pruebas."
+    },
+    {
+     "q": "«¡Has ganado un móvil! Escribe aquí la tarjeta de tus padres.» Es…",
+     "a": "una estafa",
+     "o": [
+      "un premio"
+     ],
+     "e": "Se llama phishing.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es la mejor contraseña?",
+     "a": "Tres-patos-saltan-48",
+     "o": [
+      "tu cumpleaños",
+      "contraseña"
+     ],
+     "e": "Larga y fácil de recordar para ti.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es la huella digital?",
+     "a": "el rastro que dejas en internet",
+     "o": [
+      "la marca del dedo en la pantalla"
+     ],
+     "e": "Fotos, comentarios, búsquedas…",
+     "wide": true
+    },
+    {
+     "q": "Llevas dos horas de videojuegos y te pican los ojos. ¿Qué haces?",
+     "a": "parar y salir a moverme",
+     "o": [
+      "subir el brillo",
+      "seguir un rato"
+     ],
+     "e": "El cuerpo avisa.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Si borras una foto de tu perfil, desaparece seguro de internet.",
+     "a": false,
+     "e": "Alguien pudo guardarla."
+    },
+    {
+     "q": "Antes de subir una foto con un amigo…",
+     "a": "le pido permiso",
+     "o": [
+      "la subo y ya está"
+     ],
+     "e": "Es su imagen."
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-1",
+   "zone": "cue",
+   "title": "El método científico",
+   "emoji": "🧪",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cambiar una sola cosa",
+    "emoji": "📘",
+    "text": "Pregunta, hipótesis, experimento, datos y conclusión.\nVariable: lo que puede cambiar. Se cambia solo una, y lo demás se deja igual, para saber qué causa el resultado.\nGrupo de control: el que no se toca, para comparar.\nSe repite varias veces, y se cuenta aunque salga distinto de lo que esperabas."
+   },
+   "items": [
+    {
+     "q": "¿Crece más una planta con música? ¿Qué cambias?",
+     "a": "solo la música",
+     "o": [
+      "la música y el agua",
+      "todo"
+     ],
+     "e": "Una sola variable.",
+     "pic": "🌱"
+    },
+    {
+     "q": "En ese experimento, la planta sin música es…",
+     "a": "el control",
+     "o": [
+      "la hipótesis",
+      "la conclusión"
+     ],
+     "e": "Sirve para comparar."
+    },
+    {
+     "q": "¿Qué mides?",
+     "a": "cuánto crece",
+     "o": [
+      "qué canción es",
+      "el precio"
+     ],
+     "e": "Es el resultado: la altura."
+    },
+    {
+     "q": "¿Qué se deja igual?",
+     "a": "la luz, el agua y la tierra",
+     "o": [
+      "la música",
+      "nada"
+     ],
+     "e": "Son las variables controladas.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué es cada frase?",
+     "g": [
+      [
+       "Hipótesis",
+       [
+        "creo que el hielo tardará más a la sombra",
+        "quizás la sal ayude"
+       ]
+      ],
+      [
+       "Dato",
+       [
+        "tardó 12 minutos",
+        "midió 8 cm"
+       ]
+      ]
+     ],
+     "e": "Suponer o medir."
+    },
+    {
+     "q": "El resultado no es el que esperabas. ¿Qué haces?",
+     "a": "lo cuento igual",
+     "o": [
+      "cambio los datos",
+      "lo oculto"
+     ],
+     "e": "También se aprende.",
+     "wide": true
+    },
+    {
+     "q": "¿Por qué se repite un experimento?",
+     "a": "para comprobar que no fue casualidad",
+     "o": [
+      "por aburrimiento"
+     ],
+     "e": "Cuantas más veces, mejor.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena",
+     "a": [
+      "pregunta",
+      "hipótesis",
+      "experimento",
+      "datos",
+      "conclusión"
+     ],
+     "e": "Y vuelta a preguntar."
+    },
+    {
+     "t": "tf",
+     "q": "Una hipótesis siempre resulta cierta.",
+     "a": false,
+     "e": "Se comprueba, y a veces falla."
+    },
+    {
+     "q": "Lavarse las manos salva vidas. Lo demostró en 1847…",
+     "a": "Ignaz Semmelweis",
+     "o": [
+      "Isaac Newton",
+      "Cristóbal Colón"
+     ],
+     "e": "Comparó los datos de dos salas de un hospital.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-2",
+   "zone": "cue",
+   "title": "Grandes avances y profesiones",
+   "emoji": "👩‍🔬",
+   "reading": {
+    "kind": "ficha",
+    "title": "Personas que preguntaron",
+    "emoji": "📘",
+    "text": "Marie Curie estudió la radiactividad: dos premios Nobel. Fleming descubrió la penicilina en 1928. Ramón y Cajal, las neuronas. Severo Ochoa, el ARN. Margarita Salas, el ADN.\nKatalin Karikó, las vacunas de ARN.\nHoy la ciencia se hace en equipo: biólogas, ingenieros, programadoras, enfermeros.",
+    "voz": "Marie Curie estudió la radiactividad: dos premios Nobel. Fleming descubrió la penicilina en mil novecientos veintiocho. Ramón y Cajal, las neuronas. Severo Ochoa, el ARN. Margarita Salas, el ADN.\nKatalin Karikó, las vacunas de ARN.\nHoy la ciencia se hace en equipo: biólogas, ingenieros, programadoras, enfermeros."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada persona con su avance",
+     "p": [
+      [
+       "Marie Curie",
+       "la radiactividad"
+      ],
+      [
+       "Fleming",
+       "la penicilina"
+      ],
+      [
+       "Ramón y Cajal",
+       "las neuronas"
+      ],
+      [
+       "Newton",
+       "la gravedad"
+      ]
+     ],
+     "e": "Cambiaron lo que sabemos."
+    },
+    {
+     "q": "¿Qué cura la penicilina?",
+     "a": "infecciones por bacterias",
+     "o": [
+      "los huesos rotos",
+      "el miedo"
+     ],
+     "e": "Fue el primer antibiótico.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué científica asturiana investigó el ADN?",
+     "a": "Margarita Salas",
+     "o": [
+      "Marie Curie",
+      "Ada Lovelace"
+     ],
+     "e": "Su descubrimiento sirve para analizar muestras muy pequeñas.",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada profesión con su trabajo",
+     "p": [
+      [
+       "geóloga",
+       "estudia las rocas"
+      ],
+      [
+       "bióloga",
+       "estudia los seres vivos"
+      ],
+      [
+       "ingeniero",
+       "diseña máquinas y puentes"
+      ],
+      [
+       "astrónoma",
+       "estudia el cielo"
+      ]
+     ],
+     "e": "Todas usan la ciencia."
+    },
+    {
+     "q": "¿Qué avance permitió ver las células?",
+     "a": "el microscopio",
+     "o": [
+      "el telescopio",
+      "la radio"
+     ],
+     "e": "Lo muy pequeño, de cerca.",
+     "pic": "🔬"
+    },
+    {
+     "t": "order",
+     "q": "Ordena de más antiguo a más moderno",
+     "a": [
+      "rueda",
+      "imprenta",
+      "bombilla",
+      "internet"
+     ],
+     "e": "Entre la rueda e internet hay más de 5000 años."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos premios Nobel ganó Marie Curie?",
+     "a": 2,
+     "e": "Uno de Física y otro de Química."
+    },
+    {
+     "q": "Una vacuna…",
+     "a": "enseña al cuerpo a defenderse",
+     "o": [
+      "quita el hambre",
+      "cura un hueso"
+     ],
+     "e": "Prepara las defensas antes de enfermar.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Los avances casi siempre son de una sola persona.",
+     "a": false,
+     "e": "Casi siempre trabaja un equipo."
+    },
+    {
+     "q": "¿Qué necesita sobre todo una científica?",
+     "a": "curiosidad y paciencia",
+     "o": [
+      "suerte",
+      "una bata nueva"
+     ],
+     "e": "Y no rendirse.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-3",
+   "zone": "cue",
+   "title": "La nutrición, un trabajo en equipo",
+   "emoji": "🤝",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuatro aparatos y un objetivo",
+    "emoji": "📘",
+    "text": "Nutrición: conseguir lo que las células necesitan y echar lo que sobra.\nDigestivo: saca los nutrientes. Respiratorio: toma oxígeno y echa dióxido de carbono. Circulatorio: lo reparte. Excretor: limpia la sangre.\nEn la célula, nutrientes y oxígeno dan energía: es la respiración celular."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada aparato con su trabajo",
+     "p": [
+      [
+       "digestivo",
+       "sacar nutrientes"
+      ],
+      [
+       "respiratorio",
+       "tomar oxígeno"
+      ],
+      [
+       "circulatorio",
+       "repartir"
+      ],
+      [
+       "excretor",
+       "limpiar la sangre"
+      ]
+     ],
+     "e": "Los cuatro colaboran."
+    },
+    {
+     "t": "sort",
+     "q": "¿De qué aparato es?",
+     "g": [
+      [
+       "Digestivo",
+       [
+        "estómago",
+        "hígado"
+       ]
+      ],
+      [
+       "Respiratorio",
+       [
+        "bronquios",
+        "pulmones"
+       ]
+      ],
+      [
+       "Excretor",
+       [
+        "riñones",
+        "vejiga"
+       ]
+      ]
+     ],
+     "e": "Cada órgano en su equipo."
+    },
+    {
+     "q": "¿Dónde se usan los nutrientes y el oxígeno?",
+     "a": "en las células",
+     "o": [
+      "en la vejiga",
+      "en los dientes"
+     ],
+     "e": "Allí se obtiene la energía."
+    },
+    {
+     "q": "¿Qué diferencia hay entre alimentación y nutrición?",
+     "a": "comer es voluntario; nutrirse, no",
+     "o": [
+      "ninguna",
+      "nutrirse es comer verdura"
+     ],
+     "e": "La nutrición la hace el cuerpo solo.",
+     "wide": true
+    },
+    {
+     "q": "Al correr respiras más rápido porque…",
+     "a": "los músculos piden más oxígeno",
+     "o": [
+      "tienes sueño",
+      "hace frío"
+     ],
+     "e": "Y el corazón también se acelera.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Entra o sale?",
+     "g": [
+      [
+       "Entra",
+       [
+        "oxígeno",
+        "agua",
+        "nutrientes"
+       ]
+      ],
+      [
+       "Sale",
+       [
+        "dióxido de carbono",
+        "orina",
+        "sudor"
+       ]
+      ]
+     ],
+     "e": "Lo que hace falta y lo que sobra."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el viaje de un trozo de pan",
+     "a": [
+      "se digiere",
+      "pasa a la sangre",
+      "llega a la célula",
+      "da energía"
+     ],
+     "e": "Del plato al músculo."
+    },
+    {
+     "t": "tf",
+     "q": "Si falla el riñón, sufre todo el cuerpo.",
+     "a": true,
+     "e": "La sangre se queda sin limpiar."
+    },
+    {
+     "q": "¿Qué aparato conecta a los otros tres?",
+     "a": "el circulatorio",
+     "o": [
+      "el locomotor",
+      "el reproductor"
+     ],
+     "e": "La sangre pasa por todos."
+    },
+    {
+     "q": "La energía que gastas aunque estés dormido sirve para…",
+     "a": "respirar y latir",
+     "o": [
+      "nada",
+      "crecer el pelo solo"
+     ],
+     "e": "El cuerpo nunca para.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-4",
+   "zone": "cue",
+   "title": "El aparato digestivo a fondo",
+   "emoji": "🍎",
+   "reading": {
+    "kind": "ficha",
+    "title": "Digestión, absorción y salida",
+    "emoji": "📘",
+    "text": "Boca: dientes y saliva. Bolo alimenticio.\nEstómago: jugos gástricos. Sale una papilla llamada quimo.\nIntestino delgado, unos 6 metros: recibe la bilis del hígado y el jugo del páncreas. Sus vellosidades absorben los nutrientes.\nIntestino grueso: absorbe agua y forma las heces.",
+    "voz": "Boca: dientes y saliva. Bolo alimenticio.\nEstómago: jugos gástricos. Sale una papilla llamada quimo.\nIntestino delgado, unos seis metros: recibe la bilis del hígado y el jugo del páncreas. Sus vellosidades absorben los nutrientes.\nIntestino grueso: absorbe agua y forma las heces."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca el estómago",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"boca\"><ellipse cx=\"100\" cy=\"58\" rx=\"17\" ry=\"8\" fill=\"#d9435b\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"esófago\"><rect x=\"92\" y=\"78\" width=\"15\" height=\"58\" rx=\"6\" fill=\"#f7b7a3\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"hígado\"><path d=\"M34 146Q74 128 96 142Q92 168 40 172Z\" fill=\"#a4553a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"estómago\"><path d=\"M100 134Q152 126 156 160Q152 190 106 178Q118 162 100 150Z\" fill=\"#f08aa0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino grueso\"><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"21\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#e9a15a\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino delgado\"><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#ffc9d3\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "estómago",
+     "e": "Mezcla la comida con jugos."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el esófago",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"boca\"><ellipse cx=\"100\" cy=\"58\" rx=\"17\" ry=\"8\" fill=\"#d9435b\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"esófago\"><rect x=\"92\" y=\"78\" width=\"15\" height=\"58\" rx=\"6\" fill=\"#f7b7a3\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"hígado\"><path d=\"M34 146Q74 128 96 142Q92 168 40 172Z\" fill=\"#a4553a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"estómago\"><path d=\"M100 134Q152 126 156 160Q152 190 106 178Q118 162 100 150Z\" fill=\"#f08aa0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino grueso\"><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"21\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#e9a15a\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino delgado\"><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#ffc9d3\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "esófago",
+     "e": "Baja desde la boca."
+    },
+    {
+     "t": "match",
+     "q": "Une cada órgano con lo que aporta",
+     "p": [
+      [
+       "glándulas salivales",
+       "saliva"
+      ],
+      [
+       "hígado",
+       "bilis"
+      ],
+      [
+       "páncreas",
+       "jugo pancreático"
+      ],
+      [
+       "estómago",
+       "jugo gástrico"
+      ]
+     ],
+     "e": "Todos ayudan a deshacer la comida."
+    },
+    {
+     "t": "order",
+     "q": "Ordena",
+     "a": [
+      "bolo",
+      "quimo",
+      "nutrientes",
+      "heces"
+     ],
+     "e": "De la boca al final."
+    },
+    {
+     "q": "¿Qué son las vellosidades?",
+     "a": "pliegues que absorben nutrientes",
+     "o": [
+      "pelos de la nariz",
+      "dientes de leche"
+     ],
+     "e": "Hacen la pared mucho más grande.",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada diente con su trabajo",
+     "p": [
+      [
+       "incisivos",
+       "cortar"
+      ],
+      [
+       "caninos",
+       "desgarrar"
+      ],
+      [
+       "molares",
+       "triturar"
+      ]
+     ],
+     "e": "Cada forma, su función."
+    },
+    {
+     "q": "¿Qué órgano es el más grande por dentro?",
+     "a": "el hígado",
+     "o": [
+      "el páncreas",
+      "el apéndice"
+     ],
+     "e": "Pesa más de un kilo en un adulto."
+    },
+    {
+     "q": "¿Dónde se recupera el agua?",
+     "a": "en el intestino grueso",
+     "o": [
+      "en la boca",
+      "en el esófago"
+     ],
+     "e": "Por eso con diarrea hay que beber más.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué ayuda al intestino a moverse?",
+     "a": "la fibra",
+     "o": [
+      "el azúcar",
+      "la sal"
+     ],
+     "e": "Está en fruta, verdura y legumbres."
+    },
+    {
+     "t": "tf",
+     "q": "La digestión empieza en la boca.",
+     "a": true,
+     "e": "Con los dientes y la saliva."
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-5",
+   "zone": "cue",
+   "title": "El aparato respiratorio",
+   "emoji": "💨",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dos movimientos",
+    "emoji": "📘",
+    "text": "Nariz, faringe, laringe, con las cuerdas vocales, tráquea, bronquios, bronquiolos y alvéolos.\nInspirar: el diafragma baja y los pulmones se llenan. Espirar: sube y se vacían.\nEn los alvéolos pasa el oxígeno a la sangre y sale el dióxido de carbono.\nTenemos unos 300 millones de alvéolos.",
+    "voz": "Nariz, faringe, laringe, con las cuerdas vocales, tráquea, bronquios, bronquiolos y alvéolos.\nInspirar: el diafragma baja y los pulmones se llenan. Espirar: sube y se vacían.\nEn los alvéolos pasa el oxígeno a la sangre y sale el dióxido de carbono.\nTenemos unos trescientos millones de alvéolos."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca la tráquea",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"nariz\"><path d=\"M100 36l11 20h-22z\" fill=\"#f6b28f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"tráquea\"><rect x=\"91\" y=\"80\" width=\"18\" height=\"58\" rx=\"6\" fill=\"#cfe8ff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"bronquios\"><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#7fc4f0\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-z=\"pulmones\"><path d=\"M84 122Q40 124 36 214Q62 226 88 206V164L74 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 122Q160 124 164 214Q138 226 112 206V164L126 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"diafragma\"><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#c0562f\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "tráquea",
+     "e": "Es el tubo del cuello."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el diafragma",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"nariz\"><path d=\"M100 36l11 20h-22z\" fill=\"#f6b28f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"tráquea\"><rect x=\"91\" y=\"80\" width=\"18\" height=\"58\" rx=\"6\" fill=\"#cfe8ff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"bronquios\"><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#7fc4f0\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-z=\"pulmones\"><path d=\"M84 122Q40 124 36 214Q62 226 88 206V164L74 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 122Q160 124 164 214Q138 226 112 206V164L126 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"diafragma\"><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#c0562f\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "diafragma",
+     "e": "Es el músculo de debajo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino del aire",
+     "a": [
+      "nariz",
+      "laringe",
+      "tráquea",
+      "bronquios",
+      "alvéolos"
+     ],
+     "e": "Cada vez más estrecho."
+    },
+    {
+     "q": "Al inspirar, el diafragma…",
+     "a": "baja",
+     "o": [
+      "sube",
+      "desaparece"
+     ],
+     "e": "Deja sitio a los pulmones."
+    },
+    {
+     "q": "¿Dónde están las cuerdas vocales?",
+     "a": "en la laringe",
+     "o": [
+      "en los pulmones",
+      "en la lengua"
+     ],
+     "e": "Vibran cuando hablas."
+    },
+    {
+     "q": "¿Qué gas sobra y sale al espirar?",
+     "a": "dióxido de carbono",
+     "o": [
+      "oxígeno",
+      "hidrógeno"
+     ],
+     "e": "Lo producen las células."
+    },
+    {
+     "q": "¿Por qué es mejor respirar por la nariz?",
+     "a": "calienta y filtra el aire",
+     "o": [
+      "es más rápido",
+      "huele mejor"
+     ],
+     "e": "Los pelillos y el moco atrapan el polvo.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "En reposo respiras unas 18 veces por minuto. ¿Cuántas en 5 minutos?",
+     "a": 90,
+     "e": "18 × 5.",
+     "long": true
+    },
+    {
+     "q": "¿Qué pasa en el asma?",
+     "a": "los bronquios se estrechan",
+     "o": [
+      "el corazón se para",
+      "se pierde la voz"
+     ],
+     "e": "Un inhalador ayuda a abrirlos.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "El tabaco daña los alvéolos.",
+     "a": true,
+     "e": "Y no se recuperan todos."
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-6",
+   "zone": "cue",
+   "title": "El aparato circulatorio",
+   "emoji": "❤️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dos vueltas",
+    "emoji": "📘",
+    "text": "El corazón tiene cuatro cavidades: dos aurículas arriba, por donde entra la sangre, y dos ventrículos abajo, por donde sale.\nCirculación menor: corazón, pulmones, corazón. Coge oxígeno.\nCirculación mayor: corazón, cuerpo, corazón. Lo reparte.\nLas válvulas evitan que vuelva atrás. La aorta es la arteria mayor."
+   },
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuántas cavidades tiene el corazón?",
+     "a": 4,
+     "e": "Dos aurículas y dos ventrículos."
+    },
+    {
+     "t": "sort",
+     "q": "¿Circulación mayor o menor?",
+     "g": [
+      [
+       "Menor",
+       [
+        "va a los pulmones",
+        "coge oxígeno"
+       ]
+      ],
+      [
+       "Mayor",
+       [
+        "va a todo el cuerpo",
+        "reparte oxígeno"
+       ]
+      ]
+     ],
+     "e": "La menor es la vuelta corta."
+    },
+    {
+     "q": "¿Por dónde sale la sangre del corazón?",
+     "a": "por los ventrículos",
+     "o": [
+      "por las aurículas",
+      "por las válvulas"
+     ],
+     "e": "Tienen la pared más gruesa.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es la arteria más grande?",
+     "a": "la aorta",
+     "o": [
+      "la cava",
+      "la carótida"
+     ],
+     "e": "Sale del ventrículo izquierdo."
+    },
+    {
+     "q": "¿Para qué sirven las válvulas?",
+     "a": "para que la sangre no retroceda",
+     "o": [
+      "para enfriarla",
+      "para darle color"
+     ],
+     "e": "Son como puertas de un solo sentido.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena la vuelta pequeña",
+     "a": [
+      "ventrículo derecho",
+      "pulmones",
+      "aurícula izquierda"
+     ],
+     "e": "Vuelve con oxígeno."
+    },
+    {
+     "t": "num",
+     "q": "Si tienes 80 pulsaciones por minuto, ¿cuántas en 10 segundos? Redondea.",
+     "a": 13,
+     "e": "80 : 6 = 13,3.",
+     "long": true,
+     "pic": "💓"
+    },
+    {
+     "q": "¿Qué vasos son los más finos?",
+     "a": "los capilares",
+     "o": [
+      "las arterias",
+      "las venas"
+     ],
+     "e": "Allí se hace el intercambio."
+    },
+    {
+     "t": "match",
+     "q": "Une cada célula de la sangre con su trabajo",
+     "p": [
+      [
+       "glóbulos rojos",
+       "llevan oxígeno"
+      ],
+      [
+       "glóbulos blancos",
+       "defienden"
+      ],
+      [
+       "plaquetas",
+       "tapan heridas"
+      ]
+     ],
+     "e": "Flotan en el plasma."
+    },
+    {
+     "t": "tf",
+     "q": "Donar sangre puede salvar la vida de otra persona.",
+     "a": true,
+     "e": "Los adultos sanos pueden donar varias veces al año."
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-7",
+   "zone": "cue",
+   "title": "El aparato excretor",
+   "emoji": "💧",
+   "reading": {
+    "kind": "ficha",
+    "title": "La depuradora",
+    "emoji": "📘",
+    "text": "Los riñones filtran toda la sangre muchas veces al día. Fabrican algo más de un litro de orina.\nDentro de cada riñón hay un millón de filtros diminutos: las nefronas.\nRiñones, uréteres, vejiga y uretra. También las glándulas sudoríparas y los pulmones echan sustancias.\nBeber agua les ayuda."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena el camino de la orina",
+     "a": [
+      "riñones",
+      "uréteres",
+      "vejiga",
+      "uretra"
+     ],
+     "e": "De la fábrica a la salida."
+    },
+    {
+     "q": "¿Cómo se llaman los filtros del riñón?",
+     "a": "nefronas",
+     "o": [
+      "neuronas",
+      "alvéolos"
+     ],
+     "e": "Hay un millón en cada uno."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos riñones tenemos?",
+     "a": 2,
+     "e": "Se puede vivir con uno."
+    },
+    {
+     "q": "¿Dónde se guarda la orina?",
+     "a": "en la vejiga",
+     "o": [
+      "en el estómago",
+      "en el uréter"
+     ],
+     "e": "Cuando se llena, avisa."
+    },
+    {
+     "q": "En verano orinas menos porque…",
+     "a": "pierdes agua sudando",
+     "o": [
+      "bebes más",
+      "el riñón duerme"
+     ],
+     "e": "El cuerpo ahorra.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué indica una orina muy oscura?",
+     "a": "que falta beber agua",
+     "o": [
+      "que has comido mucho",
+      "nada"
+     ],
+     "e": "Está más concentrada.",
+     "wide": true
+    },
+    {
+     "q": "Si los riñones no funcionan, una máquina limpia la sangre. Se llama…",
+     "a": "diálisis",
+     "o": [
+      "radiografía",
+      "vacuna"
+     ],
+     "e": "O se hace un trasplante."
+    },
+    {
+     "t": "sort",
+     "q": "¿Por dónde sale?",
+     "g": [
+      [
+       "Riñones",
+       [
+        "orina"
+       ]
+      ],
+      [
+       "Piel",
+       [
+        "sudor"
+       ]
+      ],
+      [
+       "Pulmones",
+       [
+        "dióxido de carbono"
+       ]
+      ]
+     ],
+     "e": "Son tres salidas distintas."
+    },
+    {
+     "t": "tf",
+     "q": "Las heces son producto del aparato excretor.",
+     "a": false,
+     "e": "Son restos de comida que no entraron en la sangre: las echa el digestivo."
+    },
+    {
+     "q": "¿Qué hace además el sudor?",
+     "a": "refresca la piel",
+     "o": [
+      "da energía",
+      "alimenta"
+     ],
+     "e": "Al evaporarse, enfría."
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-8",
+   "zone": "cue",
+   "title": "El aparato reproductor",
+   "emoji": "🧬",
+   "reading": {
+    "kind": "ficha",
+    "title": "Para dar la vida",
+    "emoji": "📘",
+    "text": "Femenino: los ovarios guardan los óvulos; las trompas de Falopio los llevan; en el útero crece el bebé; la vagina comunica con el exterior; la parte de fuera es la vulva.\nMasculino: los testículos fabrican espermatozoides y salen por el pene.\nÓvulo y espermatozoide son células, cada una con la mitad de la información."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿De qué aparato es?",
+     "g": [
+      [
+       "Femenino",
+       [
+        "ovarios",
+        "útero",
+        "trompas"
+       ]
+      ],
+      [
+       "Masculino",
+       [
+        "testículos",
+        "pene"
+       ]
+      ]
+     ],
+     "e": "Cada uno con sus órganos."
+    },
+    {
+     "t": "match",
+     "q": "Une cada órgano con su trabajo",
+     "p": [
+      [
+       "ovarios",
+       "guardar los óvulos"
+      ],
+      [
+       "útero",
+       "acoger al bebé"
+      ],
+      [
+       "testículos",
+       "fabricar espermatozoides"
+      ],
+      [
+       "trompas",
+       "llevar el óvulo"
+      ]
+     ],
+     "e": "Todos tienen su función."
+    },
+    {
+     "q": "¿Qué célula aporta la madre?",
+     "a": "el óvulo",
+     "o": [
+      "el espermatozoide",
+      "la neurona"
+     ],
+     "e": "Es de las más grandes del cuerpo."
+    },
+    {
+     "q": "¿Qué célula aporta el padre?",
+     "a": "el espermatozoide",
+     "o": [
+      "el óvulo",
+      "el glóbulo rojo"
+     ],
+     "e": "Es diminuta y se mueve."
+    },
+    {
+     "q": "Te pareces a tu familia porque…",
+     "a": "heredas información de los dos",
+     "o": [
+      "coméis lo mismo",
+      "vivís juntos"
+     ],
+     "e": "Está en el ADN.",
+     "wide": true
+    },
+    {
+     "q": "¿Por qué unos gemelos son idénticos?",
+     "a": "vienen de un solo óvulo fecundado",
+     "o": [
+      "nacieron de día",
+      "van al mismo cole"
+     ],
+     "e": "Se dividió en dos.",
+     "wide": true
+    },
+    {
+     "q": "¿Quién puede tocar tus partes íntimas?",
+     "a": "nadie sin motivo de salud y sin tu permiso",
+     "o": [
+      "cualquier adulto",
+      "un amigo"
+     ],
+     "e": "Si pasa, cuéntalo a alguien de confianza.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Usar los nombres correctos del cuerpo está bien.",
+     "a": true,
+     "e": "Son partes del cuerpo como las demás."
+    },
+    {
+     "q": "Si tienes dudas sobre tu cuerpo, lo mejor es…",
+     "a": "preguntar a tu familia o en el centro de salud",
+     "o": [
+      "buscar en un foro",
+      "callarte"
+     ],
+     "e": "Es normal tenerlas.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "El útero es un músculo.",
+     "a": true,
+     "e": "Se estira muchísimo durante el embarazo."
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-9",
+   "zone": "cue",
+   "title": "Embarazo y nacimiento",
+   "emoji": "👶",
+   "reading": {
+    "kind": "ficha",
+    "title": "Nueve meses",
+    "emoji": "📘",
+    "text": "Fecundación: óvulo y espermatozoide se unen y forman el cigoto.\nEmbrión: hasta los dos meses. Feto: después.\nLa placenta y el cordón umbilical le llevan alimento y oxígeno. El líquido amniótico lo protege.\nParto: dilatación, expulsión y salida de la placenta. El ombligo es la marca del cordón."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena",
+     "a": [
+      "fecundación",
+      "embrión",
+      "feto",
+      "parto"
+     ],
+     "e": "Dura unas 40 semanas."
+    },
+    {
+     "q": "¿Cómo se llama la primera célula?",
+     "a": "cigoto",
+     "o": [
+      "placenta",
+      "feto"
+     ],
+     "e": "De ella salen todas las demás."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos meses dura un embarazo, más o menos?",
+     "a": 9,
+     "e": "Unas 40 semanas."
+    },
+    {
+     "q": "¿Qué le lleva el alimento al bebé?",
+     "a": "el cordón umbilical",
+     "o": [
+      "el líquido amniótico",
+      "la boca"
+     ],
+     "e": "Une al bebé con la placenta.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es el ombligo?",
+     "a": "la marca del cordón",
+     "o": [
+      "un hueso",
+      "una herida"
+     ],
+     "e": "Todos los mamíferos lo tienen."
+    },
+    {
+     "q": "¿Qué protege al bebé de los golpes?",
+     "a": "el líquido amniótico",
+     "o": [
+      "las costillas",
+      "el estómago"
+     ],
+     "e": "Flota dentro de él.",
+     "wide": true
+    },
+    {
+     "q": "Una embarazada debe evitar…",
+     "a": "el alcohol y el tabaco",
+     "o": [
+      "la fruta",
+      "pasear"
+     ],
+     "e": "Pasan al bebé.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena el parto",
+     "a": [
+      "dilatación",
+      "expulsión",
+      "salida de la placenta"
+     ],
+     "e": "Nace en la segunda fase."
+    },
+    {
+     "q": "El mejor primer alimento, si se puede, es…",
+     "a": "la leche materna",
+     "o": [
+      "el zumo",
+      "el agua"
+     ],
+     "e": "Le da defensas. Si no, hay leches preparadas."
+    },
+    {
+     "t": "tf",
+     "q": "Un bebé prematuro nace antes de tiempo.",
+     "a": true,
+     "e": "Las incubadoras ayudan a que siga creciendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-cue-10",
+   "zone": "cue",
+   "title": "La pubertad",
+   "emoji": "🌱",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cambios por fuera y por dentro",
+    "emoji": "📘",
+    "text": "Empieza entre los 8 y los 14 años, y cada persona a su ritmo.\nCambios de todos: estirón, vello, sudor, granos y emociones más fuertes.\nChicas: crecen los pechos y llega la menstruación. Chicos: cambia la voz y crece la nuez.\nLa menstruación llega cada mes, más o menos, y no es una enfermedad.",
+    "voz": "Empieza entre los ocho y los catorce años, y cada persona a su ritmo.\nCambios de todos: estirón, vello, sudor, granos y emociones más fuertes.\nChicas: crecen los pechos y llega la menstruación. Chicos: cambia la voz y crece la nuez.\nLa menstruación llega cada mes, más o menos, y no es una enfermedad."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿En quién ocurre?",
+     "g": [
+      [
+       "En todos",
+       [
+        "estirón",
+        "granos",
+        "más sudor"
+       ]
+      ],
+      [
+       "Sobre todo en chicos",
+       [
+        "voz más grave"
+       ]
+      ],
+      [
+       "En chicas",
+       [
+        "menstruación"
+       ]
+      ]
+     ],
+     "e": "La mayoría de los cambios son comunes."
+    },
+    {
+     "t": "tf",
+     "q": "Todo el mundo empieza la pubertad a la vez.",
+     "a": false,
+     "e": "Cada cuerpo tiene su reloj."
+    },
+    {
+     "q": "¿Qué provoca los cambios?",
+     "a": "las hormonas",
+     "o": [
+      "las vitaminas",
+      "el frío"
+     ],
+     "e": "Son mensajeras que viajan por la sangre."
+    },
+    {
+     "q": "Una compañera mancha el pantalón por la regla. ¿Qué haces?",
+     "a": "ayudarla con discreción",
+     "o": [
+      "reírme",
+      "contarlo"
+     ],
+     "e": "Le puede pasar a cualquiera.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué higiene necesita ahora el cuerpo?",
+     "a": "ducha diaria y ropa limpia",
+     "o": [
+      "solo colonia",
+      "la misma de siempre"
+     ],
+     "e": "Se suda más y huele más.",
+     "wide": true
+    },
+    {
+     "q": "Hoy estás contento y al rato, triste. En la pubertad es…",
+     "a": "normal",
+     "o": [
+      "muy raro",
+      "grave"
+     ],
+     "e": "Las emociones se mueven mucho."
+    },
+    {
+     "q": "Alguien se burla de tu cuerpo. ¿Qué es verdad?",
+     "a": "todos los cuerpos valen",
+     "o": [
+      "tiene razón",
+      "hay un cuerpo perfecto"
+     ],
+     "e": "Y si se repite, cuéntalo.",
+     "wide": true
+    },
+    {
+     "q": "¿Se puede hacer deporte con la regla?",
+     "a": "sí",
+     "o": [
+      "no, nunca"
+     ],
+     "e": "Si te encuentras bien, claro."
+    },
+    {
+     "q": "Las fotos de famosos en las redes…",
+     "a": "suelen estar retocadas",
+     "o": [
+      "son siempre reales"
+     ],
+     "e": "No te compares con ellas.",
+     "wide": true
+    },
+    {
+     "q": "¿Con quién puedes hablar de esto?",
+     "a": "con alguien de confianza",
+     "o": [
+      "con nadie",
+      "con un desconocido"
+     ],
+     "e": "Familia, tutora, enfermera…"
+    }
+   ]
+  },
+  {
+   "id": "c6-sal-1",
+   "zone": "sal",
+   "title": "Etiquetas y menús",
+   "emoji": "🏷️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Leer lo que comes",
+    "emoji": "📘",
+    "text": "Una dieta sana es variada, suficiente y equilibrada.\nLos ingredientes van de más a menos cantidad: si el azúcar es el primero, es lo que más hay.\nMira siempre los datos por 100 g para comparar.\nFecha de caducidad: después no se come. Consumo preferente: pierde calidad, pero no es peligroso.",
+    "voz": "Una dieta sana es variada, suficiente y equilibrada.\nLos ingredientes van de más a menos cantidad: si el azúcar es el primero, es lo que más hay.\nMira siempre los datos por cien gramos para comparar.\nFecha de caducidad: después no se come. Consumo preferente: pierde calidad, pero no es peligroso."
+   },
+   "items": [
+    {
+     "q": "Ingredientes: azúcar, harina, cacao. ¿Qué lleva más?",
+     "a": "azúcar",
+     "o": [
+      "harina",
+      "cacao"
+     ],
+     "e": "Van de más a menos."
+    },
+    {
+     "t": "num",
+     "q": "Un refresco tiene 10 g de azúcar cada 100 ml. ¿Cuántos hay en una lata de 330 ml?",
+     "a": 33,
+     "e": "10 × 3,3.",
+     "u": "g",
+     "long": true,
+     "pic": "🥤"
+    },
+    {
+     "t": "num",
+     "q": "Un sobre de azúcar tiene 5 g. ¿Cuántos sobres son 30 g?",
+     "a": 6,
+     "e": "30 : 5."
+    },
+    {
+     "q": "Yogur caducado hace un mes. ¿Qué haces?",
+     "a": "tirarlo",
+     "o": [
+      "comerlo",
+      "congelarlo"
+     ],
+     "e": "La caducidad es por seguridad."
+    },
+    {
+     "q": "¿Cuál es el mejor desayuno?",
+     "a": "tostada con aceite, fruta y leche",
+     "o": [
+      "bollería y refresco",
+      "nada"
+     ],
+     "e": "Tiene de todo un poco.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Cada cuánto?",
+     "g": [
+      [
+       "Cada día",
+       [
+        "fruta",
+        "agua",
+        "verdura"
+       ]
+      ],
+      [
+       "De vez en cuando",
+       [
+        "bollería",
+        "refrescos",
+        "chucherías"
+       ]
+      ]
+     ],
+     "e": "Lo de cada día construye tu salud."
+    },
+    {
+     "q": "Cereales A: 25 g de azúcar por 100 g. B: 8 g. ¿Cuáles son mejores?",
+     "a": "los B",
+     "o": [
+      "los A"
+     ],
+     "e": "Llevan menos azúcar."
+    },
+    {
+     "q": "¿Qué se desaconseja a quien tiene celiaquía?",
+     "a": "el pan de trigo",
+     "o": [
+      "el arroz",
+      "el maíz"
+     ],
+     "e": "No puede tomar gluten."
+    },
+    {
+     "q": "La dieta de nuestra tierra, patrimonio de la humanidad, es la…",
+     "a": "mediterránea",
+     "o": [
+      "americana",
+      "nórdica"
+     ],
+     "e": "Aceite de oliva, legumbres, pescado, verdura."
+    },
+    {
+     "t": "tf",
+     "q": "Saltarse comidas es bueno para crecer.",
+     "a": false,
+     "e": "El cuerpo necesita energía cada día."
+    }
+   ]
+  },
+  {
+   "id": "c6-sal-2",
+   "zone": "sal",
+   "title": "Prevenir y cuidar",
+   "emoji": "💉",
+   "reading": {
+    "kind": "ficha",
+    "title": "Mejor antes que después",
+    "emoji": "📘",
+    "text": "Infecciosas: se contagian, por virus, bacterias u hongos. Gripe, varicela. No infecciosas: diabetes, alergias.\nPrevenir: vacunas, lavarse las manos, dormir, moverse, comer bien.\nLos antibióticos solo valen contra las bacterias, no contra los virus, y siempre con receta.\nLas personas mayores o enfermas necesitan apoyo y respeto."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Se contagia?",
+     "g": [
+      [
+       "Sí",
+       [
+        "gripe",
+        "varicela",
+        "piojos"
+       ]
+      ],
+      [
+       "No",
+       [
+        "diabetes",
+        "alergia",
+        "asma"
+       ]
+      ]
+     ],
+     "e": "Las infecciosas pasan de uno a otro."
+    },
+    {
+     "q": "Tienes gripe, que es un virus. ¿Sirve un antibiótico?",
+     "a": "no",
+     "o": [
+      "sí"
+     ],
+     "e": "Solo matan bacterias."
+    },
+    {
+     "q": "¿Por qué ayuda vacunarse a los demás?",
+     "a": "el virus encuentra menos personas",
+     "o": [
+      "les da energía",
+      "no les ayuda"
+     ],
+     "e": "Es la protección de grupo.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuánto hay que frotarse las manos?",
+     "a": "20 segundos",
+     "o": [
+      "2 segundos",
+      "10 minutos"
+     ],
+     "e": "Con jabón, por todas partes.",
+     "pic": "🧼"
+    },
+    {
+     "q": "Vas a toser. ¿Dónde?",
+     "a": "en el codo",
+     "o": [
+      "en la mano",
+      "al aire"
+     ],
+     "e": "La mano lo toca todo."
+    },
+    {
+     "q": "Un compañero con diabetes se pincha antes de comer. ¿Para qué?",
+     "a": "para controlar el azúcar",
+     "o": [
+      "para jugar",
+      "para dormir"
+     ],
+     "e": "Necesita insulina.",
+     "wide": true
+    },
+    {
+     "q": "Tu abuela olvida cosas y se pone nerviosa. ¿Cómo la ayudas?",
+     "a": "con paciencia y cariño",
+     "o": [
+      "riñéndola",
+      "dejándola sola"
+     ],
+     "e": "Puede ser alzhéimer.",
+     "wide": true
+    },
+    {
+     "q": "Para cuidar los dientes…",
+     "a": "cepillado y revisión al año",
+     "o": [
+      "solo chicle",
+      "cepillo una vez a la semana"
+     ],
+     "e": "Dos minutos, dos o tres veces al día.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Puedes tomar una medicina que le sobró a tu hermano.",
+     "a": false,
+     "e": "Cada medicina es para una persona y un momento."
+    },
+    {
+     "q": "¿Qué previene mejor muchas enfermedades del corazón?",
+     "a": "hacer ejercicio",
+     "o": [
+      "ver deporte",
+      "comer más sal"
+     ],
+     "e": "Una hora al día a tu edad."
+    }
+   ]
+  },
+  {
+   "id": "c6-sal-3",
+   "zone": "sal",
+   "title": "Decir no a las drogas",
+   "emoji": "🚭",
+   "reading": {
+    "kind": "ficha",
+    "title": "Decidir por ti",
+    "emoji": "📘",
+    "text": "Una droga es una sustancia que cambia cómo funciona el cerebro y puede crear adicción.\nEl alcohol y el tabaco son drogas, aunque sean legales para adultos. Los vapeadores también dañan.\nAdicción: no poder parar. También hay adicción al juego o a las pantallas.\nDecir no es de valientes."
+   },
+   "items": [
+    {
+     "q": "¿Qué es una adicción?",
+     "a": "no poder dejar algo que hace daño",
+     "o": [
+      "una afición",
+      "un castigo"
+     ],
+     "e": "Se puede salir con ayuda.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "El alcohol es una droga.",
+     "a": true,
+     "e": "Aunque se venda en tiendas a los adultos."
+    },
+    {
+     "q": "Te ofrecen un vapeador: «solo sabe a fresa». ¿Qué piensas?",
+     "a": "también daña y puede enganchar",
+     "o": [
+      "si sabe a fresa, es sano"
+     ],
+     "e": "Muchos llevan nicotina.",
+     "wide": true
+    },
+    {
+     "q": "«Si no bebes, no eres de los nuestros.» Eso es…",
+     "a": "presión de grupo",
+     "o": [
+      "amistad",
+      "un consejo"
+     ],
+     "e": "Un amigo respeta tu no.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es una buena respuesta?",
+     "a": "No, gracias, no quiero.",
+     "o": [
+      "Bueno, si insistes…"
+     ],
+     "e": "Corta y firme.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿A qué afecta más?",
+     "g": [
+      [
+       "Tabaco",
+       [
+        "pulmones",
+        "aliento"
+       ]
+      ],
+      [
+       "Alcohol",
+       [
+        "hígado",
+        "reflejos"
+       ]
+      ]
+     ],
+     "e": "Y los dos, al corazón."
+    },
+    {
+     "q": "¿Por qué el alcohol es peor a tu edad?",
+     "a": "el cerebro todavía se forma",
+     "o": [
+      "porque es caro",
+      "no es peor"
+     ],
+     "e": "Termina de crecer hacia los 25 años.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué sustancia engancha en el tabaco?",
+     "a": "la nicotina",
+     "o": [
+      "la cafeína",
+      "el oxígeno"
+     ],
+     "e": "Actúa en segundos."
+    },
+    {
+     "q": "Respirar el humo de otro…",
+     "a": "también es malo",
+     "o": [
+      "no importa"
+     ],
+     "e": "Es ser fumador pasivo."
+    },
+    {
+     "q": "Un amigo mayor tiene un problema. ¿Qué haces?",
+     "a": "contárselo a un adulto de confianza",
+     "o": [
+      "guardarle el secreto"
+     ],
+     "e": "Pedir ayuda no es chivarse.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c6-sal-4",
+   "zone": "sal",
+   "title": "Primeros auxilios",
+   "emoji": "⛑️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Proteger, avisar, socorrer",
+    "emoji": "📘",
+    "text": "Herida: agua y jabón, y una gasa limpia. Si sangra mucho, aprieta con un paño.\nSangre de la nariz: cabeza hacia delante y aprieta la nariz.\nQuemadura: agua fresca de 10 a 20 minutos. Nada de cremas ni hielo.\nAtragantamiento: que tosa; si no puede, maniobra de Heimlich.\nInconsciente que respira: de lado.",
+    "voz": "Herida: agua y jabón, y una gasa limpia. Si sangra mucho, aprieta con un paño.\nSangre de la nariz: cabeza hacia delante y aprieta la nariz.\nQuemadura: agua fresca de diez a veinte minutos. Nada de cremas ni hielo.\nAtragantamiento: que tosa; si no puede, maniobra de Heimlich.\nInconsciente que respira: de lado."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada caso con lo que haces",
+     "p": [
+      [
+       "quemadura",
+       "agua fresca"
+      ],
+      [
+       "sangre de la nariz",
+       "cabeza hacia delante"
+      ],
+      [
+       "golpe con chichón",
+       "frío con un paño"
+      ],
+      [
+       "herida pequeña",
+       "agua y jabón"
+      ]
+     ],
+     "e": "Lo sencillo, bien hecho."
+    },
+    {
+     "q": "¿Se pone pasta de dientes en una quemadura?",
+     "a": "no, nunca",
+     "o": [
+      "sí"
+     ],
+     "e": "Solo agua fresca."
+    },
+    {
+     "q": "Sangra mucho un brazo. ¿Qué haces?",
+     "a": "apretar con un paño limpio",
+     "o": [
+      "mirar",
+      "ponerlo bajo el grifo una hora"
+     ],
+     "e": "Y llamar al 112.",
+     "wide": true
+    },
+    {
+     "q": "Alguien se atraganta, pero tose fuerte. ¿Qué haces?",
+     "a": "animarle a toser",
+     "o": [
+      "darle agua",
+      "golpearle ya"
+     ],
+     "e": "La tos es lo que mejor funciona.",
+     "wide": true
+    },
+    {
+     "q": "No se despierta, pero respira. ¿Cómo lo pones?",
+     "a": "de lado",
+     "o": [
+      "de pie",
+      "sentado"
+     ],
+     "e": "Es la posición lateral de seguridad."
+    },
+    {
+     "q": "No respira. ¿Qué haces?",
+     "a": "112 y compresiones en el pecho",
+     "o": [
+      "darle agua",
+      "esperar"
+     ],
+     "e": "El 112 te guía por teléfono.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas compresiones por minuto, como mínimo?",
+     "a": 100,
+     "e": "Entre 100 y 120, en el centro del pecho."
+    },
+    {
+     "q": "Tras caerse de la bici no puede mover la espalda. ¿Lo mueves?",
+     "a": "no, aviso y lo acompaño",
+     "o": [
+      "sí, lo levanto"
+     ],
+     "e": "Moverlo puede hacer más daño.",
+     "wide": true
+    },
+    {
+     "q": "Una avispa le pica y se le hincha la cara. ¿Qué haces?",
+     "a": "llamar al 112",
+     "o": [
+      "esperar a mañana"
+     ],
+     "e": "Puede ser una alergia grave."
+    },
+    {
+     "t": "order",
+     "q": "Ordena",
+     "a": [
+      "proteger",
+      "avisar",
+      "socorrer"
+     ],
+     "e": "Recuerda: PAS."
+    }
+   ]
+  },
+  {
+   "id": "c6-tal-1",
+   "zone": "tal",
+   "title": "La densidad",
+   "emoji": "⚗️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Masa entre volumen",
+    "emoji": "📘",
+    "text": "Densidad = masa : volumen. Si 200 g ocupan 100 cm³, son 2 g por cm³.\nEl agua tiene 1 g por cm³. Lo que tiene menos, flota; lo que tiene más, se hunde.\nMasa: con la balanza. Volumen de una piedra: lo que sube el agua al meterla en la probeta.\nEl aceite flota sobre el agua.",
+    "voz": "Densidad es igual a masa : volumen. Si doscientos gramos ocupan cien centímetros cúbicos, son dos gramos por cm³.\nEl agua tiene un gramo por cm³. Lo que tiene menos, flota; lo que tiene más, se hunde.\nMasa: con la balanza. Volumen de una piedra: lo que sube el agua al meterla en la probeta.\nEl aceite flota sobre el agua."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca el líquido más denso",
+     "svg": "<svg viewBox=\"0 0 180 210\"><path d=\"M40 14V190H140V14\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"aceite\"><rect x=\"43\" y=\"40\" width=\"94\" height=\"48\" fill=\"#f7d14a\"/></g><g data-z=\"agua\"><rect x=\"43\" y=\"88\" width=\"94\" height=\"52\" fill=\"#7cc4f0\"/></g><g data-z=\"miel\"><rect x=\"43\" y=\"140\" width=\"94\" height=\"47\" fill=\"#c9771c\"/></g></svg>",
+     "a": "miel",
+     "e": "Se queda en el fondo."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el menos denso",
+     "svg": "<svg viewBox=\"0 0 180 210\"><path d=\"M40 14V190H140V14\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"aceite\"><rect x=\"43\" y=\"40\" width=\"94\" height=\"48\" fill=\"#f7d14a\"/></g><g data-z=\"agua\"><rect x=\"43\" y=\"88\" width=\"94\" height=\"52\" fill=\"#7cc4f0\"/></g><g data-z=\"miel\"><rect x=\"43\" y=\"140\" width=\"94\" height=\"47\" fill=\"#c9771c\"/></g></svg>",
+     "a": "aceite",
+     "e": "Flota arriba del todo."
+    },
+    {
+     "t": "num",
+     "q": "Una pieza de 300 g ocupa 100 cm³. ¿Cuál es su densidad?",
+     "a": 3,
+     "e": "300 : 100.",
+     "u": "g/cm³"
+    },
+    {
+     "t": "num",
+     "q": "Una madera de 40 g ocupa 80 cm³. ¿Cuál es su densidad?",
+     "a": 0.5,
+     "e": "40 : 80 = 0,5. Flota.",
+     "dec": true,
+     "u": "g/cm³"
+    },
+    {
+     "t": "num",
+     "q": "El agua sube de 50 ml a 72 ml al meter una piedra. ¿Cuántos centímetros cúbicos ocupa?",
+     "a": 22,
+     "e": "72 − 50 = 22 ml, que son 22 cm³.",
+     "u": "cm³",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Esa piedra pesa 66 g. ¿Cuál es su densidad?",
+     "a": 3,
+     "e": "66 : 22.",
+     "u": "g/cm³"
+    },
+    {
+     "t": "sort",
+     "q": "Densidad del agua: 1. ¿Flota?",
+     "g": [
+      [
+       "Flota",
+       [
+        "corcho, 0,2",
+        "hielo, 0,9"
+       ]
+      ],
+      [
+       "Se hunde",
+       [
+        "hierro, 7,9",
+        "vidrio, 2,5"
+       ]
+      ]
+     ],
+     "e": "Menos de 1, flota."
+    },
+    {
+     "q": "¿Por qué se flota mejor en el mar que en la piscina?",
+     "a": "el agua salada es más densa",
+     "o": [
+      "el mar es más grande",
+      "por las olas"
+     ],
+     "e": "En el mar Muerto casi no puedes hundirte.",
+     "wide": true
+    },
+    {
+     "q": "Dos bolas iguales de grandes, una pesa el doble. Es…",
+     "a": "el doble de densa",
+     "o": [
+      "igual de densa",
+      "menos densa"
+     ],
+     "e": "Más masa en el mismo sitio.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Un kilo de plumas pesa menos que un kilo de hierro.",
+     "a": false,
+     "e": "Los dos pesan un kilo: el de plumas ocupa más."
+    }
+   ]
+  },
+  {
+   "id": "c6-tal-2",
+   "zone": "tal",
+   "title": "Cambios de la materia",
+   "emoji": "🔥",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Sigue siendo lo mismo?",
+    "emoji": "📘",
+    "text": "Cambio físico: la sustancia es la misma. Romper, doblar, fundir, disolver.\nCambio químico: aparece una sustancia nueva. Quemar, oxidar, cocer, fermentar.\nFusión, solidificación, evaporación, condensación y sublimación, de sólido a gas.\nMezclas: se separan filtrando, evaporando, con imán o decantando."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Físico o químico?",
+     "g": [
+      [
+       "Físico",
+       [
+        "derretir hielo",
+        "romper un vaso",
+        "arrugar papel"
+       ]
+      ],
+      [
+       "Químico",
+       [
+        "quemar leña",
+        "oxidarse un clavo",
+        "hacer pan"
+       ]
+      ]
+     ],
+     "e": "¿Hay algo nuevo?"
+    },
+    {
+     "t": "match",
+     "q": "Une cada mezcla con cómo separarla",
+     "p": [
+      [
+       "arena y agua",
+       "filtrar"
+      ],
+      [
+       "agua y sal",
+       "evaporar"
+      ],
+      [
+       "hierro y arena",
+       "con un imán"
+      ],
+      [
+       "aceite y agua",
+       "decantar"
+      ]
+     ],
+     "e": "Usa la propiedad que las distingue."
+    },
+    {
+     "q": "¿Qué gas hace falta para que algo arda?",
+     "a": "oxígeno",
+     "o": [
+      "dióxido de carbono",
+      "helio"
+     ],
+     "e": "Por eso una tapa apaga la sartén."
+    },
+    {
+     "q": "De líquido a gas es…",
+     "a": "evaporación",
+     "o": [
+      "fusión",
+      "condensación"
+     ],
+     "e": "El charco se seca."
+    },
+    {
+     "q": "El espejo del baño se empaña. Es…",
+     "a": "condensación",
+     "o": [
+      "fusión",
+      "oxidación"
+     ],
+     "e": "El vapor se vuelve gotas."
+    },
+    {
+     "q": "Agua con sal es una mezcla…",
+     "a": "homogénea",
+     "o": [
+      "heterogénea"
+     ],
+     "e": "No se distinguen sus partes."
+    },
+    {
+     "q": "Una ensalada es una mezcla…",
+     "a": "heterogénea",
+     "o": [
+      "homogénea"
+     ],
+     "e": "Se ven sus partes.",
+     "pic": "🥗"
+    },
+    {
+     "q": "La leche se vuelve yogur gracias a…",
+     "a": "la fermentación",
+     "o": [
+      "la fusión",
+      "la gravedad"
+     ],
+     "e": "La hacen unas bacterias buenas."
+    },
+    {
+     "t": "num",
+     "q": "¿A cuántos grados hierve el agua a nivel del mar?",
+     "a": 100,
+     "e": "Y se hiela a 0.",
+     "u": "°C"
+    },
+    {
+     "t": "tf",
+     "q": "La masa total no cambia aunque la materia se transforme.",
+     "a": true,
+     "e": "Lo demostró Lavoisier."
+    }
+   ]
+  },
+  {
+   "id": "c6-tal-3",
+   "zone": "tal",
+   "title": "Circuitos en serie y en paralelo",
+   "emoji": "💡",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dos maneras de conectar",
+    "emoji": "📘",
+    "text": "Un circuito necesita generador, cables, interruptor y receptor.\nEn serie: una bombilla detrás de otra. Si una se funde, se apagan todas, y brillan menos.\nEn paralelo: cada una tiene su camino. Si una se funde, las demás siguen. Así está tu casa.\nConductor: deja pasar la corriente. Aislante: no."
+   },
+   "items": [
+    {
+     "q": "¿Cómo están estas bombillas?",
+     "a": "en serie",
+     "o": [
+      "en paralelo"
+     ],
+     "e": "Una detrás de otra, un solo camino.",
+     "picSvg": "<svg viewBox=\"0 0 260 150\"><path d=\"M40 40H220V120H40Z\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"95\" cy=\"40\" r=\"17\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M87 45l4-10 4 8 4-8 4 10\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"2.5\"/><circle cx=\"165\" cy=\"40\" r=\"17\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M157 45l4-10 4 8 4-8 4 10\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"2.5\"/><rect x=\"106\" y=\"106\" width=\"48\" height=\"28\" rx=\"5\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"126\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">− +</text></svg>"
+    },
+    {
+     "q": "¿Y estas?",
+     "a": "en paralelo",
+     "o": [
+      "en serie"
+     ],
+     "e": "Cada una tiene su camino.",
+     "picSvg": "<svg viewBox=\"0 0 260 190\"><path d=\"M40 30H220V160H40ZM40 92H220\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"130\" cy=\"30\" r=\"17\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M122 35l4-10 4 8 4-8 4 10\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"2.5\"/><circle cx=\"130\" cy=\"92\" r=\"17\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M122 97l4-10 4 8 4-8 4 10\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"2.5\"/><rect x=\"106\" y=\"146\" width=\"48\" height=\"28\" rx=\"5\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"166\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">− +</text></svg>"
+    },
+    {
+     "q": "En serie se funde una. ¿Qué pasa con la otra?",
+     "a": "se apaga",
+     "o": [
+      "sigue encendida"
+     ],
+     "e": "El camino se corta.",
+     "picSvg": "<svg viewBox=\"0 0 260 150\"><path d=\"M40 40H220V120H40Z\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"95\" cy=\"40\" r=\"17\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M87 45l4-10 4 8 4-8 4 10\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"2.5\"/><circle cx=\"165\" cy=\"40\" r=\"17\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M157 45l4-10 4 8 4-8 4 10\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"2.5\"/><rect x=\"106\" y=\"106\" width=\"48\" height=\"28\" rx=\"5\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"126\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">− +</text></svg>"
+    },
+    {
+     "q": "En paralelo se funde una. ¿Qué pasa con la otra?",
+     "a": "sigue encendida",
+     "o": [
+      "se apaga"
+     ],
+     "e": "Tiene su propio camino.",
+     "picSvg": "<svg viewBox=\"0 0 260 190\"><path d=\"M40 30H220V160H40ZM40 92H220\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"130\" cy=\"30\" r=\"17\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M122 35l4-10 4 8 4-8 4 10\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"2.5\"/><circle cx=\"130\" cy=\"92\" r=\"17\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M122 97l4-10 4 8 4-8 4 10\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"2.5\"/><rect x=\"106\" y=\"146\" width=\"48\" height=\"28\" rx=\"5\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"130\" y=\"166\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">− +</text></svg>"
+    },
+    {
+     "t": "sort",
+     "q": "¿Conductor o aislante?",
+     "g": [
+      [
+       "Conductor",
+       [
+        "cobre",
+        "aluminio",
+        "agua del grifo"
+       ]
+      ],
+      [
+       "Aislante",
+       [
+        "plástico",
+        "goma",
+        "madera seca"
+       ]
+      ]
+     ],
+     "e": "Los metales conducen."
+    },
+    {
+     "q": "¿Qué transforma un motor?",
+     "a": "electricidad en movimiento",
+     "o": [
+      "luz en sonido",
+      "calor en frío"
+     ],
+     "e": "Como en un ventilador.",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada pieza con su trabajo",
+     "p": [
+      [
+       "pila",
+       "da la energía"
+      ],
+      [
+       "interruptor",
+       "abre y cierra"
+      ],
+      [
+       "cable",
+       "lleva la corriente"
+      ],
+      [
+       "bombilla",
+       "da luz"
+      ]
+     ],
+     "e": "Sin una de ellas no funciona."
+    },
+    {
+     "q": "¿Qué es un electroimán?",
+     "a": "un imán que funciona con corriente",
+     "o": [
+      "un imán de juguete",
+      "una pila"
+     ],
+     "e": "Se apaga al cortar la corriente.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué haces antes de cambiar una bombilla?",
+     "a": "que un adulto corte la luz",
+     "o": [
+      "mojarme las manos",
+      "nada"
+     ],
+     "e": "La corriente de casa es peligrosa.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Un cable de cobre va cubierto de plástico para protegernos.",
+     "a": true,
+     "e": "El plástico es aislante."
+    }
+   ]
+  },
+  {
+   "id": "c6-tal-4",
+   "zone": "tal",
+   "title": "Energía para mañana",
+   "emoji": "🌞",
+   "reading": {
+    "kind": "ficha",
+    "title": "De dónde sale la luz",
+    "emoji": "📘",
+    "text": "Renovables: solar, eólica, hidráulica, mareomotriz, geotérmica y biomasa.\nNo renovables: carbón, petróleo, gas y uranio.\nQuemar combustibles suelta dióxido de carbono, que calienta el planeta.\nEficiencia: hacer lo mismo con menos. La etiqueta va de la A, la mejor, a la G."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada energía con su fuente",
+     "p": [
+      [
+       "eólica",
+       "el viento"
+      ],
+      [
+       "hidráulica",
+       "el agua"
+      ],
+      [
+       "geotérmica",
+       "el calor de la Tierra"
+      ],
+      [
+       "mareomotriz",
+       "las mareas"
+      ]
+     ],
+     "e": "Todas son renovables."
+    },
+    {
+     "t": "sort",
+     "q": "¿Renovable?",
+     "g": [
+      [
+       "Sí",
+       [
+        "solar",
+        "eólica",
+        "biomasa"
+       ]
+      ],
+      [
+       "No",
+       [
+        "carbón",
+        "gas",
+        "uranio"
+       ]
+      ]
+     ],
+     "e": "¿Se acabará?"
+    },
+    {
+     "q": "¿Qué gas calienta el planeta al quemar petróleo?",
+     "a": "dióxido de carbono",
+     "o": [
+      "oxígeno",
+      "helio"
+     ],
+     "e": "Es un gas de efecto invernadero.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué frigorífico gasta menos?",
+     "a": "el de clase A",
+     "o": [
+      "el de clase E",
+      "el de clase G"
+     ],
+     "e": "La A es la mejor."
+    },
+    {
+     "t": "num",
+     "q": "Una bombilla LED gasta 10 vatios; la antigua, 60. ¿Cuántos ahorra?",
+     "a": 50,
+     "e": "60 − 10.",
+     "u": "W",
+     "long": true
+    },
+    {
+     "q": "En Sanlúcar la Mayor, Sevilla, unas torres con espejos aprovechan…",
+     "a": "la energía solar",
+     "o": [
+      "el viento",
+      "el carbón"
+     ],
+     "e": "Los espejos concentran la luz.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué se transforma en una placa solar?",
+     "a": "luz en electricidad",
+     "o": [
+      "calor en sonido",
+      "viento en luz"
+     ],
+     "e": "Se llama fotovoltaica.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es el desarrollo sostenible?",
+     "a": "vivir bien sin dejar sin nada a los de después",
+     "o": [
+      "crecer sin parar",
+      "no usar nada"
+     ],
+     "e": "Pensar en el futuro.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "La energía ni se crea ni se destruye: se transforma.",
+     "a": true,
+     "e": "Es una ley de la física."
+    },
+    {
+     "q": "Un inconveniente del viento y el sol es que…",
+     "a": "no siempre hay",
+     "o": [
+      "son caros de respirar",
+      "contaminan mucho"
+     ],
+     "e": "Por eso hace falta guardar la energía.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "c6-tal-5",
+   "zone": "tal",
+   "title": "Máquinas y engranajes",
+   "emoji": "⚙️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Hacer más con menos fuerza",
+    "emoji": "📘",
+    "text": "Simples: palanca, polea, plano inclinado, rueda, tornillo y cuña.\nPalanca: cuanto más lejos del punto de apoyo empujas, menos fuerza haces.\nEngranajes: ruedas con dientes. Si una gira a la derecha, la de al lado gira a la izquierda. La pequeña va más rápida.\nCompuestas: unen varias."
+   },
+   "items": [
+    {
+     "q": "La rueda grande gira a la derecha. ¿Hacia dónde gira la pequeña?",
+     "a": "a la izquierda",
+     "o": [
+      "a la derecha"
+     ],
+     "e": "Dos ruedas juntas giran al revés.",
+     "picSvg": "<svg viewBox=\"0 0 260 150\"><path d=\"M135.7 72.4L146.9 73.8L146.9 82.2L135.7 83.6L134.2 91.0L144.0 96.7L140.8 104.4L129.9 101.5L125.7 107.7L132.6 116.7L126.7 122.6L117.7 115.7L111.5 119.9L114.4 130.8L106.7 134.0L101.0 124.2L93.6 125.7L92.2 136.9L83.8 136.9L82.4 125.7L75.0 124.2L69.3 134.0L61.6 130.8L64.5 119.9L58.3 115.7L49.3 122.6L43.4 116.7L50.3 107.7L46.1 101.5L35.2 104.4L32.0 96.7L41.8 91.0L40.3 83.6L29.1 82.2L29.1 73.8L40.3 72.4L41.8 65.0L32.0 59.3L35.2 51.6L46.1 54.5L50.3 48.3L43.4 39.3L49.3 33.4L58.3 40.3L64.5 36.1L61.6 25.2L69.3 22.0L75.0 31.8L82.4 30.3L83.8 19.1L92.2 19.1L93.6 30.3L101.0 31.8L106.7 22.0L114.4 25.2L111.5 36.1L117.7 40.3L126.7 33.4L132.6 39.3L125.7 48.3L129.9 54.5L140.8 51.6L144.0 59.3L134.2 65.0Z\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"78\" r=\"7\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M193.4 73.1L204.7 73.5L204.7 82.5L193.4 82.9L190.9 89.0L198.6 97.2L192.2 103.6L184.0 95.9L177.9 98.4L177.5 109.7L168.5 109.7L168.1 98.4L162.0 95.9L153.8 103.6L147.4 97.2L155.1 89.0L152.6 82.9L141.3 82.5L141.3 73.5L152.6 73.1L155.1 67.0L147.4 58.8L153.8 52.4L162.0 60.1L168.1 57.6L168.5 46.3L177.5 46.3L177.9 57.6L184.0 60.1L192.2 52.4L198.6 58.8L190.9 67.0Z\" fill=\"#5b9be8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"78\" r=\"7\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88\" y=\"112\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">16 dientes</text><text x=\"206\" y=\"126\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8 dientes</text></svg>"
+    },
+    {
+     "t": "num",
+     "q": "La grande da una vuelta. ¿Cuántas da la pequeña?",
+     "a": 2,
+     "e": "16 : 8 = 2.",
+     "picSvg": "<svg viewBox=\"0 0 260 150\"><path d=\"M135.7 72.4L146.9 73.8L146.9 82.2L135.7 83.6L134.2 91.0L144.0 96.7L140.8 104.4L129.9 101.5L125.7 107.7L132.6 116.7L126.7 122.6L117.7 115.7L111.5 119.9L114.4 130.8L106.7 134.0L101.0 124.2L93.6 125.7L92.2 136.9L83.8 136.9L82.4 125.7L75.0 124.2L69.3 134.0L61.6 130.8L64.5 119.9L58.3 115.7L49.3 122.6L43.4 116.7L50.3 107.7L46.1 101.5L35.2 104.4L32.0 96.7L41.8 91.0L40.3 83.6L29.1 82.2L29.1 73.8L40.3 72.4L41.8 65.0L32.0 59.3L35.2 51.6L46.1 54.5L50.3 48.3L43.4 39.3L49.3 33.4L58.3 40.3L64.5 36.1L61.6 25.2L69.3 22.0L75.0 31.8L82.4 30.3L83.8 19.1L92.2 19.1L93.6 30.3L101.0 31.8L106.7 22.0L114.4 25.2L111.5 36.1L117.7 40.3L126.7 33.4L132.6 39.3L125.7 48.3L129.9 54.5L140.8 51.6L144.0 59.3L134.2 65.0Z\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"78\" r=\"7\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M193.4 73.1L204.7 73.5L204.7 82.5L193.4 82.9L190.9 89.0L198.6 97.2L192.2 103.6L184.0 95.9L177.9 98.4L177.5 109.7L168.5 109.7L168.1 98.4L162.0 95.9L153.8 103.6L147.4 97.2L155.1 89.0L152.6 82.9L141.3 82.5L141.3 73.5L152.6 73.1L155.1 67.0L147.4 58.8L153.8 52.4L162.0 60.1L168.1 57.6L168.5 46.3L177.5 46.3L177.9 57.6L184.0 60.1L192.2 52.4L198.6 58.8L190.9 67.0Z\" fill=\"#5b9be8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"173\" cy=\"78\" r=\"7\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"88\" y=\"112\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">16 dientes</text><text x=\"206\" y=\"126\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">8 dientes</text></svg>"
+    },
+    {
+     "t": "sort",
+     "q": "¿Simple o compuesta?",
+     "g": [
+      [
+       "Simple",
+       [
+        "palanca",
+        "rampa",
+        "polea"
+       ]
+      ],
+      [
+       "Compuesta",
+       [
+        "bicicleta",
+        "reloj",
+        "grúa"
+       ]
+      ]
+     ],
+     "e": "Las compuestas unen varias."
+    },
+    {
+     "t": "match",
+     "q": "Une cada objeto con su máquina",
+     "p": [
+      [
+       "balancín",
+       "palanca"
+      ],
+      [
+       "rampa",
+       "plano inclinado"
+      ],
+      [
+       "hacha",
+       "cuña"
+      ],
+      [
+       "pozo con cuerda",
+       "polea"
+      ]
+     ],
+     "e": "Están por todas partes."
+    },
+    {
+     "q": "Para levantar una piedra con una barra, empujas…",
+     "a": "lejos del apoyo",
+     "o": [
+      "cerca del apoyo"
+     ],
+     "e": "Haces menos fuerza.",
+     "wide": true
+    },
+    {
+     "q": "¿Dónde está el apoyo de unas tijeras?",
+     "a": "en el tornillo",
+     "o": [
+      "en la punta",
+      "en los agujeros"
+     ],
+     "e": "Son dos palancas.",
+     "pic": "✂️"
+    },
+    {
+     "t": "num",
+     "q": "Dos amigos levantan 60 kg con dos cuerdas a partes iguales. ¿Cuántos kilos sujeta cada uno?",
+     "a": 30,
+     "e": "60 : 2.",
+     "u": "kg",
+     "long": true
+    },
+    {
+     "q": "¿Quién dijo «dadme un punto de apoyo y moveré el mundo»?",
+     "a": "Arquímedes",
+     "o": [
+      "Edison",
+      "Galileo"
+     ],
+     "e": "Un sabio griego de Siracusa.",
+     "wide": true
+    },
+    {
+     "q": "Los piñones de la bici sirven para…",
+     "a": "cambiar la fuerza y la velocidad",
+     "o": [
+      "frenar",
+      "dar luz"
+     ],
+     "e": "Son engranajes con cadena.",
+     "pic": "🚲",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Una rampa más larga necesita menos fuerza, pero más recorrido.",
+     "a": true,
+     "e": "No se gana todo a la vez."
+    }
+   ]
+  },
+  {
+   "id": "c6-tal-6",
+   "zone": "tal",
+   "title": "Un proyecto de diseño",
+   "emoji": "📐",
+   "reading": {
+    "kind": "ficha",
+    "title": "De la idea al invento",
+    "emoji": "📘",
+    "text": "1. Encuentra un problema y a quién afecta.\n2. Imagina muchas soluciones, sin descartar ninguna.\n3. Elige y dibuja con medidas.\n4. Construye un prototipo: una versión sencilla.\n5. Pruébalo, mejóralo y vuelve a probar.\n6. Cuéntalo.\nEn equipo, cada persona tiene un papel.",
+    "voz": "Primero: Encuentra un problema y a quién afecta.\nSegundo: Imagina muchas soluciones, sin descartar ninguna.\nTercero: Elige y dibuja con medidas.\nCuarto: Construye un prototipo: una versión sencilla.\nQuinto: Pruébalo, mejóralo y vuelve a probar.\nSexto: Cuéntalo.\nEn equipo, cada persona tiene un papel."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena el proyecto",
+     "a": [
+      "encontrar el problema",
+      "imaginar soluciones",
+      "hacer el prototipo",
+      "probar y mejorar"
+     ],
+     "e": "Y volver atrás si hace falta."
+    },
+    {
+     "q": "¿Qué es un prototipo?",
+     "a": "una primera versión para probar",
+     "o": [
+      "el producto de la tienda",
+      "un dibujo borrado"
+     ],
+     "e": "Puede ser de cartón.",
+     "wide": true
+    },
+    {
+     "q": "El prototipo falla. ¿Qué haces?",
+     "a": "ver por qué y cambiarlo",
+     "o": [
+      "abandonar",
+      "culpar al equipo"
+     ],
+     "e": "Fallar es parte del diseño.",
+     "wide": true
+    },
+    {
+     "q": "En la lluvia de ideas…",
+     "a": "se apuntan todas",
+     "o": [
+      "solo valen las mías",
+      "se ríe uno de las malas"
+     ],
+     "e": "Luego se elige.",
+     "wide": true
+    },
+    {
+     "q": "Para una rampa de juguete resistente, ¿qué usas?",
+     "a": "madera",
+     "o": [
+      "papel de seda",
+      "algodón"
+     ],
+     "e": "Elige el material por sus propiedades."
+    },
+    {
+     "t": "match",
+     "q": "Une cada papel con su tarea",
+     "p": [
+      [
+       "coordinar",
+       "que nadie se quede atrás"
+      ],
+      [
+       "apuntar",
+       "tomar notas"
+      ],
+      [
+       "materiales",
+       "que no falte nada"
+      ],
+      [
+       "portavoz",
+       "explicar el trabajo"
+      ]
+     ],
+     "e": "Un equipo reparte."
+    },
+    {
+     "q": "¿Qué va en el dibujo del plan?",
+     "a": "las medidas",
+     "o": [
+      "una firma bonita",
+      "nada más que color"
+     ],
+     "e": "Sin medidas no encaja."
+    },
+    {
+     "q": "Dos ideas buenas y un solo prototipo. ¿Cómo decidís?",
+     "a": "comparando ventajas y votando",
+     "o": [
+      "el que más grita",
+      "a pulso"
+     ],
+     "e": "Con razones.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué pieza de reciclaje sirve de rueda?",
+     "a": "un tapón",
+     "o": [
+      "una servilleta",
+      "un calcetín"
+     ],
+     "e": "Es redondo y duro."
+    },
+    {
+     "t": "tf",
+     "q": "Pedir opinión a quien va a usarlo mejora el diseño.",
+     "a": true,
+     "e": "Nadie conoce mejor su problema."
+    }
+   ]
+  },
+  {
+   "id": "c6-tal-7",
+   "zone": "tal",
+   "title": "Programar: bucles y condiciones",
+   "emoji": "🤖",
+   "reading": {
+    "kind": "ficha",
+    "title": "Órdenes que piensan",
+    "emoji": "📘",
+    "text": "Algoritmo: pasos en orden. Bucle: repetir. Condición: si pasa algo, haz esto; si no, lo otro.\nVariable: una caja con nombre que guarda un dato, como los puntos.\nEvento: lo que pone algo en marcha, como pulsar un botón. Sensor: da datos al robot. Actuador: se mueve o suena.\nDepurar: buscar el fallo."
+   },
+   "items": [
+    {
+     "t": "num",
+     "q": "Repite 4 veces: avanza 3 casillas. ¿Cuántas avanza?",
+     "a": 12,
+     "e": "4 × 3.",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Puntos = 10. Suma 5. Suma 5. Resta 3. ¿Cuánto vale Puntos?",
+     "a": 17,
+     "e": "10 + 5 + 5 − 3.",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Repite 3 veces: (suma 2, suma 1). Empieza en 0. ¿Cuánto da?",
+     "a": 9,
+     "e": "3 × 3.",
+     "long": true
+    },
+    {
+     "q": "«Si llueve, coge el paraguas; si no, las gafas.» Hace sol. ¿Qué coges?",
+     "a": "las gafas",
+     "o": [
+      "el paraguas",
+      "nada"
+     ],
+     "e": "La condición no se cumple.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Para dibujar un cuadrado: repite 4 veces avanza y gira… ¿cuántos grados?",
+     "a": 90,
+     "e": "360 : 4.",
+     "u": "°",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "¿Y para un hexágono, cuántos grados giras cada vez?",
+     "a": 60,
+     "e": "360 : 6.",
+     "u": "°",
+     "long": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "p": [
+      [
+       "bucle",
+       "repetir"
+      ],
+      [
+       "variable",
+       "guardar un dato"
+      ],
+      [
+       "condición",
+       "si… entonces"
+      ],
+      [
+       "evento",
+       "lo que lo pone en marcha"
+      ]
+     ],
+     "e": "Son las piezas de un programa."
+    },
+    {
+     "t": "sort",
+     "q": "¿Sensor o actuador?",
+     "g": [
+      [
+       "Sensor",
+       [
+        "de luz",
+        "de temperatura"
+       ]
+      ],
+      [
+       "Actuador",
+       [
+        "motor",
+        "altavoz"
+       ]
+      ]
+     ],
+     "e": "Uno siente y otro hace."
+    },
+    {
+     "q": "«Repite siempre: si la distancia es menor que 10 cm, para.» ¿Qué evita el robot?",
+     "a": "chocar",
+     "o": [
+      "dormirse",
+      "gastar luz"
+     ],
+     "e": "Usa un sensor de distancia.",
+     "wide": true
+    },
+    {
+     "q": "El programa no hace lo que quieres. ¿Qué haces?",
+     "a": "leerlo paso a paso",
+     "o": [
+      "borrarlo todo",
+      "golpear el ordenador"
+     ],
+     "e": "Se llama depurar.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "El orden de las instrucciones da igual.",
+     "a": false,
+     "e": "Primero el calcetín, después el zapato."
+    }
+   ]
+  }
+ ]
+}

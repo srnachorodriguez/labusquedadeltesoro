@@ -1,0 +1,3769 @@
+{
+ "id": "mates",
+ "name": "La ciudad del futuro",
+ "short": "Matemáticas",
+ "emoji": "🧮",
+ "color": "#0f8f9c",
+ "description": "Números hasta los mil millones, enteros, fracciones, porcentajes, círculos y volúmenes entre torres de cristal.",
+ "zones": [
+  {
+   "id": "num",
+   "name": "La torre de los números",
+   "emoji": "🏙️",
+   "description": "Números de nueve cifras, potencias, raíces, letras que esconden números y gráficos."
+  },
+  {
+   "id": "div",
+   "name": "El puente de los primos",
+   "emoji": "🌉",
+   "description": "Divisibilidad, factores primos, mínimo común múltiplo, máximo común divisor y gráficos."
+  },
+  {
+   "id": "ent",
+   "name": "El ascensor bajo cero",
+   "emoji": "🌡️",
+   "description": "Números negativos, coordenadas, posiciones de rectas y circunferencias, y polígonos."
+  },
+  {
+   "id": "fra",
+   "name": "La estación de las fracciones",
+   "emoji": "🚄",
+   "description": "Todas las operaciones con fracciones, porcentajes, regla de tres, escalas y la longitud de la circunferencia."
+  },
+  {
+   "id": "dec",
+   "name": "El mercado de cristal",
+   "emoji": "🛍️",
+   "description": "Decimales sin secretos, dinero y cuerpos geométricos."
+  },
+  {
+   "id": "med",
+   "name": "La plaza de las medidas",
+   "emoji": "📏",
+   "description": "Estadística, longitud, superficie, volumen y áreas de polígonos y círculos."
+  },
+  {
+   "id": "ang",
+   "name": "El observatorio de los ángulos",
+   "emoji": "🔭",
+   "description": "Grados y minutos, clases de ángulos, probabilidad, combinaciones y volúmenes."
+  }
+ ],
+ "levels": [
+  {
+   "id": "m6-num-1",
+   "zone": "num",
+   "title": "Números de nueve cifras",
+   "emoji": "🌆",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tres grupos de tres",
+    "emoji": "📘",
+    "text": "Separa las cifras de tres en tres desde la derecha: 245 300 018.\nEl primer grupo son los millones, el segundo los miles y el último, las unidades.\nSe lee: doscientos cuarenta y cinco millones trescientos mil dieciocho.\nMil millones es un 1 con nueve ceros. En España, un billón son un millón de millones.",
+    "voz": "Separa las cifras de tres en tres desde la derecha: doscientos cuarenta y cinco millones trescientos mil dieciocho.\nEl primer grupo son los millones, el segundo los miles y el último, las unidades.\nSe lee: doscientos cuarenta y cinco millones trescientos mil dieciocho.\nMil millones es un uno con nueve ceros. En España, un billón son un millón de millones."
+   },
+   "gen": [
+    {
+     "g": "grande",
+     "n": 5,
+     "min": 10000000,
+     "max": 99999999,
+     "ceros": 3
+    },
+    {
+     "g": "valor",
+     "n": 3,
+     "min": 1000000,
+     "max": 9999999
+    },
+    {
+     "g": "redondear",
+     "n": 3,
+     "to": [
+      10000,
+      100000
+     ],
+     "min": 1000000,
+     "max": 9999999
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuántos ceros tiene cien millones?",
+     "a": 8,
+     "e": "100 000 000 lleva ocho ceros."
+    },
+    {
+     "q": "¿Qué número es «treinta millones cinco mil»?",
+     "a": "30 005 000",
+     "o": [
+      "30 500 000",
+      "3 005 000"
+     ],
+     "e": "30 millones, 005 mil y 000 unidades.",
+     "wide": true
+    },
+    {
+     "q": "España tiene unos 49 000 000 de habitantes. ¿Cómo se lee?",
+     "a": "cuarenta y nueve millones",
+     "o": [
+      "cuatro millones novecientos mil",
+      "cuatrocientos noventa mil"
+     ],
+     "e": "49 y seis ceros.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Mil millones es lo mismo que un billón, en español.",
+     "a": false,
+     "e": "Un billón son un millón de millones."
+    }
+   ]
+  },
+  {
+   "id": "m6-num-2",
+   "zone": "num",
+   "title": "Números romanos hasta el 3000",
+   "emoji": "🏛️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Siete letras",
+    "emoji": "📘",
+    "text": "I = 1, V = 5, X = 10, L = 50, C = 100, D = 500 y M = 1000.\nSi una letra menor va delante, se resta: IX = 9, XL = 40, CM = 900.\nNunca se repite una letra más de tres veces, y V, L y D no se repiten.\nEl año 2027 es MMXXVII.",
+    "voz": "I es igual a uno, V es igual a cinco, X es igual a diez, L es igual a cincuenta, C es igual a cien, D es igual a quinientos y M es igual a mil.\nSi una letra menor va delante, se resta: IX es igual a nueve, XL es igual a cuarenta, CM es igual a novecientos.\nNunca se repite una letra más de tres veces, y V, L y D no se repiten.\nEl año dos mil veintisiete es MMXXVII."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada número romano con su valor",
+     "p": [
+      [
+       "D",
+       "500"
+      ],
+      [
+       "CM",
+       "900"
+      ],
+      [
+       "XL",
+       "40"
+      ],
+      [
+       "MC",
+       "1100"
+      ]
+     ],
+     "e": "Si la menor va delante, se resta."
+    },
+    {
+     "t": "num",
+     "q": "¿Qué año es MDCCCXII?",
+     "a": 1812,
+     "e": "M = 1000, DCCC = 800, XII = 12."
+    },
+    {
+     "t": "num",
+     "q": "¿Qué año es MCMXCIX?",
+     "a": 1999,
+     "e": "M = 1000, CM = 900, XC = 90, IX = 9."
+    },
+    {
+     "q": "¿Cómo se escribe 2030?",
+     "a": "MMXXX",
+     "o": [
+      "MMIII",
+      "MMCCC"
+     ],
+     "e": "MM = 2000 y XXX = 30."
+    },
+    {
+     "q": "¿Cómo se escribe 444?",
+     "a": "CDXLIV",
+     "o": [
+      "CCCCXLIV",
+      "CDXXXXIV"
+     ],
+     "e": "CD = 400, XL = 40, IV = 4."
+    },
+    {
+     "q": "¿Cuál está mal escrito?",
+     "a": "VV",
+     "o": [
+      "XX",
+      "CC"
+     ],
+     "e": "La V no se repite: 10 es X."
+    },
+    {
+     "t": "num",
+     "q": "¿Qué siglo es el XIX?",
+     "a": 19,
+     "e": "X = 10 y IX = 9."
+    },
+    {
+     "q": "El año 1978 está en el siglo…",
+     "a": "XX",
+     "o": [
+      "XIX",
+      "XXI"
+     ],
+     "e": "El siglo XX va de 1901 a 2000."
+    },
+    {
+     "t": "order",
+     "q": "Ordena de menor a mayor",
+     "a": [
+      "XLIX",
+      "LXV",
+      "CX",
+      "DL"
+     ],
+     "e": "49, 65, 110 y 550."
+    },
+    {
+     "t": "tf",
+     "q": "MIM es la forma correcta de escribir 1999.",
+     "a": false,
+     "e": "La I solo se resta a V y a X. Es MCMXCIX."
+    }
+   ]
+  },
+  {
+   "id": "m6-num-3",
+   "zone": "num",
+   "title": "Operaciones combinadas largas",
+   "emoji": "🥇",
+   "reading": {
+    "kind": "ficha",
+    "title": "El orden, otra vez",
+    "emoji": "📘",
+    "text": "1. Paréntesis.\n2. Potencias y raíces.\n3. Multiplicaciones y divisiones, de izquierda a derecha.\n4. Sumas y restas, de izquierda a derecha.\n(4 + 2)² − 5 × 3: 6² es 36 y 5 × 3 es 15. Son 21.",
+    "voz": "Primero: Paréntesis.\nSegundo: Potencias y raíces.\nTercero: Multiplicaciones y divisiones, de izquierda a derecha.\nCuarto: Sumas y restas, de izquierda a derecha.\n(cuatro más dos) al cuadrado menos cinco por tres: seis al cuadrado es treinta y seis y cinco por tres es quince. Son veintiuno."
+   },
+   "gen": [
+    {
+     "g": "combinadas6",
+     "n": 9
+    }
+   ],
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena lo que se hace primero",
+     "a": [
+      "paréntesis",
+      "potencias",
+      "multiplicar",
+      "sumar"
+     ],
+     "e": "Es siempre el mismo orden."
+    },
+    {
+     "q": "En 40 − 3² × 2, ¿qué haces primero?",
+     "a": "3²",
+     "o": [
+      "40 − 3",
+      "9 × 2"
+     ],
+     "e": "La potencia va antes."
+    },
+    {
+     "t": "tf",
+     "q": "3 + 2² y (3 + 2)² dan lo mismo.",
+     "a": false,
+     "e": "7 y 25."
+    },
+    {
+     "q": "¿Dónde va el paréntesis para que 8 − 3 × 2 dé 10?",
+     "a": "(8 − 3) × 2",
+     "o": [
+      "8 − (3 × 2)",
+      "no se puede"
+     ],
+     "e": "5 × 2 = 10.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "m6-num-4",
+   "zone": "num",
+   "title": "Potencias",
+   "emoji": "⚡",
+   "reading": {
+    "kind": "ficha",
+    "title": "Base y exponente",
+    "emoji": "📘",
+    "text": "2⁵ = 2 × 2 × 2 × 2 × 2 = 32. Se lee dos elevado a cinco.\nLa base es el número que se repite y el exponente, las veces que se repite.\nTodo número elevado a 1 es él mismo. El 1 elevado a cualquier número es 1.",
+    "voz": "Dos elevado a cinco es igual a dos por dos por dos por dos por dos es igual a treinta y dos. Se lee dos elevado a cinco.\nLa base es el número que se repite y el exponente, las veces que se repite.\nTodo número elevado a uno es él mismo. El uno elevado a cualquier número es uno."
+   },
+   "gen": [
+    {
+     "g": "potencias",
+     "n": 9,
+     "kinds": [
+      "exp"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "En 7⁴, ¿cuál es la base?",
+     "a": "7",
+     "o": [
+      "4",
+      "28"
+     ],
+     "e": "El 4 es el exponente."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuánto es 9¹?",
+     "a": 9,
+     "e": "Se escribe una sola vez."
+    },
+    {
+     "t": "tf",
+     "q": "2³ y 3² valen lo mismo.",
+     "a": false,
+     "e": "8 y 9."
+    },
+    {
+     "t": "num",
+     "q": "Una célula se divide en 2 cada hora. Si empieza una, ¿cuántas hay tras 5 horas?",
+     "a": 32,
+     "e": "2⁵ = 32.",
+     "long": true,
+     "pic": "🔬"
+    }
+   ]
+  },
+  {
+   "id": "m6-num-5",
+   "zone": "num",
+   "title": "Potencias de 10",
+   "emoji": "🔟",
+   "reading": {
+    "kind": "ficha",
+    "title": "Un 1 y tantos ceros",
+    "emoji": "📘",
+    "text": "10³ = 1000. El exponente dice cuántos ceros lleva.\nCualquier número se puede escribir con potencias de 10:\n40 507 = 4 × 10⁴ + 5 × 10² + 7.\nEsa forma se llama expresión polinómica.",
+    "vozTitulo": "Un uno y tantos ceros",
+    "voz": "Diez al cubo es igual a mil. El exponente dice cuántos ceros lleva.\nCualquier número se puede escribir con potencias de diez:\nCuarenta mil quinientos siete es igual a cuatro por diez elevado a cuatro más cinco por diez al cuadrado más siete.\nEsa forma se llama expresión polinómica."
+   },
+   "gen": [
+    {
+     "g": "potencias",
+     "n": 4,
+     "kinds": [
+      "diez"
+     ]
+    },
+    {
+     "g": "potencias",
+     "n": 6,
+     "kinds": [
+      "poli"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "La distancia al Sol es de unos 150 millones de kilómetros. ¿Cómo se escribe?",
+     "a": "15 × 10⁷",
+     "o": [
+      "15 × 10⁵",
+      "15 × 10⁹"
+     ],
+     "e": "15 y siete ceros: 150 000 000.",
+     "pic": "☀️"
+    },
+    {
+     "t": "match",
+     "q": "Une cada potencia con su nombre",
+     "p": [
+      [
+       "10²",
+       "cien"
+      ],
+      [
+       "10³",
+       "mil"
+      ],
+      [
+       "10⁶",
+       "un millón"
+      ],
+      [
+       "10⁴",
+       "diez mil"
+      ]
+     ],
+     "e": "Cuenta los ceros."
+    }
+   ]
+  },
+  {
+   "id": "m6-num-6",
+   "zone": "num",
+   "title": "La raíz cuadrada",
+   "emoji": "🌱",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo contrario del cuadrado",
+    "emoji": "📘",
+    "text": "√36 = 6, porque 6 × 6 = 36.\nEs el lado de un cuadrado que tiene 36 cuadraditos.\nSi no es exacta, se busca entre qué números está: √40 está entre 6 y 7, porque 36 < 40 < 49.",
+    "voz": "Raíz de treinta y seis es igual a seis, porque seis por seis es igual a treinta y seis.\nEs el lado de un cuadrado que tiene treinta y seis cuadraditos.\nSi no es exacta, se busca entre qué números está: raíz de cuarenta está entre seis y siete, porque treinta y seis es menor que cuarenta es menor que cuarenta y nueve."
+   },
+   "gen": [
+    {
+     "g": "potencias",
+     "n": 6,
+     "kinds": [
+      "raiz"
+     ]
+    },
+    {
+     "g": "potencias",
+     "n": 4,
+     "kinds": [
+      "entre"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "Un patio cuadrado tiene 81 baldosas. ¿Cuántas hay en cada lado?",
+     "a": 9,
+     "e": "√81 = 9.",
+     "long": true,
+     "picSvg": "<svg viewBox=\"0 0 110 110\"><rect x=\"4\" y=\"4\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"38\" y=\"4\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"72\" y=\"4\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"4\" y=\"38\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"38\" y=\"38\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"72\" y=\"38\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"4\" y=\"72\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"38\" y=\"72\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"72\" y=\"72\" width=\"34\" height=\"34\" fill=\"#f5b544\" stroke=\"#1b2a38\" stroke-width=\"3\"/></svg>"
+    },
+    {
+     "t": "match",
+     "q": "Une cada raíz con su valor",
+     "p": [
+      [
+       "√4",
+       "2"
+      ],
+      [
+       "√49",
+       "7"
+      ],
+      [
+       "√64",
+       "8"
+      ],
+      [
+       "√1",
+       "1"
+      ]
+     ],
+     "e": "Multiplica cada número por sí mismo."
+    },
+    {
+     "t": "tf",
+     "q": "La raíz cuadrada de 16 es 8.",
+     "a": false,
+     "e": "8 es la mitad. La raíz es 4."
+    }
+   ]
+  },
+  {
+   "id": "m6-num-7",
+   "zone": "num",
+   "title": "El valor de la letra",
+   "emoji": "🔎",
+   "reading": {
+    "kind": "ficha",
+    "title": "Una letra que esconde un número",
+    "emoji": "📘",
+    "text": "En x + 7 = 15, la x es un número que no sabemos.\nPara encontrarlo, haz la operación contraria: 15 − 7 = 8.\nSi hay dos pasos, deshazlos al revés: en 3 × x + 2 = 17, primero 17 − 2 = 15 y luego 15 : 3 = 5.\nComprueba siempre: 3 × 5 + 2 = 17.",
+    "voz": "En x más siete es igual a quince, la x es un número que no sabemos.\nPara encontrarlo, haz la operación contraria: quince menos siete es igual a ocho.\nSi hay dos pasos, deshazlos al revés: en tres por x más dos es igual a diecisiete, primero diecisiete menos dos es igual a quince y luego quince entre tres es igual a cinco.\nComprueba siempre: tres por cinco más dos es igual a diecisiete."
+   },
+   "gen": [
+    {
+     "g": "letra",
+     "n": 9
+    }
+   ],
+   "items": [
+    {
+     "q": "El doble de un número, ¿cómo se escribe?",
+     "a": "2 × n",
+     "o": [
+      "n + 2",
+      "n : 2"
+     ],
+     "e": "Dos veces n."
+    },
+    {
+     "q": "Un número menos cinco, ¿cómo se escribe?",
+     "a": "n − 5",
+     "o": [
+      "5 − n",
+      "5 × n"
+     ],
+     "e": "Al número se le quitan 5."
+    },
+    {
+     "q": "¿Qué número cumple n < 5 y n > 3?",
+     "a": "4",
+     "o": [
+      "3",
+      "5"
+     ],
+     "e": "Mayor que 3 y menor que 5."
+    },
+    {
+     "t": "num",
+     "q": "Tres amigos tienen la misma edad y suman 33 años. ¿Cuántos tiene cada uno?",
+     "a": 11,
+     "e": "3 × n = 33, n = 11.",
+     "long": true
+    }
+   ]
+  },
+  {
+   "id": "m6-num-8",
+   "zone": "num",
+   "title": "Series y códigos",
+   "emoji": "🔐",
+   "reading": {
+    "kind": "ficha",
+    "title": "Busca la regla",
+    "emoji": "📘",
+    "text": "Una serie puede sumar, restar, multiplicar o dividir siempre lo mismo.\nO sumar cada vez uno más: 1, 2, 4, 7, 11.\nO formar cuadrados: 1, 4, 9, 16, 25.\nPara descifrar un código, busca qué se ha hecho con cada número o letra.",
+    "voz": "Una serie puede sumar, restar, multiplicar o dividir siempre lo mismo.\nO sumar cada vez uno más: uno, dos, cuatro, siete, once.\nO formar cuadrados: uno, cuatro, nueve, dieciséis, veinticinco.\nPara descifrar un código, busca qué se ha hecho con cada número o letra."
+   },
+   "gen": [
+    {
+     "g": "serie",
+     "n": 7
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "1, 4, 9, 16, 25… ¿Qué número sigue?",
+     "a": 36,
+     "e": "Son cuadrados: 6 × 6 = 36."
+    },
+    {
+     "t": "num",
+     "q": "1, 1, 2, 3, 5, 8… ¿Qué número sigue?",
+     "a": 13,
+     "e": "Cada uno es la suma de los dos anteriores."
+    },
+    {
+     "t": "num",
+     "q": "160, 80, 40, 20… ¿Qué número sigue?",
+     "a": 10,
+     "e": "Cada vez, la mitad."
+    },
+    {
+     "q": "Si A = 1, B = 2 y C = 3, ¿qué palabra es 3-1-2-1?",
+     "a": "CABA",
+     "o": [
+      "BACA",
+      "ACAB"
+     ],
+     "e": "3 es C, 1 es A, 2 es B."
+    },
+    {
+     "t": "num",
+     "q": "Una mesa tiene 4 sillas; dos mesas juntas, 6; tres, 8. ¿Cuántas sillas hay con 10 mesas?",
+     "a": 22,
+     "e": "Dos por mesa y dos en las puntas: 2 × 10 + 2.",
+     "long": true
+    }
+   ]
+  },
+  {
+   "id": "m6-num-9",
+   "zone": "num",
+   "title": "Gráficos de líneas",
+   "emoji": "📈",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cómo cambia algo con el tiempo",
+    "emoji": "📘",
+    "text": "Abajo va el tiempo. A la izquierda, la cantidad.\nSi la línea sube, aumenta; si baja, disminuye; si va recta, no cambia.\nCon dos líneas en el mismo gráfico se comparan dos cosas: mira la leyenda para saber cuál es cada una."
+   },
+   "gen": [
+    {
+     "g": "datos",
+     "n": 7,
+     "tipo": "lineas"
+    }
+   ],
+   "items": [
+    {
+     "q": "¿En qué mes vendieron lo mismo las dos tiendas?",
+     "a": "marzo",
+     "o": [
+      "enero",
+      "mayo"
+     ],
+     "e": "Las dos líneas se cruzan en marzo.",
+     "picSvg": "<svg viewBox=\"0 0 300 178\"><path d=\"M34 150H292\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"28\" y=\"155\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">0</text><path d=\"M34 128H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"133\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">10</text><path d=\"M34 107H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"112\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">20</text><path d=\"M34 85H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"90\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">30</text><path d=\"M34 63H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"68\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">40</text><path d=\"M34 42H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"47\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">50</text><path d=\"M34 20H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"25\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">60</text><path d=\"M58 128.3L112 106.7L166 85.0L220 63.3L274 41.7\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"128.3\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"112\" cy=\"106.7\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"166\" cy=\"85.0\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"220\" cy=\"63.3\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"274\" cy=\"41.7\" r=\"5.5\" fill=\"#1f6fd1\"/><path d=\"M58 41.7L112 63.3L166 85.0L220 95.8L274 106.7\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"41.7\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"112\" cy=\"63.3\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"166\" cy=\"85.0\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"220\" cy=\"95.8\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"274\" cy=\"106.7\" r=\"5.5\" fill=\"#d92626\"/><text x=\"58\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">E</text><text x=\"112\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">F</text><text x=\"166\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">M</text><text x=\"220\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text><text x=\"274\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">M</text></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué tienda vende más en mayo?",
+     "a": "la azul",
+     "o": [
+      "la roja"
+     ],
+     "e": "Su línea está más arriba.",
+     "picSvg": "<svg viewBox=\"0 0 300 178\"><path d=\"M34 150H292\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"28\" y=\"155\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">0</text><path d=\"M34 128H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"133\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">10</text><path d=\"M34 107H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"112\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">20</text><path d=\"M34 85H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"90\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">30</text><path d=\"M34 63H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"68\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">40</text><path d=\"M34 42H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"47\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">50</text><path d=\"M34 20H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"25\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">60</text><path d=\"M58 128.3L112 106.7L166 85.0L220 63.3L274 41.7\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"128.3\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"112\" cy=\"106.7\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"166\" cy=\"85.0\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"220\" cy=\"63.3\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"274\" cy=\"41.7\" r=\"5.5\" fill=\"#1f6fd1\"/><path d=\"M58 41.7L112 63.3L166 85.0L220 95.8L274 106.7\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"41.7\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"112\" cy=\"63.3\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"166\" cy=\"85.0\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"220\" cy=\"95.8\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"274\" cy=\"106.7\" r=\"5.5\" fill=\"#d92626\"/><text x=\"58\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">E</text><text x=\"112\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">F</text><text x=\"166\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">M</text><text x=\"220\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text><text x=\"274\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">M</text></svg>",
+     "ancho": true
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas ventas más tiene la azul que la roja en mayo?",
+     "a": 30,
+     "e": "50 − 20 = 30.",
+     "picSvg": "<svg viewBox=\"0 0 300 178\"><path d=\"M34 150H292\" stroke=\"#1b2a38\" stroke-width=\"3\"/><text x=\"28\" y=\"155\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">0</text><path d=\"M34 128H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"133\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">10</text><path d=\"M34 107H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"112\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">20</text><path d=\"M34 85H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"90\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">30</text><path d=\"M34 63H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"68\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">40</text><path d=\"M34 42H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"47\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">50</text><path d=\"M34 20H292\" stroke=\"#d9ceb0\" stroke-width=\"1.5\"/><text x=\"28\" y=\"25\" font-size=\"13\" font-weight=\"700\" text-anchor=\"end\" fill=\"#1b2a38\">60</text><path d=\"M58 128.3L112 106.7L166 85.0L220 63.3L274 41.7\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"128.3\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"112\" cy=\"106.7\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"166\" cy=\"85.0\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"220\" cy=\"63.3\" r=\"5.5\" fill=\"#1f6fd1\"/><circle cx=\"274\" cy=\"41.7\" r=\"5.5\" fill=\"#1f6fd1\"/><path d=\"M58 41.7L112 63.3L166 85.0L220 95.8L274 106.7\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"58\" cy=\"41.7\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"112\" cy=\"63.3\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"166\" cy=\"85.0\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"220\" cy=\"95.8\" r=\"5.5\" fill=\"#d92626\"/><circle cx=\"274\" cy=\"106.7\" r=\"5.5\" fill=\"#d92626\"/><text x=\"58\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">E</text><text x=\"112\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">F</text><text x=\"166\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">M</text><text x=\"220\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text><text x=\"274\" y=\"172\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">M</text></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué gráfico va mejor para ver cómo crece una planta?",
+     "a": "de líneas",
+     "o": [
+      "de sectores"
+     ],
+     "e": "Cambia con el tiempo."
+    },
+    {
+     "t": "tf",
+     "q": "Si la línea es horizontal, la cantidad no cambia.",
+     "a": true,
+     "e": "Ni sube ni baja."
+    }
+   ]
+  },
+  {
+   "id": "m6-num-10",
+   "zone": "num",
+   "title": "Circunferencia y círculo",
+   "emoji": "⭕",
+   "reading": {
+    "kind": "ficha",
+    "title": "La línea y lo de dentro",
+    "emoji": "📘",
+    "text": "La circunferencia es la línea. El círculo es todo lo de dentro.\nRadio: del centro al borde. Diámetro: de borde a borde por el centro, dos radios.\nCuerda: une dos puntos del borde. Arco: un trozo de la línea.\nSector: un trozo de pizza. Corona: un anillo. Segmento: lo que corta una cuerda. Semicírculo: medio."
+   },
+   "gen": [
+    {
+     "g": "circulo",
+     "n": 5,
+     "kinds": [
+      "diametro"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca el radio",
+     "svg": "<svg viewBox=\"0 0 220 190\"><circle cx=\"110\" cy=\"95\" r=\"76\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><g data-z=\"diámetro\"><path d=\"M34 95H186\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M34 95H186\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"cuerda\"><path d=\"M58 39H162\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M58 39H162\" fill=\"none\" stroke=\"#2f9e44\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"radio\"><path d=\"M110 95L148 161\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M110 95L148 161\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"arco\"><path d=\"M56 149A76 76 0 0 1 35 105\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M56 149A76 76 0 0 1 35 105\" fill=\"none\" stroke=\"#8e44ad\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><circle data-z=\"centro\" cx=\"110\" cy=\"95\" r=\"12\" fill=\"#f5a623\" stroke=\"#1b2a38\" stroke-width=\"3\"/></svg>",
+     "a": "radio",
+     "e": "Va del centro al borde."
+    },
+    {
+     "t": "tap",
+     "q": "Toca la cuerda",
+     "svg": "<svg viewBox=\"0 0 220 190\"><circle cx=\"110\" cy=\"95\" r=\"76\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><g data-z=\"diámetro\"><path d=\"M34 95H186\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M34 95H186\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"cuerda\"><path d=\"M58 39H162\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M58 39H162\" fill=\"none\" stroke=\"#2f9e44\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"radio\"><path d=\"M110 95L148 161\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M110 95L148 161\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"arco\"><path d=\"M56 149A76 76 0 0 1 35 105\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M56 149A76 76 0 0 1 35 105\" fill=\"none\" stroke=\"#8e44ad\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><circle data-z=\"centro\" cx=\"110\" cy=\"95\" r=\"12\" fill=\"#f5a623\" stroke=\"#1b2a38\" stroke-width=\"3\"/></svg>",
+     "a": "cuerda",
+     "e": "Une dos puntos del borde sin pasar por el centro."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el arco",
+     "svg": "<svg viewBox=\"0 0 220 190\"><circle cx=\"110\" cy=\"95\" r=\"76\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><g data-z=\"diámetro\"><path d=\"M34 95H186\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M34 95H186\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"cuerda\"><path d=\"M58 39H162\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M58 39H162\" fill=\"none\" stroke=\"#2f9e44\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"radio\"><path d=\"M110 95L148 161\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M110 95L148 161\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><g data-z=\"arco\"><path d=\"M56 149A76 76 0 0 1 35 105\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\".01\" stroke-width=\"24\"/><path d=\"M56 149A76 76 0 0 1 35 105\" fill=\"none\" stroke=\"#8e44ad\" stroke-width=\"7\" stroke-linecap=\"round\"/></g><circle data-z=\"centro\" cx=\"110\" cy=\"95\" r=\"12\" fill=\"#f5a623\" stroke=\"#1b2a38\" stroke-width=\"3\"/></svg>",
+     "a": "arco",
+     "e": "Es un trozo de la línea."
+    },
+    {
+     "q": "¿Qué figura circular está coloreada?",
+     "a": "sector",
+     "o": [
+      "corona",
+      "semicírculo"
+     ],
+     "e": "Es la parte que hay entre dos radios.",
+     "picSvg": "<svg viewBox=\"0 0 220 190\"><circle cx=\"110\" cy=\"95\" r=\"76\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M110 95L136.0 23.6A76 76 0 0 1 184.8 108.2Z\" fill=\"#f5a623\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué figura circular está coloreada?",
+     "a": "corona",
+     "o": [
+      "sector",
+      "segmento"
+     ],
+     "e": "Es la parte que hay entre dos círculos con el mismo centro.",
+     "picSvg": "<svg viewBox=\"0 0 220 190\"><circle cx=\"110\" cy=\"95\" r=\"76\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path fill-rule=\"evenodd\" d=\"M110 19a76 76 0 1 0 .1 0ZM110 55a40 40 0 1 1 -.1 0Z\" fill=\"#f5a623\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué figura circular está coloreada?",
+     "a": "segmento",
+     "o": [
+      "sector",
+      "corona"
+     ],
+     "e": "Es la parte que corta una cuerda.",
+     "picSvg": "<svg viewBox=\"0 0 220 190\"><circle cx=\"110\" cy=\"95\" r=\"76\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M44.2 57.0A76 76 0 0 1 175.8 57.0Z\" fill=\"#f5a623\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué figura circular está coloreada?",
+     "a": "semicírculo",
+     "o": [
+      "sector",
+      "corona"
+     ],
+     "e": "Es medio círculo.",
+     "picSvg": "<svg viewBox=\"0 0 220 190\"><circle cx=\"110\" cy=\"95\" r=\"76\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><path d=\"M34 95A76 76 0 0 1 186 95Z\" fill=\"#f5a623\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    }
+   ]
+  },
+  {
+   "id": "m6-num-11",
+   "zone": "num",
+   "title": "Cómo resolver un problema",
+   "emoji": "🧠",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuatro pasos",
+    "emoji": "📘",
+    "text": "1. Comprende: ¿qué me piden y qué datos tengo?\n2. Haz un plan: un dibujo, una tabla o probar con números más pequeños.\n3. Calcula paso a paso.\n4. Comprueba: ¿la respuesta tiene sentido?",
+    "voz": "Primero: Comprende: ¿qué me piden y qué datos tengo?\nSegundo: Haz un plan: un dibujo, una tabla o probar con números más pequeños.\nTercero: Calcula paso a paso.\nCuarto: Comprueba: ¿la respuesta tiene sentido?"
+   },
+   "gen": [
+    {
+     "g": "problem",
+     "n": 6,
+     "templates": [
+      {
+       "q": "Un cine tiene {a} filas de {b} butacas. Hay {c} vacías. ¿Cuántas personas hay?",
+       "pic": "🎬",
+       "v": {
+        "a": [
+         8,
+         20
+        ],
+        "b": [
+         12,
+         25
+        ],
+        "c": [
+         5,
+         60
+        ]
+       },
+       "r": "a*b-c",
+       "e": "{a} × {b} y se restan {c}: {r}."
+      },
+      {
+       "q": "Compro {a} cuadernos a {b} € y pago con 50 €. ¿Cuántos euros me devuelven?",
+       "pic": "📒",
+       "v": {
+        "a": [
+         3,
+         8
+        ],
+        "b": [
+         2,
+         6
+        ]
+       },
+       "r": "50-a*b",
+       "e": "{a} × {b}, y 50 menos eso: {r} €."
+      },
+      {
+       "q": "Una excursión cuesta {a} €. La clase pone {b} € y el resto lo pagan {c} alumnos a partes iguales. ¿Cuántos euros paga cada uno?",
+       "pic": "🚌",
+       "v": {
+        "a": [
+         200,
+         400
+        ],
+        "b": [
+         50,
+         150
+        ],
+        "c": [
+         20,
+         25
+        ]
+       },
+       "r": "(a-b)/c",
+       "e": "{a} − {b}, y se divide entre {c}: {r} €."
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los pasos",
+     "a": [
+      "comprender",
+      "planear",
+      "calcular",
+      "comprobar"
+     ],
+     "e": "Comprobar va siempre al final."
+    },
+    {
+     "q": "120 personas van en autobuses de 50. ¿Cuántos hacen falta?",
+     "a": "3",
+     "o": [
+      "2",
+      "2,4"
+     ],
+     "e": "Con dos solo caben 100. No hay medios autobuses.",
+     "pic": "🚌"
+    },
+    {
+     "q": "Un libro de 12 € pesa 300 g. ¿Cuánto cuestan 4? ¿Qué dato sobra?",
+     "a": "300 g",
+     "o": [
+      "12 €",
+      "4"
+     ],
+     "e": "El peso no hace falta."
+    },
+    {
+     "t": "num",
+     "q": "En un corral hay gallinas y conejos: 5 cabezas y 14 patas. ¿Cuántos conejos hay?",
+     "a": 2,
+     "e": "2 conejos son 8 patas y 3 gallinas, 6. Total, 14.",
+     "long": true,
+     "pic": "🐇"
+    },
+    {
+     "t": "num",
+     "q": "Un caracol sube 3 m de día y baja 2 m de noche. ¿Qué día llega arriba de un muro de 5 m?",
+     "a": 3,
+     "e": "Día 1: 3. Día 2: 4. Día 3: 5.",
+     "long": true,
+     "pic": "🐌"
+    },
+    {
+     "t": "num",
+     "q": "6 amigos se dan la mano, todos con todos una vez. ¿Cuántos saludos hay?",
+     "a": 15,
+     "e": "5 + 4 + 3 + 2 + 1 = 15.",
+     "long": true,
+     "pic": "🤝"
+    },
+    {
+     "t": "num",
+     "q": "Para cortar un listón en 5 trozos, ¿cuántos cortes haces?",
+     "a": 4,
+     "e": "Siempre un corte menos que trozos.",
+     "pic": "✂️"
+    }
+   ]
+  },
+  {
+   "id": "m6-div-1",
+   "zone": "div",
+   "title": "Reglas para dividir justo",
+   "emoji": "🔗",
+   "reading": {
+    "kind": "ficha",
+    "title": "Sin hacer la división",
+    "emoji": "📘",
+    "text": "Entre 2: acaba en par. Entre 5: en 0 o 5. Entre 10: en 0.\nEntre 3: sus cifras suman un múltiplo de 3. Entre 9: suman un múltiplo de 9.\nEntre 4: sus dos últimas cifras son múltiplo de 4.\nEntre 6: es par y también múltiplo de 3.\nEntre 11: en 253, 2 + 3 − 5 = 0. Tiene que dar 0 u 11.",
+    "voz": "Entre dos: acaba en par. Entre cinco: en cero o cinco. Entre diez: en cero.\nEntre tres: sus cifras suman un múltiplo de tres. Entre nueve: suman un múltiplo de nueve.\nEntre cuatro: sus dos últimas cifras son múltiplo de cuatro.\nEntre seis: es par y también múltiplo de tres.\nEntre once: en doscientos cincuenta y tres, dos más tres menos cinco es igual a cero. Tiene que dar cero u once."
+   },
+   "gen": [
+    {
+     "g": "divisible",
+     "n": 7,
+     "kinds": [
+      "regla"
+     ]
+    },
+    {
+     "g": "divisible",
+     "n": 3,
+     "kinds": [
+      "divisores"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Múltiplo de 4 o de 9?",
+     "g": [
+      [
+       "De 4",
+       [
+        "116",
+        "320",
+        "512"
+       ]
+      ],
+      [
+       "De 9",
+       [
+        "333",
+        "171",
+        "117"
+       ]
+      ]
+     ],
+     "e": "Mira las dos últimas cifras o suma todas."
+    },
+    {
+     "t": "num",
+     "q": "¿Qué cifra falta para que 52? sea múltiplo de 9?",
+     "a": 2,
+     "e": "5 + 2 + 2 = 9.",
+     "show": "5 2 ?"
+    },
+    {
+     "t": "tf",
+     "q": "Todo múltiplo de 9 es múltiplo de 3.",
+     "a": true,
+     "e": "9 es 3 × 3."
+    }
+   ]
+  },
+  {
+   "id": "m6-div-2",
+   "zone": "div",
+   "title": "Descomponer en factores primos",
+   "emoji": "🌳",
+   "reading": {
+    "kind": "ficha",
+    "title": "Las piezas de cada número",
+    "emoji": "📘",
+    "text": "Todo número compuesto es una multiplicación de primos.\nDivide entre el primo más pequeño que puedas, y sigue con lo que sale:\n60 : 2 = 30, 30 : 2 = 15, 15 : 3 = 5, 5 : 5 = 1.\nPor eso 60 = 2² × 3 × 5.",
+    "voz": "Todo número compuesto es una multiplicación de primos.\nDivide entre el primo más pequeño que puedas, y sigue con lo que sale:\nSesenta entre dos es igual a treinta, treinta entre dos es igual a quince, quince entre tres es igual a cinco, cinco entre cinco es igual a uno.\nPor eso sesenta es igual a dos al cuadrado por tres por cinco."
+   },
+   "gen": [
+    {
+     "g": "divisible",
+     "n": 7,
+     "kinds": [
+      "factor"
+     ]
+    },
+    {
+     "g": "primo",
+     "n": 2
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Qué número es 2³ × 3?",
+     "a": 24,
+     "e": "8 × 3 = 24."
+    },
+    {
+     "t": "num",
+     "q": "¿Qué número es 2 × 3 × 7?",
+     "a": 42,
+     "e": "6 × 7 = 42."
+    },
+    {
+     "t": "sort",
+     "q": "¿Primo o compuesto?",
+     "g": [
+      [
+       "Primo",
+       [
+        "31",
+        "43",
+        "53"
+       ]
+      ],
+      [
+       "Compuesto",
+       [
+        "51",
+        "57",
+        "49"
+       ]
+      ]
+     ],
+     "e": "51 = 3 × 17, 57 = 3 × 19, 49 = 7 × 7."
+    },
+    {
+     "t": "tf",
+     "q": "La descomposición de 13 es 13.",
+     "a": true,
+     "e": "Es primo: no se puede partir más."
+    }
+   ]
+  },
+  {
+   "id": "m6-div-3",
+   "zone": "div",
+   "title": "Mínimo común múltiplo",
+   "emoji": "🚥",
+   "reading": {
+    "kind": "ficha",
+    "title": "El primer múltiplo que comparten",
+    "emoji": "📘",
+    "text": "Múltiplos de 4: 4, 8, 12, 16… Múltiplos de 6: 6, 12, 18…\nEl primero que está en las dos listas es 12: m.c.m. de 4 y 6 = 12.\nCon factores primos: se cogen todos, y los repetidos con el exponente mayor.\n4 = 2² y 6 = 2 × 3. Sale 2² × 3 = 12.",
+    "voz": "Múltiplos de cuatro: cuatro, ocho, doce, dieciséis… Múltiplos de seis: seis, doce, dieciocho…\nEl primero que está en las dos listas es doce: m.c.m. De cuatro y seis es igual a doce.\nCon factores primos: se cogen todos, y los repetidos con el exponente mayor.\nCuatro es igual a dos al cuadrado y seis es igual a dos por tres. Sale dos al cuadrado por tres es igual a doce."
+   },
+   "gen": [
+    {
+     "g": "divisible",
+     "n": 9,
+     "kinds": [
+      "mcm"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "Un faro brilla cada 6 segundos y otro cada 8. Brillan a la vez. ¿Cuántos segundos tardan en volver a coincidir?",
+     "a": 24,
+     "e": "m.c.m. de 6 y 8 = 24.",
+     "long": true,
+     "pic": "🚨"
+    },
+    {
+     "q": "Si un número es múltiplo del otro, el m.c.m. es…",
+     "a": "el mayor",
+     "o": [
+      "el menor",
+      "el 1"
+     ],
+     "e": "De 5 y 10, el 10."
+    }
+   ]
+  },
+  {
+   "id": "m6-div-4",
+   "zone": "div",
+   "title": "Máximo común divisor",
+   "emoji": "📦",
+   "reading": {
+    "kind": "ficha",
+    "title": "El divisor más grande que comparten",
+    "emoji": "📘",
+    "text": "Divisores de 12: 1, 2, 3, 4, 6, 12. Divisores de 18: 1, 2, 3, 6, 9, 18.\nEl mayor que está en las dos listas es 6: m.c.d. de 12 y 18 = 6.\nCon factores primos: se cogen solo los comunes, con el exponente menor.\n12 = 2² × 3 y 18 = 2 × 3². Sale 2 × 3 = 6.",
+    "voz": "Divisores de doce: uno, dos, tres, cuatro, seis, doce. Divisores de dieciocho: uno, dos, tres, seis, nueve, dieciocho.\nEl mayor que está en las dos listas es seis: m.c.d. De doce y dieciocho es igual a seis.\nCon factores primos: se cogen solo los comunes, con el exponente menor.\nDoce es igual a dos al cuadrado por tres y dieciocho es igual a dos por tres al cuadrado. Sale dos por tres es igual a seis."
+   },
+   "gen": [
+    {
+     "g": "divisible",
+     "n": 9,
+     "kinds": [
+      "mcd"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuál es el m.c.d. de 7 y 9?",
+     "a": 1,
+     "e": "Solo comparten el 1."
+    },
+    {
+     "q": "Si un número es divisor del otro, el m.c.d. es…",
+     "a": "el menor",
+     "o": [
+      "el mayor",
+      "el 1"
+     ],
+     "e": "De 5 y 10, el 5."
+    }
+   ]
+  },
+  {
+   "id": "m6-div-5",
+   "zone": "div",
+   "title": "¿m.c.m. o m.c.d.?",
+   "emoji": "🤔",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Coincidir o repartir?",
+    "emoji": "📘",
+    "text": "Si algo se repite y buscas cuándo coincide, es el m.c.m.: autobuses, luces, turnos.\nSi quieres hacer grupos iguales lo más grandes posible, sin que sobre nada, es el m.c.d.: bolsas, lotes, trozos.\nEl m.c.m. es igual o mayor que los números. El m.c.d. es igual o menor.",
+    "voz": "Si algo se repite y buscas cuándo coincide, es el m.c.m.: autobuses, luces, turnos.\nSi quieres hacer grupos iguales lo más grandes posible, sin que sobre nada, es el m.c.d.: bolsas, lotes, trozos.\nEl m.c.m. Es igual o mayor que los números. El m.c.d. Es igual o menor."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Qué hay que calcular?",
+     "g": [
+      [
+       "m.c.m.",
+       [
+        "autobuses que coinciden",
+        "luces que se encienden juntas",
+        "turnos que se repiten"
+       ]
+      ],
+      [
+       "m.c.d.",
+       [
+        "lotes iguales sin que sobre",
+        "trozos iguales lo más largos",
+        "equipos iguales lo más grandes"
+       ]
+      ]
+     ],
+     "e": "Coincidir, m.c.m.; repartir, m.c.d."
+    },
+    {
+     "t": "num",
+     "q": "Un autobús pasa cada 10 minutos y otro cada 15. Salen juntos. ¿Cuántos minutos tardan en volver a coincidir?",
+     "a": 30,
+     "e": "m.c.m. de 10 y 15.",
+     "long": true,
+     "pic": "🚌"
+    },
+    {
+     "t": "num",
+     "q": "Con 24 lápices y 36 gomas haces lotes iguales. ¿Cuántos lotes puedes hacer como máximo?",
+     "a": 12,
+     "e": "m.c.d. de 24 y 36.",
+     "long": true,
+     "pic": "✏️"
+    },
+    {
+     "t": "num",
+     "q": "En esos 12 lotes, ¿cuántas gomas hay en cada uno?",
+     "a": 3,
+     "e": "36 : 12 = 3."
+    },
+    {
+     "t": "num",
+     "q": "Una cuerda de 18 m y otra de 30 m se cortan en trozos iguales, lo más largos posible. ¿Cuántos metros mide cada trozo?",
+     "a": 6,
+     "e": "m.c.d. de 18 y 30.",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Yasmin riega cada 3 días y abona cada 7. Hoy hace las dos cosas. ¿Dentro de cuántos días volverán a coincidir?",
+     "a": 21,
+     "e": "m.c.m. de 3 y 7.",
+     "long": true,
+     "pic": "🌱"
+    },
+    {
+     "t": "num",
+     "q": "Hay 20 chicas y 28 chicos. ¿Cuántos equipos iguales puedes hacer como máximo, con las mismas chicas y los mismos chicos en cada uno?",
+     "a": 4,
+     "e": "m.c.d. de 20 y 28.",
+     "long": true,
+     "pic": "⚽"
+    },
+    {
+     "t": "num",
+     "q": "Dos corredores dan una vuelta en 4 y en 5 minutos. Salen juntos. ¿A los cuántos minutos se juntan en la salida?",
+     "a": 20,
+     "e": "m.c.m. de 4 y 5.",
+     "long": true,
+     "pic": "🏃"
+    },
+    {
+     "t": "num",
+     "q": "Un suelo de 40 por 60 dm se cubre con baldosas cuadradas lo más grandes posible, sin cortar ninguna. ¿Cuántos decímetros mide su lado?",
+     "a": 20,
+     "e": "m.c.d. de 40 y 60.",
+     "long": true
+    },
+    {
+     "t": "tf",
+     "q": "El m.c.m. de dos números puede ser menor que los dos.",
+     "a": false,
+     "e": "Es múltiplo de ambos: igual o mayor."
+    }
+   ]
+  },
+  {
+   "id": "m6-div-6",
+   "zone": "div",
+   "title": "Histogramas y sectores",
+   "emoji": "🥧",
+   "reading": {
+    "kind": "ficha",
+    "title": "Elegir el gráfico",
+    "emoji": "📘",
+    "text": "Histograma: barras pegadas, para grupos de números seguidos, como edades o alturas.\nSectores: un círculo repartido, para ver qué parte del total es cada cosa. Todo suma 100 % y 360 grados.\nLa mitad son 180 grados y la cuarta parte, 90.",
+    "voz": "Histograma: barras pegadas, para grupos de números seguidos, como edades o alturas.\nSectores: un círculo repartido, para ver qué parte del total es cada cosa. Todo suma cien por ciento y trescientos sesenta grados.\nLa mitad son ciento ochenta grados y la cuarta parte, noventa."
+   },
+   "gen": [
+    {
+     "g": "datos",
+     "n": 4,
+     "tipo": "histo"
+    },
+    {
+     "g": "sectores",
+     "n": 4
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "En un gráfico de sectores, ¿cuántos grados ocupa el 50 %?",
+     "a": 180,
+     "e": "La mitad de 360.",
+     "u": "°"
+    },
+    {
+     "t": "num",
+     "q": "¿Y el 25 %?",
+     "a": 90,
+     "e": "La cuarta parte de 360.",
+     "u": "°"
+    },
+    {
+     "q": "Quieres mostrar la altura de 100 personas por grupos. ¿Qué gráfico usas?",
+     "a": "histograma",
+     "o": [
+      "sectores",
+      "líneas"
+     ],
+     "e": "Los grupos van seguidos."
+    },
+    {
+     "t": "num",
+     "q": "En un gráfico, tres sectores ocupan el 40 %, el 35 % y otro. ¿Qué tanto por ciento es el otro?",
+     "a": 25,
+     "e": "100 − 40 − 35 = 25.",
+     "u": "%",
+     "long": true
+    }
+   ]
+  },
+  {
+   "id": "m6-ent-1",
+   "zone": "ent",
+   "title": "Números enteros",
+   "emoji": "🌡️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Por debajo de cero",
+    "emoji": "📘",
+    "text": "Los números enteros son los positivos, el 0 y los negativos.\nSe usan negativos para temperaturas bajo cero, sótanos, deudas o metros bajo el mar.\n−3 se lee menos tres.\nEl valor absoluto es la distancia al 0. El opuesto de 5 es −5.",
+    "voz": "Los números enteros son los positivos, el cero y los negativos.\nSe usan negativos para temperaturas bajo cero, sótanos, deudas o metros bajo el mar.\nMenostres se lee menos tres.\nEl valor absoluto es la distancia al cero. El opuesto de cinco es menoscinco."
+   },
+   "gen": [
+    {
+     "g": "entero",
+     "n": 5,
+     "kinds": [
+      "recta"
+     ]
+    },
+    {
+     "g": "entero",
+     "n": 5,
+     "kinds": [
+      "opuesto"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada situación con su número",
+     "p": [
+      [
+       "3 pisos bajo tierra",
+       "−3"
+      ],
+      [
+       "20 m bajo el mar",
+       "−20"
+      ],
+      [
+       "debo 5 €",
+       "−5"
+      ],
+      [
+       "8 grados sobre cero",
+       "8"
+      ]
+     ],
+     "e": "Por debajo de cero, negativos."
+    },
+    {
+     "q": "Estás en el piso 2 y bajas 5. ¿Dónde estás?",
+     "a": "−3",
+     "o": [
+      "3",
+      "−7"
+     ],
+     "e": "Bajas 2 hasta el 0 y 3 más.",
+     "pic": "🏢"
+    },
+    {
+     "t": "tf",
+     "q": "El 0 es un número negativo.",
+     "a": false,
+     "e": "No es ni positivo ni negativo."
+    }
+   ]
+  },
+  {
+   "id": "m6-ent-2",
+   "zone": "ent",
+   "title": "Comparar enteros",
+   "emoji": "⚖️",
+   "reading": {
+    "kind": "ficha",
+    "title": "El de la derecha gana",
+    "emoji": "📘",
+    "text": "En la recta, el número que está más a la derecha es el mayor.\nCualquier positivo es mayor que cualquier negativo.\nEntre los negativos es al revés de lo que parece: −2 es mayor que −8. Hace menos frío a −2 grados que a −8.",
+    "voz": "En la recta, el número que está más a la derecha es el mayor.\nCualquier positivo es mayor que cualquier negativo.\nEntre los negativos es al revés de lo que parece: menosdos es mayor que menosocho. Hace menos frío a menosdos grados que a menosocho."
+   },
+   "gen": [
+    {
+     "g": "entero",
+     "n": 5,
+     "kinds": [
+      "comparar"
+     ]
+    },
+    {
+     "g": "entero",
+     "n": 4,
+     "kinds": [
+      "orden"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Qué ciudad pasa más frío?",
+     "a": "Oslo, −9 °C",
+     "o": [
+      "Teruel, −4 °C",
+      "Cádiz, 11 °C"
+     ],
+     "e": "−9 es el menor.",
+     "wide": true,
+     "pic": "❄️"
+    },
+    {
+     "t": "num",
+     "q": "¿Qué número entero va justo antes del −4?",
+     "a": -5,
+     "e": "En la recta, el de su izquierda.",
+     "neg": true
+    },
+    {
+     "t": "num",
+     "q": "¿Qué número entero va justo después del −1?",
+     "a": 0,
+     "e": "El de su derecha."
+    },
+    {
+     "t": "tf",
+     "q": "−100 es mayor que −1.",
+     "a": false,
+     "e": "Está mucho más a la izquierda."
+    }
+   ]
+  },
+  {
+   "id": "m6-ent-3",
+   "zone": "ent",
+   "title": "Sumar y restar enteros",
+   "emoji": "➕",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tener y deber",
+    "emoji": "📘",
+    "text": "Dos negativos: se suman y se deja el menos. −3 + (−4) = −7.\nSignos distintos: se restan y manda el del mayor. −8 + 5 = −3.\nRestar es sumar el opuesto: 4 − (−2) = 4 + 2 = 6.",
+    "voz": "Dos negativos: se suman y se deja el menos. Menostres más (menoscuatro) es igual a menossiete.\nSignos distintos: se restan y manda el del mayor. Menosocho más cinco es igual a menostres.\nRestar es sumar el opuesto: cuatro menos (menosdos) es igual a cuatro más dos es igual a seis."
+   },
+   "gen": [
+    {
+     "g": "entero",
+     "n": 6,
+     "kinds": [
+      "suma"
+     ]
+    },
+    {
+     "g": "entero",
+     "n": 5,
+     "kinds": [
+      "resta"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "−5 + 5 es…",
+     "a": "0",
+     "o": [
+      "−10",
+      "10"
+     ],
+     "e": "Un número y su opuesto se anulan."
+    },
+    {
+     "q": "7 − (−3) es lo mismo que…",
+     "a": "7 + 3",
+     "o": [
+      "7 − 3",
+      "−7 + 3"
+     ],
+     "e": "Menos y menos, más."
+    }
+   ]
+  },
+  {
+   "id": "m6-ent-4",
+   "zone": "ent",
+   "title": "Problemas con enteros",
+   "emoji": "🏔️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dibuja la recta",
+    "emoji": "📘",
+    "text": "Haz una recta vertical, como un termómetro o un ascensor.\nMarca de dónde sales y cuenta hasta dónde llegas.\nSi cruzas el 0, cuenta en dos partes: hasta el 0 y después el resto.",
+    "voz": "Haz una recta vertical, como un termómetro o un ascensor.\nMarca de dónde sales y cuenta hasta dónde llegas.\nSi cruzas el cero, cuenta en dos partes: hasta el cero y después el resto."
+   },
+   "gen": [
+    {
+     "g": "entero",
+     "n": 5,
+     "kinds": [
+      "distancia"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "Un submarino está a −120 m y sube 45 m. ¿A qué altura está?",
+     "a": -75,
+     "e": "−120 + 45 = −75.",
+     "neg": true,
+     "u": "m",
+     "long": true,
+     "pic": "🌊"
+    },
+    {
+     "t": "num",
+     "q": "A las 6 hay −4 °C y sube 9 grados. ¿Cuántos hay?",
+     "a": 5,
+     "e": "De −4 a 0, 4. Quedan 5 más.",
+     "neg": true,
+     "u": "°C",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Tengo 12 € y gasto 20 con la tarjeta. ¿Cuál es mi saldo?",
+     "a": -8,
+     "e": "12 − 20 = −8.",
+     "neg": true,
+     "u": "€",
+     "long": true,
+     "pic": "💳"
+    },
+    {
+     "t": "num",
+     "q": "El coche está en el sótano 3 y mi casa, en el piso 5. ¿Cuántos pisos sube el ascensor?",
+     "a": 8,
+     "e": "3 hasta el 0 y 5 más.",
+     "long": true,
+     "pic": "🏢"
+    },
+    {
+     "t": "num",
+     "q": "Roma se fundó, según la leyenda, en el año 753 antes de Cristo. ¿Cuántos años antes del 100 antes de Cristo fue?",
+     "a": 653,
+     "e": "753 − 100 = 653.",
+     "long": true,
+     "pic": "🏛️"
+    },
+    {
+     "t": "num",
+     "q": "Augusto nació en el 63 antes de Cristo y murió en el 14 después de Cristo. No hubo año 0. ¿Cuántos años pasaron?",
+     "a": 76,
+     "e": "63 + 14 = 77, menos 1 porque no hubo año 0: 76.",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "La máxima fue de 7 °C y la mínima, de −6 °C. ¿Qué diferencia hay?",
+     "a": 13,
+     "e": "6 hasta el 0 y 7 más.",
+     "u": "°C",
+     "long": true
+    }
+   ]
+  },
+  {
+   "id": "m6-ent-5",
+   "zone": "ent",
+   "title": "Coordenadas con negativos",
+   "emoji": "🗺️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuatro cuadrantes",
+    "emoji": "📘",
+    "text": "Los dos ejes parten el plano en cuatro cuadrantes.\nPrimer número: a la derecha si es positivo, a la izquierda si es negativo.\nSegundo número: hacia arriba si es positivo, hacia abajo si es negativo.\n(−2, 3) está a la izquierda y arriba.",
+    "voz": "Los dos ejes parten el plano en cuatro cuadrantes.\nPrimer número: a la derecha si es positivo, a la izquierda si es negativo.\nSegundo número: hacia arriba si es positivo, hacia abajo si es negativo.\n(menosdos, tres) está a la izquierda y arriba."
+   },
+   "gen": [
+    {
+     "g": "punto4",
+     "n": 10
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Hacia dónde está (−3, −1)?",
+     "a": "izquierda y abajo",
+     "o": [
+      "derecha y abajo",
+      "izquierda y arriba"
+     ],
+     "e": "Los dos son negativos.",
+     "wide": true
+    },
+    {
+     "q": "Estás en (1, 2) y bajas 5. ¿Dónde estás?",
+     "a": "(1, −3)",
+     "o": [
+      "(−4, 2)",
+      "(1, 7)"
+     ],
+     "e": "Cambia el segundo número: 2 − 5 = −3."
+    },
+    {
+     "t": "tf",
+     "q": "El punto (0, 4) está sobre un eje.",
+     "a": true,
+     "e": "No se mueve de lado: está en el eje vertical."
+    }
+   ]
+  },
+  {
+   "id": "m6-ent-6",
+   "zone": "ent",
+   "title": "Rectas y circunferencias",
+   "emoji": "🎯",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Se tocan?",
+    "emoji": "📘",
+    "text": "Recta exterior: no toca la circunferencia. Tangente: la toca en un punto. Secante: la corta en dos.\nDos circunferencias son exteriores, tangentes o secantes, según tengan 0, 1 o 2 puntos en común.\nConcéntricas: tienen el mismo centro.",
+    "voz": "Recta exterior: no toca la circunferencia. Tangente: la toca en un punto. Secante: la corta en dos.\nDos circunferencias son exteriores, tangentes o secantes, según tengan cero, uno o dos puntos en común.\nConcéntricas: tienen el mismo centro."
+   },
+   "items": [
+    {
+     "q": "¿Cómo es la recta?",
+     "a": "exterior",
+     "o": [
+      "tangente",
+      "secante"
+     ],
+     "e": "No la toca.",
+     "picSvg": "<svg viewBox=\"0 0 220 180\"><circle cx=\"110\" cy=\"80\" r=\"66\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M12 168H208\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Cómo es la recta?",
+     "a": "tangente",
+     "o": [
+      "exterior",
+      "secante"
+     ],
+     "e": "La toca en un solo punto.",
+     "picSvg": "<svg viewBox=\"0 0 220 180\"><circle cx=\"110\" cy=\"80\" r=\"66\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M12 146H208\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Cómo es la recta?",
+     "a": "secante",
+     "o": [
+      "tangente",
+      "exterior"
+     ],
+     "e": "La corta en dos puntos.",
+     "picSvg": "<svg viewBox=\"0 0 220 180\"><circle cx=\"110\" cy=\"80\" r=\"66\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"5\"/><path d=\"M12 118H208\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Cómo son estas circunferencias?",
+     "a": "concéntricas",
+     "o": [
+      "secantes",
+      "exteriores"
+     ],
+     "e": "Tienen el mismo centro.",
+     "picSvg": "<svg viewBox=\"0 0 240 120\"><circle cx=\"120.0\" cy=\"60\" r=\"52\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"5\"/><circle cx=\"120.0\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\"/></svg>"
+    },
+    {
+     "q": "¿Cómo son estas circunferencias?",
+     "a": "secantes",
+     "o": [
+      "tangentes",
+      "exteriores"
+     ],
+     "e": "Se cortan en dos puntos.",
+     "picSvg": "<svg viewBox=\"0 0 240 120\"><circle cx=\"89.0\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"5\"/><circle cx=\"151.0\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\"/></svg>"
+    },
+    {
+     "q": "¿Cómo son estas circunferencias?",
+     "a": "tangentes",
+     "o": [
+      "secantes",
+      "exteriores"
+     ],
+     "e": "Se tocan en un punto.",
+     "picSvg": "<svg viewBox=\"0 0 240 120\"><circle cx=\"76.0\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"5\"/><circle cx=\"164.0\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\"/></svg>"
+    },
+    {
+     "q": "¿Cómo son estas circunferencias?",
+     "a": "exteriores",
+     "o": [
+      "tangentes",
+      "secantes"
+     ],
+     "e": "No se tocan.",
+     "picSvg": "<svg viewBox=\"0 0 240 120\"><circle cx=\"66.0\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"5\"/><circle cx=\"174.0\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\"/></svg>"
+    },
+    {
+     "t": "num",
+     "q": "¿En cuántos puntos corta una recta secante a la circunferencia?",
+     "a": 2,
+     "e": "Entra por uno y sale por otro."
+    },
+    {
+     "q": "La rueda de una bici sobre la carretera. ¿Cómo es la carretera?",
+     "a": "tangente",
+     "o": [
+      "secante",
+      "exterior"
+     ],
+     "e": "La toca en un punto.",
+     "pic": "🚲"
+    },
+    {
+     "q": "Las ondas de una piedra en el agua son circunferencias…",
+     "a": "concéntricas",
+     "o": [
+      "secantes",
+      "tangentes"
+     ],
+     "e": "Comparten el centro.",
+     "pic": "💧"
+    },
+    {
+     "t": "tf",
+     "q": "Una recta puede cortar a una circunferencia en tres puntos.",
+     "a": false,
+     "e": "Como mucho, en dos."
+    }
+   ]
+  },
+  {
+   "id": "m6-ent-7",
+   "zone": "ent",
+   "title": "Polígonos",
+   "emoji": "🔷",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lados, ángulos y nombre",
+    "emoji": "📘",
+    "text": "Pentágono 5, hexágono 6, heptágono 7, octógono 8, eneágono 9, decágono 10.\nRegular: todos sus lados y ángulos son iguales.\nLos ángulos se suman partiendo en triángulos: un pentágono son 3 triángulos, 3 × 180 = 540 grados.\nDiagonal: une dos vértices que no están seguidos.",
+    "voz": "Pentágono cinco, hexágono seis, heptágono siete, octógono ocho, eneágono nueve, decágono diez.\nRegular: todos sus lados y ángulos son iguales.\nLos ángulos se suman partiendo en triángulos: un pentágono son tres triángulos, tres por ciento ochenta es igual a quinientos cuarenta grados.\nDiagonal: une dos vértices que no están seguidos."
+   },
+   "gen": [
+    {
+     "g": "poligono",
+     "n": 5,
+     "kinds": [
+      "nombre"
+     ]
+    },
+    {
+     "g": "poligono",
+     "n": 3,
+     "kinds": [
+      "suma"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuántas diagonales tiene un cuadrado?",
+     "a": 2,
+     "e": "Unen las esquinas de enfrente."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas diagonales tiene un triángulo?",
+     "a": 0,
+     "e": "Todos sus vértices están seguidos."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas diagonales tiene un pentágono?",
+     "a": 5,
+     "e": "Dibujadas forman una estrella.",
+     "picSvg": "<svg viewBox=\"0 0 200 190\"><path d=\"M100.0 16.0L179.9 74.0L149.4 168.0L50.6 168.0L20.1 74.0Z\" fill=\"#ffe9a8\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100.0 16.0L149.4 168.0L20.1 74.0L179.9 74.0L50.6 168.0Z\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"3\"/></svg>"
+    },
+    {
+     "q": "Un rombo tiene los lados iguales, pero los ángulos no. ¿Es regular?",
+     "a": "no",
+     "o": [
+      "sí"
+     ],
+     "e": "Para ser regular, también los ángulos deben ser iguales.",
+     "picSvg": "<svg viewBox=\"0 0 200 140\"><polygon points=\"100,8 145,70 100,132 55,70\" fill=\"#cfe6c4\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "q": "Una señal de stop es un…",
+     "a": "octógono",
+     "o": [
+      "hexágono",
+      "decágono"
+     ],
+     "e": "Tiene 8 lados.",
+     "pic": "🛑"
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-1",
+   "zone": "fra",
+   "title": "Equivalentes e irreducibles",
+   "emoji": "👯",
+   "reading": {
+    "kind": "ficha",
+    "title": "Hacerla pequeña",
+    "emoji": "📘",
+    "text": "Dos fracciones son equivalentes si en cruz dan lo mismo: 2/3 y 8/12, porque 2 × 12 = 3 × 8.\nSimplificar: dividir arriba y abajo entre el mismo número.\nCuando ya no se puede más, es irreducible. Se llega de golpe dividiendo entre el m.c.d.",
+    "voz": "Dos fracciones son equivalentes si en cruz dan lo mismo: dos tercios y ocho doceavos, porque dos por doce es igual a tres por ocho.\nSimplificar: dividir arriba y abajo entre el mismo número.\nCuando ya no se puede más, es irreducible. Se llega de golpe dividiendo entre el m.c.d."
+   },
+   "gen": [
+    {
+     "g": "fraccion6",
+     "n": 6,
+     "kinds": [
+      "simple"
+     ]
+    },
+    {
+     "g": "quebrado",
+     "n": 3,
+     "kinds": [
+      "mixto"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "tf",
+     "q": "4/6 y 6/9 son equivalentes.",
+     "a": true,
+     "e": "4 × 9 = 36 y 6 × 6 = 36."
+    },
+    {
+     "q": "¿Cuál es irreducible?",
+     "a": "5/9",
+     "o": [
+      "6/9",
+      "5/10"
+     ],
+     "e": "5 y 9 solo comparten el 1."
+    },
+    {
+     "t": "sort",
+     "q": "¿Propia o impropia?",
+     "g": [
+      [
+       "Propia",
+       [
+        "3/7",
+        "8/9",
+        "1/2"
+       ]
+      ],
+      [
+       "Impropia",
+       [
+        "7/3",
+        "9/8",
+        "5/2"
+       ]
+      ]
+     ],
+     "e": "Las impropias son mayores que 1."
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-2",
+   "zone": "fra",
+   "title": "El común denominador",
+   "emoji": "⚖️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Trozos del mismo tamaño",
+    "emoji": "📘",
+    "text": "Para comparar 2/3 y 3/4, busca el m.c.m. de 3 y 4: 12.\n2/3 = 8/12 y 3/4 = 9/12.\nAhora los trozos son iguales: 9 es más que 8, así que 3/4 es mayor.",
+    "voz": "Para comparar dos tercios y tres cuartos, busca el m.c.m. De tres y cuatro: doce.\nDos tercios es igual a ocho doceavos y tres cuartos es igual a nueve doceavos.\nAhora los trozos son iguales: nueve es más que ocho, así que tres cuartos es mayor."
+   },
+   "gen": [
+    {
+     "g": "fraccion6",
+     "n": 5,
+     "kinds": [
+      "comun"
+     ]
+    },
+    {
+     "g": "fraccion6",
+     "n": 4,
+     "kinds": [
+      "comparar"
+     ]
+    },
+    {
+     "g": "fraccion6",
+     "n": 3,
+     "kinds": [
+      "orden"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "Ana lee 2/5 de un libro y Kenji, 3/10 del mismo. ¿Quién ha leído más?",
+     "a": "Ana",
+     "o": [
+      "Kenji"
+     ],
+     "e": "2/5 son 4/10.",
+     "pic": "📖"
+    },
+    {
+     "q": "¿Qué fracción está entre 1/2 y 3/4?",
+     "a": "5/8",
+     "o": [
+      "1/4",
+      "7/8"
+     ],
+     "e": "4/8 < 5/8 < 6/8."
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-3",
+   "zone": "fra",
+   "title": "Sumar y restar fracciones",
+   "emoji": "➕",
+   "reading": {
+    "kind": "ficha",
+    "title": "Primero, el mismo denominador",
+    "emoji": "📘",
+    "text": "1/2 + 1/3: el m.c.m. de 2 y 3 es 6.\n1/2 = 3/6 y 1/3 = 2/6.\n3/6 + 2/6 = 5/6.\nAl final, simplifica si se puede. Un número entero se pone sobre 1: 2 = 2/1.",
+    "voz": "Un medio más un tercio: el m.c.m. De dos y tres es seis.\nUn medio es igual a tres sextos y un tercio es igual a dos sextos.\nTres sextos más dos sextos es igual a cinco sextos.\nAl final, simplifica si se puede. Un número entero se pone sobre uno: dos es igual a dos unoavos."
+   },
+   "gen": [
+    {
+     "g": "fraccion6",
+     "n": 10,
+     "kinds": [
+      "suma",
+      "resta"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "tf",
+     "q": "1/2 + 1/3 = 2/5.",
+     "a": false,
+     "e": "No se suman los de abajo: son 5/6."
+    },
+    {
+     "q": "¿Cuánto es 2 − 3/4?",
+     "a": "5/4",
+     "o": [
+      "1/4",
+      "−1/4"
+     ],
+     "e": "8/4 − 3/4 = 5/4."
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-4",
+   "zone": "fra",
+   "title": "Multiplicar fracciones",
+   "emoji": "✖️",
+   "reading": {
+    "kind": "ficha",
+    "title": "En línea",
+    "emoji": "📘",
+    "text": "Arriba por arriba y abajo por abajo: 2/3 × 4/5 = 8/15.\nCon un número entero, solo se multiplica arriba: 3 × 2/7 = 6/7.\nLa mitad de 1/3 es 1/2 × 1/3 = 1/6.\nMultiplicar por una fracción menor que 1 da un número más pequeño.",
+    "voz": "Arriba por arriba y abajo por abajo: dos tercios por cuatro quintos es igual a ocho quinceavos.\nCon un número entero, solo se multiplica arriba: tres por dos séptimos es igual a seis séptimos.\nLa mitad de un tercio es un medio por un tercio es igual a un sexto.\nMultiplicar por una fracción menor que uno da un número más pequeño."
+   },
+   "gen": [
+    {
+     "g": "fraccion6",
+     "n": 6,
+     "kinds": [
+      "por"
+     ]
+    },
+    {
+     "g": "fraccion6",
+     "n": 4,
+     "kinds": [
+      "porn"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "La mitad de 3/4 es…",
+     "a": "3/8",
+     "o": [
+      "3/2",
+      "6/4"
+     ],
+     "e": "1/2 × 3/4 = 3/8."
+    },
+    {
+     "t": "tf",
+     "q": "2/3 de 1/2 es 1/3.",
+     "a": true,
+     "e": "2/6 = 1/3."
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-5",
+   "zone": "fra",
+   "title": "Dividir fracciones",
+   "emoji": "➗",
+   "reading": {
+    "kind": "ficha",
+    "title": "En cruz",
+    "emoji": "📘",
+    "text": "2/3 : 4/5: el primero de arriba por el segundo de abajo, 2 × 5 = 10. El primero de abajo por el segundo de arriba, 3 × 4 = 12.\nSale 10/12, que simplificada es 5/6.\nEs lo mismo que multiplicar por la inversa: 2/3 × 5/4.",
+    "voz": "Dos tercios : cuatro quintos: el primero de arriba por el segundo de abajo, dos por cinco es igual a diez. El primero de abajo por el segundo de arriba, tres por cuatro es igual a doce.\nSale diez doceavos, que simplificada es cinco sextos.\nEs lo mismo que multiplicar por la inversa: dos tercios por cinco cuartos."
+   },
+   "gen": [
+    {
+     "g": "fraccion6",
+     "n": 9,
+     "kinds": [
+      "entre"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Cuál es la inversa de 3/8?",
+     "a": "8/3",
+     "o": [
+      "3/8",
+      "1/3"
+     ],
+     "e": "Se le da la vuelta."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos vasos de 1/4 de litro llenas con 3 litros?",
+     "a": 12,
+     "e": "3 : 1/4 = 12.",
+     "long": true,
+     "pic": "🥤"
+    },
+    {
+     "q": "¿Cuánto es 1/2 : 2?",
+     "a": "1/4",
+     "o": [
+      "1",
+      "4"
+     ],
+     "e": "La mitad de la mitad."
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-6",
+   "zone": "fra",
+   "title": "Problemas con fracciones",
+   "emoji": "🍕",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿De qué es la fracción?",
+    "emoji": "📘",
+    "text": "Fijarse bien: ¿la fracción es del total o de lo que queda?\nSi es del total, calcula las dos sobre el total.\nSi es de lo que queda, calcula primero lo que queda.\nPara encontrar el total: si 2/5 son 10, 1/5 son 5, y 5/5 son 25.",
+    "voz": "Fijarse bien: ¿la fracción es del total o de lo que queda?\nSi es del total, calcula las dos sobre el total.\nSi es de lo que queda, calcula primero lo que queda.\nPara encontrar el total: si dos quintos son diez, un quinto son cinco, y cinco quintos son veinticinco."
+   },
+   "gen": [
+    {
+     "g": "quebrado",
+     "n": 3,
+     "kinds": [
+      "de"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "Si 2/5 de un número son 10, ¿cuál es el número?",
+     "a": 25,
+     "e": "1/5 son 5. Por 5, 25."
+    },
+    {
+     "t": "num",
+     "q": "Tengo 60 €. Gasto 1/3 en un libro y 1/4 de lo que queda en un cómic. ¿Cuánto cuesta el cómic?",
+     "a": 10,
+     "e": "Quedan 40. La cuarta parte es 10.",
+     "u": "€",
+     "long": true,
+     "pic": "📚"
+    },
+    {
+     "q": "Pinto 1/3 del muro por la mañana y 2/5 por la tarde. ¿Cuánto llevo?",
+     "a": "11/15",
+     "o": [
+      "3/8",
+      "2/15"
+     ],
+     "e": "5/15 + 6/15.",
+     "pic": "🖌️"
+    },
+    {
+     "q": "¿Cuánto muro queda si llevo 11/15?",
+     "a": "4/15",
+     "o": [
+      "5/15",
+      "11/15"
+     ],
+     "e": "15 − 11 = 4."
+    },
+    {
+     "t": "num",
+     "q": "Un depósito de 80 litros está a 3/8. ¿Cuántos litros faltan para llenarlo?",
+     "a": 50,
+     "e": "Tiene 30. Faltan 50.",
+     "u": "l",
+     "long": true,
+     "pic": "⛽"
+    },
+    {
+     "t": "num",
+     "q": "3/4 de los 28 alumnos comen en el cole. ¿Cuántos no comen allí?",
+     "a": 7,
+     "e": "La cuarta parte de 28.",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Una botella tiene 3/4 de litro. ¿Cuántos litros hay en 8 botellas?",
+     "a": 6,
+     "e": "8 × 3/4 = 24/4 = 6.",
+     "u": "l",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Reparto 3/2 de kilo de fresas en bolsas de 1/4. ¿Cuántas bolsas salen?",
+     "a": 6,
+     "e": "3/2 : 1/4 = 12/2 = 6.",
+     "long": true,
+     "pic": "🍓"
+    },
+    {
+     "t": "num",
+     "q": "Si 3/7 de la clase son 12 alumnos, ¿cuántos hay en total?",
+     "a": 28,
+     "e": "1/7 son 4. Por 7, 28.",
+     "long": true
+    },
+    {
+     "q": "Leo 1/2 del libro y después 1/2 de lo que queda. ¿Qué parte me falta?",
+     "a": "1/4",
+     "o": [
+      "0",
+      "1/2"
+     ],
+     "e": "Queda la mitad de la mitad.",
+     "pic": "📖"
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-7",
+   "zone": "fra",
+   "title": "Fracción, decimal y porcentaje",
+   "emoji": "🔄",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tres trajes para el mismo número",
+    "emoji": "📘",
+    "text": "3/4 = 0,75 = 75 %.\nDe fracción a decimal: divide el de arriba entre el de abajo.\nDe decimal a porcentaje: multiplica por 100.\nAlgunas divisiones no acaban nunca: 1/3 = 0,333… Son decimales periódicos.",
+    "voz": "Tres cuartos es igual a cero coma setenta y cinco es igual a setenta y cinco por ciento.\nDe fracción a decimal: divide el de arriba entre el de abajo.\nDe decimal a porcentaje: multiplica por cien.\nAlgunas divisiones no acaban nunca: un tercio es igual a cero coma trescientos treinta y tres… Son decimales periódicos."
+   },
+   "gen": [
+    {
+     "g": "tanto",
+     "n": 7,
+     "kinds": [
+      "decimal"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "match",
+     "q": "Une los que valen lo mismo",
+     "p": [
+      [
+       "1/2",
+       "50 %"
+      ],
+      [
+       "1/4",
+       "25 %"
+      ],
+      [
+       "1/10",
+       "10 %"
+      ],
+      [
+       "1/5",
+       "20 %"
+      ]
+     ],
+     "e": "Divide 100 entre el de abajo."
+    },
+    {
+     "t": "num",
+     "q": "Escribe 3/4 con coma.",
+     "a": 0.75,
+     "e": "3 : 4 = 0,75.",
+     "dec": true
+    },
+    {
+     "t": "num",
+     "q": "Escribe 1/8 con coma.",
+     "a": 0.125,
+     "e": "1 : 8 = 0,125.",
+     "dec": true
+    },
+    {
+     "t": "num",
+     "q": "¿Qué tanto por ciento es 0,3?",
+     "a": 30,
+     "e": "0,3 × 100 = 30.",
+     "u": "%"
+    },
+    {
+     "t": "order",
+     "q": "Ordena de menor a mayor",
+     "a": [
+      "1/10",
+      "0,25",
+      "30 %",
+      "1/2"
+     ],
+     "e": "10 %, 25 %, 30 % y 50 %."
+    },
+    {
+     "t": "tf",
+     "q": "1/3 es exactamente 0,33.",
+     "a": false,
+     "e": "Es 0,333… con treses sin fin."
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-8",
+   "zone": "fra",
+   "title": "Porcentajes",
+   "emoji": "🏷️",
+   "reading": {
+    "kind": "ficha",
+    "title": "De cada cien",
+    "emoji": "📘",
+    "text": "El 30 % de 80: 80 × 30 : 100 = 24.\nUn descuento se resta. Una subida o el IVA se suman.\nAtajo: rebajar un 20 % es pagar el 80 %.\nPara saber qué tanto por ciento es: parte entre total, por 100.",
+    "voz": "El treinta por ciento de ochenta: ochenta por treinta entre cien es igual a veinticuatro.\nUn descuento se resta. Una subida o el IVA se suman.\nAtajo: rebajar un veinte por ciento es pagar el ochenta por ciento.\nPara saber qué tanto por ciento es: parte entre total, por cien."
+   },
+   "gen": [
+    {
+     "g": "tanto",
+     "n": 4,
+     "kinds": [
+      "calc"
+     ]
+    },
+    {
+     "g": "tanto",
+     "n": 3,
+     "kinds": [
+      "sube"
+     ]
+    },
+    {
+     "g": "tanto",
+     "n": 3,
+     "kinds": [
+      "baja"
+     ]
+    },
+    {
+     "g": "tanto",
+     "n": 2,
+     "kinds": [
+      "parte"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "Rebajan un 30 %. ¿Qué tanto por ciento pagas?",
+     "a": "70 %",
+     "o": [
+      "30 %",
+      "130 %"
+     ],
+     "e": "100 − 30 = 70."
+    },
+    {
+     "t": "tf",
+     "q": "El 20 % de 50 es igual que el 50 % de 20.",
+     "a": true,
+     "e": "Los dos son 10."
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-9",
+   "zone": "fra",
+   "title": "Magnitudes proporcionales",
+   "emoji": "🍋",
+   "reading": {
+    "kind": "ficha",
+    "title": "El doble con el doble",
+    "emoji": "📘",
+    "text": "Dos magnitudes son proporcionales si al doblar una, se dobla la otra. Kilos y precio, por ejemplo.\nLa edad y la altura no lo son: con el doble de años no mides el doble.\nEn una tabla, abajo siempre es el mismo número de veces lo de arriba."
+   },
+   "gen": [
+    {
+     "g": "tabla",
+     "n": 6
+    },
+    {
+     "g": "proporcion",
+     "n": 4
+    }
+   ],
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Son proporcionales?",
+     "g": [
+      [
+       "Sí",
+       [
+        "kilos y precio",
+        "entradas y dinero",
+        "litros y vasos llenos"
+       ]
+      ],
+      [
+       "No",
+       [
+        "edad y altura",
+        "páginas y dibujos",
+        "hora y temperatura"
+       ]
+      ]
+     ],
+     "e": "¿Si doblas una se dobla la otra?"
+    },
+    {
+     "q": "Más pintores tardan menos días. ¿Es proporcionalidad directa?",
+     "a": "no",
+     "o": [
+      "sí"
+     ],
+     "e": "Una sube y la otra baja: es inversa.",
+     "pic": "🖌️"
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-10",
+   "zone": "fra",
+   "title": "La regla de tres",
+   "emoji": "3️⃣",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tres datos y uno que falta",
+    "emoji": "📘",
+    "text": "Si 3 kg cuestan 12 €, ¿cuánto cuestan 5 kg?\n3 kg son 12 €. 5 kg son x.\nMultiplica en cruz y divide: 5 × 12 : 3 = 20 €.\nTambién puedes ir por la unidad: 12 : 3 = 4 € cada kilo, y 5 × 4 = 20 €.",
+    "voz": "Si tres kilos cuestan doce euros, ¿cuánto cuestan cinco kilos?\nTres kilos son doce euros. Cinco kilos son x.\nMultiplica en cruz y divide: cinco por doce entre tres es igual a veinte euros.\nTambién puedes ir por la unidad: doce entre tres es igual a cuatro euros cada kilo, y cinco por cuatro es igual a veinte euros."
+   },
+   "gen": [
+    {
+     "g": "regla3",
+     "n": 9
+    }
+   ],
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los pasos por la unidad",
+     "a": [
+      "leer los datos",
+      "calcular cuánto es uno",
+      "multiplicar por los que piden",
+      "comprobar"
+     ],
+     "e": "Se llama reducción a la unidad."
+    },
+    {
+     "t": "num",
+     "q": "Una receta para 4 personas lleva 6 huevos. ¿Cuántos para 10?",
+     "a": 15,
+     "e": "10 × 6 : 4 = 15.",
+     "long": true,
+     "pic": "🥚"
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-11",
+   "zone": "fra",
+   "title": "Escalas y semejanza",
+   "emoji": "🗺️",
+   "reading": {
+    "kind": "ficha",
+    "title": "1 : 1000",
+    "emoji": "📘",
+    "text": "La escala 1 : 1000 quiere decir que 1 cm del plano son 1000 cm de verdad, o sea, 10 m.\nDel plano a la realidad, multiplica. De la realidad al plano, divide.\nDos figuras son semejantes si tienen la misma forma y distinto tamaño: todos sus lados crecen las mismas veces.",
+    "vozTitulo": "Uno entre mil",
+    "voz": "La escala uno entre mil quiere decir que un centímetro del plano son mil centímetros de verdad, o sea, diez metros.\nDel plano a la realidad, multiplica. De la realidad al plano, divide.\nDos figuras son semejantes si tienen la misma forma y distinto tamaño: todos sus lados crecen las mismas veces."
+   },
+   "gen": [
+    {
+     "g": "escala",
+     "n": 6
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "Escala 1 : 100. Un armario mide 2 cm en el plano. ¿Cuántos centímetros mide de verdad?",
+     "a": 200,
+     "e": "2 × 100.",
+     "u": "cm",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Escala 1 : 1000. En el plano hay 5 cm. ¿Cuántos metros son?",
+     "a": 50,
+     "e": "5 × 1000 = 5000 cm = 50 m.",
+     "u": "m",
+     "long": true
+    },
+    {
+     "q": "¿Qué mapa muestra más detalles?",
+     "a": "1 : 1000",
+     "o": [
+      "1 : 1 000 000"
+     ],
+     "e": "Está menos reducido.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Un rectángulo mide 3 por 5 cm. Otro semejante mide 6 cm de ancho. ¿Cuánto mide de largo?",
+     "a": 10,
+     "e": "Es el doble: 5 × 2.",
+     "u": "cm",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Una maqueta a escala 1 : 50 mide 8 cm de alto. ¿Cuántos centímetros mide el edificio?",
+     "a": 400,
+     "e": "8 × 50.",
+     "u": "cm",
+     "long": true,
+     "pic": "🏠"
+    }
+   ]
+  },
+  {
+   "id": "m6-fra-12",
+   "zone": "fra",
+   "title": "Longitud de la circunferencia",
+   "emoji": "🎡",
+   "reading": {
+    "kind": "ficha",
+    "title": "El número pi",
+    "emoji": "📘",
+    "text": "En todas las circunferencias, la línea mide un poco más de tres veces el diámetro.\nEse número se llama pi, se escribe π y vale 3,14 más o menos. No acaba nunca.\nLongitud = diámetro × 3,14. O lo que es lo mismo: 2 × 3,14 × radio.",
+    "voz": "En todas las circunferencias, la línea mide un poco más de tres veces el diámetro.\nEse número se llama pi, se escribe pi y vale tres coma catorce más o menos. No acaba nunca.\nLongitud es igual a diámetro por tres coma catorce. O lo que es lo mismo: dos por tres coma catorce por radio."
+   },
+   "gen": [
+    {
+     "g": "circulo",
+     "n": 7,
+     "kinds": [
+      "longitud"
+     ]
+    },
+    {
+     "g": "circulo",
+     "n": 2,
+     "kinds": [
+      "diametro"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Qué es π?",
+     "a": "la longitud entre el diámetro",
+     "o": [
+      "el radio por dos",
+      "el área del círculo"
+     ],
+     "e": "Sale siempre 3,14…",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Una rueda tiene 1 metro de diámetro. ¿Cuánto avanza en 100 vueltas?",
+     "a": 314,
+     "e": "3,14 × 100.",
+     "u": "m",
+     "long": true,
+     "pic": "🚲"
+    },
+    {
+     "t": "tf",
+     "q": "Si doblas el radio, la longitud se hace el doble.",
+     "a": true,
+     "e": "2 × 3,14 × radio."
+    }
+   ]
+  },
+  {
+   "id": "m6-dec-1",
+   "zone": "dec",
+   "title": "Decimales: leer y redondear",
+   "emoji": "💧",
+   "reading": {
+    "kind": "ficha",
+    "title": "Hasta la milésima",
+    "emoji": "📘",
+    "text": "3,475: 3 unidades, 4 décimas, 7 centésimas y 5 milésimas.\nPara comparar, iguala las cifras con ceros: 2,5 es 2,500.\nRedondear a las centésimas: mira la milésima. 3,475 pasa a 3,48.\nEntre dos decimales siempre hay otro.",
+    "voz": "Tres coma cuatrocientos setenta y cinco: tres unidades, cuatro décimas, siete centésimas y cinco milésimas.\nPara comparar, iguala las cifras con ceros: dos coma cinco es dos coma quinientos.\nRedondear a las centésimas: mira la milésima. Tres coma cuatrocientos setenta y cinco pasa a tres coma cuarenta y ocho.\nEntre dos decimales siempre hay otro."
+   },
+   "gen": [
+    {
+     "g": "coma",
+     "n": 3,
+     "kinds": [
+      "leer",
+      "valor"
+     ],
+     "dec": [
+      2,
+      3
+     ]
+    },
+    {
+     "g": "coma",
+     "n": 4,
+     "kinds": [
+      "comparar",
+      "orden"
+     ],
+     "dec": [
+      2,
+      3
+     ]
+    },
+    {
+     "g": "coma",
+     "n": 3,
+     "kinds": [
+      "recta",
+      "redondear"
+     ],
+     "dec": [
+      2
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "Redondea 7,846 a las décimas.",
+     "a": "7,8",
+     "o": [
+      "7,9",
+      "7,85"
+     ],
+     "e": "La centésima es 4: se queda."
+    },
+    {
+     "q": "Redondea 2,996 a las centésimas.",
+     "a": "3,00",
+     "o": [
+      "2,99",
+      "2,90"
+     ],
+     "e": "Sube y arrastra: 3,00."
+    },
+    {
+     "t": "tf",
+     "q": "Entre 1,4 y 1,5 no hay ningún número.",
+     "a": false,
+     "e": "Por ejemplo, 1,45."
+    }
+   ]
+  },
+  {
+   "id": "m6-dec-2",
+   "zone": "dec",
+   "title": "Sumar, restar y multiplicar decimales",
+   "emoji": "🧾",
+   "reading": {
+    "kind": "ficha",
+    "title": "La coma, en su sitio",
+    "emoji": "📘",
+    "text": "Suma y resta: la coma debajo de la coma, y ceros en los huecos.\nMultiplicar: sin mirar la coma. Al final, tantas cifras decimales como tengan entre los dos.\n1,2 × 0,3: 12 × 3 = 36, con dos cifras decimales, 0,36.\nPor 10, 100 y 1000, la coma se mueve a la derecha.",
+    "voz": "Suma y resta: la coma debajo de la coma, y ceros en los huecos.\nMultiplicar: sin mirar la coma. Al final, tantas cifras decimales como tengan entre los dos.\nUno coma dos por cero coma tres: doce por tres es igual a treinta y seis, con dos cifras decimales, cero coma treinta y seis.\nPor diez, cien y mil, la coma se mueve a la derecha."
+   },
+   "gen": [
+    {
+     "g": "comamas",
+     "n": 5
+    },
+    {
+     "g": "comaporcoma",
+     "n": 5
+    },
+    {
+     "g": "ceros",
+     "n": 2,
+     "dec": true
+    }
+   ],
+   "items": [
+    {
+     "t": "tf",
+     "q": "Multiplicar por 0,5 es hacer la mitad.",
+     "a": true,
+     "e": "0,5 = 1/2."
+    },
+    {
+     "q": "Sin calcular, ¿a cuánto se parece 4,9 × 10,1?",
+     "a": "50",
+     "o": [
+      "500",
+      "5"
+     ],
+     "e": "5 × 10 = 50."
+    }
+   ]
+  },
+  {
+   "id": "m6-dec-3",
+   "zone": "dec",
+   "title": "Dividir entre un decimal",
+   "emoji": "➗",
+   "reading": {
+    "kind": "ficha",
+    "title": "Fuera la coma de abajo",
+    "emoji": "📘",
+    "text": "Para 7,5 : 0,5, multiplica los dos por 10: 75 : 5 = 15.\nSi el divisor tiene dos decimales, multiplica por 100.\nDividir entre un número menor que 1 da más, no menos: ¿cuántas monedas de 0,50 € hay en 7,50 €? Quince.",
+    "voz": "Para siete coma cinco entre cero coma cinco, multiplica los dos por diez: setenta y cinco entre cinco es igual a quince.\nSi el divisor tiene dos decimales, multiplica por cien.\nDividir entre un número menor que uno da más, no menos: ¿cuántas monedas de cero coma cincuenta euros hay en siete coma cincuenta euros? Quince."
+   },
+   "gen": [
+    {
+     "g": "entrecoma",
+     "n": 7
+    },
+    {
+     "g": "comaentre",
+     "n": 3
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuántas monedas de 0,20 € hay en 4 €?",
+     "a": 20,
+     "e": "4 : 0,20 = 400 : 20.",
+     "long": true,
+     "pic": "💶"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuánto es 6 : 0,5?",
+     "a": 12,
+     "e": "60 : 5 = 12."
+    },
+    {
+     "t": "tf",
+     "q": "8 : 0,1 es 80.",
+     "a": true,
+     "e": "Es como multiplicar por 10."
+    }
+   ]
+  },
+  {
+   "id": "m6-dec-4",
+   "zone": "dec",
+   "title": "Dinero con cabeza",
+   "emoji": "💶",
+   "reading": {
+    "kind": "ficha",
+    "title": "Comprar, ahorrar y pedir prestado",
+    "emoji": "📘",
+    "text": "Para comparar ofertas, calcula cuánto cuesta un kilo o una unidad.\nPresupuesto: ingresos menos gastos. Lo que queda es ahorro.\nInterés: lo que el banco te da por guardar dinero o te cobra por prestártelo. 100 € al 3 % al año son 3 €.",
+    "voz": "Para comparar ofertas, calcula cuánto cuesta un kilo o una unidad.\nPresupuesto: ingresos menos gastos. Lo que queda es ahorro.\nInterés: lo que el banco te da por guardar dinero o te cobra por prestártelo. Cien euros al tres por ciento al año son tres euros."
+   },
+   "items": [
+    {
+     "q": "¿Qué bote sale mejor?",
+     "a": "2 kg por 5 €",
+     "o": [
+      "1 kg por 3 €"
+     ],
+     "e": "A 2,50 € el kilo.",
+     "wide": true,
+     "pic": "🛒"
+    },
+    {
+     "q": "3 yogures por 1,50 € o 4 por 1,80 €. ¿Qué es más barato?",
+     "a": "4 por 1,80 €",
+     "o": [
+      "3 por 1,50 €"
+     ],
+     "e": "0,45 € cada uno frente a 0,50 €.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Ingresas 40 € al mes y gastas 28. ¿Cuánto ahorras en 5 meses?",
+     "a": 60,
+     "e": "12 × 5 = 60.",
+     "u": "€",
+     "long": true,
+     "pic": "🐷"
+    },
+    {
+     "t": "num",
+     "q": "Metes 200 € en el banco al 2 % al año. ¿Cuánto te dan de interés en un año?",
+     "a": 4,
+     "e": "200 × 2 : 100.",
+     "u": "€",
+     "long": true,
+     "pic": "🏦"
+    },
+    {
+     "t": "num",
+     "q": "Pides 500 € y devuelves 530 €. ¿Cuánto has pagado de intereses?",
+     "a": 30,
+     "e": "530 − 500.",
+     "u": "€",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "«El segundo, a mitad de precio.» Una camiseta cuesta 12 €. ¿Cuánto pagas por dos?",
+     "a": 18,
+     "e": "12 + 6.",
+     "u": "€",
+     "long": true,
+     "pic": "👕"
+    },
+    {
+     "t": "num",
+     "q": "«3 por 2» en cuadernos de 2,50 €. ¿Cuánto pagas por llevarte 3?",
+     "a": 5,
+     "e": "Pagas solo 2.",
+     "u": "€",
+     "dec": true,
+     "long": true,
+     "pic": "📒"
+    },
+    {
+     "t": "num",
+     "q": "Una suscripción cuesta 4,99 € al mes. ¿Cuánto es en 10 meses?",
+     "a": 49.9,
+     "e": "La coma se mueve un lugar.",
+     "u": "€",
+     "dec": true,
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Con 20 € compro 1,5 kg de cerezas a 6 € el kilo. ¿Cuánto me queda?",
+     "a": 11,
+     "e": "1,5 × 6 = 9.",
+     "u": "€",
+     "dec": true,
+     "long": true,
+     "pic": "🍒"
+    },
+    {
+     "q": "¿Qué es un préstamo?",
+     "a": "dinero que hay que devolver",
+     "o": [
+      "dinero que te regalan",
+      "lo que ahorras"
+     ],
+     "e": "Casi siempre, con intereses.",
+     "wide": true
+    },
+    {
+     "t": "tf",
+     "q": "Un precio de 9,99 € es casi 10 €.",
+     "a": true,
+     "e": "Falta un céntimo."
+    }
+   ]
+  },
+  {
+   "id": "m6-dec-5",
+   "zone": "dec",
+   "title": "Poliedros y cuerpos redondos",
+   "emoji": "🧊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Con caras o con curvas",
+    "emoji": "📘",
+    "text": "Prisma: dos bases iguales y caras rectangulares. Pirámide: una base y una punta.\nPoliedros regulares, solo hay cinco: tetraedro 4 caras, cubo 6, octaedro 8, dodecaedro 12 e icosaedro 20.\nCuerpos redondos: cilindro, cono y esfera.\nEn casi todos los poliedros, caras + vértices = aristas + 2.",
+    "voz": "Prisma: dos bases iguales y caras rectangulares. Pirámide: una base y una punta.\nPoliedros regulares, solo hay cinco: tetraedro cuatro caras, cubo seis, octaedro ocho, dodecaedro doce e icosaedro veinte.\nCuerpos redondos: cilindro, cono y esfera.\nEn casi todos los poliedros, caras más vértices es igual a aristas más dos."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Poliedro o cuerpo redondo?",
+     "g": [
+      [
+       "Poliedro",
+       [
+        "cubo",
+        "prisma",
+        "pirámide"
+       ]
+      ],
+      [
+       "Redondo",
+       [
+        "cono",
+        "esfera",
+        "cilindro"
+       ]
+      ]
+     ],
+     "e": "Los redondos tienen partes curvas."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas aristas tiene un cubo?",
+     "a": 12,
+     "e": "4 arriba, 4 abajo y 4 de pie.",
+     "picSvg": "<svg viewBox=\"0 0 180 170\"><path d=\"M25 55H115V145H25Z\" fill=\"#cfe8ff\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M25 55L65 20H155L115 55Z\" fill=\"#e6f3ff\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M115 55L155 20V110L115 145Z\" fill=\"#a9d3f7\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos vértices tiene un cubo?",
+     "a": 8,
+     "e": "4 arriba y 4 abajo.",
+     "picSvg": "<svg viewBox=\"0 0 180 170\"><path d=\"M25 55H115V145H25Z\" fill=\"#cfe8ff\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M25 55L65 20H155L115 55Z\" fill=\"#e6f3ff\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M115 55L155 20V110L115 145Z\" fill=\"#a9d3f7\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas caras tiene un prisma triangular?",
+     "a": 5,
+     "e": "2 triángulos y 3 rectángulos.",
+     "picSvg": "<svg viewBox=\"0 0 200 160\"><path d=\"M20 135L55 45L95 135Z\" fill=\"#ffe0b3\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M55 45L150 20L190 110L95 135Z\" fill=\"#ffc97a\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas caras tiene una pirámide de base cuadrada?",
+     "a": 5,
+     "e": "La base y 4 triángulos.",
+     "picSvg": "<svg viewBox=\"0 0 200 170\"><path d=\"M100 15L30 125L115 155Z\" fill=\"#ffe0a0\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 15L115 155L180 115Z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "t": "match",
+     "q": "Une cada poliedro regular con sus caras",
+     "p": [
+      [
+       "tetraedro",
+       "4 triángulos"
+      ],
+      [
+       "cubo",
+       "6 cuadrados"
+      ],
+      [
+       "octaedro",
+       "8 triángulos"
+      ],
+      [
+       "dodecaedro",
+       "12 pentágonos"
+      ]
+     ],
+     "e": "Todas sus caras son iguales."
+    },
+    {
+     "q": "¿Qué cuerpo sale al girar un rectángulo?",
+     "a": "cilindro",
+     "o": [
+      "cono",
+      "esfera"
+     ],
+     "e": "Gira sobre uno de sus lados.",
+     "picSvg": "<svg viewBox=\"0 0 160 180\"><path d=\"M30 38V142A50 20 0 0 0 130 142V38\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"80\" cy=\"38\" rx=\"50\" ry=\"20\" fill=\"#eefae4\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué cuerpo sale al girar un triángulo rectángulo?",
+     "a": "cono",
+     "o": [
+      "cilindro",
+      "pirámide"
+     ],
+     "e": "Gira sobre uno de sus lados.",
+     "picSvg": "<svg viewBox=\"0 0 170 180\"><path d=\"M85 14L28 142A57 22 0 0 0 142 142Z\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "t": "num",
+     "q": "Un prisma tiene 8 caras y 12 vértices. ¿Cuántas aristas tiene?",
+     "a": 18,
+     "e": "8 + 12 = 20, menos 2.",
+     "long": true
+    },
+    {
+     "q": "Un dado de 20 caras es un…",
+     "a": "icosaedro",
+     "o": [
+      "octaedro",
+      "dodecaedro"
+     ],
+     "e": "Son 20 triángulos.",
+     "pic": "🎲"
+    },
+    {
+     "t": "tf",
+     "q": "La esfera tiene una arista.",
+     "a": false,
+     "e": "No tiene caras planas, aristas ni vértices."
+    }
+   ]
+  },
+  {
+   "id": "m6-med-1",
+   "zone": "med",
+   "title": "Frecuencia absoluta y relativa",
+   "emoji": "📋",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuántas veces y qué parte",
+    "emoji": "📘",
+    "text": "Frecuencia absoluta: las veces que sale un dato.\nFrecuencia relativa: esas veces divididas entre el total. Si 5 de 20 eligen el azul, 5 : 20 = 0,25.\nTodas las absolutas suman el total. Todas las relativas suman 1.",
+    "voz": "Frecuencia absoluta: las veces que sale un dato.\nFrecuencia relativa: esas veces divididas entre el total. Si cinco de veinte eligen el azul, cinco entre veinte es igual a cero coma veinticinco.\nTodas las absolutas suman el total. Todas las relativas suman uno."
+   },
+   "gen": [
+    {
+     "g": "frecuencia",
+     "n": 4,
+     "kinds": [
+      "absoluta"
+     ]
+    },
+    {
+     "g": "frecuencia",
+     "n": 6,
+     "kinds": [
+      "relativa"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuánto suman todas las frecuencias relativas?",
+     "a": 1,
+     "e": "Es el total repartido."
+    },
+    {
+     "q": "Una frecuencia relativa de 0,5 quiere decir…",
+     "a": "la mitad",
+     "o": [
+      "cinco veces",
+      "el cinco por ciento"
+     ],
+     "e": "0,5 = 50 %."
+    }
+   ]
+  },
+  {
+   "id": "m6-med-2",
+   "zone": "med",
+   "title": "Media, mediana, moda y rango",
+   "emoji": "📊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Resumir muchos datos",
+    "emoji": "📘",
+    "text": "Media: suma todo y divide entre cuántos hay.\nMediana: ordénalos y coge el del centro.\nModa: el que más se repite. Rango: el mayor menos el menor.\nMuestra: el grupo al que preguntas para saber algo de todos. Debe ser variado y bastante grande."
+   },
+   "gen": [
+    {
+     "g": "frecuencia",
+     "n": 4,
+     "kinds": [
+      "mediana"
+     ]
+    },
+    {
+     "g": "media",
+     "n": 6
+    }
+   ],
+   "items": [
+    {
+     "q": "Quieres saber qué deporte gusta en tu pueblo. ¿A quién preguntas?",
+     "a": "a gente de todas las edades",
+     "o": [
+      "solo al equipo de fútbol",
+      "solo a tu familia"
+     ],
+     "e": "La muestra debe parecerse al pueblo entero.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Mis notas son 6, 8 y 7. ¿Qué nota necesito en la cuarta para tener un 7,5 de media?",
+     "a": 9,
+     "e": "4 × 7,5 = 30, y 30 − 21 = 9.",
+     "long": true
+    },
+    {
+     "t": "tf",
+     "q": "Un dato muy grande cambia más la media que la mediana.",
+     "a": true,
+     "e": "La mediana solo mira el centro."
+    }
+   ]
+  },
+  {
+   "id": "m6-med-3",
+   "zone": "med",
+   "title": "Longitud, masa y capacidad",
+   "emoji": "📏",
+   "reading": {
+    "kind": "ficha",
+    "title": "De compleja a incompleja",
+    "emoji": "📘",
+    "text": "Forma compleja: con varias unidades, 3 km y 250 m.\nForma incompleja: con una sola, 3250 m.\nEn la escalera, cada peldaño que bajas multiplica por 10 y cada uno que subes divide entre 10.\nPara operar, todo en la misma unidad.",
+    "voz": "Forma compleja: con varias unidades, tres kilómetros y doscientos cincuenta metros.\nForma incompleja: con una sola, tres mil doscientos cincuenta metros.\nEn la escalera, cada peldaño que bajas multiplica por diez y cada uno que subes divide entre diez.\nPara operar, todo en la misma unidad."
+   },
+   "gen": [
+    {
+     "g": "medir6",
+     "n": 5,
+     "kinds": [
+      "compleja"
+     ]
+    },
+    {
+     "g": "medir6",
+     "n": 5,
+     "kinds": [
+      "incompleja"
+     ]
+    },
+    {
+     "g": "unidad",
+     "n": 2,
+     "familia": [
+      "long",
+      "masa",
+      "cap"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "De un rollo de 5 m corto 85 cm. ¿Cuántos centímetros quedan?",
+     "a": 415,
+     "e": "500 − 85.",
+     "u": "cm",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas botellas de 75 cl se llenan con 15 litros?",
+     "a": 20,
+     "e": "1500 : 75.",
+     "long": true,
+     "pic": "🧴"
+    },
+    {
+     "t": "order",
+     "q": "Ordena de menor a mayor",
+     "a": [
+      "8 dm",
+      "0,9 m",
+      "95 cm",
+      "1 m"
+     ],
+     "e": "80, 90, 95 y 100 cm."
+    }
+   ]
+  },
+  {
+   "id": "m6-med-4",
+   "zone": "med",
+   "title": "Medir superficies grandes",
+   "emoji": "🌾",
+   "reading": {
+    "kind": "ficha",
+    "title": "De cien en cien",
+    "emoji": "📘",
+    "text": "1 m² = 100 dm² = 10 000 cm².\n1 km² = 100 hm² = 1 000 000 m².\nPara campos se usa la hectárea: 1 ha = 1 hm² = 10 000 m², un cuadrado de 100 m de lado. Es algo más que un campo de fútbol.",
+    "voz": "Un metro cuadrado es igual a cien decímetros cuadrados es igual a diez mil centímetros cuadrados.\nUn kilómetro cuadrado es igual a cien hectómetros cuadrados es igual a un millón metros cuadrados.\nPara campos se usa la hectárea: uno hectáreas es igual a un hectómetro cuadrado es igual a diez mil metros cuadrados, un cuadrado de cien metros de lado. Es algo más que un campo de fútbol."
+   },
+   "gen": [
+    {
+     "g": "medir6",
+     "n": 6,
+     "kinds": [
+      "hectarea"
+     ]
+    },
+    {
+     "g": "unidad",
+     "n": 3,
+     "familia": "sup"
+    }
+   ],
+   "items": [
+    {
+     "q": "¿En qué medirías Andalucía?",
+     "a": "km²",
+     "o": [
+      "m²",
+      "cm²"
+     ],
+     "e": "Tiene unos 87 600 km²."
+    },
+    {
+     "q": "¿En qué medirías una habitación?",
+     "a": "m²",
+     "o": [
+      "ha",
+      "km²"
+     ],
+     "e": "Una hectárea es demasiado grande."
+    },
+    {
+     "t": "num",
+     "q": "Una finca mide 200 m por 300 m. ¿Cuántas hectáreas son?",
+     "a": 6,
+     "e": "60 000 m² : 10 000.",
+     "u": "ha",
+     "long": true,
+     "pic": "🌾"
+    }
+   ]
+  },
+  {
+   "id": "m6-med-5",
+   "zone": "med",
+   "title": "Medir volúmenes",
+   "emoji": "🧊",
+   "reading": {
+    "kind": "ficha",
+    "title": "De mil en mil",
+    "emoji": "📘",
+    "text": "Volumen: el espacio que ocupa un cuerpo.\n1 m³ = 1000 dm³. 1 dm³ = 1000 cm³.\nY va unido a la capacidad: en 1 dm³ cabe 1 litro. En 1 m³ caben 1000 litros. 1 cm³ es 1 mililitro.",
+    "voz": "Volumen: el espacio que ocupa un cuerpo.\nUn metro cúbicos es igual a mil decímetros cúbicos. Un decímetro cúbicos es igual a mil centímetros cúbicos.\nY va unido a la capacidad: en un decímetro cúbicos cabe un litro. En un metro cúbicos caben mil litros. Un centímetro cúbicos es uno mililitro."
+   },
+   "gen": [
+    {
+     "g": "medir6",
+     "n": 4,
+     "kinds": [
+      "volumen"
+     ]
+    },
+    {
+     "g": "medir6",
+     "n": 4,
+     "kinds": [
+      "capacidad"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuántos cubitos tiene esta figura, contando los que no se ven?",
+     "a": 8,
+     "e": "2 × 2 × 2 = 8.",
+     "picSvg": "<svg viewBox=\"0 0 112 112\"><path d=\"M22 56h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 56l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 56l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 56h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 56l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 56l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 22h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 22l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 22l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 22h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 22l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 22l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 70h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 70l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 70l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 70h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 70l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 70l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 36h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 36l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 36l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 36h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 36l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 36l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos cubitos forman este prisma?",
+     "a": 12,
+     "e": "3 × 2 × 2 = 12.",
+     "picSvg": "<svg viewBox=\"0 0 146 112\"><path d=\"M22 56h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 56l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 56l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 56h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 56l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 56l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 56h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 56l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M124 56l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 22h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M22 22l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 22l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 22h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M56 22l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 22l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 22h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M90 22l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M124 22l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 70h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 70l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 70l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 70h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 70l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 70l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 70h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 70l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 70l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 36h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M8 36l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 36l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 36h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M42 36l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 36l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 36h34v34h-34z\" fill=\"#ffd98a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M76 36l14 -14h34l-14 14z\" fill=\"#ffefc4\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 36l14 -14v34l-14 14z\" fill=\"#f0b957\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "q": "Un cartón de leche ocupa…",
+     "a": "1 dm³",
+     "o": [
+      "1 m³",
+      "1 cm³"
+     ],
+     "e": "Lleva 1 litro.",
+     "pic": "🥛"
+    },
+    {
+     "t": "tf",
+     "q": "En una caja de 1 m³ caben 1000 cartones de un litro.",
+     "a": true,
+     "e": "1 m³ = 1000 dm³."
+    }
+   ]
+  },
+  {
+   "id": "m6-med-6",
+   "zone": "med",
+   "title": "Área de polígonos regulares",
+   "emoji": "🛑",
+   "reading": {
+    "kind": "ficha",
+    "title": "Perímetro por apotema, entre dos",
+    "emoji": "📘",
+    "text": "La apotema va del centro al medio de un lado.\nUn hexágono se parte en 6 triángulos iguales. Por eso:\nárea = perímetro × apotema : 2.\nSi el lado mide 4 y la apotema 3,5: 24 × 3,5 : 2 = 42.",
+    "voz": "La apotema va del centro al medio de un lado.\nUn hexágono se parte en seis triángulos iguales. Por eso:\nÁrea es igual a perímetro por apotema : dos.\nSi el lado mide cuatro y la apotema tres coma cinco: veinticuatro por tres coma cinco entre dos es igual a cuarenta y dos."
+   },
+   "gen": [
+    {
+     "g": "poligono",
+     "n": 6,
+     "kinds": [
+      "area"
+     ]
+    },
+    {
+     "g": "area",
+     "n": 3,
+     "kinds": [
+      "tri",
+      "romb",
+      "romboide"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Qué es la apotema?",
+     "a": "del centro al medio de un lado",
+     "o": [
+      "del centro a un vértice",
+      "la suma de los lados"
+     ],
+     "e": "Forma ángulo recto con el lado.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Un pentágono regular tiene 30 cm de perímetro. ¿Cuánto mide cada lado?",
+     "a": 6,
+     "e": "30 : 5.",
+     "u": "cm",
+     "long": true
+    }
+   ]
+  },
+  {
+   "id": "m6-med-7",
+   "zone": "med",
+   "title": "El área del círculo",
+   "emoji": "🍕",
+   "reading": {
+    "kind": "ficha",
+    "title": "Pi por radio al cuadrado",
+    "emoji": "📘",
+    "text": "Área = 3,14 × radio × radio.\nSi el radio es 3 cm: 3 × 3 = 9, y 9 × 3,14 = 28,26 cm².\nCuidado: con el diámetro, primero calcula el radio.\nPara una corona, resta el círculo pequeño al grande.",
+    "voz": "Área es igual a tres coma catorce por radio por radio.\nSi el radio es tres centímetros: tres por tres es igual a nueve, y nueve por tres coma catorce es igual a veintiocho coma veintiséis centímetros cuadrados.\nCuidado: con el diámetro, primero calcula el radio.\nPara una corona, resta el círculo pequeño al grande."
+   },
+   "gen": [
+    {
+     "g": "circulo",
+     "n": 8,
+     "kinds": [
+      "area"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "El área de un círculo es 12 m². ¿Cuánto mide la de medio círculo?",
+     "a": 6,
+     "e": "La mitad.",
+     "u": "m²"
+    },
+    {
+     "q": "Una pizza de 20 cm de radio frente a otra de 10. ¿Cuántas veces es más grande?",
+     "a": "4 veces",
+     "o": [
+      "2 veces",
+      "20 veces"
+     ],
+     "e": "20 × 20 es 4 veces 10 × 10.",
+     "pic": "🍕"
+    }
+   ]
+  },
+  {
+   "id": "m6-med-8",
+   "zone": "med",
+   "title": "Figuras compuestas",
+   "emoji": "🏠",
+   "reading": {
+    "kind": "ficha",
+    "title": "Parte y suma",
+    "emoji": "📘",
+    "text": "Divide la figura en rectángulos, triángulos o círculos que conozcas.\nCalcula cada área y súmalas.\nSi hay un hueco, calcula todo y resta el hueco."
+   },
+   "gen": [
+    {
+     "g": "compuesta",
+     "n": 8
+    }
+   ],
+   "items": [
+    {
+     "q": "Una casa dibujada con un cuadrado y un triángulo encima. ¿Cómo sacas su área?",
+     "a": "sumando las dos áreas",
+     "o": [
+      "multiplicando las dos",
+      "restándolas"
+     ],
+     "e": "Es una encima de otra.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Una pista son un rectángulo de 100 m² y dos medios círculos de 14 m² cada uno. ¿Cuál es su área?",
+     "a": 128,
+     "e": "100 + 14 + 14.",
+     "u": "m²",
+     "long": true
+    }
+   ]
+  },
+  {
+   "id": "m6-ang-1",
+   "zone": "ang",
+   "title": "De sesenta en sesenta",
+   "emoji": "⏱️",
+   "reading": {
+    "kind": "ficha",
+    "title": "El sistema sexagesimal",
+    "emoji": "📘",
+    "text": "1 hora = 60 minutos. 1 minuto = 60 segundos.\nLos ángulos también: 1 grado = 60 minutos, y se escribe 60′.\n2 h 15 min son 2 × 60 + 15 = 135 minutos.\nLo inventaron en Babilonia hace unos 4000 años.",
+    "voz": "Una hora es igual a sesenta minutos. Un minuto es igual a sesenta segundos.\nLos ángulos también: uno grado es igual a sesenta minutos, y se escribe seis cero minutos.\nDos horas quince minutos son dos por sesenta más quince es igual a ciento treinta y cinco minutos.\nLo inventaron en Babilonia hace unos cuatro mil años."
+   },
+   "gen": [
+    {
+     "g": "grados",
+     "n": 6,
+     "kinds": [
+      "minutos"
+     ]
+    },
+    {
+     "g": "tiempo",
+     "n": 3
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuántos segundos tiene una hora?",
+     "a": 3600,
+     "e": "60 × 60."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos minutos son 1,5 horas?",
+     "a": 90,
+     "e": "Una hora y media: 60 + 30."
+    },
+    {
+     "t": "tf",
+     "q": "2,30 horas son 2 horas y 30 minutos.",
+     "a": false,
+     "e": "0,30 horas son 18 minutos."
+    },
+    {
+     "q": "Una carrera dura 100 minutos. ¿Cuánto es?",
+     "a": "1 h 40 min",
+     "o": [
+      "1 h",
+      "10 h"
+     ],
+     "e": "60 + 40.",
+     "pic": "🏃"
+    }
+   ]
+  },
+  {
+   "id": "m6-ang-2",
+   "zone": "ang",
+   "title": "Sumar y restar tiempos y ángulos",
+   "emoji": "➕",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuidado al llegar a 60",
+    "emoji": "📘",
+    "text": "35 min + 40 min = 75 min, que son 1 h 15 min.\nPara restar, si faltan minutos, cambia 1 hora por 60 minutos:\n3 h 10 min − 1 h 30 min: 2 h 70 min − 1 h 30 min = 1 h 40 min.\nCon los grados se hace igual.",
+    "vozTitulo": "Cuidado al llegar a sesenta",
+    "voz": "Treinta y cinco minutos más cuarenta minutos es igual a setenta y cinco minutos, que son una hora quince minutos.\nPara restar, si faltan minutos, cambia una hora por sesenta minutos:\nTres horas diez minutos menos una hora treinta minutos: dos horas setenta minutos menos una hora treinta minutos es igual a una hora cuarenta minutos.\nCon los grados se hace igual."
+   },
+   "gen": [
+    {
+     "g": "grados",
+     "n": 9,
+     "kinds": [
+      "suma",
+      "resta"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Cuánto es 1 h 45 min + 30 min?",
+     "a": "2 h 15 min",
+     "o": [
+      "1 h 75 min",
+      "2 h 25 min"
+     ],
+     "e": "75 minutos son 1 hora y 15.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuánto es 4 h − 1 h 20 min?",
+     "a": "2 h 40 min",
+     "o": [
+      "3 h 20 min",
+      "2 h 80 min"
+     ],
+     "e": "3 h 60 min − 1 h 20 min.",
+     "wide": true
+    }
+   ]
+  },
+  {
+   "id": "m6-ang-3",
+   "zone": "ang",
+   "title": "Clases de ángulos",
+   "emoji": "📐",
+   "reading": {
+    "kind": "ficha",
+    "title": "Por parejas",
+    "emoji": "📘",
+    "text": "Agudo, recto, obtuso, llano (180 grados), cóncavo (más de 180) y completo (360).\nComplementarios: suman 90. Suplementarios: suman 180.\nConsecutivos: comparten un lado. Adyacentes: consecutivos que suman 180.\nOpuestos por el vértice: están enfrente y miden lo mismo.",
+    "voz": "Agudo, recto, obtuso, llano (ciento ochenta grados), cóncavo (más de ciento ochenta) y completo (trescientos sesenta).\nComplementarios: suman noventa. Suplementarios: suman ciento ochenta.\nConsecutivos: comparten un lado. Adyacentes: consecutivos que suman ciento ochenta.\nOpuestos por el vértice: están enfrente y miden lo mismo."
+   },
+   "gen": [
+    {
+     "g": "grados",
+     "n": 3,
+     "kinds": [
+      "comple"
+     ]
+    },
+    {
+     "g": "grados",
+     "n": 3,
+     "kinds": [
+      "suple"
+     ]
+    },
+    {
+     "g": "grados",
+     "n": 3,
+     "kinds": [
+      "triangulo"
+     ]
+    },
+    {
+     "g": "angulo",
+     "n": 2
+    }
+   ],
+   "items": [
+    {
+     "q": "Dos ángulos opuestos por el vértice. Uno mide 40°. ¿Y el otro?",
+     "a": "40°",
+     "o": [
+      "140°",
+      "50°"
+     ],
+     "e": "Miden lo mismo.",
+     "picSvg": "<svg viewBox=\"0 0 200 120\"><path d=\"M15 25L185 95\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M20 90L180 30\" fill=\"none\" stroke=\"#d92626\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos grados mide un ángulo completo?",
+     "a": 360,
+     "e": "Una vuelta entera.",
+     "u": "°"
+    },
+    {
+     "t": "match",
+     "q": "Une cada pareja con su suma",
+     "p": [
+      [
+       "complementarios",
+       "90°"
+      ],
+      [
+       "suplementarios",
+       "180°"
+      ],
+      [
+       "los de un triángulo",
+       "180° los tres"
+      ],
+      [
+       "los de un cuadrilátero",
+       "360°"
+      ]
+     ],
+     "e": "La C va antes que la S, y 90 antes que 180."
+    }
+   ]
+  },
+  {
+   "id": "m6-ang-4",
+   "zone": "ang",
+   "title": "Probabilidad",
+   "emoji": "🎲",
+   "reading": {
+    "kind": "ficha",
+    "title": "Casos a favor entre casos posibles",
+    "emoji": "📘",
+    "text": "Con un dado, sacar par: 3 casos a favor de 6 posibles. 3/6 = 1/2.\nLa probabilidad va de 0, imposible, a 1, seguro. También se dice en tanto por ciento.\nEsto vale si todos los casos tienen las mismas opciones.",
+    "voz": "Con un dado, sacar par: tres casos a favor de seis posibles. Tres sextos es igual a un medio.\nLa probabilidad va de cero, imposible, a uno, seguro. También se dice en tanto por ciento.\nEsto vale si todos los casos tienen las mismas opciones."
+   },
+   "gen": [
+    {
+     "g": "laplace",
+     "n": 8
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Qué probabilidad tiene algo seguro?",
+     "a": 1,
+     "e": "Todos los casos son a favor."
+    },
+    {
+     "t": "num",
+     "q": "¿Qué probabilidad tiene algo imposible?",
+     "a": 0,
+     "e": "Ningún caso es a favor."
+    },
+    {
+     "q": "Sacar cara con una moneda. ¿Qué tanto por ciento es?",
+     "a": "50 %",
+     "o": [
+      "25 %",
+      "100 %"
+     ],
+     "e": "1 de 2."
+    },
+    {
+     "q": "¿Qué es más probable?",
+     "a": "sacar par en un dado",
+     "o": [
+      "sacar un 6",
+      "sacar menos de 3"
+     ],
+     "e": "3 de 6 es lo máximo aquí.",
+     "wide": true,
+     "pic": "🎲"
+    }
+   ]
+  },
+  {
+   "id": "m6-ang-5",
+   "zone": "ang",
+   "title": "Contar combinaciones",
+   "emoji": "👕",
+   "reading": {
+    "kind": "ficha",
+    "title": "Árbol o multiplicación",
+    "emoji": "📘",
+    "text": "Con 3 camisetas y 2 pantalones: por cada camiseta, 2 opciones. 3 × 2 = 6.\nSi importa el orden: 3 personas en fila se colocan de 3 × 2 × 1 = 6 maneras.\nUn dibujo en forma de árbol ayuda a no dejarse ninguna.",
+    "voz": "Con tres camisetas y dos pantalones: por cada camiseta, dos opciones. Tres por dos es igual a seis.\nSi importa el orden: tres personas en fila se colocan de tres por dos por uno es igual a seis maneras.\nUn dibujo en forma de árbol ayuda a no dejarse ninguna."
+   },
+   "gen": [
+    {
+     "g": "combina",
+     "n": 6
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿De cuántas formas se colocan 3 libros en una estantería?",
+     "a": 6,
+     "e": "3 × 2 × 1.",
+     "pic": "📚"
+    },
+    {
+     "t": "num",
+     "q": "¿Y 4 libros?",
+     "a": 24,
+     "e": "4 × 3 × 2 × 1.",
+     "pic": "📚"
+    },
+    {
+     "t": "num",
+     "q": "Tiras dos monedas. ¿Cuántos resultados distintos hay?",
+     "a": 4,
+     "e": "Cara-cara, cara-cruz, cruz-cara y cruz-cruz."
+    },
+    {
+     "t": "num",
+     "q": "Un candado tiene 3 ruedas con cifras del 0 al 9. ¿Cuántas claves hay?",
+     "a": 1000,
+     "e": "10 × 10 × 10.",
+     "pic": "🔒"
+    },
+    {
+     "t": "num",
+     "q": "Tiras dos dados. ¿Cuántos resultados posibles hay?",
+     "a": 36,
+     "e": "6 × 6.",
+     "pic": "🎲"
+    }
+   ]
+  },
+  {
+   "id": "m6-ang-6",
+   "zone": "ang",
+   "title": "Volumen de prismas y pirámides",
+   "emoji": "🗼",
+   "reading": {
+    "kind": "ficha",
+    "title": "Base por altura",
+    "emoji": "📘",
+    "text": "Prisma: área de la base × altura. Una caja: largo × ancho × alto.\nPirámide: lo mismo, dividido entre 3.\nÁrea de un prisma: la suma de todas sus caras. Un cubo de 2 cm de arista tiene 6 caras de 4 cm²: 24 cm².",
+    "voz": "Prisma: área de la base por altura. Una caja: largo por ancho por alto.\nPirámide: lo mismo, dividido entre tres.\nÁrea de un prisma: la suma de todas sus caras. Un cubo de dos centímetros de arista tiene seis caras de cuatro centímetros cuadrados: veinticuatro centímetros cuadrados."
+   },
+   "gen": [
+    {
+     "g": "volumen",
+     "n": 4,
+     "kinds": [
+      "prisma"
+     ]
+    },
+    {
+     "g": "volumen",
+     "n": 2,
+     "kinds": [
+      "cubo"
+     ]
+    },
+    {
+     "g": "volumen",
+     "n": 2,
+     "kinds": [
+      "piramide"
+     ]
+    },
+    {
+     "g": "volumen",
+     "n": 2,
+     "kinds": [
+      "area"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "La base de un prisma mide 20 cm² y su altura, 5 cm. ¿Cuál es su volumen?",
+     "a": 100,
+     "e": "20 × 5.",
+     "u": "cm³",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Una pecera de 5 × 3 × 4 dm, llena. ¿Cuántos litros tiene?",
+     "a": 60,
+     "e": "60 dm³ son 60 litros.",
+     "u": "l",
+     "long": true,
+     "pic": "🐠"
+    },
+    {
+     "t": "num",
+     "q": "La base de una pirámide mide 12 m² y su altura, 5 m. ¿Cuál es su volumen?",
+     "a": 20,
+     "e": "12 × 5 : 3.",
+     "u": "m³",
+     "long": true
+    }
+   ]
+  },
+  {
+   "id": "m6-ang-7",
+   "zone": "ang",
+   "title": "El gran reto final",
+   "emoji": "🏆",
+   "reading": {
+    "kind": "ficha",
+    "title": "Todo junto",
+    "emoji": "📘",
+    "text": "Aquí se mezcla lo de todo el curso.\nLee dos veces, apunta los datos y decide qué operación es.\nY al acabar, pregúntate: ¿puede ser?"
+   },
+   "items": [
+    {
+     "t": "num",
+     "q": "Una piscina de 10 × 5 × 2 m se llena. ¿Cuántos metros cúbicos de agua tiene?",
+     "a": 100,
+     "e": "10 × 5 × 2.",
+     "u": "m³",
+     "long": true,
+     "pic": "🏊"
+    },
+    {
+     "t": "num",
+     "q": "Un móvil de 250 € está rebajado un 20 %. ¿Cuánto cuesta?",
+     "a": 200,
+     "e": "El 20 % son 50 €.",
+     "u": "€",
+     "long": true,
+     "pic": "📱"
+    },
+    {
+     "t": "num",
+     "q": "A las 7 hay −3 °C y a mediodía, 12 °C. ¿Cuántos grados sube?",
+     "a": 15,
+     "e": "3 hasta el 0 y 12 más.",
+     "u": "°C",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "En un mapa a escala 1 : 200 000, dos pueblos están a 6 cm. ¿Cuántos kilómetros hay?",
+     "a": 12,
+     "e": "1 cm son 2 km.",
+     "u": "km",
+     "long": true,
+     "pic": "🗺️"
+    },
+    {
+     "t": "num",
+     "q": "3/5 de las 200 plantas son olivos. ¿Cuántos olivos hay?",
+     "a": 120,
+     "e": "200 : 5 × 3.",
+     "long": true,
+     "pic": "🌳"
+    },
+    {
+     "t": "num",
+     "q": "Dos barcos salen hoy. Uno vuelve cada 6 días y otro, cada 9. ¿Dentro de cuántos días coinciden?",
+     "a": 18,
+     "e": "m.c.m. de 6 y 9.",
+     "long": true,
+     "pic": "⛵"
+    },
+    {
+     "t": "num",
+     "q": "Un coche gasta 6 litros cada 100 km. ¿Cuántos gasta en 350 km?",
+     "a": 21,
+     "e": "350 × 6 : 100.",
+     "u": "l",
+     "long": true,
+     "pic": "🚗"
+    },
+    {
+     "t": "num",
+     "q": "Una rueda de 10 m de radio. ¿Cuánto mide su circunferencia? Usa π = 3,14",
+     "a": 62.8,
+     "e": "20 × 3,14.",
+     "u": "m",
+     "dec": true,
+     "long": true,
+     "pic": "🎡"
+    },
+    {
+     "t": "num",
+     "q": "Con 2,4 litros lleno vasos de 0,3. ¿Cuántos salen?",
+     "a": 8,
+     "e": "24 : 3.",
+     "long": true,
+     "pic": "🥤"
+    },
+    {
+     "t": "num",
+     "q": "La media de 4 números es 10. Tres son 8, 9 y 11. ¿Cuál es el cuarto?",
+     "a": 12,
+     "e": "40 − 28.",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Un terreno de 50 × 80 m. ¿Cuántos metros de valla lo rodean?",
+     "a": 260,
+     "e": "50 + 80 + 50 + 80.",
+     "u": "m",
+     "long": true
+    }
+   ]
+  }
+ ]
+}

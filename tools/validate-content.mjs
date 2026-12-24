@@ -16,6 +16,7 @@ const TYPES = ['mc', 'tf', 'fill', 'order', 'match', 'num', 'clock', 'coins', 's
 // Los generadores se leen del propio código, para no repetir la lista aquí
 const { GEN } = await import(pathToFileURL(at('js/generators.js')));
 await import(pathToFileURL(at('js/generators5.js')));
+await import(pathToFileURL(at('js/generators6.js')));
 const GENS = Object.keys(GEN);
 const ids = new Set();
 let nLevels = 0, nItems = 0, nReadings = 0;
