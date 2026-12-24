@@ -2578,7 +2578,7 @@
     "title": "Masa entre volumen",
     "emoji": "📘",
     "text": "Densidad = masa : volumen. Si 200 g ocupan 100 cm³, son 2 g por cm³.\nEl agua tiene 1 g por cm³. Lo que tiene menos, flota; lo que tiene más, se hunde.\nMasa: con la balanza. Volumen de una piedra: lo que sube el agua al meterla en la probeta.\nEl aceite flota sobre el agua.",
-    "voz": "Densidad es igual a masa : volumen. Si doscientos gramos ocupan cien centímetros cúbicos, son dos gramos por cm³.\nEl agua tiene un gramo por cm³. Lo que tiene menos, flota; lo que tiene más, se hunde.\nMasa: con la balanza. Volumen de una piedra: lo que sube el agua al meterla en la probeta.\nEl aceite flota sobre el agua."
+    "voz": "Densidad es igual a masa entre volumen. Si doscientos gramos ocupan cien centímetros cúbicos, son dos gramos por centímetro cúbico.\nEl agua tiene un gramo por centímetro cúbico. Lo que tiene menos, flota; lo que tiene más, se hunde.\nMasa: con la balanza. Volumen de una piedra: lo que sube el agua al meterla en la probeta.\nEl aceite flota sobre el agua."
    },
    "items": [
     {
