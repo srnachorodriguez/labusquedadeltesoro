@@ -645,7 +645,8 @@
     "kind": "ficha",
     "title": "Palabras que nacen de otras",
     "emoji": "📘",
-    "text": "Primitiva: no viene de ninguna otra. Pan.\nDerivada: nace de una primitiva al añadirle un trozo. Panadero, panadería, empanada.\nEl trozo puede ir detrás (flor-ista) o delante (des-hacer)."
+    "text": "Primitiva: no viene de ninguna otra. Pan.\nDerivada: nace de una primitiva al añadirle un trozo. Panadero, panadería, empanada.\nEl trozo puede ir detrás (flor-ista) o delante (des-hacer).",
+    "voz": "Primitiva: no viene de ninguna otra. Pan.\nDerivada: nace de una primitiva al añadirle un trozo. Panadero, panadería, empanada.\nEl trozo puede ir detrás, como en florista, o delante, como en deshacer."
    },
    "items": [
     {

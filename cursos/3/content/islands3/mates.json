@@ -702,7 +702,8 @@
     "kind": "ficha",
     "title": "Decenas de millar",
     "emoji": "📘",
-    "text": "Diez millares forman una decena de millar: 10 000, diez mil.\n34 582 se lee «treinta y cuatro mil quinientos ochenta y dos». Primero los miles y después el resto.\nEn 34 582 el 3 vale 30 000 y el 4 vale 4000."
+    "text": "Diez millares forman una decena de millar: 10 000, diez mil.\n34 582 se lee «treinta y cuatro mil quinientos ochenta y dos». Primero los miles y después el resto.\nEn 34 582 el 3 vale 30 000 y el 4 vale 4000.",
+    "voz": "Diez millares forman una decena de millar: diez mil.\nPara leer un número de cinco cifras, primero se dicen los miles y después el resto. Por ejemplo: treinta y cuatro mil quinientos ochenta y dos.\nEn ese número, el tres vale treinta mil y el cuatro vale cuatro mil."
    },
    "gen": [
     {
@@ -764,7 +765,8 @@
     "kind": "ficha",
     "title": "De izquierda a derecha",
     "emoji": "📘",
-    "text": "Es mayor el que tiene más cifras.\nSi tienen las mismas, compara la primera cifra de la izquierda. Si es igual, la siguiente.\nPara redondear a los millares, mira las centenas: menos de 5, se queda; 5 o más, sube. 12 700 es casi 13 000."
+    "text": "Es mayor el que tiene más cifras.\nSi tienen las mismas, compara la primera cifra de la izquierda. Si es igual, la siguiente.\nPara redondear a los millares, mira las centenas: menos de 5, se queda; 5 o más, sube. 12 700 es casi 13 000.",
+    "voz": "Es mayor el que tiene más cifras.\nSi tienen las mismas, compara la primera cifra de la izquierda. Si es igual, la siguiente.\nPara redondear a los millares, mira las centenas: menos de cinco, se queda; cinco o más, sube. Doce mil setecientos es casi trece mil."
    },
    "gen": [
     {
@@ -1488,7 +1490,8 @@
     "kind": "ficha",
     "title": "Los nombres de las partes",
     "emoji": "📘",
-    "text": "En una suma: sumando + sumando = suma o total.\nEn una resta: minuendo − sustraendo = diferencia.\nPropiedad conmutativa: el orden no cambia el total. 3 + 5 = 5 + 3.\nPropiedad asociativa: da igual cuáles juntes primero. (2 + 8) + 6 = 2 + (8 + 6)."
+    "text": "En una suma: sumando + sumando = suma o total.\nEn una resta: minuendo − sustraendo = diferencia.\nPropiedad conmutativa: el orden no cambia el total. 3 + 5 = 5 + 3.\nPropiedad asociativa: da igual cuáles juntes primero. (2 + 8) + 6 = 2 + (8 + 6).",
+    "voz": "En una suma, los números que se suman son los sumandos y el resultado es la suma o total.\nEn una resta, minuendo menos sustraendo es igual a diferencia.\nPropiedad conmutativa: el orden no cambia el total. Tres más cinco es igual que cinco más tres.\nPropiedad asociativa: da igual cuáles juntes primero. Dos más ocho, y luego seis, es igual que ocho más seis, y luego dos."
    },
    "items": [
     {
@@ -1938,7 +1941,8 @@
     "kind": "ficha",
     "title": "Más o menos, ¿cuánto dará?",
     "emoji": "📘",
-    "text": "Estimar es calcular a ojo, sin hacer la cuenta exacta.\nRedondea los números y suma o resta: 298 + 405 es más o menos 300 + 400 = 700.\nTantear es probar: ¿y si es 5? Me paso. ¿Y si es 4? ¡Sí!\nAsí sabes si tu resultado tiene sentido."
+    "text": "Estimar es calcular a ojo, sin hacer la cuenta exacta.\nRedondea los números y suma o resta: 298 + 405 es más o menos 300 + 400 = 700.\nTantear es probar: ¿y si es 5? Me paso. ¿Y si es 4? ¡Sí!\nAsí sabes si tu resultado tiene sentido.",
+    "voz": "Estimar es calcular a ojo, sin hacer la cuenta exacta.\nRedondea los números y suma o resta. Doscientos noventa y ocho más cuatrocientos cinco es más o menos trescientos más cuatrocientos: setecientos.\nTantear es probar: ¿y si es cinco? Me paso. ¿Y si es cuatro? ¡Sí!\nAsí sabes si tu resultado tiene sentido."
    },
    "items": [
     {
@@ -2175,7 +2179,8 @@
     "kind": "ficha",
     "title": "El dinero que entra y sale",
     "emoji": "📘",
-    "text": "Ingreso: dinero que entra. La paga, vender algo.\nGasto: dinero que sale. Comprar un cuento.\nAhorro: lo que guardas. Ahorro = ingresos − gastos."
+    "text": "Ingreso: dinero que entra. La paga, vender algo.\nGasto: dinero que sale. Comprar un cuento.\nAhorro: lo que guardas. Ahorro = ingresos − gastos.",
+    "voz": "Ingreso: dinero que entra. La paga, vender algo.\nGasto: dinero que sale. Comprar un cuento.\nAhorro: lo que guardas. Es igual a los ingresos menos los gastos."
    },
    "gen": [
     {
@@ -2713,7 +2718,8 @@
     "kind": "ficha",
     "title": "Factores y producto",
     "emoji": "📘",
-    "text": "Factor × factor = producto. En 6 × 4 = 24, los factores son 6 y 4, y el producto, 24.\nConmutativa: 6 × 4 = 4 × 6.\nAsociativa: (2 × 5) × 7 = 2 × (5 × 7).\nPor 1, el número se queda igual. Por 0, siempre da 0."
+    "text": "Factor × factor = producto. En 6 × 4 = 24, los factores son 6 y 4, y el producto, 24.\nConmutativa: 6 × 4 = 4 × 6.\nAsociativa: (2 × 5) × 7 = 2 × (5 × 7).\nPor 1, el número se queda igual. Por 0, siempre da 0.",
+    "voz": "Los números que se multiplican son los factores, y el resultado es el producto. En seis por cuatro, veinticuatro, los factores son seis y cuatro, y el producto, veinticuatro.\nConmutativa: seis por cuatro es igual que cuatro por seis.\nAsociativa: dos por cinco, y luego por siete, es igual que cinco por siete, y luego por dos.\nPor uno, el número se queda igual. Por cero, siempre da cero."
    },
    "items": [
     {
@@ -3313,7 +3319,8 @@
     "kind": "ficha",
     "title": "Primero una cosa, después otra",
     "emoji": "📘",
-    "text": "A veces falta un dato y hay que calcularlo antes: es la pregunta intermedia.\nCompro 3 libretas de 2 € y pago con 10 €. ¿Cuánto me devuelven?\nPrimero: ¿cuánto cuestan las libretas? 3 × 2 = 6 €.\nDespués: 10 − 6 = 4 €."
+    "text": "A veces falta un dato y hay que calcularlo antes: es la pregunta intermedia.\nCompro 3 libretas de 2 € y pago con 10 €. ¿Cuánto me devuelven?\nPrimero: ¿cuánto cuestan las libretas? 3 × 2 = 6 €.\nDespués: 10 − 6 = 4 €.",
+    "voz": "A veces falta un dato y hay que calcularlo antes: es la pregunta intermedia.\nCompro tres libretas de dos euros y pago con diez euros. ¿Cuánto me devuelven?\nPrimero: ¿cuánto cuestan las libretas? Tres por dos, seis euros.\nDespués: diez menos seis, cuatro euros."
    },
    "gen": [
     {
@@ -3998,7 +4005,8 @@
     "kind": "ficha",
     "title": "El cero también cuenta",
     "emoji": "📘",
-    "text": "408 : 4. El 4 en 4 cabe 1 vez. El 4 en 0 cabe 0 veces: ponemos un 0. El 4 en 8 cabe 2 veces. Resultado: 102.\nSi al bajar una cifra no cabe, se escribe un 0 en el cociente y se baja la siguiente.\nPrueba: divisor × cociente + resto = dividendo."
+    "text": "408 : 4. El 4 en 4 cabe 1 vez. El 4 en 0 cabe 0 veces: ponemos un 0. El 4 en 8 cabe 2 veces. Resultado: 102.\nSi al bajar una cifra no cabe, se escribe un 0 en el cociente y se baja la siguiente.\nPrueba: divisor × cociente + resto = dividendo.",
+    "voz": "Vamos a dividir cuatrocientos ocho entre cuatro. El cuatro en cuatro cabe una vez. El cuatro en cero cabe cero veces: ponemos un cero. El cuatro en ocho cabe dos veces. Resultado: ciento dos.\nSi al bajar una cifra no cabe, se escribe un cero en el cociente y se baja la siguiente.\nPrueba: divisor por cociente, más el resto, es igual al dividendo."
    },
    "items": [
     {
@@ -4667,7 +4675,8 @@
     "kind": "ficha",
     "title": "Un dibujo puede valer mucho",
     "emoji": "📘",
-    "text": "En un pictograma los datos se cuentan con dibujos.\nLa leyenda dice cuánto vale cada dibujo. Si 🍄 = 10 setas, 🍄🍄🍄 son 30 setas.\nMedio dibujo vale la mitad."
+    "text": "En un pictograma los datos se cuentan con dibujos.\nLa leyenda dice cuánto vale cada dibujo. Si 🍄 = 10 setas, 🍄🍄🍄 son 30 setas.\nMedio dibujo vale la mitad.",
+    "voz": "En un pictograma los datos se cuentan con dibujos.\nLa leyenda dice cuánto vale cada dibujo. Si una seta vale diez setas, tres dibujos son treinta setas.\nMedio dibujo vale la mitad."
    },
    "gen": [
     {
@@ -5321,7 +5330,8 @@
     "kind": "ficha",
     "title": "¿Qué trozo es más grande?",
     "emoji": "📘",
-    "text": "Si el número de abajo es igual, gana la que tiene más partes: 3/5 es mayor que 2/5.\nSi el de arriba es 1, gana la que tiene el de abajo más pequeño: 1/2 es mayor que 1/4, porque los trozos son más grandes.\nCuando arriba y abajo son iguales, es la unidad entera: 4/4 = 1."
+    "text": "Si el número de abajo es igual, gana la que tiene más partes: 3/5 es mayor que 2/5.\nSi el de arriba es 1, gana la que tiene el de abajo más pequeño: 1/2 es mayor que 1/4, porque los trozos son más grandes.\nCuando arriba y abajo son iguales, es la unidad entera: 4/4 = 1.",
+    "voz": "Si el número de abajo es igual, gana la que tiene más partes: tres quintos es mayor que dos quintos.\nSi el de arriba es uno, gana la que tiene el de abajo más pequeño: un medio es mayor que un cuarto, porque los trozos son más grandes.\nCuando arriba y abajo son iguales, es la unidad entera: cuatro cuartos son uno."
    },
    "items": [
     {
@@ -6227,7 +6237,8 @@
     "kind": "ficha",
     "title": "Pasar de unos a otros",
     "emoji": "📘",
-    "text": "1 hora = 60 minutos. 1 minuto = 60 segundos.\nMedia hora = 30 minutos. Un cuarto de hora = 15 minutos.\nPara saber cuánto dura algo, cuenta desde que empieza hasta que acaba."
+    "text": "1 hora = 60 minutos. 1 minuto = 60 segundos.\nMedia hora = 30 minutos. Un cuarto de hora = 15 minutos.\nPara saber cuánto dura algo, cuenta desde que empieza hasta que acaba.",
+    "voz": "Una hora son sesenta minutos. Un minuto son sesenta segundos.\nMedia hora son treinta minutos. Un cuarto de hora, quince minutos.\nPara saber cuánto dura algo, cuenta desde que empieza hasta que acaba."
    },
    "items": [
     {
