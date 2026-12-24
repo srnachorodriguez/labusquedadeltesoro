@@ -8,6 +8,8 @@ export const avatarCfg = (cfg = save.profile?.avatar) => {
   const c = { ...C.avatar.default, ...(cfg || {}) };
   return { pirate: pick('pirates', c.pirate).id, frame: pick('frames', c.frame).id, pet: pick('pets', c.pet).id };
 };
+/** Dibujo del transporte del mapa. Si su nombre lleva {personaje}, va montado el que ha elegido el niño. */
+export const shipImg = () => (C.manifest.map.ship || '').replace('{personaje}', avatarCfg().pirate);
 const esc = s => String(s).replace(/"/g, '&quot;');
 
 /** Retrato redondo (cara + marco de premio + compañero). Ocupa todo su contenedor. */

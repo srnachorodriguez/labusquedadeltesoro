@@ -6,6 +6,7 @@ import { save, persist } from './store.js';
 import { sfx } from './audio.js';
 import { esc } from './util.js';
 import { T } from './tema.js';
+import { shipImg } from './avatar.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 export const TREASURE = 'tesoro';
@@ -24,7 +25,7 @@ function shipMarkup() {
   if (!C.manifest.map.ship) return '';
   const shadow = ESC.sombra(w, hgt);
   return `<g class="bob">${shadow}
-    <image href="${esc(C.manifest.map.ship)}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
+    <image href="${esc(shipImg())}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
 }
 
 let labels = [];

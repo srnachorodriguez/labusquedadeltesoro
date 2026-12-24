@@ -7,7 +7,7 @@ import { native } from './platform.js';
 import { renderMap } from './map.js';
 import { playLevel } from './game.js';
 import { T, artOf } from './tema.js';
-import { avatarSvg, pirateFull, avatarCfg, lockReason, mascotSvg, mascot, mascotName, phrase, trophiesCount } from './avatar.js';
+import { avatarSvg, pirateFull, avatarCfg, shipImg, lockReason, mascotSvg, mascot, mascotName, phrase, trophiesCount } from './avatar.js';
 import { encode, decode, mySummary, treasureValue, qrText, parseQr, findFriend, friendLink, tagOf, myTag, otherCourse, QR_TAG } from './friends.js';
 import { scanQr, qrSvg } from './scan.js';
 import qrcode from './vendor/qrcode.js';
@@ -677,7 +677,7 @@ function tutorial() {
     { text: `¡Hola, ${titleOf()} ${save.profile.name}! Soy ${mascotName()}. Te enseño a jugar. ¡Es muy fácil!`, say: '¡Hola! Te voy a enseñar a jugar. ¡Es muy fácil!',
       art: () => h('div', { class: 'tart tmascot' }, h('div', { class: 'mascot hop', svg: mascotSvg() })) },
     { text: T.say.tutoMap,
-      art: () => h('div', { class: 'tart tmap', style: `background-image:url(${L.image})` }, h('img', { class: 'tship', src: C.manifest.map.ship, alt: '' }), h('span', { class: 'tfinger' }, '👆')) },
+      art: () => h('div', { class: 'tart tmap', style: `background-image:url(${L.image})` }, h('img', { class: 'tship', src: shipImg(), alt: '' }), h('span', { class: 'tfinger' }, '👆')) },
     { text: T.say.tutoPath,
       art: () => h('div', { class: 'tart tpath', style: isl?.bg ? `background-image:url(${isl.bg})` : '' }, node('won', '🍌'), node('won', '🐉'), node('next', '🧀', h('span', { class: 'here-tag' }, '¡Aquí!'))) },
     { text: T.say.tutoPregunta || 'Lee la pregunta y toca la respuesta correcta. ¡Tómate tu tiempo!',

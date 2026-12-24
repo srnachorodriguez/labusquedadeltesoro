@@ -87,7 +87,9 @@ for (const [name, L] of Object.entries(m.map?.layouts || {})) {
   }
 }
 if (!m.map?.layouts) errors.push('manifest: falta map.layouts');
-for (const f of [m.map?.ship, m.treasureBg, m.treasureBgH, ...m.islands.flatMap(i => [i.bg, i.bgH]), ...Object.values(m.map?.layouts || {}).map(l => l.image), ...mascots.mascots.map(x => x.img)].filter(Boolean))
+// El transporte puede cambiar con el personaje: tiene que haber un dibujo por cada uno
+const transportes = m.map?.ship?.includes('{personaje}') ? read(m.avatar).pirates.map(p => m.map.ship.replace('{personaje}', p.id)) : [m.map?.ship];
+for (const f of [...transportes, m.treasureBg, m.treasureBgH, ...m.islands.flatMap(i => [i.bg, i.bgH]), ...Object.values(m.map?.layouts || {}).map(l => l.image), ...mascots.mascots.map(x => x.img)].filter(Boolean))
   if (!existsSync(at(f))) errors.push(`falta la imagen www/${f}`);
 
 // Ficha del curso (js/tema-curso.js) y sus datos (cursos/N/curso.json)

@@ -6,7 +6,7 @@ import json
 import sys
 from pathlib import Path
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageChops, ImageDraw
 from scipy import ndimage as ndi
 ROOT = Path(__file__).resolve().parents[2]
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'img1'
@@ -32,7 +32,8 @@ HUECOS = {'alba', 'noa', 'medallamedio', 'medallaingles', 'premio-dragon'}
 
 def recorta(img, centro=False, n=''):
     """Quita el blanco que toca el borde (y el del centro, en los marcos) y suaviza el contorno."""
-    im = np.asarray(img.resize((1200, 1200), Image.LANCZOS)).astype(np.float32); mn, mx = im.min(2), im.max(2)
+    # (sin deformarla: el dragón no es cuadrado)
+    im = np.asarray(img.resize((round(img.width * 1200 / img.height), 1200), Image.LANCZOS)).astype(np.float32); mn, mx = im.min(2), im.max(2)
     blanco = (mn > 228) & (mx - mn < 28)
     lab, _ = ndi.label(ndi.binary_erosion(blanco, iterations=9, border_value=1) if n in ABIERTOS else blanco); H, W = lab.shape
     fuera = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])))
@@ -90,9 +91,30 @@ for n in ('dragon', 'fenix'):
 av.write_text(json.dumps(avatar, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 for n in 'lengua mates medio ingles'.split():
     if im := abre(f'medalla{n}'): guarda(ajusta(recorta(im, True, f'medalla{n}'), 520, 2), f'premios/marco-{n}.webp')
+# El dragón lleva montado al personaje que elige el niño: una imagen por personaje. El jinete va delante del ala de atrás y detrás de todo lo demás.
+# CERCA es el contorno de lo que lo tapa (ala de delante, lomo, oreja y cuernos), en píxeles del original de 2336 × 1752.
+CERCA = [(500, 440), (556, 365), (640, 350), (740, 352), (900, 390), (1000, 433), (1080, 470), (1181, 545), (1181, 540), (1181, 505), (1193, 506), (1213, 527), (1226, 563), (1224, 597),
+         (1220, 640), (1218, 673), (1223, 723), (1240, 777), (1267, 827), (1293, 861), (1340, 890), (1380, 886), (1420, 877), (1453, 857), (1480, 827), (1488, 817), (1467, 807), (1493, 760), (1480, 707),
+         (1462, 690), (1473, 685), (1543, 695), (1573, 667), (1523, 637), (1493, 573), (1493, 540), (1507, 520), (1530, 540), (1580, 570), (1640, 500), (1700, 500), (2336, 600), (2336, 1752), (0, 1752), (0, 900)]
+# Centro de la cara de cada personaje, de 0 a 1 a lo ancho de su imagen
+CARA_X = dict(adam=.52, alba=.47, carla=.56, iker=.5, martin=.41, mei=.55, mohamed=.55, noa=.47, olivia=.52, pablo=.43, yusuf=.55, zoe=.49)
 if im := abre('dragon'):
-    d = ajusta(recorta(im), 640); guarda(d, 'map/dragon.webp')
-    mf = ROOT / 'cursos/1/content/manifest.json'; m = json.loads(mf.read_text(encoding='utf-8')); m['map']['shipRatio'] = round(d.height / d.width, 3)
+    d = recorta(im); k = d.width / 2336
+    m = Image.new('L', (d.width * 2, d.height * 2)); ImageDraw.Draw(m).polygon([(x * k * 2, y * k * 2) for x, y in CERCA], fill=255)
+    cerca = d.copy(); cerca.putalpha(ImageChops.multiply(d.getchannel('A'), m.resize(d.size, Image.LANCZOS)))
+    lienzos = {}
+    for n, cara in CARA_X.items():
+        f = OUT / f'personajes/{n}.webp'
+        if not f.exists(): continue
+        q = Image.open(f).convert('RGBA'); q = q.crop((0, 0, q.width, round(q.height * .6)))
+        ancho = round(594 * k); q = q.resize((ancho, round(q.height * ancho / q.width)), Image.LANCZOS)
+        c = d.copy(); c.alpha_composite(q, (round(1335 * k - ancho * cara), round(900 * k) - q.height)); c.alpha_composite(cerca); lienzos[n] = c
+    # Todas con el mismo encuadre, para que el dragón no cambie de sitio al cambiar de personaje
+    cajas = [c.getchannel('A').point(lambda v: 255 * (v > 12)).getbbox() for c in lienzos.values()]
+    caja = (min(c[0] for c in cajas) - 4, max(0, min(c[1] for c in cajas) - 4), max(c[2] for c in cajas) + 5, max(c[3] for c in cajas) + 5)
+    alto = round(720 * (caja[3] - caja[1]) / (caja[2] - caja[0]))
+    for n, c in lienzos.items(): guarda(c.crop(caja).resize((720, alto), Image.LANCZOS), f'map/dragon-{n}.webp')
+    mf = ROOT / 'cursos/1/content/manifest.json'; m = json.loads(mf.read_text(encoding='utf-8')); m['map'] |= {'ship': 'img/map/dragon-{personaje}.webp', 'shipRatio': round(alto / 720, 3)}
     mf.write_text(json.dumps(m, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 for n, dst, tam in (('mapa', 'mapa-vertical', (1530, 2720)), ('mapa_h', 'mapa-horizontal', (2720, 1530))):
     if im := abre(n): guarda(im.resize(tam, Image.LANCZOS), f'map/{dst}.webp', 80)

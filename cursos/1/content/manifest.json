@@ -37,15 +37,15 @@
   ],
   "map": {
     "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; dock = desplazamiento del punto donde se para el dragón. labelScale y shipWidth ajustan el tamaño del cartel y del dragón. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 1º no se navega: el dragón vuela en arco de un sitio a otro.",
-    "ship": "img/map/dragon.webp",
-    "shipRatio": 0.903,
+    "ship": "img/map/dragon-{personaje}.webp",
+    "shipRatio": 0.718,
     "layouts": {
       "vertical": {
         "image": "img/map/mapa-vertical.webp",
         "w": 1530,
         "h": 2720,
         "labelScale": 1.25,
-        "shipWidth": 270,
+        "shipWidth": 330,
         "islands": {
           "lengua": {
             "x": 270,
@@ -70,7 +70,7 @@
             ],
             "dock": [
               -340,
-              -90
+              -50
             ]
           },
           "tesoro": {
@@ -96,7 +96,7 @@
             ],
             "dock": [
               430,
-              40
+              75
             ]
           },
           "ingles": {
@@ -119,7 +119,7 @@
         "w": 2720,
         "h": 1530,
         "labelScale": 1.05,
-        "shipWidth": 260,
+        "shipWidth": 320,
         "islands": {
           "lengua": {
             "x": 545,
