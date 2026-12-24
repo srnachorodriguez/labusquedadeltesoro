@@ -86,7 +86,7 @@ El comprobador da error si a una pregunta le falta la explicación, y avisa si h
 5. `android/app/src/<flavor>/res/`: iconos y pantalla de inicio. El nombre de la app va en `values/strings.xml` (`npm run validate` avisa si falta). Si el fondo es oscuro, `values/curso.xml` como el de `cuarto`.
 6. `docs/<página>.html`, `docs/amigoN.html` y `docs/privacidadN.html`, y los colores de su tarjeta en `docs/estilo.css`.
 
-Códigos de amigo: la marca y la versión no se pueden repetir entre cursos ni cambiar en uno publicado. `TP1` es de 2º, así que 1º debe usar `TP0`. Versiones usadas: 1 y 2 (2º), 3 (4º), 4 (1º), 5 (3º) y 6 (5º); reservada para 6º: 7.
+Códigos de amigo: la marca y la versión no se pueden repetir entre cursos ni cambiar en uno publicado. `TP1` es de 2º, así que 1º debe usar `TP0`. Versiones usadas: 1 y 2 (2º), 3 (4º), 4 (1º), 5 (3º), 6 (5º) y 7 (6º).
 
 ### 1º · El tesoro encantado (castillos y dragones)
 
@@ -99,6 +99,10 @@ Lo suyo está en `cursos/3/` y su web en `docs/jugar3/`. Se prueba con `npm run 
 ### 5º · El tesoro faraónico (antiguo Egipto)
 
 Lo suyo está en `cursos/5/` y su web en `docs/jugar5/`. Se prueba con `npm run serve5` y se compila con `tools\compilar-todo.ps1 -Cursos 5`. El coche va siempre por la carretera: su trazado está en `layout` (`cursos/5/content/manifest.json`) y se calcula con `tools/authoring/carretera5.py`. Si cambian los mapas, hay que volver a lanzarlo. Las imágenes se preparan con `tools/authoring/procesar_img5.py`.
+
+### 6º · El tesoro milenario (viaje en el tiempo)
+
+Lo suyo está en `cursos/6/` y su web en `docs/jugar6/`. Se prueba con `npm run serve6` y se compila con `tools\compilar-todo.ps1 -Cursos 6`. La nave vuela libre: no hay carretera ni trazado que calcular. Las preguntas salen de `tools/authoring/build_*6.py`, los dibujos de `dibujos6.py` y los ejercicios que cambian en cada partida de `www/js/generators6.js`. Las imágenes se preparan con `tools/authoring/procesar_img6.py`. **Las imágenes que hay ahora son provisionales**: no se publica hasta poner las definitivas.
 
 ## Probar en el ordenador
 

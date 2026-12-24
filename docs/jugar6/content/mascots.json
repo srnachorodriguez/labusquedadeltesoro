@@ -1,0 +1,136 @@
+{
+  "info": "Compañeros de viaje de 6º (viaje en el tiempo). 'art' es el artículo de la especie para el saludo («Soy Tic, el búho mecánico»). En las frases, {name} es el nombre del niño o niña.",
+  "mascots": [
+    {
+      "id": "tic",
+      "name": "Tic",
+      "species": "búho mecánico",
+      "art": "el",
+      "img": "img/mascots/tic.webp"
+    },
+    {
+      "id": "trici",
+      "name": "Trici",
+      "species": "triceratops",
+      "art": "el",
+      "img": "img/mascots/trici.webp"
+    },
+    {
+      "id": "mamu",
+      "name": "Mamu",
+      "species": "mamut",
+      "art": "la",
+      "img": "img/mascots/mamu.webp"
+    },
+    {
+      "id": "luba",
+      "name": "Luba",
+      "species": "lobita",
+      "art": "la",
+      "img": "img/mascots/luba.webp"
+    },
+    {
+      "id": "oca",
+      "name": "Oca",
+      "species": "oca",
+      "art": "la",
+      "img": "img/mascots/oca.webp"
+    },
+    {
+      "id": "vinci",
+      "name": "Vinci",
+      "species": "gato",
+      "art": "el",
+      "img": "img/mascots/vinci.webp"
+    },
+    {
+      "id": "cuco",
+      "name": "Cuco",
+      "species": "pajarito",
+      "art": "el",
+      "img": "img/mascots/cuco.webp"
+    },
+    {
+      "id": "dodo",
+      "name": "Dodo",
+      "species": "dodo",
+      "art": "el",
+      "img": "img/mascots/dodo.webp"
+    },
+    {
+      "id": "bit",
+      "name": "Bit",
+      "species": "robot",
+      "art": "el",
+      "img": "img/mascots/bit.webp"
+    }
+  ],
+  "phrases": {
+    "hello": [
+      "¡Hola, {name}! ¿Subimos a la nave?",
+      "¡Hola, {name}! El tiempo nos espera.",
+      "¡Qué bien verte, {name}!"
+    ],
+    "start": [
+      "¡Despegamos!",
+      "¡A por el tesoro!",
+      "¡Tú puedes!",
+      "Con calma, que tenemos todo el tiempo del mundo."
+    ],
+    "ok": [
+      "¡Muy bien!",
+      "¡Genial!",
+      "¡Fantástico!",
+      "¡Así se hace!",
+      "¡Correcto!",
+      "¡Bravo!",
+      "¡Lo has clavado!",
+      "¡Estupendo!",
+      "¡Buen trabajo!",
+      "¡Has hecho historia!"
+    ],
+    "ko": [
+      "¡Casi! Lee la explicación.",
+      "No pasa nada, así se aprende.",
+      "¡Uy! La próxima la aciertas.",
+      "Vamos a verlo juntos.",
+      "Equivocarse también es aprender."
+    ],
+    "streak": [
+      "¡Tres seguidas! ¡Qué racha!",
+      "¡Imparable!",
+      "¡Vuelas como un cohete!"
+    ],
+    "read": [
+      "Lee con calma y fíjate en los detalles.",
+      "Primero leemos y luego jugamos.",
+      "Puedes volver a leer el texto cuando quieras."
+    ],
+    "win": [
+      "¡Nivel conquistado!",
+      "¡Bandera plantada!",
+      "¡Otra época superada!"
+    ],
+    "perfect": [
+      "¡Tres estrellas! ¡Perfecto!",
+      "¡Sin fallos! ¡Es increíble!"
+    ],
+    "almost": [
+      "¡Casi lo tienes! Vuelve a intentarlo.",
+      "Un poquito más y lo consigues."
+    ],
+    "trophy": [
+      "¡Has ganado una pieza del tesoro!",
+      "¡Mira qué tesoro has encontrado!"
+    ],
+    "medal": [
+      "¡Lo has completado todo! ¡Medalla especial!"
+    ],
+    "rest": [
+      "¡Hora de descansar! Mañana seguimos."
+    ],
+    "unlock": [
+      "¡Nuevo premio para tu personaje!"
+    ]
+  }
+}

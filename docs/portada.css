@@ -27,6 +27,9 @@
 /* 5º: el antiguo Egipto */
 .tema5{--b1:#cc6a3e;--b2:#b5532b;--b3:#93401f;--borde:#5a2412;--s1:#e0ae60;--s2:#c08340;--s3:#8f5a28;--letra:#fff;
   --dibujo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg fill='none' stroke='%23fff3cf' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' opacity='0.2'%3E%3Cpath d='M40 120l46-74 46 74zM86 46v74M86 46l22 74'/%3E%3Cpath d='M230 60q30-22 60 0t60 0'/%3E%3Cpath d='M410 150v-26M410 124q-20-34 0-40 20 6 0 40zM394 134h32'/%3E%3Cpath d='M180 240q34-24 68 0t68 0'/%3E%3Cpath d='M60 250q26-30 52 0-26 30-52 0zM86 250h.1M112 250q12 8 26 6M80 266q0 14-12 18'/%3E%3Cpath d='M440 262l30-48 30 48z'/%3E%3C/g%3E%3C/svg%3E")}
+/* 6º: el viaje en el tiempo */
+.tema6{--b1:#8a63bd;--b2:#6f4ba2;--b3:#5d3d8c;--borde:#392358;--s1:#8f86cf;--s2:#6a61ad;--s3:#4a4390;--letra:#fff;
+  --dibujo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg fill='none' stroke='%23fff3cf' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' opacity='0.2'%3E%3Ccircle cx='86' cy='84' r='42'/%3E%3Cpath d='M86 56v28l18 12M86 34v-8M86 142v-8M28 84h8M136 84h8'/%3E%3Ccircle cx='300' cy='66' r='26'/%3E%3Ccircle cx='300' cy='66' r='8'/%3E%3Cpath d='M300 40v-12M300 92v12M274 66h-12M326 66h12M282 48l-9-9M318 84l9 9M318 48l9-9M282 84l-9 9'/%3E%3Cpath d='M424 120h44M424 190h44M430 120q0 24 16 35-16 11-16 35M462 120q0 24-16 35 16 11 16 35'/%3E%3Cpath d='M190 236q34-24 68 0t68 0'/%3E%3Cpath d='M60 222l16 18-16 26-16-26zM44 240h32'/%3E%3C/g%3E%3C/svg%3E")}
 
 body.general{--ink:#40230d;--ink2:#6b4a2a;--wood:#c98f1d;--wood3:#7a4a0c;--deep:var(--borde);background:var(--s3);
   transition:--b1 1.2s,--b2 1.2s,--b3 1.2s,--borde 1.2s,--s1 1.2s,--s2 1.2s,--s3 1.2s,--letra 1.2s}

@@ -1,0 +1,457 @@
+{
+  "info": "Tesoro de 6º (El tesoro milenario): piezas que se ganan al conquistar niveles. Cada época reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son cristales del tiempo y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
+  "tiers": {
+    "1": "bronce",
+    "2": "plata",
+    "3": "oro"
+  },
+  "pieces": [
+    {
+      "id": "pergamino-de-la-abadia",
+      "island": "lengua",
+      "emoji": "📜",
+      "name": "Pergamino de la abadía",
+      "value": 10
+    },
+    {
+      "id": "pluma-del-monje",
+      "island": "lengua",
+      "emoji": "🖋️",
+      "name": "Pluma del monje",
+      "value": 13
+    },
+    {
+      "id": "libro-iluminado",
+      "island": "lengua",
+      "emoji": "📖",
+      "name": "Libro iluminado",
+      "value": 16
+    },
+    {
+      "id": "vela-del-scriptorium",
+      "island": "lengua",
+      "emoji": "🕯️",
+      "name": "Vela del scriptorium",
+      "value": 19
+    },
+    {
+      "id": "campana-de-la-torre",
+      "island": "lengua",
+      "emoji": "🔔",
+      "name": "Campana de la torre",
+      "value": 22
+    },
+    {
+      "id": "llave-de-la-biblioteca",
+      "island": "lengua",
+      "emoji": "🗝️",
+      "name": "Llave de la biblioteca",
+      "value": 25
+    },
+    {
+      "id": "mascara-de-comedia",
+      "island": "lengua",
+      "emoji": "🎭",
+      "name": "Máscara de comedia",
+      "value": 28
+    },
+    {
+      "id": "primera-hoja-impresa",
+      "island": "lengua",
+      "emoji": "📰",
+      "name": "Primera hoja impresa",
+      "value": 31
+    },
+    {
+      "id": "carta-lacrada",
+      "island": "lengua",
+      "emoji": "💌",
+      "name": "Carta lacrada",
+      "value": 34
+    },
+    {
+      "id": "enciclopedia-antigua",
+      "island": "lengua",
+      "emoji": "📚",
+      "name": "Enciclopedia antigua",
+      "value": 37
+    },
+    {
+      "id": "cinta-de-terciopelo",
+      "island": "lengua",
+      "emoji": "🔖",
+      "name": "Cinta de terciopelo",
+      "value": 40
+    },
+    {
+      "id": "corona-de-la-poesia",
+      "island": "lengua",
+      "emoji": "👑",
+      "name": "Corona de la poesía",
+      "value": 43
+    },
+    {
+      "id": "dado-de-veinte-caras",
+      "island": "mates",
+      "emoji": "🎲",
+      "name": "Dado de veinte caras",
+      "value": 10
+    },
+    {
+      "id": "escuadra-de-luz",
+      "island": "mates",
+      "emoji": "📐",
+      "name": "Escuadra de luz",
+      "value": 13
+    },
+    {
+      "id": "abaco-luminoso",
+      "island": "mates",
+      "emoji": "🧮",
+      "name": "Ábaco luminoso",
+      "value": 16
+    },
+    {
+      "id": "cronometro-exacto",
+      "island": "mates",
+      "emoji": "⏱️",
+      "name": "Cronómetro exacto",
+      "value": 19
+    },
+    {
+      "id": "balanza-de-cristal",
+      "island": "mates",
+      "emoji": "⚖️",
+      "name": "Balanza de cristal",
+      "value": 22
+    },
+    {
+      "id": "regla-infinita",
+      "island": "mates",
+      "emoji": "📏",
+      "name": "Regla infinita",
+      "value": 25
+    },
+    {
+      "id": "rombo-azul",
+      "island": "mates",
+      "emoji": "🔷",
+      "name": "Rombo azul",
+      "value": 28
+    },
+    {
+      "id": "pieza-del-puzle-perfecto",
+      "island": "mates",
+      "emoji": "🧩",
+      "name": "Pieza del puzle perfecto",
+      "value": 31
+    },
+    {
+      "id": "cubo-de-hielo-eterno",
+      "island": "mates",
+      "emoji": "🧊",
+      "name": "Cubo de hielo eterno",
+      "value": 34
+    },
+    {
+      "id": "diana-exacta",
+      "island": "mates",
+      "emoji": "🎯",
+      "name": "Diana exacta",
+      "value": 37
+    },
+    {
+      "id": "bateria-del-futuro",
+      "island": "mates",
+      "emoji": "🔋",
+      "name": "Batería del futuro",
+      "value": 40
+    },
+    {
+      "id": "diamante-de-mil-caras",
+      "island": "mates",
+      "emoji": "💎",
+      "name": "Diamante de mil caras",
+      "value": 43
+    },
+    {
+      "id": "huevo-de-dinosaurio",
+      "island": "ciencias",
+      "emoji": "🥚",
+      "name": "Huevo de dinosaurio",
+      "value": 10
+    },
+    {
+      "id": "diente-de-tiranosaurio",
+      "island": "ciencias",
+      "emoji": "🦖",
+      "name": "Diente de tiranosaurio",
+      "value": 13
+    },
+    {
+      "id": "roca-del-volcan",
+      "island": "ciencias",
+      "emoji": "🌋",
+      "name": "Roca del volcán",
+      "value": 16
+    },
+    {
+      "id": "amonites-en-espiral",
+      "island": "ciencias",
+      "emoji": "🐚",
+      "name": "Amonites en espiral",
+      "value": 19
+    },
+    {
+      "id": "helecho-prehistorico",
+      "island": "ciencias",
+      "emoji": "🌿",
+      "name": "Helecho prehistórico",
+      "value": 22
+    },
+    {
+      "id": "microscopio-de-laton",
+      "island": "ciencias",
+      "emoji": "🔬",
+      "name": "Microscopio de latón",
+      "value": 25
+    },
+    {
+      "id": "iman-gigante",
+      "island": "ciencias",
+      "emoji": "🧲",
+      "name": "Imán gigante",
+      "value": 28
+    },
+    {
+      "id": "tubo-de-ensayo",
+      "island": "ciencias",
+      "emoji": "🧪",
+      "name": "Tubo de ensayo",
+      "value": 31
+    },
+    {
+      "id": "mariposa-en-ambar",
+      "island": "ciencias",
+      "emoji": "🦋",
+      "name": "Mariposa en ámbar",
+      "value": 34
+    },
+    {
+      "id": "helice-de-la-vida",
+      "island": "ciencias",
+      "emoji": "🧬",
+      "name": "Hélice de la vida",
+      "value": 37
+    },
+    {
+      "id": "engranaje-dorado",
+      "island": "ciencias",
+      "emoji": "⚙️",
+      "name": "Engranaje dorado",
+      "value": 40
+    },
+    {
+      "id": "cuello-largo-de-jade",
+      "island": "ciencias",
+      "emoji": "🦕",
+      "name": "Cuello largo de jade",
+      "value": 43
+    },
+    {
+      "id": "anfora-romana",
+      "island": "sociedad",
+      "emoji": "🏺",
+      "name": "Ánfora romana",
+      "value": 10
+    },
+    {
+      "id": "columna-de-marmol",
+      "island": "sociedad",
+      "emoji": "🏛️",
+      "name": "Columna de mármol",
+      "value": 13
+    },
+    {
+      "id": "mapa-del-imperio",
+      "island": "sociedad",
+      "emoji": "🗺️",
+      "name": "Mapa del imperio",
+      "value": 16
+    },
+    {
+      "id": "brujula-del-navegante",
+      "island": "sociedad",
+      "emoji": "🧭",
+      "name": "Brújula del navegante",
+      "value": 19
+    },
+    {
+      "id": "barco-fenicio",
+      "island": "sociedad",
+      "emoji": "⛵",
+      "name": "Barco fenicio",
+      "value": 22
+    },
+    {
+      "id": "escudo-de-la-legion",
+      "island": "sociedad",
+      "emoji": "🛡️",
+      "name": "Escudo de la legión",
+      "value": 25
+    },
+    {
+      "id": "racimo-de-bronce",
+      "island": "sociedad",
+      "emoji": "🍇",
+      "name": "Racimo de bronce",
+      "value": 28
+    },
+    {
+      "id": "aguila-de-plata",
+      "island": "sociedad",
+      "emoji": "🦅",
+      "name": "Águila de plata",
+      "value": 31
+    },
+    {
+      "id": "locomotora-de-vapor",
+      "island": "sociedad",
+      "emoji": "🚂",
+      "name": "Locomotora de vapor",
+      "value": 34
+    },
+    {
+      "id": "paleta-del-pintor",
+      "island": "sociedad",
+      "emoji": "🎨",
+      "name": "Paleta del pintor",
+      "value": 37
+    },
+    {
+      "id": "paloma-de-la-paz",
+      "island": "sociedad",
+      "emoji": "🕊️",
+      "name": "Paloma de la paz",
+      "value": 40
+    },
+    {
+      "id": "copa-de-laurel",
+      "island": "sociedad",
+      "emoji": "🏆",
+      "name": "Copa de laurel",
+      "value": 43
+    },
+    {
+      "id": "taza-de-porcelana",
+      "island": "ingles",
+      "emoji": "☕",
+      "name": "Taza de porcelana",
+      "value": 10
+    },
+    {
+      "id": "paraguas-de-londres",
+      "island": "ingles",
+      "emoji": "☂️",
+      "name": "Paraguas de Londres",
+      "value": 13
+    },
+    {
+      "id": "sombrero-de-copa",
+      "island": "ingles",
+      "emoji": "🎩",
+      "name": "Sombrero de copa",
+      "value": 16
+    },
+    {
+      "id": "buzon-rojo",
+      "island": "ingles",
+      "emoji": "📮",
+      "name": "Buzón rojo",
+      "value": 19
+    },
+    {
+      "id": "autobus-de-dos-pisos",
+      "island": "ingles",
+      "emoji": "🚌",
+      "name": "Autobús de dos pisos",
+      "value": 22
+    },
+    {
+      "id": "violin-del-detective",
+      "island": "ingles",
+      "emoji": "🎻",
+      "name": "Violín del detective",
+      "value": 25
+    },
+    {
+      "id": "lupa-del-detective",
+      "island": "ingles",
+      "emoji": "🔍",
+      "name": "Lupa del detective",
+      "value": 28
+    },
+    {
+      "id": "galleta-de-jengibre",
+      "island": "ingles",
+      "emoji": "🍪",
+      "name": "Galleta de jengibre",
+      "value": 31
+    },
+    {
+      "id": "guardia-de-juguete",
+      "island": "ingles",
+      "emoji": "💂",
+      "name": "Guardia de juguete",
+      "value": 34
+    },
+    {
+      "id": "entrada-dorada",
+      "island": "ingles",
+      "emoji": "🎟️",
+      "name": "Entrada dorada",
+      "value": 37
+    },
+    {
+      "id": "noria-del-tamesis",
+      "island": "ingles",
+      "emoji": "🎡",
+      "name": "Noria del Támesis",
+      "value": 40
+    },
+    {
+      "id": "anillo-de-la-reina",
+      "island": "ingles",
+      "emoji": "💍",
+      "name": "Anillo de la reina",
+      "value": 43
+    }
+  ],
+  "medals": {
+    "lengua": {
+      "emoji": "🏅",
+      "name": "Medalla de la Abadía",
+      "bonus": 100
+    },
+    "mates": {
+      "emoji": "🥇",
+      "name": "Medalla del Futuro",
+      "bonus": 100
+    },
+    "ciencias": {
+      "emoji": "🎖️",
+      "name": "Medalla de los Dinosaurios",
+      "bonus": 100
+    },
+    "sociedad": {
+      "emoji": "🏆",
+      "name": "Medalla de Laurel",
+      "bonus": 100
+    },
+    "ingles": {
+      "emoji": "🏵️",
+      "name": "Medalla del Big Ben",
+      "bonus": 100
+    }
+  }
+}

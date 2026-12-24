@@ -1,0 +1,24 @@
+{
+  "name": "La Búsqueda del Tesoro (6º Primaria)",
+  "short_name": "Tesoro 6º",
+  "description": "Aventura en una nave de época por el tiempo para aprender Lengua, Matemáticas, Ciencias de la Naturaleza, Ciencias Sociales e Inglés de 6º de Primaria.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#6a4a9c",
+  "theme_color": "#6a4a9c",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

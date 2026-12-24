@@ -470,6 +470,38 @@ body.fondo5 .arriba{background:linear-gradient(#cc6a3e,#a4482a);border-color:#ff
 @media (max-width:900px){.cb-coche{width:140px}}
 @media (max-width:760px){.cb-coche{display:none}.curso.egipto{margin-top:10px}}
 @media (prefers-reduced-motion:reduce){.cb-coche{animation:none}}
+/* ---------- Página de 6º: el viaje en el tiempo (lila, turquesa, ciruela y latón) ---------- */
+.tiempo{
+  --sea:#8f86cf;--sea2:#5d5599;--sea3:#dcd6f2;--deep:#392358;
+  --wood:#7a55ac;--wood2:#5d3d8c;--wood3:#392358;--wood-hi:#e6c374;--wood-txt:#fffdf6;--sand2:#2f97a0;
+}
+body.fondo6{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg fill='none' stroke='%23fff3cf' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' opacity='.17'%3E%3Ccircle cx='86' cy='84' r='42'/%3E%3Cpath d='M86 56v28l18 12M86 34v-8M86 142v-8M28 84h8M136 84h8'/%3E%3Ccircle cx='300' cy='66' r='26'/%3E%3Ccircle cx='300' cy='66' r='8'/%3E%3Cpath d='M300 40v-12M300 92v12M274 66h-12M326 66h12M282 48l-9-9M318 84l9 9M318 48l9-9M282 84l-9 9'/%3E%3Cpath d='M424 120h44M424 190h44M430 120q0 24 16 35-16 11-16 35M462 120q0 24-16 35 16 11 16 35'/%3E%3Cpath d='M190 236q34-24 68 0t68 0'/%3E%3Cpath d='M60 222l16 18-16 26-16-26zM44 240h32'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(180deg,#8279c4,#4a4390) fixed}
+body.tiempo{background:linear-gradient(180deg,#8279c4,#4a4390) fixed}
+html:has(body.fondo6){background:#4a4390}
+.curso.tiempo{margin-top:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='300'%3E%3Cg fill='none' stroke='%23fff3cf' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' opacity='.17'%3E%3Ccircle cx='86' cy='84' r='42'/%3E%3Cpath d='M86 56v28l18 12M86 34v-8M86 142v-8M28 84h8M136 84h8'/%3E%3Ccircle cx='300' cy='66' r='26'/%3E%3Ccircle cx='300' cy='66' r='8'/%3E%3Cpath d='M300 40v-12M300 92v12M274 66h-12M326 66h12M282 48l-9-9M318 84l9 9M318 48l9-9M282 84l-9 9'/%3E%3Cpath d='M424 120h44M424 190h44M430 120q0 24 16 35-16 11-16 35M462 120q0 24-16 35 16 11 16 35'/%3E%3Cpath d='M190 236q34-24 68 0t68 0'/%3E%3Cpath d='M60 222l16 18-16 26-16-26zM44 240h32'/%3E%3C/g%3E%3C/svg%3E")}
+.tiempo a:not(.btn):not(.newver){color:#5b3a94}
+/* Barra: madera ciruela con ribete de latón */
+body.fondo6 .bar{color:#fffdf6;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='16'%3E%3Cpath fill='%235d3d8c' d='M0 0h96v16H0z'/%3E%3Cpath fill='%23e6c374' d='M0 0h96v2H0zM0 14h96v2H0z'/%3E%3Ccircle cx='24' cy='8' r='4' fill='%23e6c374'/%3E%3Ccircle cx='24' cy='8' r='1.600' fill='%235d3d8c'/%3E%3Cpath fill='%2349b6bd' d='M52 3h40v10H52z'/%3E%3Cpath fill='%23fff3cf' d='M72 4l4 4-4 4-4-4z'/%3E%3C/svg%3E") 0 100%/96px 12px repeat-x,linear-gradient(#8a63bd,#6f4ba2 55%,#5d3d8c);border-color:#392358;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.4),0 0 0 3px #e6c374,0 7px 0 2px #392358,0 12px 18px rgba(30,18,55,.4);padding:9px 14px 18px 10px}
+body.fondo6 .bar b,body.fondo6 .bar nav a{text-shadow:0 2px 0 #392358}
+body.fondo6 .bar img{border-radius:16px;border:3px solid #e6c374;box-shadow:0 0 0 2px #392358}
+body.fondo6 .bar small{color:#f5e3b5;text-shadow:0 1px 0 #392358}
+body.fondo6 .bar nav a{color:#fff}
+body.fondo6 .arriba{background:linear-gradient(#8a63bd,#5d3d8c);border-color:#e6c374;box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 4px 0 #392358,0 8px 16px rgba(0,0,0,.3)}
+/* Franja: cielo de amanecer con engranajes y relojes; la nave flota delante */
+.tiempo .cbanner{padding:34px 0 26px;border:0;border-bottom:5px solid #b98d3c;color:#2c2344;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='16'%3E%3Cpath fill='%235d3d8c' d='M0 0h96v16H0z'/%3E%3Cpath fill='%23e6c374' d='M0 0h96v2H0zM0 14h96v2H0z'/%3E%3Ccircle cx='24' cy='8' r='4' fill='%23e6c374'/%3E%3Ccircle cx='24' cy='8' r='1.600' fill='%235d3d8c'/%3E%3Cpath fill='%2349b6bd' d='M52 3h40v10H52z'/%3E%3Cpath fill='%23fff3cf' d='M72 4l4 4-4 4-4-4z'/%3E%3C/svg%3E") 0 0 repeat-x,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='130'%3E%3Cg fill='none' stroke='%236a4a9c' stroke-width='2.500' opacity='.16'%3E%3Ccircle cx='56' cy='66' r='32'/%3E%3Cpath d='M56 44v22l14 10'/%3E%3Ccircle cx='172' cy='58' r='22'/%3E%3Ccircle cx='172' cy='58' r='7'/%3E%3Cpath d='M172 36v-10M172 80v10M150 58h-10M194 58h10M156 42l-7-7M188 74l7 7M188 42l7-7M156 74l-7 7'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(100deg,#cdeef0,#ddd3f3 55%,#f6dfd2);box-shadow:0 8px 18px rgba(30,18,55,.28)}
+.tiempo .cbanner h2{color:#54358a;text-shadow:0 2px 0 #fff}
+.tiempo .cb-k{color:#5b3a94}
+.tiempo .cb-in{position:relative;z-index:1}
+.tiempo .cb-in>img{width:88px;height:88px;box-shadow:0 0 0 3px #392358,0 5px 0 3px #392358}
+.tiempo .cb-chips span{background:#5d3d8c;border-color:#392358;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 3px 0 #392358}
+.tiempo .cb-deco{overflow:visible}
+.cb-nave{position:absolute;right:max(3%,calc(50% - 560px));top:34px;width:190px;height:auto;filter:drop-shadow(0 8px 6px rgba(50,30,90,.28));animation:flota 5s ease-in-out infinite}
+@keyframes flota{0%,100%{transform:translate(0,0) rotate(-1deg)}50%{transform:translate(-10px,-9px) rotate(1deg)}}
+@media (max-width:900px){.cb-nave{width:140px}}
+@media (max-width:760px){.cb-nave{display:none}.curso.tiempo{margin-top:10px}}
+@media (prefers-reduced-motion:reduce){.cb-nave{animation:none}}
 /* En el móvil, «Inicio» queda en un icono para que los cursos quepan en menos filas */
 @media (max-width:480px){.cursel{gap:6px}.cursel .inicio span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.cursel .inicio{padding:4px 11px}.cursel a{padding:4px 10px 4px 5px;gap:5px;font-size:18px}.cursel a img{width:28px;height:28px}}
 /* Con cinco cursos o más, en el móvil caben en una fila sin los dibujos */
