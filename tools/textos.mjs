@@ -47,6 +47,7 @@ export async function reunirTextos(carpeta, nombre = null) {
   // Cursos en los que las preguntas se oyen: se pregunta a habla.js, el mismo que usa el juego
   const { diPregunta, diOpcion, diExplicacion, diPista, diLectura, trozos, PISTAS_FIJAS, FRASES } = await import(new URL('js/habla.js', root));
   const { generate } = await import(new URL('js/generators.js', root));
+  await import(new URL('js/generators5.js', root));
   const { words } = await import(new URL('js/numwords.js', root));
   function hablado(isl) {
     const di = partes => partes.forEach(([t, l]) => add(t, l));

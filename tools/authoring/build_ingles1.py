@@ -5,14 +5,6 @@ Uso: python tools/authoring/build_ingles1.py
 """
 from comun1 import *
 
-zones = [
- {"id": "hello", "name": "Hello!", "emoji": "👋", "description": "Saludos, colores y números."},
- {"id": "me", "name": "Me and my family", "emoji": "👨‍👩‍👧", "description": "La familia, la cara, el cuerpo y cómo estoy."},
- {"id": "animals", "name": "Animals", "emoji": "🐾", "description": "Mascotas y animales de la granja."},
- {"id": "play", "name": "Play and learn", "emoji": "🎒", "description": "La clase y los juguetes."},
- {"id": "day", "name": "Every day", "emoji": "☀️", "description": "Comida, ropa y tiempo."},
- {"id": "stories", "name": "Stories", "emoji": "📖", "description": "Cuentos para escuchar."},
-]
 L = []
 def ex(en, es): return {"e": f"{en}{'' if en[-1] in '.!?' else ':'} {es}", "esay": [[en, "en"], [es, "es"]]}
 def nivel(id, zone, title, emoji, reading, items, **k):
@@ -112,6 +104,29 @@ nivel("sto-2", "stories", "Where is the crown?", "👑", cuento("Where is the cr
  + [{"q": f"The crown is {DONDE[k][0]}.", "say": [["Escucha. ¿Es verdad?", "es"], [f"The crown is {DONDE[k][0]}.", "en"]], "picSvg": corona(v), "a": "Yes" if k == v else "No", "fixed": ["Yes", "No"], "ol": "en", **ex(*DONDE[v])} for k, v in [("in", "in"), ("on", "under"), ("under", "under"), ("in", "on")]]
  + [resp("En el cuento, ¿dónde está la corona?", "in the box", ["on the table", "under the bed"], "The crown is in the box.", "La corona está en la caja.", wide=True), resp("¿Cómo está la reina al principio?", "sad", ["happy", "tired"], "The queen is sad.", "La reina está triste."), {"q": "¿Qué busca la reina?", "a": "👑", "o": ["🔑", "🐱"], "mudo": True, **ex("the crown", "la corona")}, frase("Who helps the queen?", "🐲", ["🐶", "🐴"], "¿Quién ayuda a la reina? El dragón."), resp("¿Qué dice la reina al final?", "Thank you!", ["Goodbye!", "Good night!"], "Thank you!", "¡Gracias!")])
 
-NOMBRES = {x[1]: x[2] for V in (COL, FAM, FACE, BODY, FEEL, PET, FARM, BAG, TOY, FOOD, ROPA, TIEMPO) for x in V}
-guarda({"id": "ingles", "name": "La casita inglesa", "short": "Inglés", "emoji": "🇬🇧", "color": "#d1343c", "description": "Escucha, juega y di tus primeras palabras en inglés.", "lang": "en", "zones": zones}, L,
- {**NOMBRES, "🚶‍♀️": "de pie", "🤫": "silencio", "🙌": "manos arriba", "👏": "palmas", "🏃‍♀️": "correr", "🐲": "dragón", "👀": "ojos"})
+
+JOB = [("doctor", "👩‍⚕️", "médica"), ("teacher", "👩‍🏫", "maestra"), ("firefighter", "👨‍🚒", "bombero"), ("farmer", "👨‍🌾", "agricultor"), ("cook", "👩‍🍳", "cocinera"), ("police officer", "👮", "policía")]
+nivel("job-1", "me", "Jobs", "👩‍🚒", carta("Jobs", "👩‍🚒", [(a, c) for a, b, c in JOB]), vocab(JOB, frase=lambda x: f"My mum is a {x}." if x in ("doctor", "teacher", "cook") else f"This is a {x}.") + [resp("¿Quién te cura?", "doctor", ["farmer", "cook"], "doctor", "médica"), resp("¿Quién apaga el fuego?", "firefighter", ["teacher", "doctor"], "firefighter", "bombero", pic="🔥"), resp("¿Quién hace la comida?", "cook", ["police officer", "farmer"], "cook", "cocinera"), sino("She is a teacher.", "👩‍🏫", True, "Ella es maestra."), sino("He is a doctor.", "👨‍🌾", False, "Él es médico. ¡No, es agricultor!")])
+ROOM = [("kitchen", "🍳", "cocina"), ("bathroom", "🛁", "cuarto de baño"), ("bedroom", "🛏️", "dormitorio"), ("living room", "🛋️", "salón"), ("garden", "🌷", "jardín")]
+nivel("hou-1", "play", "My house", "🏠", carta("My house", "🏠", [(a, c) for a, b, c in ROOM]), vocab(ROOM, frase=lambda x: f"This is the {x}.") + [resp("¿Dónde duermes?", "bedroom", ["kitchen", "garden"], "bedroom", "dormitorio", pic="😴"), resp("¿Dónde te lavas los dientes?", "bathroom", ["living room", "garden"], "bathroom", "cuarto de baño", pic="🧼"), resp("¿Dónde se hace la comida?", "kitchen", ["bedroom", "bathroom"], "kitchen", "cocina"), frase("Dad is in the kitchen.", "🍳", ["🛁", "🛏️"], "Papá está en la cocina."), frase("The cat is in the garden.", "🌷", ["🛋️", "🛏️"], "La gata está en el jardín."), frase("Mum is in the living room.", "🛋️", ["🍳", "🛁"], "Mamá está en el salón."), sino("This is the bathroom.", "🛏️", False, "Este es el cuarto de baño. ¡No, es el dormitorio!")])
+ACT = [("swim", "🏊‍♀️", "nadar"), ("dance", "💃", "bailar"), ("sing", "🎤", "cantar"), ("climb", "🧗‍♀️", "trepar"), ("ride a bike", "🚴‍♀️", "montar en bici"), ("draw", "🖍️", "dibujar")]
+nivel("act-1", "play", "I can swim!", "🏊‍♀️", carta("I can…", "🏊‍♀️", [(f"I can {a}.", f"Sé {c}.") for a, b, c in ACT]), vocab(ACT, frase=lambda x: f"I can {x}.") + [resp("¿Qué haces en la piscina?", "swim", ["draw", "sing"], "swim", "nadar"), resp("¿Qué haces con música?", "dance", ["climb", "swim"], "dance", "bailar", pic="🎵"), resp("¿Qué haces con lápices de colores?", "draw", ["ride a bike", "dance"], "draw", "dibujar"), frase("Up!", "⬆️", ["⬇️", "➡️"], "¡Arriba!"), frase("Down!", "⬇️", ["⬆️", "⬅️"], "¡Abajo!"), frase("Left!", "⬅️", ["➡️", "⬆️"], "¡Izquierda!"), frase("Right!", "➡️", ["⬅️", "⬇️"], "¡Derecha!"), sino("I can climb.", "🧗‍♀️", True, "Sé trepar.")])
+
+NOMBRES = {x[1]: x[2] for V in (COL, FAM, FACE, BODY, FEEL, PET, FARM, BAG, TOY, FOOD, ROPA, TIEMPO, JOB, ROOM, ACT) for x in V}
+# Los niveles van en el orden en que se dan en el cole, unidad a unidad.
+ZONAS = [
+ ({"id": "hello", "name": "Hello!", "emoji": "👋", "description": "Saludos, colores, números y cómo estoy."},
+  "e1-hello-1 e1-hello-2 e1-hello-3 e1-hello-4 e1-me-4"),
+ ({"id": "day", "name": "Toys and food", "emoji": "🧸", "description": "Los juguetes y la comida."},
+  "e1-pla-3 e1-day-1"),
+ ({"id": "animals", "name": "Animals", "emoji": "🐾", "description": "Mascotas, animales de la granja y un cuento."},
+  "e1-ani-1 e1-ani-2 e1-sto-1"),
+ ({"id": "me", "name": "Me and my family", "emoji": "👨‍👩‍👧", "description": "La familia, los oficios, la cara y el cuerpo."},
+  "e1-me-1 e1-job-1 e1-me-2 e1-me-3"),
+ ({"id": "play", "name": "My bag and the weather", "emoji": "🎒", "description": "La mochila, el tiempo, la ropa y dónde están las cosas."},
+  "e1-pla-1 e1-day-3 e1-day-2 e1-sto-2"),
+ ({"id": "stories", "name": "Be active", "emoji": "🏃‍♀️", "description": "Órdenes, la casa y todo lo que sé hacer."},
+  "e1-pla-2 e1-hou-1 e1-act-1"),
+]
+guarda({"id": "ingles", "name": "La casita inglesa", "short": "Inglés", "emoji": "🇬🇧", "color": "#d1343c", "description": "Escucha, juega y di tus primeras palabras en inglés.", "lang": "en"}, L, ZONAS,
+ {**NOMBRES, "🚶‍♀️": "de pie", "🤫": "silencio", "🙌": "manos arriba", "👏": "palmas", "🏃‍♀️": "correr", "🐲": "dragón", "👀": "ojos", "⬆️": "arriba", "⬇️": "abajo", "⬅️": "izquierda", "➡️": "derecha"})

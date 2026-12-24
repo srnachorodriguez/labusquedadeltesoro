@@ -9,6 +9,7 @@ Los dibujos llevan su nombre en «names» para poder oírlo.
 import json
 import random
 from pathlib import Path
+from orden import aplica
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'cursos/1/content/islands1'
 
@@ -100,13 +101,14 @@ def nombres(L, extra):
     if faltan: raise SystemExit(f"Dibujos sin nombre: {' '.join(sorted(faltan))}")
     return usados
 
-def guarda(island, L, extra=None):
-    ids = [z['id'] for z in island['zones']]
+def guarda(island, L, zonas, extra=None):
+    """zonas: [(zona, "id id…")], en el orden en que se dan en el cole (orden.py)."""
     for l in L:
-        assert l['zone'] in ids, l['id']
         assert l.get('reading'), l['id']
         l.setdefault('count', 6)
-    island.update(names=nombres(L, extra or {}), levels=L)
+    island = {k: v for k, v in island.items() if k != 'zones'}
+    island.update(zones=[], names=nombres(L, extra or {}), levels=L)
+    aplica(1, island, zonas)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{island['id']}.json").write_text(json.dumps(island, ensure_ascii=False, indent=1), encoding='utf-8')
     n = [len(l.get('items', [])) for l in L]
