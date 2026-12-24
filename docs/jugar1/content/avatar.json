@@ -1,0 +1,238 @@
+{
+  "info": "Galería de personajes de 1º. 'pirates' (se llama así en el código): personajes elegibles (img cuerpo entero, face retrato redondo). 'frames' y 'pets': premios. 'unlock' puede ser {\"medal\":\"lugar\"} o {\"trophies\":N}. El orden importa: el código de tesoro guarda la posición.",
+  "default": {
+    "pirate": "carla",
+    "frame": "ninguno",
+    "pet": "ninguno"
+  },
+  "pirates": [
+    {
+      "id": "carla",
+      "img": "img/personajes/carla.webp",
+      "face": "img/personajes/carla-cara.webp",
+      "size": [
+        440,
+        829
+      ],
+      "shoulder": [
+        378,
+        365
+      ]
+    },
+    {
+      "id": "martin",
+      "img": "img/personajes/martin.webp",
+      "face": "img/personajes/martin-cara.webp",
+      "size": [
+        440,
+        845
+      ],
+      "shoulder": [
+        48,
+        372
+      ]
+    },
+    {
+      "id": "noa",
+      "img": "img/personajes/noa.webp",
+      "face": "img/personajes/noa-cara.webp",
+      "size": [
+        440,
+        805
+      ],
+      "shoulder": [
+        119,
+        378
+      ]
+    },
+    {
+      "id": "adam",
+      "img": "img/personajes/adam.webp",
+      "face": "img/personajes/adam-cara.webp",
+      "size": [
+        440,
+        754
+      ],
+      "shoulder": [
+        356,
+        332
+      ]
+    },
+    {
+      "id": "olivia",
+      "img": "img/personajes/olivia.webp",
+      "face": "img/personajes/olivia-cara.webp",
+      "size": [
+        440,
+        790
+      ],
+      "shoulder": [
+        53,
+        352
+      ]
+    },
+    {
+      "id": "yusuf",
+      "img": "img/personajes/yusuf.webp",
+      "face": "img/personajes/yusuf-cara.webp",
+      "size": [
+        440,
+        759
+      ],
+      "shoulder": [
+        352,
+        349
+      ]
+    },
+    {
+      "id": "mei",
+      "img": "img/personajes/mei.webp",
+      "face": "img/personajes/mei-cara.webp",
+      "size": [
+        440,
+        864
+      ],
+      "shoulder": [
+        378,
+        393
+      ]
+    },
+    {
+      "id": "iker",
+      "img": "img/personajes/iker.webp",
+      "face": "img/personajes/iker-cara.webp",
+      "size": [
+        440,
+        716
+      ],
+      "shoulder": [
+        339,
+        351
+      ]
+    },
+    {
+      "id": "zoe",
+      "img": "img/personajes/zoe.webp",
+      "face": "img/personajes/zoe-cara.webp",
+      "size": [
+        440,
+        745
+      ],
+      "shoulder": [
+        370,
+        346
+      ]
+    },
+    {
+      "id": "pablo",
+      "img": "img/personajes/pablo.webp",
+      "face": "img/personajes/pablo-cara.webp",
+      "size": [
+        440,
+        819
+      ],
+      "shoulder": [
+        53,
+        344
+      ]
+    },
+    {
+      "id": "alba",
+      "img": "img/personajes/alba.webp",
+      "face": "img/personajes/alba-cara.webp",
+      "size": [
+        440,
+        808
+      ],
+      "shoulder": [
+        370,
+        388
+      ]
+    },
+    {
+      "id": "mohamed",
+      "img": "img/personajes/mohamed.webp",
+      "face": "img/personajes/mohamed-cara.webp",
+      "size": [
+        440,
+        817
+      ],
+      "shoulder": [
+        352,
+        404
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "ninguno",
+      "name": "Sin marco"
+    },
+    {
+      "id": "lengua",
+      "name": "Marco de las Letras",
+      "img": "img/premios/marco-lengua.webp",
+      "unlock": {
+        "medal": "lengua"
+      }
+    },
+    {
+      "id": "mates",
+      "name": "Marco de los Números",
+      "img": "img/premios/marco-mates.webp",
+      "unlock": {
+        "medal": "mates"
+      }
+    },
+    {
+      "id": "medio",
+      "name": "Marco del Bosque",
+      "img": "img/premios/marco-medio.webp",
+      "unlock": {
+        "medal": "medio"
+      }
+    },
+    {
+      "id": "ingles",
+      "name": "Marco Inglés",
+      "img": "img/premios/marco-ingles.webp",
+      "unlock": {
+        "medal": "ingles"
+      }
+    }
+  ],
+  "pets": [
+    {
+      "id": "ninguno",
+      "name": "Nadie"
+    },
+    {
+      "id": "dragon",
+      "name": "Dragoncito",
+      "img": "img/premios/dragon.webp",
+      "unlock": {
+        "trophies": 10
+      },
+      "posa": {
+        "w": 0.32,
+        "ratio": 1.157,
+        "footX": 0.4,
+        "footY": 0.93
+      }
+    },
+    {
+      "id": "fenix",
+      "name": "Pollito de fuego",
+      "img": "img/premios/fenix.webp",
+      "unlock": {
+        "trophies": 20
+      },
+      "posa": {
+        "w": 0.32,
+        "ratio": 1.25,
+        "footX": 0.36,
+        "footY": 0.93
+      }
+    }
+  ]
+}

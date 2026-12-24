@@ -1,0 +1,8295 @@
+{
+ "id": "ingles",
+ "name": "La casita inglesa",
+ "short": "Inglés",
+ "emoji": "🇬🇧",
+ "color": "#d1343c",
+ "description": "Escucha, juega y di tus primeras palabras en inglés.",
+ "lang": "en",
+ "zones": [
+  {
+   "id": "hello",
+   "name": "Hello!",
+   "emoji": "👋",
+   "description": "Saludos, colores y números."
+  },
+  {
+   "id": "me",
+   "name": "Me and my family",
+   "emoji": "👨‍👩‍👧",
+   "description": "La familia, la cara, el cuerpo y cómo estoy."
+  },
+  {
+   "id": "animals",
+   "name": "Animals",
+   "emoji": "🐾",
+   "description": "Mascotas y animales de la granja."
+  },
+  {
+   "id": "play",
+   "name": "Play and learn",
+   "emoji": "🎒",
+   "description": "La clase y los juguetes."
+  },
+  {
+   "id": "day",
+   "name": "Every day",
+   "emoji": "☀️",
+   "description": "Comida, ropa y tiempo."
+  },
+  {
+   "id": "stories",
+   "name": "Stories",
+   "emoji": "📖",
+   "description": "Cuentos para escuchar."
+  }
+ ],
+ "names": {
+  "🌙": "luna",
+  "☀️": "hace sol",
+  "🎁": "regalo",
+  "🍓": "rojo",
+  "👖": "azul",
+  "🐸": "verde",
+  "🍌": "plátano",
+  "🥕": "naranja",
+  "🐷": "cerdo",
+  "☁️": "está nublado",
+  "🍇": "morado",
+  "👩": "mamá",
+  "👨": "papá",
+  "👦": "hermano",
+  "👧": "hermana",
+  "👶": "bebé",
+  "👵": "abuela",
+  "👴": "abuelo",
+  "👀": "ojos",
+  "👃": "nariz",
+  "👂": "orejas",
+  "👄": "boca",
+  "🦷": "dientes",
+  "💪": "brazo",
+  "✋": "mano",
+  "🦶": "pie",
+  "🦵": "pierna",
+  "👏": "palmas",
+  "😀": "feliz",
+  "😢": "triste",
+  "😴": "cansado",
+  "😠": "enfadado",
+  "😱": "asustado",
+  "🐶": "perro",
+  "🐱": "gato",
+  "🐦": "pájaro",
+  "🐟": "pez",
+  "🐰": "conejo",
+  "🐭": "ratón",
+  "🐄": "vaca",
+  "🐑": "oveja",
+  "🐴": "caballo",
+  "🦆": "pato",
+  "🐔": "gallina",
+  "✏️": "lápiz",
+  "📖": "libro",
+  "✂️": "tijeras",
+  "🎒": "mochila",
+  "📏": "regla",
+  "🖊️": "bolígrafo",
+  "🚶‍♀️": "de pie",
+  "🤫": "silencio",
+  "🙌": "manos arriba",
+  "🏃‍♀️": "correr",
+  "⚽": "pelota",
+  "🚗": "coche",
+  "🚂": "tren",
+  "🧸": "osito",
+  "🚲": "bici",
+  "🤖": "robot",
+  "🍎": "manzana",
+  "🍞": "pan",
+  "🥛": "leche",
+  "🧀": "queso",
+  "🥚": "huevo",
+  "🍐": "pera",
+  "👕": "camiseta",
+  "👞": "zapatos",
+  "🧥": "abrigo",
+  "👒": "sombrero",
+  "🧦": "calcetines",
+  "👗": "vestido",
+  "🌧️": "llueve",
+  "🌬️": "hace viento",
+  "🌨️": "nieva",
+  "🐲": "dragón",
+  "👑": "corona",
+  "🔑": "llave"
+ },
+ "levels": [
+  {
+   "id": "e1-hello-1",
+   "zone": "hello",
+   "title": "Hello and goodbye",
+   "emoji": "👋",
+   "reading": {
+    "kind": "ficha",
+    "title": "Hello!",
+    "emoji": "👋",
+    "text": "Hello!: ¡Hola!\nGoodbye!: ¡Adiós!\nWhat's your name?: ¿Cómo te llamas?\nMy name is Carla.: Me llamo Carla.\nThank you!: ¡Gracias!",
+    "say": [
+     [
+      "Hello!",
+      "en"
+     ],
+     [
+      "Hello!",
+      "en"
+     ],
+     [
+      "¡Hola!",
+      "es"
+     ],
+     [
+      "Goodbye!",
+      "en"
+     ],
+     [
+      "¡Adiós!",
+      "es"
+     ],
+     [
+      "What's your name?",
+      "en"
+     ],
+     [
+      "¿Cómo te llamas?",
+      "es"
+     ],
+     [
+      "My name is Carla.",
+      "en"
+     ],
+     [
+      "Me llamo Carla.",
+      "es"
+     ],
+     [
+      "Thank you!",
+      "en"
+     ],
+     [
+      "¡Gracias!",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Llegas a clase. ¿Qué dices?",
+     "a": "Hello!",
+     "o": [
+      "Goodbye!",
+      "Thank you!"
+     ],
+     "ol": "en",
+     "e": "Hello! ¡Hola!",
+     "esay": [
+      [
+       "Hello!",
+       "en"
+      ],
+      [
+       "¡Hola!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Te vas a casa. ¿Qué dices?",
+     "a": "Goodbye!",
+     "o": [
+      "Hello!",
+      "Thank you!"
+     ],
+     "ol": "en",
+     "e": "Goodbye! ¡Adiós!",
+     "esay": [
+      [
+       "Goodbye!",
+       "en"
+      ],
+      [
+       "¡Adiós!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Te dan un regalo. ¿Qué dices?",
+     "a": "Thank you!",
+     "o": [
+      "Goodbye!",
+      "Hello!"
+     ],
+     "ol": "en",
+     "e": "Thank you! ¡Gracias!",
+     "esay": [
+      [
+       "Thank you!",
+       "en"
+      ],
+      [
+       "¡Gracias!",
+       "es"
+      ]
+     ],
+     "pic": "🎁"
+    },
+    {
+     "q": "Te vas a dormir. ¿Qué dices?",
+     "a": "Good night!",
+     "o": [
+      "Good morning!",
+      "Hello!"
+     ],
+     "ol": "en",
+     "e": "Good night! ¡Buenas noches!",
+     "esay": [
+      [
+       "Good night!",
+       "en"
+      ],
+      [
+       "¡Buenas noches!",
+       "es"
+      ]
+     ],
+     "pic": "🌙"
+    },
+    {
+     "q": "Es por la mañana. ¿Qué dices?",
+     "a": "Good morning!",
+     "o": [
+      "Good night!",
+      "Goodbye!"
+     ],
+     "ol": "en",
+     "e": "Good morning! ¡Buenos días!",
+     "esay": [
+      [
+       "Good morning!",
+       "en"
+      ],
+      [
+       "¡Buenos días!",
+       "es"
+      ]
+     ],
+     "pic": "☀️"
+    },
+    {
+     "q": "Quieres saber su nombre. ¿Qué preguntas?",
+     "a": "What's your name?",
+     "o": [
+      "How are you?",
+      "Goodbye!"
+     ],
+     "ol": "en",
+     "e": "What's your name? ¿Cómo te llamas?",
+     "esay": [
+      [
+       "What's your name?",
+       "en"
+      ],
+      [
+       "¿Cómo te llamas?",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "What's your name?",
+     "a": "My name is Adam.",
+     "o": [
+      "Goodbye!",
+      "Good night!"
+     ],
+     "ol": "en",
+     "e": "My name is Adam. Me llamo Adam.",
+     "esay": [
+      [
+       "My name is Adam.",
+       "en"
+      ],
+      [
+       "Me llamo Adam.",
+       "es"
+      ]
+     ],
+     "say": [
+      [
+       "What's your name?",
+       "en"
+      ]
+     ]
+    },
+    {
+     "q": "How are you?",
+     "a": "I'm fine!",
+     "o": [
+      "Goodbye!",
+      "My name is Noa."
+     ],
+     "ol": "en",
+     "e": "I'm fine! ¡Estoy bien!",
+     "esay": [
+      [
+       "I'm fine!",
+       "en"
+      ],
+      [
+       "¡Estoy bien!",
+       "es"
+      ]
+     ],
+     "say": [
+      [
+       "How are you?",
+       "en"
+      ]
+     ]
+    },
+    {
+     "q": "Pides algo con educación. ¿Qué dices?",
+     "a": "Please",
+     "o": [
+      "Goodbye",
+      "Hello"
+     ],
+     "ol": "en",
+     "e": "Please: Por favor",
+     "esay": [
+      [
+       "Please",
+       "en"
+      ],
+      [
+       "Por favor",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Good night!",
+     "a": "🌙",
+     "o": [
+      "☀️",
+      "🎁"
+     ],
+     "mudo": true,
+     "e": "Good night! ¡Buenas noches!",
+     "esay": [
+      [
+       "Good night!",
+       "en"
+      ],
+      [
+       "¡Buenas noches!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Good morning!",
+     "a": "☀️",
+     "o": [
+      "🌙",
+      "🎁"
+     ],
+     "mudo": true,
+     "e": "Good morning! ¡Buenos días!",
+     "esay": [
+      [
+       "Good morning!",
+       "en"
+      ],
+      [
+       "¡Buenos días!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une lo que significa lo mismo.",
+     "enSide": "L",
+     "p": [
+      [
+       "Hello!",
+       "¡Hola!"
+      ],
+      [
+       "Goodbye!",
+       "¡Adiós!"
+      ],
+      [
+       "Thank you!",
+       "¡Gracias!"
+      ]
+     ],
+     "e": "Hello, hola. Goodbye, adiós. Thank you, gracias.",
+     "esay": [
+      [
+       "Hello!",
+       "en"
+      ],
+      [
+       "¡Hola!",
+       "es"
+      ],
+      [
+       "Goodbye!",
+       "en"
+      ],
+      [
+       "¡Adiós!",
+       "es"
+      ],
+      [
+       "Thank you!",
+       "en"
+      ],
+      [
+       "¡Gracias!",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-hello-2",
+   "zone": "hello",
+   "title": "Colours",
+   "emoji": "🎨",
+   "reading": {
+    "kind": "ficha",
+    "title": "Colours",
+    "emoji": "🎨",
+    "text": "red: rojo\nblue: azul\nyellow: amarillo\ngreen: verde\norange: naranja\npink: rosa\nwhite: blanco\npurple: morado",
+    "say": [
+     [
+      "Colours",
+      "en"
+     ],
+     [
+      "red",
+      "en"
+     ],
+     [
+      "rojo",
+      "es"
+     ],
+     [
+      "blue",
+      "en"
+     ],
+     [
+      "azul",
+      "es"
+     ],
+     [
+      "yellow",
+      "en"
+     ],
+     [
+      "amarillo",
+      "es"
+     ],
+     [
+      "green",
+      "en"
+     ],
+     [
+      "verde",
+      "es"
+     ],
+     [
+      "orange",
+      "en"
+     ],
+     [
+      "naranja",
+      "es"
+     ],
+     [
+      "pink",
+      "en"
+     ],
+     [
+      "rosa",
+      "es"
+     ],
+     [
+      "white",
+      "en"
+     ],
+     [
+      "blanco",
+      "es"
+     ],
+     [
+      "purple",
+      "en"
+     ],
+     [
+      "morado",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's red.",
+     "a": "🍓",
+     "o": [
+      "👖",
+      "🐸"
+     ],
+     "mudo": true,
+     "e": "red: rojo",
+     "esay": [
+      [
+       "red",
+       "en"
+      ],
+      [
+       "rojo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's blue.",
+     "a": "👖",
+     "o": [
+      "🍌",
+      "🥕"
+     ],
+     "mudo": true,
+     "e": "blue: azul",
+     "esay": [
+      [
+       "blue",
+       "en"
+      ],
+      [
+       "azul",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's yellow.",
+     "a": "🍌",
+     "o": [
+      "🐸",
+      "🐷"
+     ],
+     "mudo": true,
+     "e": "yellow: amarillo",
+     "esay": [
+      [
+       "yellow",
+       "en"
+      ],
+      [
+       "amarillo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's green.",
+     "a": "🐸",
+     "o": [
+      "🥕",
+      "☁️"
+     ],
+     "mudo": true,
+     "e": "green: verde",
+     "esay": [
+      [
+       "green",
+       "en"
+      ],
+      [
+       "verde",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's orange.",
+     "a": "🥕",
+     "o": [
+      "🐷",
+      "🍇"
+     ],
+     "mudo": true,
+     "e": "orange: naranja",
+     "esay": [
+      [
+       "orange",
+       "en"
+      ],
+      [
+       "naranja",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's pink.",
+     "a": "🐷",
+     "o": [
+      "☁️",
+      "🍓"
+     ],
+     "mudo": true,
+     "e": "pink: rosa",
+     "esay": [
+      [
+       "pink",
+       "en"
+      ],
+      [
+       "rosa",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's white.",
+     "a": "☁️",
+     "o": [
+      "🍇",
+      "👖"
+     ],
+     "mudo": true,
+     "e": "white: blanco",
+     "esay": [
+      [
+       "white",
+       "en"
+      ],
+      [
+       "blanco",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's purple.",
+     "a": "🍇",
+     "o": [
+      "🍓",
+      "🍌"
+     ],
+     "mudo": true,
+     "e": "purple: morado",
+     "esay": [
+      [
+       "purple",
+       "en"
+      ],
+      [
+       "morado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🍓",
+     "a": "red",
+     "o": [
+      "yellow",
+      "purple"
+     ],
+     "ol": "en",
+     "e": "red: rojo",
+     "esay": [
+      [
+       "red",
+       "en"
+      ],
+      [
+       "rojo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👖",
+     "a": "blue",
+     "o": [
+      "green",
+      "red"
+     ],
+     "ol": "en",
+     "e": "blue: azul",
+     "esay": [
+      [
+       "blue",
+       "en"
+      ],
+      [
+       "azul",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🍌",
+     "a": "yellow",
+     "o": [
+      "orange",
+      "blue"
+     ],
+     "ol": "en",
+     "e": "yellow: amarillo",
+     "esay": [
+      [
+       "yellow",
+       "en"
+      ],
+      [
+       "amarillo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐸",
+     "a": "green",
+     "o": [
+      "pink",
+      "yellow"
+     ],
+     "ol": "en",
+     "e": "green: verde",
+     "esay": [
+      [
+       "green",
+       "en"
+      ],
+      [
+       "verde",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🥕",
+     "a": "orange",
+     "o": [
+      "white",
+      "green"
+     ],
+     "ol": "en",
+     "e": "orange: naranja",
+     "esay": [
+      [
+       "orange",
+       "en"
+      ],
+      [
+       "naranja",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐷",
+     "a": "pink",
+     "o": [
+      "purple",
+      "orange"
+     ],
+     "ol": "en",
+     "e": "pink: rosa",
+     "esay": [
+      [
+       "pink",
+       "en"
+      ],
+      [
+       "rosa",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "☁️",
+     "a": "white",
+     "o": [
+      "red",
+      "pink"
+     ],
+     "ol": "en",
+     "e": "white: blanco",
+     "esay": [
+      [
+       "white",
+       "en"
+      ],
+      [
+       "blanco",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🍇",
+     "a": "purple",
+     "o": [
+      "blue",
+      "white"
+     ],
+     "ol": "en",
+     "e": "purple: morado",
+     "esay": [
+      [
+       "purple",
+       "en"
+      ],
+      [
+       "morado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "red",
+       "🍓"
+      ],
+      [
+       "blue",
+       "👖"
+      ],
+      [
+       "yellow",
+       "🍌"
+      ]
+     ],
+     "e": "red: rojo. blue: azul. yellow: amarillo.",
+     "esay": [
+      [
+       "red",
+       "en"
+      ],
+      [
+       "rojo",
+       "es"
+      ],
+      [
+       "blue",
+       "en"
+      ],
+      [
+       "azul",
+       "es"
+      ],
+      [
+       "yellow",
+       "en"
+      ],
+      [
+       "amarillo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "yellow",
+       "🍌"
+      ],
+      [
+       "green",
+       "🐸"
+      ],
+      [
+       "orange",
+       "🥕"
+      ]
+     ],
+     "e": "yellow: amarillo. green: verde. orange: naranja.",
+     "esay": [
+      [
+       "yellow",
+       "en"
+      ],
+      [
+       "amarillo",
+       "es"
+      ],
+      [
+       "green",
+       "en"
+      ],
+      [
+       "verde",
+       "es"
+      ],
+      [
+       "orange",
+       "en"
+      ],
+      [
+       "naranja",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "orange",
+       "🥕"
+      ],
+      [
+       "pink",
+       "🐷"
+      ],
+      [
+       "white",
+       "☁️"
+      ]
+     ],
+     "e": "orange: naranja. pink: rosa. white: blanco.",
+     "esay": [
+      [
+       "orange",
+       "en"
+      ],
+      [
+       "naranja",
+       "es"
+      ],
+      [
+       "pink",
+       "en"
+      ],
+      [
+       "rosa",
+       "es"
+      ],
+      [
+       "white",
+       "en"
+      ],
+      [
+       "blanco",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "The frog is green.",
+     "pic": "🐸",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "The frog is green. La rana es verde.",
+     "esay": [
+      [
+       "The frog is green.",
+       "en"
+      ],
+      [
+       "La rana es verde.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "The banana is blue.",
+     "pic": "🍌",
+     "a": "No",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "The banana is blue. El plátano es azul. ¡No!",
+     "esay": [
+      [
+       "The banana is blue.",
+       "en"
+      ],
+      [
+       "El plátano es azul. ¡No!",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-hello-3",
+   "zone": "hello",
+   "title": "Numbers 1 to 5",
+   "emoji": "✋",
+   "reading": {
+    "kind": "ficha",
+    "title": "Numbers",
+    "emoji": "✋",
+    "text": "one: uno\ntwo: dos\nthree: tres\nfour: cuatro\nfive: cinco",
+    "say": [
+     [
+      "Numbers",
+      "en"
+     ],
+     [
+      "one",
+      "en"
+     ],
+     [
+      "uno",
+      "es"
+     ],
+     [
+      "two",
+      "en"
+     ],
+     [
+      "dos",
+      "es"
+     ],
+     [
+      "three",
+      "en"
+     ],
+     [
+      "tres",
+      "es"
+     ],
+     [
+      "four",
+      "en"
+     ],
+     [
+      "cuatro",
+      "es"
+     ],
+     [
+      "five",
+      "en"
+     ],
+     [
+      "cinco",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "one",
+     "a": "1",
+     "o": [
+      "2",
+      "4"
+     ],
+     "mudo": true,
+     "e": "one: uno",
+     "esay": [
+      [
+       "one",
+       "en"
+      ],
+      [
+       "uno",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "two",
+     "a": "2",
+     "o": [
+      "3",
+      "5"
+     ],
+     "mudo": true,
+     "e": "two: dos",
+     "esay": [
+      [
+       "two",
+       "en"
+      ],
+      [
+       "dos",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "three",
+     "a": "3",
+     "o": [
+      "4",
+      "1"
+     ],
+     "mudo": true,
+     "e": "three: tres",
+     "esay": [
+      [
+       "three",
+       "en"
+      ],
+      [
+       "tres",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "four",
+     "a": "4",
+     "o": [
+      "5",
+      "2"
+     ],
+     "mudo": true,
+     "e": "four: cuatro",
+     "esay": [
+      [
+       "four",
+       "en"
+      ],
+      [
+       "cuatro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "five",
+     "a": "5",
+     "o": [
+      "1",
+      "3"
+     ],
+     "mudo": true,
+     "e": "five: cinco",
+     "esay": [
+      [
+       "five",
+       "en"
+      ],
+      [
+       "cinco",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "1",
+     "a": "one",
+     "o": [
+      "three",
+      "five"
+     ],
+     "ol": "en",
+     "e": "one: uno",
+     "esay": [
+      [
+       "one",
+       "en"
+      ],
+      [
+       "uno",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "2",
+     "a": "two",
+     "o": [
+      "four",
+      "one"
+     ],
+     "ol": "en",
+     "e": "two: dos",
+     "esay": [
+      [
+       "two",
+       "en"
+      ],
+      [
+       "dos",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "3",
+     "a": "three",
+     "o": [
+      "five",
+      "two"
+     ],
+     "ol": "en",
+     "e": "three: tres",
+     "esay": [
+      [
+       "three",
+       "en"
+      ],
+      [
+       "tres",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "4",
+     "a": "four",
+     "o": [
+      "one",
+      "three"
+     ],
+     "ol": "en",
+     "e": "four: cuatro",
+     "esay": [
+      [
+       "four",
+       "en"
+      ],
+      [
+       "cuatro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "5",
+     "a": "five",
+     "o": [
+      "two",
+      "four"
+     ],
+     "ol": "en",
+     "e": "five: cinco",
+     "esay": [
+      [
+       "five",
+       "en"
+      ],
+      [
+       "cinco",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "one",
+       "1"
+      ],
+      [
+       "two",
+       "2"
+      ],
+      [
+       "three",
+       "3"
+      ]
+     ],
+     "e": "one: uno. two: dos. three: tres.",
+     "esay": [
+      [
+       "one",
+       "en"
+      ],
+      [
+       "uno",
+       "es"
+      ],
+      [
+       "two",
+       "en"
+      ],
+      [
+       "dos",
+       "es"
+      ],
+      [
+       "three",
+       "en"
+      ],
+      [
+       "tres",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "three",
+       "3"
+      ],
+      [
+       "four",
+       "4"
+      ],
+      [
+       "five",
+       "5"
+      ]
+     ],
+     "e": "three: tres. four: cuatro. five: cinco.",
+     "esay": [
+      [
+       "three",
+       "en"
+      ],
+      [
+       "tres",
+       "es"
+      ],
+      [
+       "four",
+       "en"
+      ],
+      [
+       "cuatro",
+       "es"
+      ],
+      [
+       "five",
+       "en"
+      ],
+      [
+       "cinco",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "⭐",
+     "a": "one",
+     "o": [
+      "two",
+      "four"
+     ],
+     "ol": "en",
+     "e": "one star: uno",
+     "esay": [
+      [
+       "one star",
+       "en"
+      ],
+      [
+       "uno",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "🍎🍎",
+     "a": "two",
+     "o": [
+      "three",
+      "five"
+     ],
+     "ol": "en",
+     "e": "two apples: dos",
+     "esay": [
+      [
+       "two apples",
+       "en"
+      ],
+      [
+       "dos",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "🐱🐱🐱",
+     "a": "three",
+     "o": [
+      "four",
+      "one"
+     ],
+     "ol": "en",
+     "e": "three cats: tres",
+     "esay": [
+      [
+       "three cats",
+       "en"
+      ],
+      [
+       "tres",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "🎈🎈🎈🎈",
+     "a": "four",
+     "o": [
+      "five",
+      "two"
+     ],
+     "ol": "en",
+     "e": "four balloons: cuatro",
+     "esay": [
+      [
+       "four balloons",
+       "en"
+      ],
+      [
+       "cuatro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "🐟🐟🐟🐟🐟",
+     "a": "five",
+     "o": [
+      "one",
+      "three"
+     ],
+     "ol": "en",
+     "e": "five fish: cinco",
+     "esay": [
+      [
+       "five fish",
+       "en"
+      ],
+      [
+       "cinco",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena los números.",
+     "a": [
+      "one",
+      "two",
+      "three"
+     ],
+     "sep": " ",
+     "ol": "en",
+     "e": "one, two, three: uno, dos, tres",
+     "esay": [
+      [
+       "one, two, three",
+       "en"
+      ],
+      [
+       "uno, dos, tres",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena los números.",
+     "a": [
+      "three",
+      "four",
+      "five"
+     ],
+     "sep": " ",
+     "ol": "en",
+     "e": "three, four, five: tres, cuatro, cinco",
+     "esay": [
+      [
+       "three, four, five",
+       "en"
+      ],
+      [
+       "tres, cuatro, cinco",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-hello-4",
+   "zone": "hello",
+   "title": "Numbers 6 to 10",
+   "emoji": "🔟",
+   "reading": {
+    "kind": "ficha",
+    "title": "Numbers",
+    "emoji": "🔟",
+    "text": "six: seis\nseven: siete\neight: ocho\nnine: nueve\nten: diez",
+    "say": [
+     [
+      "Numbers",
+      "en"
+     ],
+     [
+      "six",
+      "en"
+     ],
+     [
+      "seis",
+      "es"
+     ],
+     [
+      "seven",
+      "en"
+     ],
+     [
+      "siete",
+      "es"
+     ],
+     [
+      "eight",
+      "en"
+     ],
+     [
+      "ocho",
+      "es"
+     ],
+     [
+      "nine",
+      "en"
+     ],
+     [
+      "nueve",
+      "es"
+     ],
+     [
+      "ten",
+      "en"
+     ],
+     [
+      "diez",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "six",
+     "a": "6",
+     "o": [
+      "7",
+      "9"
+     ],
+     "mudo": true,
+     "e": "six: seis",
+     "esay": [
+      [
+       "six",
+       "en"
+      ],
+      [
+       "seis",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "seven",
+     "a": "7",
+     "o": [
+      "8",
+      "10"
+     ],
+     "mudo": true,
+     "e": "seven: siete",
+     "esay": [
+      [
+       "seven",
+       "en"
+      ],
+      [
+       "siete",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "eight",
+     "a": "8",
+     "o": [
+      "9",
+      "6"
+     ],
+     "mudo": true,
+     "e": "eight: ocho",
+     "esay": [
+      [
+       "eight",
+       "en"
+      ],
+      [
+       "ocho",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "nine",
+     "a": "9",
+     "o": [
+      "10",
+      "7"
+     ],
+     "mudo": true,
+     "e": "nine: nueve",
+     "esay": [
+      [
+       "nine",
+       "en"
+      ],
+      [
+       "nueve",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "ten",
+     "a": "10",
+     "o": [
+      "6",
+      "8"
+     ],
+     "mudo": true,
+     "e": "ten: diez",
+     "esay": [
+      [
+       "ten",
+       "en"
+      ],
+      [
+       "diez",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "6",
+     "a": "six",
+     "o": [
+      "eight",
+      "ten"
+     ],
+     "ol": "en",
+     "e": "six: seis",
+     "esay": [
+      [
+       "six",
+       "en"
+      ],
+      [
+       "seis",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "7",
+     "a": "seven",
+     "o": [
+      "nine",
+      "six"
+     ],
+     "ol": "en",
+     "e": "seven: siete",
+     "esay": [
+      [
+       "seven",
+       "en"
+      ],
+      [
+       "siete",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "8",
+     "a": "eight",
+     "o": [
+      "ten",
+      "seven"
+     ],
+     "ol": "en",
+     "e": "eight: ocho",
+     "esay": [
+      [
+       "eight",
+       "en"
+      ],
+      [
+       "ocho",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "9",
+     "a": "nine",
+     "o": [
+      "six",
+      "eight"
+     ],
+     "ol": "en",
+     "e": "nine: nueve",
+     "esay": [
+      [
+       "nine",
+       "en"
+      ],
+      [
+       "nueve",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "10",
+     "a": "ten",
+     "o": [
+      "seven",
+      "nine"
+     ],
+     "ol": "en",
+     "e": "ten: diez",
+     "esay": [
+      [
+       "ten",
+       "en"
+      ],
+      [
+       "diez",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "six",
+       "6"
+      ],
+      [
+       "seven",
+       "7"
+      ],
+      [
+       "eight",
+       "8"
+      ]
+     ],
+     "e": "six: seis. seven: siete. eight: ocho.",
+     "esay": [
+      [
+       "six",
+       "en"
+      ],
+      [
+       "seis",
+       "es"
+      ],
+      [
+       "seven",
+       "en"
+      ],
+      [
+       "siete",
+       "es"
+      ],
+      [
+       "eight",
+       "en"
+      ],
+      [
+       "ocho",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "eight",
+       "8"
+      ],
+      [
+       "nine",
+       "9"
+      ],
+      [
+       "ten",
+       "10"
+      ]
+     ],
+     "e": "eight: ocho. nine: nueve. ten: diez.",
+     "esay": [
+      [
+       "eight",
+       "en"
+      ],
+      [
+       "ocho",
+       "es"
+      ],
+      [
+       "nine",
+       "en"
+      ],
+      [
+       "nueve",
+       "es"
+      ],
+      [
+       "ten",
+       "en"
+      ],
+      [
+       "diez",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "🌸🌸🌸🌸🌸🌸",
+     "a": "six",
+     "o": [
+      "seven",
+      "nine"
+     ],
+     "ol": "en",
+     "e": "six flowers: seis",
+     "esay": [
+      [
+       "six flowers",
+       "en"
+      ],
+      [
+       "seis",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "🐥🐥🐥🐥🐥🐥🐥",
+     "a": "seven",
+     "o": [
+      "eight",
+      "ten"
+     ],
+     "ol": "en",
+     "e": "seven chicks: siete",
+     "esay": [
+      [
+       "seven chicks",
+       "en"
+      ],
+      [
+       "siete",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "🍒🍒🍒🍒🍒🍒🍒🍒",
+     "a": "eight",
+     "o": [
+      "nine",
+      "six"
+     ],
+     "ol": "en",
+     "e": "eight cherries: ocho",
+     "esay": [
+      [
+       "eight cherries",
+       "en"
+      ],
+      [
+       "ocho",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "🎈🎈🎈🎈🎈🎈🎈🎈🎈",
+     "a": "nine",
+     "o": [
+      "ten",
+      "seven"
+     ],
+     "ol": "en",
+     "e": "nine balloons: nueve",
+     "esay": [
+      [
+       "nine balloons",
+       "en"
+      ],
+      [
+       "nueve",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "How many?",
+     "say": [
+      [
+       "How many?",
+       "en"
+      ]
+     ],
+     "pic": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+     "a": "ten",
+     "o": [
+      "six",
+      "eight"
+     ],
+     "ol": "en",
+     "e": "ten stars: diez",
+     "esay": [
+      [
+       "ten stars",
+       "en"
+      ],
+      [
+       "diez",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena los números.",
+     "a": [
+      "six",
+      "seven",
+      "eight"
+     ],
+     "sep": " ",
+     "ol": "en",
+     "e": "six, seven, eight: seis, siete, ocho",
+     "esay": [
+      [
+       "six, seven, eight",
+       "en"
+      ],
+      [
+       "seis, siete, ocho",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena los números.",
+     "a": [
+      "eight",
+      "nine",
+      "ten"
+     ],
+     "sep": " ",
+     "ol": "en",
+     "e": "eight, nine, ten: ocho, nueve, diez",
+     "esay": [
+      [
+       "eight, nine, ten",
+       "en"
+      ],
+      [
+       "ocho, nueve, diez",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-me-1",
+   "zone": "me",
+   "title": "My family",
+   "emoji": "👨‍👩‍👧",
+   "reading": {
+    "kind": "ficha",
+    "title": "My family",
+    "emoji": "👨‍👩‍👧",
+    "text": "mum: mamá\ndad: papá\nsister: hermana\nbrother: hermano\nbaby: bebé\ngrandma: abuela\ngrandad: abuelo",
+    "say": [
+     [
+      "My family",
+      "en"
+     ],
+     [
+      "mum",
+      "en"
+     ],
+     [
+      "mamá",
+      "es"
+     ],
+     [
+      "dad",
+      "en"
+     ],
+     [
+      "papá",
+      "es"
+     ],
+     [
+      "sister",
+      "en"
+     ],
+     [
+      "hermana",
+      "es"
+     ],
+     [
+      "brother",
+      "en"
+     ],
+     [
+      "hermano",
+      "es"
+     ],
+     [
+      "baby",
+      "en"
+     ],
+     [
+      "bebé",
+      "es"
+     ],
+     [
+      "grandma",
+      "en"
+     ],
+     [
+      "abuela",
+      "es"
+     ],
+     [
+      "grandad",
+      "en"
+     ],
+     [
+      "abuelo",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my mum.",
+     "a": "👩",
+     "o": [
+      "👨",
+      "👦"
+     ],
+     "mudo": true,
+     "e": "mum: mamá",
+     "esay": [
+      [
+       "mum",
+       "en"
+      ],
+      [
+       "mamá",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my dad.",
+     "a": "👨",
+     "o": [
+      "👧",
+      "👶"
+     ],
+     "mudo": true,
+     "e": "dad: papá",
+     "esay": [
+      [
+       "dad",
+       "en"
+      ],
+      [
+       "papá",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my sister.",
+     "a": "👧",
+     "o": [
+      "👦",
+      "👵"
+     ],
+     "mudo": true,
+     "e": "sister: hermana",
+     "esay": [
+      [
+       "sister",
+       "en"
+      ],
+      [
+       "hermana",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my brother.",
+     "a": "👦",
+     "o": [
+      "👶",
+      "👴"
+     ],
+     "mudo": true,
+     "e": "brother: hermano",
+     "esay": [
+      [
+       "brother",
+       "en"
+      ],
+      [
+       "hermano",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my baby.",
+     "a": "👶",
+     "o": [
+      "👵",
+      "👩"
+     ],
+     "mudo": true,
+     "e": "baby: bebé",
+     "esay": [
+      [
+       "baby",
+       "en"
+      ],
+      [
+       "bebé",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my grandma.",
+     "a": "👵",
+     "o": [
+      "👴",
+      "👨"
+     ],
+     "mudo": true,
+     "e": "grandma: abuela",
+     "esay": [
+      [
+       "grandma",
+       "en"
+      ],
+      [
+       "abuela",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my grandad.",
+     "a": "👴",
+     "o": [
+      "👩",
+      "👧"
+     ],
+     "mudo": true,
+     "e": "grandad: abuelo",
+     "esay": [
+      [
+       "grandad",
+       "en"
+      ],
+      [
+       "abuelo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👩",
+     "a": "mum",
+     "o": [
+      "sister",
+      "grandad"
+     ],
+     "ol": "en",
+     "e": "mum: mamá",
+     "esay": [
+      [
+       "mum",
+       "en"
+      ],
+      [
+       "mamá",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👨",
+     "a": "dad",
+     "o": [
+      "brother",
+      "mum"
+     ],
+     "ol": "en",
+     "e": "dad: papá",
+     "esay": [
+      [
+       "dad",
+       "en"
+      ],
+      [
+       "papá",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👧",
+     "a": "sister",
+     "o": [
+      "baby",
+      "dad"
+     ],
+     "ol": "en",
+     "e": "sister: hermana",
+     "esay": [
+      [
+       "sister",
+       "en"
+      ],
+      [
+       "hermana",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👦",
+     "a": "brother",
+     "o": [
+      "grandma",
+      "sister"
+     ],
+     "ol": "en",
+     "e": "brother: hermano",
+     "esay": [
+      [
+       "brother",
+       "en"
+      ],
+      [
+       "hermano",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👶",
+     "a": "baby",
+     "o": [
+      "grandad",
+      "brother"
+     ],
+     "ol": "en",
+     "e": "baby: bebé",
+     "esay": [
+      [
+       "baby",
+       "en"
+      ],
+      [
+       "bebé",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👵",
+     "a": "grandma",
+     "o": [
+      "mum",
+      "baby"
+     ],
+     "ol": "en",
+     "e": "grandma: abuela",
+     "esay": [
+      [
+       "grandma",
+       "en"
+      ],
+      [
+       "abuela",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👴",
+     "a": "grandad",
+     "o": [
+      "dad",
+      "grandma"
+     ],
+     "ol": "en",
+     "e": "grandad: abuelo",
+     "esay": [
+      [
+       "grandad",
+       "en"
+      ],
+      [
+       "abuelo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "mum",
+       "👩"
+      ],
+      [
+       "dad",
+       "👨"
+      ],
+      [
+       "sister",
+       "👧"
+      ]
+     ],
+     "e": "mum: mamá. dad: papá. sister: hermana.",
+     "esay": [
+      [
+       "mum",
+       "en"
+      ],
+      [
+       "mamá",
+       "es"
+      ],
+      [
+       "dad",
+       "en"
+      ],
+      [
+       "papá",
+       "es"
+      ],
+      [
+       "sister",
+       "en"
+      ],
+      [
+       "hermana",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "sister",
+       "👧"
+      ],
+      [
+       "brother",
+       "👦"
+      ],
+      [
+       "baby",
+       "👶"
+      ]
+     ],
+     "e": "sister: hermana. brother: hermano. baby: bebé.",
+     "esay": [
+      [
+       "sister",
+       "en"
+      ],
+      [
+       "hermana",
+       "es"
+      ],
+      [
+       "brother",
+       "en"
+      ],
+      [
+       "hermano",
+       "es"
+      ],
+      [
+       "baby",
+       "en"
+      ],
+      [
+       "bebé",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "baby",
+       "👶"
+      ],
+      [
+       "grandma",
+       "👵"
+      ],
+      [
+       "grandad",
+       "👴"
+      ]
+     ],
+     "e": "baby: bebé. grandma: abuela. grandad: abuelo.",
+     "esay": [
+      [
+       "baby",
+       "en"
+      ],
+      [
+       "bebé",
+       "es"
+      ],
+      [
+       "grandma",
+       "en"
+      ],
+      [
+       "abuela",
+       "es"
+      ],
+      [
+       "grandad",
+       "en"
+      ],
+      [
+       "abuelo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "This is my grandma.",
+     "pic": "👵",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "This is my grandma. Esta es mi abuela.",
+     "esay": [
+      [
+       "This is my grandma.",
+       "en"
+      ],
+      [
+       "Esta es mi abuela.",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-me-2",
+   "zone": "me",
+   "title": "My face",
+   "emoji": "👀",
+   "reading": {
+    "kind": "ficha",
+    "title": "My face",
+    "emoji": "👀",
+    "text": "eyes: ojos\nnose: nariz\nmouth: boca\nears: orejas\nteeth: dientes\nhair: pelo",
+    "say": [
+     [
+      "My face",
+      "en"
+     ],
+     [
+      "eyes",
+      "en"
+     ],
+     [
+      "ojos",
+      "es"
+     ],
+     [
+      "nose",
+      "en"
+     ],
+     [
+      "nariz",
+      "es"
+     ],
+     [
+      "mouth",
+      "en"
+     ],
+     [
+      "boca",
+      "es"
+     ],
+     [
+      "ears",
+      "en"
+     ],
+     [
+      "orejas",
+      "es"
+     ],
+     [
+      "teeth",
+      "en"
+     ],
+     [
+      "dientes",
+      "es"
+     ],
+     [
+      "hair",
+      "en"
+     ],
+     [
+      "pelo",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Touch your eyes.",
+     "a": "👀",
+     "o": [
+      "👃",
+      "👂"
+     ],
+     "mudo": true,
+     "e": "eyes: ojos",
+     "esay": [
+      [
+       "eyes",
+       "en"
+      ],
+      [
+       "ojos",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Touch your nose.",
+     "a": "👃",
+     "o": [
+      "👄",
+      "🦷"
+     ],
+     "mudo": true,
+     "e": "nose: nariz",
+     "esay": [
+      [
+       "nose",
+       "en"
+      ],
+      [
+       "nariz",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Touch your mouth.",
+     "a": "👄",
+     "o": [
+      "👂",
+      "👀"
+     ],
+     "mudo": true,
+     "e": "mouth: boca",
+     "esay": [
+      [
+       "mouth",
+       "en"
+      ],
+      [
+       "boca",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Touch your ears.",
+     "a": "👂",
+     "o": [
+      "🦷",
+      "👃"
+     ],
+     "mudo": true,
+     "e": "ears: orejas",
+     "esay": [
+      [
+       "ears",
+       "en"
+      ],
+      [
+       "orejas",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Touch your teeth.",
+     "a": "🦷",
+     "o": [
+      "👀",
+      "👄"
+     ],
+     "mudo": true,
+     "e": "teeth: dientes",
+     "esay": [
+      [
+       "teeth",
+       "en"
+      ],
+      [
+       "dientes",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👀",
+     "a": "eyes",
+     "o": [
+      "mouth",
+      "teeth"
+     ],
+     "ol": "en",
+     "e": "eyes: ojos",
+     "esay": [
+      [
+       "eyes",
+       "en"
+      ],
+      [
+       "ojos",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👃",
+     "a": "nose",
+     "o": [
+      "ears",
+      "eyes"
+     ],
+     "ol": "en",
+     "e": "nose: nariz",
+     "esay": [
+      [
+       "nose",
+       "en"
+      ],
+      [
+       "nariz",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👄",
+     "a": "mouth",
+     "o": [
+      "teeth",
+      "nose"
+     ],
+     "ol": "en",
+     "e": "mouth: boca",
+     "esay": [
+      [
+       "mouth",
+       "en"
+      ],
+      [
+       "boca",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👂",
+     "a": "ears",
+     "o": [
+      "eyes",
+      "mouth"
+     ],
+     "ol": "en",
+     "e": "ears: orejas",
+     "esay": [
+      [
+       "ears",
+       "en"
+      ],
+      [
+       "orejas",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🦷",
+     "a": "teeth",
+     "o": [
+      "nose",
+      "ears"
+     ],
+     "ol": "en",
+     "e": "teeth: dientes",
+     "esay": [
+      [
+       "teeth",
+       "en"
+      ],
+      [
+       "dientes",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "eyes",
+       "👀"
+      ],
+      [
+       "nose",
+       "👃"
+      ],
+      [
+       "mouth",
+       "👄"
+      ]
+     ],
+     "e": "eyes: ojos. nose: nariz. mouth: boca.",
+     "esay": [
+      [
+       "eyes",
+       "en"
+      ],
+      [
+       "ojos",
+       "es"
+      ],
+      [
+       "nose",
+       "en"
+      ],
+      [
+       "nariz",
+       "es"
+      ],
+      [
+       "mouth",
+       "en"
+      ],
+      [
+       "boca",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "mouth",
+       "👄"
+      ],
+      [
+       "ears",
+       "👂"
+      ],
+      [
+       "teeth",
+       "🦷"
+      ]
+     ],
+     "e": "mouth: boca. ears: orejas. teeth: dientes.",
+     "esay": [
+      [
+       "mouth",
+       "en"
+      ],
+      [
+       "boca",
+       "es"
+      ],
+      [
+       "ears",
+       "en"
+      ],
+      [
+       "orejas",
+       "es"
+      ],
+      [
+       "teeth",
+       "en"
+      ],
+      [
+       "dientes",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Con qué hueles?",
+     "a": "nose",
+     "o": [
+      "ears",
+      "eyes"
+     ],
+     "ol": "en",
+     "e": "nose: nariz",
+     "esay": [
+      [
+       "nose",
+       "en"
+      ],
+      [
+       "nariz",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Con qué ves?",
+     "a": "eyes",
+     "o": [
+      "mouth",
+      "nose"
+     ],
+     "ol": "en",
+     "e": "eyes: ojos",
+     "esay": [
+      [
+       "eyes",
+       "en"
+      ],
+      [
+       "ojos",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Con qué oyes?",
+     "a": "ears",
+     "o": [
+      "teeth",
+      "eyes"
+     ],
+     "ol": "en",
+     "e": "ears: orejas",
+     "esay": [
+      [
+       "ears",
+       "en"
+      ],
+      [
+       "orejas",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué te peinas?",
+     "a": "hair",
+     "o": [
+      "nose",
+      "ears"
+     ],
+     "ol": "en",
+     "e": "hair: pelo",
+     "esay": [
+      [
+       "hair",
+       "en"
+      ],
+      [
+       "pelo",
+       "es"
+      ]
+     ],
+     "pic": "💇‍♀️"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-me-3",
+   "zone": "me",
+   "title": "My body",
+   "emoji": "💪",
+   "reading": {
+    "kind": "ficha",
+    "title": "My body",
+    "emoji": "💪",
+    "text": "head: cabeza\narms: brazos\nlegs: piernas\nhands: manos\nfeet: pies",
+    "say": [
+     [
+      "My body",
+      "en"
+     ],
+     [
+      "head",
+      "en"
+     ],
+     [
+      "cabeza",
+      "es"
+     ],
+     [
+      "arms",
+      "en"
+     ],
+     [
+      "brazos",
+      "es"
+     ],
+     [
+      "legs",
+      "en"
+     ],
+     [
+      "piernas",
+      "es"
+     ],
+     [
+      "hands",
+      "en"
+     ],
+     [
+      "manos",
+      "es"
+     ],
+     [
+      "feet",
+      "en"
+     ],
+     [
+      "pies",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "arm",
+     "a": "💪",
+     "o": [
+      "✋",
+      "🦶"
+     ],
+     "mudo": true,
+     "e": "arm: brazo",
+     "esay": [
+      [
+       "arm",
+       "en"
+      ],
+      [
+       "brazo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "hand",
+     "a": "✋",
+     "o": [
+      "🦵",
+      "💪"
+     ],
+     "mudo": true,
+     "e": "hand: mano",
+     "esay": [
+      [
+       "hand",
+       "en"
+      ],
+      [
+       "mano",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "leg",
+     "a": "🦵",
+     "o": [
+      "🦶",
+      "✋"
+     ],
+     "mudo": true,
+     "e": "leg: pierna",
+     "esay": [
+      [
+       "leg",
+       "en"
+      ],
+      [
+       "pierna",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "foot",
+     "a": "🦶",
+     "o": [
+      "💪",
+      "🦵"
+     ],
+     "mudo": true,
+     "e": "foot: pie",
+     "esay": [
+      [
+       "foot",
+       "en"
+      ],
+      [
+       "pie",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "💪",
+     "a": "arm",
+     "o": [
+      "leg",
+      "foot"
+     ],
+     "ol": "en",
+     "e": "arm: brazo",
+     "esay": [
+      [
+       "arm",
+       "en"
+      ],
+      [
+       "brazo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "✋",
+     "a": "hand",
+     "o": [
+      "foot",
+      "arm"
+     ],
+     "ol": "en",
+     "e": "hand: mano",
+     "esay": [
+      [
+       "hand",
+       "en"
+      ],
+      [
+       "mano",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🦵",
+     "a": "leg",
+     "o": [
+      "arm",
+      "hand"
+     ],
+     "ol": "en",
+     "e": "leg: pierna",
+     "esay": [
+      [
+       "leg",
+       "en"
+      ],
+      [
+       "pierna",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🦶",
+     "a": "foot",
+     "o": [
+      "hand",
+      "leg"
+     ],
+     "ol": "en",
+     "e": "foot: pie",
+     "esay": [
+      [
+       "foot",
+       "en"
+      ],
+      [
+       "pie",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "arm",
+       "💪"
+      ],
+      [
+       "hand",
+       "✋"
+      ],
+      [
+       "leg",
+       "🦵"
+      ]
+     ],
+     "e": "arm: brazo. hand: mano. leg: pierna.",
+     "esay": [
+      [
+       "arm",
+       "en"
+      ],
+      [
+       "brazo",
+       "es"
+      ],
+      [
+       "hand",
+       "en"
+      ],
+      [
+       "mano",
+       "es"
+      ],
+      [
+       "leg",
+       "en"
+      ],
+      [
+       "pierna",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Dónde te pones la gorra?",
+     "a": "head",
+     "o": [
+      "foot",
+      "hand"
+     ],
+     "ol": "en",
+     "e": "head: cabeza",
+     "esay": [
+      [
+       "head",
+       "en"
+      ],
+      [
+       "cabeza",
+       "es"
+      ]
+     ],
+     "pic": "🧢"
+    },
+    {
+     "q": "¿Dónde te pones los zapatos?",
+     "a": "feet",
+     "o": [
+      "hands",
+      "head"
+     ],
+     "ol": "en",
+     "e": "feet: pies",
+     "esay": [
+      [
+       "feet",
+       "en"
+      ],
+      [
+       "pies",
+       "es"
+      ]
+     ],
+     "pic": "👟"
+    },
+    {
+     "q": "¿Dónde te pones los guantes?",
+     "a": "hands",
+     "o": [
+      "feet",
+      "legs"
+     ],
+     "ol": "en",
+     "e": "hands: manos",
+     "esay": [
+      [
+       "hands",
+       "en"
+      ],
+      [
+       "manos",
+       "es"
+      ]
+     ],
+     "pic": "🧤"
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Clap your hands!",
+     "a": "👏",
+     "o": [
+      "🦶",
+      "👀"
+     ],
+     "mudo": true,
+     "e": "Clap your hands! ¡Da palmas!",
+     "esay": [
+      [
+       "Clap your hands!",
+       "en"
+      ],
+      [
+       "¡Da palmas!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "I have got two hands.",
+     "pic": "👐",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "I have got two hands. Tengo dos manos.",
+     "esay": [
+      [
+       "I have got two hands.",
+       "en"
+      ],
+      [
+       "Tengo dos manos.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "I have got five legs.",
+     "pic": "🦵",
+     "a": "No",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "I have got five legs. Tengo cinco piernas. ¡No!",
+     "esay": [
+      [
+       "I have got five legs.",
+       "en"
+      ],
+      [
+       "Tengo cinco piernas. ¡No!",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-me-4",
+   "zone": "me",
+   "title": "Happy or sad?",
+   "emoji": "😀",
+   "reading": {
+    "kind": "ficha",
+    "title": "How are you?",
+    "emoji": "😀",
+    "text": "I'm happy.: Estoy feliz.\nI'm sad.: Estoy triste.\nI'm angry.: Estoy enfadado.\nI'm tired.: Estoy cansado.\nI'm hungry.: Tengo hambre.",
+    "say": [
+     [
+      "How are you?",
+      "en"
+     ],
+     [
+      "I'm happy.",
+      "en"
+     ],
+     [
+      "Estoy feliz.",
+      "es"
+     ],
+     [
+      "I'm sad.",
+      "en"
+     ],
+     [
+      "Estoy triste.",
+      "es"
+     ],
+     [
+      "I'm angry.",
+      "en"
+     ],
+     [
+      "Estoy enfadado.",
+      "es"
+     ],
+     [
+      "I'm tired.",
+      "en"
+     ],
+     [
+      "Estoy cansado.",
+      "es"
+     ],
+     [
+      "I'm hungry.",
+      "en"
+     ],
+     [
+      "Tengo hambre.",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I'm happy.",
+     "a": "😀",
+     "o": [
+      "😢",
+      "😴"
+     ],
+     "mudo": true,
+     "e": "happy: feliz",
+     "esay": [
+      [
+       "happy",
+       "en"
+      ],
+      [
+       "feliz",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I'm sad.",
+     "a": "😢",
+     "o": [
+      "😠",
+      "😱"
+     ],
+     "mudo": true,
+     "e": "sad: triste",
+     "esay": [
+      [
+       "sad",
+       "en"
+      ],
+      [
+       "triste",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I'm angry.",
+     "a": "😠",
+     "o": [
+      "😴",
+      "😀"
+     ],
+     "mudo": true,
+     "e": "angry: enfadado",
+     "esay": [
+      [
+       "angry",
+       "en"
+      ],
+      [
+       "enfadado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I'm tired.",
+     "a": "😴",
+     "o": [
+      "😱",
+      "😢"
+     ],
+     "mudo": true,
+     "e": "tired: cansado",
+     "esay": [
+      [
+       "tired",
+       "en"
+      ],
+      [
+       "cansado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I'm scared.",
+     "a": "😱",
+     "o": [
+      "😀",
+      "😠"
+     ],
+     "mudo": true,
+     "e": "scared: asustado",
+     "esay": [
+      [
+       "scared",
+       "en"
+      ],
+      [
+       "asustado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "😀",
+     "a": "happy",
+     "o": [
+      "angry",
+      "scared"
+     ],
+     "ol": "en",
+     "e": "happy: feliz",
+     "esay": [
+      [
+       "happy",
+       "en"
+      ],
+      [
+       "feliz",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "😢",
+     "a": "sad",
+     "o": [
+      "tired",
+      "happy"
+     ],
+     "ol": "en",
+     "e": "sad: triste",
+     "esay": [
+      [
+       "sad",
+       "en"
+      ],
+      [
+       "triste",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "😠",
+     "a": "angry",
+     "o": [
+      "scared",
+      "sad"
+     ],
+     "ol": "en",
+     "e": "angry: enfadado",
+     "esay": [
+      [
+       "angry",
+       "en"
+      ],
+      [
+       "enfadado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "😴",
+     "a": "tired",
+     "o": [
+      "happy",
+      "angry"
+     ],
+     "ol": "en",
+     "e": "tired: cansado",
+     "esay": [
+      [
+       "tired",
+       "en"
+      ],
+      [
+       "cansado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "😱",
+     "a": "scared",
+     "o": [
+      "sad",
+      "tired"
+     ],
+     "ol": "en",
+     "e": "scared: asustado",
+     "esay": [
+      [
+       "scared",
+       "en"
+      ],
+      [
+       "asustado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "happy",
+       "😀"
+      ],
+      [
+       "sad",
+       "😢"
+      ],
+      [
+       "angry",
+       "😠"
+      ]
+     ],
+     "e": "happy: feliz. sad: triste. angry: enfadado.",
+     "esay": [
+      [
+       "happy",
+       "en"
+      ],
+      [
+       "feliz",
+       "es"
+      ],
+      [
+       "sad",
+       "en"
+      ],
+      [
+       "triste",
+       "es"
+      ],
+      [
+       "angry",
+       "en"
+      ],
+      [
+       "enfadado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "angry",
+       "😠"
+      ],
+      [
+       "tired",
+       "😴"
+      ],
+      [
+       "scared",
+       "😱"
+      ]
+     ],
+     "e": "angry: enfadado. tired: cansado. scared: asustado.",
+     "esay": [
+      [
+       "angry",
+       "en"
+      ],
+      [
+       "enfadado",
+       "es"
+      ],
+      [
+       "tired",
+       "en"
+      ],
+      [
+       "cansado",
+       "es"
+      ],
+      [
+       "scared",
+       "en"
+      ],
+      [
+       "asustado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Es tu cumpleaños. ¿Cómo estás?",
+     "a": "happy",
+     "o": [
+      "sad",
+      "tired"
+     ],
+     "ol": "en",
+     "e": "I'm happy. Estoy feliz.",
+     "esay": [
+      [
+       "I'm happy.",
+       "en"
+      ],
+      [
+       "Estoy feliz.",
+       "es"
+      ]
+     ],
+     "pic": "🎂"
+    },
+    {
+     "q": "Quieres comer. ¿Cómo estás?",
+     "a": "hungry",
+     "o": [
+      "tired",
+      "sad"
+     ],
+     "ol": "en",
+     "e": "I'm hungry. Tengo hambre.",
+     "esay": [
+      [
+       "I'm hungry.",
+       "en"
+      ],
+      [
+       "Tengo hambre.",
+       "es"
+      ]
+     ],
+     "pic": "🍽️"
+    },
+    {
+     "q": "Tienes mucho sueño. ¿Cómo estás?",
+     "a": "tired",
+     "o": [
+      "happy",
+      "hungry"
+     ],
+     "ol": "en",
+     "e": "I'm tired. Estoy cansado.",
+     "esay": [
+      [
+       "I'm tired.",
+       "en"
+      ],
+      [
+       "Estoy cansado.",
+       "es"
+      ]
+     ],
+     "pic": "🛏️"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-ani-1",
+   "zone": "animals",
+   "title": "Pets",
+   "emoji": "🐶",
+   "reading": {
+    "kind": "ficha",
+    "title": "Pets",
+    "emoji": "🐶",
+    "text": "dog: perro\ncat: gato\nfish: pez\nbird: pájaro\nrabbit: conejo\nmouse: ratón",
+    "say": [
+     [
+      "Pets",
+      "en"
+     ],
+     [
+      "dog",
+      "en"
+     ],
+     [
+      "perro",
+      "es"
+     ],
+     [
+      "cat",
+      "en"
+     ],
+     [
+      "gato",
+      "es"
+     ],
+     [
+      "fish",
+      "en"
+     ],
+     [
+      "pez",
+      "es"
+     ],
+     [
+      "bird",
+      "en"
+     ],
+     [
+      "pájaro",
+      "es"
+     ],
+     [
+      "rabbit",
+      "en"
+     ],
+     [
+      "conejo",
+      "es"
+     ],
+     [
+      "mouse",
+      "en"
+     ],
+     [
+      "ratón",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's a dog.",
+     "a": "🐶",
+     "o": [
+      "🐱",
+      "🐦"
+     ],
+     "mudo": true,
+     "e": "dog: perro",
+     "esay": [
+      [
+       "dog",
+       "en"
+      ],
+      [
+       "perro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's a cat.",
+     "a": "🐱",
+     "o": [
+      "🐟",
+      "🐰"
+     ],
+     "mudo": true,
+     "e": "cat: gato",
+     "esay": [
+      [
+       "cat",
+       "en"
+      ],
+      [
+       "gato",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's a fish.",
+     "a": "🐟",
+     "o": [
+      "🐦",
+      "🐭"
+     ],
+     "mudo": true,
+     "e": "fish: pez",
+     "esay": [
+      [
+       "fish",
+       "en"
+      ],
+      [
+       "pez",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's a bird.",
+     "a": "🐦",
+     "o": [
+      "🐰",
+      "🐶"
+     ],
+     "mudo": true,
+     "e": "bird: pájaro",
+     "esay": [
+      [
+       "bird",
+       "en"
+      ],
+      [
+       "pájaro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's a rabbit.",
+     "a": "🐰",
+     "o": [
+      "🐭",
+      "🐱"
+     ],
+     "mudo": true,
+     "e": "rabbit: conejo",
+     "esay": [
+      [
+       "rabbit",
+       "en"
+      ],
+      [
+       "conejo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's a mouse.",
+     "a": "🐭",
+     "o": [
+      "🐶",
+      "🐟"
+     ],
+     "mudo": true,
+     "e": "mouse: ratón",
+     "esay": [
+      [
+       "mouse",
+       "en"
+      ],
+      [
+       "ratón",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐶",
+     "a": "dog",
+     "o": [
+      "fish",
+      "mouse"
+     ],
+     "ol": "en",
+     "e": "dog: perro",
+     "esay": [
+      [
+       "dog",
+       "en"
+      ],
+      [
+       "perro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐱",
+     "a": "cat",
+     "o": [
+      "bird",
+      "dog"
+     ],
+     "ol": "en",
+     "e": "cat: gato",
+     "esay": [
+      [
+       "cat",
+       "en"
+      ],
+      [
+       "gato",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐟",
+     "a": "fish",
+     "o": [
+      "rabbit",
+      "cat"
+     ],
+     "ol": "en",
+     "e": "fish: pez",
+     "esay": [
+      [
+       "fish",
+       "en"
+      ],
+      [
+       "pez",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐦",
+     "a": "bird",
+     "o": [
+      "mouse",
+      "fish"
+     ],
+     "ol": "en",
+     "e": "bird: pájaro",
+     "esay": [
+      [
+       "bird",
+       "en"
+      ],
+      [
+       "pájaro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐰",
+     "a": "rabbit",
+     "o": [
+      "dog",
+      "bird"
+     ],
+     "ol": "en",
+     "e": "rabbit: conejo",
+     "esay": [
+      [
+       "rabbit",
+       "en"
+      ],
+      [
+       "conejo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐭",
+     "a": "mouse",
+     "o": [
+      "cat",
+      "rabbit"
+     ],
+     "ol": "en",
+     "e": "mouse: ratón",
+     "esay": [
+      [
+       "mouse",
+       "en"
+      ],
+      [
+       "ratón",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "dog",
+       "🐶"
+      ],
+      [
+       "cat",
+       "🐱"
+      ],
+      [
+       "fish",
+       "🐟"
+      ]
+     ],
+     "e": "dog: perro. cat: gato. fish: pez.",
+     "esay": [
+      [
+       "dog",
+       "en"
+      ],
+      [
+       "perro",
+       "es"
+      ],
+      [
+       "cat",
+       "en"
+      ],
+      [
+       "gato",
+       "es"
+      ],
+      [
+       "fish",
+       "en"
+      ],
+      [
+       "pez",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "fish",
+       "🐟"
+      ],
+      [
+       "bird",
+       "🐦"
+      ],
+      [
+       "rabbit",
+       "🐰"
+      ]
+     ],
+     "e": "fish: pez. bird: pájaro. rabbit: conejo.",
+     "esay": [
+      [
+       "fish",
+       "en"
+      ],
+      [
+       "pez",
+       "es"
+      ],
+      [
+       "bird",
+       "en"
+      ],
+      [
+       "pájaro",
+       "es"
+      ],
+      [
+       "rabbit",
+       "en"
+      ],
+      [
+       "conejo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "It's a dog.",
+     "pic": "🐱",
+     "a": "No",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "It's a dog. Es un perro. ¡No, es un gato!",
+     "esay": [
+      [
+       "It's a dog.",
+       "en"
+      ],
+      [
+       "Es un perro. ¡No, es un gato!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "It's a fish.",
+     "pic": "🐟",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "It's a fish. Es un pez.",
+     "esay": [
+      [
+       "It's a fish.",
+       "en"
+      ],
+      [
+       "Es un pez.",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-ani-2",
+   "zone": "animals",
+   "title": "On the farm",
+   "emoji": "🐄",
+   "reading": {
+    "kind": "ficha",
+    "title": "On the farm",
+    "emoji": "🐄",
+    "text": "cow: vaca\npig: cerdo\nhorse: caballo\nsheep: oveja\nduck: pato\nhen: gallina",
+    "say": [
+     [
+      "On the farm",
+      "en"
+     ],
+     [
+      "cow",
+      "en"
+     ],
+     [
+      "vaca",
+      "es"
+     ],
+     [
+      "pig",
+      "en"
+     ],
+     [
+      "cerdo",
+      "es"
+     ],
+     [
+      "horse",
+      "en"
+     ],
+     [
+      "caballo",
+      "es"
+     ],
+     [
+      "sheep",
+      "en"
+     ],
+     [
+      "oveja",
+      "es"
+     ],
+     [
+      "duck",
+      "en"
+     ],
+     [
+      "pato",
+      "es"
+     ],
+     [
+      "hen",
+      "en"
+     ],
+     [
+      "gallina",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I can see a cow.",
+     "a": "🐄",
+     "o": [
+      "🐷",
+      "🐑"
+     ],
+     "mudo": true,
+     "e": "cow: vaca",
+     "esay": [
+      [
+       "cow",
+       "en"
+      ],
+      [
+       "vaca",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I can see a pig.",
+     "a": "🐷",
+     "o": [
+      "🐴",
+      "🦆"
+     ],
+     "mudo": true,
+     "e": "pig: cerdo",
+     "esay": [
+      [
+       "pig",
+       "en"
+      ],
+      [
+       "cerdo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I can see a horse.",
+     "a": "🐴",
+     "o": [
+      "🐑",
+      "🐔"
+     ],
+     "mudo": true,
+     "e": "horse: caballo",
+     "esay": [
+      [
+       "horse",
+       "en"
+      ],
+      [
+       "caballo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I can see a sheep.",
+     "a": "🐑",
+     "o": [
+      "🦆",
+      "🐄"
+     ],
+     "mudo": true,
+     "e": "sheep: oveja",
+     "esay": [
+      [
+       "sheep",
+       "en"
+      ],
+      [
+       "oveja",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I can see a duck.",
+     "a": "🦆",
+     "o": [
+      "🐔",
+      "🐷"
+     ],
+     "mudo": true,
+     "e": "duck: pato",
+     "esay": [
+      [
+       "duck",
+       "en"
+      ],
+      [
+       "pato",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I can see a hen.",
+     "a": "🐔",
+     "o": [
+      "🐄",
+      "🐴"
+     ],
+     "mudo": true,
+     "e": "hen: gallina",
+     "esay": [
+      [
+       "hen",
+       "en"
+      ],
+      [
+       "gallina",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐄",
+     "a": "cow",
+     "o": [
+      "horse",
+      "hen"
+     ],
+     "ol": "en",
+     "e": "cow: vaca",
+     "esay": [
+      [
+       "cow",
+       "en"
+      ],
+      [
+       "vaca",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐷",
+     "a": "pig",
+     "o": [
+      "sheep",
+      "cow"
+     ],
+     "ol": "en",
+     "e": "pig: cerdo",
+     "esay": [
+      [
+       "pig",
+       "en"
+      ],
+      [
+       "cerdo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐴",
+     "a": "horse",
+     "o": [
+      "duck",
+      "pig"
+     ],
+     "ol": "en",
+     "e": "horse: caballo",
+     "esay": [
+      [
+       "horse",
+       "en"
+      ],
+      [
+       "caballo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐑",
+     "a": "sheep",
+     "o": [
+      "hen",
+      "horse"
+     ],
+     "ol": "en",
+     "e": "sheep: oveja",
+     "esay": [
+      [
+       "sheep",
+       "en"
+      ],
+      [
+       "oveja",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🦆",
+     "a": "duck",
+     "o": [
+      "cow",
+      "sheep"
+     ],
+     "ol": "en",
+     "e": "duck: pato",
+     "esay": [
+      [
+       "duck",
+       "en"
+      ],
+      [
+       "pato",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🐔",
+     "a": "hen",
+     "o": [
+      "pig",
+      "duck"
+     ],
+     "ol": "en",
+     "e": "hen: gallina",
+     "esay": [
+      [
+       "hen",
+       "en"
+      ],
+      [
+       "gallina",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "cow",
+       "🐄"
+      ],
+      [
+       "pig",
+       "🐷"
+      ],
+      [
+       "horse",
+       "🐴"
+      ]
+     ],
+     "e": "cow: vaca. pig: cerdo. horse: caballo.",
+     "esay": [
+      [
+       "cow",
+       "en"
+      ],
+      [
+       "vaca",
+       "es"
+      ],
+      [
+       "pig",
+       "en"
+      ],
+      [
+       "cerdo",
+       "es"
+      ],
+      [
+       "horse",
+       "en"
+      ],
+      [
+       "caballo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "horse",
+       "🐴"
+      ],
+      [
+       "sheep",
+       "🐑"
+      ],
+      [
+       "duck",
+       "🦆"
+      ]
+     ],
+     "e": "horse: caballo. sheep: oveja. duck: pato.",
+     "esay": [
+      [
+       "horse",
+       "en"
+      ],
+      [
+       "caballo",
+       "es"
+      ],
+      [
+       "sheep",
+       "en"
+      ],
+      [
+       "oveja",
+       "es"
+      ],
+      [
+       "duck",
+       "en"
+      ],
+      [
+       "pato",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Quién nos da leche?",
+     "a": "cow",
+     "o": [
+      "duck",
+      "pig"
+     ],
+     "ol": "en",
+     "e": "cow: vaca",
+     "esay": [
+      [
+       "cow",
+       "en"
+      ],
+      [
+       "vaca",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Quién nada y vuela?",
+     "a": "duck",
+     "o": [
+      "horse",
+      "sheep"
+     ],
+     "ol": "en",
+     "e": "duck: pato",
+     "esay": [
+      [
+       "duck",
+       "en"
+      ],
+      [
+       "pato",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "The cow says moo.",
+     "pic": "🐄",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "The cow says moo. La vaca hace mu.",
+     "esay": [
+      [
+       "The cow says moo.",
+       "en"
+      ],
+      [
+       "La vaca hace mu.",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-pla-1",
+   "zone": "play",
+   "title": "My school bag",
+   "emoji": "🎒",
+   "reading": {
+    "kind": "ficha",
+    "title": "My school bag",
+    "emoji": "🎒",
+    "text": "pencil: lápiz\nbook: libro\nbag: mochila\nscissors: tijeras\nruler: regla\npen: bolígrafo\nrubber: goma",
+    "say": [
+     [
+      "My school bag",
+      "en"
+     ],
+     [
+      "pencil",
+      "en"
+     ],
+     [
+      "lápiz",
+      "es"
+     ],
+     [
+      "book",
+      "en"
+     ],
+     [
+      "libro",
+      "es"
+     ],
+     [
+      "bag",
+      "en"
+     ],
+     [
+      "mochila",
+      "es"
+     ],
+     [
+      "scissors",
+      "en"
+     ],
+     [
+      "tijeras",
+      "es"
+     ],
+     [
+      "ruler",
+      "en"
+     ],
+     [
+      "regla",
+      "es"
+     ],
+     [
+      "pen",
+      "en"
+     ],
+     [
+      "bolígrafo",
+      "es"
+     ],
+     [
+      "rubber",
+      "en"
+     ],
+     [
+      "goma",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Look! Pencil.",
+     "a": "✏️",
+     "o": [
+      "📖",
+      "✂️"
+     ],
+     "mudo": true,
+     "e": "pencil: lápiz",
+     "esay": [
+      [
+       "pencil",
+       "en"
+      ],
+      [
+       "lápiz",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Look! Book.",
+     "a": "📖",
+     "o": [
+      "🎒",
+      "📏"
+     ],
+     "mudo": true,
+     "e": "book: libro",
+     "esay": [
+      [
+       "book",
+       "en"
+      ],
+      [
+       "libro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Where is my bag?",
+     "a": "🎒",
+     "o": [
+      "✂️",
+      "🖊️"
+     ],
+     "mudo": true,
+     "e": "bag: mochila",
+     "esay": [
+      [
+       "bag",
+       "en"
+      ],
+      [
+       "mochila",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Look! Scissors.",
+     "a": "✂️",
+     "o": [
+      "📏",
+      "✏️"
+     ],
+     "mudo": true,
+     "e": "scissors: tijeras",
+     "esay": [
+      [
+       "scissors",
+       "en"
+      ],
+      [
+       "tijeras",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Look! Ruler.",
+     "a": "📏",
+     "o": [
+      "🖊️",
+      "📖"
+     ],
+     "mudo": true,
+     "e": "ruler: regla",
+     "esay": [
+      [
+       "ruler",
+       "en"
+      ],
+      [
+       "regla",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Look! Pen.",
+     "a": "🖊️",
+     "o": [
+      "✏️",
+      "🎒"
+     ],
+     "mudo": true,
+     "e": "pen: bolígrafo",
+     "esay": [
+      [
+       "pen",
+       "en"
+      ],
+      [
+       "bolígrafo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "✏️",
+     "a": "pencil",
+     "o": [
+      "bag",
+      "pen"
+     ],
+     "ol": "en",
+     "e": "pencil: lápiz",
+     "esay": [
+      [
+       "pencil",
+       "en"
+      ],
+      [
+       "lápiz",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "📖",
+     "a": "book",
+     "o": [
+      "scissors",
+      "pencil"
+     ],
+     "ol": "en",
+     "e": "book: libro",
+     "esay": [
+      [
+       "book",
+       "en"
+      ],
+      [
+       "libro",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🎒",
+     "a": "bag",
+     "o": [
+      "ruler",
+      "book"
+     ],
+     "ol": "en",
+     "e": "bag: mochila",
+     "esay": [
+      [
+       "bag",
+       "en"
+      ],
+      [
+       "mochila",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "✂️",
+     "a": "scissors",
+     "o": [
+      "pen",
+      "bag"
+     ],
+     "ol": "en",
+     "e": "scissors: tijeras",
+     "esay": [
+      [
+       "scissors",
+       "en"
+      ],
+      [
+       "tijeras",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "📏",
+     "a": "ruler",
+     "o": [
+      "pencil",
+      "scissors"
+     ],
+     "ol": "en",
+     "e": "ruler: regla",
+     "esay": [
+      [
+       "ruler",
+       "en"
+      ],
+      [
+       "regla",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🖊️",
+     "a": "pen",
+     "o": [
+      "book",
+      "ruler"
+     ],
+     "ol": "en",
+     "e": "pen: bolígrafo",
+     "esay": [
+      [
+       "pen",
+       "en"
+      ],
+      [
+       "bolígrafo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "pencil",
+       "✏️"
+      ],
+      [
+       "book",
+       "📖"
+      ],
+      [
+       "bag",
+       "🎒"
+      ]
+     ],
+     "e": "pencil: lápiz. book: libro. bag: mochila.",
+     "esay": [
+      [
+       "pencil",
+       "en"
+      ],
+      [
+       "lápiz",
+       "es"
+      ],
+      [
+       "book",
+       "en"
+      ],
+      [
+       "libro",
+       "es"
+      ],
+      [
+       "bag",
+       "en"
+      ],
+      [
+       "mochila",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "bag",
+       "🎒"
+      ],
+      [
+       "scissors",
+       "✂️"
+      ],
+      [
+       "ruler",
+       "📏"
+      ]
+     ],
+     "e": "bag: mochila. scissors: tijeras. ruler: regla.",
+     "esay": [
+      [
+       "bag",
+       "en"
+      ],
+      [
+       "mochila",
+       "es"
+      ],
+      [
+       "scissors",
+       "en"
+      ],
+      [
+       "tijeras",
+       "es"
+      ],
+      [
+       "ruler",
+       "en"
+      ],
+      [
+       "regla",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Con qué borras?",
+     "a": "rubber",
+     "o": [
+      "ruler",
+      "book"
+     ],
+     "ol": "en",
+     "e": "rubber: goma",
+     "esay": [
+      [
+       "rubber",
+       "en"
+      ],
+      [
+       "goma",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Con qué recortas?",
+     "a": "scissors",
+     "o": [
+      "pencil",
+      "bag"
+     ],
+     "ol": "en",
+     "e": "scissors: tijeras",
+     "esay": [
+      [
+       "scissors",
+       "en"
+      ],
+      [
+       "tijeras",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué lees?",
+     "a": "book",
+     "o": [
+      "ruler",
+      "pen"
+     ],
+     "ol": "en",
+     "e": "book: libro",
+     "esay": [
+      [
+       "book",
+       "en"
+      ],
+      [
+       "libro",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-pla-2",
+   "zone": "play",
+   "title": "Stand up, sit down",
+   "emoji": "🙋‍♀️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Listen and do",
+    "emoji": "🙋‍♀️",
+    "text": "Stand up!: ¡Levántate!\nSit down!: ¡Siéntate!\nListen!: ¡Escucha!\nLook!: ¡Mira!\nBe quiet!: ¡Silencio!",
+    "say": [
+     [
+      "Listen and do",
+      "en"
+     ],
+     [
+      "Stand up!",
+      "en"
+     ],
+     [
+      "¡Levántate!",
+      "es"
+     ],
+     [
+      "Sit down!",
+      "en"
+     ],
+     [
+      "¡Siéntate!",
+      "es"
+     ],
+     [
+      "Listen!",
+      "en"
+     ],
+     [
+      "¡Escucha!",
+      "es"
+     ],
+     [
+      "Look!",
+      "en"
+     ],
+     [
+      "¡Mira!",
+      "es"
+     ],
+     [
+      "Be quiet!",
+      "en"
+     ],
+     [
+      "¡Silencio!",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Stand up!",
+     "a": "🚶‍♀️",
+     "o": [
+      "👂",
+      "👀"
+     ],
+     "mudo": true,
+     "e": "Stand up! ¡Levántate!",
+     "esay": [
+      [
+       "Stand up!",
+       "en"
+      ],
+      [
+       "¡Levántate!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Listen!",
+     "a": "👂",
+     "o": [
+      "👀",
+      "✋"
+     ],
+     "mudo": true,
+     "e": "Listen! ¡Escucha!",
+     "esay": [
+      [
+       "Listen!",
+       "en"
+      ],
+      [
+       "¡Escucha!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Look!",
+     "a": "👀",
+     "o": [
+      "👂",
+      "👏"
+     ],
+     "mudo": true,
+     "e": "Look! ¡Mira!",
+     "esay": [
+      [
+       "Look!",
+       "en"
+      ],
+      [
+       "¡Mira!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Be quiet!",
+     "a": "🤫",
+     "o": [
+      "👏",
+      "✋"
+     ],
+     "mudo": true,
+     "e": "Be quiet! ¡Silencio!",
+     "esay": [
+      [
+       "Be quiet!",
+       "en"
+      ],
+      [
+       "¡Silencio!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Hands up!",
+     "a": "🙌",
+     "o": [
+      "👂",
+      "👀"
+     ],
+     "mudo": true,
+     "e": "Hands up! ¡Manos arriba!",
+     "esay": [
+      [
+       "Hands up!",
+       "en"
+      ],
+      [
+       "¡Manos arriba!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Clap your hands!",
+     "a": "👏",
+     "o": [
+      "🤫",
+      "👂"
+     ],
+     "mudo": true,
+     "e": "Clap your hands! ¡Da palmas!",
+     "esay": [
+      [
+       "Clap your hands!",
+       "en"
+      ],
+      [
+       "¡Da palmas!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Open your book!",
+     "a": "📖",
+     "o": [
+      "✏️",
+      "🎒"
+     ],
+     "mudo": true,
+     "e": "Open your book! ¡Abre el libro!",
+     "esay": [
+      [
+       "Open your book!",
+       "en"
+      ],
+      [
+       "¡Abre el libro!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Write your name!",
+     "a": "✏️",
+     "o": [
+      "📖",
+      "✂️"
+     ],
+     "mudo": true,
+     "e": "Write your name! ¡Escribe tu nombre!",
+     "esay": [
+      [
+       "Write your name!",
+       "en"
+      ],
+      [
+       "¡Escribe tu nombre!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Run!",
+     "a": "🏃‍♀️",
+     "o": [
+      "😴",
+      "🤫"
+     ],
+     "mudo": true,
+     "e": "Run! ¡Corre!",
+     "esay": [
+      [
+       "Run!",
+       "en"
+      ],
+      [
+       "¡Corre!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "La maestra quiere que te sientes. ¿Qué dice?",
+     "a": "Sit down!",
+     "o": [
+      "Stand up!",
+      "Run!"
+     ],
+     "ol": "en",
+     "e": "Sit down! ¡Siéntate!",
+     "esay": [
+      [
+       "Sit down!",
+       "en"
+      ],
+      [
+       "¡Siéntate!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "La maestra quiere que te levantes. ¿Qué dice?",
+     "a": "Stand up!",
+     "o": [
+      "Sit down!",
+      "Listen!"
+     ],
+     "ol": "en",
+     "e": "Stand up! ¡Levántate!",
+     "esay": [
+      [
+       "Stand up!",
+       "en"
+      ],
+      [
+       "¡Levántate!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "La maestra quiere silencio. ¿Qué dice?",
+     "a": "Be quiet!",
+     "o": [
+      "Run!",
+      "Look!"
+     ],
+     "ol": "en",
+     "e": "Be quiet! ¡Silencio!",
+     "esay": [
+      [
+       "Be quiet!",
+       "en"
+      ],
+      [
+       "¡Silencio!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada orden con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "Listen!",
+       "👂"
+      ],
+      [
+       "Look!",
+       "👀"
+      ],
+      [
+       "Run!",
+       "🏃‍♀️"
+      ]
+     ],
+     "e": "Listen: escucha. Look: mira. Run: corre.",
+     "esay": [
+      [
+       "Listen!",
+       "en"
+      ],
+      [
+       "¡Escucha!",
+       "es"
+      ],
+      [
+       "Look!",
+       "en"
+      ],
+      [
+       "¡Mira!",
+       "es"
+      ],
+      [
+       "Run!",
+       "en"
+      ],
+      [
+       "¡Corre!",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-pla-3",
+   "zone": "play",
+   "title": "Toys",
+   "emoji": "🧸",
+   "reading": {
+    "kind": "ficha",
+    "title": "Toys",
+    "emoji": "🧸",
+    "text": "ball: pelota\ncar: coche\nteddy: osito\ntrain: tren\nbike: bici\nrobot: robot\ndoll: muñeca\nkite: cometa",
+    "say": [
+     [
+      "Toys",
+      "en"
+     ],
+     [
+      "ball",
+      "en"
+     ],
+     [
+      "pelota",
+      "es"
+     ],
+     [
+      "car",
+      "en"
+     ],
+     [
+      "coche",
+      "es"
+     ],
+     [
+      "teddy",
+      "en"
+     ],
+     [
+      "osito",
+      "es"
+     ],
+     [
+      "train",
+      "en"
+     ],
+     [
+      "tren",
+      "es"
+     ],
+     [
+      "bike",
+      "en"
+     ],
+     [
+      "bici",
+      "es"
+     ],
+     [
+      "robot",
+      "en"
+     ],
+     [
+      "robot",
+      "es"
+     ],
+     [
+      "doll",
+      "en"
+     ],
+     [
+      "muñeca",
+      "es"
+     ],
+     [
+      "kite",
+      "en"
+     ],
+     [
+      "cometa",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my ball.",
+     "a": "⚽",
+     "o": [
+      "🚗",
+      "🚂"
+     ],
+     "mudo": true,
+     "e": "ball: pelota",
+     "esay": [
+      [
+       "ball",
+       "en"
+      ],
+      [
+       "pelota",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my car.",
+     "a": "🚗",
+     "o": [
+      "🧸",
+      "🚲"
+     ],
+     "mudo": true,
+     "e": "car: coche",
+     "esay": [
+      [
+       "car",
+       "en"
+      ],
+      [
+       "coche",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my teddy.",
+     "a": "🧸",
+     "o": [
+      "🚂",
+      "🤖"
+     ],
+     "mudo": true,
+     "e": "teddy: osito",
+     "esay": [
+      [
+       "teddy",
+       "en"
+      ],
+      [
+       "osito",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my train.",
+     "a": "🚂",
+     "o": [
+      "🚲",
+      "⚽"
+     ],
+     "mudo": true,
+     "e": "train: tren",
+     "esay": [
+      [
+       "train",
+       "en"
+      ],
+      [
+       "tren",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my bike.",
+     "a": "🚲",
+     "o": [
+      "🤖",
+      "🚗"
+     ],
+     "mudo": true,
+     "e": "bike: bici",
+     "esay": [
+      [
+       "bike",
+       "en"
+      ],
+      [
+       "bici",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "This is my robot.",
+     "a": "🤖",
+     "o": [
+      "⚽",
+      "🧸"
+     ],
+     "mudo": true,
+     "e": "robot: robot",
+     "esay": [
+      [
+       "robot",
+       "en"
+      ],
+      [
+       "robot",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "⚽",
+     "a": "ball",
+     "o": [
+      "teddy",
+      "robot"
+     ],
+     "ol": "en",
+     "e": "ball: pelota",
+     "esay": [
+      [
+       "ball",
+       "en"
+      ],
+      [
+       "pelota",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🚗",
+     "a": "car",
+     "o": [
+      "train",
+      "ball"
+     ],
+     "ol": "en",
+     "e": "car: coche",
+     "esay": [
+      [
+       "car",
+       "en"
+      ],
+      [
+       "coche",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🧸",
+     "a": "teddy",
+     "o": [
+      "bike",
+      "car"
+     ],
+     "ol": "en",
+     "e": "teddy: osito",
+     "esay": [
+      [
+       "teddy",
+       "en"
+      ],
+      [
+       "osito",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🚂",
+     "a": "train",
+     "o": [
+      "robot",
+      "teddy"
+     ],
+     "ol": "en",
+     "e": "train: tren",
+     "esay": [
+      [
+       "train",
+       "en"
+      ],
+      [
+       "tren",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🚲",
+     "a": "bike",
+     "o": [
+      "ball",
+      "train"
+     ],
+     "ol": "en",
+     "e": "bike: bici",
+     "esay": [
+      [
+       "bike",
+       "en"
+      ],
+      [
+       "bici",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🤖",
+     "a": "robot",
+     "o": [
+      "car",
+      "bike"
+     ],
+     "ol": "en",
+     "e": "robot: robot",
+     "esay": [
+      [
+       "robot",
+       "en"
+      ],
+      [
+       "robot",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "ball",
+       "⚽"
+      ],
+      [
+       "car",
+       "🚗"
+      ],
+      [
+       "teddy",
+       "🧸"
+      ]
+     ],
+     "e": "ball: pelota. car: coche. teddy: osito.",
+     "esay": [
+      [
+       "ball",
+       "en"
+      ],
+      [
+       "pelota",
+       "es"
+      ],
+      [
+       "car",
+       "en"
+      ],
+      [
+       "coche",
+       "es"
+      ],
+      [
+       "teddy",
+       "en"
+      ],
+      [
+       "osito",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "teddy",
+       "🧸"
+      ],
+      [
+       "train",
+       "🚂"
+      ],
+      [
+       "bike",
+       "🚲"
+      ]
+     ],
+     "e": "teddy: osito. train: tren. bike: bici.",
+     "esay": [
+      [
+       "teddy",
+       "en"
+      ],
+      [
+       "osito",
+       "es"
+      ],
+      [
+       "train",
+       "en"
+      ],
+      [
+       "tren",
+       "es"
+      ],
+      [
+       "bike",
+       "en"
+      ],
+      [
+       "bici",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué juguete vuela con el viento?",
+     "a": "kite",
+     "o": [
+      "ball",
+      "teddy"
+     ],
+     "ol": "en",
+     "e": "kite: cometa",
+     "esay": [
+      [
+       "kite",
+       "en"
+      ],
+      [
+       "cometa",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "It's a car.",
+     "pic": "🚗",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "It's a car. Es un coche.",
+     "esay": [
+      [
+       "It's a car.",
+       "en"
+      ],
+      [
+       "Es un coche.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "It's a bike.",
+     "pic": "🧸",
+     "a": "No",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "It's a bike. Es una bici. ¡No, es un osito!",
+     "esay": [
+      [
+       "It's a bike.",
+       "en"
+      ],
+      [
+       "Es una bici. ¡No, es un osito!",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-day-1",
+   "zone": "day",
+   "title": "Yummy!",
+   "emoji": "🍎",
+   "reading": {
+    "kind": "ficha",
+    "title": "Food",
+    "emoji": "🍎",
+    "text": "apple: manzana\nbanana: plátano\nmilk: leche\nbread: pan\ncheese: queso\negg: huevo\nI like apples.: Me gustan las manzanas.\nI don't like milk.: No me gusta la leche.",
+    "say": [
+     [
+      "Food",
+      "en"
+     ],
+     [
+      "apple",
+      "en"
+     ],
+     [
+      "manzana",
+      "es"
+     ],
+     [
+      "banana",
+      "en"
+     ],
+     [
+      "plátano",
+      "es"
+     ],
+     [
+      "milk",
+      "en"
+     ],
+     [
+      "leche",
+      "es"
+     ],
+     [
+      "bread",
+      "en"
+     ],
+     [
+      "pan",
+      "es"
+     ],
+     [
+      "cheese",
+      "en"
+     ],
+     [
+      "queso",
+      "es"
+     ],
+     [
+      "egg",
+      "en"
+     ],
+     [
+      "huevo",
+      "es"
+     ],
+     [
+      "I like apples.",
+      "en"
+     ],
+     [
+      "Me gustan las manzanas.",
+      "es"
+     ],
+     [
+      "I don't like milk.",
+      "en"
+     ],
+     [
+      "No me gusta la leche.",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I like apples.",
+     "a": "🍎",
+     "o": [
+      "🍌",
+      "🍞"
+     ],
+     "mudo": true,
+     "e": "apple: manzana",
+     "esay": [
+      [
+       "apple",
+       "en"
+      ],
+      [
+       "manzana",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I like bananas.",
+     "a": "🍌",
+     "o": [
+      "🥛",
+      "🧀"
+     ],
+     "mudo": true,
+     "e": "banana: plátano",
+     "esay": [
+      [
+       "banana",
+       "en"
+      ],
+      [
+       "plátano",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I like milk.",
+     "a": "🥛",
+     "o": [
+      "🍞",
+      "🥚"
+     ],
+     "mudo": true,
+     "e": "milk: leche",
+     "esay": [
+      [
+       "milk",
+       "en"
+      ],
+      [
+       "leche",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I like bread.",
+     "a": "🍞",
+     "o": [
+      "🧀",
+      "🍎"
+     ],
+     "mudo": true,
+     "e": "bread: pan",
+     "esay": [
+      [
+       "bread",
+       "en"
+      ],
+      [
+       "pan",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I like cheese.",
+     "a": "🧀",
+     "o": [
+      "🥚",
+      "🍌"
+     ],
+     "mudo": true,
+     "e": "cheese: queso",
+     "esay": [
+      [
+       "cheese",
+       "en"
+      ],
+      [
+       "queso",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "I like eggs.",
+     "a": "🥚",
+     "o": [
+      "🍎",
+      "🥛"
+     ],
+     "mudo": true,
+     "e": "egg: huevo",
+     "esay": [
+      [
+       "egg",
+       "en"
+      ],
+      [
+       "huevo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🍎",
+     "a": "apple",
+     "o": [
+      "milk",
+      "egg"
+     ],
+     "ol": "en",
+     "e": "apple: manzana",
+     "esay": [
+      [
+       "apple",
+       "en"
+      ],
+      [
+       "manzana",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🍌",
+     "a": "banana",
+     "o": [
+      "bread",
+      "apple"
+     ],
+     "ol": "en",
+     "e": "banana: plátano",
+     "esay": [
+      [
+       "banana",
+       "en"
+      ],
+      [
+       "plátano",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🥛",
+     "a": "milk",
+     "o": [
+      "cheese",
+      "banana"
+     ],
+     "ol": "en",
+     "e": "milk: leche",
+     "esay": [
+      [
+       "milk",
+       "en"
+      ],
+      [
+       "leche",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🍞",
+     "a": "bread",
+     "o": [
+      "egg",
+      "milk"
+     ],
+     "ol": "en",
+     "e": "bread: pan",
+     "esay": [
+      [
+       "bread",
+       "en"
+      ],
+      [
+       "pan",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🧀",
+     "a": "cheese",
+     "o": [
+      "apple",
+      "bread"
+     ],
+     "ol": "en",
+     "e": "cheese: queso",
+     "esay": [
+      [
+       "cheese",
+       "en"
+      ],
+      [
+       "queso",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🥚",
+     "a": "egg",
+     "o": [
+      "banana",
+      "cheese"
+     ],
+     "ol": "en",
+     "e": "egg: huevo",
+     "esay": [
+      [
+       "egg",
+       "en"
+      ],
+      [
+       "huevo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "apple",
+       "🍎"
+      ],
+      [
+       "banana",
+       "🍌"
+      ],
+      [
+       "milk",
+       "🥛"
+      ]
+     ],
+     "e": "apple: manzana. banana: plátano. milk: leche.",
+     "esay": [
+      [
+       "apple",
+       "en"
+      ],
+      [
+       "manzana",
+       "es"
+      ],
+      [
+       "banana",
+       "en"
+      ],
+      [
+       "plátano",
+       "es"
+      ],
+      [
+       "milk",
+       "en"
+      ],
+      [
+       "leche",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "milk",
+       "🥛"
+      ],
+      [
+       "bread",
+       "🍞"
+      ],
+      [
+       "cheese",
+       "🧀"
+      ]
+     ],
+     "e": "milk: leche. bread: pan. cheese: queso.",
+     "esay": [
+      [
+       "milk",
+       "en"
+      ],
+      [
+       "leche",
+       "es"
+      ],
+      [
+       "bread",
+       "en"
+      ],
+      [
+       "pan",
+       "es"
+      ],
+      [
+       "cheese",
+       "en"
+      ],
+      [
+       "queso",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "¿Comida o animal?",
+     "say": "¿Comida o animal?",
+     "ol": "en",
+     "g": [
+      [
+       "Food",
+       [
+        "apple",
+        "bread",
+        "cheese",
+        "egg"
+       ]
+      ],
+      [
+       "Animals",
+       [
+        "dog",
+        "cat",
+        "cow",
+        "duck"
+       ]
+      ]
+     ],
+     "e": "Food: comida. Animals: animales.",
+     "esay": [
+      [
+       "Food",
+       "en"
+      ],
+      [
+       "comida",
+       "es"
+      ],
+      [
+       "Animals",
+       "en"
+      ],
+      [
+       "animales",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "sort",
+     "q": "¿Fruta o no?",
+     "say": "¿Fruta o no?",
+     "ol": "en",
+     "g": [
+      [
+       "Fruit",
+       [
+        "🍎",
+        "🍌",
+        "🍓",
+        "🍐"
+       ]
+      ],
+      [
+       "Not fruit",
+       [
+        "🍞",
+        "🧀",
+        "🥚",
+        "🥛"
+       ]
+      ]
+     ],
+     "e": "Fruit: fruta.",
+     "esay": [
+      [
+       "Fruit",
+       "en"
+      ],
+      [
+       "fruta",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-day-2",
+   "zone": "day",
+   "title": "Clothes",
+   "emoji": "👕",
+   "reading": {
+    "kind": "ficha",
+    "title": "Clothes",
+    "emoji": "👕",
+    "text": "T-shirt: camiseta\nshoes: zapatos\nhat: sombrero\ncoat: abrigo\nsocks: calcetines\ndress: vestido",
+    "say": [
+     [
+      "Clothes",
+      "en"
+     ],
+     [
+      "T-shirt",
+      "en"
+     ],
+     [
+      "camiseta",
+      "es"
+     ],
+     [
+      "shoes",
+      "en"
+     ],
+     [
+      "zapatos",
+      "es"
+     ],
+     [
+      "hat",
+      "en"
+     ],
+     [
+      "sombrero",
+      "es"
+     ],
+     [
+      "coat",
+      "en"
+     ],
+     [
+      "abrigo",
+      "es"
+     ],
+     [
+      "socks",
+      "en"
+     ],
+     [
+      "calcetines",
+      "es"
+     ],
+     [
+      "dress",
+      "en"
+     ],
+     [
+      "vestido",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Put on your T-shirt.",
+     "a": "👕",
+     "o": [
+      "👞",
+      "🧥"
+     ],
+     "mudo": true,
+     "e": "T-shirt: camiseta",
+     "esay": [
+      [
+       "T-shirt",
+       "en"
+      ],
+      [
+       "camiseta",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Put on your shoes.",
+     "a": "👞",
+     "o": [
+      "👒",
+      "🧦"
+     ],
+     "mudo": true,
+     "e": "shoes: zapatos",
+     "esay": [
+      [
+       "shoes",
+       "en"
+      ],
+      [
+       "zapatos",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Put on your hat.",
+     "a": "👒",
+     "o": [
+      "🧥",
+      "👗"
+     ],
+     "mudo": true,
+     "e": "hat: sombrero",
+     "esay": [
+      [
+       "hat",
+       "en"
+      ],
+      [
+       "sombrero",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Put on your coat.",
+     "a": "🧥",
+     "o": [
+      "🧦",
+      "👕"
+     ],
+     "mudo": true,
+     "e": "coat: abrigo",
+     "esay": [
+      [
+       "coat",
+       "en"
+      ],
+      [
+       "abrigo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Put on your socks.",
+     "a": "🧦",
+     "o": [
+      "👗",
+      "👞"
+     ],
+     "mudo": true,
+     "e": "socks: calcetines",
+     "esay": [
+      [
+       "socks",
+       "en"
+      ],
+      [
+       "calcetines",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Put on your dress.",
+     "a": "👗",
+     "o": [
+      "👕",
+      "👒"
+     ],
+     "mudo": true,
+     "e": "dress: vestido",
+     "esay": [
+      [
+       "dress",
+       "en"
+      ],
+      [
+       "vestido",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👕",
+     "a": "T-shirt",
+     "o": [
+      "hat",
+      "dress"
+     ],
+     "ol": "en",
+     "e": "T-shirt: camiseta",
+     "esay": [
+      [
+       "T-shirt",
+       "en"
+      ],
+      [
+       "camiseta",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👞",
+     "a": "shoes",
+     "o": [
+      "coat",
+      "T-shirt"
+     ],
+     "ol": "en",
+     "e": "shoes: zapatos",
+     "esay": [
+      [
+       "shoes",
+       "en"
+      ],
+      [
+       "zapatos",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👒",
+     "a": "hat",
+     "o": [
+      "socks",
+      "shoes"
+     ],
+     "ol": "en",
+     "e": "hat: sombrero",
+     "esay": [
+      [
+       "hat",
+       "en"
+      ],
+      [
+       "sombrero",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🧥",
+     "a": "coat",
+     "o": [
+      "dress",
+      "hat"
+     ],
+     "ol": "en",
+     "e": "coat: abrigo",
+     "esay": [
+      [
+       "coat",
+       "en"
+      ],
+      [
+       "abrigo",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🧦",
+     "a": "socks",
+     "o": [
+      "T-shirt",
+      "coat"
+     ],
+     "ol": "en",
+     "e": "socks: calcetines",
+     "esay": [
+      [
+       "socks",
+       "en"
+      ],
+      [
+       "calcetines",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "👗",
+     "a": "dress",
+     "o": [
+      "shoes",
+      "socks"
+     ],
+     "ol": "en",
+     "e": "dress: vestido",
+     "esay": [
+      [
+       "dress",
+       "en"
+      ],
+      [
+       "vestido",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "T-shirt",
+       "👕"
+      ],
+      [
+       "shoes",
+       "👞"
+      ],
+      [
+       "hat",
+       "👒"
+      ]
+     ],
+     "e": "T-shirt: camiseta. shoes: zapatos. hat: sombrero.",
+     "esay": [
+      [
+       "T-shirt",
+       "en"
+      ],
+      [
+       "camiseta",
+       "es"
+      ],
+      [
+       "shoes",
+       "en"
+      ],
+      [
+       "zapatos",
+       "es"
+      ],
+      [
+       "hat",
+       "en"
+      ],
+      [
+       "sombrero",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "hat",
+       "👒"
+      ],
+      [
+       "coat",
+       "🧥"
+      ],
+      [
+       "socks",
+       "🧦"
+      ]
+     ],
+     "e": "hat: sombrero. coat: abrigo. socks: calcetines.",
+     "esay": [
+      [
+       "hat",
+       "en"
+      ],
+      [
+       "sombrero",
+       "es"
+      ],
+      [
+       "coat",
+       "en"
+      ],
+      [
+       "abrigo",
+       "es"
+      ],
+      [
+       "socks",
+       "en"
+      ],
+      [
+       "calcetines",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Hace mucho frío. ¿Qué te pones?",
+     "a": "coat",
+     "o": [
+      "dress",
+      "T-shirt"
+     ],
+     "ol": "en",
+     "e": "coat: abrigo",
+     "esay": [
+      [
+       "coat",
+       "en"
+      ],
+      [
+       "abrigo",
+       "es"
+      ]
+     ],
+     "pic": "❄️"
+    },
+    {
+     "q": "¿Qué va en los pies?",
+     "a": "socks",
+     "o": [
+      "hat",
+      "coat"
+     ],
+     "ol": "en",
+     "e": "socks: calcetines",
+     "esay": [
+      [
+       "socks",
+       "en"
+      ],
+      [
+       "calcetines",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-day-3",
+   "zone": "day",
+   "title": "Sunny or rainy?",
+   "emoji": "🌦️",
+   "reading": {
+    "kind": "ficha",
+    "title": "The weather",
+    "emoji": "🌦️",
+    "text": "It's sunny.: Hace sol.\nIt's rainy.: Llueve.\nIt's cloudy.: Está nublado.\nIt's windy.: Hace viento.\nIt's snowy.: Nieva.",
+    "say": [
+     [
+      "The weather",
+      "en"
+     ],
+     [
+      "It's sunny.",
+      "en"
+     ],
+     [
+      "Hace sol.",
+      "es"
+     ],
+     [
+      "It's rainy.",
+      "en"
+     ],
+     [
+      "Llueve.",
+      "es"
+     ],
+     [
+      "It's cloudy.",
+      "en"
+     ],
+     [
+      "Está nublado.",
+      "es"
+     ],
+     [
+      "It's windy.",
+      "en"
+     ],
+     [
+      "Hace viento.",
+      "es"
+     ],
+     [
+      "It's snowy.",
+      "en"
+     ],
+     [
+      "Nieva.",
+      "es"
+     ]
+    ]
+   },
+   "items": [
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's sunny.",
+     "a": "☀️",
+     "o": [
+      "🌧️",
+      "🌬️"
+     ],
+     "mudo": true,
+     "e": "sunny: hace sol",
+     "esay": [
+      [
+       "sunny",
+       "en"
+      ],
+      [
+       "hace sol",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's rainy.",
+     "a": "🌧️",
+     "o": [
+      "☁️",
+      "🌨️"
+     ],
+     "mudo": true,
+     "e": "rainy: llueve",
+     "esay": [
+      [
+       "rainy",
+       "en"
+      ],
+      [
+       "llueve",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's cloudy.",
+     "a": "☁️",
+     "o": [
+      "🌬️",
+      "☀️"
+     ],
+     "mudo": true,
+     "e": "cloudy: está nublado",
+     "esay": [
+      [
+       "cloudy",
+       "en"
+      ],
+      [
+       "está nublado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's windy.",
+     "a": "🌬️",
+     "o": [
+      "🌨️",
+      "🌧️"
+     ],
+     "mudo": true,
+     "e": "windy: hace viento",
+     "esay": [
+      [
+       "windy",
+       "en"
+      ],
+      [
+       "hace viento",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "It's snowy.",
+     "a": "🌨️",
+     "o": [
+      "☀️",
+      "☁️"
+     ],
+     "mudo": true,
+     "e": "snowy: nieva",
+     "esay": [
+      [
+       "snowy",
+       "en"
+      ],
+      [
+       "nieva",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "☀️",
+     "a": "sunny",
+     "o": [
+      "cloudy",
+      "snowy"
+     ],
+     "ol": "en",
+     "e": "sunny: hace sol",
+     "esay": [
+      [
+       "sunny",
+       "en"
+      ],
+      [
+       "hace sol",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🌧️",
+     "a": "rainy",
+     "o": [
+      "windy",
+      "sunny"
+     ],
+     "ol": "en",
+     "e": "rainy: llueve",
+     "esay": [
+      [
+       "rainy",
+       "en"
+      ],
+      [
+       "llueve",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "☁️",
+     "a": "cloudy",
+     "o": [
+      "snowy",
+      "rainy"
+     ],
+     "ol": "en",
+     "e": "cloudy: está nublado",
+     "esay": [
+      [
+       "cloudy",
+       "en"
+      ],
+      [
+       "está nublado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🌬️",
+     "a": "windy",
+     "o": [
+      "sunny",
+      "cloudy"
+     ],
+     "ol": "en",
+     "e": "windy: hace viento",
+     "esay": [
+      [
+       "windy",
+       "en"
+      ],
+      [
+       "hace viento",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo se dice en inglés?",
+     "pic": "🌨️",
+     "a": "snowy",
+     "o": [
+      "rainy",
+      "windy"
+     ],
+     "ol": "en",
+     "e": "snowy: nieva",
+     "esay": [
+      [
+       "snowy",
+       "en"
+      ],
+      [
+       "nieva",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "sunny",
+       "☀️"
+      ],
+      [
+       "rainy",
+       "🌧️"
+      ],
+      [
+       "cloudy",
+       "☁️"
+      ]
+     ],
+     "e": "sunny: hace sol. rainy: llueve. cloudy: está nublado.",
+     "esay": [
+      [
+       "sunny",
+       "en"
+      ],
+      [
+       "hace sol",
+       "es"
+      ],
+      [
+       "rainy",
+       "en"
+      ],
+      [
+       "llueve",
+       "es"
+      ],
+      [
+       "cloudy",
+       "en"
+      ],
+      [
+       "está nublado",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su dibujo.",
+     "enSide": "L",
+     "p": [
+      [
+       "cloudy",
+       "☁️"
+      ],
+      [
+       "windy",
+       "🌬️"
+      ],
+      [
+       "snowy",
+       "🌨️"
+      ]
+     ],
+     "e": "cloudy: está nublado. windy: hace viento. snowy: nieva.",
+     "esay": [
+      [
+       "cloudy",
+       "en"
+      ],
+      [
+       "está nublado",
+       "es"
+      ],
+      [
+       "windy",
+       "en"
+      ],
+      [
+       "hace viento",
+       "es"
+      ],
+      [
+       "snowy",
+       "en"
+      ],
+      [
+       "nieva",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Coges el paraguas. ¿Qué tiempo hace?",
+     "a": "rainy",
+     "o": [
+      "sunny",
+      "windy"
+     ],
+     "ol": "en",
+     "e": "It's rainy. Llueve.",
+     "esay": [
+      [
+       "It's rainy.",
+       "en"
+      ],
+      [
+       "Llueve.",
+       "es"
+      ]
+     ],
+     "pic": "☂️"
+    },
+    {
+     "q": "Haces un muñeco de nieve. ¿Qué tiempo hace?",
+     "a": "snowy",
+     "o": [
+      "sunny",
+      "cloudy"
+     ],
+     "ol": "en",
+     "e": "It's snowy. Nieva.",
+     "esay": [
+      [
+       "It's snowy.",
+       "en"
+      ],
+      [
+       "Nieva.",
+       "es"
+      ]
+     ],
+     "pic": "⛄"
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "It's sunny.",
+     "pic": "🌧️",
+     "a": "No",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "It's sunny. Hace sol. ¡No, llueve!",
+     "esay": [
+      [
+       "It's sunny.",
+       "en"
+      ],
+      [
+       "Hace sol. ¡No, llueve!",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-sto-1",
+   "zone": "stories",
+   "title": "The little dragon",
+   "emoji": "🐲",
+   "reading": {
+    "kind": "lectura",
+    "title": "The little dragon",
+    "emoji": "🐲",
+    "text": "This is Dino. Dino is a little dragon.\nDino is green.\nHe has got a yellow bird and a white cat.\nOne day, the cat is sad. She is hungry.\nDino gives the cat a fish.\nNow the cat is happy!",
+    "lang": "en",
+    "es": "Este es Dino. Dino es un dragón pequeño.\nDino es verde.\nTiene un pájaro amarillo y una gata blanca.\nUn día la gata está triste. Tiene hambre.\nDino le da un pez a la gata.\n¡Ahora la gata está feliz!"
+   },
+   "items": [
+    {
+     "q": "¿De qué color es Dino?",
+     "a": "green",
+     "o": [
+      "red",
+      "blue"
+     ],
+     "ol": "en",
+     "e": "Dino is green. Dino es verde.",
+     "esay": [
+      [
+       "Dino is green.",
+       "en"
+      ],
+      [
+       "Dino es verde.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿De qué color es el pájaro?",
+     "a": "yellow",
+     "o": [
+      "pink",
+      "white"
+     ],
+     "ol": "en",
+     "e": "A yellow bird. Un pájaro amarillo.",
+     "esay": [
+      [
+       "A yellow bird.",
+       "en"
+      ],
+      [
+       "Un pájaro amarillo.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿De qué color es la gata?",
+     "a": "white",
+     "o": [
+      "green",
+      "orange"
+     ],
+     "ol": "en",
+     "e": "A white cat. Una gata blanca.",
+     "esay": [
+      [
+       "A white cat.",
+       "en"
+      ],
+      [
+       "Una gata blanca.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Who is Dino?",
+     "a": "🐲",
+     "o": [
+      "🐶",
+      "🐴"
+     ],
+     "mudo": true,
+     "e": "Who is Dino? ¿Quién es Dino? El dragón.",
+     "esay": [
+      [
+       "Who is Dino?",
+       "en"
+      ],
+      [
+       "¿Quién es Dino? El dragón.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Who is hungry?",
+     "a": "🐱",
+     "o": [
+      "🐦",
+      "🐲"
+     ],
+     "mudo": true,
+     "e": "Who is hungry? ¿Quién tiene hambre? La gata.",
+     "esay": [
+      [
+       "Who is hungry?",
+       "en"
+      ],
+      [
+       "¿Quién tiene hambre? La gata.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué le da Dino a la gata?",
+     "a": "🐟",
+     "o": [
+      "🍎",
+      "🥛"
+     ],
+     "mudo": true,
+     "e": "a fish: un pez",
+     "esay": [
+      [
+       "a fish",
+       "en"
+      ],
+      [
+       "un pez",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo está la gata al principio?",
+     "a": "sad",
+     "o": [
+      "happy",
+      "angry"
+     ],
+     "ol": "en",
+     "e": "The cat is sad. La gata está triste.",
+     "esay": [
+      [
+       "The cat is sad.",
+       "en"
+      ],
+      [
+       "La gata está triste.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Cómo está la gata al final?",
+     "a": "happy",
+     "o": [
+      "sad",
+      "tired"
+     ],
+     "ol": "en",
+     "e": "The cat is happy! ¡La gata está feliz!",
+     "esay": [
+      [
+       "The cat is happy!",
+       "en"
+      ],
+      [
+       "¡La gata está feliz!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "Dino is big.",
+     "pic": "🐲",
+     "a": "No",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "Dino is big. Dino es grande. ¡No, es pequeño!",
+     "esay": [
+      [
+       "Dino is big.",
+       "en"
+      ],
+      [
+       "Dino es grande. ¡No, es pequeño!",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha. ¿Es verdad?",
+     "listen": true,
+     "en": "The bird is yellow.",
+     "pic": "🐦",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "The bird is yellow. El pájaro es amarillo.",
+     "esay": [
+      [
+       "The bird is yellow.",
+       "en"
+      ],
+      [
+       "El pájaro es amarillo.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "t": "order",
+     "q": "Ordena el cuento.",
+     "a": [
+      "😢",
+      "🐟",
+      "😀"
+     ],
+     "sep": " ",
+     "e": "Primero triste, luego el pez y al final feliz."
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "e1-sto-2",
+   "zone": "stories",
+   "title": "Where is the crown?",
+   "emoji": "👑",
+   "reading": {
+    "kind": "lectura",
+    "title": "Where is the crown?",
+    "emoji": "👑",
+    "text": "The queen is sad. Where is the crown?\nIs it on the table? No!\nIs it under the bed? No!\nIs it in the box? Yes!\nThe crown is in the box.\nThank you, little dragon!",
+    "lang": "en",
+    "es": "La reina está triste. ¿Dónde está la corona?\n¿Está encima de la mesa? ¡No!\n¿Está debajo de la cama? ¡No!\n¿Está dentro de la caja? ¡Sí!\nLa corona está en la caja.\n¡Gracias, pequeño dragón!"
+   },
+   "items": [
+    {
+     "q": "Where is the crown?",
+     "say": [
+      [
+       "Where is the crown?",
+       "en"
+      ]
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><path d=\"M55 80H145V150H55Z\" fill=\"#a8692f\" stroke=\"#5b3a1a\" stroke-width=\"6\"/><path d=\"M55 80l-18-20M145 80l18-20\" stroke=\"#5b3a1a\" stroke-width=\"8\"/><text x=\"100\" y=\"134\" font-size=\"48\" text-anchor=\"middle\">👑</text></svg>",
+     "a": "in the box",
+     "o": [
+      "on the table",
+      "under the table"
+     ],
+     "ol": "en",
+     "wide": true,
+     "e": "in the box: dentro de la caja",
+     "esay": [
+      [
+       "in the box",
+       "en"
+      ],
+      [
+       "dentro de la caja",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Where is the crown?",
+     "say": [
+      [
+       "Where is the crown?",
+       "en"
+      ]
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><path d=\"M35 72H165V90H35Z\" fill=\"#a8692f\" stroke=\"#5b3a1a\" stroke-width=\"5\"/><path d=\"M48 90V198M152 90V198\" stroke=\"#5b3a1a\" stroke-width=\"10\"/><text x=\"100\" y=\"66\" font-size=\"48\" text-anchor=\"middle\">👑</text></svg>",
+     "a": "on the table",
+     "o": [
+      "in the box",
+      "under the table"
+     ],
+     "ol": "en",
+     "wide": true,
+     "e": "on the table: encima de la mesa",
+     "esay": [
+      [
+       "on the table",
+       "en"
+      ],
+      [
+       "encima de la mesa",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Where is the crown?",
+     "say": [
+      [
+       "Where is the crown?",
+       "en"
+      ]
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><path d=\"M35 72H165V90H35Z\" fill=\"#a8692f\" stroke=\"#5b3a1a\" stroke-width=\"5\"/><path d=\"M48 90V198M152 90V198\" stroke=\"#5b3a1a\" stroke-width=\"10\"/><text x=\"100\" y=\"196\" font-size=\"48\" text-anchor=\"middle\">👑</text></svg>",
+     "a": "under the table",
+     "o": [
+      "in the box",
+      "on the table"
+     ],
+     "ol": "en",
+     "wide": true,
+     "e": "under the table: debajo de la mesa",
+     "esay": [
+      [
+       "under the table",
+       "en"
+      ],
+      [
+       "debajo de la mesa",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "The crown is in the box.",
+     "say": [
+      [
+       "Escucha. ¿Es verdad?",
+       "es"
+      ],
+      [
+       "The crown is in the box.",
+       "en"
+      ]
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><path d=\"M55 80H145V150H55Z\" fill=\"#a8692f\" stroke=\"#5b3a1a\" stroke-width=\"6\"/><path d=\"M55 80l-18-20M145 80l18-20\" stroke=\"#5b3a1a\" stroke-width=\"8\"/><text x=\"100\" y=\"134\" font-size=\"48\" text-anchor=\"middle\">👑</text></svg>",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "in the box: dentro de la caja",
+     "esay": [
+      [
+       "in the box",
+       "en"
+      ],
+      [
+       "dentro de la caja",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "The crown is on the table.",
+     "say": [
+      [
+       "Escucha. ¿Es verdad?",
+       "es"
+      ],
+      [
+       "The crown is on the table.",
+       "en"
+      ]
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><path d=\"M35 72H165V90H35Z\" fill=\"#a8692f\" stroke=\"#5b3a1a\" stroke-width=\"5\"/><path d=\"M48 90V198M152 90V198\" stroke=\"#5b3a1a\" stroke-width=\"10\"/><text x=\"100\" y=\"196\" font-size=\"48\" text-anchor=\"middle\">👑</text></svg>",
+     "a": "No",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "under the table: debajo de la mesa",
+     "esay": [
+      [
+       "under the table",
+       "en"
+      ],
+      [
+       "debajo de la mesa",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "The crown is under the table.",
+     "say": [
+      [
+       "Escucha. ¿Es verdad?",
+       "es"
+      ],
+      [
+       "The crown is under the table.",
+       "en"
+      ]
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><path d=\"M35 72H165V90H35Z\" fill=\"#a8692f\" stroke=\"#5b3a1a\" stroke-width=\"5\"/><path d=\"M48 90V198M152 90V198\" stroke=\"#5b3a1a\" stroke-width=\"10\"/><text x=\"100\" y=\"196\" font-size=\"48\" text-anchor=\"middle\">👑</text></svg>",
+     "a": "Yes",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "under the table: debajo de la mesa",
+     "esay": [
+      [
+       "under the table",
+       "en"
+      ],
+      [
+       "debajo de la mesa",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "The crown is in the box.",
+     "say": [
+      [
+       "Escucha. ¿Es verdad?",
+       "es"
+      ],
+      [
+       "The crown is in the box.",
+       "en"
+      ]
+     ],
+     "picSvg": "<svg viewBox=\"0 0 200 206\"><path d=\"M35 72H165V90H35Z\" fill=\"#a8692f\" stroke=\"#5b3a1a\" stroke-width=\"5\"/><path d=\"M48 90V198M152 90V198\" stroke=\"#5b3a1a\" stroke-width=\"10\"/><text x=\"100\" y=\"66\" font-size=\"48\" text-anchor=\"middle\">👑</text></svg>",
+     "a": "No",
+     "fixed": [
+      "Yes",
+      "No"
+     ],
+     "ol": "en",
+     "e": "on the table: encima de la mesa",
+     "esay": [
+      [
+       "on the table",
+       "en"
+      ],
+      [
+       "encima de la mesa",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "En el cuento, ¿dónde está la corona?",
+     "a": "in the box",
+     "o": [
+      "on the table",
+      "under the bed"
+     ],
+     "ol": "en",
+     "e": "The crown is in the box. La corona está en la caja.",
+     "esay": [
+      [
+       "The crown is in the box.",
+       "en"
+      ],
+      [
+       "La corona está en la caja.",
+       "es"
+      ]
+     ],
+     "wide": true
+    },
+    {
+     "q": "¿Cómo está la reina al principio?",
+     "a": "sad",
+     "o": [
+      "happy",
+      "tired"
+     ],
+     "ol": "en",
+     "e": "The queen is sad. La reina está triste.",
+     "esay": [
+      [
+       "The queen is sad.",
+       "en"
+      ],
+      [
+       "La reina está triste.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué busca la reina?",
+     "a": "👑",
+     "o": [
+      "🔑",
+      "🐱"
+     ],
+     "mudo": true,
+     "e": "the crown: la corona",
+     "esay": [
+      [
+       "the crown",
+       "en"
+      ],
+      [
+       "la corona",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "Escucha y toca el dibujo.",
+     "listen": true,
+     "en": "Who helps the queen?",
+     "a": "🐲",
+     "o": [
+      "🐶",
+      "🐴"
+     ],
+     "mudo": true,
+     "e": "Who helps the queen? ¿Quién ayuda a la reina? El dragón.",
+     "esay": [
+      [
+       "Who helps the queen?",
+       "en"
+      ],
+      [
+       "¿Quién ayuda a la reina? El dragón.",
+       "es"
+      ]
+     ]
+    },
+    {
+     "q": "¿Qué dice la reina al final?",
+     "a": "Thank you!",
+     "o": [
+      "Goodbye!",
+      "Good night!"
+     ],
+     "ol": "en",
+     "e": "Thank you! ¡Gracias!",
+     "esay": [
+      [
+       "Thank you!",
+       "en"
+      ],
+      [
+       "¡Gracias!",
+       "es"
+      ]
+     ]
+    }
+   ],
+   "count": 6
+  }
+ ]
+}
