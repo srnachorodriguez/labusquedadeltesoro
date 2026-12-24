@@ -63,5 +63,5 @@ def _rueda(x, y, r, n, c):
     for i in range(n):
         for a, k in ((-.3, r - 6), (-.18, r + 5), (.18, r + 5), (.3, r - 6)): t = 2 * math.pi * (i + a) / n; p.append(f'{x + k * math.cos(t):.1f} {y + k * math.sin(t):.1f}')
     return f'<path d="M{"L".join(p)}Z" fill="{c}" {_F}/><circle cx="{x}" cy="{y}" r="7" fill="#fff" {_F}/>'
-ENGRANAJES = svg(260, 150, _rueda(88, 78, 54, 16, '#f5b544') + _rueda(173, 78, 27, 8, '#5b9be8') + '<text x="88" y="112" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2a38">16 dientes</text><text x="206" y="126" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2a38">8 dientes</text>')
+ENGRANAJES = svg(260, 176, _rueda(88, 78, 54, 16, '#f5b544') + _rueda(173, 78, 27, 8, '#5b9be8') + '<text x="80" y="166" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2a38">16 dientes</text><text x="198" y="136" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2a38">8 dientes</text>')
 DENSIDAD = svg(180, 210, f'<path d="M40 14V190H140V14" fill="none" {_T}/>' + z('aceite', '<rect x="43" y="40" width="94" height="48" fill="#f7d14a"/>') + z('agua', '<rect x="43" y="88" width="94" height="52" fill="#7cc4f0"/>') + z('miel', '<rect x="43" y="140" width="94" height="47" fill="#c9771c"/>'))
