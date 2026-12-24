@@ -35,7 +35,7 @@
 <script>
 (() => {
   const payload = decodeURIComponent(location.hash.slice(1));
-  const m = payload.match(/^TP3:([0-9A-Z]{6}):([0-9A-Z-]{15,17}):(.*)$/i);
+  const m = payload.match(/^TP5:([0-9A-Z]{6}):([0-9A-Z-]{15,17}):(.*)$/i);
   const btn = document.getElementById('open'), manual = document.getElementById('manual');
   if (m) {
     let nick = ''; try { nick = decodeURIComponent(m[3]); } catch {}
