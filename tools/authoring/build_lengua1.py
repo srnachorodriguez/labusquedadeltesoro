@@ -6,14 +6,6 @@ Uso: python tools/authoring/build_lengua1.py
 from comun1 import *
 
 LETRA = dict(a='a', e='e', i='i', o='o', u='u', m='eme', p='pe', l='ele', s='ese', t='te', d='de', n='ene', ñ='eñe', b='be', v='uve', f='efe', h='hache', r='erre', c='ce', q='cu', z='zeta', g='ge', j='jota', k='ka', w='uve doble', x='equis', y='ye')
-zones = [
- {"id": "vocales", "name": "El patio de las vocales", "emoji": "🅰️", "description": "A, e, i, o, u: escucha, mira y toca."},
- {"id": "letras", "name": "La escalera de las letras", "emoji": "🔤", "description": "Las demás letras, de las más fáciles a las que cambian de sonido."},
- {"id": "silabas", "name": "El puente de las sílabas", "emoji": "👏", "description": "Da palmadas, junta sílabas y forma palabras."},
- {"id": "palabras", "name": "El jardín de las palabras", "emoji": "🌷", "description": "Nombres, cómo son las cosas, qué hacen y contrarios."},
- {"id": "frases", "name": "La sala de las frases", "emoji": "💬", "description": "Ordena frases, pon la mayúscula y el punto."},
- {"id": "lecturas", "name": "La biblioteca del dragón", "emoji": "📖", "description": "Cuentos, notas, poemas y adivinanzas."},
-]
 L = []
 def nivel(id, zone, title, emoji, reading, items, **k):
     L.append({"id": f"l1-{id}", "zone": zone, "title": title, "emoji": emoji, "reading": reading, "items": items, **k})
@@ -176,5 +168,32 @@ nivel("lec-5", "lecturas", "El búho y la luna", "🦉", lectura("El búho y la 
 nivel("lec-6", "lecturas", "Un día en la feria", "🎡", lectura("Un día en la feria", "🎡", "Hoy Martín va a la feria de su pueblo con su prima Triana.\nPrimero ven los caballos, que llevan cascabeles.\nLuego se montan en la noria y ven todo el pueblo.\nDespués comen un pescaíto frito muy rico.\nTriana baila sevillanas con su abuelo.\nAl final vuelven a casa cansados y contentos."),
  [order("Ordena lo que pasa.", ["🐴", "🎡", "🐟"], "Primero los caballos, luego la noria y después el pescaíto."), order("Ordena lo que pasa.", ["🎡", "🐟", "💃"], "Se montan en la noria, comen y después Triana baila."), order("Ordena lo que pasa.", ["🐴", "💃", "🏠"], "Ven los caballos, Triana baila y vuelven a casa."), mc("¿Quién es Triana?", "la prima", ["la hermana", "la maestra"], "Triana es la prima de Martín."), mc("¿Qué llevan los caballos?", "cascabeles", ["globos", "gafas"], "Los caballos llevan cascabeles."), toca("¿En qué se montan?", "noria", ["tren", "barco"], "Se montan en la noria."), mc("¿Qué ven desde la noria?", "todo el pueblo", ["el mar", "un castillo"], "Desde arriba ven todo el pueblo."), toca("¿Qué comen?", "pez", ["pizza", "helado"], "Comen pescaíto frito."), mc("¿Qué baila Triana?", "sevillanas", ["una nana", "nada"], "Baila sevillanas."), mc("¿Con quién baila?", "con su abuelo", ["con su perro", "sola"], "Baila con su abuelo."), mc("¿Cómo vuelven a casa?", "contentos", ["enfadados", "asustados"], "Vuelven cansados y contentos."), tf("La feria es en el pueblo de Martín.", True, "Va a la feria de su pueblo.")])
 
-guarda({"id": "lengua", "name": "La torre de las letras", "short": "Lengua", "emoji": "📚", "color": "#7a4fc0", "description": "Letras, sílabas, palabras, frases y cuentos para empezar a leer.", "zones": zones}, L,
+nivel("pal-9", "palabras", "Casita y casota", "🏠", ficha("Más pequeño o más grande", "Una casa pequeña: casita.\nUna casa grande: casota.\nCon -ito y -ita, pequeño.\nCon -ote y -ota, grande.", "🏠"),
+ [mc("Un perro pequeño es un…", "perrito", ["perrote", "perrero"], "Perrito es un perro pequeño.", pic=P("perro")), mc("Una mesa pequeña es una…", "mesita", ["mesota", "mesón"], "Mesita es una mesa pequeña."), mc("Un gato grande es un…", "gatote", ["gatito", "gatear"], "Gatote es un gato grande.", pic=P("gato")), mc("Una boca grande es una…", "bocota", ["boquita", "bocado"], "Bocota es una boca grande.", pic=P("boca")),
+  mc("Una flor pequeña es una…", "florecita", ["florota", "florero"], "Florecita es una flor pequeña.", pic=P("flor")), mc("Un pez pequeño es un…", "pececito", ["pezote", "pescado"], "Pececito es un pez pequeño.", pic=P("pez")), mc("¿Qué es una cucharita?", "una cuchara pequeña", ["una cuchara grande", "un cuchillo"], "Acaba en -ita: es pequeña.", pic=P("cuchara")), mc("¿Qué es un ojazo?", "un ojo muy grande", ["un ojo pequeño", "unas gafas"], "Con -azo decimos que es muy grande.", pic=P("ojo")),
+  sort("¿Pequeño o grande?", [["Pequeño", ["osito", "casita", "lunita", "patito"]], ["Grande", ["osote", "casota", "manota", "librote"]]], "Con -ito y -ita, pequeño. Con -ote y -ota, grande."),
+  match("Une cada palabra con su palabra pequeña.", [["pato", "patito"], ["luna", "lunita"], ["oso", "osito"]], "Patito, lunita y osito son los pequeños."), match("Une cada palabra con su palabra grande.", [["libro", "librote"], ["mano", "manota"], ["casa", "casota"]], "Librote, manota y casota son los grandes."),
+  tf("Un zapatito es más pequeño que un zapatote.", True, "Zapatito es pequeño y zapatote, grande."), tf("Una arañota es muy pequeña.", False, "Acaba en -ota: es grande.", pic=P("araña"))])
+nivel("pal-10", "palabras", "Familias de palabras", "👨‍👩‍👧", ficha("Palabras de la misma familia", "Pan, panadero, panadería.\nSe parecen y hablan de lo mismo.\nSon una familia de palabras.", "👨‍👩‍👧"),
+ [mc("¿Cuál es de la familia de «pan»?", "panadería", ["pantalón", "piñata"], "En la panadería se vende pan.", pic=P("pan")), mc("¿Cuál es de la familia de «flor»?", "florero", ["foca", "farol"], "En el florero se ponen flores.", pic=P("flor")), mc("¿Cuál es de la familia de «zapato»?", "zapatería", ["zanahoria", "sapo"], "En la zapatería se venden zapatos.", pic=P("zapato")), mc("¿Cuál es de la familia de «mar»?", "marinero", ["mariposa", "martillo"], "El marinero trabaja en el mar.", pic=P("ola")),
+  mc("¿Cuál es de la familia de «sol»?", "soleado", ["soldado", "sofá"], "Un día soleado tiene mucho sol.", pic=P("sol")), mc("¿Cuál es de la familia de «leche»?", "lechera", ["lechuga", "lechuza"], "La lechera lleva leche.", pic=P("leche")), mc("¿Cuál es de la familia de «casa»?", "casita", ["casco", "castaña"], "Casita es una casa pequeña.", pic=P("casa")), mc("¿Cuál NO es de la familia de «pez»?", "pera", ["pescado", "pecera"], "La pera es una fruta.", pic=P("pez")),
+  match("Une las palabras de la misma familia.", [["pan", "panadero"], ["flor", "florista"], ["libro", "librería"]], "Se parecen y hablan de lo mismo."), match("Une las palabras de la misma familia.", [["fruta", "frutero"], ["diente", "dentista"], ["jardín", "jardinera"]], "Se parecen y hablan de lo mismo."),
+  sort("¿De qué familia es?", [["Pan", ["panadero", "panadería", "panecillo"]], ["Mar", ["marinero", "marea", "submarino"]]], "Unas hablan del pan y otras, del mar."), tf("«Lechuga» es de la familia de «leche».", False, "Se parecen, pero la lechuga es una verdura."), tf("«Campanario» es de la familia de «campana».", True, "En el campanario están las campanas.", pic=P("campana"))])
+
+# Los niveles van en el orden en que se dan en el cole, unidad a unidad.
+ZONAS = [
+ ({"id": "vocales", "name": "El patio de las vocales", "emoji": "🅰️", "description": "A, e, i, o, u y las primeras letras."},
+  "l1-voc-1 l1-voc-2 l1-voc-3 l1-voc-4 l1-let-1 l1-let-2 l1-pal-2"),
+ ({"id": "letras", "name": "La escalera de las letras", "emoji": "🔤", "description": "Más letras y adivinanzas."},
+  "l1-let-3 l1-let-4 l1-let-9 l1-lec-4"),
+ ({"id": "silabas", "name": "El puente de las sílabas", "emoji": "👏", "description": "Letras que cambian de sonido, sílabas y tus primeras lecturas."},
+  "l1-let-6 l1-let-7 l1-let-11 l1-let-12 l1-let-10 l1-sil-1 l1-sil-2 l1-sil-3 l1-lec-1 l1-lec-2"),
+ ({"id": "frases", "name": "La sala de las frases", "emoji": "💬", "description": "Las últimas letras, cómo son las cosas y frases con mayúscula y punto."},
+  "l1-let-5 l1-let-8 l1-let-13 l1-pal-5 l1-pal-9 l1-fra-1 l1-fra-2 l1-lec-5"),
+ ({"id": "palabras", "name": "El jardín de las palabras", "emoji": "🌷", "description": "Tres letras juntas, nombres, y preguntar y admirar."},
+  "l1-sil-4 l1-sil-5 l1-pal-1 l1-pal-4 l1-pal-3 l1-pal-10 l1-fra-3 l1-lec-3"),
+ ({"id": "lecturas", "name": "La biblioteca del dragón", "emoji": "📖", "description": "Lo que hacemos, contrarios, grupos de palabras y un cuento."},
+  "l1-pal-6 l1-pal-7 l1-pal-8 l1-lec-6"),
+]
+guarda({"id": "lengua", "name": "La torre de las letras", "short": "Lengua", "emoji": "📚", "color": "#7a4fc0", "description": "Letras, sílabas, palabras, frases y cuentos para empezar a leer."}, L, ZONAS,
  {"🏃‍♀️": "correr", "😴": "dormir", "🏊‍♀️": "nadar", "😭": "llorar", "😂": "reír", "🚴‍♀️": "pedalear", "🧗‍♀️": "escalar", "🌃": "noche", "📦": "caja"})

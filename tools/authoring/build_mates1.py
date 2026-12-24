@@ -1,28 +1,10 @@
 """Genera cursos/1/content/islands1/mates.json (La fortaleza de los números, 1º de Primaria).
-Basado en los saberes básicos MAT.1.* de la Orden de 30 de mayo de 2023 (Andalucía). Se llega hasta el 99, sin llevadas.
+Basado en los saberes básicos MAT.1.* de la Orden de 30 de mayo de 2023 (Andalucía). Se llega hasta el 99, y las sumas llevando van al final.
 Las cuentas se generan solas (www/js/generators.js); los problemas van escritos para poder locutarlos enteros.
 Uso: python tools/authoring/build_mates1.py
 """
 from comun1 import *
 
-# Zonas y niveles van en el orden en que se dan a lo largo del curso, porque cada nivel abre el siguiente:
-# primero hasta el 10 y las formas, luego hasta el 20 y el 99, y las cuentas en vertical al final.
-zones = [
- {"id": "diez", "name": "La puerta del 10", "emoji": "🔟", "description": "Cuenta, suma y resta hasta el 10."},
- {"id": "formas", "name": "El taller de las formas", "emoji": "🔷", "description": "Figuras, posiciones, series y gráficos."},
- {"id": "noventa", "name": "La muralla del 99", "emoji": "🧱", "description": "Decenas, sumas y restas hasta 20, comparar y contar a saltos."},
- {"id": "problemas", "name": "La sala de los problemas", "emoji": "🤔", "description": "¿Sumo o resto?"},
- {"id": "medir", "name": "La torre del reloj", "emoji": "⏰", "description": "Largo, corto, peso, horas, días y monedas."},
- {"id": "cuentas", "name": "El patio de las cuentas", "emoji": "➕", "description": "Decenas enteras, sumas y restas en vertical."},
-]
-ORDEN = {
- "diez": "diez-1 diez-2 diez-3 cta-1 cta-4 diez-4 cta-8",
- "formas": "for-1 for-2 for-3 for-4 for-5",
- "noventa": "cien-5 cien-1 cta-2 cta-5 cien-2 cien-3 cien-4",
- "problemas": "prob-1 prob-2 prob-3",
- "medir": "med-1 med-2 med-3 med-4 med-5 med-6",
- "cuentas": "cta-7 cta-3 cta-6",
-}
 L = []
 def nivel(id, zone, title, emoji, reading, items=(), gen=(), **k):
     L.append({"id": f"m1-{id}", "zone": zone, "title": title, "emoji": emoji, "reading": reading, "items": list(items), "gen": list(gen), **k})
@@ -114,9 +96,43 @@ nivel("for-4", "formas", "Las dos mitades iguales", "🦋", ficha("Como en un es
  [tf("Las dos alas de una mariposa son iguales.", True, "Un ala es como la otra en un espejo.", pic="🦋"), tf("Si doblas un corazón de papel por el centro, las mitades coinciden.", True, "El corazón es simétrico.", pic="❤️"), mc("¿Qué usamos para ver algo al revés, como en la simetría?", "un espejo", ["un martillo", "una cuchara"], "En el espejo se ve la otra mitad.")], [G("simetria", 12)])
 nivel("for-5", "formas", "Cuenta y mira el gráfico", "📊", ficha("Un dibujo por cada uno", "En el gráfico, cada dibujo vale uno.\nLa fila más larga es la que más tiene.", "📊"), [], [G("grafico", 10), G("recuento", 5)])
 
-puesto = {f"m1-{i}": (n, z) for n, (z, i) in enumerate((z["id"], i) for z in zones for i in ORDEN[z["id"]].split())}
-assert puesto.keys() == {l["id"] for l in L}, "ORDEN no tiene los mismos niveles"
-for l in L: l["zone"] = puesto[l["id"]][1]
-L.sort(key=lambda l: puesto[l["id"]][0])
-guarda({"id": "mates", "name": "La fortaleza de los números", "short": "Matemáticas", "emoji": "🔢", "color": "#2f6fd0", "description": "Números hasta el 99, sumas y restas, problemas, medidas, formas y gráficos.", "zones": zones}, L,
+# ======================= LÍNEAS, PARES, TRES NÚMEROS, RELOJ DIGITAL Y LLEVADAS
+def linea(d, puntas=True):
+    p = [float(x) for x in d.replace('M', ' ').replace('L', ' ').replace('C', ' ').replace('Z', ' ').split()]
+    c = f'<circle cx="{p[0]:g}" cy="{p[1]:g}" r="7" fill="#d92626"/><circle cx="{p[-2]:g}" cy="{p[-1]:g}" r="7" fill="#d92626"/>' if puntas else ''
+    return f'<svg viewBox="0 0 200 130"><path d="{d}" fill="none" stroke="#1f6fd1" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>{c}</svg>'
+RECTA, RECTA2 = linea("M20 65L180 65"), linea("M30 110L170 20")
+CURVA, CURVA2 = linea("M20 90C60 -20 110 180 180 40"), linea("M20 40C70 130 130 130 180 40")
+ZIGZAG, ZIGZAG2 = linea("M20 100L65 25L110 100L180 25"), linea("M20 30L80 30L80 100L180 100")
+CERRADA, CERRADA2 = linea("M100 15C190 15 190 115 100 115C10 115 10 15 100 15Z", False), linea("M40 110L60 25L160 40L150 110Z", False)
+nivel("for-6", "formas", "Líneas rectas y curvas", "〰️", ficha("Líneas", "La recta va derecha.\nLa curva se dobla.\nSi se cierra, es una línea cerrada.\nSi tiene dos puntas, está abierta.", "〰️"),
+ [mc("Toca la línea recta.", RECTA, [CURVA, ZIGZAG], "La recta no se dobla."), mc("Toca la línea recta.", RECTA2, [CURVA2, ZIGZAG2], "Está inclinada, pero no se dobla."), mc("Toca la línea curva.", CURVA, [RECTA2, ZIGZAG2], "La curva se dobla poco a poco."), mc("Toca la línea curva.", CURVA2, [RECTA, ZIGZAG], "La curva se dobla poco a poco."),
+  mc("Toca la línea cerrada.", CERRADA, [CURVA, RECTA], "No tiene puntas: está cerrada."), mc("Toca la línea cerrada.", CERRADA2, [ZIGZAG, CURVA2], "No tiene puntas: está cerrada."), mc("Toca la línea abierta.", ZIGZAG, [CERRADA, CERRADA2], "Tiene dos puntas: está abierta."), mc("Toca la línea hecha con trozos rectos.", ZIGZAG2, [CURVA, CERRADA], "Tiene varios trozos rectos."),
+  mc("¿Cómo es esta línea?", "recta", ["curva", "cerrada"], "Va derecha, sin doblarse.", picSvg=RECTA2), mc("¿Cómo es esta línea?", "curva", ["recta", "cerrada"], "Se dobla.", picSvg=CURVA2), mc("¿Está abierta o cerrada?", "cerrada", ["abierta"], "No tiene puntas.", picSvg=CERRADA2), mc("¿Está abierta o cerrada?", "abierta", ["cerrada"], "Tiene dos puntas.", picSvg=CURVA), tf("El borde de un círculo es una línea curva.", True, "Se dobla todo el rato."), tf("El borde de una regla es una línea curva.", False, "Es una línea recta.", pic="📏")])
+nivel("cien-6", "noventa", "Pares e impares", "🧦", ficha("¿Quedan todos con pareja?", "2, 4, 6 y 8 son pares: todos tienen pareja.\n1, 3, 5, 7 y 9 son impares: sobra uno.", "🧦"),
+ [mc("Haz parejas. ¿Sobra uno?", "no sobra ninguno", ["sobra uno"], "4 es par: salen dos parejas.", pic="🍎🍎🍎🍎"), mc("Haz parejas. ¿Sobra uno?", "sobra uno", ["no sobra ninguno"], "5 es impar: salen dos parejas y sobra uno.", pic="🐥🐥🐥🐥🐥"), mc("Haz parejas. ¿Sobra uno?", "no sobra ninguno", ["sobra uno"], "6 es par: salen tres parejas.", pic="👟👟👟👟👟👟"), mc("Haz parejas. ¿Sobra uno?", "sobra uno", ["no sobra ninguno"], "3 es impar: sale una pareja y sobra uno.", pic="🎈🎈🎈"),
+  mc("¿Cuál es par?", "8", ["7", "5"], "8 es par: son cuatro parejas."), mc("¿Cuál es impar?", "9", ["6", "2"], "9 es impar: siempre sobra uno."), order("Ordena los pares.", ["2", "4", "6", "8"], "Dos, cuatro, seis y ocho: de dos en dos."), order("Ordena los impares.", ["1", "3", "5", "7"], "Uno, tres, cinco y siete: de dos en dos.")],
+ [G("evenodd", 6, min=1, max=20), G("parity", 2, min=1, max=20)])
+nivel("cta-9", "cuentas", "Sumar tres números", "3️⃣", ficha("Primero dos y después otro", "2 + 3 + 4\nPrimero, 2 y 3 son 5.\nDespués, 5 y 4 son 9.", "3️⃣"), [], [G("tres", 14)])
+nivel("med-7", "medir", "El reloj digital", "⏱️", ficha("Un reloj con números", "Los primeros números son la hora.\nCon 00, es la hora en punto.\nCon 30, es la hora y media.", "⏱️"),
+ [mc("¿Qué hora es?", "las ocho en punto", ["las ocho y media", "las tres en punto"], "Con dos ceros, es en punto.", show="08:00", mudo=False), mc("¿Qué reloj marca las tres y media?", "03:30", ["03:00", "08:30"], "Con 30, es la hora y media."), mc("¿Qué reloj marca las cinco en punto?", "05:00", ["05:30", "10:00"], "Con dos ceros, es en punto."), mc("¿Qué reloj marca las diez y media?", "10:30", ["10:00", "01:30"], "Con 30, es la hora y media."),
+  mc("El colegio empieza a las nueve en punto. ¿Qué marca el reloj?", "09:00", ["09:30", "06:00"], "Las nueve en punto es 09:00.", pic=P("mochila"))], [G("digital", 9, mins=[0, 30])])
+nivel("cta-10", "cuentas", "Sumas llevando", "🎒", ficha("Me llevo una", "17 + 5\n7 y 5 son 12: escribo el 2 y me llevo 1.\nEse 1 se suma con las decenas.", "🎒"), [], [G("add", 14, min=12, max=68, min2=5, max2=29, limit=99, carry=True)])
+
+# Los niveles van en el orden en que se dan en el cole, unidad a unidad.
+ZONAS = [
+ ({"id": "diez", "name": "La puerta del 10", "emoji": "🔟", "description": "Cuenta hasta el 10, suma, y busca dónde están las cosas."},
+  "m1-diez-1 m1-diez-2 m1-diez-3 m1-cta-1 m1-for-2 m1-for-3"),
+ ({"id": "formas", "name": "El taller de las formas", "emoji": "🔷", "description": "Restas, la decena, las figuras, el peso y los gráficos."},
+  "m1-cta-4 m1-diez-4 m1-cta-8 m1-cien-1 m1-for-1 m1-med-2 m1-for-5"),
+ ({"id": "problemas", "name": "La sala de los problemas", "emoji": "🤔", "description": "Sumas hasta 20, problemas de sumar y las líneas."},
+  "m1-cta-2 m1-prob-1 m1-for-6 m1-for-4"),
+ ({"id": "noventa", "name": "La muralla del 99", "emoji": "🧱", "description": "Números hasta el 99, restas hasta 20, pares e impares y medir."},
+  "m1-cien-2 m1-cta-9 m1-cta-5 m1-cien-4 m1-cien-6 m1-prob-2 m1-med-1"),
+ ({"id": "medir", "name": "La torre del reloj", "emoji": "⏰", "description": "Comparar, ordenar, cuentas en vertical, días y horas."},
+  "m1-cien-3 m1-cien-5 m1-cta-7 m1-cta-3 m1-cta-6 m1-med-5 m1-med-3 m1-med-4 m1-med-7"),
+ ({"id": "cuentas", "name": "El patio de las cuentas", "emoji": "➕", "description": "Sumas llevando, problemas y dinero."},
+  "m1-cta-10 m1-prob-3 m1-med-6"),
+]
+guarda({"id": "mates", "name": "La fortaleza de los números", "short": "Matemáticas", "emoji": "🔢", "color": "#2f6fd0", "description": "Números hasta el 99, sumas y restas, problemas, medidas, formas y gráficos."}, L, ZONAS,
  {"🍎🍎🍎🍎": "cuatro", "🍎🍎": "dos", "🍎🍎🍎": "tres", "⭐⭐": "dos", "⭐⭐⭐⭐": "cuatro", "⭐⭐⭐⭐⭐": "cinco", "🐟🐟🐟": "tres", "🐟🐟": "dos", "🐟🐟🐟🐟": "cuatro", "🎈🎈🎈🎈🎈": "cinco", "🎈🎈🎈🎈": "cuatro", "🎈🎈🎈": "tres", "🛁": "bañera", "🥛": "vaso", "💿": "disco", "🌕": "luna llena", "🔺": "triángulo", "📐": "escuadra", "⚠️": "señal de peligro", "⛺": "tienda de campaña", "−": "menos"})

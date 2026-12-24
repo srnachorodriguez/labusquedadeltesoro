@@ -7,43 +7,812 @@
  "description": "El cuerpo humano, los seres vivos, los ecosistemas andaluces, la materia y la energía, y cómo cuidar el planeta.",
  "zones": [
   {
+   "id": "cie",
+   "name": "Laboratorio de la Ciencia",
+   "emoji": "🔬",
+   "description": "Cómo se investiga, los inventos y los proyectos."
+  },
+  {
    "id": "cue",
    "name": "Cúpula del Cuerpo Humano",
    "emoji": "❤️",
-   "description": "Aparatos del cuerpo, los sentidos y la salud."
+   "description": "Salud, alimentos y funciones del cuerpo."
   },
   {
    "id": "ser",
    "name": "Selva de los Seres Vivos",
    "emoji": "🦎",
-   "description": "Reinos, animales vertebrados e invertebrados y plantas."
+   "description": "Los reinos, los animales y las plantas."
   },
   {
    "id": "eco",
    "name": "Valle de los Ecosistemas",
-   "emoji": "🌳",
-   "description": "Ecosistemas andaluces, cadenas alimentarias, agua, relieve y rocas."
-  },
-  {
-   "id": "mat",
-   "name": "Laboratorio de la Materia",
-   "emoji": "🧪",
-   "description": "Estados, calor, mezclas, fuerzas y máquinas."
+   "emoji": "🌿",
+   "description": "Ecosistemas, cadenas alimentarias y cómo cuidarlos."
   },
   {
    "id": "sos",
-   "name": "Base Sostenible",
-   "emoji": "♻️",
-   "description": "Cambio climático, reciclaje y cuidado del planeta."
+   "name": "Mirador del Agua y el Clima",
+   "emoji": "💧",
+   "description": "El relieve, el agua, el cambio climático y el reciclaje."
   },
   {
-   "id": "cie",
-   "name": "Torre de la Ciencia",
-   "emoji": "🔬",
-   "description": "El método científico, instrumentos y grandes científicas y científicos."
+   "id": "mat",
+   "name": "Taller de la Energía",
+   "emoji": "⚡",
+   "description": "La materia, el calor, las mezclas, las fuerzas y la energía."
   }
  ],
  "levels": [
+  {
+   "id": "c4-cie-1",
+   "zone": "cie",
+   "title": "El método científico",
+   "emoji": "🔬",
+   "reading": {
+    "kind": "ficha",
+    "title": "Investigar como un científico",
+    "emoji": "📘",
+    "text": "1. Observar y hacerse una pregunta.\n2. Pensar una posible respuesta (hipótesis).\n3. Hacer un experimento para comprobarla, cambiando solo una cosa cada vez.\n4. Anotar los resultados y sacar conclusiones.\n5. Comunicarlas a los demás.\nInstrumentos: lupa, microscopio, telescopio, termómetro, balanza, cronómetro, probeta."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los pasos del método científico",
+     "a": [
+      "Observar",
+      "Hipótesis",
+      "Experimento",
+      "Conclusiones"
+     ],
+     "sep": " → ",
+     "e": "Observar → Hipótesis → Experimento → Conclusiones"
+    },
+    {
+     "q": "Una posible respuesta a una pregunta científica es una…",
+     "a": "hipótesis",
+     "o": [
+      "conclusión",
+      "probeta"
+     ],
+     "e": "La hipótesis es lo que creemos que va a pasar. Luego el experimento dice si era cierta."
+    },
+    {
+     "q": "¿Qué instrumento sirve para ver los planetas?",
+     "a": "telescopio",
+     "o": [
+      "microscopio",
+      "termómetro"
+     ],
+     "e": "El telescopio sirve para ver objetos muy lejanos, como los planetas y las estrellas."
+    },
+    {
+     "q": "¿Qué instrumento mide la masa?",
+     "a": "balanza",
+     "o": [
+      "cronómetro",
+      "lupa"
+     ],
+     "e": "La balanza mide la masa, es decir, cuánto pesa algo."
+    },
+    {
+     "q": "¿Qué instrumento mide el tiempo con precisión?",
+     "a": "cronómetro",
+     "o": [
+      "balanza",
+      "probeta"
+     ],
+     "e": "El cronómetro mide el tiempo con mucha precisión, incluso décimas de segundo."
+    },
+    {
+     "q": "¿Qué instrumento mide el volumen de un líquido?",
+     "a": "probeta",
+     "o": [
+      "lupa",
+      "regla"
+     ],
+     "e": "La probeta es un tubo con marcas que mide el volumen de los líquidos."
+    },
+    {
+     "t": "match",
+     "q": "Une cada instrumento con lo que hace",
+     "p": [
+      [
+       "lupa",
+       "aumentar un poco"
+      ],
+      [
+       "microscopio",
+       "ver lo diminuto"
+      ],
+      [
+       "termómetro",
+       "medir temperatura"
+      ],
+      [
+       "telescopio",
+       "ver lo lejano"
+      ]
+     ],
+     "e": "La lupa aumenta un poco, el microscopio deja ver lo diminuto, el termómetro mide la temperatura y el telescopio deja ver lo lejano."
+    },
+    {
+     "t": "tf",
+     "q": "En un buen experimento se cambia una sola cosa cada vez.",
+     "a": true,
+     "e": "Verdadero. Si cambias una sola cosa, sabes qué ha causado el resultado."
+    },
+    {
+     "t": "tf",
+     "q": "Equivocarse en un experimento también sirve para aprender.",
+     "a": true,
+     "e": "Verdadero. Un error también nos da información y nos ayuda a mejorar el experimento."
+    },
+    {
+     "q": "Después de hacer el experimento hay que…",
+     "a": "anotar resultados y sacar conclusiones",
+     "o": [
+      "olvidarlo",
+      "cambiar la pregunta"
+     ],
+     "wide": true,
+     "e": "Hay que anotar lo que ha pasado y sacar conclusiones: ¿era cierta nuestra hipótesis?"
+    }
+   ],
+   "piece": "fosil-espacial",
+   "tras": "c4-sos-3"
+  },
+  {
+   "id": "c4-cie-2",
+   "zone": "cie",
+   "title": "Grandes inventos y científicas",
+   "emoji": "💡",
+   "reading": {
+    "kind": "ficha",
+    "title": "Ciencia que cambió el mundo",
+    "emoji": "📘",
+    "text": "Gracias a la ciencia tenemos vacunas, electricidad, internet o satélites.\nMarie Curie investigó la radiactividad y ganó dos premios Nobel.\nAda Lovelace escribió el primer programa de ordenador.\nMargarita Salas, científica española, descubrió cómo copiar el ADN de forma sencilla.\nEn Andalucía, el observatorio de Calar Alto (Almería) estudia las estrellas."
+   },
+   "items": [
+    {
+     "q": "¿Quién escribió el primer programa de ordenador?",
+     "a": "Ada Lovelace",
+     "o": [
+      "Marie Curie",
+      "Margarita Salas"
+     ],
+     "e": "Ada Lovelace escribió en el siglo XIX el primer programa para una máquina de calcular."
+    },
+    {
+     "q": "¿Quién ganó dos premios Nobel investigando la radiactividad?",
+     "a": "Marie Curie",
+     "o": [
+      "Ada Lovelace",
+      "Isaac Newton"
+     ],
+     "e": "Marie Curie investigó la radiactividad y ganó dos premios Nobel, de Física y de Química."
+    },
+    {
+     "q": "Margarita Salas era una científica…",
+     "a": "española",
+     "o": [
+      "francesa",
+      "japonesa"
+     ],
+     "e": "Margarita Salas fue una científica española que investigó el ADN de los virus."
+    },
+    {
+     "q": "¿Qué estudian en el observatorio de Calar Alto?",
+     "a": "las estrellas",
+     "o": [
+      "los peces",
+      "los volcanes"
+     ],
+     "e": "En el observatorio de Calar Alto hay grandes telescopios para estudiar las estrellas."
+    },
+    {
+     "q": "¿Qué invento protege de muchas enfermedades?",
+     "a": "las vacunas",
+     "o": [
+      "la televisión",
+      "el patinete"
+     ],
+     "e": "Las vacunas preparan al cuerpo para defenderse de muchas enfermedades."
+    },
+    {
+     "t": "tf",
+     "q": "Los satélites nos ayudan a predecir el tiempo.",
+     "a": true,
+     "e": "Verdadero. Los satélites hacen fotos de las nubes desde el espacio y así se prevé el tiempo."
+    },
+    {
+     "q": "Un invento que permite comunicarse con todo el mundo al instante es…",
+     "a": "internet",
+     "o": [
+      "la rueda",
+      "la brújula"
+     ],
+     "e": "Internet conecta ordenadores y móviles de todo el mundo al instante."
+    },
+    {
+     "t": "tf",
+     "q": "Las mujeres han hecho grandes descubrimientos científicos.",
+     "a": true,
+     "e": "Verdadero. Marie Curie, Ada Lovelace o Margarita Salas son algunos ejemplos."
+    },
+    {
+     "q": "¿En qué provincia está el observatorio de Calar Alto?",
+     "a": "Almería",
+     "o": [
+      "Sevilla",
+      "Cádiz"
+     ],
+     "e": "Calar Alto está en la sierra de los Filabres, en Almería, donde el cielo es muy limpio."
+    },
+    {
+     "q": "La bombilla eléctrica sirve para…",
+     "a": "dar luz",
+     "o": [
+      "medir el calor",
+      "volar"
+     ],
+     "e": "La bombilla transforma la electricidad en luz."
+    }
+   ],
+   "piece": "gota-cometa",
+   "tras": "c4-cie-1"
+  },
+  {
+   "id": "c4-cie-3",
+   "zone": "cie",
+   "title": "Proyectos y programación",
+   "emoji": "🤖",
+   "reading": {
+    "kind": "ficha",
+    "title": "De la idea al invento",
+    "emoji": "📘",
+    "text": "Un proyecto tiene fases: pensar el problema, diseñar, construir un prototipo, probarlo, mejorarlo y contarlo.\nUn prototipo es la primera versión de un invento.\nUn algoritmo es una lista de pasos en orden.\nUn programa es un algoritmo que entiende una máquina. Un bucle repite pasos. Una condición elige: si pasa esto, haz lo otro."
+   },
+   "items": [
+    {
+     "q": "¿Qué es un prototipo?",
+     "a": "la primera versión de un invento",
+     "o": [
+      "un robot famoso",
+      "un dibujo de un libro"
+     ],
+     "e": "Sirve para probar.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es un algoritmo?",
+     "a": "una lista de pasos en orden",
+     "o": [
+      "un número grande",
+      "un animal"
+     ],
+     "e": "Una receta es un algoritmo.",
+     "wide": true
+    },
+    {
+     "q": "El prototipo no funciona. ¿Qué haces?",
+     "a": "buscar el fallo y mejorarlo",
+     "o": [
+      "tirarlo",
+      "enfadarme"
+     ],
+     "e": "Equivocarse es parte del proyecto.",
+     "wide": true
+    },
+    {
+     "q": "«Repite 4 veces: avanza y gira.» ¿Qué es?",
+     "a": "un bucle",
+     "o": [
+      "una condición",
+      "un error"
+     ],
+     "e": "Repite los mismos pasos.",
+     "pic": "🔁"
+    },
+    {
+     "q": "«Si llueve, abre el paraguas.» ¿Qué es?",
+     "a": "una condición",
+     "o": [
+      "un bucle",
+      "un prototipo"
+     ],
+     "e": "Solo se hace si pasa algo.",
+     "pic": "☔"
+    },
+    {
+     "t": "num",
+     "q": "Un robot repite 5 veces «avanza 3 pasos». ¿Cuántos pasos da?",
+     "a": 15,
+     "e": "5 × 3 = 15.",
+     "long": true
+    },
+    {
+     "q": "Repite 4 veces: «avanza 2 y gira un cuarto de vuelta». ¿Qué dibuja el robot?",
+     "a": "un cuadrado",
+     "o": [
+      "un círculo",
+      "una línea"
+     ],
+     "e": "Cuatro lados iguales y cuatro esquinas.",
+     "wide": true
+    },
+    {
+     "q": "En un trabajo en grupo no os ponéis de acuerdo. ¿Qué hacéis?",
+     "a": "escuchar y votar",
+     "o": [
+      "gritar",
+      "que decida el más alto"
+     ],
+     "e": "Así se resuelven los desacuerdos.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena las fases de un proyecto",
+     "a": [
+      "Pienso el problema.",
+      "Diseño.",
+      "Construyo el prototipo.",
+      "Pruebo y mejoro."
+     ],
+     "e": "Primero pensar y al final probar y mejorar."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el algoritmo para enviar un cohete de agua",
+     "a": [
+      "Lleno la botella.",
+      "Pongo el tapón.",
+      "Meto aire.",
+      "¡Despega!"
+     ],
+     "e": "Si cambias el orden, no funciona."
+    },
+    {
+     "t": "tf",
+     "q": "Los robots siguen las instrucciones en orden.",
+     "a": true,
+     "e": "Por eso hay que escribirlas bien."
+    },
+    {
+     "t": "tf",
+     "q": "Un buen proyecto sale perfecto a la primera.",
+     "a": false,
+     "e": "Casi siempre hay que probar varias veces."
+    }
+   ],
+   "piece": "roca-lunar"
+  },
+  {
+   "id": "c4-cue-3",
+   "zone": "cue",
+   "title": "Salud y etapas de la vida",
+   "emoji": "💪",
+   "reading": {
+    "kind": "ficha",
+    "title": "Vida sana",
+    "emoji": "📘",
+    "text": "Las etapas de la vida son: infancia, adolescencia, edad adulta y vejez. Cada cuerpo cambia a su ritmo y todos merecen respeto.\nHábitos saludables: comer variado (dieta mediterránea), beber agua, hacer ejercicio, dormir unas 10 horas, lavarse las manos y los dientes y descansar de las pantallas.\nTambién es salud saber reconocer nuestras emociones y las de los demás."
+   },
+   "items": [
+    {
+     "q": "¿Qué etapa va después de la infancia?",
+     "a": "adolescencia",
+     "o": [
+      "vejez",
+      "edad adulta"
+     ],
+     "e": "Las etapas de la vida son infancia, adolescencia, edad adulta y vejez. Después de la infancia viene la adolescencia."
+    },
+    {
+     "t": "order",
+     "q": "Ordena las etapas de la vida",
+     "a": [
+      "infancia",
+      "adolescencia",
+      "edad adulta",
+      "vejez"
+     ],
+     "sep": " → ",
+     "e": "infancia → adolescencia → edad adulta → vejez"
+    },
+    {
+     "q": "¿Cuántas horas debería dormir un niño de 9 años, más o menos?",
+     "a": "10",
+     "o": [
+      "5",
+      "15"
+     ],
+     "e": "A los 9 años el cuerpo necesita dormir unas 10 horas para crecer y descansar bien."
+    },
+    {
+     "q": "¿Qué alimento conviene comer todos los días?",
+     "a": "fruta",
+     "o": [
+      "bollería",
+      "chucherías"
+     ],
+     "e": "La fruta tiene vitaminas, fibra y agua. Conviene comerla todos los días; la bollería y las chucherías, solo de vez en cuando."
+    },
+    {
+     "q": "La dieta típica de Andalucía, con aceite de oliva, verduras y pescado, es la…",
+     "a": "dieta mediterránea",
+     "o": [
+      "dieta rápida",
+      "dieta del desierto"
+     ],
+     "wide": true,
+     "e": "La dieta mediterránea usa aceite de oliva, verduras, fruta, legumbres y pescado. Es muy sana."
+    },
+    {
+     "t": "tf",
+     "q": "Lavarse las manos antes de comer ayuda a evitar enfermedades.",
+     "a": true,
+     "e": "Verdadero. Al lavarnos las manos quitamos los microbios que pueden ponernos enfermos."
+    },
+    {
+     "t": "tf",
+     "q": "Pasar muchas horas seguidas con pantallas es un hábito saludable.",
+     "a": false,
+     "e": "Falso. Pasar muchas horas con pantallas cansa la vista y nos quita tiempo de juego, ejercicio y descanso."
+    },
+    {
+     "q": "¿Qué bebida es la más sana para la sed?",
+     "a": "agua",
+     "o": [
+      "refresco",
+      "zumo con azúcar"
+     ],
+     "e": "El agua es la mejor bebida para la sed: hidrata y no tiene azúcar."
+    },
+    {
+     "q": "Si un compañero está triste, lo mejor es…",
+     "a": "preguntarle cómo está",
+     "o": [
+      "reírse de él",
+      "ignorarlo"
+     ],
+     "wide": true,
+     "e": "Preguntarle cómo está le ayuda a sentirse acompañado. Cuidar a los demás también es salud."
+    },
+    {
+     "t": "tf",
+     "q": "Todos los cuerpos son diferentes y merecen respeto.",
+     "a": true,
+     "e": "Verdadero. Cada cuerpo es distinto, y todas las personas merecen el mismo respeto."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es un hábito saludable?",
+     "g": [
+      [
+       "Saludable",
+       [
+        "beber agua",
+        "dormir 10 horas",
+        "hacer deporte",
+        "comer legumbres",
+        "contar lo que siento"
+       ]
+      ],
+      [
+       "Poco saludable",
+       [
+        "dormir muy poco",
+        "muchos refrescos",
+        "horas de pantalla",
+        "no moverse",
+        "saltarse el desayuno"
+       ]
+      ]
+     ],
+     "e": "Comer variado, moverse, dormir bien y descansar de las pantallas cuida la salud."
+    }
+   ],
+   "piece": "fosil-espacial",
+   "tras": "c4-cue-2"
+  },
+  {
+   "id": "c4-cue-4",
+   "zone": "cue",
+   "title": "Los nutrientes y la dieta",
+   "emoji": "🥗",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Qué nos da cada alimento?",
+    "emoji": "📘",
+    "text": "Hidratos de carbono: energía. Pan, arroz, pasta.\nProteínas: para crecer y reparar. Carne, pescado, huevos, legumbres.\nGrasas: energía de reserva. Aceite de oliva, frutos secos.\nVitaminas y minerales: para que todo funcione. Frutas y verduras.\nUna dieta equilibrada tiene de todo en su medida, y agua."
+   },
+   "items": [
+    {
+     "q": "¿Qué nutriente dan sobre todo el pan y la pasta?",
+     "a": "hidratos de carbono",
+     "o": [
+      "proteínas",
+      "vitaminas"
+     ],
+     "e": "Nos dan energía.",
+     "pic": "🍞",
+     "wide": true
+    },
+    {
+     "q": "¿Qué nutriente dan sobre todo el pescado y los huevos?",
+     "a": "proteínas",
+     "o": [
+      "hidratos de carbono",
+      "grasas"
+     ],
+     "e": "Sirven para crecer.",
+     "pic": "🐟",
+     "wide": true
+    },
+    {
+     "q": "¿Qué nos dan sobre todo las frutas y las verduras?",
+     "a": "vitaminas y minerales",
+     "o": [
+      "grasas",
+      "proteínas"
+     ],
+     "e": "Ayudan a que el cuerpo funcione.",
+     "pic": "🍊",
+     "wide": true
+    },
+    {
+     "q": "¿Qué nutriente da el aceite de oliva?",
+     "a": "grasas",
+     "o": [
+      "proteínas",
+      "hidratos de carbono"
+     ],
+     "e": "Son grasas saludables."
+    },
+    {
+     "q": "¿Qué debemos beber sobre todo?",
+     "a": "agua",
+     "o": [
+      "refrescos",
+      "zumo con azúcar"
+     ],
+     "e": "El cuerpo necesita agua cada día.",
+     "pic": "💧"
+    },
+    {
+     "q": "¿Cuál es el mejor desayuno?",
+     "a": "leche, pan con aceite y fruta",
+     "o": [
+      "bollos y refresco",
+      "nada"
+     ],
+     "e": "Da energía y varios nutrientes.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué comida hay que tomar solo de vez en cuando?",
+     "a": "golosinas",
+     "o": [
+      "verdura",
+      "legumbres"
+     ],
+     "e": "Tienen mucho azúcar.",
+     "pic": "🍬"
+    },
+    {
+     "q": "¿Cuántas frutas y verduras conviene tomar al día?",
+     "a": "unas 5 raciones",
+     "o": [
+      "ninguna",
+      "1 al mes"
+     ],
+     "e": "Cinco al día entre frutas y verduras.",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada nutriente con para qué sirve",
+     "p": [
+      [
+       "proteínas",
+       "crecer"
+      ],
+      [
+       "hidratos",
+       "energía rápida"
+      ],
+      [
+       "grasas",
+       "energía de reserva"
+      ],
+      [
+       "vitaminas",
+       "funcionar bien"
+      ]
+     ],
+     "e": "Necesitamos todos."
+    },
+    {
+     "t": "sort",
+     "q": "¿Cada día o de vez en cuando?",
+     "g": [
+      [
+       "Cada día",
+       [
+        "fruta",
+        "verdura",
+        "agua"
+       ]
+      ],
+      [
+       "De vez en cuando",
+       [
+        "pasteles",
+        "patatas de bolsa",
+        "refrescos"
+       ]
+      ]
+     ],
+     "e": "Lo de vez en cuando tiene mucho azúcar, sal o grasa."
+    },
+    {
+     "t": "tf",
+     "q": "Las lentejas tienen proteínas.",
+     "a": true,
+     "e": "Las legumbres tienen muchas proteínas."
+    },
+    {
+     "t": "tf",
+     "q": "Una dieta sana es comer siempre lo mismo.",
+     "a": false,
+     "e": "Hay que comer variado."
+    }
+   ],
+   "piece": "probeta-brillante"
+  },
+  {
+   "id": "c4-cue-5",
+   "zone": "cue",
+   "title": "Salud, enfermedad y emociones",
+   "emoji": "🩺",
+   "reading": {
+    "kind": "ficha",
+    "title": "Estar bien por fuera y por dentro",
+    "emoji": "📘",
+    "text": "La salud es estar bien del cuerpo, de la mente y con los demás.\nAlgunas enfermedades se contagian, como la gripe. Otras no, como la diabetes.\nPara prevenirlas: lavarse las manos, vacunarse, dormir, moverse y comer bien.\nHablar de lo que sentimos también es cuidarse."
+   },
+   "items": [
+    {
+     "q": "¿Qué enfermedad se contagia?",
+     "a": "la gripe",
+     "o": [
+      "una alergia",
+      "la diabetes"
+     ],
+     "e": "Pasa de una persona a otra.",
+     "pic": "🤧"
+    },
+    {
+     "q": "Vas a estornudar. ¿Dónde lo haces?",
+     "a": "en el codo o en un pañuelo",
+     "o": [
+      "en la mano",
+      "al aire"
+     ],
+     "e": "Así no contagias.",
+     "wide": true
+    },
+    {
+     "q": "¿Para qué sirven las vacunas?",
+     "a": "para no enfermar",
+     "o": [
+      "para crecer más",
+      "para dormir"
+     ],
+     "e": "Preparan al cuerpo para defenderse.",
+     "pic": "💉"
+    },
+    {
+     "q": "¿Cuántas horas conviene dormir a tu edad?",
+     "a": "unas 10",
+     "o": [
+      "4",
+      "16"
+     ],
+     "e": "Dormir ayuda a crecer y a aprender.",
+     "pic": "😴"
+    },
+    {
+     "q": "Estás muy triste desde hace días. ¿Qué te ayuda?",
+     "a": "hablar con alguien de confianza",
+     "o": [
+      "guardarlo en secreto",
+      "no comer"
+     ],
+     "e": "Contarlo es el primer paso para estar mejor.",
+     "wide": true
+    },
+    {
+     "q": "Estás enfadado. ¿Qué es mejor?",
+     "a": "respirar y contar hasta diez",
+     "o": [
+      "gritar",
+      "romper algo"
+     ],
+     "e": "Al calmarnos pensamos mejor.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuándo hay que lavarse las manos?",
+     "a": "antes de comer",
+     "o": [
+      "solo los lunes",
+      "nunca"
+     ],
+     "e": "Y después de ir al baño.",
+     "pic": "🧼"
+    },
+    {
+     "q": "Encuentras una botella sin etiqueta. ¿Qué haces?",
+     "a": "no tocarla y avisar",
+     "o": [
+      "probarla",
+      "olerla de cerca"
+     ],
+     "e": "Puede ser peligrosa.",
+     "wide": true
+    },
+    {
+     "q": "¿A qué número llamas en una emergencia?",
+     "a": "112",
+     "o": [
+      "010",
+      "123"
+     ],
+     "e": "Es el teléfono de emergencias en toda Europa.",
+     "pic": "🚑"
+    },
+    {
+     "t": "sort",
+     "q": "¿Cuida la salud o es un riesgo?",
+     "g": [
+      [
+       "La cuida",
+       [
+        "hacer deporte",
+        "llevar casco",
+        "ponerse crema solar"
+       ]
+      ],
+      [
+       "Es un riesgo",
+       [
+        "fumar",
+        "no beber agua",
+        "cruzar sin mirar"
+       ]
+      ]
+     ],
+     "e": "Muchos accidentes se pueden evitar."
+    },
+    {
+     "t": "tf",
+     "q": "Hay que tomar medicinas solo si las da un adulto o un médico.",
+     "a": true,
+     "e": "Tomarlas por tu cuenta es peligroso.",
+     "pic": "💊"
+    },
+    {
+     "t": "tf",
+     "q": "La salud es solo no tener fiebre.",
+     "a": false,
+     "e": "También es sentirse bien por dentro y con los demás."
+    }
+   ],
+   "piece": "iman-polar"
+  },
   {
    "id": "c4-cue-1",
    "zone": "cue",
@@ -194,7 +963,9 @@
      ],
      "e": "El digestivo transforma los alimentos, el respiratorio toma el oxígeno y el circulatorio lo reparte."
     }
-   ]
+   ],
+   "piece": "semilla-galactica",
+   "tras": ""
   },
   {
    "id": "c4-cue-2",
@@ -309,134 +1080,9 @@
      ],
      "e": "El codo y la rodilla son articulaciones: uniones entre huesos que se pueden doblar."
     }
-   ]
-  },
-  {
-   "id": "c4-cue-3",
-   "zone": "cue",
-   "title": "Salud y etapas de la vida",
-   "emoji": "💪",
-   "reading": {
-    "kind": "ficha",
-    "title": "Vida sana",
-    "emoji": "📘",
-    "text": "Las etapas de la vida son: infancia, adolescencia, edad adulta y vejez. Cada cuerpo cambia a su ritmo y todos merecen respeto.\nHábitos saludables: comer variado (dieta mediterránea), beber agua, hacer ejercicio, dormir unas 10 horas, lavarse las manos y los dientes y descansar de las pantallas.\nTambién es salud saber reconocer nuestras emociones y las de los demás."
-   },
-   "items": [
-    {
-     "q": "¿Qué etapa va después de la infancia?",
-     "a": "adolescencia",
-     "o": [
-      "vejez",
-      "edad adulta"
-     ],
-     "e": "Las etapas de la vida son infancia, adolescencia, edad adulta y vejez. Después de la infancia viene la adolescencia."
-    },
-    {
-     "t": "order",
-     "q": "Ordena las etapas de la vida",
-     "a": [
-      "infancia",
-      "adolescencia",
-      "edad adulta",
-      "vejez"
-     ],
-     "sep": " → ",
-     "e": "infancia → adolescencia → edad adulta → vejez"
-    },
-    {
-     "q": "¿Cuántas horas debería dormir un niño de 9 años, más o menos?",
-     "a": "10",
-     "o": [
-      "5",
-      "15"
-     ],
-     "e": "A los 9 años el cuerpo necesita dormir unas 10 horas para crecer y descansar bien."
-    },
-    {
-     "q": "¿Qué alimento conviene comer todos los días?",
-     "a": "fruta",
-     "o": [
-      "bollería",
-      "chucherías"
-     ],
-     "e": "La fruta tiene vitaminas, fibra y agua. Conviene comerla todos los días; la bollería y las chucherías, solo de vez en cuando."
-    },
-    {
-     "q": "La dieta típica de Andalucía, con aceite de oliva, verduras y pescado, es la…",
-     "a": "dieta mediterránea",
-     "o": [
-      "dieta rápida",
-      "dieta del desierto"
-     ],
-     "wide": true,
-     "e": "La dieta mediterránea usa aceite de oliva, verduras, fruta, legumbres y pescado. Es muy sana."
-    },
-    {
-     "t": "tf",
-     "q": "Lavarse las manos antes de comer ayuda a evitar enfermedades.",
-     "a": true,
-     "e": "Verdadero. Al lavarnos las manos quitamos los microbios que pueden ponernos enfermos."
-    },
-    {
-     "t": "tf",
-     "q": "Pasar muchas horas seguidas con pantallas es un hábito saludable.",
-     "a": false,
-     "e": "Falso. Pasar muchas horas con pantallas cansa la vista y nos quita tiempo de juego, ejercicio y descanso."
-    },
-    {
-     "q": "¿Qué bebida es la más sana para la sed?",
-     "a": "agua",
-     "o": [
-      "refresco",
-      "zumo con azúcar"
-     ],
-     "e": "El agua es la mejor bebida para la sed: hidrata y no tiene azúcar."
-    },
-    {
-     "q": "Si un compañero está triste, lo mejor es…",
-     "a": "preguntarle cómo está",
-     "o": [
-      "reírse de él",
-      "ignorarlo"
-     ],
-     "wide": true,
-     "e": "Preguntarle cómo está le ayuda a sentirse acompañado. Cuidar a los demás también es salud."
-    },
-    {
-     "t": "tf",
-     "q": "Todos los cuerpos son diferentes y merecen respeto.",
-     "a": true,
-     "e": "Verdadero. Cada cuerpo es distinto, y todas las personas merecen el mismo respeto."
-    },
-    {
-     "t": "sort",
-     "q": "¿Es un hábito saludable?",
-     "g": [
-      [
-       "Saludable",
-       [
-        "beber agua",
-        "dormir 10 horas",
-        "hacer deporte",
-        "comer legumbres",
-        "contar lo que siento"
-       ]
-      ],
-      [
-       "Poco saludable",
-       [
-        "dormir muy poco",
-        "muchos refrescos",
-        "horas de pantalla",
-        "no moverse",
-        "saltarse el desayuno"
-       ]
-      ]
-     ],
-     "e": "Comer variado, moverse, dormir bien y descansar de las pantallas cuida la salud."
-    }
-   ]
+   ],
+   "piece": "flor-marte",
+   "tras": "c4-cue-1"
   },
   {
    "id": "c4-ser-1",
@@ -583,7 +1229,9 @@
      ],
      "e": "Las setas, los mohos y las levaduras no son plantas: son hongos."
     }
-   ]
+   ],
+   "piece": "gota-cometa",
+   "tras": "c4-cue-3"
   },
   {
    "id": "c4-ser-2",
@@ -732,7 +1380,9 @@
      ],
      "e": "Los mamíferos maman, los reptiles tienen escamas y respiran por pulmones, y los anfibios tienen la piel húmeda."
     }
-   ]
+   ],
+   "piece": "roca-lunar",
+   "tras": "c4-ser-1"
   },
   {
    "id": "c4-ser-3",
@@ -878,7 +1528,9 @@
      ],
      "e": "Los insectos tienen 6 patas, los arácnidos 8 y los moluscos tienen el cuerpo blando."
     }
-   ]
+   ],
+   "piece": "probeta-brillante",
+   "tras": "c4-ser-2"
   },
   {
    "id": "c4-ser-4",
@@ -1021,7 +1673,9 @@
      ],
      "e": "Los herbívoros comen plantas, los carnívoros comen otros animales y los omnívoros, de todo."
     }
-   ]
+   ],
+   "piece": "iman-polar",
+   "tras": "c4-ser-3"
   },
   {
    "id": "c4-ser-5",
@@ -1123,7 +1777,9 @@
      ],
      "e": "El tallo sostiene la planta y por dentro lleva la savia, desde la raíz hasta las hojas."
     }
-   ]
+   ],
+   "piece": "panel-solar",
+   "tras": "c4-ser-4"
   },
   {
    "id": "c4-eco-1",
@@ -1267,7 +1923,9 @@
      ],
      "e": "Los factores bióticos son los seres vivos. Los abióticos son el medio: agua, luz, suelo…"
     }
-   ]
+   ],
+   "piece": "huevo-alien",
+   "tras": "c4-ser-5"
   },
   {
    "id": "c4-eco-2",
@@ -1406,112 +2064,111 @@
      ],
      "e": "Las plantas producen su alimento, los animales consumen y los hongos y bacterias descomponen los restos."
     }
-   ]
+   ],
+   "piece": "hoja-plata",
+   "tras": "c4-eco-1"
   },
   {
-   "id": "c4-eco-3",
+   "id": "c4-sos-3",
    "zone": "eco",
-   "title": "El ciclo del agua",
-   "emoji": "💧",
+   "title": "Cuidar la naturaleza",
+   "emoji": "🦜",
    "reading": {
     "kind": "ficha",
-    "title": "El ciclo del agua",
+    "title": "Proteger el planeta",
     "emoji": "📘",
-    "text": "El agua del planeta siempre está en movimiento:\n1. Evaporación: el sol calienta el agua de mares y ríos y se convierte en vapor.\n2. Condensación: el vapor se enfría y forma las nubes.\n3. Precipitación: el agua cae como lluvia, nieve o granizo.\n4. El agua vuelve a ríos, mares y acuíferos (infiltración y escorrentía).\nEl agua es un recurso escaso en Andalucía: hay que ahorrarla."
+    "text": "Las personas usamos los recursos naturales (agua, madera, suelo), pero debemos hacerlo sin destruirlos.\nAmenazas: contaminación, incendios, caza ilegal, basura en el mar, construcción descontrolada.\nAndalucía tiene muchos espacios protegidos: parques nacionales de Doñana y Sierra Nevada, y parques naturales como Cazorla, Grazalema o Cabo de Gata.\nTambién hay que tratar bien a los animales: el maltrato animal es un delito."
    },
    "items": [
     {
-     "t": "order",
-     "q": "Ordena el ciclo del agua",
-     "a": [
-      "evaporación",
-      "condensación",
-      "precipitación"
+     "q": "¿Qué parque nacional andaluz está en Huelva y Sevilla?",
+     "a": "Doñana",
+     "o": [
+      "Sierra Nevada",
+      "Picos de Europa"
      ],
-     "sep": " → ",
-     "e": "evaporación → condensación → precipitación"
+     "e": "Doñana es un parque nacional entre Huelva, Sevilla y Cádiz, famoso por sus marismas y sus aves."
     },
     {
-     "q": "¿Cómo se llama el paso del agua líquida a vapor?",
-     "a": "evaporación",
+     "q": "¿Qué parque natural está en Jaén?",
+     "a": "Cazorla",
      "o": [
-      "condensación",
-      "solidificación"
+      "Cabo de Gata",
+      "Doñana"
      ],
-     "e": "La evaporación es el paso de líquido a vapor, como cuando el Sol calienta el mar."
+     "e": "El parque natural de Cazorla, Segura y Las Villas está en Jaén. Allí nace el Guadalquivir."
     },
     {
-     "q": "¿Qué se forma cuando el vapor se enfría en el cielo?",
-     "a": "nubes",
+     "q": "El parque natural de Cabo de Gata está en…",
+     "a": "Almería",
      "o": [
-      "ríos",
-      "piedras"
+      "Córdoba",
+      "Huelva"
      ],
-     "e": "El vapor de agua se enfría al subir, se condensa en gotitas y forma las nubes."
+     "e": "Cabo de Gata está en Almería, con volcanes antiguos y playas vírgenes."
     },
     {
-     "q": "La lluvia, la nieve y el granizo son formas de…",
-     "a": "precipitación",
+     "q": "Si vas al campo, debes…",
+     "a": "llevarte tu basura",
      "o": [
-      "evaporación",
-      "condensación"
+      "hacer fuego",
+      "arrancar flores"
      ],
-     "e": "Cuando el agua cae de las nubes en forma de lluvia, nieve o granizo hablamos de precipitación."
-    },
-    {
-     "q": "¿Qué da la energía para que el agua se evapore?",
-     "a": "el Sol",
-     "o": [
-      "el viento",
-      "la Luna"
-     ],
-     "e": "El calor del Sol calienta el agua de mares, ríos y lagos y hace que se evapore."
+     "e": "Hay que llevarse la basura para no ensuciar ni dañar a los animales. Hacer fuego puede provocar incendios."
     },
     {
      "t": "tf",
-     "q": "El agua del planeta se gasta y desaparece para siempre.",
-     "a": false,
-     "e": "Se recicla en el ciclo, pero el agua dulce limpia es escasa."
+     "q": "Los plásticos en el mar dañan a tortugas y peces.",
+     "a": true,
+     "e": "Verdadero. Las tortugas confunden las bolsas con medusas y se las comen."
     },
     {
-     "q": "¿Qué gesto ahorra agua?",
-     "a": "ducharse en vez de bañarse",
+     "t": "tf",
+     "q": "Abandonar a una mascota está bien si ya no la quieres.",
+     "a": false,
+     "e": "Abandonar o maltratar animales está prohibido."
+    },
+    {
+     "q": "¿Qué es un espacio protegido?",
+     "a": "un lugar donde se cuida especialmente la naturaleza",
      "o": [
-      "dejar el grifo abierto",
-      "regar a mediodía"
+      "un parque de atracciones",
+      "un aparcamiento"
      ],
      "wide": true,
-     "e": "En una ducha corta se gasta mucha menos agua que llenando la bañera."
+     "e": "Un espacio protegido es un lugar con normas especiales para cuidar su naturaleza, como un parque natural."
     },
     {
-     "q": "El agua que se filtra bajo tierra forma…",
-     "a": "acuíferos",
+     "q": "Una amenaza para los bosques en verano es…",
+     "a": "los incendios",
      "o": [
-      "volcanes",
-      "nubes"
+      "la nieve",
+      "las mariposas"
      ],
-     "e": "Los acuíferos son depósitos de agua bajo tierra que se forman cuando el agua se filtra."
+     "e": "En verano, con el calor y la sequía, los incendios son la gran amenaza de los bosques."
+    },
+    {
+     "q": "¿Qué animal en peligro se protege en Andalucía?",
+     "a": "el lince ibérico",
+     "o": [
+      "la gallina",
+      "el gato doméstico"
+     ],
+     "e": "El lince ibérico estuvo a punto de desaparecer. Hoy se protege en Doñana, Sierra Morena y otras zonas."
     },
     {
      "t": "tf",
-     "q": "La mayor parte del agua del planeta es salada.",
+     "q": "Podemos usar los recursos naturales, pero sin agotarlos.",
      "a": true,
-     "e": "Verdadero. Casi toda el agua de la Tierra está en los mares y océanos, que son salados."
-    },
-    {
-     "q": "¿Qué río andaluz recoge agua de muchas provincias?",
-     "a": "Guadalquivir",
-     "o": [
-      "Ebro",
-      "Duero"
-     ],
-     "e": "El Guadalquivir nace en Jaén, pasa por Córdoba y Sevilla y desemboca entre Huelva y Cádiz."
+     "e": "Verdadero. Podemos usar agua, madera o pesca, pero dejando que se recuperen."
     }
-   ]
+   ],
+   "piece": "roca-lunar",
+   "tras": "c4-sos-2"
   },
   {
    "id": "c4-eco-4",
-   "zone": "eco",
+   "zone": "sos",
    "title": "Relieve y rocas",
    "emoji": "⛰️",
    "reading": {
@@ -1649,535 +2306,112 @@
      ],
      "e": "En la costa hay playas, cabos y golfos. En el interior, valles, mesetas y cordilleras."
     }
-   ]
+   ],
+   "piece": "planeta-verde",
+   "tras": "c4-eco-3"
   },
   {
-   "id": "c4-mat-1",
-   "zone": "mat",
-   "title": "Estados de la materia y el calor",
-   "emoji": "🧊",
+   "id": "c4-eco-3",
+   "zone": "sos",
+   "title": "El ciclo del agua",
+   "emoji": "💧",
    "reading": {
     "kind": "ficha",
-    "title": "Estados y cambios",
+    "title": "El ciclo del agua",
     "emoji": "📘",
-    "text": "La materia puede estar en estado sólido, líquido o gaseoso.\nCon calor: fusión (sólido → líquido) y evaporación (líquido → gas).\nAl enfriar: condensación (gas → líquido) y solidificación (líquido → sólido).\nLa temperatura se mide con el termómetro.\nConductores: dejan pasar bien el calor (metales). Aislantes: lo dejan pasar mal (madera, lana, plástico)."
+    "text": "El agua del planeta siempre está en movimiento:\n1. Evaporación: el sol calienta el agua de mares y ríos y se convierte en vapor.\n2. Condensación: el vapor se enfría y forma las nubes.\n3. Precipitación: el agua cae como lluvia, nieve o granizo.\n4. El agua vuelve a ríos, mares y acuíferos (infiltración y escorrentía).\nEl agua es un recurso escaso en Andalucía: hay que ahorrarla."
    },
    "items": [
     {
-     "q": "El hielo es agua en estado…",
-     "a": "sólido",
-     "o": [
-      "líquido",
-      "gaseoso"
+     "t": "order",
+     "q": "Ordena el ciclo del agua",
+     "a": [
+      "evaporación",
+      "condensación",
+      "precipitación"
      ],
-     "e": "El hielo es agua en estado sólido: tiene forma fija y no se derrama."
+     "sep": " → ",
+     "e": "evaporación → condensación → precipitación"
     },
     {
-     "q": "¿Cómo se llama el paso de sólido a líquido?",
-     "a": "fusión",
+     "q": "¿Cómo se llama el paso del agua líquida a vapor?",
+     "a": "evaporación",
+     "o": [
+      "condensación",
+      "solidificación"
+     ],
+     "e": "La evaporación es el paso de líquido a vapor, como cuando el Sol calienta el mar."
+    },
+    {
+     "q": "¿Qué se forma cuando el vapor se enfría en el cielo?",
+     "a": "nubes",
+     "o": [
+      "ríos",
+      "piedras"
+     ],
+     "e": "El vapor de agua se enfría al subir, se condensa en gotitas y forma las nubes."
+    },
+    {
+     "q": "La lluvia, la nieve y el granizo son formas de…",
+     "a": "precipitación",
      "o": [
       "evaporación",
       "condensación"
      ],
-     "e": "La fusión es el paso de sólido a líquido, como cuando el hielo se derrite."
+     "e": "Cuando el agua cae de las nubes en forma de lluvia, nieve o granizo hablamos de precipitación."
     },
     {
-     "q": "¿Cómo se llama el paso de líquido a sólido?",
-     "a": "solidificación",
+     "q": "¿Qué da la energía para que el agua se evapore?",
+     "a": "el Sol",
      "o": [
-      "fusión",
-      "evaporación"
+      "el viento",
+      "la Luna"
      ],
-     "e": "La solidificación es el paso de líquido a sólido, como cuando el agua se congela."
-    },
-    {
-     "q": "¿Con qué instrumento se mide la temperatura?",
-     "a": "termómetro",
-     "o": [
-      "balanza",
-      "regla"
-     ],
-     "e": "El termómetro mide la temperatura. La balanza mide la masa y la regla, la longitud."
-    },
-    {
-     "q": "¿Qué material es buen conductor del calor?",
-     "a": "metal",
-     "o": [
-      "madera",
-      "lana"
-     ],
-     "e": "Los metales dejan pasar bien el calor: son buenos conductores. La madera y la lana son aislantes."
-    },
-    {
-     "q": "¿Por qué las sartenes tienen el mango de plástico o madera?",
-     "a": "porque son aislantes",
-     "o": [
-      "porque pesan menos",
-      "porque son bonitos"
-     ],
-     "wide": true,
-     "e": "El plástico y la madera son aislantes: no dejan pasar el calor y así no nos quemamos al coger la sartén."
-    },
-    {
-     "q": "El vapor que sale de la olla es agua en estado…",
-     "a": "gaseoso",
-     "o": [
-      "sólido",
-      "líquido"
-     ],
-     "e": "El vapor es agua en estado gaseoso: no tiene forma y se reparte por el aire."
-    },
-    {
-     "t": "match",
-     "q": "Une cada cambio con su nombre",
-     "p": [
-      [
-       "hielo → agua",
-       "fusión"
-      ],
-      [
-       "agua → vapor",
-       "evaporación"
-      ],
-      [
-       "vapor → agua",
-       "condensación"
-      ],
-      [
-       "agua → hielo",
-       "solidificación"
-      ]
-     ],
-     "e": "Hielo a agua es fusión, agua a vapor es evaporación, vapor a agua es condensación y agua a hielo es solidificación."
+     "e": "El calor del Sol calienta el agua de mares, ríos y lagos y hace que se evapore."
     },
     {
      "t": "tf",
-     "q": "Un abrigo de lana es un buen aislante.",
-     "a": true,
-     "e": "Verdadero. La lana es aislante: no deja que se escape el calor de nuestro cuerpo."
-    },
-    {
-     "q": "Las gotas que aparecen en un vaso frío son por…",
-     "a": "condensación",
-     "o": [
-      "fusión",
-      "evaporación"
-     ],
-     "e": "El vapor de agua del aire se enfría al tocar el vaso frío y se convierte en gotitas: es condensación."
-    },
-    {
-     "t": "sort",
-     "q": "¿Conductor o aislante del calor?",
-     "g": [
-      [
-       "Conductor",
-       [
-        "cuchara de acero",
-        "olla de aluminio",
-        "cable de cobre",
-        "sartén de hierro"
-       ]
-      ],
-      [
-       "Aislante",
-       [
-        "cuchara de madera",
-        "jersey de lana",
-        "tapón de corcho",
-        "mango de plástico"
-       ]
-      ]
-     ],
-     "e": "Los metales dejan pasar bien el calor. La madera, el plástico, la lana o el corcho lo dejan pasar mal."
-    }
-   ]
-  },
-  {
-   "id": "c4-mat-2",
-   "zone": "mat",
-   "title": "Cambios y mezclas",
-   "emoji": "🥣",
-   "reading": {
-    "kind": "ficha",
-    "title": "Cambios y mezclas",
-    "emoji": "📘",
-    "text": "Cambios reversibles: se puede volver atrás (derretir hielo, disolver azúcar).\nCambios irreversibles: no se puede volver atrás (quemar papel, cocinar un huevo, oxidar un clavo).\nUna mezcla une varias sustancias. Heterogénea: se distinguen sus partes (arena y piedras). Homogénea: no se distinguen (agua con sal).\nPara separar: tamizar, filtrar, decantar, evaporar, usar un imán."
-   },
-   "items": [
-    {
-     "q": "Quemar un papel es un cambio…",
-     "a": "irreversible",
-     "o": [
-      "reversible",
-      "de estado"
-     ],
-     "e": "El papel quemado se convierte en ceniza y humo y no puede volver a ser papel: es irreversible."
-    },
-    {
-     "q": "Congelar agua es un cambio…",
-     "a": "reversible",
-     "o": [
-      "irreversible",
-      "químico"
-     ],
-     "e": "El hielo puede volver a ser agua líquida si se calienta, así que congelar es reversible."
-    },
-    {
-     "q": "Freír un huevo es un cambio…",
-     "a": "irreversible",
-     "o": [
-      "reversible",
-      "de mezcla"
-     ],
-     "e": "Un huevo frito no puede volver a ser crudo: es un cambio irreversible."
-    },
-    {
-     "q": "El agua con sal es una mezcla…",
-     "a": "homogénea",
-     "o": [
-      "heterogénea",
-      "sólida"
-     ],
-     "e": "En el agua con sal no se distinguen sus componentes a simple vista: es una mezcla homogénea."
-    },
-    {
-     "q": "Una ensalada es una mezcla…",
-     "a": "heterogénea",
-     "o": [
-      "homogénea",
-      "gaseosa"
-     ],
-     "e": "En una ensalada se ven y se pueden separar sus ingredientes: es una mezcla heterogénea."
-    },
-    {
-     "q": "¿Cómo separas la sal del agua?",
-     "a": "evaporando el agua",
-     "o": [
-      "con un imán",
-      "con un colador"
-     ],
-     "wide": true,
-     "e": "Si calientas el agua salada, el agua se evapora y la sal se queda en el fondo."
-    },
-    {
-     "q": "¿Cómo separas clavos de hierro mezclados con arena?",
-     "a": "con un imán",
-     "o": [
-      "evaporando",
-      "con agua"
-     ],
-     "e": "El imán atrae el hierro de los clavos y no la arena, así que los separa."
-    },
-    {
-     "q": "¿Cómo separas piedras de la arena?",
-     "a": "con un tamiz",
-     "o": [
-      "con un imán",
-      "evaporando"
-     ],
-     "e": "El tamiz es un colador: deja pasar la arena fina y retiene las piedras."
-    },
-    {
-     "t": "tf",
-     "q": "La oxidación de un clavo es un cambio irreversible.",
-     "a": true,
-     "e": "Verdadero. El óxido es una sustancia nueva y el clavo no vuelve a ser como antes."
-    },
-    {
-     "q": "En las salinas de Cádiz se obtiene sal por…",
-     "a": "evaporación del agua del mar",
-     "o": [
-      "filtración",
-      "con imanes"
-     ],
-     "wide": true,
-     "e": "En las salinas se deja el agua del mar al sol. El agua se evapora y queda la sal."
-    },
-    {
-     "t": "sort",
-     "q": "¿Se puede volver atrás?",
-     "g": [
-      [
-       "Reversible",
-       [
-        "derretir hielo",
-        "doblar una tela",
-        "disolver azúcar",
-        "congelar agua"
-       ]
-      ],
-      [
-       "Irreversible",
-       [
-        "quemar papel",
-        "cocinar un huevo",
-        "oxidarse un clavo",
-        "hacer un bizcocho"
-       ]
-      ]
-     ],
-     "e": "En los cambios reversibles se recupera lo que había. En los irreversibles se forma algo distinto."
-    }
-   ]
-  },
-  {
-   "id": "c4-mat-3",
-   "zone": "mat",
-   "title": "Fuerzas y máquinas",
-   "emoji": "⚙️",
-   "reading": {
-    "kind": "ficha",
-    "title": "Fuerzas y máquinas",
-    "emoji": "📘",
-    "text": "Una fuerza puede mover un objeto, pararlo, cambiar su dirección o deformarlo.\nFuerzas de contacto: empujar, tirar, rozar. Fuerzas a distancia: la gravedad (atrae hacia la Tierra) y el magnetismo (imanes).\nLas máquinas nos ayudan a hacer menos esfuerzo. Simples: palanca, rampa (plano inclinado), polea, rueda. Compuestas: unen varias simples (bicicleta)."
-   },
-   "items": [
-    {
-     "q": "¿Qué fuerza hace que las cosas caigan al suelo?",
-     "a": "la gravedad",
-     "o": [
-      "el magnetismo",
-      "el rozamiento"
-     ],
-     "e": "La gravedad es la fuerza con la que la Tierra atrae todas las cosas hacia el suelo."
-    },
-    {
-     "q": "Un imán atrae objetos de…",
-     "a": "hierro",
-     "o": [
-      "madera",
-      "plástico"
-     ],
-     "e": "Los imanes atraen objetos de hierro y de algunos otros metales, pero no la madera ni el plástico."
-    },
-    {
-     "q": "Un balancín es un ejemplo de…",
-     "a": "palanca",
-     "o": [
-      "polea",
-      "rampa"
-     ],
-     "e": "El balancín es una palanca: una barra que gira sobre un punto de apoyo."
-    },
-    {
-     "q": "Para subir un peso a un camión es más fácil usar una…",
-     "a": "rampa",
-     "o": [
-      "rueda sola",
-      "palanca rota"
-     ],
-     "e": "La rampa es un plano inclinado: subir el peso poco a poco cuesta menos esfuerzo."
-    },
-    {
-     "q": "La bicicleta es una máquina…",
-     "a": "compuesta",
-     "o": [
-      "simple",
-      "eléctrica"
-     ],
-     "e": "La bicicleta junta varias máquinas simples: ruedas, palancas (pedales y frenos) y engranajes. Es una máquina compuesta."
-    },
-    {
-     "q": "¿Qué máquina simple usa un pozo para subir el cubo?",
-     "a": "polea",
-     "o": [
-      "palanca",
-      "cuña"
-     ],
-     "e": "La polea es una rueda con una cuerda. Facilita subir el cubo del pozo."
-    },
-    {
-     "t": "tf",
-     "q": "La gravedad es una fuerza a distancia.",
-     "a": true,
-     "e": "Verdadero. La gravedad actúa sin tocar los objetos, como la fuerza de los imanes."
-    },
-    {
-     "q": "Si aprietas una pelota de plastilina, la fuerza la…",
-     "a": "deforma",
-     "o": [
-      "congela",
-      "evapora"
-     ],
-     "e": "Al apretar la plastilina, la fuerza cambia su forma: la deforma."
-    },
-    {
-     "q": "Empujar un carrito es una fuerza de…",
-     "a": "contacto",
-     "o": [
-      "distancia",
-      "magnetismo"
-     ],
-     "e": "Para empujar el carrito hay que tocarlo, así que es una fuerza de contacto."
-    },
-    {
-     "t": "tf",
-     "q": "En el espacio, lejos de los planetas, los astronautas flotan porque casi no notan la gravedad.",
-     "a": true,
-     "e": "Verdadero. Lejos de los planetas la gravedad es muy débil y los astronautas flotan."
-    },
-    {
-     "t": "sort",
-     "q": "¿Máquina simple o compuesta?",
-     "g": [
-      [
-       "Simple",
-       [
-        "palanca",
-        "rampa",
-        "polea",
-        "rueda"
-       ]
-      ],
-      [
-       "Compuesta",
-       [
-        "🚲 bicicleta",
-        "lavadora",
-        "🚗 coche",
-        "grúa"
-       ]
-      ]
-     ],
-     "e": "Las máquinas simples tienen muy pocas piezas. Las compuestas unen varias máquinas simples."
-    }
-   ]
-  },
-  {
-   "id": "c4-mat-4",
-   "zone": "mat",
-   "title": "La energía",
-   "emoji": "⚡",
-   "reading": {
-    "kind": "ficha",
-    "title": "La energía",
-    "emoji": "📘",
-    "text": "La energía permite que las cosas funcionen, se muevan o den luz y calor.\nRenovables (no se agotan): solar, eólica (viento), hidráulica (agua), biomasa.\nNo renovables (se agotan y contaminan más): petróleo, carbón, gas.\nAndalucía tiene muchas centrales solares, como las de Sanlúcar la Mayor (Sevilla), y parques eólicos en Tarifa (Cádiz)."
-   },
-   "items": [
-    {
-     "q": "¿Cuál es una energía renovable?",
-     "a": "solar",
-     "o": [
-      "petróleo",
-      "carbón"
-     ],
-     "e": "La energía solar es renovable porque el Sol no se agota. El petróleo y el carbón sí se acaban."
-    },
-    {
-     "q": "La energía del viento se llama…",
-     "a": "eólica",
-     "o": [
-      "solar",
-      "hidráulica"
-     ],
-     "e": "La energía eólica viene del viento. La mueven los molinos o aerogeneradores."
-    },
-    {
-     "q": "¿Qué energía se obtiene del agua de los embalses?",
-     "a": "hidráulica",
-     "o": [
-      "eólica",
-      "nuclear"
-     ],
-     "e": "La energía hidráulica aprovecha la fuerza del agua al caer desde un embalse."
-    },
-    {
-     "q": "¿Por qué es bueno usar energías renovables?",
-     "a": "no se agotan y contaminan menos",
-     "o": [
-      "son más ruidosas",
-      "solo funcionan de noche"
-     ],
-     "wide": true,
-     "e": "Las energías renovables no se agotan y contaminan mucho menos que el petróleo o el carbón."
-    },
-    {
-     "q": "Tarifa es famosa por sus…",
-     "a": "molinos de viento (parques eólicos)",
-     "o": [
-      "minas de carbón",
-      "pozos de petróleo"
-     ],
-     "wide": true,
-     "e": "En Tarifa sopla mucho viento, por eso hay muchos parques eólicos."
-    },
-    {
-     "t": "tf",
-     "q": "El petróleo es una energía renovable.",
+     "q": "El agua del planeta se gasta y desaparece para siempre.",
      "a": false,
-     "e": "Se agota y contamina."
+     "e": "Se recicla en el ciclo, pero el agua dulce limpia es escasa."
     },
     {
-     "q": "¿Qué gesto ahorra energía?",
-     "a": "apagar la luz al salir",
+     "q": "¿Qué gesto ahorra agua?",
+     "a": "ducharse en vez de bañarse",
      "o": [
-      "dejar la tele encendida",
-      "abrir la nevera mucho rato"
+      "dejar el grifo abierto",
+      "regar a mediodía"
      ],
      "wide": true,
-     "e": "Apagar la luz al salir de una habitación ahorra energía que no estamos usando."
+     "e": "En una ducha corta se gasta mucha menos agua que llenando la bañera."
     },
     {
-     "t": "match",
-     "q": "Une cada energía con su fuente",
-     "p": [
-      [
-       "solar",
-       "Sol"
-      ],
-      [
-       "eólica",
-       "viento"
-      ],
-      [
-       "hidráulica",
-       "agua"
-      ]
+     "q": "El agua que se filtra bajo tierra forma…",
+     "a": "acuíferos",
+     "o": [
+      "volcanes",
+      "nubes"
      ],
-     "e": "La energía solar viene del Sol, la eólica del viento y la hidráulica del agua."
+     "e": "Los acuíferos son depósitos de agua bajo tierra que se forman cuando el agua se filtra."
     },
     {
      "t": "tf",
-     "q": "Andalucía es una de las zonas de Europa con más horas de sol.",
+     "q": "La mayor parte del agua del planeta es salada.",
      "a": true,
-     "e": "Verdadero. Andalucía tiene muchísimas horas de sol al año, ideal para la energía solar."
+     "e": "Verdadero. Casi toda el agua de la Tierra está en los mares y océanos, que son salados."
     },
     {
-     "q": "Un panel solar transforma la luz del sol en…",
-     "a": "electricidad",
+     "q": "¿Qué río andaluz recoge agua de muchas provincias?",
+     "a": "Guadalquivir",
      "o": [
-      "agua",
-      "viento"
+      "Ebro",
+      "Duero"
      ],
-     "e": "Los paneles solares transforman la luz del sol en electricidad."
-    },
-    {
-     "t": "sort",
-     "q": "¿Es una energía renovable?",
-     "g": [
-      [
-       "Renovable",
-       [
-        "☀️ sol",
-        "viento",
-        "agua de un río",
-        "biomasa"
-       ]
-      ],
-      [
-       "No renovable",
-       [
-        "petróleo",
-        "carbón",
-        "gas natural",
-        "uranio"
-       ]
-      ]
-     ],
-     "e": "Las renovables no se agotan. El petróleo, el carbón, el gas y el uranio, sí."
+     "e": "El Guadalquivir nace en Jaén, pasa por Córdoba y Sevilla y desemboca entre Huelva y Cádiz."
     }
-   ]
+   ],
+   "piece": "microscopio-oro",
+   "tras": "c4-eco-2"
   },
   {
    "id": "c4-sos-1",
@@ -2301,7 +2535,9 @@
      ],
      "e": "Ahorrar energía y movernos sin contaminar reduce los gases que calientan el planeta."
     }
-   ]
+   ],
+   "piece": "fosil-espacial",
+   "tras": "c4-mat-4"
   },
   {
    "id": "c4-sos-2",
@@ -2447,317 +2683,545 @@
      ],
      "e": "Al amarillo van los envases de plástico, latas y briks; al azul, papel y cartón; al verde, vidrio."
     }
-   ]
+   ],
+   "piece": "gota-cometa",
+   "tras": "c4-sos-1"
   },
   {
-   "id": "c4-sos-3",
-   "zone": "sos",
-   "title": "Cuidar la naturaleza",
-   "emoji": "🦜",
+   "id": "c4-mat-1",
+   "zone": "mat",
+   "title": "Estados de la materia y el calor",
+   "emoji": "🧊",
    "reading": {
     "kind": "ficha",
-    "title": "Proteger el planeta",
+    "title": "Estados y cambios",
     "emoji": "📘",
-    "text": "Las personas usamos los recursos naturales (agua, madera, suelo), pero debemos hacerlo sin destruirlos.\nAmenazas: contaminación, incendios, caza ilegal, basura en el mar, construcción descontrolada.\nAndalucía tiene muchos espacios protegidos: parques nacionales de Doñana y Sierra Nevada, y parques naturales como Cazorla, Grazalema o Cabo de Gata.\nTambién hay que tratar bien a los animales: el maltrato animal es un delito."
+    "text": "La materia puede estar en estado sólido, líquido o gaseoso.\nCon calor: fusión (sólido → líquido) y evaporación (líquido → gas).\nAl enfriar: condensación (gas → líquido) y solidificación (líquido → sólido).\nLa temperatura se mide con el termómetro.\nConductores: dejan pasar bien el calor (metales). Aislantes: lo dejan pasar mal (madera, lana, plástico)."
    },
    "items": [
     {
-     "q": "¿Qué parque nacional andaluz está en Huelva y Sevilla?",
-     "a": "Doñana",
+     "q": "El hielo es agua en estado…",
+     "a": "sólido",
      "o": [
-      "Sierra Nevada",
-      "Picos de Europa"
+      "líquido",
+      "gaseoso"
      ],
-     "e": "Doñana es un parque nacional entre Huelva, Sevilla y Cádiz, famoso por sus marismas y sus aves."
+     "e": "El hielo es agua en estado sólido: tiene forma fija y no se derrama."
     },
     {
-     "q": "¿Qué parque natural está en Jaén?",
-     "a": "Cazorla",
+     "q": "¿Cómo se llama el paso de sólido a líquido?",
+     "a": "fusión",
      "o": [
-      "Cabo de Gata",
-      "Doñana"
+      "evaporación",
+      "condensación"
      ],
-     "e": "El parque natural de Cazorla, Segura y Las Villas está en Jaén. Allí nace el Guadalquivir."
+     "e": "La fusión es el paso de sólido a líquido, como cuando el hielo se derrite."
     },
     {
-     "q": "El parque natural de Cabo de Gata está en…",
-     "a": "Almería",
+     "q": "¿Cómo se llama el paso de líquido a sólido?",
+     "a": "solidificación",
      "o": [
-      "Córdoba",
-      "Huelva"
+      "fusión",
+      "evaporación"
      ],
-     "e": "Cabo de Gata está en Almería, con volcanes antiguos y playas vírgenes."
+     "e": "La solidificación es el paso de líquido a sólido, como cuando el agua se congela."
     },
     {
-     "q": "Si vas al campo, debes…",
-     "a": "llevarte tu basura",
-     "o": [
-      "hacer fuego",
-      "arrancar flores"
-     ],
-     "e": "Hay que llevarse la basura para no ensuciar ni dañar a los animales. Hacer fuego puede provocar incendios."
-    },
-    {
-     "t": "tf",
-     "q": "Los plásticos en el mar dañan a tortugas y peces.",
-     "a": true,
-     "e": "Verdadero. Las tortugas confunden las bolsas con medusas y se las comen."
-    },
-    {
-     "t": "tf",
-     "q": "Abandonar a una mascota está bien si ya no la quieres.",
-     "a": false,
-     "e": "Abandonar o maltratar animales está prohibido."
-    },
-    {
-     "q": "¿Qué es un espacio protegido?",
-     "a": "un lugar donde se cuida especialmente la naturaleza",
-     "o": [
-      "un parque de atracciones",
-      "un aparcamiento"
-     ],
-     "wide": true,
-     "e": "Un espacio protegido es un lugar con normas especiales para cuidar su naturaleza, como un parque natural."
-    },
-    {
-     "q": "Una amenaza para los bosques en verano es…",
-     "a": "los incendios",
-     "o": [
-      "la nieve",
-      "las mariposas"
-     ],
-     "e": "En verano, con el calor y la sequía, los incendios son la gran amenaza de los bosques."
-    },
-    {
-     "q": "¿Qué animal en peligro se protege en Andalucía?",
-     "a": "el lince ibérico",
-     "o": [
-      "la gallina",
-      "el gato doméstico"
-     ],
-     "e": "El lince ibérico estuvo a punto de desaparecer. Hoy se protege en Doñana, Sierra Morena y otras zonas."
-    },
-    {
-     "t": "tf",
-     "q": "Podemos usar los recursos naturales, pero sin agotarlos.",
-     "a": true,
-     "e": "Verdadero. Podemos usar agua, madera o pesca, pero dejando que se recuperen."
-    }
-   ]
-  },
-  {
-   "id": "c4-cie-1",
-   "zone": "cie",
-   "title": "El método científico",
-   "emoji": "🔬",
-   "reading": {
-    "kind": "ficha",
-    "title": "Investigar como un científico",
-    "emoji": "📘",
-    "text": "1. Observar y hacerse una pregunta.\n2. Pensar una posible respuesta (hipótesis).\n3. Hacer un experimento para comprobarla, cambiando solo una cosa cada vez.\n4. Anotar los resultados y sacar conclusiones.\n5. Comunicarlas a los demás.\nInstrumentos: lupa, microscopio, telescopio, termómetro, balanza, cronómetro, probeta."
-   },
-   "items": [
-    {
-     "t": "order",
-     "q": "Ordena los pasos del método científico",
-     "a": [
-      "Observar",
-      "Hipótesis",
-      "Experimento",
-      "Conclusiones"
-     ],
-     "sep": " → ",
-     "e": "Observar → Hipótesis → Experimento → Conclusiones"
-    },
-    {
-     "q": "Una posible respuesta a una pregunta científica es una…",
-     "a": "hipótesis",
-     "o": [
-      "conclusión",
-      "probeta"
-     ],
-     "e": "La hipótesis es lo que creemos que va a pasar. Luego el experimento dice si era cierta."
-    },
-    {
-     "q": "¿Qué instrumento sirve para ver los planetas?",
-     "a": "telescopio",
-     "o": [
-      "microscopio",
-      "termómetro"
-     ],
-     "e": "El telescopio sirve para ver objetos muy lejanos, como los planetas y las estrellas."
-    },
-    {
-     "q": "¿Qué instrumento mide la masa?",
-     "a": "balanza",
-     "o": [
-      "cronómetro",
-      "lupa"
-     ],
-     "e": "La balanza mide la masa, es decir, cuánto pesa algo."
-    },
-    {
-     "q": "¿Qué instrumento mide el tiempo con precisión?",
-     "a": "cronómetro",
+     "q": "¿Con qué instrumento se mide la temperatura?",
+     "a": "termómetro",
      "o": [
       "balanza",
-      "probeta"
-     ],
-     "e": "El cronómetro mide el tiempo con mucha precisión, incluso décimas de segundo."
-    },
-    {
-     "q": "¿Qué instrumento mide el volumen de un líquido?",
-     "a": "probeta",
-     "o": [
-      "lupa",
       "regla"
      ],
-     "e": "La probeta es un tubo con marcas que mide el volumen de los líquidos."
+     "e": "El termómetro mide la temperatura. La balanza mide la masa y la regla, la longitud."
+    },
+    {
+     "q": "¿Qué material es buen conductor del calor?",
+     "a": "metal",
+     "o": [
+      "madera",
+      "lana"
+     ],
+     "e": "Los metales dejan pasar bien el calor: son buenos conductores. La madera y la lana son aislantes."
+    },
+    {
+     "q": "¿Por qué las sartenes tienen el mango de plástico o madera?",
+     "a": "porque son aislantes",
+     "o": [
+      "porque pesan menos",
+      "porque son bonitos"
+     ],
+     "wide": true,
+     "e": "El plástico y la madera son aislantes: no dejan pasar el calor y así no nos quemamos al coger la sartén."
+    },
+    {
+     "q": "El vapor que sale de la olla es agua en estado…",
+     "a": "gaseoso",
+     "o": [
+      "sólido",
+      "líquido"
+     ],
+     "e": "El vapor es agua en estado gaseoso: no tiene forma y se reparte por el aire."
     },
     {
      "t": "match",
-     "q": "Une cada instrumento con lo que hace",
+     "q": "Une cada cambio con su nombre",
      "p": [
       [
-       "lupa",
-       "aumentar un poco"
+       "hielo → agua",
+       "fusión"
       ],
       [
-       "microscopio",
-       "ver lo diminuto"
+       "agua → vapor",
+       "evaporación"
       ],
       [
-       "termómetro",
-       "medir temperatura"
+       "vapor → agua",
+       "condensación"
       ],
       [
-       "telescopio",
-       "ver lo lejano"
+       "agua → hielo",
+       "solidificación"
       ]
      ],
-     "e": "La lupa aumenta un poco, el microscopio deja ver lo diminuto, el termómetro mide la temperatura y el telescopio deja ver lo lejano."
+     "e": "Hielo a agua es fusión, agua a vapor es evaporación, vapor a agua es condensación y agua a hielo es solidificación."
     },
     {
      "t": "tf",
-     "q": "En un buen experimento se cambia una sola cosa cada vez.",
+     "q": "Un abrigo de lana es un buen aislante.",
      "a": true,
-     "e": "Verdadero. Si cambias una sola cosa, sabes qué ha causado el resultado."
+     "e": "Verdadero. La lana es aislante: no deja que se escape el calor de nuestro cuerpo."
     },
     {
-     "t": "tf",
-     "q": "Equivocarse en un experimento también sirve para aprender.",
-     "a": true,
-     "e": "Verdadero. Un error también nos da información y nos ayuda a mejorar el experimento."
-    },
-    {
-     "q": "Después de hacer el experimento hay que…",
-     "a": "anotar resultados y sacar conclusiones",
+     "q": "Las gotas que aparecen en un vaso frío son por…",
+     "a": "condensación",
      "o": [
-      "olvidarlo",
-      "cambiar la pregunta"
+      "fusión",
+      "evaporación"
      ],
-     "wide": true,
-     "e": "Hay que anotar lo que ha pasado y sacar conclusiones: ¿era cierta nuestra hipótesis?"
+     "e": "El vapor de agua del aire se enfría al tocar el vaso frío y se convierte en gotitas: es condensación."
+    },
+    {
+     "t": "sort",
+     "q": "¿Conductor o aislante del calor?",
+     "g": [
+      [
+       "Conductor",
+       [
+        "cuchara de acero",
+        "olla de aluminio",
+        "cable de cobre",
+        "sartén de hierro"
+       ]
+      ],
+      [
+       "Aislante",
+       [
+        "cuchara de madera",
+        "jersey de lana",
+        "tapón de corcho",
+        "mango de plástico"
+       ]
+      ]
+     ],
+     "e": "Los metales dejan pasar bien el calor. La madera, el plástico, la lana o el corcho lo dejan pasar mal."
     }
-   ]
+   ],
+   "piece": "planeta-verde",
+   "tras": "c4-eco-4"
   },
   {
-   "id": "c4-cie-2",
-   "zone": "cie",
-   "title": "Grandes inventos y científicas",
-   "emoji": "💡",
+   "id": "c4-mat-2",
+   "zone": "mat",
+   "title": "Cambios y mezclas",
+   "emoji": "🥣",
    "reading": {
     "kind": "ficha",
-    "title": "Ciencia que cambió el mundo",
+    "title": "Cambios y mezclas",
     "emoji": "📘",
-    "text": "Gracias a la ciencia tenemos vacunas, electricidad, internet o satélites.\nMarie Curie investigó la radiactividad y ganó dos premios Nobel.\nAda Lovelace escribió el primer programa de ordenador.\nMargarita Salas, científica española, descubrió cómo copiar el ADN de forma sencilla.\nEn Andalucía, el observatorio de Calar Alto (Almería) estudia las estrellas."
+    "text": "Cambios reversibles: se puede volver atrás (derretir hielo, disolver azúcar).\nCambios irreversibles: no se puede volver atrás (quemar papel, cocinar un huevo, oxidar un clavo).\nUna mezcla une varias sustancias. Heterogénea: se distinguen sus partes (arena y piedras). Homogénea: no se distinguen (agua con sal).\nPara separar: tamizar, filtrar, decantar, evaporar, usar un imán."
    },
    "items": [
     {
-     "q": "¿Quién escribió el primer programa de ordenador?",
-     "a": "Ada Lovelace",
+     "q": "Quemar un papel es un cambio…",
+     "a": "irreversible",
      "o": [
-      "Marie Curie",
-      "Margarita Salas"
+      "reversible",
+      "de estado"
      ],
-     "e": "Ada Lovelace escribió en el siglo XIX el primer programa para una máquina de calcular."
+     "e": "El papel quemado se convierte en ceniza y humo y no puede volver a ser papel: es irreversible."
     },
     {
-     "q": "¿Quién ganó dos premios Nobel investigando la radiactividad?",
-     "a": "Marie Curie",
+     "q": "Congelar agua es un cambio…",
+     "a": "reversible",
      "o": [
-      "Ada Lovelace",
-      "Isaac Newton"
+      "irreversible",
+      "químico"
      ],
-     "e": "Marie Curie investigó la radiactividad y ganó dos premios Nobel, de Física y de Química."
+     "e": "El hielo puede volver a ser agua líquida si se calienta, así que congelar es reversible."
     },
     {
-     "q": "Margarita Salas era una científica…",
-     "a": "española",
+     "q": "Freír un huevo es un cambio…",
+     "a": "irreversible",
      "o": [
-      "francesa",
-      "japonesa"
+      "reversible",
+      "de mezcla"
      ],
-     "e": "Margarita Salas fue una científica española que investigó el ADN de los virus."
+     "e": "Un huevo frito no puede volver a ser crudo: es un cambio irreversible."
     },
     {
-     "q": "¿Qué estudian en el observatorio de Calar Alto?",
-     "a": "las estrellas",
+     "q": "El agua con sal es una mezcla…",
+     "a": "homogénea",
      "o": [
-      "los peces",
-      "los volcanes"
+      "heterogénea",
+      "sólida"
      ],
-     "e": "En el observatorio de Calar Alto hay grandes telescopios para estudiar las estrellas."
+     "e": "En el agua con sal no se distinguen sus componentes a simple vista: es una mezcla homogénea."
     },
     {
-     "q": "¿Qué invento protege de muchas enfermedades?",
-     "a": "las vacunas",
+     "q": "Una ensalada es una mezcla…",
+     "a": "heterogénea",
      "o": [
-      "la televisión",
-      "el patinete"
+      "homogénea",
+      "gaseosa"
      ],
-     "e": "Las vacunas preparan al cuerpo para defenderse de muchas enfermedades."
+     "e": "En una ensalada se ven y se pueden separar sus ingredientes: es una mezcla heterogénea."
+    },
+    {
+     "q": "¿Cómo separas la sal del agua?",
+     "a": "evaporando el agua",
+     "o": [
+      "con un imán",
+      "con un colador"
+     ],
+     "wide": true,
+     "e": "Si calientas el agua salada, el agua se evapora y la sal se queda en el fondo."
+    },
+    {
+     "q": "¿Cómo separas clavos de hierro mezclados con arena?",
+     "a": "con un imán",
+     "o": [
+      "evaporando",
+      "con agua"
+     ],
+     "e": "El imán atrae el hierro de los clavos y no la arena, así que los separa."
+    },
+    {
+     "q": "¿Cómo separas piedras de la arena?",
+     "a": "con un tamiz",
+     "o": [
+      "con un imán",
+      "evaporando"
+     ],
+     "e": "El tamiz es un colador: deja pasar la arena fina y retiene las piedras."
     },
     {
      "t": "tf",
-     "q": "Los satélites nos ayudan a predecir el tiempo.",
+     "q": "La oxidación de un clavo es un cambio irreversible.",
      "a": true,
-     "e": "Verdadero. Los satélites hacen fotos de las nubes desde el espacio y así se prevé el tiempo."
+     "e": "Verdadero. El óxido es una sustancia nueva y el clavo no vuelve a ser como antes."
     },
     {
-     "q": "Un invento que permite comunicarse con todo el mundo al instante es…",
-     "a": "internet",
+     "q": "En las salinas de Cádiz se obtiene sal por…",
+     "a": "evaporación del agua del mar",
      "o": [
-      "la rueda",
-      "la brújula"
+      "filtración",
+      "con imanes"
      ],
-     "e": "Internet conecta ordenadores y móviles de todo el mundo al instante."
+     "wide": true,
+     "e": "En las salinas se deja el agua del mar al sol. El agua se evapora y queda la sal."
     },
     {
-     "t": "tf",
-     "q": "Las mujeres han hecho grandes descubrimientos científicos.",
-     "a": true,
-     "e": "Verdadero. Marie Curie, Ada Lovelace o Margarita Salas son algunos ejemplos."
-    },
-    {
-     "q": "¿En qué provincia está el observatorio de Calar Alto?",
-     "a": "Almería",
-     "o": [
-      "Sevilla",
-      "Cádiz"
+     "t": "sort",
+     "q": "¿Se puede volver atrás?",
+     "g": [
+      [
+       "Reversible",
+       [
+        "derretir hielo",
+        "doblar una tela",
+        "disolver azúcar",
+        "congelar agua"
+       ]
+      ],
+      [
+       "Irreversible",
+       [
+        "quemar papel",
+        "cocinar un huevo",
+        "oxidarse un clavo",
+        "hacer un bizcocho"
+       ]
+      ]
      ],
-     "e": "Calar Alto está en la sierra de los Filabres, en Almería, donde el cielo es muy limpio."
-    },
-    {
-     "q": "La bombilla eléctrica sirve para…",
-     "a": "dar luz",
-     "o": [
-      "medir el calor",
-      "volar"
-     ],
-     "e": "La bombilla transforma la electricidad en luz."
+     "e": "En los cambios reversibles se recupera lo que había. En los irreversibles se forma algo distinto."
     }
-   ]
+   ],
+   "piece": "microscopio-oro",
+   "tras": "c4-mat-1"
+  },
+  {
+   "id": "c4-mat-3",
+   "zone": "mat",
+   "title": "Fuerzas y máquinas",
+   "emoji": "⚙️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Fuerzas y máquinas",
+    "emoji": "📘",
+    "text": "Una fuerza puede mover un objeto, pararlo, cambiar su dirección o deformarlo.\nFuerzas de contacto: empujar, tirar, rozar. Fuerzas a distancia: la gravedad (atrae hacia la Tierra) y el magnetismo (imanes).\nLas máquinas nos ayudan a hacer menos esfuerzo. Simples: palanca, rampa (plano inclinado), polea, rueda. Compuestas: unen varias simples (bicicleta)."
+   },
+   "items": [
+    {
+     "q": "¿Qué fuerza hace que las cosas caigan al suelo?",
+     "a": "la gravedad",
+     "o": [
+      "el magnetismo",
+      "el rozamiento"
+     ],
+     "e": "La gravedad es la fuerza con la que la Tierra atrae todas las cosas hacia el suelo."
+    },
+    {
+     "q": "Un imán atrae objetos de…",
+     "a": "hierro",
+     "o": [
+      "madera",
+      "plástico"
+     ],
+     "e": "Los imanes atraen objetos de hierro y de algunos otros metales, pero no la madera ni el plástico."
+    },
+    {
+     "q": "Un balancín es un ejemplo de…",
+     "a": "palanca",
+     "o": [
+      "polea",
+      "rampa"
+     ],
+     "e": "El balancín es una palanca: una barra que gira sobre un punto de apoyo."
+    },
+    {
+     "q": "Para subir un peso a un camión es más fácil usar una…",
+     "a": "rampa",
+     "o": [
+      "rueda sola",
+      "palanca rota"
+     ],
+     "e": "La rampa es un plano inclinado: subir el peso poco a poco cuesta menos esfuerzo."
+    },
+    {
+     "q": "La bicicleta es una máquina…",
+     "a": "compuesta",
+     "o": [
+      "simple",
+      "eléctrica"
+     ],
+     "e": "La bicicleta junta varias máquinas simples: ruedas, palancas (pedales y frenos) y engranajes. Es una máquina compuesta."
+    },
+    {
+     "q": "¿Qué máquina simple usa un pozo para subir el cubo?",
+     "a": "polea",
+     "o": [
+      "palanca",
+      "cuña"
+     ],
+     "e": "La polea es una rueda con una cuerda. Facilita subir el cubo del pozo."
+    },
+    {
+     "t": "tf",
+     "q": "La gravedad es una fuerza a distancia.",
+     "a": true,
+     "e": "Verdadero. La gravedad actúa sin tocar los objetos, como la fuerza de los imanes."
+    },
+    {
+     "q": "Si aprietas una pelota de plastilina, la fuerza la…",
+     "a": "deforma",
+     "o": [
+      "congela",
+      "evapora"
+     ],
+     "e": "Al apretar la plastilina, la fuerza cambia su forma: la deforma."
+    },
+    {
+     "q": "Empujar un carrito es una fuerza de…",
+     "a": "contacto",
+     "o": [
+      "distancia",
+      "magnetismo"
+     ],
+     "e": "Para empujar el carrito hay que tocarlo, así que es una fuerza de contacto."
+    },
+    {
+     "t": "tf",
+     "q": "En el espacio, lejos de los planetas, los astronautas flotan porque casi no notan la gravedad.",
+     "a": true,
+     "e": "Verdadero. Lejos de los planetas la gravedad es muy débil y los astronautas flotan."
+    },
+    {
+     "t": "sort",
+     "q": "¿Máquina simple o compuesta?",
+     "g": [
+      [
+       "Simple",
+       [
+        "palanca",
+        "rampa",
+        "polea",
+        "rueda"
+       ]
+      ],
+      [
+       "Compuesta",
+       [
+        "🚲 bicicleta",
+        "lavadora",
+        "🚗 coche",
+        "grúa"
+       ]
+      ]
+     ],
+     "e": "Las máquinas simples tienen muy pocas piezas. Las compuestas unen varias máquinas simples."
+    }
+   ],
+   "piece": "hoja-plata",
+   "tras": "c4-mat-2"
+  },
+  {
+   "id": "c4-mat-4",
+   "zone": "mat",
+   "title": "La energía",
+   "emoji": "⚡",
+   "reading": {
+    "kind": "ficha",
+    "title": "La energía",
+    "emoji": "📘",
+    "text": "La energía permite que las cosas funcionen, se muevan o den luz y calor.\nRenovables (no se agotan): solar, eólica (viento), hidráulica (agua), biomasa.\nNo renovables (se agotan y contaminan más): petróleo, carbón, gas.\nAndalucía tiene muchas centrales solares, como las de Sanlúcar la Mayor (Sevilla), y parques eólicos en Tarifa (Cádiz)."
+   },
+   "items": [
+    {
+     "q": "¿Cuál es una energía renovable?",
+     "a": "solar",
+     "o": [
+      "petróleo",
+      "carbón"
+     ],
+     "e": "La energía solar es renovable porque el Sol no se agota. El petróleo y el carbón sí se acaban."
+    },
+    {
+     "q": "La energía del viento se llama…",
+     "a": "eólica",
+     "o": [
+      "solar",
+      "hidráulica"
+     ],
+     "e": "La energía eólica viene del viento. La mueven los molinos o aerogeneradores."
+    },
+    {
+     "q": "¿Qué energía se obtiene del agua de los embalses?",
+     "a": "hidráulica",
+     "o": [
+      "eólica",
+      "nuclear"
+     ],
+     "e": "La energía hidráulica aprovecha la fuerza del agua al caer desde un embalse."
+    },
+    {
+     "q": "¿Por qué es bueno usar energías renovables?",
+     "a": "no se agotan y contaminan menos",
+     "o": [
+      "son más ruidosas",
+      "solo funcionan de noche"
+     ],
+     "wide": true,
+     "e": "Las energías renovables no se agotan y contaminan mucho menos que el petróleo o el carbón."
+    },
+    {
+     "q": "Tarifa es famosa por sus…",
+     "a": "molinos de viento (parques eólicos)",
+     "o": [
+      "minas de carbón",
+      "pozos de petróleo"
+     ],
+     "wide": true,
+     "e": "En Tarifa sopla mucho viento, por eso hay muchos parques eólicos."
+    },
+    {
+     "t": "tf",
+     "q": "El petróleo es una energía renovable.",
+     "a": false,
+     "e": "Se agota y contamina."
+    },
+    {
+     "q": "¿Qué gesto ahorra energía?",
+     "a": "apagar la luz al salir",
+     "o": [
+      "dejar la tele encendida",
+      "abrir la nevera mucho rato"
+     ],
+     "wide": true,
+     "e": "Apagar la luz al salir de una habitación ahorra energía que no estamos usando."
+    },
+    {
+     "t": "match",
+     "q": "Une cada energía con su fuente",
+     "p": [
+      [
+       "solar",
+       "Sol"
+      ],
+      [
+       "eólica",
+       "viento"
+      ],
+      [
+       "hidráulica",
+       "agua"
+      ]
+     ],
+     "e": "La energía solar viene del Sol, la eólica del viento y la hidráulica del agua."
+    },
+    {
+     "t": "tf",
+     "q": "Andalucía es una de las zonas de Europa con más horas de sol.",
+     "a": true,
+     "e": "Verdadero. Andalucía tiene muchísimas horas de sol al año, ideal para la energía solar."
+    },
+    {
+     "q": "Un panel solar transforma la luz del sol en…",
+     "a": "electricidad",
+     "o": [
+      "agua",
+      "viento"
+     ],
+     "e": "Los paneles solares transforman la luz del sol en electricidad."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es una energía renovable?",
+     "g": [
+      [
+       "Renovable",
+       [
+        "☀️ sol",
+        "viento",
+        "agua de un río",
+        "biomasa"
+       ]
+      ],
+      [
+       "No renovable",
+       [
+        "petróleo",
+        "carbón",
+        "gas natural",
+        "uranio"
+       ]
+      ]
+     ],
+     "e": "Las renovables no se agotan. El petróleo, el carbón, el gas y el uranio, sí."
+    }
+   ],
+   "piece": "huevo-alien",
+   "tras": "c4-mat-3"
   }
  ]
 }

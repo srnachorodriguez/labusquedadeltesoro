@@ -12,8 +12,11 @@ const read = p => JSON.parse(readFileSync(at(p)));
 const errors = [], warns = [];
 const m = read('content/manifest.json');
 const treasure = read(m.treasure), avatar = read(m.avatar), mascots = read(m.mascots);
-const TYPES = ['mc', 'tf', 'fill', 'order', 'match', 'num', 'clock', 'coins', 'setclock', 'pay', 'paint', 'sort'];
-const GENS = ['add', 'sub', 'mul', 'mulsum', 'emojimul', 'missing', 'compare', 'place', 'words', 'seq', 'neighbor', 'evenodd', 'double', 'sortnums', 'round10', 'clock', 'digital', 'coins', 'change', 'shape', 'problem', 'place4', 'roundto', 'mulx', 'div', 'by10', 'frac', 'roman', 'ordinal', 'units', 'perim', 'chart', 'check', 'setclock', 'pay', 'parity', 'contar', 'oyenum', 'amigos', 'bloques', 'du', 'fila', 'sumadib', 'restadib', 'decenas', 'huecosuma', 'monedas', 'figura', 'patron', 'simetria', 'grafico', 'recuento'];
+const TYPES = ['mc', 'tf', 'fill', 'order', 'match', 'num', 'clock', 'coins', 'setclock', 'pay', 'paint', 'sort', 'tap'];
+// Los generadores se leen del propio código, para no repetir la lista aquí
+const { GEN } = await import(pathToFileURL(at('js/generators.js')));
+await import(pathToFileURL(at('js/generators5.js')));
+const GENS = Object.keys(GEN);
 const ids = new Set();
 let nLevels = 0, nItems = 0, nReadings = 0;
 for (const ref of m.islands) {
@@ -61,6 +64,12 @@ for (const ref of m.islands) {
         if (g.some(x => (x[1] || []).length < per)) errors.push(`${w}: cada grupo necesita al menos ${per} elementos`);
         if (new Set(all).size !== all.length) errors.push(`${w}: hay un elemento repetido o en dos grupos`);
         if (all.some(x => x.length > 24)) warns.push(`${w}: hay elementos muy largos para una tarjeta`);
+      }
+      if (t === 'tap') {
+        const zonas = it.w || [...(it.svg || '').matchAll(/data-z="([^"]*)"/g)].map(x => x[1]);
+        if (zonas.length < 2) errors.push(`${w}: tocar necesita al menos 2 zonas (data-z) o trozos (w)`);
+        if (zonas.filter(z => z === String(it.a)).length < 1) errors.push(`${w}: la respuesta no está entre las zonas`);
+        if (it.w && new Set(zonas).size !== zonas.length) errors.push(`${w}: trozos repetidos`);
       }
       if (t === 'fill' && !(it.show || '').includes('___')) warns.push(`${w}: completar sin hueco ___`);
     });
