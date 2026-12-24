@@ -1,0 +1,29 @@
+{
+  "info": "Datos de la app de 5º (El tesoro faraónico). Se construye copiando el código de www/ y poniendo encima lo de esta carpeta (contenido, imágenes, voces e index.html).",
+  "curso": 5,
+  "appId": "es.eltesoropirata.quinto",
+  "flavor": "quinto",
+  "esquemaAmigo": "labusqueda5",
+  "nombre": "La Búsqueda del Tesoro (5º Primaria)",
+  "corto": "Tesoro 5º",
+  "descripcion": "Aventura en coche de exploradores por el antiguo Egipto para aprender Lengua, Matemáticas, Ciencias de la Naturaleza, Ciencias Sociales e Inglés de 5º de Primaria.",
+  "color": "#b5532b",
+  "web": "jugar5",
+  "apk": "la-busqueda-del-tesoro-5.apk",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/quinto-1.0.0/la-busqueda-del-tesoro-5.apk",
+  "cache": "tesoro5-",
+  "vozPropia": true,
+  "version": {
+    "codigo": 1,
+    "nombre": "1.0.0"
+  },
+  "pagina": {
+    "archivo": "quinto.html",
+    "titulo": "El tesoro faraónico",
+    "resumen": "Lengua, Matemáticas, Ciencias, Sociales e Inglés en coche por el antiguo Egipto.",
+    "icono": "img/icono5.webp",
+    "privacidad": "privacidad5.html",
+    "nueva": true,
+    "megas": 44
+  }
+}

@@ -1,0 +1,24 @@
+/* Aspecto propio de 5º (antiguo Egipto): arena, terracota y azul del Nilo. Se carga después de app.css. */
+[data-curso="5"] .mapbox{background:#f0cf8c}
+[data-curso="5"] .wake-p{fill:#e2b46a}
+[data-curso="5"] .twk{fill:#fff6d2}
+:root[data-curso="5"]{
+  --sea:#e6bb6d;--sea2:#c98f45;--sea3:#f8e3b4;--deep:#7a4a1c;
+  --parch:#fffaf0;--parch2:#faebcd;--parch-line:#e0c391;--parch-hi:#ffffff;
+  --wood:#c4623a;--wood2:#a0452a;--wood3:#6a2a17;--wood-hi:#eda27c;--wood-txt:#fffaf0;
+  --ink:#40291a;--ink2:#7b5c44;--soft:#e3f3f1;
+  --shadow:rgba(80,45,15,.26);--overlay:rgba(48,28,14,.68);
+  --waves:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='150'%3E%3Cg fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' opacity='.3'%3E%3Cpath d='M10 60q28 -22 56 0t56 0M120 128q24 -18 48 0t48 0'/%3E%3Cpath d='M150 62l24 -38 24 38zM174 24v38' stroke-linejoin='round'/%3E%3Cpath d='M52 128q0 -22 14 -22t14 22M66 106v-14M58 98h16'/%3E%3C/g%3E%3C/svg%3E");
+}
+:root[data-curso="5"][data-theme=dark]{
+  --sea:#6b4a28;--sea2:#3d2a1a;--sea3:#93693c;--deep:#23170d;
+  --parch:#3a2b20;--parch2:#2d2119;--parch-line:#6b5038;--parch-hi:#4b3829;
+  --wood:#984628;--wood2:#74321c;--wood3:#3f190d;--wood-hi:#cd8059;
+  --ink:#fff5e6;--ink2:#e2cbb0;--soft:#28443f;--shadow:rgba(0,0,0,.45);
+}
+:root[data-curso="5"][data-theme=soft]{
+  --sea:#e9d3a6;--sea2:#d0b27f;--sea3:#f3e6c8;--deep:#8b6c46;--parch:#fdf9f1;--parch2:#f5ecd9;
+}
+/* Los nombres de los lugares son largos: caben en dos líneas en el móvil */
+[data-curso="5"] .ihead h1{font-size:clamp(21px,5.6vw,32px)}
+[data-curso="5"] .tstars .bigstars{font-size:clamp(40px,12vw,64px);white-space:nowrap}

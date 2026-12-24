@@ -311,6 +311,38 @@ function kalimba(c) {
   return 8 * paso;
 }
 
+// ---------- Música «egipto»: laúd árabe, flauta de caña y pandero muy suave (generada, sin archivos) ----------
+// Escala oriental de re (re, mi bemol, fa sostenido, sol, la, si bemol, do) sobre un bajo fijo de re y la, que casa con todas las notas largas.
+const HIYAZ = [293.7, 311.1, 370, 392, 440, 466.2, 523.3, 587.3];
+// Frases del laúd: grados de la escala, uno por medio pulso (-1, silencio). Todas acaban en re o en la.
+const FRASES = [[0, -1, 1, 2, 3, -1, 2, 1, 0, -1, -1, -1], [4, -1, 5, 4, 3, 2, 3, -1, 4, -1, -1, -1], [7, -1, 6, 5, 4, -1, 3, 2, 3, 1, 0, -1], [0, 2, 3, -1, 4, -1, 3, 2, 1, -1, 0, -1], [4, 3, 2, -1, 3, 2, 1, -1, 0, -1, -1, -1]];
+let oud = null, fraseI = 0;
+function egipto(c) {
+  const t = c.currentTime + .1, paso = .36, fr = FRASES[fraseI++ % FRASES.length];
+  const toca = (f, s, vol, len, tipo = 'triangle') => {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = tipo; o.frequency.value = f;
+    g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(vol, s + .012); g.gain.exponentialRampToValueAtTime(.0001, s + len);
+    o.connect(g); g.connect(oud); o.start(s); o.stop(s + len + .05);
+  };
+  toca(146.8, t, .045, 3.6); toca(220, t + 6 * paso, .03, 3);
+  fr.forEach((k, i) => { if (k < 0) return; toca(HIYAZ[k], t + i * paso, .034, 1.6); toca(HIYAZ[k] * 2, t + i * paso, .009, .8, 'sine'); });
+  // pandero: un golpe grave y dos flojos
+  [[0, .05], [6, .035], [9, .022]].forEach(([i, v]) => {
+    const o = c.createOscillator(), g = c.createGain(), s = t + i * paso;
+    o.frequency.setValueAtTime(120, s); o.frequency.exponentialRampToValueAtTime(62, s + .12);
+    g.gain.setValueAtTime(v, s); g.gain.exponentialRampToValueAtTime(.0001, s + .3); o.connect(g); g.connect(musicGain); o.start(s); o.stop(s + .32);
+  });
+  // flauta: una nota larga de vez en cuando, con un vibrato muy leve
+  if (fraseI % 3 === 0) {
+    const o = c.createOscillator(), g = c.createGain(), v = c.createOscillator(), vg = c.createGain(), s = t + 7 * paso;
+    o.type = 'sine'; o.frequency.value = fraseI % 2 ? 587.3 : 440; v.frequency.value = 4.6; vg.gain.value = 3; v.connect(vg); vg.connect(o.frequency);
+    g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(.018, s + .7); g.gain.linearRampToValueAtTime(0, s + 2.6);
+    o.connect(g); g.connect(oud); o.start(s); v.start(s); o.stop(s + 2.7); v.stop(s + 2.7);
+  }
+  return (12 + (fraseI % 2 ? 2 : 0)) * paso;
+}
+
 // Músicas disponibles: la ficha de cada curso (tema-curso.js › musica) elige una. Para añadir otra, ponla aquí.
 export const MUSICAS = {
   mar(c) {
@@ -341,6 +373,11 @@ export const MUSICAS = {
   bosque(c) {
     if (!forest) forest = forestBus(c);
     const loop = () => { musicTimer = setTimeout(loop, kalimba(c) * 1000); };
+    loop();
+  },
+  egipto(c) {
+    if (!oud) oud = forestBus(c); // el mismo eco suave y la misma brisa que el bosque
+    const loop = () => { musicTimer = setTimeout(loop, egipto(c) * 1000); };
     loop();
   }
 };

@@ -1,0 +1,457 @@
+{
+  "info": "Tesoro de 5º (El tesoro faraónico): piezas que se ganan al conquistar niveles. Cada lugar reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son gemas del Nilo y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
+  "tiers": {
+    "1": "bronce",
+    "2": "plata",
+    "3": "oro"
+  },
+  "pieces": [
+    {
+      "id": "papiro-del-escriba",
+      "island": "lengua",
+      "emoji": "📜",
+      "name": "Papiro del escriba",
+      "value": 10
+    },
+    {
+      "id": "pluma-de-junco",
+      "island": "lengua",
+      "emoji": "🖋️",
+      "name": "Pluma de junco",
+      "value": 13
+    },
+    {
+      "id": "vasija-de-los-cuentos",
+      "island": "lengua",
+      "emoji": "🏺",
+      "name": "Vasija de los cuentos",
+      "value": 16
+    },
+    {
+      "id": "libro-de-las-leyendas",
+      "island": "lengua",
+      "emoji": "📖",
+      "name": "Libro de las leyendas",
+      "value": 19
+    },
+    {
+      "id": "llave-del-templo",
+      "island": "lengua",
+      "emoji": "🗝️",
+      "name": "Llave del templo",
+      "value": 22
+    },
+    {
+      "id": "lampara-de-aceite",
+      "island": "lengua",
+      "emoji": "🕯️",
+      "name": "Lámpara de aceite",
+      "value": 25
+    },
+    {
+      "id": "mascara-de-oro",
+      "island": "lengua",
+      "emoji": "🎭",
+      "name": "Máscara de oro",
+      "value": 28
+    },
+    {
+      "id": "carta-de-la-reina",
+      "island": "lengua",
+      "emoji": "💌",
+      "name": "Carta de la reina",
+      "value": 31
+    },
+    {
+      "id": "cinta-roja-del-papiro",
+      "island": "lengua",
+      "emoji": "🔖",
+      "name": "Cinta roja del papiro",
+      "value": 34
+    },
+    {
+      "id": "biblioteca-de-alejandria",
+      "island": "lengua",
+      "emoji": "📚",
+      "name": "Biblioteca de Alejandría",
+      "value": 37
+    },
+    {
+      "id": "campanilla-del-patio",
+      "island": "lengua",
+      "emoji": "🔔",
+      "name": "Campanilla del patio",
+      "value": 40
+    },
+    {
+      "id": "corona-de-la-palabra",
+      "island": "lengua",
+      "emoji": "👑",
+      "name": "Corona de la palabra",
+      "value": 43
+    },
+    {
+      "id": "dado-de-marfil",
+      "island": "mates",
+      "emoji": "🎲",
+      "name": "Dado de marfil",
+      "value": 10
+    },
+    {
+      "id": "escuadra-del-arquitecto",
+      "island": "mates",
+      "emoji": "📐",
+      "name": "Escuadra del arquitecto",
+      "value": 13
+    },
+    {
+      "id": "abaco-del-mercader",
+      "island": "mates",
+      "emoji": "🧮",
+      "name": "Ábaco del mercader",
+      "value": 16
+    },
+    {
+      "id": "reloj-de-arena",
+      "island": "mates",
+      "emoji": "⏳",
+      "name": "Reloj de arena",
+      "value": 19
+    },
+    {
+      "id": "balanza-dorada",
+      "island": "mates",
+      "emoji": "⚖️",
+      "name": "Balanza dorada",
+      "value": 22
+    },
+    {
+      "id": "codo-de-medir",
+      "island": "mates",
+      "emoji": "📏",
+      "name": "Codo de medir",
+      "value": 25
+    },
+    {
+      "id": "piramide-de-rubi",
+      "island": "mates",
+      "emoji": "🔺",
+      "name": "Pirámide de rubí",
+      "value": 28
+    },
+    {
+      "id": "mosaico-del-palacio",
+      "island": "mates",
+      "emoji": "🧩",
+      "name": "Mosaico del palacio",
+      "value": 31
+    },
+    {
+      "id": "gema-azul-del-nilo",
+      "island": "mates",
+      "emoji": "🔷",
+      "name": "Gema azul del Nilo",
+      "value": 34
+    },
+    {
+      "id": "diana-del-desierto",
+      "island": "mates",
+      "emoji": "🎯",
+      "name": "Diana del desierto",
+      "value": 37
+    },
+    {
+      "id": "primer-ladrillo",
+      "island": "mates",
+      "emoji": "🧱",
+      "name": "Primer ladrillo",
+      "value": 40
+    },
+    {
+      "id": "diamante-de-la-cantera",
+      "island": "mates",
+      "emoji": "💎",
+      "name": "Diamante de la cantera",
+      "value": 43
+    },
+    {
+      "id": "rama-de-papiro",
+      "island": "ciencias",
+      "emoji": "🌿",
+      "name": "Rama de papiro",
+      "value": 10
+    },
+    {
+      "id": "flor-de-loto",
+      "island": "ciencias",
+      "emoji": "🌸",
+      "name": "Flor de loto",
+      "value": 13
+    },
+    {
+      "id": "rana-de-jade",
+      "island": "ciencias",
+      "emoji": "🐸",
+      "name": "Rana de jade",
+      "value": 16
+    },
+    {
+      "id": "lupa-de-cristal",
+      "island": "ciencias",
+      "emoji": "🔍",
+      "name": "Lupa de cristal",
+      "value": 19
+    },
+    {
+      "id": "concha-del-mar-rojo",
+      "island": "ciencias",
+      "emoji": "🐚",
+      "name": "Concha del mar Rojo",
+      "value": 22
+    },
+    {
+      "id": "frasco-del-medico",
+      "island": "ciencias",
+      "emoji": "🧪",
+      "name": "Frasco del médico",
+      "value": 25
+    },
+    {
+      "id": "escorpion-de-plata",
+      "island": "ciencias",
+      "emoji": "🦂",
+      "name": "Escorpión de plata",
+      "value": 28
+    },
+    {
+      "id": "iman-del-oasis",
+      "island": "ciencias",
+      "emoji": "🧲",
+      "name": "Imán del oasis",
+      "value": 31
+    },
+    {
+      "id": "brazalete-de-serpiente",
+      "island": "ciencias",
+      "emoji": "🐍",
+      "name": "Brazalete de serpiente",
+      "value": 34
+    },
+    {
+      "id": "palmera-dorada",
+      "island": "ciencias",
+      "emoji": "🌴",
+      "name": "Palmera dorada",
+      "value": 37
+    },
+    {
+      "id": "linterna-del-explorador",
+      "island": "ciencias",
+      "emoji": "🔦",
+      "name": "Linterna del explorador",
+      "value": 40
+    },
+    {
+      "id": "disco-del-sol",
+      "island": "ciencias",
+      "emoji": "☀️",
+      "name": "Disco del Sol",
+      "value": 43
+    },
+    {
+      "id": "brujula-del-desierto",
+      "island": "sociedad",
+      "emoji": "🧭",
+      "name": "Brújula del desierto",
+      "value": 10
+    },
+    {
+      "id": "mapa-del-tesoro",
+      "island": "sociedad",
+      "emoji": "🗺️",
+      "name": "Mapa del tesoro",
+      "value": 13
+    },
+    {
+      "id": "telescopio-de-las-dunas",
+      "island": "sociedad",
+      "emoji": "🔭",
+      "name": "Telescopio de las dunas",
+      "value": 16
+    },
+    {
+      "id": "camello-de-bronce",
+      "island": "sociedad",
+      "emoji": "🐫",
+      "name": "Camello de bronce",
+      "value": 19
+    },
+    {
+      "id": "hilo-de-la-tejedora",
+      "island": "sociedad",
+      "emoji": "🧵",
+      "name": "Hilo de la tejedora",
+      "value": 22
+    },
+    {
+      "id": "barca-del-nilo",
+      "island": "sociedad",
+      "emoji": "⛵",
+      "name": "Barca del Nilo",
+      "value": 25
+    },
+    {
+      "id": "tambor-de-la-fiesta",
+      "island": "sociedad",
+      "emoji": "🥁",
+      "name": "Tambor de la fiesta",
+      "value": 28
+    },
+    {
+      "id": "cesta-de-datiles",
+      "island": "sociedad",
+      "emoji": "🧺",
+      "name": "Cesta de dátiles",
+      "value": 31
+    },
+    {
+      "id": "estatua-del-faraon",
+      "island": "sociedad",
+      "emoji": "🗿",
+      "name": "Estatua del faraón",
+      "value": 34
+    },
+    {
+      "id": "arco-del-guardia",
+      "island": "sociedad",
+      "emoji": "🏹",
+      "name": "Arco del guardia",
+      "value": 37
+    },
+    {
+      "id": "columna-en-miniatura",
+      "island": "sociedad",
+      "emoji": "🏛️",
+      "name": "Columna en miniatura",
+      "value": 40
+    },
+    {
+      "id": "leon-de-la-esfinge",
+      "island": "sociedad",
+      "emoji": "🦁",
+      "name": "León de la esfinge",
+      "value": 43
+    },
+    {
+      "id": "taza-de-los-exploradores",
+      "island": "ingles",
+      "emoji": "☕",
+      "name": "Taza de los exploradores",
+      "value": 10
+    },
+    {
+      "id": "tienda-de-campana",
+      "island": "ingles",
+      "emoji": "⛺",
+      "name": "Tienda de campaña",
+      "value": 13
+    },
+    {
+      "id": "mochila-de-cuero",
+      "island": "ingles",
+      "emoji": "🎒",
+      "name": "Mochila de cuero",
+      "value": 16
+    },
+    {
+      "id": "camara-antigua",
+      "island": "ingles",
+      "emoji": "📷",
+      "name": "Cámara antigua",
+      "value": 19
+    },
+    {
+      "id": "sombrero-de-copa",
+      "island": "ingles",
+      "emoji": "🎩",
+      "name": "Sombrero de copa",
+      "value": 22
+    },
+    {
+      "id": "paraguas-ingles",
+      "island": "ingles",
+      "emoji": "☂️",
+      "name": "Paraguas inglés",
+      "value": 25
+    },
+    {
+      "id": "baul-de-viaje",
+      "island": "ingles",
+      "emoji": "🧳",
+      "name": "Baúl de viaje",
+      "value": 28
+    },
+    {
+      "id": "buzon-rojo",
+      "island": "ingles",
+      "emoji": "📮",
+      "name": "Buzón rojo",
+      "value": 31
+    },
+    {
+      "id": "violin-del-campamento",
+      "island": "ingles",
+      "emoji": "🎻",
+      "name": "Violín del campamento",
+      "value": 34
+    },
+    {
+      "id": "lata-de-galletas",
+      "island": "ingles",
+      "emoji": "🍪",
+      "name": "Lata de galletas",
+      "value": 37
+    },
+    {
+      "id": "gato-de-oro",
+      "island": "ingles",
+      "emoji": "🐈",
+      "name": "Gato de oro",
+      "value": 40
+    },
+    {
+      "id": "anillo-del-escarabajo",
+      "island": "ingles",
+      "emoji": "💍",
+      "name": "Anillo del escarabajo",
+      "value": 43
+    }
+  ],
+  "medals": {
+    "lengua": {
+      "emoji": "🏅",
+      "name": "Medalla del Escriba",
+      "bonus": 100
+    },
+    "mates": {
+      "emoji": "🥇",
+      "name": "Medalla de la Pirámide",
+      "bonus": 100
+    },
+    "ciencias": {
+      "emoji": "🎖️",
+      "name": "Medalla del Oasis",
+      "bonus": 100
+    },
+    "sociedad": {
+      "emoji": "🏆",
+      "name": "Medalla de la Esfinge",
+      "bonus": 100
+    },
+    "ingles": {
+      "emoji": "🏵️",
+      "name": "Medalla del Campamento",
+      "bonus": 100
+    }
+  }
+}
