@@ -1285,7 +1285,8 @@
         "kind": "ficha",
         "title": "Líneas y lados",
         "emoji": "📘",
-        "text": "Las líneas pueden ser rectas o curvas, y abiertas o cerradas.\nUn polígono es una figura cerrada con todos los lados rectos.\nSe llaman según sus lados: triángulo (3), cuadrilátero (4), pentágono (5), hexágono (6).\nEl círculo no es un polígono: su borde es curvo."
+        "text": "Las líneas pueden ser rectas o curvas, y abiertas o cerradas.\nUn polígono es una figura cerrada con todos los lados rectos.\nSe llaman según sus lados: triángulo (3), cuadrilátero (4), pentágono (5), hexágono (6).\nEl círculo no es un polígono: su borde es curvo.",
+        "voz": "Las líneas pueden ser rectas o curvas, y abiertas o cerradas.\nUn polígono es una figura cerrada con todos los lados rectos.\nSe llaman según sus lados: el triángulo tiene tres; el cuadrilátero, cuatro; el pentágono, cinco; y el hexágono, seis.\nEl círculo no es un polígono: su borde es curvo."
       },
       "gen": [
         {
@@ -1510,7 +1511,8 @@
         "kind": "ficha",
         "title": "Sumandos, minuendo y sustraendo",
         "emoji": "📘",
-        "text": "En una suma, los números que sumas son los sumandos y el resultado es la suma.\nSi cambias el orden de los sumandos, el resultado no cambia: 3 + 5 = 5 + 3.\nEn una resta están el minuendo (el mayor), el sustraendo y la diferencia.\nPara probar una resta: diferencia + sustraendo = minuendo."
+        "text": "En una suma, los números que sumas son los sumandos y el resultado es la suma.\nSi cambias el orden de los sumandos, el resultado no cambia: 3 + 5 = 5 + 3.\nEn una resta están el minuendo (el mayor), el sustraendo y la diferencia.\nPara probar una resta: diferencia + sustraendo = minuendo.",
+        "voz": "En una suma, los números que sumas son los sumandos y el resultado es la suma.\nSi cambias el orden de los sumandos, el resultado no cambia: tres más cinco es igual que cinco más tres.\nEn una resta están el minuendo, que es el mayor, el sustraendo y la diferencia.\nPara probar una resta, suma la diferencia y el sustraendo: te tiene que salir el minuendo."
       },
       "items": [
         {
@@ -1653,7 +1655,8 @@
         "kind": "ficha",
         "title": "La centena más cercana",
         "emoji": "📘",
-        "text": "Redondear es buscar la centena más cercana.\nMira las decenas.\nMenos de 5: te quedas en la misma centena. 230 → 200.\n5 o más: subes a la siguiente. 270 → 300."
+        "text": "Redondear es buscar la centena más cercana.\nMira las decenas.\nMenos de 5: te quedas en la misma centena. 230 → 200.\n5 o más: subes a la siguiente. 270 → 300.",
+        "voz": "Redondear es buscar la centena más cercana.\nMira las decenas.\nMenos de cinco: te quedas en la misma centena. Doscientos treinta se redondea a doscientos.\nCinco o más: subes a la siguiente. Doscientos setenta se redondea a trescientos."
       },
       "gen": [
         {
@@ -2529,7 +2532,8 @@
         "kind": "ficha",
         "title": "¿En qué puesto va?",
         "emoji": "📘",
-        "text": "Los ordinales dicen el puesto: 1.º primero, 2.º segundo, 3.º tercero, 4.º cuarto, 5.º quinto, 6.º sexto, 7.º séptimo, 8.º octavo, 9.º noveno, 10.º décimo."
+        "text": "Los ordinales dicen el puesto: 1.º primero, 2.º segundo, 3.º tercero, 4.º cuarto, 5.º quinto, 6.º sexto, 7.º séptimo, 8.º octavo, 9.º noveno, 10.º décimo.",
+        "voz": "Los ordinales dicen el puesto: primero, segundo, tercero, cuarto, quinto, sexto, séptimo, octavo, noveno y décimo."
       },
       "gen": [
         {
