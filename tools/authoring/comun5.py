@@ -3,6 +3,7 @@
   L = Isla(datos)
   L.zona(id, nombre, emoji, descripción)      los niveles que siguen van en esta zona
   L.n(título, emoji, (título de la ficha, texto), preguntas, gen=…, count=…, lectura=emoji, voz=texto)
+    es: traducción de una lectura en inglés.
     voz: solo si no vale la lectura automática de cifras y signos de habla5.py
   L.guarda()
 """
@@ -22,12 +23,12 @@ def falta(show, a, o, e, frase, **k): return fill(show, a, o, e, sayAfter=frase,
 class Isla:
     def __init__(self, datos): self.d, self.z = {**datos, "zones": [], "levels": []}, None
     def zona(self, id, nombre, emoji, desc): self.z = zona(id, nombre, emoji, desc); self.k = 0; self.d["zones"].append(self.z)
-    def n(self, titulo, emoji, ficha, items, gen=None, count=None, lectura=None, voz=None):
+    def n(self, titulo, emoji, ficha, items, gen=None, count=None, lectura=None, voz=None, es=None):
         self.k += 1
         l = {"id": f"{self.d['id'][0]}5-{self.z['id']}-{self.k}", "zone": self.z["id"], "title": titulo, "emoji": emoji}
         if count: l["count"] = count
-        dice, tit = voz or habla(ficha[1]), habla(ficha[0])
-        l["reading"] = {"kind": "lectura" if lectura else "ficha", "title": ficha[0], "emoji": lectura or "📘", "text": ficha[1], **({"vozTitulo": tit} if tit != ficha[0] else {}), **({"voz": dice} if dice != ficha[1] else {})}
+        ing = self.d.get("lang") == "en"; dice, tit = voz or (ficha[1] if ing else habla(ficha[1])), ficha[0] if ing else habla(ficha[0])
+        l["reading"] = {"kind": "lectura" if lectura else "ficha", "title": ficha[0], "emoji": lectura or "📘", "text": ficha[1], **({"vozTitulo": tit} if tit != ficha[0] else {}), **({"voz": dice} if dice != ficha[1] else {}), **({"lang": "en", "es": es} if es else {})}
         if gen: l["gen"] = gen
         l["items"] = items; vistos = set()
         for it in items:

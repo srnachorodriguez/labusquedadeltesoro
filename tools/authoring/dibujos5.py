@@ -1,4 +1,6 @@
 """Dibujos de las preguntas de 5º. Las piezas con data-z se pueden tocar."""
+import json
+from pathlib import Path
 T = 'stroke="#1b2a38" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"'
 F = 'stroke="#1b2a38" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"'
 def svg(w, h, b): return f'<svg viewBox="0 0 {w} {h}">{b}</svg>'
@@ -45,3 +47,49 @@ def robot(filas, orden=None):
             elif tap: o += f'<text x="{X + 25}" y="{Y + 34}" font-size="24" font-weight="700" text-anchor="middle" fill="#1b2a38">{c}</text>'
             o += '</g>'
     return svg(len(filas[0]) * 50 + 8, len(filas) * 50 + 8, o)
+
+# ---------- Mapas (mapas.json, de hacer_mapas.py) ----------
+_J = lambda n: json.loads((Path(__file__).parent / n).read_text(encoding='utf-8'))
+_ESP, _EUR, _MUN = _J('mapas.json')['espana'], _J('mapas.json')['europa'], _J('mundo.json')['continentes']
+TIERRA = ['#f7d794', '#cfe3a8', '#f6c1b0', '#bfe0d2', '#e3cdec', '#ffe0a8']
+def _base(relleno, tap):
+    o = f'<rect width="{_ESP["ancho"]}" height="{_ESP["alto"]}" rx="8" fill="#a9d8f0"/>'
+    for i, (n, c) in enumerate(_ESP['comunidades'].items()): o += f'<path{f" data-z={chr(34)}{n}{chr(34)}" if tap else ""} d="{c["d"]}" fill="{relleno or TIERRA[i % 6]}" stroke="#5b4a33" stroke-width="{.8 if tap else .4}" stroke-linejoin="round"/>'
+    return o + '<path d="M164 150H258V190H164Z" fill="none" stroke="#5b4a33" stroke-width=".8" stroke-dasharray="3 2"/>'
+def espana(): return svg(_ESP['ancho'], _ESP['alto'], _base(None, True))
+def rios():
+    AZ = '#1f6fd1'; o = _base('#f4ecd4', False)
+    for n, d in _ESP['rios'].items(): o += f'<g data-z="{n}"><path d="{d}" fill="none" stroke="#fff" stroke-opacity=".01" stroke-width="10"/><path d="{d}" fill="none" stroke="{AZ}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></g>'
+    return svg(_ESP['ancho'], _ESP['alto'], o)
+def relieve():
+    o = _base('#dcecb8', False) + '<path data-z="Meseta" d="M62 52L98 44L118 62L112 100L96 122L66 116L52 86Z" fill="#e8c98a" stroke="#a7804a" stroke-width="1" stroke-dasharray="3 2"/>'
+    for n, p in _ESP['sierras'].items(): d = 'M' + 'L'.join(f'{x} {y}' for x, y in p); o += f'<g data-z="{n}"><path d="{d}" fill="none" stroke="#fff" stroke-opacity=".01" stroke-width="12"/><path d="{d}" fill="none" stroke="#8a5a34" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="{d}" fill="none" stroke="#d9b08a" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 5"/></g>'
+    return svg(_ESP['ancho'], _ESP['alto'], o)
+def _mundo(fill, tap, extra=''): return svg(300, 150, '<rect width="300" height="150" rx="8" fill="#a9d8f0"/>' + ''.join(f'<path{f" data-z={chr(34)}{n}{chr(34)}" if tap else ""} d="{d}" fill="{"#fff" if n == "Antártida" else fill}" stroke="#5a7a3a" stroke-width=".7" stroke-linejoin="round"/>' for n, d in _MUN.items()) + extra)
+def mundo(): return _mundo('#cfe3a8', True)
+def lineas_tierra():
+    """Planisferio con sus líneas imaginarias para tocar."""
+    g = lambda n, d, c: f'<g data-z="{n}"><path d="{d}" fill="none" stroke="#fff" stroke-opacity=".01" stroke-width="12"/><path d="{d}" fill="none" stroke="{c}" stroke-width="2.4"/></g>'
+    return _mundo('#cfe3a8', False, g('ecuador', 'M0 75H300', '#d92626') + g('trópico de Cáncer', 'M0 55.4H300', '#e08a00') + g('trópico de Capricornio', 'M0 94.6H300', '#8e44ad') + g('círculo polar ártico', 'M0 19.6H300', '#1f6fd1') + g('meridiano cero', 'M150 0V150', '#1b2a38'))
+def zonas_clima():
+    b = lambda n, y, h, c: f'<rect data-z="{n}" x="0" y="{y}" width="300" height="{h}" fill="{c}" fill-opacity=".5"/>'
+    return _mundo('#fff7dc', False, b('fría del norte', 0, 19.6, '#4f9fe8') + b('templada del norte', 19.6, 35.8, '#5fb84a') + b('cálida', 55.4, 39.2, '#e8483a') + b('templada del sur', 94.6, 35.8, '#5fb84a') + b('fría del sur', 130.4, 19.6, '#4f9fe8'))
+def capas_tierra(): return svg(200, 200, ''.join(f'<circle data-z="{n}" cx="100" cy="100" r="{r}" fill="{c}" stroke="#1b2a38" stroke-width="2.5"/>' for n, r, c in (('atmósfera', 97, '#cfeaff'), ('corteza', 82, '#7fae4e'), ('manto', 68, '#f08a3c'), ('núcleo', 34, '#ffd84d'))))
+def climograma(t, p):
+    """12 temperaturas y 12 lluvias. Barras azules, lluvia (mm); línea roja, temperatura (°C)."""
+    y = lambda v: 150 - v * 1.3; X = lambda i: 45 + i * 19.5
+    o = ''.join(f'<path d="M34 {y(v):.0f}H268" stroke="#d9ceb0" stroke-width="1"/><text x="30" y="{y(v) + 4:.0f}" font-size="11" text-anchor="end" fill="#c22c50">{v // 2 if v else 0}</text><text x="272" y="{y(v) + 4:.0f}" font-size="11" fill="#1f6fd1">{v}</text>' for v in (0, 20, 40, 60, 80, 100))
+    o += ''.join(f'<rect x="{X(i) - 7:.1f}" y="{y(min(v, 100)):.1f}" width="14" height="{150 - y(min(v, 100)):.1f}" fill="#5aa9ea" stroke="#1b2a38" stroke-width="1.2"/>' for i, v in enumerate(p))
+    o += '<path d="M' + 'L'.join(f'{X(i):.1f} {y(v * 2):.1f}' for i, v in enumerate(t)) + '" fill="none" stroke="#d92626" stroke-width="3.5" stroke-linejoin="round"/>'
+    return svg(300, 172, o + ''.join(f'<text x="{X(i):.1f}" y="166" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2a38">{m}</text>' for i, m in enumerate('EFMAMJJASOND')) + '<text x="4" y="12" font-size="11" fill="#c22c50">°C</text><text x="280" y="12" font-size="11" fill="#1f6fd1">mm</text>')
+
+# ---------- Cuerpo y ciencia ----------
+def z(n, b): return f'<g data-z="{n}">{b}</g>'
+OJO = svg(240, 180, '<path d="M20 90Q120 -10 220 90Q120 190 20 90Z" fill="#fff" stroke="#1b2a38" stroke-width="5"/>' + z("iris", '<circle cx="120" cy="90" r="46" fill="#4f9fe8" stroke="#1b2a38" stroke-width="4"/>') + z("pupila", '<circle cx="120" cy="90" r="20" fill="#1b2a38"/>') + z("pestañas", ''.join(f'<path d="M{x} {y}L{x2} {y2}" stroke="#1b2a38" stroke-width="7" stroke-linecap="round"/>' for x, y, x2, y2 in ((62, 50, 48, 28), (90, 40, 82, 14), (120, 36, 120, 8), (150, 40, 158, 14), (178, 50, 192, 28)))))
+HUESOS = svg(200, 330, z("cráneo", f'<path d="M68 42a32 32 0 0 1 64 0c0 14-6 18-8 26h-48c-2-8-8-12-8-26Z" fill="#fff" {F}/><circle cx="88" cy="44" r="7" fill="#1b2a38"/><circle cx="112" cy="44" r="7" fill="#1b2a38"/>') + z("columna", ''.join(f'<rect x="93" y="{y}" width="14" height="11" rx="4" fill="#ffe9b0" {F}/>' for y in range(72, 178, 13))) + z("costillas", ''.join(f'<path d="M92 {y}Q{58} {y + 2} {60} {y + 17}M108 {y}Q142 {y + 2} 140 {y + 17}" fill="none" stroke="#1b2a38" stroke-width="9" stroke-linecap="round"/><path d="M92 {y}Q58 {y + 2} 60 {y + 17}M108 {y}Q142 {y + 2} 140 {y + 17}" fill="none" stroke="#cfe8ff" stroke-width="5" stroke-linecap="round"/>' for y in (92, 109, 126))) + z("húmero", f'<rect x="32" y="92" width="14" height="62" rx="7" fill="#ffd0dc" {F}/><rect x="154" y="92" width="14" height="62" rx="7" fill="#ffd0dc" {F}/>') + f'<rect x="27" y="158" width="9" height="52" rx="4" fill="#fff" {F}/><rect x="39" y="158" width="9" height="52" rx="4" fill="#fff" {F}/><rect x="152" y="158" width="9" height="52" rx="4" fill="#fff" {F}/><rect x="164" y="158" width="9" height="52" rx="4" fill="#fff" {F}/>' + z("pelvis", f'<path d="M64 182Q100 172 136 182L124 212H110L100 202L90 212H76Z" fill="#e2d4f7" {F}/>') + z("fémur", f'<rect x="72" y="214" width="16" height="58" rx="8" fill="#d8f0c8" {F}/><rect x="112" y="214" width="16" height="58" rx="8" fill="#d8f0c8" {F}/>') + f'<rect x="73" y="276" width="13" height="50" rx="6" fill="#fff" {F}/><rect x="114" y="276" width="13" height="50" rx="6" fill="#fff" {F}/>')
+_CUERPO = f'<path d="M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z" fill="#fbe3cf" {F}/>'
+RESPIRA = svg(200, 262, _CUERPO + z("nariz", f'<path d="M100 36l11 20h-22z" fill="#f6b28f" {F}/>') + z("tráquea", f'<rect x="91" y="80" width="18" height="58" rx="6" fill="#cfe8ff" {F}/>') + z("bronquios", f'<path d="M100 134L74 158M100 134L126 158" stroke="#1b2a38" stroke-width="15" stroke-linecap="round"/><path d="M100 134L74 158M100 134L126 158" stroke="#7fc4f0" stroke-width="9" stroke-linecap="round"/>') + z("pulmones", f'<path d="M84 122Q40 124 36 214Q62 226 88 206V164L74 160Z" fill="#f58ba0" {F}/><path d="M116 122Q160 124 164 214Q138 226 112 206V164L126 160Z" fill="#f58ba0" {F}/>') + z("diafragma", f'<path d="M26 238Q100 204 174 238" fill="none" stroke="#1b2a38" stroke-width="13" stroke-linecap="round"/><path d="M26 238Q100 204 174 238" fill="none" stroke="#c0562f" stroke-width="8" stroke-linecap="round"/>'))
+DIGIERE = svg(200, 262, _CUERPO + z("boca", f'<ellipse cx="100" cy="58" rx="17" ry="8" fill="#d9435b" {F}/>') + z("esófago", f'<rect x="92" y="78" width="15" height="58" rx="6" fill="#f7b7a3" {F}/>') + z("hígado", f'<path d="M34 146Q74 128 96 142Q92 168 40 172Z" fill="#a4553a" {F}/>') + z("estómago", f'<path d="M100 134Q152 126 156 160Q152 190 106 178Q118 162 100 150Z" fill="#f08aa0" {F}/>') + z("intestino grueso", f'<path d="M46 246V192H154V246" fill="none" stroke="#1b2a38" stroke-width="21" stroke-linejoin="round" stroke-linecap="round"/><path d="M46 246V192H154V246" fill="none" stroke="#e9a15a" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/>') + z("intestino delgado", f'<path d="M66 214H134Q142 222 134 230H70Q62 238 70 246H132" fill="none" stroke="#1b2a38" stroke-width="15" stroke-linecap="round"/><path d="M66 214H134Q142 222 134 230H70Q62 238 70 246H132" fill="none" stroke="#ffc9d3" stroke-width="10" stroke-linecap="round"/>'))
+def circuito(cerrado=True, tap=True):
+    q = z if tap else (lambda n, b: b); on = '#ffd84d' if cerrado else '#e9edf2'
+    return svg(260, 170, q("cable", '<path d="M60 130H30V40H100M160 40H230V130H200M110 130H150" fill="none" stroke="#c0392b" stroke-width="7" stroke-linejoin="round"/>') + q("pila", f'<rect x="58" y="112" width="54" height="36" rx="6" fill="#57a83d" {F}/><rect x="112" y="122" width="7" height="16" fill="#8a94a0" {F}/><text x="72" y="137" font-size="20" font-weight="700" text-anchor="middle" fill="#fff">−</text><text x="99" y="137" font-size="20" font-weight="700" text-anchor="middle" fill="#fff">+</text>') + q("bombilla", (('<path d="M130 2V-8M96 14L88 6M164 14L172 6" stroke="#f5a623" stroke-width="5" stroke-linecap="round"/>') if cerrado else '') + f'<circle cx="130" cy="34" r="29" fill="{on}" {F}/><path d="M118 40l6-14 6 12 6-12 6 14" fill="none" stroke="#1b2a38" stroke-width="3"/><rect x="117" y="60" width="26" height="14" rx="3" fill="#8a94a0" {F}/>') + q("interruptor", f'<rect x="146" y="118" width="58" height="26" rx="6" fill="#fff" {F}/><circle cx="158" cy="131" r="5" fill="#1b2a38"/><circle cx="192" cy="131" r="5" fill="#1b2a38"/><path d="M158 131L{"192 131" if cerrado else "186 104"}" stroke="#1b2a38" stroke-width="6" stroke-linecap="round"/>')).replace('viewBox="0 0 260 170"', 'viewBox="0 -14 260 172"')

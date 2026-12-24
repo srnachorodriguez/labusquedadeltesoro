@@ -1,0 +1,3867 @@
+{
+ "id": "ciencias",
+ "name": "El oasis de la ciencia",
+ "short": "Ciencias",
+ "emoji": "🔬",
+ "color": "#1f9d6b",
+ "description": "Experimentos, el cuerpo por dentro, la salud, la materia, la energía y las máquinas.",
+ "zones": [
+  {
+   "id": "inv",
+   "name": "El laboratorio de las palmeras",
+   "emoji": "🔍",
+   "description": "Experimentos, internet con cabeza y la huella que dejamos."
+  },
+  {
+   "id": "cue",
+   "name": "La fuente del cuerpo",
+   "emoji": "❤️",
+   "description": "De la célula a los aparatos: cómo sentimos, nos movemos y nos alimentamos."
+  },
+  {
+   "id": "sal",
+   "name": "La sombra tranquila",
+   "emoji": "🥗",
+   "description": "Comer bien, descansar, sentirse bien y saber ayudar."
+  },
+  {
+   "id": "mat",
+   "name": "La balsa que flota",
+   "emoji": "⛵",
+   "description": "Masa, volumen, densidad, fuerzas y por qué vuelan los aviones."
+  },
+  {
+   "id": "ene",
+   "name": "El taller de la noria",
+   "emoji": "⚡",
+   "description": "Energía, electricidad, máquinas y robots."
+  }
+ ],
+ "levels": [
+  {
+   "id": "c5-inv-1",
+   "zone": "inv",
+   "title": "Un experimento bien hecho",
+   "emoji": "🧪",
+   "reading": {
+    "kind": "ficha",
+    "title": "El método científico",
+    "emoji": "📘",
+    "text": "1. Observo y me hago una pregunta.\n2. Pienso una respuesta posible: la hipótesis.\n3. Hago un experimento para comprobarla.\n4. Apunto los datos.\n5. Saco una conclusión y la cuento.\nSolo se cambia una cosa cada vez. Así se sabe qué la causa.",
+    "voz": "Primero: Observo y me hago una pregunta.\nSegundo: Pienso una respuesta posible: la hipótesis.\nTercero: Hago un experimento para comprobarla.\nCuarto: Apunto los datos.\nQuinto: Saco una conclusión y la cuento.\nSolo se cambia una cosa cada vez. Así se sabe qué la causa."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los pasos",
+     "a": [
+      "Pregunta",
+      "Hipótesis",
+      "Experimento",
+      "Conclusión"
+     ],
+     "e": "Primero la duda y al final la respuesta."
+    },
+    {
+     "q": "«Creo que las plantas crecen más con luz.» ¿Qué es?",
+     "a": "una hipótesis",
+     "o": [
+      "una conclusión",
+      "un dato"
+     ],
+     "e": "Es lo que creemos antes de probarlo.",
+     "pic": "🌱"
+    },
+    {
+     "q": "«La planta con luz creció 6 cm.» ¿Qué es?",
+     "a": "un dato",
+     "o": [
+      "una pregunta",
+      "una hipótesis"
+     ],
+     "e": "Es algo medido.",
+     "pic": "📏"
+    },
+    {
+     "q": "Quieres saber si la luz ayuda a crecer. ¿Qué cambias entre las dos plantas?",
+     "a": "solo la luz",
+     "o": [
+      "la luz y el agua",
+      "la maceta y la tierra"
+     ],
+     "e": "Lo demás tiene que ser igual.",
+     "pic": "🌱",
+     "wide": true
+    },
+    {
+     "q": "El experimento no sale como pensabas. ¿Qué haces?",
+     "a": "apunto lo que ha pasado",
+     "o": [
+      "cambio los datos",
+      "lo escondo"
+     ],
+     "e": "Los resultados no se inventan.",
+     "wide": true
+    },
+    {
+     "q": "¿Para qué se repite un experimento?",
+     "a": "para estar más seguros",
+     "o": [
+      "para gastar tiempo",
+      "para que salga distinto"
+     ],
+     "e": "Si sale igual varias veces, nos fiamos más.",
+     "wide": true
+    },
+    {
+     "q": "¿Con qué verías una célula?",
+     "a": "con un microscopio",
+     "o": [
+      "con un telescopio",
+      "con una brújula"
+     ],
+     "e": "Aumenta lo muy pequeño.",
+     "pic": "🔬"
+    },
+    {
+     "q": "¿Con qué medirías la temperatura del agua?",
+     "a": "con un termómetro",
+     "o": [
+      "con una balanza",
+      "con una regla"
+     ],
+     "e": "Mide los grados.",
+     "pic": "🌡️"
+    },
+    {
+     "t": "match",
+     "q": "Une cada instrumento con lo que mide",
+     "p": [
+      [
+       "balanza",
+       "masa"
+      ],
+      [
+       "cronómetro",
+       "tiempo"
+      ],
+      [
+       "cinta métrica",
+       "longitud"
+      ],
+      [
+       "probeta",
+       "volumen"
+      ]
+     ],
+     "e": "Cada medida tiene su instrumento."
+    },
+    {
+     "t": "sort",
+     "q": "¿Pregunta de ciencia o de gustos?",
+     "g": [
+      [
+       "Ciencia",
+       [
+        "¿Flota el hielo?",
+        "¿Qué comen las abejas?",
+        "¿A qué temperatura hierve?"
+       ]
+      ],
+      [
+       "Gustos",
+       [
+        "¿Qué color es más bonito?",
+        "¿Mola el fútbol?",
+        "¿Cuál es la mejor canción?"
+       ]
+      ]
+     ],
+     "e": "Las de ciencia se pueden comprobar."
+    },
+    {
+     "t": "tf",
+     "q": "Si una científica se equivoca, ya no sirve para nada.",
+     "a": false,
+     "e": "De los errores también se aprende."
+    },
+    {
+     "t": "tf",
+     "q": "En el laboratorio hay que usar gafas y no probar nada.",
+     "a": true,
+     "e": "La seguridad es lo primero.",
+     "pic": "🥽"
+    }
+   ]
+  },
+  {
+   "id": "c5-inv-2",
+   "zone": "inv",
+   "title": "Buscar en internet con cabeza",
+   "emoji": "💻",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Me lo creo?",
+    "emoji": "📘",
+    "text": "Mira quién lo dice: un museo, una universidad o un organismo oficial son más fiables que un desconocido.\nCompáralo en dos o tres sitios y mira la fecha.\nUna buena contraseña es larga, con letras, números y signos, y no se comparte.\nTus datos y tus fotos son tuyos: nombre, dirección, colegio y teléfono no se dan."
+   },
+   "items": [
+    {
+     "q": "Buscas datos sobre momias. ¿Cuál es más fiable?",
+     "a": "la web de un museo",
+     "o": [
+      "un anuncio",
+      "un comentario sin firma"
+     ],
+     "e": "La escriben personas que lo han estudiado.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es la contraseña más segura?",
+     "a": "Camello7!Verde_Luna",
+     "o": [
+      "1234",
+      "tu nombre"
+     ],
+     "e": "Es larga y mezcla letras, números y signos.",
+     "wide": true
+    },
+    {
+     "q": "Alguien que no conoces te pide tu dirección. ¿Qué haces?",
+     "a": "no contesto y se lo digo a un adulto",
+     "o": [
+      "se la doy",
+      "le pido la suya"
+     ],
+     "e": "Los datos personales no se dan.",
+     "wide": true
+    },
+    {
+     "q": "«¡Has ganado un móvil! Pulsa aquí.» ¿Qué es seguramente?",
+     "a": "un engaño",
+     "o": [
+      "un premio",
+      "una noticia"
+     ],
+     "e": "Nadie regala móviles a desconocidos.",
+     "pic": "📱"
+    },
+    {
+     "q": "Lees algo muy raro. ¿Qué haces antes de compartirlo?",
+     "a": "lo compruebo en otros sitios",
+     "o": [
+      "lo envío a todos",
+      "le pongo un título mejor"
+     ],
+     "e": "Puede ser un bulo.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es un bulo?",
+     "a": "una noticia falsa que se comparte",
+     "o": [
+      "un tipo de virus del cuerpo",
+      "un juego"
+     ],
+     "e": "Se extiende porque nadie la comprueba.",
+     "wide": true
+    },
+    {
+     "q": "Copias un texto para un trabajo. ¿Qué falta?",
+     "a": "decir de dónde lo has sacado",
+     "o": [
+      "cambiar el color",
+      "nada"
+     ],
+     "e": "Hay que citar la fuente, y mejor con tus palabras.",
+     "wide": true
+    },
+    {
+     "q": "Quieres subir una foto en la que sale tu amigo. ¿Qué haces?",
+     "a": "le pido permiso",
+     "o": [
+      "la subo y ya",
+      "le pongo un filtro"
+     ],
+     "e": "Su imagen es suya.",
+     "pic": "📷"
+    },
+    {
+     "t": "sort",
+     "q": "¿Se puede contar en internet?",
+     "g": [
+      [
+       "Sí",
+       [
+        "mi libro favorito",
+        "un truco de cocina",
+        "un dibujo mío"
+       ]
+      ],
+      [
+       "No",
+       [
+        "mi dirección",
+        "mi contraseña",
+        "el horario de mi casa"
+       ]
+      ]
+     ],
+     "e": "Lo personal no se publica."
+    },
+    {
+     "t": "match",
+     "q": "Une cada pregunta con lo que comprueba",
+     "p": [
+      [
+       "¿Quién lo dice?",
+       "el autor"
+      ],
+      [
+       "¿Cuándo?",
+       "la fecha"
+      ],
+      [
+       "¿Lo dicen otros?",
+       "que es verdad"
+      ]
+     ],
+     "e": "Tres preguntas antes de creerlo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena para buscar bien",
+     "a": [
+      "Pienso qué quiero saber.",
+      "Escribo palabras clave.",
+      "Comparo varias páginas.",
+      "Lo cuento con mis palabras."
+     ],
+     "e": "Pensar antes ahorra tiempo."
+    },
+    {
+     "t": "tf",
+     "q": "El primer resultado de un buscador es siempre el mejor.",
+     "a": false,
+     "e": "A veces es un anuncio."
+    },
+    {
+     "t": "tf",
+     "q": "Si alguien se burla de otro en un chat, hay que contárselo a un adulto.",
+     "a": true,
+     "e": "Eso es ayudar, no chivarse."
+    }
+   ]
+  },
+  {
+   "id": "c5-inv-3",
+   "zone": "inv",
+   "title": "La huella ecológica",
+   "emoji": "👣",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo que gastamos deja huella",
+    "emoji": "📘",
+    "text": "La huella ecológica mide cuánta naturaleza hace falta para lo que consumimos.\nReducir: usar menos. Reutilizar: darle otra vida. Reciclar: que se convierta en algo nuevo. En ese orden.\nAmarillo: envases y latas. Azul: papel y cartón. Verde: vidrio. Marrón: restos de comida. Gris: lo demás."
+   },
+   "items": [
+    {
+     "q": "¿Qué deja menos huella para ir a clase cerca?",
+     "a": "ir andando",
+     "o": [
+      "ir en coche",
+      "ir en taxi"
+     ],
+     "e": "No gasta combustible.",
+     "pic": "🚶"
+    },
+    {
+     "q": "¿Qué es lo primero y mejor?",
+     "a": "reducir",
+     "o": [
+      "reciclar",
+      "tirar"
+     ],
+     "e": "Lo que no se gasta no contamina."
+    },
+    {
+     "q": "Con un bote de cristal hago un portalápices. ¿Qué es?",
+     "a": "reutilizar",
+     "o": [
+      "reciclar",
+      "reducir"
+     ],
+     "e": "Le doy otra vida sin transformarlo en fábrica.",
+     "pic": "✏️"
+    },
+    {
+     "q": "¿Dónde va una lata?",
+     "a": "al contenedor amarillo",
+     "o": [
+      "al azul",
+      "al verde"
+     ],
+     "e": "Con los envases.",
+     "pic": "🥫"
+    },
+    {
+     "q": "¿Dónde va una botella de vidrio?",
+     "a": "al contenedor verde",
+     "o": [
+      "al amarillo",
+      "al gris"
+     ],
+     "e": "Sin el tapón.",
+     "pic": "🍾"
+    },
+    {
+     "q": "¿Dónde va la piel del plátano?",
+     "a": "al contenedor marrón",
+     "o": [
+      "al azul",
+      "al amarillo"
+     ],
+     "e": "Se convierte en abono.",
+     "pic": "🍌"
+    },
+    {
+     "q": "¿Dónde van las pilas gastadas?",
+     "a": "a un punto limpio",
+     "o": [
+      "al gris",
+      "al amarillo"
+     ],
+     "e": "Contaminan mucho: también hay cajas en las tiendas.",
+     "pic": "🔋"
+    },
+    {
+     "q": "¿Qué ahorra más agua?",
+     "a": "una ducha corta",
+     "o": [
+      "un baño lleno",
+      "dejar el grifo abierto"
+     ],
+     "e": "Un baño gasta varias veces más.",
+     "pic": "🚿"
+    },
+    {
+     "q": "¿Qué fruta deja menos huella?",
+     "a": "la de temporada y de cerca",
+     "o": [
+      "la que viene en avión",
+      "la envuelta en plástico"
+     ],
+     "e": "No viaja tanto ni lleva envase.",
+     "pic": "🍊",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Dónde va cada cosa?",
+     "g": [
+      [
+       "Amarillo",
+       [
+        "yogur vacío",
+        "brik",
+        "bolsa de plástico"
+       ]
+      ],
+      [
+       "Azul",
+       [
+        "periódico",
+        "caja de cartón",
+        "cuaderno usado"
+       ]
+      ],
+      [
+       "Marrón",
+       [
+        "cáscara de huevo",
+        "raspas",
+        "pan duro"
+       ]
+      ]
+     ],
+     "e": "Separar bien ayuda a reciclar."
+    },
+    {
+     "t": "sort",
+     "q": "¿Aumenta o reduce la huella?",
+     "g": [
+      [
+       "Aumenta",
+       [
+        "dejar luces encendidas",
+        "comprar sin necesidad",
+        "usar y tirar"
+       ]
+      ],
+      [
+       "Reduce",
+       [
+        "llevar bolsa de tela",
+        "arreglar la ropa",
+        "compartir coche"
+       ]
+      ]
+     ],
+     "e": "Pequeños gestos de cada día."
+    },
+    {
+     "t": "tf",
+     "q": "Reciclar gasta menos energía que fabricar de cero en la mayoría de los casos.",
+     "a": true,
+     "e": "Una lata reciclada ahorra muchísima energía."
+    },
+    {
+     "t": "tf",
+     "q": "El agua dulce del planeta no se acaba nunca, así que da igual gastarla.",
+     "a": false,
+     "e": "Hay poca y hay que cuidarla."
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-1",
+   "zone": "cue",
+   "title": "De la célula al cuerpo",
+   "emoji": "🔬",
+   "reading": {
+    "kind": "ficha",
+    "title": "De lo pequeño a lo grande",
+    "emoji": "📘",
+    "text": "Célula: la parte viva más pequeña.\nTejido: muchas células iguales juntas.\nÓrgano: varios tejidos que hacen un trabajo, como el corazón.\nAparato o sistema: varios órganos que colaboran.\nTodos juntos forman el organismo: tú."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena de menor a mayor",
+     "a": [
+      "célula",
+      "tejido",
+      "órgano",
+      "aparato",
+      "organismo"
+     ],
+     "e": "Cada uno está formado por los anteriores."
+    },
+    {
+     "q": "¿Qué es el corazón?",
+     "a": "un órgano",
+     "o": [
+      "un tejido",
+      "una célula"
+     ],
+     "e": "Está hecho de varios tejidos.",
+     "pic": "❤️"
+    },
+    {
+     "q": "¿Qué es una neurona?",
+     "a": "una célula",
+     "o": [
+      "un órgano",
+      "un aparato"
+     ],
+     "e": "Es una célula nerviosa."
+    },
+    {
+     "q": "Muchas células musculares juntas forman…",
+     "a": "un tejido",
+     "o": [
+      "un aparato",
+      "un hueso"
+     ],
+     "e": "El tejido muscular."
+    },
+    {
+     "q": "Boca, estómago e intestinos forman…",
+     "a": "un aparato",
+     "o": [
+      "un tejido",
+      "una célula"
+     ],
+     "e": "El aparato digestivo."
+    },
+    {
+     "q": "¿Qué necesitas para ver una célula?",
+     "a": "un microscopio",
+     "o": [
+      "unas gafas",
+      "un espejo"
+     ],
+     "e": "Son pequeñísimas.",
+     "pic": "🔬"
+    },
+    {
+     "q": "Las tres funciones vitales son nutrición, relación y…",
+     "a": "reproducción",
+     "o": [
+      "diversión",
+      "digestión"
+     ],
+     "e": "Las hacen todos los seres vivos."
+    },
+    {
+     "q": "¿Qué función hace el ojo?",
+     "a": "relación",
+     "o": [
+      "nutrición",
+      "reproducción"
+     ],
+     "e": "Nos informa de lo que hay alrededor.",
+     "pic": "👀"
+    },
+    {
+     "t": "match",
+     "q": "Une cada aparato con un órgano",
+     "p": [
+      [
+       "digestivo",
+       "estómago"
+      ],
+      [
+       "respiratorio",
+       "pulmones"
+      ],
+      [
+       "circulatorio",
+       "corazón"
+      ],
+      [
+       "excretor",
+       "riñones"
+      ]
+     ],
+     "e": "Cada aparato tiene sus órganos."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué función es?",
+     "g": [
+      [
+       "Nutrición",
+       [
+        "respirar",
+        "comer",
+        "hacer pis"
+       ]
+      ],
+      [
+       "Relación",
+       [
+        "ver",
+        "oír",
+        "correr"
+       ]
+      ]
+     ],
+     "e": "Nutrirse no es solo comer."
+    },
+    {
+     "t": "tf",
+     "q": "Hay seres vivos que tienen una sola célula.",
+     "a": true,
+     "e": "Como las bacterias."
+    },
+    {
+     "t": "tf",
+     "q": "Un hueso no tiene células: está muerto.",
+     "a": false,
+     "e": "Está vivo: crece y se repara."
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-2",
+   "zone": "cue",
+   "title": "Los cinco sentidos por dentro",
+   "emoji": "👁️",
+   "reading": {
+    "kind": "ficha",
+    "title": "De fuera al cerebro",
+    "emoji": "📘",
+    "text": "Ojo: la luz entra por la pupila, que se abre y se cierra. El iris es la parte de color. En el fondo, la retina recibe la imagen.\nOído: el sonido hace vibrar el tímpano y unos huesecillos.\nNariz y lengua: notan olores y sabores. Las papilas están en la lengua.\nPiel: nota frío, calor, dolor y presión.\nLos nervios llevan todo al cerebro."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca la pupila",
+     "svg": "<svg viewBox=\"0 0 240 180\"><path d=\"M20 90Q120 -10 220 90Q120 190 20 90Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"5\"/><g data-z=\"iris\"><circle cx=\"120\" cy=\"90\" r=\"46\" fill=\"#4f9fe8\" stroke=\"#1b2a38\" stroke-width=\"4\"/></g><g data-z=\"pupila\"><circle cx=\"120\" cy=\"90\" r=\"20\" fill=\"#1b2a38\"/></g><g data-z=\"pestañas\"><path d=\"M62 50L48 28\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M90 40L82 14\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M120 36L120 8\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M150 40L158 14\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M178 50L192 28\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "pupila",
+     "e": "Es el agujero por donde entra la luz."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el iris",
+     "svg": "<svg viewBox=\"0 0 240 180\"><path d=\"M20 90Q120 -10 220 90Q120 190 20 90Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"5\"/><g data-z=\"iris\"><circle cx=\"120\" cy=\"90\" r=\"46\" fill=\"#4f9fe8\" stroke=\"#1b2a38\" stroke-width=\"4\"/></g><g data-z=\"pupila\"><circle cx=\"120\" cy=\"90\" r=\"20\" fill=\"#1b2a38\"/></g><g data-z=\"pestañas\"><path d=\"M62 50L48 28\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M90 40L82 14\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M120 36L120 8\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M150 40L158 14\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M178 50L192 28\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "iris",
+     "e": "Es la parte de color."
+    },
+    {
+     "t": "tap",
+     "q": "Toca las pestañas",
+     "svg": "<svg viewBox=\"0 0 240 180\"><path d=\"M20 90Q120 -10 220 90Q120 190 20 90Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"5\"/><g data-z=\"iris\"><circle cx=\"120\" cy=\"90\" r=\"46\" fill=\"#4f9fe8\" stroke=\"#1b2a38\" stroke-width=\"4\"/></g><g data-z=\"pupila\"><circle cx=\"120\" cy=\"90\" r=\"20\" fill=\"#1b2a38\"/></g><g data-z=\"pestañas\"><path d=\"M62 50L48 28\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M90 40L82 14\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M120 36L120 8\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M150 40L158 14\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M178 50L192 28\" stroke=\"#1b2a38\" stroke-width=\"7\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "pestañas",
+     "e": "Protegen del polvo."
+    },
+    {
+     "q": "Hay mucha luz. ¿Qué hace la pupila?",
+     "a": "se hace pequeña",
+     "o": [
+      "se hace grande",
+      "cambia de color"
+     ],
+     "e": "Así entra menos luz.",
+     "pic": "☀️"
+    },
+    {
+     "q": "¿Dónde se forma la imagen?",
+     "a": "en la retina",
+     "o": [
+      "en las pestañas",
+      "en el tímpano"
+     ],
+     "e": "Está en el fondo del ojo."
+    },
+    {
+     "q": "¿Qué vibra con el sonido?",
+     "a": "el tímpano",
+     "o": [
+      "la pupila",
+      "la lengua"
+     ],
+     "e": "Es una piel muy fina dentro del oído.",
+     "pic": "👂"
+    },
+    {
+     "q": "¿Dónde están las papilas gustativas?",
+     "a": "en la lengua",
+     "o": [
+      "en la nariz",
+      "en los dientes"
+     ],
+     "e": "Notan los sabores.",
+     "pic": "👅"
+    },
+    {
+     "q": "¿Cuál es el órgano más grande del cuerpo?",
+     "a": "la piel",
+     "o": [
+      "el ojo",
+      "el hígado"
+     ],
+     "e": "Cubre todo el cuerpo."
+    },
+    {
+     "q": "¿Quién entiende lo que ves?",
+     "a": "el cerebro",
+     "o": [
+      "el ojo",
+      "la piel"
+     ],
+     "e": "El ojo recoge la luz y el cerebro la interpreta."
+    },
+    {
+     "t": "match",
+     "q": "Une cada sabor con un alimento",
+     "p": [
+      [
+       "dulce",
+       "miel"
+      ],
+      [
+       "salado",
+       "anchoa"
+      ],
+      [
+       "ácido",
+       "limón"
+      ],
+      [
+       "amargo",
+       "café"
+      ]
+     ],
+     "e": "El quinto sabor se llama umami."
+    },
+    {
+     "t": "match",
+     "q": "Une cada sentido con su parte",
+     "p": [
+      [
+       "vista",
+       "retina"
+      ],
+      [
+       "oído",
+       "tímpano"
+      ],
+      [
+       "gusto",
+       "papilas"
+      ],
+      [
+       "tacto",
+       "piel"
+      ]
+     ],
+     "e": "Cada sentido tiene su receptor."
+    },
+    {
+     "t": "tf",
+     "q": "Escuchar música muy alta con auriculares puede dañar el oído.",
+     "a": true,
+     "e": "Y ese daño no se cura.",
+     "pic": "🎧"
+    },
+    {
+     "t": "tf",
+     "q": "Con la nariz tapada, la comida sabe menos.",
+     "a": true,
+     "e": "El olfato ayuda al gusto.",
+     "pic": "🤧"
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-3",
+   "zone": "cue",
+   "title": "El sistema nervioso",
+   "emoji": "🧠",
+   "reading": {
+    "kind": "ficha",
+    "title": "El centro de mando",
+    "emoji": "📘",
+    "text": "Encéfalo, dentro del cráneo: el cerebro piensa, recuerda y decide; el cerebelo cuida el equilibrio; el bulbo controla la respiración y los latidos.\nMédula espinal: baja por dentro de la columna.\nNervios: los cables que van a todo el cuerpo. Están hechos de neuronas.\nActo voluntario: lo decides. Reflejo: es automático y muy rápido."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ves un balón y le das una patada. Ordena.",
+     "a": [
+      "El ojo ve el balón.",
+      "Un nervio avisa al cerebro.",
+      "El cerebro da la orden.",
+      "La pierna se mueve."
+     ],
+     "e": "Todo pasa en menos de un segundo."
+    },
+    {
+     "q": "¿Qué parte cuida el equilibrio?",
+     "a": "el cerebelo",
+     "o": [
+      "el cerebro",
+      "la médula"
+     ],
+     "e": "Trabaja mucho cuando montas en bici.",
+     "pic": "🚲"
+    },
+    {
+     "q": "¿Qué parte controla los latidos sin que lo pienses?",
+     "a": "el bulbo",
+     "o": [
+      "el cerebelo",
+      "la mano"
+     ],
+     "e": "También la respiración.",
+     "pic": "❤️"
+    },
+    {
+     "q": "¿Por dónde va la médula espinal?",
+     "a": "por dentro de la columna",
+     "o": [
+      "por el brazo",
+      "por el estómago"
+     ],
+     "e": "Las vértebras la protegen.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué protege el cerebro?",
+     "a": "el cráneo",
+     "o": [
+      "las costillas",
+      "la piel solo"
+     ],
+     "e": "Es como un casco de hueso."
+    },
+    {
+     "q": "Quitas la mano de algo que quema. ¿Qué es?",
+     "a": "un acto reflejo",
+     "o": [
+      "un acto voluntario",
+      "un sueño"
+     ],
+     "e": "La médula responde sin esperar al cerebro.",
+     "pic": "🔥"
+    },
+    {
+     "q": "Eliges un libro. ¿Qué es?",
+     "a": "un acto voluntario",
+     "o": [
+      "un acto reflejo",
+      "una digestión"
+     ],
+     "e": "Lo decides tú.",
+     "pic": "📚"
+    },
+    {
+     "q": "¿Cómo se llaman las células nerviosas?",
+     "a": "neuronas",
+     "o": [
+      "glóbulos",
+      "papilas"
+     ],
+     "e": "Se pasan mensajes unas a otras."
+    },
+    {
+     "t": "sort",
+     "q": "¿Voluntario o reflejo?",
+     "g": [
+      [
+       "Voluntario",
+       [
+        "escribir",
+        "saltar a la comba",
+        "saludar"
+       ]
+      ],
+      [
+       "Reflejo",
+       [
+        "estornudar",
+        "parpadear por el viento",
+        "dar un respingo"
+       ]
+      ]
+     ],
+     "e": "El reflejo no se decide."
+    },
+    {
+     "t": "match",
+     "q": "Une cada parte con su trabajo",
+     "p": [
+      [
+       "cerebro",
+       "pensar"
+      ],
+      [
+       "cerebelo",
+       "equilibrio"
+      ],
+      [
+       "nervios",
+       "llevar mensajes"
+      ],
+      [
+       "bulbo",
+       "respiración"
+      ]
+     ],
+     "e": "Todas trabajan juntas."
+    },
+    {
+     "t": "tf",
+     "q": "Dormir ayuda al cerebro a recordar lo que has aprendido.",
+     "a": true,
+     "e": "Mientras duermes, ordena los recuerdos.",
+     "pic": "😴"
+    },
+    {
+     "t": "tf",
+     "q": "Solo usamos el diez por ciento del cerebro.",
+     "a": false,
+     "e": "Es un bulo: lo usamos entero."
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-4",
+   "zone": "cue",
+   "title": "Huesos, músculos y articulaciones",
+   "emoji": "🦴",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo que nos sostiene y nos mueve",
+    "emoji": "📘",
+    "text": "Los huesos sostienen y protegen. Un adulto tiene 206.\nCráneo, columna, costillas, húmero en el brazo, pelvis en la cadera y fémur en el muslo, que es el más largo.\nArticulación: donde se unen dos huesos. Codo, rodilla, hombro.\nLos músculos tiran de los huesos. El bíceps dobla el brazo y el tríceps lo estira.",
+    "voz": "Los huesos sostienen y protegen. Un adulto tiene doscientos seis.\nCráneo, columna, costillas, húmero en el brazo, pelvis en la cadera y fémur en el muslo, que es el más largo.\nArticulación: donde se unen dos huesos. Codo, rodilla, hombro.\nLos músculos tiran de los huesos. El bíceps dobla el brazo y el tríceps lo estira."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca el cráneo",
+     "svg": "<svg viewBox=\"0 0 200 330\"><g data-z=\"cráneo\"><path d=\"M68 42a32 32 0 0 1 64 0c0 14-6 18-8 26h-48c-2-8-8-12-8-26Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/><circle cx=\"112\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/></g><g data-z=\"columna\"><rect x=\"93\" y=\"72\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"85\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"98\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"111\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"124\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"137\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"150\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"163\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"176\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"costillas\"><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g data-z=\"húmero\"><rect x=\"32\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"154\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"27\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"39\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"152\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"pelvis\"><path d=\"M64 182Q100 172 136 182L124 212H110L100 202L90 212H76Z\" fill=\"#e2d4f7\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"fémur\"><rect x=\"72\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"73\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+     "a": "cráneo",
+     "e": "Protege el cerebro."
+    },
+    {
+     "t": "tap",
+     "q": "Toca la columna",
+     "svg": "<svg viewBox=\"0 0 200 330\"><g data-z=\"cráneo\"><path d=\"M68 42a32 32 0 0 1 64 0c0 14-6 18-8 26h-48c-2-8-8-12-8-26Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/><circle cx=\"112\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/></g><g data-z=\"columna\"><rect x=\"93\" y=\"72\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"85\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"98\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"111\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"124\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"137\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"150\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"163\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"176\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"costillas\"><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g data-z=\"húmero\"><rect x=\"32\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"154\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"27\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"39\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"152\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"pelvis\"><path d=\"M64 182Q100 172 136 182L124 212H110L100 202L90 212H76Z\" fill=\"#e2d4f7\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"fémur\"><rect x=\"72\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"73\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+     "a": "columna",
+     "e": "Nos mantiene derechos."
+    },
+    {
+     "t": "tap",
+     "q": "Toca las costillas",
+     "svg": "<svg viewBox=\"0 0 200 330\"><g data-z=\"cráneo\"><path d=\"M68 42a32 32 0 0 1 64 0c0 14-6 18-8 26h-48c-2-8-8-12-8-26Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/><circle cx=\"112\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/></g><g data-z=\"columna\"><rect x=\"93\" y=\"72\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"85\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"98\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"111\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"124\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"137\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"150\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"163\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"176\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"costillas\"><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g data-z=\"húmero\"><rect x=\"32\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"154\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"27\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"39\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"152\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"pelvis\"><path d=\"M64 182Q100 172 136 182L124 212H110L100 202L90 212H76Z\" fill=\"#e2d4f7\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"fémur\"><rect x=\"72\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"73\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+     "a": "costillas",
+     "e": "Protegen el corazón y los pulmones."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el húmero",
+     "svg": "<svg viewBox=\"0 0 200 330\"><g data-z=\"cráneo\"><path d=\"M68 42a32 32 0 0 1 64 0c0 14-6 18-8 26h-48c-2-8-8-12-8-26Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/><circle cx=\"112\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/></g><g data-z=\"columna\"><rect x=\"93\" y=\"72\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"85\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"98\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"111\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"124\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"137\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"150\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"163\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"176\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"costillas\"><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g data-z=\"húmero\"><rect x=\"32\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"154\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"27\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"39\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"152\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"pelvis\"><path d=\"M64 182Q100 172 136 182L124 212H110L100 202L90 212H76Z\" fill=\"#e2d4f7\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"fémur\"><rect x=\"72\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"73\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+     "a": "húmero",
+     "e": "Es el hueso del brazo."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el fémur",
+     "svg": "<svg viewBox=\"0 0 200 330\"><g data-z=\"cráneo\"><path d=\"M68 42a32 32 0 0 1 64 0c0 14-6 18-8 26h-48c-2-8-8-12-8-26Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/><circle cx=\"112\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/></g><g data-z=\"columna\"><rect x=\"93\" y=\"72\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"85\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"98\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"111\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"124\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"137\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"150\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"163\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"176\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"costillas\"><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g data-z=\"húmero\"><rect x=\"32\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"154\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"27\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"39\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"152\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"pelvis\"><path d=\"M64 182Q100 172 136 182L124 212H110L100 202L90 212H76Z\" fill=\"#e2d4f7\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"fémur\"><rect x=\"72\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"73\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+     "a": "fémur",
+     "e": "Es el hueso más largo: está en el muslo."
+    },
+    {
+     "t": "tap",
+     "q": "Toca la pelvis",
+     "svg": "<svg viewBox=\"0 0 200 330\"><g data-z=\"cráneo\"><path d=\"M68 42a32 32 0 0 1 64 0c0 14-6 18-8 26h-48c-2-8-8-12-8-26Z\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/><circle cx=\"112\" cy=\"44\" r=\"7\" fill=\"#1b2a38\"/></g><g data-z=\"columna\"><rect x=\"93\" y=\"72\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"85\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"98\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"111\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"124\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"137\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"150\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"163\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"93\" y=\"176\" width=\"14\" height=\"11\" rx=\"4\" fill=\"#ffe9b0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"costillas\"><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 92Q58 94 60 109M108 92Q142 94 140 109\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 109Q58 111 60 126M108 109Q142 111 140 126\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M92 126Q58 128 60 143M108 126Q142 128 140 143\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><g data-z=\"húmero\"><rect x=\"32\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"154\" y=\"92\" width=\"14\" height=\"62\" rx=\"7\" fill=\"#ffd0dc\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"27\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"39\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"152\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"164\" y=\"158\" width=\"9\" height=\"52\" rx=\"4\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"pelvis\"><path d=\"M64 182Q100 172 136 182L124 212H110L100 202L90 212H76Z\" fill=\"#e2d4f7\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"fémur\"><rect x=\"72\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"214\" width=\"16\" height=\"58\" rx=\"8\" fill=\"#d8f0c8\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"73\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"114\" y=\"276\" width=\"13\" height=\"50\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+     "a": "pelvis",
+     "e": "Une la columna con las piernas."
+    },
+    {
+     "q": "¿Qué une dos huesos y deja que se muevan?",
+     "a": "una articulación",
+     "o": [
+      "un músculo",
+      "un nervio"
+     ],
+     "e": "Como el codo o la rodilla."
+    },
+    {
+     "q": "¿Qué músculo dobla el brazo?",
+     "a": "el bíceps",
+     "o": [
+      "el cuádriceps",
+      "los gemelos"
+     ],
+     "e": "Se pone duro cuando doblas.",
+     "pic": "💪"
+    },
+    {
+     "q": "¿Dónde está el cuádriceps?",
+     "a": "en el muslo",
+     "o": [
+      "en la espalda",
+      "en la cara"
+     ],
+     "e": "Es muy potente: sirve para correr."
+    },
+    {
+     "q": "¿Qué músculo trabaja sin que lo mandes?",
+     "a": "el corazón",
+     "o": [
+      "el bíceps",
+      "los gemelos"
+     ],
+     "e": "Late solo toda la vida.",
+     "pic": "❤️"
+    },
+    {
+     "t": "sort",
+     "q": "¿Hueso, músculo o articulación?",
+     "g": [
+      [
+       "Hueso",
+       [
+        "fémur",
+        "costilla",
+        "radio"
+       ]
+      ],
+      [
+       "Músculo",
+       [
+        "bíceps",
+        "gemelos",
+        "abdominales"
+       ]
+      ],
+      [
+       "Articulación",
+       [
+        "codo",
+        "rodilla",
+        "tobillo"
+       ]
+      ]
+     ],
+     "e": "Los huesos y los músculos se encuentran en las articulaciones."
+    },
+    {
+     "t": "tf",
+     "q": "Los músculos empujan los huesos.",
+     "a": false,
+     "e": "Solo pueden tirar de ellos. Por eso van por parejas."
+    },
+    {
+     "t": "tf",
+     "q": "El calcio de la leche y el sol ayudan a tener huesos fuertes.",
+     "a": true,
+     "e": "Con el sol fabricamos vitamina D.",
+     "pic": "🥛"
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-5",
+   "zone": "cue",
+   "title": "La digestión",
+   "emoji": "🍎",
+   "reading": {
+    "kind": "ficha",
+    "title": "El viaje de la comida",
+    "emoji": "📘",
+    "text": "Boca: los dientes trituran y la saliva moja.\nEsófago: el tubo que baja.\nEstómago: los jugos gástricos deshacen la comida.\nIntestino delgado: los nutrientes pasan a la sangre.\nIntestino grueso: se absorbe agua y se forman las heces.\nEl hígado y el páncreas echan jugos que ayudan."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca el estómago",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"boca\"><ellipse cx=\"100\" cy=\"58\" rx=\"17\" ry=\"8\" fill=\"#d9435b\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"esófago\"><rect x=\"92\" y=\"78\" width=\"15\" height=\"58\" rx=\"6\" fill=\"#f7b7a3\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"hígado\"><path d=\"M34 146Q74 128 96 142Q92 168 40 172Z\" fill=\"#a4553a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"estómago\"><path d=\"M100 134Q152 126 156 160Q152 190 106 178Q118 162 100 150Z\" fill=\"#f08aa0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino grueso\"><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"21\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#e9a15a\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino delgado\"><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#ffc9d3\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "estómago",
+     "e": "Mezcla la comida con los jugos."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el esófago",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"boca\"><ellipse cx=\"100\" cy=\"58\" rx=\"17\" ry=\"8\" fill=\"#d9435b\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"esófago\"><rect x=\"92\" y=\"78\" width=\"15\" height=\"58\" rx=\"6\" fill=\"#f7b7a3\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"hígado\"><path d=\"M34 146Q74 128 96 142Q92 168 40 172Z\" fill=\"#a4553a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"estómago\"><path d=\"M100 134Q152 126 156 160Q152 190 106 178Q118 162 100 150Z\" fill=\"#f08aa0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino grueso\"><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"21\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#e9a15a\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino delgado\"><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#ffc9d3\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "esófago",
+     "e": "Lleva la comida de la boca al estómago."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el intestino delgado",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"boca\"><ellipse cx=\"100\" cy=\"58\" rx=\"17\" ry=\"8\" fill=\"#d9435b\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"esófago\"><rect x=\"92\" y=\"78\" width=\"15\" height=\"58\" rx=\"6\" fill=\"#f7b7a3\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"hígado\"><path d=\"M34 146Q74 128 96 142Q92 168 40 172Z\" fill=\"#a4553a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"estómago\"><path d=\"M100 134Q152 126 156 160Q152 190 106 178Q118 162 100 150Z\" fill=\"#f08aa0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino grueso\"><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"21\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#e9a15a\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino delgado\"><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#ffc9d3\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "intestino delgado",
+     "e": "Es el tubo largo y enrollado."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el intestino grueso",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"boca\"><ellipse cx=\"100\" cy=\"58\" rx=\"17\" ry=\"8\" fill=\"#d9435b\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"esófago\"><rect x=\"92\" y=\"78\" width=\"15\" height=\"58\" rx=\"6\" fill=\"#f7b7a3\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"hígado\"><path d=\"M34 146Q74 128 96 142Q92 168 40 172Z\" fill=\"#a4553a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"estómago\"><path d=\"M100 134Q152 126 156 160Q152 190 106 178Q118 162 100 150Z\" fill=\"#f08aa0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino grueso\"><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"21\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#e9a15a\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino delgado\"><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#ffc9d3\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "intestino grueso",
+     "e": "Rodea al delgado."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el hígado",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"boca\"><ellipse cx=\"100\" cy=\"58\" rx=\"17\" ry=\"8\" fill=\"#d9435b\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"esófago\"><rect x=\"92\" y=\"78\" width=\"15\" height=\"58\" rx=\"6\" fill=\"#f7b7a3\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"hígado\"><path d=\"M34 146Q74 128 96 142Q92 168 40 172Z\" fill=\"#a4553a\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"estómago\"><path d=\"M100 134Q152 126 156 160Q152 190 106 178Q118 162 100 150Z\" fill=\"#f08aa0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino grueso\"><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"21\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M46 246V192H154V246\" fill=\"none\" stroke=\"#e9a15a\" stroke-width=\"15\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"intestino delgado\"><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M66 214H134Q142 222 134 230H70Q62 238 70 246H132\" fill=\"none\" stroke=\"#ffc9d3\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "hígado",
+     "e": "Está al lado del estómago y fabrica la bilis."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino",
+     "a": [
+      "boca",
+      "esófago",
+      "estómago",
+      "intestino delgado",
+      "intestino grueso"
+     ],
+     "e": "Es un tubo muy largo."
+    },
+    {
+     "q": "¿Dónde pasan los nutrientes a la sangre?",
+     "a": "en el intestino delgado",
+     "o": [
+      "en la boca",
+      "en el esófago"
+     ],
+     "e": "Sus paredes son muy finas.",
+     "wide": true
+    },
+    {
+     "q": "¿Dónde empieza la digestión?",
+     "a": "en la boca",
+     "o": [
+      "en el estómago",
+      "en el intestino"
+     ],
+     "e": "La saliva ya empieza a trabajar."
+    },
+    {
+     "q": "¿Qué dientes trituran?",
+     "a": "las muelas",
+     "o": [
+      "los incisivos",
+      "los colmillos"
+     ],
+     "e": "Los incisivos cortan y los colmillos desgarran.",
+     "pic": "🦷"
+    },
+    {
+     "q": "¿Qué fabrica el hígado?",
+     "a": "la bilis",
+     "o": [
+      "la saliva",
+      "el oxígeno"
+     ],
+     "e": "Ayuda a digerir las grasas."
+    },
+    {
+     "t": "match",
+     "q": "Une cada parte con su trabajo",
+     "p": [
+      [
+       "boca",
+       "triturar"
+      ],
+      [
+       "estómago",
+       "deshacer"
+      ],
+      [
+       "intestino delgado",
+       "absorber"
+      ],
+      [
+       "intestino grueso",
+       "formar heces"
+      ]
+     ],
+     "e": "Cada parte hace un paso."
+    },
+    {
+     "t": "tf",
+     "q": "Masticar bien ayuda a la digestión.",
+     "a": true,
+     "e": "El estómago trabaja menos."
+    },
+    {
+     "t": "tf",
+     "q": "La fibra de la fruta y la verdura ayuda al intestino.",
+     "a": true,
+     "e": "Hace que todo avance mejor.",
+     "pic": "🥦"
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-6",
+   "zone": "cue",
+   "title": "La respiración",
+   "emoji": "💨",
+   "reading": {
+    "kind": "ficha",
+    "title": "Entra oxígeno, sale dióxido de carbono",
+    "emoji": "📘",
+    "text": "El aire entra por la nariz, que lo calienta y lo limpia.\nBaja por la tráquea y los bronquios hasta los pulmones.\nEn los alvéolos, el oxígeno pasa a la sangre, y el dióxido de carbono sale de ella.\nEl diafragma es el músculo que mueve los pulmones: baja y entra el aire; sube y sale."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca los pulmones",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"nariz\"><path d=\"M100 36l11 20h-22z\" fill=\"#f6b28f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"tráquea\"><rect x=\"91\" y=\"80\" width=\"18\" height=\"58\" rx=\"6\" fill=\"#cfe8ff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"bronquios\"><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#7fc4f0\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-z=\"pulmones\"><path d=\"M84 122Q40 124 36 214Q62 226 88 206V164L74 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 122Q160 124 164 214Q138 226 112 206V164L126 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"diafragma\"><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#c0562f\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "pulmones",
+     "e": "Se llenan de aire."
+    },
+    {
+     "t": "tap",
+     "q": "Toca la tráquea",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"nariz\"><path d=\"M100 36l11 20h-22z\" fill=\"#f6b28f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"tráquea\"><rect x=\"91\" y=\"80\" width=\"18\" height=\"58\" rx=\"6\" fill=\"#cfe8ff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"bronquios\"><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#7fc4f0\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-z=\"pulmones\"><path d=\"M84 122Q40 124 36 214Q62 226 88 206V164L74 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 122Q160 124 164 214Q138 226 112 206V164L126 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"diafragma\"><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#c0562f\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "tráquea",
+     "e": "Es el tubo por donde baja el aire."
+    },
+    {
+     "t": "tap",
+     "q": "Toca los bronquios",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"nariz\"><path d=\"M100 36l11 20h-22z\" fill=\"#f6b28f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"tráquea\"><rect x=\"91\" y=\"80\" width=\"18\" height=\"58\" rx=\"6\" fill=\"#cfe8ff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"bronquios\"><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#7fc4f0\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-z=\"pulmones\"><path d=\"M84 122Q40 124 36 214Q62 226 88 206V164L74 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 122Q160 124 164 214Q138 226 112 206V164L126 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"diafragma\"><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#c0562f\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "bronquios",
+     "e": "Reparten el aire a los dos pulmones."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el diafragma",
+     "svg": "<svg viewBox=\"0 0 200 262\"><path d=\"M100 8a34 34 0 0 1 34 36c0 18-8 26-12 34v14c34 4 62 18 66 50v118H12V142c4-32 32-46 66-50V78c-4-8-12-16-12-34a34 34 0 0 1 34-36Z\" fill=\"#fbe3cf\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-z=\"nariz\"><path d=\"M100 36l11 20h-22z\" fill=\"#f6b28f\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"tráquea\"><rect x=\"91\" y=\"80\" width=\"18\" height=\"58\" rx=\"6\" fill=\"#cfe8ff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"bronquios\"><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#1b2a38\" stroke-width=\"15\" stroke-linecap=\"round\"/><path d=\"M100 134L74 158M100 134L126 158\" stroke=\"#7fc4f0\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-z=\"pulmones\"><path d=\"M84 122Q40 124 36 214Q62 226 88 206V164L74 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M116 122Q160 124 164 214Q138 226 112 206V164L126 160Z\" fill=\"#f58ba0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"diafragma\"><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M26 238Q100 204 174 238\" fill=\"none\" stroke=\"#c0562f\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "diafragma",
+     "e": "Es el músculo de debajo de los pulmones."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino del aire",
+     "a": [
+      "nariz",
+      "tráquea",
+      "bronquios",
+      "alvéolos"
+     ],
+     "e": "Y a la vuelta, al revés."
+    },
+    {
+     "q": "¿Qué gas tomamos del aire?",
+     "a": "oxígeno",
+     "o": [
+      "dióxido de carbono",
+      "helio"
+     ],
+     "e": "Lo necesitan todas las células."
+    },
+    {
+     "q": "¿Qué gas echamos?",
+     "a": "dióxido de carbono",
+     "o": [
+      "oxígeno",
+      "hidrógeno"
+     ],
+     "e": "Es lo que le sobra al cuerpo.",
+     "wide": true
+    },
+    {
+     "q": "¿Dónde pasa el oxígeno a la sangre?",
+     "a": "en los alvéolos",
+     "o": [
+      "en la tráquea",
+      "en la nariz"
+     ],
+     "e": "Son bolsitas diminutas."
+    },
+    {
+     "q": "¿Por qué respiras más rápido al correr?",
+     "a": "los músculos necesitan más oxígeno",
+     "o": [
+      "hace más calor",
+      "el aire pesa más"
+     ],
+     "e": "Trabajan más y gastan más.",
+     "pic": "🏃",
+     "wide": true
+    },
+    {
+     "q": "¿Es mejor respirar por la nariz o por la boca?",
+     "a": "por la nariz",
+     "o": [
+      "por la boca"
+     ],
+     "e": "Filtra, calienta y humedece el aire.",
+     "pic": "👃"
+    },
+    {
+     "t": "sort",
+     "q": "¿Entra o sale aire?",
+     "g": [
+      [
+       "Inspiración",
+       [
+        "entra aire",
+        "el pecho se hincha",
+        "baja el diafragma"
+       ]
+      ],
+      [
+       "Espiración",
+       [
+        "sale aire",
+        "el pecho se encoge",
+        "sube el diafragma"
+       ]
+      ]
+     ],
+     "e": "Inspirar es coger aire. Espirar, soltarlo."
+    },
+    {
+     "t": "tf",
+     "q": "Fumar daña los pulmones, también a quien está al lado.",
+     "a": true,
+     "e": "El humo lo respiran todos.",
+     "pic": "🚭"
+    },
+    {
+     "t": "tf",
+     "q": "Los dos pulmones son exactamente iguales.",
+     "a": false,
+     "e": "El izquierdo es más pequeño: deja sitio al corazón."
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-7",
+   "zone": "cue",
+   "title": "La circulación",
+   "emoji": "❤️",
+   "reading": {
+    "kind": "ficha",
+    "title": "El reparto de la sangre",
+    "emoji": "📘",
+    "text": "El corazón es una bomba con cuatro huecos: dos aurículas y dos ventrículos.\nArterias: llevan la sangre desde el corazón. Venas: la devuelven.\nCapilares: finísimos, llegan a cada célula.\nEn la sangre: glóbulos rojos (llevan oxígeno), glóbulos blancos (defienden), plaquetas (cierran heridas) y plasma (el líquido)."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada parte de la sangre con su trabajo",
+     "p": [
+      [
+       "glóbulos rojos",
+       "llevar oxígeno"
+      ],
+      [
+       "glóbulos blancos",
+       "defender"
+      ],
+      [
+       "plaquetas",
+       "cerrar heridas"
+      ],
+      [
+       "plasma",
+       "ser el líquido"
+      ]
+     ],
+     "e": "Todo junto es la sangre."
+    },
+    {
+     "t": "match",
+     "q": "Une cada vaso con lo que hace",
+     "p": [
+      [
+       "arterias",
+       "salen del corazón"
+      ],
+      [
+       "venas",
+       "vuelven al corazón"
+      ],
+      [
+       "capilares",
+       "llegan a las células"
+      ]
+     ],
+     "e": "Son las carreteras de la sangre."
+    },
+    {
+     "q": "¿Qué bombea la sangre?",
+     "a": "el corazón",
+     "o": [
+      "el pulmón",
+      "el hígado"
+     ],
+     "e": "Late unas 100 000 veces al día.",
+     "pic": "❤️"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos huecos tiene el corazón?",
+     "a": 4,
+     "e": "Dos aurículas y dos ventrículos."
+    },
+    {
+     "q": "Te haces una herida y deja de sangrar. ¿Gracias a qué?",
+     "a": "a las plaquetas",
+     "o": [
+      "a los glóbulos rojos",
+      "al plasma"
+     ],
+     "e": "Forman la costra.",
+     "pic": "🩹"
+    },
+    {
+     "q": "Tienes fiebre por una infección. ¿Quién lucha?",
+     "a": "los glóbulos blancos",
+     "o": [
+      "los glóbulos rojos",
+      "las venas"
+     ],
+     "e": "Son la defensa del cuerpo.",
+     "pic": "🤒",
+     "wide": true
+    },
+    {
+     "q": "¿Qué notas al ponerte los dedos en la muñeca?",
+     "a": "el pulso",
+     "o": [
+      "la digestión",
+      "la respiración"
+     ],
+     "e": "Es la sangre pasando por la arteria."
+    },
+    {
+     "q": "¿Qué pasa con el pulso al correr?",
+     "a": "se acelera",
+     "o": [
+      "se para",
+      "se hace más lento"
+     ],
+     "e": "El cuerpo pide más oxígeno.",
+     "pic": "🏃"
+    },
+    {
+     "q": "¿Dónde recoge oxígeno la sangre?",
+     "a": "en los pulmones",
+     "o": [
+      "en el estómago",
+      "en los riñones"
+     ],
+     "e": "Y luego lo reparte."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el viaje del oxígeno",
+     "a": [
+      "pulmones",
+      "corazón",
+      "arterias",
+      "células"
+     ],
+     "e": "La sangre va cargada de oxígeno."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es bueno para el corazón?",
+     "g": [
+      [
+       "Sí",
+       [
+        "hacer deporte",
+        "comer fruta",
+        "dormir bien"
+       ]
+      ],
+      [
+       "No",
+       [
+        "fumar",
+        "estar siempre sentado",
+        "comer mucha sal"
+       ]
+      ]
+     ],
+     "e": "El corazón es un músculo: hay que moverlo."
+    },
+    {
+     "t": "tf",
+     "q": "Una persona puede donar sangre para salvar a otras.",
+     "a": true,
+     "e": "Es seguro, y el cuerpo la vuelve a fabricar."
+    },
+    {
+     "t": "tf",
+     "q": "Las venas se ven azules porque la sangre es azul.",
+     "a": false,
+     "e": "La sangre es siempre roja. La piel cambia el color que vemos."
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-8",
+   "zone": "cue",
+   "title": "La excreción",
+   "emoji": "🚰",
+   "reading": {
+    "kind": "ficha",
+    "title": "Limpiar la sangre",
+    "emoji": "📘",
+    "text": "Las células producen sustancias que sobran. Hay que echarlas.\nRiñones: filtran la sangre y fabrican la orina.\nUréteres: la llevan a la vejiga, que la guarda. Sale por la uretra.\nSudor: sale por la piel, y además nos refresca.\nPulmones: echan el dióxido de carbono."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada parte con su trabajo",
+     "p": [
+      [
+       "riñones",
+       "filtrar la sangre"
+      ],
+      [
+       "vejiga",
+       "guardar la orina"
+      ],
+      [
+       "uréteres",
+       "llevar la orina"
+      ],
+      [
+       "piel",
+       "echar el sudor"
+      ]
+     ],
+     "e": "Entre todas limpian el cuerpo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino de la orina",
+     "a": [
+      "riñones",
+      "uréteres",
+      "vejiga",
+      "uretra"
+     ],
+     "e": "Va siempre hacia abajo."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos riñones tenemos casi todos?",
+     "a": 2,
+     "e": "Uno a cada lado de la espalda."
+    },
+    {
+     "q": "¿Para qué sirve sudar?",
+     "a": "para refrescarnos y eliminar sustancias",
+     "o": [
+      "para tener frío",
+      "para crecer"
+     ],
+     "e": "El sudor se evapora y se lleva calor.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué filtran los riñones?",
+     "a": "la sangre",
+     "o": [
+      "el aire",
+      "la comida"
+     ],
+     "e": "La filtran entera muchas veces al día."
+    },
+    {
+     "q": "¿Qué ayuda más a los riñones?",
+     "a": "beber agua",
+     "o": [
+      "comer sal",
+      "aguantar el pis"
+     ],
+     "e": "Con agua trabajan mejor.",
+     "pic": "💧"
+    },
+    {
+     "q": "Hace mucho calor y sudas. ¿Qué haces?",
+     "a": "bebo agua a menudo",
+     "o": [
+      "no bebo",
+      "me abrigo"
+     ],
+     "e": "Hay que reponer lo que se pierde.",
+     "pic": "🥵",
+     "wide": true
+    },
+    {
+     "q": "¿Dónde está la orina antes de salir?",
+     "a": "en la vejiga",
+     "o": [
+      "en el estómago",
+      "en el hígado"
+     ],
+     "e": "Cuando se llena, notamos ganas."
+    },
+    {
+     "q": "¿Qué expulsan los pulmones?",
+     "a": "dióxido de carbono",
+     "o": [
+      "orina",
+      "sudor"
+     ],
+     "e": "También es excreción.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Quién elimina qué?",
+     "g": [
+      [
+       "Riñones",
+       [
+        "orina",
+        "agua sobrante",
+        "sales de la sangre"
+       ]
+      ],
+      [
+       "Piel",
+       [
+        "sudor",
+        "agua para refrescar",
+        "sales por los poros"
+       ]
+      ]
+     ],
+     "e": "Los dos eliminan agua y sales."
+    },
+    {
+     "t": "tf",
+     "q": "Las heces las fabrican los riñones.",
+     "a": false,
+     "e": "Se forman en el intestino grueso, con lo que no se digiere."
+    },
+    {
+     "t": "tf",
+     "q": "Se puede vivir con un solo riñón.",
+     "a": true,
+     "e": "Por eso hay personas que donan uno."
+    }
+   ]
+  },
+  {
+   "id": "c5-cue-9",
+   "zone": "cue",
+   "title": "Crecer y cambiar",
+   "emoji": "🌱",
+   "reading": {
+    "kind": "ficha",
+    "title": "Todo el mundo cambia, a su ritmo",
+    "emoji": "📘",
+    "text": "Etapas: infancia, adolescencia, edad adulta y vejez.\nEn la pubertad, entre los 9 y los 15 años más o menos, el cuerpo cambia: se crece rápido, sale vello, cambia la voz y aparece el sudor fuerte. A las chicas les llega la regla.\nCada persona a su ritmo. Reírse de los cambios de otro hace daño. Pregunta a alguien de confianza.",
+    "voz": "Etapas: infancia, adolescencia, edad adulta y vejez.\nEn la pubertad, entre los nueve y los quince años más o menos, el cuerpo cambia: se crece rápido, sale vello, cambia la voz y aparece el sudor fuerte. A las chicas les llega la regla.\nCada persona a su ritmo. Reírse de los cambios de otro hace daño. Pregunta a alguien de confianza."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena las etapas",
+     "a": [
+      "infancia",
+      "adolescencia",
+      "edad adulta",
+      "vejez"
+     ],
+     "e": "Cada una tiene cosas buenas."
+    },
+    {
+     "q": "¿Qué es la pubertad?",
+     "a": "cuando el cuerpo pasa de niño a adulto",
+     "o": [
+      "una enfermedad",
+      "un deporte"
+     ],
+     "e": "Es normal y le pasa a todo el mundo.",
+     "wide": true
+    },
+    {
+     "q": "A tu amigo le cambia la voz. ¿Qué haces?",
+     "a": "nada raro: es normal",
+     "o": [
+      "me río",
+      "lo grabo"
+     ],
+     "e": "Le pasa a muchos chicos al crecer.",
+     "wide": true
+    },
+    {
+     "q": "¿Todos empiezan a cambiar a la misma edad?",
+     "a": "no, cada uno a su ritmo",
+     "o": [
+      "sí, a los 10",
+      "sí, a los 15"
+     ],
+     "e": "Antes o después, está bien.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es la regla?",
+     "a": "un cambio normal en el cuerpo de las chicas",
+     "o": [
+      "una herida",
+      "un castigo"
+     ],
+     "e": "Llega cada mes, más o menos, desde la pubertad.",
+     "wide": true
+    },
+    {
+     "q": "En la pubertad se suda más. ¿Qué conviene?",
+     "a": "ducharse a menudo",
+     "o": [
+      "no moverse",
+      "taparlo"
+     ],
+     "e": "La higiene es más importante.",
+     "pic": "🚿"
+    },
+    {
+     "q": "Tienes dudas sobre tu cuerpo. ¿A quién preguntas?",
+     "a": "a un adulto de confianza",
+     "o": [
+      "a un desconocido en internet",
+      "a nadie"
+     ],
+     "e": "Padres, madres, profes y médicos pueden ayudar.",
+     "wide": true
+    },
+    {
+     "q": "Alguien te toca y no te gusta. ¿Qué haces?",
+     "a": "digo que no y lo cuento",
+     "o": [
+      "me callo",
+      "pido perdón"
+     ],
+     "e": "Tu cuerpo es tuyo. Cuéntaselo a un adulto de confianza.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué cambia en la pubertad?",
+     "g": [
+      [
+       "Cambia",
+       [
+        "la altura",
+        "la voz",
+        "el vello"
+       ]
+      ],
+      [
+       "No cambia",
+       [
+        "el color de los ojos",
+        "la fecha de nacimiento",
+        "las huellas dactilares"
+       ]
+      ]
+     ],
+     "e": "Algunas cosas nos acompañan siempre."
+    },
+    {
+     "t": "match",
+     "q": "Une cada etapa con algo suyo",
+     "p": [
+      [
+       "infancia",
+       "salen los dientes"
+      ],
+      [
+       "adolescencia",
+       "cambia la voz"
+      ],
+      [
+       "edad adulta",
+       "se deja de crecer"
+      ],
+      [
+       "vejez",
+       "salen más canas"
+      ]
+     ],
+     "e": "Es lo más habitual."
+    },
+    {
+     "t": "tf",
+     "q": "Las personas mayores ya no pueden aprender cosas nuevas.",
+     "a": false,
+     "e": "Se aprende toda la vida."
+    },
+    {
+     "t": "tf",
+     "q": "Es normal estar más sensible durante la pubertad.",
+     "a": true,
+     "e": "También cambian las emociones."
+    }
+   ]
+  },
+  {
+   "id": "c5-sal-1",
+   "zone": "sal",
+   "title": "Un menú equilibrado",
+   "emoji": "🥗",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cada nutriente, su trabajo",
+    "emoji": "📘",
+    "text": "Hidratos de carbono: energía. Pan, arroz, pasta.\nProteínas: construyen el cuerpo. Legumbres, pescado, huevos, carne.\nGrasas: reserva de energía. Aceite de oliva, frutos secos.\nVitaminas y minerales: hacen que todo funcione. Fruta y verdura.\nEl plato ideal: medio de verdura, un cuarto de proteína y un cuarto de cereal. Y agua."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Qué nutriente dan sobre todo?",
+     "g": [
+      [
+       "Hidratos",
+       [
+        "arroz",
+        "pan",
+        "macarrones"
+       ]
+      ],
+      [
+       "Proteínas",
+       [
+        "huevo",
+        "atún",
+        "lentejas"
+       ]
+      ],
+      [
+       "Vitaminas",
+       [
+        "naranja",
+        "tomate",
+        "brócoli"
+       ]
+      ]
+     ],
+     "e": "Muchos alimentos tienen varios."
+    },
+    {
+     "q": "¿Qué ocupa la mitad del plato ideal?",
+     "a": "la verdura",
+     "o": [
+      "la carne",
+      "el pan"
+     ],
+     "e": "Con mucho color.",
+     "pic": "🥦"
+    },
+    {
+     "q": "Mañana corres una carrera. ¿Qué cenas para tener energía?",
+     "a": "pasta con verduras",
+     "o": [
+      "golosinas",
+      "nada"
+     ],
+     "e": "Los hidratos dan energía.",
+     "pic": "🍝"
+    },
+    {
+     "q": "¿Qué nutriente ayuda a crecer y reparar?",
+     "a": "las proteínas",
+     "o": [
+      "el azúcar",
+      "el agua"
+     ],
+     "e": "Construyen músculos y piel."
+    },
+    {
+     "q": "¿Qué grasa es la más saludable?",
+     "a": "el aceite de oliva",
+     "o": [
+      "la de los bollos",
+      "la de las patatas de bolsa"
+     ],
+     "e": "Es la base de la dieta mediterránea.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál es el mejor desayuno?",
+     "a": "tostada con aceite, fruta y leche",
+     "o": [
+      "un bollo y un refresco",
+      "nada"
+     ],
+     "e": "Tiene de todo.",
+     "wide": true
+    },
+    {
+     "q": "¿Con qué sustituyes la carne si no comes?",
+     "a": "con legumbres, huevos o tofu",
+     "o": [
+      "con pan solo",
+      "con chuches"
+     ],
+     "e": "También dan proteínas.",
+     "wide": true
+    },
+    {
+     "q": "En la etiqueta, el primer ingrediente es…",
+     "a": "el que más hay",
+     "o": [
+      "el más caro",
+      "el más sano"
+     ],
+     "e": "Van ordenados de más a menos.",
+     "pic": "🏷️"
+    },
+    {
+     "q": "Una persona celíaca no puede tomar…",
+     "a": "gluten",
+     "o": [
+      "fruta",
+      "agua"
+     ],
+     "e": "Está en el trigo, la cebada y el centeno.",
+     "pic": "🌾"
+    },
+    {
+     "t": "match",
+     "q": "Une cada nutriente con su trabajo",
+     "p": [
+      [
+       "hidratos",
+       "dar energía"
+      ],
+      [
+       "proteínas",
+       "construir"
+      ],
+      [
+       "grasas",
+       "guardar energía"
+      ],
+      [
+       "vitaminas",
+       "regular"
+      ]
+     ],
+     "e": "Hacen falta todos."
+    },
+    {
+     "t": "tf",
+     "q": "Los zumos envasados con azúcar son iguales que la fruta.",
+     "a": false,
+     "e": "La fruta entera tiene fibra y menos azúcar.",
+     "pic": "🧃"
+    },
+    {
+     "t": "tf",
+     "q": "La dieta mediterránea tiene mucha fruta, verdura, legumbres, pescado y aceite de oliva.",
+     "a": true,
+     "e": "Es Patrimonio de la Humanidad."
+    }
+   ]
+  },
+  {
+   "id": "c5-sal-2",
+   "zone": "sal",
+   "title": "Dormir, moverse y desconectar",
+   "emoji": "🌙",
+   "reading": {
+    "kind": "ficha",
+    "title": "El cuerpo también recarga",
+    "emoji": "📘",
+    "text": "Dormir: a tu edad, entre 9 y 11 horas.\nMoverse: al menos una hora al día.\nPantallas: con límite, y ninguna una hora antes de dormir.\nPostura: espalda recta, pies en el suelo y mochila con las dos asas.\nY tiempo para aburrirse: ahí nacen las ideas.",
+    "voz": "Dormir: a tu edad, entre nueve y once horas.\nMoverse: al menos una hora al día.\nPantallas: con límite, y ninguna una hora antes de dormir.\nPostura: espalda recta, pies en el suelo y mochila con las dos asas.\nY tiempo para aburrirse: ahí nacen las ideas."
+   },
+   "items": [
+    {
+     "q": "¿Cuánto hay que dormir a tu edad?",
+     "a": "entre 9 y 11 horas",
+     "o": [
+      "5 horas",
+      "15 horas"
+     ],
+     "e": "Al dormir se crece y se recuerda mejor.",
+     "pic": "😴"
+    },
+    {
+     "q": "¿Cuánto hay que moverse al día, como mínimo?",
+     "a": "una hora",
+     "o": [
+      "cinco minutos",
+      "nada"
+     ],
+     "e": "Vale jugar, bailar o ir en bici.",
+     "pic": "⚽"
+    },
+    {
+     "q": "Te vas a dormir. ¿Qué haces con el móvil?",
+     "a": "lo dejo fuera del cuarto",
+     "o": [
+      "juego un rato",
+      "lo pongo en la almohada"
+     ],
+     "e": "Su luz y sus avisos quitan el sueño.",
+     "pic": "📱",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo llevas la mochila?",
+     "a": "con las dos asas",
+     "o": [
+      "en un hombro",
+      "arrastrando"
+     ],
+     "e": "Así reparte el peso.",
+     "pic": "🎒"
+    },
+    {
+     "q": "Llevas dos horas con la consola. ¿Qué te viene bien?",
+     "a": "parar y salir a moverme",
+     "o": [
+      "otra hora",
+      "comer delante de ella"
+     ],
+     "e": "Los ojos y la espalda lo agradecen.",
+     "pic": "🎮",
+     "wide": true
+    },
+    {
+     "q": "Antes de hacer deporte hay que…",
+     "a": "calentar",
+     "o": [
+      "comer mucho",
+      "dormir"
+     ],
+     "e": "Los músculos se preparan y no se lesionan.",
+     "pic": "🤸"
+    },
+    {
+     "q": "Estás leyendo sentado. ¿Cómo pones la espalda?",
+     "a": "recta y apoyada",
+     "o": [
+      "encorvada",
+      "de lado"
+     ],
+     "e": "Cuidas la columna."
+    },
+    {
+     "t": "sort",
+     "q": "¿Me ayuda a dormir?",
+     "g": [
+      [
+       "Sí",
+       [
+        "leer un cuento",
+        "luz suave",
+        "cenar pronto"
+       ]
+      ],
+      [
+       "No",
+       [
+        "videojuegos",
+        "refresco de cola",
+        "discutir"
+       ]
+      ]
+     ],
+     "e": "El cerebro necesita calma."
+    },
+    {
+     "t": "match",
+     "q": "Une cada hábito con su premio",
+     "p": [
+      [
+       "dormir",
+       "memoria"
+      ],
+      [
+       "deporte",
+       "corazón fuerte"
+      ],
+      [
+       "buena postura",
+       "espalda sana"
+      ],
+      [
+       "aire libre",
+       "buen humor"
+      ]
+     ],
+     "e": "Todo suma."
+    },
+    {
+     "t": "order",
+     "q": "Ordena una buena noche",
+     "a": [
+      "Ceno.",
+      "Me lavo los dientes.",
+      "Leo un poco.",
+      "Apago la luz."
+     ],
+     "e": "Una rutina ayuda a dormir."
+    },
+    {
+     "t": "tf",
+     "q": "Aburrirse un rato es malo.",
+     "a": false,
+     "e": "Ayuda a imaginar."
+    },
+    {
+     "t": "tf",
+     "q": "El deporte también mejora el ánimo.",
+     "a": true,
+     "e": "El cuerpo produce sustancias que nos hacen sentir bien."
+    }
+   ]
+  },
+  {
+   "id": "c5-sal-3",
+   "zone": "sal",
+   "title": "Sentirse bien",
+   "emoji": "💛",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo de dentro también se cuida",
+    "emoji": "📘",
+    "text": "Todas las emociones valen: alegría, tristeza, miedo, enfado. Lo importante es qué hacemos con ellas.\nPonles nombre, respira y habla con alguien.\nAmistad es confianza y respeto: un amigo no te obliga ni te humilla.\nPasar tiempo en la naturaleza calma y alegra."
+   },
+   "items": [
+    {
+     "q": "Estás muy enfadado. ¿Qué haces primero?",
+     "a": "respirar hondo",
+     "o": [
+      "gritar",
+      "romper algo"
+     ],
+     "e": "Al calmarte piensas mejor."
+    },
+    {
+     "q": "Un amigo está triste. ¿Qué le ayuda más?",
+     "a": "que lo escuche",
+     "o": [
+      "que le diga «no llores»",
+      "que lo deje"
+     ],
+     "e": "A veces basta con estar.",
+     "wide": true
+    },
+    {
+     "q": "Te da miedo exponer en clase. ¿Qué haces?",
+     "a": "lo ensayo y se lo cuento a alguien",
+     "o": [
+      "falto ese día",
+      "me río de los demás"
+     ],
+     "e": "Practicar quita el miedo.",
+     "wide": true
+    },
+    {
+     "q": "«Si no haces esto, ya no eres mi amigo.» ¿Qué es?",
+     "a": "un chantaje",
+     "o": [
+      "un consejo",
+      "una broma"
+     ],
+     "e": "Un amigo no obliga."
+    },
+    {
+     "q": "Siempre dejan a una niña sola en el recreo. ¿Qué haces?",
+     "a": "la invito a jugar y lo cuento",
+     "o": [
+      "miro a otro lado",
+      "me río"
+     ],
+     "e": "Puedes cambiarle el día.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es la empatía?",
+     "a": "ponerse en el lugar de otro",
+     "o": [
+      "tener muchos amigos",
+      "ganar siempre"
+     ],
+     "e": "Pensar cómo se siente.",
+     "wide": true
+    },
+    {
+     "q": "Pierdes un partido. ¿Qué dices?",
+     "a": "¡Buen partido!",
+     "o": [
+      "Habéis hecho trampas",
+      "No juego más"
+     ],
+     "e": "Saber perder también es ganar.",
+     "pic": "⚽"
+    },
+    {
+     "q": "Te equivocas y haces daño a alguien. ¿Qué haces?",
+     "a": "pido perdón e intento arreglarlo",
+     "o": [
+      "me escondo",
+      "le echo la culpa"
+     ],
+     "e": "Todos nos equivocamos.",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada situación con su emoción",
+     "p": [
+      [
+       "me dan un regalo",
+       "alegría"
+      ],
+      [
+       "se muere mi pez",
+       "tristeza"
+      ],
+      [
+       "oigo un ruido de noche",
+       "miedo"
+      ],
+      [
+       "me rompen un dibujo",
+       "enfado"
+      ]
+     ],
+     "e": "Cada persona puede sentir distinto."
+    },
+    {
+     "t": "sort",
+     "q": "¿Buena amistad o no?",
+     "g": [
+      [
+       "Sí",
+       [
+        "me escucha",
+        "respeta mi no",
+        "se alegra por mí"
+       ]
+      ],
+      [
+       "No",
+       [
+        "me insulta",
+        "me obliga",
+        "cuenta mis secretos"
+       ]
+      ]
+     ],
+     "e": "La amistad hace sentir bien."
+    },
+    {
+     "t": "tf",
+     "q": "Los chicos no lloran.",
+     "a": false,
+     "e": "Llorar es de personas."
+    },
+    {
+     "t": "tf",
+     "q": "Pasear por la naturaleza ayuda a estar más tranquilo.",
+     "a": true,
+     "e": "Y no hace falta ir lejos.",
+     "pic": "🌳"
+    }
+   ]
+  },
+  {
+   "id": "c5-sal-4",
+   "zone": "sal",
+   "title": "Primeros auxilios",
+   "emoji": "🚑",
+   "reading": {
+    "kind": "ficha",
+    "title": "PAS: proteger, avisar y socorrer",
+    "emoji": "📘",
+    "text": "Proteger: que nadie más se haga daño, tú tampoco.\nAvisar: llama al 112. Di dónde estás, qué ha pasado y cuántos heridos hay. No cuelgues el primero.\nSocorrer: solo lo que sepas hacer.\nHerida: agua y jabón. Quemadura: agua fresca varios minutos. Golpe: frío envuelto en un paño.",
+    "voz": "Proteger: que nadie más se haga daño, tú tampoco.\nAvisar: llama al ciento doce. Di dónde estás, qué ha pasado y cuántos heridos hay. No cuelgues el primero.\nSocorrer: solo lo que sepas hacer.\nHerida: agua y jabón. Quemadura: agua fresca varios minutos. Golpe: frío envuelto en un paño."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los pasos",
+     "a": [
+      "Proteger",
+      "Avisar",
+      "Socorrer"
+     ],
+     "e": "Se recuerda con PAS."
+    },
+    {
+     "t": "num",
+     "q": "¿Qué número marcas en una emergencia?",
+     "a": 112,
+     "e": "Es gratis y funciona en toda Europa.",
+     "pic": "📞"
+    },
+    {
+     "q": "Llamas al 112. ¿Qué dices primero?",
+     "a": "dónde estás y qué ha pasado",
+     "o": [
+      "tu color favorito",
+      "nada, cuelgas"
+     ],
+     "e": "Así saben adónde ir.",
+     "wide": true
+    },
+    {
+     "q": "Te quemas con agua caliente. ¿Qué haces?",
+     "a": "agua fresca del grifo varios minutos",
+     "o": [
+      "pasta de dientes",
+      "hielo directo"
+     ],
+     "e": "El hielo y la pasta empeoran la quemadura.",
+     "pic": "🔥",
+     "wide": true
+    },
+    {
+     "q": "Te raspas la rodilla. ¿Qué haces?",
+     "a": "la lavo con agua y jabón",
+     "o": [
+      "la tapo sucia",
+      "la soplo y ya"
+     ],
+     "e": "Primero, limpia.",
+     "pic": "🩹",
+     "wide": true
+    },
+    {
+     "q": "Te sangra la nariz. ¿Cómo pones la cabeza?",
+     "a": "un poco hacia delante",
+     "o": [
+      "hacia atrás",
+      "boca abajo"
+     ],
+     "e": "Y aprietas la nariz unos minutos.",
+     "wide": true
+    },
+    {
+     "q": "Alguien se cae de muy alto y le duele el cuello. ¿Qué haces?",
+     "a": "no lo muevo y aviso",
+     "o": [
+      "lo levanto",
+      "le doy agua"
+     ],
+     "e": "Moverlo puede ser peligroso.",
+     "wide": true
+    },
+    {
+     "q": "Alguien se atraganta y tose fuerte. ¿Qué haces?",
+     "a": "lo animo a seguir tosiendo",
+     "o": [
+      "le doy agua",
+      "le tapo la boca"
+     ],
+     "e": "La tos saca lo que molesta. Si no puede toser, avisa deprisa.",
+     "wide": true
+    },
+    {
+     "q": "Un compañero está inconsciente. ¿Qué haces?",
+     "a": "aviso a un adulto y al 112",
+     "o": [
+      "lo dejo dormir",
+      "le tiro agua"
+     ],
+     "e": "Hay que actuar rápido.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Se hace o no?",
+     "g": [
+      [
+       "Sí",
+       [
+        "lavar la herida",
+        "poner frío en un golpe",
+        "llamar al 112"
+       ]
+      ],
+      [
+       "No",
+       [
+        "reventar una ampolla",
+        "mover a un herido grave",
+        "dar pastillas"
+       ]
+      ]
+     ],
+     "e": "Si dudas, avisa y espera."
+    },
+    {
+     "t": "match",
+     "q": "Une cada accidente con lo que se hace",
+     "p": [
+      [
+       "quemadura",
+       "agua fresca"
+      ],
+      [
+       "golpe",
+       "frío con un paño"
+      ],
+      [
+       "corte pequeño",
+       "agua y jabón"
+      ],
+      [
+       "picadura",
+       "quitar el aguijón"
+      ]
+     ],
+     "e": "Son los primeros cuidados."
+    },
+    {
+     "t": "tf",
+     "q": "Se puede llamar al 112 para gastar una broma.",
+     "a": false,
+     "e": "Podría faltar ayuda a quien la necesita."
+    },
+    {
+     "t": "tf",
+     "q": "Un botiquín lleva gasas, tiritas y guantes.",
+     "a": true,
+     "e": "También tijeras y esparadrapo."
+    }
+   ]
+  },
+  {
+   "id": "c5-mat-1",
+   "zone": "mat",
+   "title": "Masa y volumen",
+   "emoji": "⚖️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuánta materia y cuánto ocupa",
+    "emoji": "📘",
+    "text": "Masa: la cantidad de materia. Se mide con la balanza, en gramos o kilos.\nVolumen: el espacio que ocupa. Los líquidos se miden con la probeta, en litros o mililitros.\nPara medir una piedra: métela en agua y mira cuánto sube el nivel.\nDos cosas del mismo tamaño pueden tener distinta masa."
+   },
+   "items": [
+    {
+     "q": "¿Con qué se mide la masa?",
+     "a": "con la balanza",
+     "o": [
+      "con la probeta",
+      "con el termómetro"
+     ],
+     "e": "En gramos o kilos.",
+     "pic": "⚖️"
+    },
+    {
+     "q": "¿Con qué se mide el volumen de un líquido?",
+     "a": "con la probeta",
+     "o": [
+      "con la balanza",
+      "con la regla"
+     ],
+     "e": "Es un tubo con marcas.",
+     "pic": "🧪"
+    },
+    {
+     "t": "num",
+     "q": "La probeta marca 50 ml. Meto una piedra y sube a 65 ml. ¿Cuántos ml ocupa la piedra?",
+     "a": 15,
+     "e": "65 − 50 = 15.",
+     "u": "ml",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "La probeta marca 120 ml. Meto una llave y sube a 128. ¿Cuántos ml ocupa?",
+     "a": 8,
+     "e": "128 − 120 = 8.",
+     "u": "ml",
+     "long": true,
+     "pic": "🔑"
+    },
+    {
+     "q": "Una bola de hierro y otra de corcho del mismo tamaño. ¿Cuál tiene más masa?",
+     "a": "la de hierro",
+     "o": [
+      "la de corcho",
+      "las dos igual"
+     ],
+     "e": "Ocupan lo mismo, pero el hierro es más denso.",
+     "wide": true
+    },
+    {
+     "q": "Hago una bola con plastilina y luego la aplasto. ¿Qué pasa con su masa?",
+     "a": "sigue igual",
+     "o": [
+      "aumenta",
+      "disminuye"
+     ],
+     "e": "No he quitado ni puesto nada."
+    },
+    {
+     "q": "¿Qué ocupa más?",
+     "a": "un kilo de plumas",
+     "o": [
+      "un kilo de hierro",
+      "ocupan igual"
+     ],
+     "e": "Tienen la misma masa y distinto volumen.",
+     "pic": "🐦",
+     "wide": true
+    },
+    {
+     "q": "El aire de un globo, ¿tiene masa?",
+     "a": "sí, aunque muy poca",
+     "o": [
+      "no",
+      "solo si hace viento"
+     ],
+     "e": "Un globo hinchado pesa un poquito más.",
+     "pic": "🎈"
+    },
+    {
+     "t": "sort",
+     "q": "¿Mide masa o volumen?",
+     "g": [
+      [
+       "Masa",
+       [
+        "gramo",
+        "kilo",
+        "tonelada"
+       ]
+      ],
+      [
+       "Volumen",
+       [
+        "litro",
+        "mililitro",
+        "centilitro"
+       ]
+      ]
+     ],
+     "e": "Fíjate en la unidad."
+    },
+    {
+     "t": "tf",
+     "q": "El volumen de un líquido cambia al pasarlo de un vaso alto a uno ancho.",
+     "a": false,
+     "e": "Cambia la forma, no la cantidad.",
+     "pic": "🥛"
+    },
+    {
+     "t": "tf",
+     "q": "La materia es todo lo que tiene masa y ocupa un espacio.",
+     "a": true,
+     "e": "La luz y el sonido no son materia."
+    },
+    {
+     "t": "match",
+     "q": "Une cada cosa con su masa",
+     "p": [
+      [
+       "un clip",
+       "1 g"
+      ],
+      [
+       "una naranja",
+       "200 g"
+      ],
+      [
+       "un gato",
+       "4 kg"
+      ],
+      [
+       "un coche",
+       "1200 kg"
+      ]
+     ],
+     "e": "Piensa en cosas que has cogido."
+    }
+   ]
+  },
+  {
+   "id": "c5-mat-2",
+   "zone": "mat",
+   "title": "¿Flota o se hunde?",
+   "emoji": "🚢",
+   "reading": {
+    "kind": "ficha",
+    "title": "La densidad",
+    "emoji": "📘",
+    "text": "Densidad: cuánta masa hay en un mismo espacio. El hierro es más denso que la madera.\nSi algo es menos denso que el agua, flota. Si es más denso, se hunde.\nUn barco de hierro flota porque está hueco: lleva mucho aire dentro.\nEn agua salada se flota mejor, porque es más densa."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "En el agua, ¿flota o se hunde?",
+     "g": [
+      [
+       "Flota",
+       [
+        "corcho",
+        "tronco",
+        "hielo"
+       ]
+      ],
+      [
+       "Se hunde",
+       [
+        "moneda",
+        "llave",
+        "piedra"
+       ]
+      ]
+     ],
+     "e": "Depende de su densidad."
+    },
+    {
+     "q": "¿Por qué flota un barco de hierro?",
+     "a": "porque dentro hay mucho aire",
+     "o": [
+      "porque el hierro no pesa",
+      "porque va deprisa"
+     ],
+     "e": "El conjunto es menos denso que el agua.",
+     "pic": "🚢",
+     "wide": true
+    },
+    {
+     "q": "¿Dónde flotas mejor?",
+     "a": "en el mar",
+     "o": [
+      "en una piscina",
+      "en un río"
+     ],
+     "e": "El agua salada es más densa.",
+     "pic": "🌊"
+    },
+    {
+     "q": "El aceite flota sobre el agua. ¿Por qué?",
+     "a": "es menos denso",
+     "o": [
+      "es más denso",
+      "es amarillo"
+     ],
+     "e": "Por eso queda arriba."
+    },
+    {
+     "q": "Una bola de plastilina se hunde. ¿Cómo haces que flote?",
+     "a": "le doy forma de barca",
+     "o": [
+      "la pinto",
+      "la hago más redonda"
+     ],
+     "e": "Así lleva aire dentro.",
+     "wide": true
+    },
+    {
+     "q": "El hielo flota en el agua. ¿Qué nos dice?",
+     "a": "que el hielo es menos denso",
+     "o": [
+      "que pesa más",
+      "que está caliente"
+     ],
+     "e": "Al helarse, el agua ocupa más.",
+     "pic": "🧊",
+     "wide": true
+    },
+    {
+     "q": "¿Qué hay que saber para decir si algo es denso?",
+     "a": "su masa y su volumen",
+     "o": [
+      "su color",
+      "su precio"
+     ],
+     "e": "Mucha masa en poco espacio: denso.",
+     "wide": true
+    },
+    {
+     "q": "Un globo de helio sube. ¿Por qué?",
+     "a": "el helio es menos denso que el aire",
+     "o": [
+      "lo empuja el sol",
+      "no tiene masa"
+     ],
+     "e": "En el aire también se flota.",
+     "pic": "🎈",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena de abajo arriba en un vaso",
+     "a": [
+      "miel",
+      "agua",
+      "aceite"
+     ],
+     "e": "Lo más denso va al fondo."
+    },
+    {
+     "t": "match",
+     "q": "Une cada cosa con lo que le pasa en agua",
+     "p": [
+      [
+       "ancla",
+       "va al fondo"
+      ],
+      [
+       "pelota",
+       "flota"
+      ],
+      [
+       "sal",
+       "se disuelve"
+      ]
+     ],
+     "e": "Cada material se comporta distinto."
+    },
+    {
+     "t": "tf",
+     "q": "Un tronco enorme se hunde porque pesa mucho.",
+     "a": false,
+     "e": "Importa la densidad, no solo el peso."
+    },
+    {
+     "t": "tf",
+     "q": "El plomo es más denso que la madera.",
+     "a": true,
+     "e": "Por eso es tan pesado."
+    }
+   ]
+  },
+  {
+   "id": "c5-mat-3",
+   "zone": "mat",
+   "title": "Fuerzas y rozamiento",
+   "emoji": "💪",
+   "reading": {
+    "kind": "ficha",
+    "title": "Empujar, tirar y frenar",
+    "emoji": "📘",
+    "text": "Una fuerza puede mover, parar o cambiar la forma de algo.\nPor contacto: empujar un carro. A distancia: la gravedad y los imanes.\nEl rozamiento frena. Hay más en superficies rugosas y menos en las lisas.\nAl hacer fuerza sobre algo, también lo notas tú: al remar empujas el agua y la barca avanza."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Más o menos rozamiento?",
+     "g": [
+      [
+       "Más",
+       [
+        "arena",
+        "zapatilla con dibujo",
+        "lija"
+       ]
+      ],
+      [
+       "Menos",
+       [
+        "hielo",
+        "suelo mojado",
+        "aceite"
+       ]
+      ]
+     ],
+     "e": "Lo rugoso agarra. Lo liso resbala."
+    },
+    {
+     "t": "sort",
+     "q": "¿Por contacto o a distancia?",
+     "g": [
+      [
+       "Por contacto",
+       [
+        "empujar una puerta",
+        "chutar",
+        "estirar una goma"
+       ]
+      ],
+      [
+       "A distancia",
+       [
+        "un imán y un clavo",
+        "una manzana que cae",
+        "la Luna y la Tierra"
+       ]
+      ]
+     ],
+     "e": "La gravedad y el magnetismo actúan sin tocar."
+    },
+    {
+     "q": "¿Qué fuerza hace caer las cosas?",
+     "a": "la gravedad",
+     "o": [
+      "el rozamiento",
+      "el viento"
+     ],
+     "e": "La Tierra tira de todo.",
+     "pic": "🍎"
+    },
+    {
+     "q": "¿Qué frena la bici cuando dejas de pedalear?",
+     "a": "el rozamiento",
+     "o": [
+      "la gravedad",
+      "la luz"
+     ],
+     "e": "Con el suelo y con el aire.",
+     "pic": "🚲"
+    },
+    {
+     "q": "¿Por qué echan aceite a las bisagras?",
+     "a": "para que haya menos rozamiento",
+     "o": [
+      "para que pesen más",
+      "para que brillen"
+     ],
+     "e": "Así giran suaves.",
+     "pic": "🚪",
+     "wide": true
+    },
+    {
+     "q": "Para mover bloques, los egipcios mojaban la arena. ¿Por qué?",
+     "a": "el trineo resbalaba mejor",
+     "o": [
+      "la arena pesaba más",
+      "para beber"
+     ],
+     "e": "Con la arena húmeda hacía falta menos fuerza.",
+     "wide": true
+    },
+    {
+     "q": "Aplastas plastilina. ¿Qué ha hecho la fuerza?",
+     "a": "cambiar su forma",
+     "o": [
+      "cambiar su color",
+      "nada"
+     ],
+     "e": "Se ha deformado."
+    },
+    {
+     "q": "Al aplastar una esponja y soltarla, vuelve a su forma. Es…",
+     "a": "elástica",
+     "o": [
+      "rígida",
+      "frágil"
+     ],
+     "e": "Como una goma."
+    },
+    {
+     "q": "¿Qué atrae un imán?",
+     "a": "un clavo de hierro",
+     "o": [
+      "un vaso de plástico",
+      "un papel"
+     ],
+     "e": "Atrae el hierro y pocos metales más.",
+     "pic": "🧲"
+    },
+    {
+     "t": "match",
+     "q": "Une cada fuerza con lo que hace",
+     "p": [
+      [
+       "frenar",
+       "para un coche"
+      ],
+      [
+       "chutar",
+       "mueve un balón"
+      ],
+      [
+       "doblar",
+       "deforma un alambre"
+      ]
+     ],
+     "e": "Mover, parar o deformar."
+    },
+    {
+     "t": "tf",
+     "q": "Sin rozamiento podríamos andar mejor.",
+     "a": false,
+     "e": "Resbalaríamos sin parar.",
+     "pic": "⛸️"
+    },
+    {
+     "t": "tf",
+     "q": "En la Luna pesas menos porque hay menos gravedad.",
+     "a": true,
+     "e": "Tu masa es la misma, pero tira menos de ti.",
+     "pic": "🌙"
+    }
+   ]
+  },
+  {
+   "id": "c5-mat-4",
+   "zone": "mat",
+   "title": "Aviones, barcos y submarinos",
+   "emoji": "✈️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuatro formas de ganar a la gravedad",
+    "emoji": "📘",
+    "text": "Barco: flota porque desplaza agua, y el agua lo empuja hacia arriba. Es el principio de Arquímedes.\nSubmarino: llena sus tanques de agua para bajar y los llena de aire para subir.\nAvión: la forma de las alas y la velocidad hacen que el aire lo empuje hacia arriba.\nGlobo: el aire caliente es menos denso y sube."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada vehículo con su truco",
+     "p": [
+      [
+       "barco",
+       "desplaza agua"
+      ],
+      [
+       "submarino",
+       "tanques de agua"
+      ],
+      [
+       "avión",
+       "alas y velocidad"
+      ],
+      [
+       "globo",
+       "aire caliente"
+      ]
+     ],
+     "e": "Cada uno usa la ciencia a su manera."
+    },
+    {
+     "q": "¿Qué hace un submarino para bajar?",
+     "a": "llena los tanques de agua",
+     "o": [
+      "apaga la luz",
+      "los llena de aire"
+     ],
+     "e": "Se vuelve más denso.",
+     "wide": true
+    },
+    {
+     "q": "¿Y para subir?",
+     "a": "cambia el agua por aire",
+     "o": [
+      "mete más agua",
+      "abre las ventanas"
+     ],
+     "e": "Se vuelve menos denso.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué parte del avión lo sostiene?",
+     "a": "las alas",
+     "o": [
+      "las ruedas",
+      "la cola"
+     ],
+     "e": "El aire pasa por ellas y empuja hacia arriba.",
+     "pic": "✈️"
+    },
+    {
+     "q": "¿Por qué el avión corre tanto antes de despegar?",
+     "a": "necesita velocidad para que las alas empujen",
+     "o": [
+      "para calentar los asientos",
+      "porque llega tarde"
+     ],
+     "e": "Sin velocidad, no vuela.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué hace subir un globo aerostático?",
+     "a": "el aire caliente",
+     "o": [
+      "las alas",
+      "el agua"
+     ],
+     "e": "Es menos denso que el frío.",
+     "pic": "🎈"
+    },
+    {
+     "q": "¿Qué sabio griego explicó por qué flotan las cosas?",
+     "a": "Arquímedes",
+     "o": [
+      "Homero",
+      "Sócrates"
+     ],
+     "e": "Cuentan que gritó «¡Eureka!» en la bañera.",
+     "pic": "🛁"
+    },
+    {
+     "q": "Al meterte en la bañera, el agua…",
+     "a": "sube",
+     "o": [
+      "baja",
+      "desaparece"
+     ],
+     "e": "Tu cuerpo ocupa su sitio."
+    },
+    {
+     "q": "¿Qué empuja a una barca de vela?",
+     "a": "el viento",
+     "o": [
+      "la gravedad",
+      "un motor"
+     ],
+     "e": "Las falucas del Nilo navegan así.",
+     "pic": "⛵"
+    },
+    {
+     "q": "¿Qué frena la caída de un paracaídas?",
+     "a": "el aire",
+     "o": [
+      "la cuerda",
+      "el sol"
+     ],
+     "e": "La tela grande choca con mucho aire."
+    },
+    {
+     "t": "sort",
+     "q": "¿Por dónde va?",
+     "g": [
+      [
+       "Aire",
+       [
+        "avión",
+        "helicóptero",
+        "globo"
+       ]
+      ],
+      [
+       "Agua",
+       [
+        "faluca",
+        "submarino",
+        "canoa"
+       ]
+      ]
+     ],
+     "e": "Cada medio pide una forma distinta."
+    },
+    {
+     "t": "tf",
+     "q": "Un barco puede hundirse si lleva demasiada carga.",
+     "a": true,
+     "e": "Por eso tienen una línea que marca el máximo."
+    },
+    {
+     "t": "tf",
+     "q": "Un cohete necesita alas para volar por el espacio.",
+     "a": false,
+     "e": "Allí no hay aire. Avanza expulsando gases.",
+     "pic": "🚀"
+    }
+   ]
+  },
+  {
+   "id": "c5-ene-1",
+   "zone": "ene",
+   "title": "Las formas de la energía",
+   "emoji": "💡",
+   "reading": {
+    "kind": "ficha",
+    "title": "La energía no se crea: se transforma",
+    "emoji": "📘",
+    "text": "Energía es lo que hace falta para que algo cambie o se mueva.\nLuminosa, térmica (calor), cinética (movimiento), eléctrica, química (pilas, comida) y sonora.\nUna lámpara cambia electricidad en luz. Un coche, gasolina en movimiento y calor.\nEl calor pasa siempre de lo caliente a lo frío."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada aparato con lo que da",
+     "p": [
+      [
+       "bombilla",
+       "luz"
+      ],
+      [
+       "estufa",
+       "calor"
+      ],
+      [
+       "ventilador",
+       "movimiento"
+      ],
+      [
+       "altavoz",
+       "sonido"
+      ]
+     ],
+     "e": "Todos usan electricidad."
+    },
+    {
+     "q": "¿Qué energía guarda una pila?",
+     "a": "química",
+     "o": [
+      "sonora",
+      "luminosa"
+     ],
+     "e": "Dentro hay sustancias que producen electricidad.",
+     "pic": "🔋"
+    },
+    {
+     "q": "¿De dónde saca energía tu cuerpo?",
+     "a": "de los alimentos",
+     "o": [
+      "del enchufe",
+      "de la ropa"
+     ],
+     "e": "Es energía química.",
+     "pic": "🍎"
+    },
+    {
+     "q": "¿Qué energía tiene un coche en marcha?",
+     "a": "cinética",
+     "o": [
+      "química solo",
+      "ninguna"
+     ],
+     "e": "Es la del movimiento.",
+     "pic": "🚙"
+    },
+    {
+     "q": "Una placa solar cambia la luz en…",
+     "a": "electricidad",
+     "o": [
+      "sonido",
+      "agua"
+     ],
+     "e": "Y sin humo.",
+     "pic": "☀️"
+    },
+    {
+     "q": "Metes una cuchara fría en sopa caliente. ¿Qué pasa?",
+     "a": "la cuchara se calienta",
+     "o": [
+      "la sopa se congela",
+      "nada"
+     ],
+     "e": "El calor pasa de lo caliente a lo frío.",
+     "pic": "🥣",
+     "wide": true
+    },
+    {
+     "q": "¿Qué material conduce bien el calor?",
+     "a": "el metal",
+     "o": [
+      "la madera",
+      "el corcho"
+     ],
+     "e": "Por eso el mango de la sartén no es de metal.",
+     "pic": "🍳"
+    },
+    {
+     "q": "¿Qué material es un buen aislante?",
+     "a": "la lana",
+     "o": [
+      "el cobre",
+      "el hierro"
+     ],
+     "e": "Guarda el calor del cuerpo.",
+     "pic": "🧣"
+    },
+    {
+     "q": "¿Qué pasa de verdad cuando «se gasta» la energía?",
+     "a": "se transforma en otra",
+     "o": [
+      "desaparece",
+      "se hace agua"
+     ],
+     "e": "Casi siempre acaba en calor.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Conductor o aislante del calor?",
+     "g": [
+      [
+       "Conductor",
+       [
+        "cobre",
+        "aluminio",
+        "hierro"
+       ]
+      ],
+      [
+       "Aislante",
+       [
+        "corcho",
+        "madera",
+        "plástico"
+       ]
+      ]
+     ],
+     "e": "Los metales conducen."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la cadena de energía",
+     "a": [
+      "El Sol da luz.",
+      "El trigo crece.",
+      "Comemos pan.",
+      "Corremos."
+     ],
+     "e": "La energía va cambiando de forma."
+    },
+    {
+     "t": "tf",
+     "q": "La luz viaja más rápido que el sonido.",
+     "a": true,
+     "e": "Por eso ves el rayo antes de oír el trueno.",
+     "pic": "⚡"
+    },
+    {
+     "t": "tf",
+     "q": "El sonido se oye en el espacio, donde no hay aire.",
+     "a": false,
+     "e": "Necesita aire, agua u otro material para viajar."
+    }
+   ]
+  },
+  {
+   "id": "c5-ene-2",
+   "zone": "ene",
+   "title": "Renovables y no renovables",
+   "emoji": "🌬️",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Se acaba o no?",
+    "emoji": "📘",
+    "text": "Renovables: no se agotan. Sol, viento, agua, calor de la Tierra y restos de plantas.\nNo renovables: tardan millones de años en formarse y se acaban. Petróleo, gas, carbón y uranio.\nAl quemar carbón, petróleo o gas se suelta dióxido de carbono, que calienta el planeta.\nEn Andalucía hay mucho sol y mucho viento."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Renovable o no?",
+     "g": [
+      [
+       "Renovable",
+       [
+        "sol",
+        "viento",
+        "agua"
+       ]
+      ],
+      [
+       "No renovable",
+       [
+        "petróleo",
+        "carbón",
+        "gas natural"
+       ]
+      ]
+     ],
+     "e": "Las renovables vuelven siempre."
+    },
+    {
+     "t": "match",
+     "q": "Une cada energía con su nombre",
+     "p": [
+      [
+       "sol",
+       "solar"
+      ],
+      [
+       "viento",
+       "eólica"
+      ],
+      [
+       "agua",
+       "hidráulica"
+      ],
+      [
+       "calor de la Tierra",
+       "geotérmica"
+      ]
+     ],
+     "e": "Todas son renovables."
+    },
+    {
+     "q": "¿Qué convierte el viento en electricidad?",
+     "a": "un aerogenerador",
+     "o": [
+      "una presa",
+      "una caldera"
+     ],
+     "e": "Son los molinos modernos."
+    },
+    {
+     "q": "¿Dónde se produce energía hidráulica?",
+     "a": "en una presa",
+     "o": [
+      "en una mina",
+      "en un pozo de petróleo"
+     ],
+     "e": "El agua cae y mueve turbinas.",
+     "pic": "💧"
+    },
+    {
+     "q": "¿De qué se formó el petróleo?",
+     "a": "de seres vivos enterrados hace millones de años",
+     "o": [
+      "de lava",
+      "de arena"
+     ],
+     "e": "Por eso es un combustible fósil.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué se hace con el petróleo?",
+     "a": "gasolina y plásticos",
+     "o": [
+      "papel",
+      "vidrio"
+     ],
+     "e": "Muchas cosas de cada día salen de él.",
+     "pic": "⛽"
+    },
+    {
+     "q": "¿Qué problema tiene quemar carbón?",
+     "a": "suelta gases que calientan el planeta",
+     "o": [
+      "hace frío",
+      "da poca luz"
+     ],
+     "e": "Es una de las causas del cambio climático.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué inconveniente tiene la energía solar?",
+     "a": "de noche no produce",
+     "o": [
+      "se acaba en un año",
+      "echa humo"
+     ],
+     "e": "Por eso se guarda en baterías o se combina con otras.",
+     "pic": "🌙",
+     "wide": true
+    },
+    {
+     "q": "¿Qué energía usaban los barcos egipcios?",
+     "a": "el viento y los remos",
+     "o": [
+      "la gasolina",
+      "el carbón"
+     ],
+     "e": "Navegaban con vela.",
+     "pic": "⛵",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Ahorra o gasta?",
+     "g": [
+      [
+       "Ahorra",
+       [
+        "bombilla led",
+        "bajar la persiana al sol",
+        "tender la ropa"
+       ]
+      ],
+      [
+       "Gasta",
+       [
+        "nevera abierta",
+        "secadora siempre",
+        "luz sin nadie"
+       ]
+      ]
+     ],
+     "e": "La mejor energía es la que no se gasta."
+    },
+    {
+     "t": "tf",
+     "q": "El uranio de las centrales nucleares es renovable.",
+     "a": false,
+     "e": "Es un mineral y se acaba. No echa humo, pero deja residuos peligrosos."
+    },
+    {
+     "t": "tf",
+     "q": "En Andalucía hay grandes plantas solares.",
+     "a": true,
+     "e": "En Sanlúcar la Mayor, por ejemplo.",
+     "pic": "☀️"
+    }
+   ]
+  },
+  {
+   "id": "c5-ene-3",
+   "zone": "ene",
+   "title": "El circuito eléctrico",
+   "emoji": "🔌",
+   "reading": {
+    "kind": "ficha",
+    "title": "Un camino cerrado",
+    "emoji": "📘",
+    "text": "Pila: da la energía. Cable: el camino. Bombilla: la usa. Interruptor: abre y cierra.\nCircuito cerrado: la corriente pasa y la bombilla luce. Abierto: no pasa.\nConductores: metales. Aislantes: plástico, madera, goma.\nSolo se experimenta con pilas. Los enchufes son peligrosos."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "Toca lo que da la energía",
+     "svg": "<svg viewBox=\"0 -14 260 172\"><g data-z=\"cable\"><path d=\"M60 130H30V40H100M160 40H230V130H200M110 130H150\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g data-z=\"pila\"><rect x=\"58\" y=\"112\" width=\"54\" height=\"36\" rx=\"6\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"122\" width=\"7\" height=\"16\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">−</text><text x=\"99\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text></g><g data-z=\"bombilla\"><path d=\"M130 2V-8M96 14L88 6M164 14L172 6\" stroke=\"#f5a623\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"34\" r=\"29\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 40l6-14 6 12 6-12 6 14\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"117\" y=\"60\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"interruptor\"><rect x=\"146\" y=\"118\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><circle cx=\"192\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><path d=\"M158 131L192 131\" stroke=\"#1b2a38\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "pila",
+     "e": "Tiene un polo positivo y otro negativo."
+    },
+    {
+     "t": "tap",
+     "q": "Toca lo que da luz",
+     "svg": "<svg viewBox=\"0 -14 260 172\"><g data-z=\"cable\"><path d=\"M60 130H30V40H100M160 40H230V130H200M110 130H150\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g data-z=\"pila\"><rect x=\"58\" y=\"112\" width=\"54\" height=\"36\" rx=\"6\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"122\" width=\"7\" height=\"16\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">−</text><text x=\"99\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text></g><g data-z=\"bombilla\"><path d=\"M130 2V-8M96 14L88 6M164 14L172 6\" stroke=\"#f5a623\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"34\" r=\"29\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 40l6-14 6 12 6-12 6 14\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"117\" y=\"60\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"interruptor\"><rect x=\"146\" y=\"118\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><circle cx=\"192\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><path d=\"M158 131L192 131\" stroke=\"#1b2a38\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "bombilla",
+     "e": "Convierte la electricidad en luz."
+    },
+    {
+     "t": "tap",
+     "q": "Toca lo que abre y cierra el circuito",
+     "svg": "<svg viewBox=\"0 -14 260 172\"><g data-z=\"cable\"><path d=\"M60 130H30V40H100M160 40H230V130H200M110 130H150\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g data-z=\"pila\"><rect x=\"58\" y=\"112\" width=\"54\" height=\"36\" rx=\"6\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"122\" width=\"7\" height=\"16\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">−</text><text x=\"99\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text></g><g data-z=\"bombilla\"><path d=\"M130 2V-8M96 14L88 6M164 14L172 6\" stroke=\"#f5a623\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"34\" r=\"29\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 40l6-14 6 12 6-12 6 14\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"117\" y=\"60\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"interruptor\"><rect x=\"146\" y=\"118\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><circle cx=\"192\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><path d=\"M158 131L192 131\" stroke=\"#1b2a38\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "interruptor",
+     "e": "Es como una puerta."
+    },
+    {
+     "t": "tap",
+     "q": "Toca el camino de la corriente",
+     "svg": "<svg viewBox=\"0 -14 260 172\"><g data-z=\"cable\"><path d=\"M60 130H30V40H100M160 40H230V130H200M110 130H150\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g data-z=\"pila\"><rect x=\"58\" y=\"112\" width=\"54\" height=\"36\" rx=\"6\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"122\" width=\"7\" height=\"16\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">−</text><text x=\"99\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text></g><g data-z=\"bombilla\"><path d=\"M130 2V-8M96 14L88 6M164 14L172 6\" stroke=\"#f5a623\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"34\" r=\"29\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 40l6-14 6 12 6-12 6 14\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"117\" y=\"60\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-z=\"interruptor\"><rect x=\"146\" y=\"118\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><circle cx=\"192\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><path d=\"M158 131L192 131\" stroke=\"#1b2a38\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></svg>",
+     "a": "cable",
+     "e": "Dentro lleva cobre."
+    },
+    {
+     "q": "¿Qué le pasa a este circuito?",
+     "a": "está abierto: no luce",
+     "o": [
+      "está cerrado: luce",
+      "no tiene pila"
+     ],
+     "e": "El interruptor está levantado.",
+     "picSvg": "<svg viewBox=\"0 -14 260 172\"><path d=\"M60 130H30V40H100M160 40H230V130H200M110 130H150\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"58\" y=\"112\" width=\"54\" height=\"36\" rx=\"6\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"122\" width=\"7\" height=\"16\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">−</text><text x=\"99\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><circle cx=\"130\" cy=\"34\" r=\"29\" fill=\"#e9edf2\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 40l6-14 6 12 6-12 6 14\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"117\" y=\"60\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"118\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><circle cx=\"192\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><path d=\"M158 131L186 104\" stroke=\"#1b2a38\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo está este circuito?",
+     "a": "cerrado",
+     "o": [
+      "abierto",
+      "roto"
+     ],
+     "e": "La corriente da toda la vuelta.",
+     "picSvg": "<svg viewBox=\"0 -14 260 172\"><path d=\"M60 130H30V40H100M160 40H230V130H200M110 130H150\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"58\" y=\"112\" width=\"54\" height=\"36\" rx=\"6\" fill=\"#57a83d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"112\" y=\"122\" width=\"7\" height=\"16\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"72\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">−</text><text x=\"99\" y=\"137\" font-size=\"20\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">+</text><path d=\"M130 2V-8M96 14L88 6M164 14L172 6\" stroke=\"#f5a623\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"34\" r=\"29\" fill=\"#ffd84d\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M118 40l6-14 6 12 6-12 6 14\" fill=\"none\" stroke=\"#1b2a38\" stroke-width=\"3\"/><rect x=\"117\" y=\"60\" width=\"26\" height=\"14\" rx=\"3\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"118\" width=\"58\" height=\"26\" rx=\"6\" fill=\"#fff\" stroke=\"#1b2a38\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"158\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><circle cx=\"192\" cy=\"131\" r=\"5\" fill=\"#1b2a38\"/><path d=\"M158 131L192 131\" stroke=\"#1b2a38\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+    },
+    {
+     "q": "¿De qué es el cable por dentro?",
+     "a": "de cobre",
+     "o": [
+      "de plástico",
+      "de madera"
+     ],
+     "e": "Conduce muy bien."
+    },
+    {
+     "q": "¿Por qué lleva plástico por fuera?",
+     "a": "para no darnos calambre",
+     "o": [
+      "para que sea bonito",
+      "para que pese"
+     ],
+     "e": "El plástico es aislante.",
+     "wide": true
+    },
+    {
+     "q": "Se rompe un cable. ¿Qué pasa con la bombilla?",
+     "a": "se apaga",
+     "o": [
+      "brilla más",
+      "cambia de color"
+     ],
+     "e": "El camino está cortado."
+    },
+    {
+     "t": "sort",
+     "q": "¿Conductor o aislante?",
+     "g": [
+      [
+       "Conductor",
+       [
+        "clavo",
+        "llave",
+        "papel de aluminio"
+       ]
+      ],
+      [
+       "Aislante",
+       [
+        "goma",
+        "vaso de vidrio",
+        "regla de plástico"
+       ]
+      ]
+     ],
+     "e": "Los metales conducen."
+    },
+    {
+     "t": "tf",
+     "q": "Se pueden tocar los enchufes con las manos mojadas.",
+     "a": false,
+     "e": "Es muy peligroso: el agua ayuda a que pase la corriente."
+    },
+    {
+     "t": "tf",
+     "q": "Una pila gastada va al contenedor amarillo.",
+     "a": false,
+     "e": "Va a un punto limpio o a los cubos de pilas.",
+     "pic": "🔋"
+    }
+   ]
+  },
+  {
+   "id": "c5-ene-4",
+   "zone": "ene",
+   "title": "Máquinas simples y compuestas",
+   "emoji": "⚙️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Menos esfuerzo",
+    "emoji": "📘",
+    "text": "Palanca: una barra que gira sobre un punto de apoyo. Balancín, tijeras.\nPolea: una rueda con una cuerda, para subir pesos.\nRueda y eje. Plano inclinado: una rampa.\nMáquina compuesta: varias simples juntas. Bici, grúa, coche.\nLos egipcios usaron rampas, palancas y trineos."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Simple o compuesta?",
+     "g": [
+      [
+       "Simple",
+       [
+        "palanca",
+        "polea",
+        "rampa"
+       ]
+      ],
+      [
+       "Compuesta",
+       [
+        "bicicleta",
+        "grúa",
+        "lavadora"
+       ]
+      ]
+     ],
+     "e": "Las compuestas tienen muchas piezas."
+    },
+    {
+     "t": "match",
+     "q": "Une cada objeto con su máquina",
+     "p": [
+      [
+       "balancín",
+       "palanca"
+      ],
+      [
+       "tobogán",
+       "plano inclinado"
+      ],
+      [
+       "pozo",
+       "polea"
+      ],
+      [
+       "patinete",
+       "rueda"
+      ]
+     ],
+     "e": "Están por todas partes."
+    },
+    {
+     "q": "¿Cómo subieron los bloques de las pirámides, según se cree?",
+     "a": "con rampas",
+     "o": [
+      "con grúas eléctricas",
+      "con globos"
+     ],
+     "e": "Se han encontrado restos de rampas.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué hace más fácil subir un cubo de un pozo?",
+     "a": "una polea",
+     "o": [
+      "un tornillo",
+      "un imán"
+     ],
+     "e": "Tiras hacia abajo y el cubo sube."
+    },
+    {
+     "q": "Para levantar una piedra con una palanca, ¿dónde empujas?",
+     "a": "lejos del punto de apoyo",
+     "o": [
+      "pegado al apoyo",
+      "en la piedra"
+     ],
+     "e": "Cuanto más larga, menos fuerza.",
+     "wide": true
+    },
+    {
+     "q": "Una rampa más larga y menos inclinada…",
+     "a": "necesita menos fuerza",
+     "o": [
+      "necesita más fuerza",
+      "es más alta"
+     ],
+     "e": "Pero recorres más camino.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué máquina simple hay en unas tijeras?",
+     "a": "dos palancas",
+     "o": [
+      "una polea",
+      "una rampa"
+     ],
+     "e": "El apoyo es el tornillo del centro.",
+     "pic": "✂️"
+    },
+    {
+     "q": "Un tornillo es en realidad…",
+     "a": "una rampa enrollada",
+     "o": [
+      "una polea",
+      "un imán"
+     ],
+     "e": "Sube girando poco a poco.",
+     "pic": "🔩",
+     "wide": true
+    },
+    {
+     "q": "¿Qué hacen los engranajes?",
+     "a": "pasan el giro de una rueda a otra",
+     "o": [
+      "dan luz",
+      "guardan agua"
+     ],
+     "e": "Sus dientes encajan.",
+     "pic": "⚙️",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué máquina simple es?",
+     "g": [
+      [
+       "Palanca",
+       [
+        "remo",
+        "abrebotellas",
+        "cascanueces"
+       ]
+      ],
+      [
+       "Plano inclinado",
+       [
+        "cuesta",
+        "cuña",
+        "rampa de garaje"
+       ]
+      ]
+     ],
+     "e": "La palanca gira. El plano sube."
+    },
+    {
+     "t": "tf",
+     "q": "Una máquina simple funciona sin que nadie le dé energía.",
+     "a": false,
+     "e": "Siempre hace falta: tu fuerza, un motor, el viento."
+    },
+    {
+     "t": "tf",
+     "q": "La rueda es uno de los grandes inventos de la humanidad.",
+     "a": true,
+     "e": "Cambió los viajes y el trabajo."
+    }
+   ]
+  },
+  {
+   "id": "c5-ene-5",
+   "zone": "ene",
+   "title": "Paso a paso: algoritmos",
+   "emoji": "🤖",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dar órdenes a un robot",
+    "emoji": "📘",
+    "text": "Un algoritmo es una lista de pasos en orden.\n→ avanza a la derecha, ← a la izquierda, ↑ arriba y ↓ abajo.\nBucle: repetir. «Repite 3 veces: →» es → → →.\nCondición: si pasa algo, haz una cosa; si no, otra.\nDepurar es buscar el error y corregirlo.",
+    "voz": "Un algoritmo es una lista de pasos en orden.\nLas flechas dicen hacia dónde avanza: derecha, izquierda, arriba o abajo.\nBucle: repetir. Repite tres veces derecha es avanzar tres pasos a la derecha.\nCondición: si pasa algo, haz una cosa; si no, otra.\nDepurar es buscar el error y corregirlo."
+   },
+   "items": [
+    {
+     "t": "tap",
+     "q": "El robot sigue estas órdenes: → → ↓. ¿Dónde acaba?",
+     "svg": "<svg viewBox=\"0 0 158 158\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"A\"><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"29\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"B\"><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">B</text></g><g><rect x=\"4\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"C\"><rect x=\"104\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">C</text></g></svg>",
+     "a": "B",
+     "e": "Dos a la derecha y una abajo."
+    },
+    {
+     "t": "tap",
+     "q": "El robot sigue estas órdenes: ↓ ↓ → →. ¿Dónde acaba?",
+     "svg": "<svg viewBox=\"0 0 158 158\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"A\"><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"29\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"B\"><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">B</text></g><g><rect x=\"4\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"C\"><rect x=\"104\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">C</text></g></svg>",
+     "a": "C",
+     "e": "Dos abajo y dos a la derecha."
+    },
+    {
+     "t": "tap",
+     "q": "El robot sigue estas órdenes: → ↓ →. ¿Dónde acaba?",
+     "svg": "<svg viewBox=\"0 0 208 158\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"154\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"A\"><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text></g><g><rect x=\"154\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"B\"><rect x=\"4\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"29\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">B</text></g><g><rect x=\"54\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"C\"><rect x=\"154\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"179\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">C</text></g></svg>",
+     "a": "A",
+     "e": "Rodea el muro y llega a la A."
+    },
+    {
+     "t": "tap",
+     "q": "El robot sigue estas órdenes: ↓ ↓ y repite 3 veces →. ¿Dónde acaba?",
+     "svg": "<svg viewBox=\"0 0 208 158\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"154\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"A\"><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text></g><g><rect x=\"154\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"B\"><rect x=\"4\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"29\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">B</text></g><g><rect x=\"54\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"C\"><rect x=\"154\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"179\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">C</text></g></svg>",
+     "a": "C",
+     "e": "Dos abajo y tres a la derecha."
+    },
+    {
+     "t": "tap",
+     "q": "El robot sigue estas órdenes: repite 3 veces → y después ↓. ¿Dónde acaba?",
+     "svg": "<svg viewBox=\"0 0 208 158\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"154\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"A\"><rect x=\"154\" y=\"54\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"179\" y=\"88\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">A</text></g><g data-z=\"B\"><rect x=\"4\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"29\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">B</text></g><g><rect x=\"54\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"104\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g data-z=\"C\"><rect x=\"154\" y=\"104\" width=\"50\" height=\"50\" fill=\"#dff0ff\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"179\" y=\"138\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b2a38\">C</text></g></svg>",
+     "a": "A",
+     "e": "Tres a la derecha y una abajo."
+    },
+    {
+     "q": "¿Qué órdenes llevan el robot a la estrella?",
+     "a": "→ → ↓",
+     "o": [
+      "↓ ↓ →",
+      "→ ↓ ↓"
+     ],
+     "e": "Dos a la derecha y una abajo.",
+     "picSvg": "<svg viewBox=\"0 0 158 108\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"89\" font-size=\"27\" text-anchor=\"middle\">⭐</text></g></svg>"
+    },
+    {
+     "q": "¿Qué órdenes evitan el muro?",
+     "a": "↓ → →",
+     "o": [
+      "→ → ↓",
+      "→ ↓ →"
+     ],
+     "e": "Por arriba hay un muro.",
+     "picSvg": "<svg viewBox=\"0 0 158 108\"><g><rect x=\"4\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"26\" y=\"39\" font-size=\"27\" text-anchor=\"middle\">🤖</text><path d=\"M43 22l8 7l-8 7z\" fill=\"#d92626\"/></g><g><rect x=\"54\" y=\"4\" width=\"50\" height=\"50\" fill=\"#8a94a0\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"4\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"4\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"54\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/></g><g><rect x=\"104\" y=\"54\" width=\"50\" height=\"50\" fill=\"#fff7dc\" stroke=\"#1b2a38\" stroke-width=\"2\"/><text x=\"129\" y=\"89\" font-size=\"27\" text-anchor=\"middle\">⭐</text></g></svg>"
+    },
+    {
+     "q": "«Repite 4 veces: avanza y gira a la derecha.» ¿Qué dibuja?",
+     "a": "un cuadrado",
+     "o": [
+      "una línea",
+      "un triángulo"
+     ],
+     "e": "Cuatro lados y cuatro giros.",
+     "wide": true
+    },
+    {
+     "q": "«Si hay muro, gira. Si no, avanza.» ¿Qué es?",
+     "a": "una condición",
+     "o": [
+      "un bucle",
+      "un error"
+     ],
+     "e": "Decide según lo que pasa."
+    },
+    {
+     "t": "num",
+     "q": "«Repite 5 veces: da 2 pasos.» ¿Cuántos pasos da?",
+     "a": 10,
+     "e": "5 × 2 = 10.",
+     "long": true
+    },
+    {
+     "q": "El robot no llega. ¿Qué haces?",
+     "a": "repaso los pasos uno a uno",
+     "o": [
+      "lo tiro",
+      "cambio de robot"
+     ],
+     "e": "Eso se llama depurar.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena el algoritmo de lavarse las manos",
+     "a": [
+      "Mojar",
+      "Poner jabón",
+      "Frotar",
+      "Aclarar"
+     ],
+     "e": "El orden importa."
+    },
+    {
+     "t": "tf",
+     "q": "Una receta de cocina es un algoritmo.",
+     "a": true,
+     "e": "Son pasos en orden.",
+     "pic": "🍰"
+    },
+    {
+     "t": "tf",
+     "q": "Un ordenador adivina lo que quieres aunque el programa esté mal.",
+     "a": false,
+     "e": "Hace justo lo que le dices."
+    }
+   ]
+  }
+ ]
+}

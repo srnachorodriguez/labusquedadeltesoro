@@ -22,6 +22,7 @@ def fraccion(m):
     return f"{corto(letras(a))} {p}{'s' if a > 1 else ''}"
 
 def habla(t):
+    t = t.replace('116 111', 'uno, uno, seis, uno, uno, uno')
     t = re.sub(r'^(\d)\. ', lambda m: ['', 'Primero', 'Segundo', 'Tercero', 'Cuarto', 'Quinto', 'Sexto'][int(m[1])] + ': ', t, flags=re.M)
     t = re.sub(r' \((?:km|m|dm|cm)[²³]\)', '', t); t = t.replace('? +', '¿cuánto? +')
     t = re.sub(r'\b1 (hora|tonelada|posibilidad|década|semana)\b', r'una \1', t); t = re.sub(r'\b1 (minuto|segundo|día|entero|siglo|año|litro)\b', r'un \1', t)
