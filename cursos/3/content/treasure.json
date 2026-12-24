@@ -1,5 +1,5 @@
 {
-  "info": "Tesoro de 3º (El tesoro del bosque): piezas que se ganan al conquistar niveles. Cada lugar reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son bellotas de oro y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
+  "info": "Tesoro de 3º (El tesoro silvestre): piezas que se ganan al conquistar niveles. Cada lugar reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son bellotas de oro y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
   "tiers": {
     "1": "bronce",
     "2": "plata",

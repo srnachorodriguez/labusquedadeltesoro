@@ -16,7 +16,7 @@ export default {
   coin: 'bellotas de oro', coinEmoji: '🌰', coinIco: 'acorn', coinsArt: '🌰💎🌰',
   flagEmoji: '🚩', profileEmoji: '🌳',
   startIco: 'balloon', go: '¡A volar! 🎈', play: '¡A jugar! 🍄', closeCredits: '¡A volar!',
-  shareHead: '🌳 ¡Soy {name} y juego a La Búsqueda del Tesoro del Bosque!', shareTitle: 'Mi tesoro del bosque', notOurQr: 'Ese QR no es un tesoro del bosque.',
+  shareHead: '🌳 ¡Soy {name} y juego a La Búsqueda del Tesoro Silvestre!', shareTitle: 'Mi tesoro silvestre', notOurQr: 'Ese QR no es un tesoro silvestre.',
   curriculum: 'Contenidos basados en el currículo de 3.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Conocimiento del Medio (Ciencias de la Naturaleza y Ciencias Sociales) e Inglés.',
   say: {
     welcome: '¡Hola! Soy Canela, la zorrita del bosque. Vamos a volar en globo para encontrar el tesoro que esconde el árbol más viejo.',

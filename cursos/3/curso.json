@@ -1,5 +1,5 @@
 {
-  "info": "Datos de la app de 3º (El tesoro del bosque). Se construye copiando el código de www/ y poniendo encima lo de esta carpeta (contenido, imágenes, voces e index.html).",
+  "info": "Datos de la app de 3º (El tesoro silvestre). Se construye copiando el código de www/ y poniendo encima lo de esta carpeta (contenido, imágenes, voces e index.html).",
   "curso": 3,
   "appId": "es.eltesoropirata.tercero",
   "flavor": "tercero",
@@ -19,7 +19,7 @@
   },
   "pagina": {
     "archivo": "tercero.html",
-    "titulo": "El tesoro del bosque",
+    "titulo": "El tesoro silvestre",
     "resumen": "Lengua, Matemáticas, Ciencias, Sociales e Inglés volando en globo por un bosque mágico.",
     "icono": "img/icono3.webp",
     "privacidad": "privacidad3.html",
