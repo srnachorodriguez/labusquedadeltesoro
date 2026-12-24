@@ -1,0 +1,246 @@
+{
+  "info": "Galería de personajes de 3º. 'pirates' (se llama así en el código): personajes elegibles (img cuerpo entero, face retrato redondo). 'frames' y 'pets': premios. 'unlock' puede ser {\"medal\":\"lugar\"} o {\"trophies\":N}. El orden importa: el código de tesoro guarda la posición.",
+  "default": {
+    "pirate": "jimena",
+    "frame": "ninguno",
+    "pet": "ninguno"
+  },
+  "pirates": [
+    {
+      "id": "jimena",
+      "img": "img/personajes/jimena.webp",
+      "face": "img/personajes/jimena-cara.webp",
+      "size": [
+        440,
+        730
+      ],
+      "shoulder": [
+        84,
+        307
+      ]
+    },
+    {
+      "id": "alvaro",
+      "img": "img/personajes/alvaro.webp",
+      "face": "img/personajes/alvaro-cara.webp",
+      "size": [
+        440,
+        874
+      ],
+      "shoulder": [
+        44,
+        367
+      ]
+    },
+    {
+      "id": "amaya",
+      "img": "img/personajes/amaya.webp",
+      "face": "img/personajes/amaya-cara.webp",
+      "size": [
+        440,
+        809
+      ],
+      "shoulder": [
+        62,
+        332
+      ]
+    },
+    {
+      "id": "rayan",
+      "img": "img/personajes/rayan.webp",
+      "face": "img/personajes/rayan-cara.webp",
+      "size": [
+        440,
+        852
+      ],
+      "shoulder": [
+        66,
+        366
+      ]
+    },
+    {
+      "id": "julia",
+      "img": "img/personajes/julia.webp",
+      "face": "img/personajes/julia-cara.webp",
+      "size": [
+        440,
+        787
+      ],
+      "shoulder": [
+        66,
+        331
+      ]
+    },
+    {
+      "id": "thiago",
+      "img": "img/personajes/thiago.webp",
+      "face": "img/personajes/thiago-cara.webp",
+      "size": [
+        440,
+        885
+      ],
+      "shoulder": [
+        44,
+        376
+      ]
+    },
+    {
+      "id": "lin",
+      "img": "img/personajes/lin.webp",
+      "face": "img/personajes/lin-cara.webp",
+      "size": [
+        440,
+        837
+      ],
+      "shoulder": [
+        44,
+        352
+      ]
+    },
+    {
+      "id": "unai",
+      "img": "img/personajes/unai.webp",
+      "face": "img/personajes/unai-cara.webp",
+      "size": [
+        440,
+        835
+      ],
+      "shoulder": [
+        62,
+        384
+      ]
+    },
+    {
+      "id": "salma",
+      "img": "img/personajes/salma.webp",
+      "face": "img/personajes/salma-cara.webp",
+      "size": [
+        440,
+        849
+      ],
+      "shoulder": [
+        53,
+        374
+      ]
+    },
+    {
+      "id": "adrian",
+      "img": "img/personajes/adrian.webp",
+      "face": "img/personajes/adrian-cara.webp",
+      "size": [
+        440,
+        899
+      ],
+      "shoulder": [
+        35,
+        378
+      ]
+    },
+    {
+      "id": "rocio",
+      "img": "img/personajes/rocio.webp",
+      "face": "img/personajes/rocio-cara.webp",
+      "size": [
+        440,
+        783
+      ],
+      "shoulder": [
+        62,
+        321
+      ]
+    },
+    {
+      "id": "samuel",
+      "img": "img/personajes/samuel.webp",
+      "face": "img/personajes/samuel-cara.webp",
+      "size": [
+        440,
+        901
+      ],
+      "shoulder": [
+        44,
+        387
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "ninguno",
+      "name": "Sin marco"
+    },
+    {
+      "id": "lengua",
+      "name": "Marco de las Letras",
+      "img": "img/premios/marco-lengua.webp",
+      "unlock": {
+        "medal": "lengua"
+      }
+    },
+    {
+      "id": "mates",
+      "name": "Marco de los Números",
+      "img": "img/premios/marco-mates.webp",
+      "unlock": {
+        "medal": "mates"
+      }
+    },
+    {
+      "id": "ciencias",
+      "name": "Marco de la Naturaleza",
+      "img": "img/premios/marco-ciencias.webp",
+      "unlock": {
+        "medal": "ciencias"
+      }
+    },
+    {
+      "id": "sociedad",
+      "name": "Marco de los Mapas",
+      "img": "img/premios/marco-sociedad.webp",
+      "unlock": {
+        "medal": "sociedad"
+      }
+    },
+    {
+      "id": "ingles",
+      "name": "Marco del Inglés",
+      "img": "img/premios/marco-ingles.webp",
+      "unlock": {
+        "medal": "ingles"
+      }
+    }
+  ],
+  "pets": [
+    {
+      "id": "ninguno",
+      "name": "Nadie"
+    },
+    {
+      "id": "luciernaga",
+      "name": "Luciérnaga",
+      "img": "img/premios/luciernaga.webp",
+      "unlock": {
+        "trophies": 10
+      },
+      "posa": {
+        "w": 0.27,
+        "ratio": 1.24,
+        "footX": 0.5,
+        "footY": 0.95
+      }
+    },
+    {
+      "id": "buho",
+      "name": "Búho rosa",
+      "img": "img/premios/buho.webp",
+      "unlock": {
+        "trophies": 20
+      },
+      "posa": {
+        "w": 0.27,
+        "ratio": 1.307,
+        "footX": 0.5,
+        "footY": 0.95
+      }
+    }
+  ]
+}

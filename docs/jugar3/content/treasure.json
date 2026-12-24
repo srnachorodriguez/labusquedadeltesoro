@@ -1,0 +1,457 @@
+{
+  "info": "Tesoro de 3º (El tesoro silvestre): piezas que se ganan al conquistar niveles. Cada lugar reparte sus piezas en orden; si hay más niveles que piezas, se reutilizan. 'value' son bellotas de oro y se multiplica por las estrellas (1, 2 o 3). No cambies los id existentes.",
+  "tiers": {
+    "1": "bronce",
+    "2": "plata",
+    "3": "oro"
+  },
+  "pieces": [
+    {
+      "id": "pluma-de-buho",
+      "island": "lengua",
+      "emoji": "🦉",
+      "name": "Pluma de búho",
+      "value": 10
+    },
+    {
+      "id": "libro-de-hojas-secas",
+      "island": "lengua",
+      "emoji": "📖",
+      "name": "Libro de hojas secas",
+      "value": 13
+    },
+    {
+      "id": "mapa-del-abuelo-roble",
+      "island": "lengua",
+      "emoji": "📜",
+      "name": "Mapa del abuelo roble",
+      "value": 16
+    },
+    {
+      "id": "lapiz-de-ramita",
+      "island": "lengua",
+      "emoji": "✏️",
+      "name": "Lápiz de ramita",
+      "value": 19
+    },
+    {
+      "id": "carta-de-las-hadas",
+      "island": "lengua",
+      "emoji": "💌",
+      "name": "Carta de las hadas",
+      "value": 22
+    },
+    {
+      "id": "marcapaginas-de-trebol",
+      "island": "lengua",
+      "emoji": "🔖",
+      "name": "Marcapáginas de trébol",
+      "value": 25
+    },
+    {
+      "id": "mascara-del-teatro",
+      "island": "lengua",
+      "emoji": "🎭",
+      "name": "Máscara del teatro",
+      "value": 28
+    },
+    {
+      "id": "ceras-de-flores",
+      "island": "lengua",
+      "emoji": "🖍️",
+      "name": "Ceras de flores",
+      "value": 31
+    },
+    {
+      "id": "cuentos-del-bosque",
+      "island": "lengua",
+      "emoji": "📚",
+      "name": "Cuentos del bosque",
+      "value": 34
+    },
+    {
+      "id": "vela-de-las-lecturas",
+      "island": "lengua",
+      "emoji": "🕯️",
+      "name": "Vela de las lecturas",
+      "value": 37
+    },
+    {
+      "id": "campana-del-silencio",
+      "island": "lengua",
+      "emoji": "🔔",
+      "name": "Campana del silencio",
+      "value": 40
+    },
+    {
+      "id": "llave-de-oro",
+      "island": "lengua",
+      "emoji": "🗝️",
+      "name": "Llave de oro",
+      "value": 43
+    },
+    {
+      "id": "dado-de-madera",
+      "island": "mates",
+      "emoji": "🎲",
+      "name": "Dado de madera",
+      "value": 10
+    },
+    {
+      "id": "reloj-de-arena",
+      "island": "mates",
+      "emoji": "⏳",
+      "name": "Reloj de arena",
+      "value": 13
+    },
+    {
+      "id": "abaco-de-bayas",
+      "island": "mates",
+      "emoji": "🧮",
+      "name": "Ábaco de bayas",
+      "value": 16
+    },
+    {
+      "id": "regla-de-rama",
+      "island": "mates",
+      "emoji": "📏",
+      "name": "Regla de rama",
+      "value": 19
+    },
+    {
+      "id": "balanza-de-bellotas",
+      "island": "mates",
+      "emoji": "⚖️",
+      "name": "Balanza de bellotas",
+      "value": 22
+    },
+    {
+      "id": "puzle-de-setas",
+      "island": "mates",
+      "emoji": "🧩",
+      "name": "Puzle de setas",
+      "value": 25
+    },
+    {
+      "id": "gema-de-cuatro-lados",
+      "island": "mates",
+      "emoji": "🔷",
+      "name": "Gema de cuatro lados",
+      "value": 28
+    },
+    {
+      "id": "rubi-de-tres-puntas",
+      "island": "mates",
+      "emoji": "🔺",
+      "name": "Rubí de tres puntas",
+      "value": 31
+    },
+    {
+      "id": "diana-del-claro",
+      "island": "mates",
+      "emoji": "🎯",
+      "name": "Diana del claro",
+      "value": 34
+    },
+    {
+      "id": "despertador-del-gallo",
+      "island": "mates",
+      "emoji": "⏰",
+      "name": "Despertador del gallo",
+      "value": 37
+    },
+    {
+      "id": "cubo-de-hielo-magico",
+      "island": "mates",
+      "emoji": "🧊",
+      "name": "Cubo de hielo mágico",
+      "value": 40
+    },
+    {
+      "id": "diamante-del-claro",
+      "island": "mates",
+      "emoji": "💎",
+      "name": "Diamante del claro",
+      "value": 43
+    },
+    {
+      "id": "hoja-que-brilla",
+      "island": "ciencias",
+      "emoji": "🍃",
+      "name": "Hoja que brilla",
+      "value": 10
+    },
+    {
+      "id": "girasol-dorado",
+      "island": "ciencias",
+      "emoji": "🌻",
+      "name": "Girasol dorado",
+      "value": 13
+    },
+    {
+      "id": "caracola-de-la-laguna",
+      "island": "ciencias",
+      "emoji": "🐚",
+      "name": "Caracola de la laguna",
+      "value": 16
+    },
+    {
+      "id": "flor-de-nenufar",
+      "island": "ciencias",
+      "emoji": "🌸",
+      "name": "Flor de nenúfar",
+      "value": 19
+    },
+    {
+      "id": "lupa-del-bosque",
+      "island": "ciencias",
+      "emoji": "🔍",
+      "name": "Lupa del bosque",
+      "value": 22
+    },
+    {
+      "id": "iman-del-rio",
+      "island": "ciencias",
+      "emoji": "🧲",
+      "name": "Imán del río",
+      "value": 25
+    },
+    {
+      "id": "mariposa-de-nacar",
+      "island": "ciencias",
+      "emoji": "🦋",
+      "name": "Mariposa de nácar",
+      "value": 28
+    },
+    {
+      "id": "semilla-magica",
+      "island": "ciencias",
+      "emoji": "🌱",
+      "name": "Semilla mágica",
+      "value": 31
+    },
+    {
+      "id": "linterna-de-luciernagas",
+      "island": "ciencias",
+      "emoji": "🔦",
+      "name": "Linterna de luciérnagas",
+      "value": 34
+    },
+    {
+      "id": "pocion-rosa",
+      "island": "ciencias",
+      "emoji": "🧪",
+      "name": "Poción rosa",
+      "value": 37
+    },
+    {
+      "id": "arcoiris-en-un-frasco",
+      "island": "ciencias",
+      "emoji": "🌈",
+      "name": "Arcoíris en un frasco",
+      "value": 40
+    },
+    {
+      "id": "seta-de-oro",
+      "island": "ciencias",
+      "emoji": "🍄",
+      "name": "Seta de oro",
+      "value": 43
+    },
+    {
+      "id": "brujula-del-sendero",
+      "island": "sociedad",
+      "emoji": "🧭",
+      "name": "Brújula del sendero",
+      "value": 10
+    },
+    {
+      "id": "plano-de-la-aldea",
+      "island": "sociedad",
+      "emoji": "🗺️",
+      "name": "Plano de la aldea",
+      "value": 13
+    },
+    {
+      "id": "vasija-antigua",
+      "island": "sociedad",
+      "emoji": "🏺",
+      "name": "Vasija antigua",
+      "value": 16
+    },
+    {
+      "id": "catalejo-del-mirador",
+      "island": "sociedad",
+      "emoji": "🔭",
+      "name": "Catalejo del mirador",
+      "value": 19
+    },
+    {
+      "id": "abeto-tallado",
+      "island": "sociedad",
+      "emoji": "🌲",
+      "name": "Abeto tallado",
+      "value": 22
+    },
+    {
+      "id": "cesta-del-mercado",
+      "island": "sociedad",
+      "emoji": "🧺",
+      "name": "Cesta del mercado",
+      "value": 25
+    },
+    {
+      "id": "farolillo-de-la-plaza",
+      "island": "sociedad",
+      "emoji": "🏮",
+      "name": "Farolillo de la plaza",
+      "value": 28
+    },
+    {
+      "id": "trompeta-de-cana",
+      "island": "sociedad",
+      "emoji": "🎺",
+      "name": "Trompeta de caña",
+      "value": 31
+    },
+    {
+      "id": "cabana-de-tela",
+      "island": "sociedad",
+      "emoji": "⛺",
+      "name": "Cabaña de tela",
+      "value": 34
+    },
+    {
+      "id": "tambor-de-la-fiesta",
+      "island": "sociedad",
+      "emoji": "🥁",
+      "name": "Tambor de la fiesta",
+      "value": 37
+    },
+    {
+      "id": "tulipan-del-patio",
+      "island": "sociedad",
+      "emoji": "🌷",
+      "name": "Tulipán del patio",
+      "value": 40
+    },
+    {
+      "id": "corona-de-hojas-de-oro",
+      "island": "sociedad",
+      "emoji": "👑",
+      "name": "Corona de hojas de oro",
+      "value": 43
+    },
+    {
+      "id": "tarro-de-miel",
+      "island": "ingles",
+      "emoji": "🍯",
+      "name": "Tarro de miel",
+      "value": 10
+    },
+    {
+      "id": "rosa-de-seda",
+      "island": "ingles",
+      "emoji": "🌹",
+      "name": "Rosa de seda",
+      "value": 13
+    },
+    {
+      "id": "paraguas-de-lunares",
+      "island": "ingles",
+      "emoji": "☂️",
+      "name": "Paraguas de lunares",
+      "value": 16
+    },
+    {
+      "id": "galleta-de-jengibre",
+      "island": "ingles",
+      "emoji": "🍪",
+      "name": "Galleta de jengibre",
+      "value": 19
+    },
+    {
+      "id": "sombrero-de-copa",
+      "island": "ingles",
+      "emoji": "🎩",
+      "name": "Sombrero de copa",
+      "value": 22
+    },
+    {
+      "id": "osito-del-desvan",
+      "island": "ingles",
+      "emoji": "🧸",
+      "name": "Osito del desván",
+      "value": 25
+    },
+    {
+      "id": "abeja-de-ambar",
+      "island": "ingles",
+      "emoji": "🐝",
+      "name": "Abeja de ámbar",
+      "value": 28
+    },
+    {
+      "id": "lazo-del-jardin",
+      "island": "ingles",
+      "emoji": "🎀",
+      "name": "Lazo del jardín",
+      "value": 31
+    },
+    {
+      "id": "fresa-de-rubi",
+      "island": "ingles",
+      "emoji": "🍓",
+      "name": "Fresa de rubí",
+      "value": 34
+    },
+    {
+      "id": "violin-del-grillo",
+      "island": "ingles",
+      "emoji": "🎻",
+      "name": "Violín del grillo",
+      "value": 37
+    },
+    {
+      "id": "anillo-de-rocio",
+      "island": "ingles",
+      "emoji": "💍",
+      "name": "Anillo de rocío",
+      "value": 40
+    },
+    {
+      "id": "taza-de-porcelana",
+      "island": "ingles",
+      "emoji": "☕",
+      "name": "Taza de porcelana",
+      "value": 43
+    }
+  ],
+  "medals": {
+    "lengua": {
+      "emoji": "🏅",
+      "name": "Medalla de los Cuentos",
+      "bonus": 100
+    },
+    "mates": {
+      "emoji": "🥇",
+      "name": "Medalla de los Números",
+      "bonus": 100
+    },
+    "ciencias": {
+      "emoji": "🎖️",
+      "name": "Medalla de la Laguna",
+      "bonus": 100
+    },
+    "sociedad": {
+      "emoji": "🏆",
+      "name": "Medalla de la Aldea",
+      "bonus": 100
+    },
+    "ingles": {
+      "emoji": "🏵️",
+      "name": "Medalla del Inglés",
+      "bonus": 100
+    }
+  }
+}

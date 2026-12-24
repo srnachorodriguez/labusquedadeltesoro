@@ -83,14 +83,18 @@ El comprobador da error si a una pregunta le falta la explicación, y avisa si h
 2. `cursos/N/js/tema-curso.js`: textos de la temática, `escena` del mapa, `musica` y códigos de amigo. Para otro ambiente u otra música, se añade a `ESCENAS` (`www/js/map.js`) o a `MUSICAS` (`www/js/audio.js`).
 3. `cursos/N/css/curso.css`: colores. `cursos/N/index.html`: copia del de 4º con su `data-curso`, título y color.
 4. `cursos/N/content/`, `img/` y `audio/`: contenido, ilustraciones y voces.
-5. `android/app/src/<flavor>/res/`: iconos y pantalla de inicio. Si el fondo es oscuro, `values/curso.xml` como el de `cuarto`.
+5. `android/app/src/<flavor>/res/`: iconos y pantalla de inicio. El nombre de la app va en `values/strings.xml` (`npm run validate` avisa si falta). Si el fondo es oscuro, `values/curso.xml` como el de `cuarto`.
 6. `docs/<página>.html`, `docs/amigoN.html` y `docs/privacidadN.html`, y los colores de su tarjeta en `docs/estilo.css`.
 
-Códigos de amigo: la marca y la versión no se pueden repetir entre cursos ni cambiar en uno publicado. `TP1` es de 2º, así que 1º debe usar `TP0`. Versiones usadas: 1 y 2 (2º) y 3 (4º); libres: 4 a 7.
+Códigos de amigo: la marca y la versión no se pueden repetir entre cursos ni cambiar en uno publicado. `TP1` es de 2º, así que 1º debe usar `TP0`. Versiones usadas: 1 y 2 (2º), 3 (4º), 4 (1º) y 5 (3º); libres: 6 y 7.
 
 ### 1º · El tesoro encantado (castillos y dragones)
 
 Funciona igual que 4º, con lo suyo en `cursos/1/` (datos en `cursos/1/curso.json`, web en `docs/jugar1/`). Se prueba con `npm run serve1` y se compila con `tools\instalar-android.ps1 -Curso 1`. Es el único curso en el que se oyen también las preguntas, las respuestas, las pistas y las explicaciones: lo decide `www/js/habla.js`, y `tools/elevenlabs.mjs 1` graba esas mismas frases.
+
+### 3º · El tesoro silvestre (bosque mágico)
+
+Lo suyo está en `cursos/3/` y su web en `docs/jugar3/`. Se prueba con `npm run serve3` y se compila con `tools\compilar-todo.ps1 -Cursos 3`. El personaje elegido viaja dentro del globo (`cursos/3/img/map/globo-{personaje}.webp`). El contenido se genera con `tools/authoring/build_*3.py`; ahí se escribe también lo que debe decir la voz cuando el texto de la ficha no se puede leer tal cual (`VOZ` en `comun3.py`).
 
 ## Probar en el ordenador
 
