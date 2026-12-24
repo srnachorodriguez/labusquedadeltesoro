@@ -48,7 +48,9 @@ class Niveles:
         if gen: l["gen"] = gen
         l["items"] = items
         self.nuevos[isla].append(l)
-    def guarda(self, orden):
+    def guarda(self, orden, voz=None):
+        """voz: {nivel: texto} lo que se oye cuando la ficha lleva signos o cifras que no se pueden leer tal cual."""
+        for l in (l for n in self.nuevos.values() for l in n if l['id'] in (voz or {})): l['reading']['voz'] = voz[l['id']]
         for isla, f in self.islas.items():
             p = self.base / f; txt = p.read_text(encoding='utf-8'); d = json.loads(txt)
             ids = {l['id'] for l in self.nuevos[isla]}
