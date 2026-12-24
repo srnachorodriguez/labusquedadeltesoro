@@ -245,6 +245,8 @@ button.pill:active{box-shadow:0 1px 0 rgba(0,20,45,.5)}
 .colsum.tall{--c:42px;gap:3px 8px}
 .colsum.tall .cell{height:var(--c);border-width:2px;border-radius:10px}
 .divbox{--c:54px;display:grid;grid-template-columns:auto auto;font:700 calc(var(--c)*.85)/1.05 Fredoka,sans-serif}
+.divbox.largo{font-size:calc(var(--c)*.68)}
+.divbox .dvd{white-space:nowrap}
 .divbox .dvd{padding:4px 16px 6px 0;letter-spacing:.12em;text-align:right}
 .divbox .dvs{padding:4px 20px 6px;text-align:left;border-left:5px solid;border-bottom:5px solid;border-bottom-left-radius:4px}
 .divbox .quo{padding:10px 0 0 14px}
