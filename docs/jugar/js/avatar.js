@@ -24,14 +24,15 @@ export function avatarSvg(cfg, { pet = true } = {}) {
 /** Pirata de cuerpo entero con su compañero. El loro se posa en el hombro: cada pirata trae en avatar.json
  *  el tamaño de su imagen y el punto del hombro, y la caja .pfull tiene justo la forma de la imagen.
  *  En los demás cursos, los compañeros que se posan llevan sus medidas en avatar.json («posa») y miran hacia la izquierda:
- *  en el hombro izquierdo del dibujo se les da la vuelta para que miren a la cara. */
+ *  en el hombro izquierdo del dibujo se les da la vuelta para que miren a la cara. Al hombro solo van los pájaros y los bichitos.
+ *  Los demás llevan «sitio» (en % de la imagen): {w, right, bottom} si se sientan en el suelo, a su lado; {w, right, top} si flotan. */
 const LORO = { w: .27, ratio: 324 / 300, footX: .4, footY: .88 }; // dónde tiene las patas el loro dentro de su imagen
 export function pirateFull(cfg) {
   const c = avatarCfg(cfg);
   const p = pick('pirates', c.pirate), q = pick('pets', c.pet);
   const [iw, ih] = p.size || [440, 740], [sx, sy] = p.shoulder || [110, 300];
-  let petStyle = '';
-  const L = q.posa || (q.id === 'loro' && LORO);
+  let petStyle = q.sitio ? ` style="${Object.entries(q.sitio).map(([k, v]) => `${k === 'w' ? 'width' : k}:${v}%`).join(';')}"` : '';
+  const L = !q.sitio && (q.posa || (q.id === 'loro' && LORO));
   if (L) {
     const pw = L.w * iw, ph = pw * L.ratio, gira = q.posa && sx < iw / 2, footX = gira ? 1 - L.footX : L.footX;
     petStyle = ` style="width:${L.w * 100}%;left:${((sx - footX * pw) / iw * 100).toFixed(2)}%;top:${((sy - L.footY * ph) / ih * 100).toFixed(2)}%${gira ? ';transform:scaleX(-1)' : ''}"`;

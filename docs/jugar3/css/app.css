@@ -478,8 +478,7 @@ button.chip:active{transform:scale(.95);box-shadow:inset 0 2px 3px rgba(0,0,0,.2
 .pfull{position:relative;display:block;height:100%;margin:0 auto}
 .pf-body{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 4px rgba(0,40,80,.25))}
 .pf-pet{position:absolute;height:auto;filter:drop-shadow(0 4px 3px rgba(0,40,80,.25))}
-/* .pf-pet.pet-loro: su sitio (el hombro de cada pirata) lo pone pirateFull */
-.pf-pet.pet-mono{width:34%;right:-6%;bottom:0}
+/* .pf-pet.pet-loro: su sitio (el hombro de cada pirata) y el de los demás (el suelo o flotando) lo pone pirateFull */
 
 .hello button.av{overflow:visible}
 .hello button.av:has(.framed){border-color:transparent;background:none;box-shadow:none}
@@ -593,8 +592,6 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
 /* Fondo de planeta en horizontal (tablet tumbada), si existe */
 @media (orientation:landscape){.scr-bg.has-h{background-image:var(--bg-h)!important}}
 @media (prefers-reduced-motion:reduce){.twk,.shoot{animation:none}.shoot{display:none}}
-.pf-pet.pet-robot{width:30%;right:-10%;top:16%}
-.pf-pet.pet-estrella{width:32%;right:-10%;top:12%}
 /* Tutorial: la mascota entera aunque su dibujo sea alto (los compañeros de 4º) */
 .tmascot .mascot{width:auto;height:auto}
 .tmascot .mascot img{height:clamp(150px,27vh,206px);width:auto;max-width:100%}
