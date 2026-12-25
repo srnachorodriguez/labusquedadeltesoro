@@ -220,6 +220,11 @@
       "img": "img/premios/robot.webp",
       "unlock": {
         "trophies": 10
+      },
+      "sitio": {
+        "w": 32,
+        "right": -22,
+        "top": 48
       }
     },
     {
@@ -228,6 +233,11 @@
       "img": "img/premios/estrella.webp",
       "unlock": {
         "trophies": 20
+      },
+      "sitio": {
+        "w": 34,
+        "right": -22,
+        "top": 50
       }
     }
   ]
