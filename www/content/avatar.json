@@ -220,6 +220,11 @@
    "img": "img/premios/mono.webp",
    "unlock": {
     "trophies": 20
+   },
+   "sitio": {
+    "w": 34,
+    "right": -6,
+    "bottom": 0
    }
   }
  ]

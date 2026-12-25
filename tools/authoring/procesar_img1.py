@@ -87,7 +87,7 @@ for n in 'plumi copito valiente nube croac quesito duquesa trote perla'.split():
 for n in ('dragon', 'fenix'):
     if im := abre(f'premio-{n}'):
         b = ajusta(recorta(im, n=f'premio-{n}'), 300); guarda(b, f'premios/{n}.webp')
-        next(q for q in avatar['pets'] if q['id'] == n)['posa'] = dict(w=.32, ratio=round(b.height / b.width, 3), footX=dict(dragon=.4, fenix=.36)[n], footY=.93)
+        if n == 'fenix': next(q for q in avatar['pets'] if q['id'] == n)['posa'] = dict(w=.32, ratio=round(b.height / b.width, 3), footX=dict(dragon=.4, fenix=.36)[n], footY=.93)
 av.write_text(json.dumps(avatar, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 for n in 'lengua mates medio ingles'.split():
     if im := abre(f'medalla{n}'): guarda(ajusta(recorta(im, True, f'medalla{n}'), 520, 2), f'premios/marco-{n}.webp')
