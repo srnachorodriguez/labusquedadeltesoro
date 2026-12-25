@@ -72,10 +72,12 @@ if (DRY) process.exit(0);
 if (KEY && !KEY.startsWith('sk_')) { console.error('Esa no es la clave: las claves de ElevenLabs empiezan por sk_ y solo se ven al crearlas (Developers → API Keys → Create). Lo que has copiado parece el Id de la clave.'); process.exit(1); }
 if (!KEY || !VOICE) { console.error('Falta ELEVENLABS_API_KEY o --voice. Ejemplo: ELEVENLABS_API_KEY=xxx node tools/elevenlabs.mjs --voice ID'); process.exit(1); }
 
+// El guion de los trozos de palabra («-ito», «sub-», «-ing») hay voces que lo leen («guion ito»): se manda sin él. El de «ping-pong» se queda.
+const sinGuiones = t => t.replace(/(?<![\p{L}\p{N}])-(?=\p{L})|(?<=\p{L})-(?![\p{L}\p{N}])/gu, '');
 const pedir = (text, lang, extra = {}, ruta = '') => fetch(`https://api.elevenlabs.io/v1/text-to-speech/${lang === 'en' ? VOICE_EN : VOICE}${ruta}?output_format=mp3_44100_64`, {
   method: 'POST',
   headers: { 'xi-api-key': KEY, 'Content-Type': 'application/json', Accept: ruta ? 'application/json' : 'audio/mpeg' },
-  body: JSON.stringify({ text, model_id: MODEL, language_code: lang === 'en' ? 'en' : 'es', voice_settings: { stability: 0.55, similarity_boost: 0.75, style: 0.25, use_speaker_boost: true }, ...extra })
+  body: JSON.stringify({ text: sinGuiones(text), model_id: MODEL, language_code: lang === 'en' ? 'en' : 'es', voice_settings: { stability: 0.55, similarity_boost: 0.75, style: 0.25, use_speaker_boost: true }, ...extra })
 });
 
 // Una palabra suelta («once», «quince», «sal») no le dice al modelo en qué idioma está, y a veces la lee en inglés.
