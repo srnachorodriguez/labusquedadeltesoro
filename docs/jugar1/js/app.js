@@ -39,6 +39,7 @@ function applyTheme() {
   const dark = t === 'system' ? matchMedia('(prefers-color-scheme: dark)').matches : t === 'dark';
   document.documentElement.dataset.theme = dark ? 'dark' : t === 'soft' ? 'soft' : 'light';
   document.documentElement.classList.toggle('habla', !!T.habla);
+  document.documentElement.classList.toggle('sinvoz', !!T.sinVoz);
   document.documentElement.classList.toggle('mayus', !!(T.habla && save.settings.mayus));
 }
 
@@ -620,8 +621,8 @@ function parents() {
   const field = (input, onSave) => h('div', { class: 'field' }, input, h('button', { class: 'gold', on: { click: () => { onSave(); sfx('ok'); input.blur(); } } }, ico('check'), 'Guardar'));
   const setting = (k, v) => { set[k] = v; persist(); };
   wrap.append(h('div', { class: 'card set' }, h('h2', {}, '🔧 Ajustes'),
-    S('Voz que lee en alto', seg([[true, 'Sí'], [false, 'No']], set.voice, v => { setting('voice', v); if (!v) stop(); })),
-    S('Velocidad de la voz', seg([[0.8, 'Lenta'], [1, 'Normal'], [1.15, 'Rápida']], set.rate, v => { setting('rate', v); speak('Así sonará la voz.', 'es', true); }, true), true),
+    T.sinVoz ? '' : S('Voz que lee en alto', seg([[true, 'Sí'], [false, 'No']], set.voice, v => { setting('voice', v); if (!v) stop(); })),
+    T.sinVoz ? '' : S('Velocidad de la voz', seg([[0.8, 'Lenta'], [1, 'Normal'], [1.15, 'Rápida']], set.rate, v => { setting('rate', v); speak('Así sonará la voz.', 'es', true); }, true), true),
     T.habla ? S('Letra de los textos', seg([[false, 'Minúsculas'], [true, 'TODO MAYÚSCULAS']], !!set.mayus, v => { setting('mayus', v); applyTheme(); }, true), true) : '',
     S('Efectos de sonido', seg([[true, 'Sí'], [false, 'No']], set.sfx, v => setting('sfx', v))),
     S('Música de fondo', seg([[true, 'Sí'], [false, 'No']], set.music, v => { setting('music', v); music(v); })),

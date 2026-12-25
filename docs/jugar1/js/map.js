@@ -28,7 +28,7 @@ function shipMarkup() {
     <image href="${esc(shipImg())}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
 }
 
-let labels = [];
+let labels = [], movido = {}; // movido: lo que fitLabels ha corrido cada cartel
 let svgEl, shipEl, shipPos = null, sailing = false, wakeG, layout, onOpenCb, roObs, lastKind;
 
 function pickLayout(box) {
@@ -41,6 +41,8 @@ const center = () => place(TREASURE) || { x: layout.w / 2, y: layout.h / 2, s: 1
 
 function anchor(id) {
   const p = place(id) || center();
+  // dock: 'cartel' → se posa justo encima de su cartel, también cuando fitLabels lo ha corrido para que quepa
+  if (p.dock === 'cartel') { const l = labelPos(p), m = movido[id] || [0, 0]; return { x: l.x + m[0], y: l.y + m[1] - LOCAL.label.h / 2 * (layout.labelScale || 1) - 4 }; }
   if (p.dock) return { x: p.x + p.dock[0], y: p.y + p.dock[1] };
   const c = center();
   const side = id === TREASURE ? 1 : (c.x >= p.x ? 1 : -1);
@@ -83,6 +85,24 @@ function glints(W, H) {
   return out;
 }
 
+// Bosque: pétalos que caen y luciérnagas que se encienden (se mueven en cursos/3/css/curso.css)
+function petals(W, H, sc) {
+  let out = '';
+  for (let i = 0; i < 9; i++) {
+    const x = (i * 397 % 1000) / 1000 * W;
+    out += `<g transform="translate(${x.toFixed(0)} 0)"><g class="petalo" style="--cae:${H}px;animation-delay:${-(i * 3.7) % 16}s"><path transform="scale(${(sc * (1 + i % 3 * .25)).toFixed(2)})" d="M0 -12Q12 -4 0 12Q-12 -4 0 -12Z"/></g></g>`;
+  }
+  return out;
+}
+function fireflies(W, H) {
+  let out = '';
+  for (let i = 0; i < 16; i++) {
+    const x = (i * 397 % 1000) / 1000 * W, y = (i * 613 % 1000) / 1000 * H;
+    out += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><g class="luci" style="animation-delay:${-(i * .83) % 5}s"><circle r="26" fill="url(#mglow)"/><circle r="6" fill="#fffbe0"/></g></g>`;
+  }
+  return out;
+}
+
 // Ambientes del mapa: la ficha de cada curso (tema-curso.js › escena) elige uno. Para un curso con otro ambiente, añádelo aquí.
 //   fondo: color mientras carga el dibujo · sombra: bajo el transporte · detras / delante: animaciones bajo las islas y por encima de todo
 //   ruta: camino entre dos paradas cuando el mapa no tiene rejilla de agua
@@ -115,6 +135,18 @@ export const ESCENAS = {
     <g class="clouds">${cloud(0, H * .03, 1.1 * sc)}${cloud(1, H * .1, .8 * sc)}</g>`,
     ruta: (a, b) => {
       const alto = Math.min(260, Math.hypot(b.x - a.x, b.y - a.y) * .22); // siempre hacia arriba, como al despegar
+      return [a, { x: (a.x + b.x) / 2, y: Math.min(a.y, b.y) + Math.abs(a.y - b.y) / 2 - alto }, b];
+    }
+  },
+  // Bosque mágico: el globo flota por encima y su sombra queda en el suelo; sube antes de ir a otro sitio
+  bosque: {
+    fondo: '#cfe9b8',
+    sombra: w => `<ellipse cx="0" cy="${w * .1}" rx="${w * .36}" ry="${w * .07}" fill="#234018" opacity=".24"/>`,
+    detras: (W, H) => `<g class="lucis">${fireflies(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="petalos">${petals(W, H, sc)}</g>
+    <g class="clouds">${cloud(0, H * .03, 1 * sc)}${cloud(1, H * .1, .8 * sc)}</g>`,
+    ruta: (a, b) => {
+      const alto = Math.min(240, Math.hypot(b.x - a.x, b.y - a.y) * .2);
       return [a, { x: (a.x + b.x) / 2, y: Math.min(a.y, b.y) + Math.abs(a.y - b.y) / 2 - alto }, b];
     }
   }
@@ -172,7 +204,7 @@ export function renderMap(container, onOpen) {
   const { w: W, h: H } = layout;
   const ids = [TREASURE, ...C.islands.map(i => i.id)].filter(place);
   const sc = W / 1200;
-  labels = [];
+  labels = []; movido = {};
   const isles = ids.map(islandGroup).join('');
   const debug = /[?&]mapa\b/.test(location.search);
   const dbg = debug ? ids.map(id => { const a = anchor(id); return `<g opacity=".55" transform="translate(${a.x} ${a.y})">${shipMarkup()}</g><circle cx="${a.x}" cy="${a.y}" r="10" fill="red"/>`; }).join('') : '';
@@ -231,12 +263,14 @@ function fitLabels() {
     let dx = 0, dy = 0;
     if (r.top < minY) dy = minY - r.top; else if (r.bottom > maxY) dy = Math.max(maxY - r.bottom, minY - r.top);
     if (r.left < minX) dx = minX - r.left; else if (r.right > maxX) dx = maxX - r.right;
+    movido[g.dataset.id] = [dx / m.a, dy / m.d];
     if (dx || dy) g.setAttribute('transform', `translate(${dx / m.a} ${dy / m.d}) ${g.dataset.tf}`);
   });
+  if (!sailing && place(save.ship)?.dock === 'cartel') { shipPos = anchor(save.ship); placeShip(shipPos.x, shipPos.y, shipDir(save.ship)); }
 }
 
 const shipScale = () => (layout.shipWidth || 200) / 130;
-function shipDir(id) { const p = place(id) || center(); return anchor(id).x >= p.x ? -1 : 1; }
+function shipDir(id) { const p = place(id) || center(); if (p.dock === 'cartel') return 1; return anchor(id).x >= p.x ? -1 : 1; }
 function placeShip(x, y, dir) {
   shipEl.setAttribute('transform', `translate(${x} ${y}) scale(${dir} 1)`);
 }
