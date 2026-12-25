@@ -2,6 +2,8 @@
 import { shuffle, hash } from './util.js';
 import { generate } from './generators.js';
 import { T } from './tema.js';
+import './generators5.js';
+import { save, persist } from './store.js';
 
 export const C = { manifest: null, islands: [], byId: {}, levels: {}, mascots: [], avatar: null, treasure: null };
 
@@ -63,7 +65,7 @@ export function buildRound(level) {
   if (!out.some(enMano)) { const it = pool.find(enMano); if (it) out[Math.floor(Math.random() * out.length)] = it; }
   return out;
 }
-const enMano = it => ['sort', 'setclock', 'pay', 'paint'].includes(it.t);
+const enMano = it => ['sort', 'setclock', 'pay', 'paint', 'tap'].includes(it.t);
 
 export function islandStats(isl, progress) {
   const total = isl.levels.length;
@@ -78,10 +80,23 @@ export function globalStats(progress) {
   return { total, won, stars, pct: total ? Math.round((won / total) * 100) : 0 };
 }
 
+/**
+ * Cuando una versión nueva cambia el orden de los niveles (manifest.orden), nadie pierde lo que tenía abierto:
+ * se apuntan los niveles que en el orden de antes iban justo detrás de uno superado («tras»; vacío, el primero de la isla).
+ */
+export function ponAlDia() {
+  const { orden } = C.manifest;
+  if (!orden || save.orden === orden) return;
+  const antes = Object.keys(save.progress).length ? Object.values(C.levels).filter(l => l.tras === '' || (l.tras && save.progress[l.tras]?.stars)).map(l => l.id) : [];
+  save.abiertos = [...new Set([...(save.abiertos || []), ...antes])];
+  save.orden = orden;
+  persist(true);
+}
+
 /** Un nivel está abierto si es el primero de su isla o el anterior está superado. */
 export function isUnlocked(level, progress) {
   if (level.index === 0) return true;
-  if (progress[level.id]?.stars) return true;
+  if (progress[level.id]?.stars || save.abiertos?.includes(level.id)) return true;
   const prev = C.byId[level.island].levels[level.index - 1];
   return (progress[prev.id]?.stars || 0) >= 1;
 }
