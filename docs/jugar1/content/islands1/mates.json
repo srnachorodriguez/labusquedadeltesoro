@@ -10,37 +10,37 @@
    "id": "diez",
    "name": "La puerta del 10",
    "emoji": "🔟",
-   "description": "Cuenta, suma y resta hasta el 10."
+   "description": "Cuenta hasta el 10, suma, y busca dónde están las cosas."
   },
   {
    "id": "formas",
    "name": "El taller de las formas",
    "emoji": "🔷",
-   "description": "Figuras, posiciones, series y gráficos."
-  },
-  {
-   "id": "noventa",
-   "name": "La muralla del 99",
-   "emoji": "🧱",
-   "description": "Decenas, sumas y restas hasta 20, comparar y contar a saltos."
+   "description": "Restas, la decena, las figuras, el peso y los gráficos."
   },
   {
    "id": "problemas",
    "name": "La sala de los problemas",
    "emoji": "🤔",
-   "description": "¿Sumo o resto?"
+   "description": "Sumas hasta 20, problemas de sumar y las líneas."
+  },
+  {
+   "id": "noventa",
+   "name": "La muralla del 99",
+   "emoji": "🧱",
+   "description": "Números hasta el 99, restas hasta 20, pares e impares y medir."
   },
   {
    "id": "medir",
    "name": "La torre del reloj",
    "emoji": "⏰",
-   "description": "Largo, corto, peso, horas, días y monedas."
+   "description": "Comparar, ordenar, cuentas en vertical, días y horas."
   },
   {
    "id": "cuentas",
    "name": "El patio de las cuentas",
    "emoji": "➕",
-   "description": "Decenas enteras, sumas y restas en vertical."
+   "description": "Sumas llevando, problemas y dinero."
   }
  ],
  "names": {
@@ -56,6 +56,35 @@
   "🎈🎈🎈🎈🎈": "cinco",
   "🎈🎈🎈🎈": "cuatro",
   "🎈🎈🎈": "tres",
+  "−": "menos",
+  "🦒": "jirafa",
+  "🐶": "perro",
+  "🐔": "gallina",
+  "🐜": "hormiga",
+  "🐴": "caballo",
+  "🐑": "oveja",
+  "🐱": "gato",
+  "🐘": "elefante",
+  "🐝": "abeja",
+  "🐄": "vaca",
+  "🐋": "ballena",
+  "🐭": "ratón",
+  "🦆": "pato",
+  "🍃": "hoja",
+  "🍉": "sandía",
+  "🚗": "coche",
+  "🚲": "bici",
+  "⚽": "pelota",
+  "🎈": "globo",
+  "📖": "libro",
+  "🔨": "martillo",
+  "🍓": "fresa",
+  "🍒": "cereza",
+  "🛁": "bañera",
+  "☕": "taza",
+  "🥛": "vaso",
+  "🥄": "cuchara",
+  "🍲": "olla",
   "🍪": "galleta",
   "⏰": "reloj",
   "💿": "disco",
@@ -64,42 +93,13 @@
   "⛺": "tienda de campaña",
   "📐": "escuadra",
   "⚠️": "señal de peligro",
-  "📖": "libro",
   "✉️": "sobre",
-  "🐶": "perro",
-  "🐱": "gato",
-  "🐭": "ratón",
   "🦊": "zorro",
   "🐸": "rana",
   "🐰": "conejo",
   "🐷": "cerdo",
-  "🐔": "gallina",
-  "🐴": "caballo",
-  "🐘": "elefante",
   "🦁": "león",
-  "🐵": "mono",
-  "−": "menos",
-  "🦒": "jirafa",
-  "🐜": "hormiga",
-  "🐑": "oveja",
-  "🐝": "abeja",
-  "🐄": "vaca",
-  "🐋": "ballena",
-  "🦆": "pato",
-  "🍃": "hoja",
-  "🍉": "sandía",
-  "🚗": "coche",
-  "🚲": "bici",
-  "⚽": "pelota",
-  "🎈": "globo",
-  "🔨": "martillo",
-  "🍓": "fresa",
-  "🍒": "cereza",
-  "🛁": "bañera",
-  "☕": "taza",
-  "🥛": "vaso",
-  "🥄": "cuchara",
-  "🍲": "olla"
+  "🐵": "mono"
  },
  "levels": [
   {
@@ -165,7 +165,9 @@
      "max": 10
     }
    ],
-   "count": 6
+   "count": 6,
+   "piece": "moneda-de-oro",
+   "tras": ""
   },
   {
    "id": "m1-diez-2",
@@ -237,7 +239,9 @@
      "max": 10
     }
    ],
-   "count": 6
+   "count": 6,
+   "piece": "abaco-de-cuentas",
+   "tras": "m1-diez-1"
   },
   {
    "id": "m1-diez-3",
@@ -351,7 +355,9 @@
      "max": 9
     }
    ],
-   "count": 6
+   "count": 6,
+   "piece": "dado-de-la-suerte",
+   "tras": "m1-diez-2"
   },
   {
    "id": "m1-cta-1",
@@ -371,231 +377,13 @@
      "n": 14
     }
    ],
-   "count": 6
-  },
-  {
-   "id": "m1-cta-4",
-   "zone": "diez",
-   "title": "Quitar y restar",
-   "emoji": "➖",
-   "reading": {
-    "kind": "ficha",
-    "title": "Restar es quitar",
-    "emoji": "➖",
-    "text": "Hay 5 globos y se van 2.\nQuedan 3.\n5 − 2 = 3"
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "restadib",
-     "n": 14
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-diez-4",
-   "zone": "diez",
-   "title": "Amigos del 10",
-   "emoji": "🤝",
-   "reading": {
-    "kind": "ficha",
-    "title": "Dos números que juntos hacen 10",
-    "emoji": "🤝",
-    "text": "9 y 1. 8 y 2. 7 y 3.\n6 y 4. 5 y 5.\nUsa los dedos: tienes diez."
-   },
-   "items": [
-    {
-     "t": "match",
-     "q": "Une los números que juntos hacen 10.",
-     "p": [
-      [
-       "9",
-       "1"
-      ],
-      [
-       "7",
-       "3"
-      ],
-      [
-       "6",
-       "4"
-      ]
-     ],
-     "e": "Juntos hacen diez."
-    },
-    {
-     "t": "match",
-     "q": "Une los números que juntos hacen 10.",
-     "p": [
-      [
-       "8",
-       "2"
-      ],
-      [
-       "5",
-       "5"
-      ],
-      [
-       "9",
-       "1"
-      ]
-     ],
-     "e": "Juntos hacen diez."
-    },
-    {
-     "t": "match",
-     "q": "Une los números que juntos hacen 10.",
-     "p": [
-      [
-       "4",
-       "6"
-      ],
-      [
-       "2",
-       "8"
-      ],
-      [
-       "3",
-       "7"
-      ]
-     ],
-     "e": "Juntos hacen diez."
-    },
-    {
-     "t": "match",
-     "q": "Une los números que juntos hacen 10.",
-     "p": [
-      [
-       "1",
-       "9"
-      ],
-      [
-       "6",
-       "4"
-      ],
-      [
-       "8",
-       "2"
-      ]
-     ],
-     "e": "Juntos hacen diez."
-    }
-   ],
-   "gen": [
-    {
-     "g": "amigos",
-     "n": 9
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-cta-8",
-   "zone": "diez",
-   "title": "El número que falta",
-   "emoji": "❔",
-   "reading": {
-    "kind": "ficha",
-    "title": "¿Cuánto falta?",
-    "emoji": "❔",
-    "text": "4 + ? = 9\nCuenta desde el 4 hasta el 9: 5, 6, 7, 8, 9.\nFaltan 5."
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "huecosuma",
-     "n": 14
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-for-1",
-   "zone": "formas",
-   "title": "Círculo, cuadrado y compañía",
-   "emoji": "🔷",
-   "reading": {
-    "kind": "ficha",
-    "title": "Cuatro figuras",
-    "emoji": "🔷",
-    "text": "El círculo es redondo.\nEl triángulo tiene 3 lados.\nEl cuadrado tiene 4 lados iguales.\nEl rectángulo tiene 2 largos y 2 cortos."
-   },
-   "items": [
-    {
-     "t": "sort",
-     "q": "¿Qué forma tienen?",
-     "g": [
-      [
-       "Círculo",
-       [
-        "🍪",
-        "⏰",
-        "💿",
-        "🌕"
-       ]
-      ],
-      [
-       "Triángulo",
-       [
-        "🔺",
-        "⛺",
-        "📐",
-        "⚠️"
-       ]
-      ]
-     ],
-     "e": "El círculo es redondo y el triángulo tiene tres lados.",
-     "per": 3
-    },
-    {
-     "q": "¿Cuál es redondo?",
-     "a": "🍪",
-     "o": [
-      "📖",
-      "✉️"
-     ],
-     "e": "La galleta es como un círculo."
-    },
-    {
-     "q": "¿Cuál tiene forma de rectángulo?",
-     "a": "✉️",
-     "o": [
-      "🍪",
-      "🔺"
-     ],
-     "e": "El sobre es un rectángulo."
-    },
-    {
-     "q": "¿Cuál tiene forma de triángulo?",
-     "a": "🔺",
-     "o": [
-      "🍪",
-      "✉️"
-     ],
-     "e": "Tiene tres lados."
-    },
-    {
-     "q": "¿Qué figura rueda mejor?",
-     "a": "el círculo",
-     "o": [
-      "el cuadrado",
-      "el triángulo"
-     ],
-     "e": "El círculo no tiene esquinas."
-    }
-   ],
-   "gen": [
-    {
-     "g": "figura",
-     "n": 10
-    }
-   ],
-   "count": 6
+   "count": 6,
+   "piece": "reloj-de-arena",
+   "tras": "m1-diez-3"
   },
   {
    "id": "m1-for-2",
-   "zone": "formas",
+   "zone": "diez",
    "title": "Dentro, fuera, izquierda, derecha",
    "emoji": "🧭",
    "reading": {
@@ -747,11 +535,13 @@
     }
    ],
    "gen": [],
-   "count": 6
+   "count": 6,
+   "piece": "martillo-del-herrero",
+   "tras": "m1-for-1"
   },
   {
    "id": "m1-for-3",
-   "zone": "formas",
+   "zone": "diez",
    "title": "Sigue la serie",
    "emoji": "🔴",
    "reading": {
@@ -767,188 +557,156 @@
      "n": 14
     }
    ],
-   "count": 6
+   "count": 6,
+   "piece": "escudo-azul",
+   "tras": "m1-for-2"
   },
   {
-   "id": "m1-for-4",
+   "id": "m1-cta-4",
    "zone": "formas",
-   "title": "Las dos mitades iguales",
-   "emoji": "🦋",
+   "title": "Quitar y restar",
+   "emoji": "➖",
    "reading": {
     "kind": "ficha",
-    "title": "Como en un espejo",
-    "emoji": "🦋",
-    "text": "Dobla una mariposa por la mitad.\nLos dos lados son iguales.\nEso es la simetría."
-   },
-   "items": [
-    {
-     "t": "tf",
-     "q": "Las dos alas de una mariposa son iguales.",
-     "a": true,
-     "e": "Un ala es como la otra en un espejo.",
-     "pic": "🦋"
-    },
-    {
-     "t": "tf",
-     "q": "Si doblas un corazón de papel por el centro, las mitades coinciden.",
-     "a": true,
-     "e": "El corazón es simétrico.",
-     "pic": "❤️"
-    },
-    {
-     "q": "¿Qué usamos para ver algo al revés, como en la simetría?",
-     "a": "un espejo",
-     "o": [
-      "un martillo",
-      "una cuchara"
-     ],
-     "e": "En el espejo se ve la otra mitad."
-    }
-   ],
-   "gen": [
-    {
-     "g": "simetria",
-     "n": 12
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-for-5",
-   "zone": "formas",
-   "title": "Cuenta y mira el gráfico",
-   "emoji": "📊",
-   "reading": {
-    "kind": "ficha",
-    "title": "Un dibujo por cada uno",
-    "emoji": "📊",
-    "text": "En el gráfico, cada dibujo vale uno.\nLa fila más larga es la que más tiene."
+    "title": "Restar es quitar",
+    "emoji": "➖",
+    "text": "Hay 5 globos y se van 2.\nQuedan 3.\n5 − 2 = 3"
    },
    "items": [],
    "gen": [
     {
-     "g": "grafico",
-     "n": 10
-    },
-    {
-     "g": "recuento",
-     "n": 5
+     "g": "restadib",
+     "n": 14
     }
    ],
-   "count": 6
+   "count": 6,
+   "piece": "balanza-de-plata",
+   "tras": "m1-cta-1"
   },
   {
-   "id": "m1-cien-5",
-   "zone": "noventa",
-   "title": "Primero, segundo, tercero",
-   "emoji": "🏁",
+   "id": "m1-diez-4",
+   "zone": "formas",
+   "title": "Amigos del 10",
+   "emoji": "🤝",
    "reading": {
     "kind": "ficha",
-    "title": "El orden en la fila",
-    "emoji": "🏁",
-    "text": "Primero, segundo, tercero, cuarto, quinto.\nEl que está junto a la bandera es el primero."
+    "title": "Dos números que juntos hacen 10",
+    "emoji": "🤝",
+    "text": "9 y 1. 8 y 2. 7 y 3.\n6 y 4. 5 y 5.\nUsa los dedos: tienes diez."
    },
    "items": [
     {
-     "q": "Después del primero va el…",
-     "a": "segundo",
-     "o": [
-      "tercero",
-      "quinto"
+     "t": "match",
+     "q": "Une los números que juntos hacen 10.",
+     "p": [
+      [
+       "9",
+       "1"
+      ],
+      [
+       "7",
+       "3"
+      ],
+      [
+       "6",
+       "4"
+      ]
      ],
-     "e": "Primero, segundo."
+     "e": "Juntos hacen diez."
     },
     {
-     "q": "Después del segundo va el…",
-     "a": "tercero",
-     "o": [
-      "cuarto",
-      "sexto"
+     "t": "match",
+     "q": "Une los números que juntos hacen 10.",
+     "p": [
+      [
+       "8",
+       "2"
+      ],
+      [
+       "5",
+       "5"
+      ],
+      [
+       "9",
+       "1"
+      ]
      ],
-     "e": "Segundo, tercero."
+     "e": "Juntos hacen diez."
     },
     {
-     "q": "Después del cuarto va el…",
-     "a": "quinto",
-     "o": [
-      "segundo",
-      "octavo"
+     "t": "match",
+     "q": "Une los números que juntos hacen 10.",
+     "p": [
+      [
+       "4",
+       "6"
+      ],
+      [
+       "2",
+       "8"
+      ],
+      [
+       "3",
+       "7"
+      ]
      ],
-     "e": "Cuarto, quinto."
+     "e": "Juntos hacen diez."
     },
     {
-     "q": "Después del sexto va el…",
-     "a": "séptimo",
-     "o": [
-      "cuarto",
-      "noveno"
+     "t": "match",
+     "q": "Une los números que juntos hacen 10.",
+     "p": [
+      [
+       "1",
+       "9"
+      ],
+      [
+       "6",
+       "4"
+      ],
+      [
+       "8",
+       "2"
+      ]
      ],
-     "e": "Sexto, séptimo."
-    },
-    {
-     "q": "Después del octavo va el…",
-     "a": "noveno",
-     "o": [
-      "décimo",
-      "tercero"
-     ],
-     "e": "Octavo, noveno."
-    },
-    {
-     "q": "Después del noveno va el…",
-     "a": "décimo",
-     "o": [
-      "séptimo",
-      "segundo"
-     ],
-     "e": "Noveno, décimo."
-    },
-    {
-     "t": "order",
-     "q": "Ordena.",
-     "a": [
-      "primero",
-      "segundo",
-      "tercero"
-     ],
-     "sep": " ",
-     "e": "Así van en orden."
-    },
-    {
-     "t": "order",
-     "q": "Ordena.",
-     "a": [
-      "tercero",
-      "cuarto",
-      "quinto"
-     ],
-     "sep": " ",
-     "e": "Así van en orden."
-    },
-    {
-     "t": "order",
-     "q": "Ordena.",
-     "a": [
-      "primero",
-      "segundo",
-      "tercero",
-      "cuarto"
-     ],
-     "sep": " ",
-     "e": "Así van en orden."
+     "e": "Juntos hacen diez."
     }
    ],
    "gen": [
     {
-     "g": "fila",
+     "g": "amigos",
      "n": 9
     }
    ],
-   "count": 6
+   "count": 6,
+   "piece": "regla-del-arquitecto",
+   "tras": "m1-cta-4"
+  },
+  {
+   "id": "m1-cta-8",
+   "zone": "formas",
+   "title": "El número que falta",
+   "emoji": "❔",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Cuánto falta?",
+    "emoji": "❔",
+    "text": "4 + ? = 9\nCuenta desde el 4 hasta el 9: 5, 6, 7, 8, 9.\nFaltan 5."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "huecosuma",
+     "n": 14
+    }
+   ],
+   "count": 6,
+   "piece": "copa-dorada",
+   "tras": "m1-diez-4"
   },
   {
    "id": "m1-cien-1",
-   "zone": "noventa",
+   "zone": "formas",
    "title": "La decena",
    "emoji": "🔟",
    "reading": {
@@ -1019,11 +777,253 @@
      "max": 19
     }
    ],
-   "count": 6
+   "count": 6,
+   "piece": "corona-de-los-numeros",
+   "tras": "m1-cien-5"
+  },
+  {
+   "id": "m1-for-1",
+   "zone": "formas",
+   "title": "Círculo, cuadrado y compañía",
+   "emoji": "🔷",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuatro figuras",
+    "emoji": "🔷",
+    "text": "El círculo es redondo.\nEl triángulo tiene 3 lados.\nEl cuadrado tiene 4 lados iguales.\nEl rectángulo tiene 2 largos y 2 cortos."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Qué forma tienen?",
+     "g": [
+      [
+       "Círculo",
+       [
+        "🍪",
+        "⏰",
+        "💿",
+        "🌕"
+       ]
+      ],
+      [
+       "Triángulo",
+       [
+        "🔺",
+        "⛺",
+        "📐",
+        "⚠️"
+       ]
+      ]
+     ],
+     "e": "El círculo es redondo y el triángulo tiene tres lados.",
+     "per": 3
+    },
+    {
+     "q": "¿Cuál es redondo?",
+     "a": "🍪",
+     "o": [
+      "📖",
+      "✉️"
+     ],
+     "e": "La galleta es como un círculo."
+    },
+    {
+     "q": "¿Cuál tiene forma de rectángulo?",
+     "a": "✉️",
+     "o": [
+      "🍪",
+      "🔺"
+     ],
+     "e": "El sobre es un rectángulo."
+    },
+    {
+     "q": "¿Cuál tiene forma de triángulo?",
+     "a": "🔺",
+     "o": [
+      "🍪",
+      "✉️"
+     ],
+     "e": "Tiene tres lados."
+    },
+    {
+     "q": "¿Qué figura rueda mejor?",
+     "a": "el círculo",
+     "o": [
+      "el cuadrado",
+      "el triángulo"
+     ],
+     "e": "El círculo no tiene esquinas."
+    }
+   ],
+   "gen": [
+    {
+     "g": "figura",
+     "n": 10
+    }
+   ],
+   "count": 6,
+   "piece": "gema-roja",
+   "tras": "m1-cta-8"
+  },
+  {
+   "id": "m1-med-2",
+   "zone": "formas",
+   "title": "¿Pesa más? ¿Cabe más?",
+   "emoji": "⚖️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Peso y capacidad",
+    "emoji": "⚖️",
+    "text": "Los kilos dicen cuánto pesa algo.\nLos litros dicen cuánto cabe en una botella."
+   },
+   "items": [
+    {
+     "q": "¿Qué pesa más?",
+     "a": "🐘",
+     "o": [
+      "🐱",
+      "🦆"
+     ],
+     "e": "El elefante pesa muchísimo."
+    },
+    {
+     "q": "¿Qué pesa menos?",
+     "a": "🍃",
+     "o": [
+      "🍉",
+      "🚗"
+     ],
+     "e": "La hoja es muy ligera."
+    },
+    {
+     "q": "¿Qué pesa más?",
+     "a": "🚗",
+     "o": [
+      "🚲",
+      "⚽"
+     ],
+     "e": "El coche pesa más."
+    },
+    {
+     "q": "¿Qué pesa menos?",
+     "a": "🎈",
+     "o": [
+      "📖",
+      "🔨"
+     ],
+     "e": "El globo casi no pesa."
+    },
+    {
+     "q": "¿Qué pesa más?",
+     "a": "🍉",
+     "o": [
+      "🍓",
+      "🍒"
+     ],
+     "e": "La sandía pesa más."
+    },
+    {
+     "q": "¿Dónde cabe más agua?",
+     "a": "🛁",
+     "o": [
+      "☕",
+      "🥛"
+     ],
+     "e": "En la bañera cabe mucha agua."
+    },
+    {
+     "q": "¿Dónde cabe menos agua?",
+     "a": "🥄",
+     "o": [
+      "🛁",
+      "🍲"
+     ],
+     "e": "En la cuchara cabe muy poca."
+    },
+    {
+     "q": "¿Dónde cabe más?",
+     "a": "en una piscina",
+     "o": [
+      "en un vaso",
+      "en un cubo"
+     ],
+     "e": "En la piscina cabe mucha más agua."
+    },
+    {
+     "q": "¿Cómo se mide el peso de las patatas?",
+     "a": "en kilos",
+     "o": [
+      "en litros",
+      "en horas"
+     ],
+     "e": "El peso se mide en kilos."
+    },
+    {
+     "q": "¿Cómo se mide la leche?",
+     "a": "en litros",
+     "o": [
+      "en metros",
+      "en días"
+     ],
+     "e": "La leche se mide en litros.",
+     "pic": "🥛"
+    },
+    {
+     "q": "¿Con qué pesamos la fruta?",
+     "a": "con una balanza",
+     "o": [
+      "con una regla",
+      "con un reloj"
+     ],
+     "e": "La balanza sirve para pesar."
+    },
+    {
+     "t": "order",
+     "q": "Ordena del que menos pesa al que más.",
+     "a": [
+      "🍒",
+      "🍉",
+      "🚗"
+     ],
+     "sep": " ",
+     "e": "Cereza, sandía, coche."
+    }
+   ],
+   "gen": [],
+   "count": 6,
+   "piece": "gema-roja",
+   "tras": "m1-med-1"
+  },
+  {
+   "id": "m1-for-5",
+   "zone": "formas",
+   "title": "Cuenta y mira el gráfico",
+   "emoji": "📊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Un dibujo por cada uno",
+    "emoji": "📊",
+    "text": "En el gráfico, cada dibujo vale uno.\nLa fila más larga es la que más tiene."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "grafico",
+     "n": 10
+    },
+    {
+     "g": "recuento",
+     "n": 5
+    }
+   ],
+   "count": 6,
+   "piece": "diamante",
+   "tras": "m1-for-4"
   },
   {
    "id": "m1-cta-2",
-   "zone": "noventa",
+   "zone": "problemas",
    "title": "Sumas hasta 20",
    "emoji": "🧮",
    "reading": {
@@ -1045,183 +1045,9 @@
      "mental": true
     }
    ],
-   "count": 6
-  },
-  {
-   "id": "m1-cta-5",
-   "zone": "noventa",
-   "title": "Restas hasta 20",
-   "emoji": "🎯",
-   "reading": {
-    "kind": "ficha",
-    "title": "Cuenta hacia atrás",
-    "emoji": "🎯",
-    "text": "13 − 3\nPon el 13 en la cabeza y cuenta tres hacia atrás: 12, 11, 10."
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "sub",
-     "n": 14,
-     "min": 11,
-     "max": 20,
-     "min2": 1,
-     "max2": 9,
-     "mental": true
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-cien-2",
-   "zone": "noventa",
-   "title": "Del 20 al 99",
-   "emoji": "🧱",
-   "reading": {
-    "kind": "ficha",
-    "title": "Decenas y unidades",
-    "emoji": "🧱",
-    "text": "En el 34 hay 3 decenas y 4 unidades.\nPrimero se escriben las decenas y después las unidades."
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "bloques",
-     "n": 5,
-     "min": 20,
-     "max": 59
-    },
-    {
-     "g": "oyenum",
-     "n": 5,
-     "min": 20,
-     "max": 99
-    },
-    {
-     "g": "du",
-     "n": 5,
-     "min": 20,
-     "max": 99
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-cien-3",
-   "zone": "noventa",
-   "title": "¿Mayor, menor o igual?",
-   "emoji": "🐊",
-   "reading": {
-    "kind": "ficha",
-    "title": "El cocodrilo tiene hambre",
-    "emoji": "🐊",
-    "text": "El cocodrilo abre la boca hacia el número más grande.\n8 > 3\n2 < 6"
-   },
-   "items": [
-    {
-     "q": "¿Cuál es el mayor?",
-     "a": "21",
-     "o": [
-      "12",
-      "15"
-     ],
-     "e": "El 21 es el mayor."
-    },
-    {
-     "q": "¿Cuál es el menor?",
-     "a": "30",
-     "o": [
-      "34",
-      "43"
-     ],
-     "e": "El 30 es el menor."
-    },
-    {
-     "q": "¿Cuál es el mayor?",
-     "a": "76",
-     "o": [
-      "67",
-      "70"
-     ],
-     "e": "El 76 es el mayor."
-    },
-    {
-     "q": "¿Cuál es el menor?",
-     "a": "19",
-     "o": [
-      "91",
-      "50"
-     ],
-     "e": "El 19 es el menor."
-    },
-    {
-     "q": "¿Cuál es el mayor?",
-     "a": "80",
-     "o": [
-      "8",
-      "18"
-     ],
-     "e": "El 80 es el mayor."
-    }
-   ],
-   "gen": [
-    {
-     "g": "compare",
-     "n": 9,
-     "min": 1,
-     "max": 99
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-cien-4",
-   "zone": "noventa",
-   "title": "Saltos de 2, de 5 y de 10",
-   "emoji": "🐸",
-   "reading": {
-    "kind": "ficha",
-    "title": "Contar a saltos",
-    "emoji": "🐸",
-    "text": "De 2 en 2: 2, 4, 6, 8.\nDe 5 en 5: 5, 10, 15, 20.\nDe 10 en 10: 10, 20, 30, 40."
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "seq",
-     "n": 5,
-     "steps": [
-      2
-     ],
-     "min": 0,
-     "max": 30,
-     "round": true,
-     "down": true
-    },
-    {
-     "g": "seq",
-     "n": 5,
-     "steps": [
-      5
-     ],
-     "min": 0,
-     "max": 50,
-     "round": true,
-     "down": true
-    },
-    {
-     "g": "seq",
-     "n": 5,
-     "steps": [
-      10
-     ],
-     "min": 0,
-     "max": 50,
-     "round": true,
-     "down": true
-    }
-   ],
-   "count": 6
+   "count": 6,
+   "piece": "corona-de-los-numeros",
+   "tras": "m1-cien-1"
   },
   {
    "id": "m1-prob-1",
@@ -1345,11 +1171,442 @@
     }
    ],
    "gen": [],
-   "count": 6
+   "count": 6,
+   "piece": "reloj-de-arena",
+   "tras": "m1-cien-4"
+  },
+  {
+   "id": "m1-for-6",
+   "zone": "problemas",
+   "title": "Líneas rectas y curvas",
+   "emoji": "〰️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Líneas",
+    "emoji": "〰️",
+    "text": "La recta va derecha.\nLa curva se dobla.\nSi se cierra, es una línea cerrada.\nSi tiene dos puntas, está abierta."
+   },
+   "items": [
+    {
+     "q": "Toca la línea recta.",
+     "a": "<svg viewBox=\"0 0 200 130\"><path d=\"M20 65L180 65\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"65\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"65\" r=\"7\" fill=\"#d92626\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 90C60 -20 110 180 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"90\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>",
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 100L65 25L110 100L180 25\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"100\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"25\" r=\"7\" fill=\"#d92626\"/></svg>"
+     ],
+     "e": "La recta no se dobla."
+    },
+    {
+     "q": "Toca la línea recta.",
+     "a": "<svg viewBox=\"0 0 200 130\"><path d=\"M30 110L170 20\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"30\" cy=\"110\" r=\"7\" fill=\"#d92626\"/><circle cx=\"170\" cy=\"20\" r=\"7\" fill=\"#d92626\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 40C70 130 130 130 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"40\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>",
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 30L80 30L80 100L180 100\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"30\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"100\" r=\"7\" fill=\"#d92626\"/></svg>"
+     ],
+     "e": "Está inclinada, pero no se dobla."
+    },
+    {
+     "q": "Toca la línea curva.",
+     "a": "<svg viewBox=\"0 0 200 130\"><path d=\"M20 90C60 -20 110 180 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"90\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M30 110L170 20\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"30\" cy=\"110\" r=\"7\" fill=\"#d92626\"/><circle cx=\"170\" cy=\"20\" r=\"7\" fill=\"#d92626\"/></svg>",
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 30L80 30L80 100L180 100\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"30\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"100\" r=\"7\" fill=\"#d92626\"/></svg>"
+     ],
+     "e": "La curva se dobla poco a poco."
+    },
+    {
+     "q": "Toca la línea curva.",
+     "a": "<svg viewBox=\"0 0 200 130\"><path d=\"M20 40C70 130 130 130 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"40\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 65L180 65\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"65\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"65\" r=\"7\" fill=\"#d92626\"/></svg>",
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 100L65 25L110 100L180 25\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"100\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"25\" r=\"7\" fill=\"#d92626\"/></svg>"
+     ],
+     "e": "La curva se dobla poco a poco."
+    },
+    {
+     "q": "Toca la línea cerrada.",
+     "a": "<svg viewBox=\"0 0 200 130\"><path d=\"M100 15C190 15 190 115 100 115C10 115 10 15 100 15Z\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 90C60 -20 110 180 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"90\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>",
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 65L180 65\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"65\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"65\" r=\"7\" fill=\"#d92626\"/></svg>"
+     ],
+     "e": "No tiene puntas: está cerrada."
+    },
+    {
+     "q": "Toca la línea cerrada.",
+     "a": "<svg viewBox=\"0 0 200 130\"><path d=\"M40 110L60 25L160 40L150 110Z\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 100L65 25L110 100L180 25\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"100\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"25\" r=\"7\" fill=\"#d92626\"/></svg>",
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 40C70 130 130 130 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"40\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>"
+     ],
+     "e": "No tiene puntas: está cerrada."
+    },
+    {
+     "q": "Toca la línea abierta.",
+     "a": "<svg viewBox=\"0 0 200 130\"><path d=\"M20 100L65 25L110 100L180 25\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"100\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"25\" r=\"7\" fill=\"#d92626\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M100 15C190 15 190 115 100 115C10 115 10 15 100 15Z\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M40 110L60 25L160 40L150 110Z\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+     ],
+     "e": "Tiene dos puntas: está abierta."
+    },
+    {
+     "q": "Toca la línea hecha con trozos rectos.",
+     "a": "<svg viewBox=\"0 0 200 130\"><path d=\"M20 30L80 30L80 100L180 100\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"30\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"100\" r=\"7\" fill=\"#d92626\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M20 90C60 -20 110 180 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"90\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>",
+      "<svg viewBox=\"0 0 200 130\"><path d=\"M100 15C190 15 190 115 100 115C10 115 10 15 100 15Z\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+     ],
+     "e": "Tiene varios trozos rectos."
+    },
+    {
+     "q": "¿Cómo es esta línea?",
+     "a": "recta",
+     "o": [
+      "curva",
+      "cerrada"
+     ],
+     "e": "Va derecha, sin doblarse.",
+     "picSvg": "<svg viewBox=\"0 0 200 130\"><path d=\"M30 110L170 20\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"30\" cy=\"110\" r=\"7\" fill=\"#d92626\"/><circle cx=\"170\" cy=\"20\" r=\"7\" fill=\"#d92626\"/></svg>"
+    },
+    {
+     "q": "¿Cómo es esta línea?",
+     "a": "curva",
+     "o": [
+      "recta",
+      "cerrada"
+     ],
+     "e": "Se dobla.",
+     "picSvg": "<svg viewBox=\"0 0 200 130\"><path d=\"M20 40C70 130 130 130 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"40\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>"
+    },
+    {
+     "q": "¿Está abierta o cerrada?",
+     "a": "cerrada",
+     "o": [
+      "abierta"
+     ],
+     "e": "No tiene puntas.",
+     "picSvg": "<svg viewBox=\"0 0 200 130\"><path d=\"M40 110L60 25L160 40L150 110Z\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Está abierta o cerrada?",
+     "a": "abierta",
+     "o": [
+      "cerrada"
+     ],
+     "e": "Tiene dos puntas.",
+     "picSvg": "<svg viewBox=\"0 0 200 130\"><path d=\"M20 90C60 -20 110 180 180 40\" fill=\"none\" stroke=\"#1f6fd1\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"90\" r=\"7\" fill=\"#d92626\"/><circle cx=\"180\" cy=\"40\" r=\"7\" fill=\"#d92626\"/></svg>"
+    },
+    {
+     "t": "tf",
+     "q": "El borde de un círculo es una línea curva.",
+     "a": true,
+     "e": "Se dobla todo el rato."
+    },
+    {
+     "t": "tf",
+     "q": "El borde de una regla es una línea curva.",
+     "a": false,
+     "e": "Es una línea recta.",
+     "pic": "📏"
+    }
+   ],
+   "gen": [],
+   "count": 6,
+   "piece": "balanza-de-plata"
+  },
+  {
+   "id": "m1-for-4",
+   "zone": "problemas",
+   "title": "Las dos mitades iguales",
+   "emoji": "🦋",
+   "reading": {
+    "kind": "ficha",
+    "title": "Como en un espejo",
+    "emoji": "🦋",
+    "text": "Dobla una mariposa por la mitad.\nLos dos lados son iguales.\nEso es la simetría."
+   },
+   "items": [
+    {
+     "t": "tf",
+     "q": "Las dos alas de una mariposa son iguales.",
+     "a": true,
+     "e": "Un ala es como la otra en un espejo.",
+     "pic": "🦋"
+    },
+    {
+     "t": "tf",
+     "q": "Si doblas un corazón de papel por el centro, las mitades coinciden.",
+     "a": true,
+     "e": "El corazón es simétrico.",
+     "pic": "❤️"
+    },
+    {
+     "q": "¿Qué usamos para ver algo al revés, como en la simetría?",
+     "a": "un espejo",
+     "o": [
+      "un martillo",
+      "una cuchara"
+     ],
+     "e": "En el espejo se ve la otra mitad."
+    }
+   ],
+   "gen": [
+    {
+     "g": "simetria",
+     "n": 12
+    }
+   ],
+   "count": 6,
+   "piece": "diana-del-torneo",
+   "tras": "m1-for-3"
+  },
+  {
+   "id": "m1-cien-2",
+   "zone": "noventa",
+   "title": "Del 20 al 99",
+   "emoji": "🧱",
+   "reading": {
+    "kind": "ficha",
+    "title": "Decenas y unidades",
+    "emoji": "🧱",
+    "text": "En el 34 hay 3 decenas y 4 unidades.\nPrimero se escriben las decenas y después las unidades."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "bloques",
+     "n": 5,
+     "min": 20,
+     "max": 59
+    },
+    {
+     "g": "oyenum",
+     "n": 5,
+     "min": 20,
+     "max": 99
+    },
+    {
+     "g": "du",
+     "n": 5,
+     "min": 20,
+     "max": 99
+    }
+   ],
+   "count": 6,
+   "piece": "castillo-de-bloques",
+   "tras": "m1-cta-5"
+  },
+  {
+   "id": "m1-cta-9",
+   "zone": "noventa",
+   "title": "Sumar tres números",
+   "emoji": "3️⃣",
+   "reading": {
+    "kind": "ficha",
+    "title": "Primero dos y después otro",
+    "emoji": "3️⃣",
+    "text": "2 + 3 + 4\nPrimero, 2 y 3 son 5.\nDespués, 5 y 4 son 9."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "tres",
+     "n": 14
+    }
+   ],
+   "count": 6,
+   "piece": "dado-de-la-suerte"
+  },
+  {
+   "id": "m1-cta-5",
+   "zone": "noventa",
+   "title": "Restas hasta 20",
+   "emoji": "🎯",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuenta hacia atrás",
+    "emoji": "🎯",
+    "text": "13 − 3\nPon el 13 en la cabeza y cuenta tres hacia atrás: 12, 11, 10."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "sub",
+     "n": 14,
+     "min": 11,
+     "max": 20,
+     "min2": 1,
+     "max2": 9,
+     "mental": true
+    }
+   ],
+   "count": 6,
+   "piece": "diana-del-torneo",
+   "tras": "m1-cta-2"
+  },
+  {
+   "id": "m1-cien-4",
+   "zone": "noventa",
+   "title": "Saltos de 2, de 5 y de 10",
+   "emoji": "🐸",
+   "reading": {
+    "kind": "ficha",
+    "title": "Contar a saltos",
+    "emoji": "🐸",
+    "text": "De 2 en 2: 2, 4, 6, 8.\nDe 5 en 5: 5, 10, 15, 20.\nDe 10 en 10: 10, 20, 30, 40."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "seq",
+     "n": 5,
+     "steps": [
+      2
+     ],
+     "min": 0,
+     "max": 30,
+     "round": true,
+     "down": true
+    },
+    {
+     "g": "seq",
+     "n": 5,
+     "steps": [
+      5
+     ],
+     "min": 0,
+     "max": 50,
+     "round": true,
+     "down": true
+    },
+    {
+     "g": "seq",
+     "n": 5,
+     "steps": [
+      10
+     ],
+     "min": 0,
+     "max": 50,
+     "round": true,
+     "down": true
+    }
+   ],
+   "count": 6,
+   "piece": "martillo-del-herrero",
+   "tras": "m1-cien-3"
+  },
+  {
+   "id": "m1-cien-6",
+   "zone": "noventa",
+   "title": "Pares e impares",
+   "emoji": "🧦",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Quedan todos con pareja?",
+    "emoji": "🧦",
+    "text": "2, 4, 6 y 8 son pares: todos tienen pareja.\n1, 3, 5, 7 y 9 son impares: sobra uno."
+   },
+   "items": [
+    {
+     "q": "Haz parejas. ¿Sobra uno?",
+     "a": "no sobra ninguno",
+     "o": [
+      "sobra uno"
+     ],
+     "e": "4 es par: salen dos parejas.",
+     "pic": "🍎🍎🍎🍎"
+    },
+    {
+     "q": "Haz parejas. ¿Sobra uno?",
+     "a": "sobra uno",
+     "o": [
+      "no sobra ninguno"
+     ],
+     "e": "5 es impar: salen dos parejas y sobra uno.",
+     "pic": "🐥🐥🐥🐥🐥"
+    },
+    {
+     "q": "Haz parejas. ¿Sobra uno?",
+     "a": "no sobra ninguno",
+     "o": [
+      "sobra uno"
+     ],
+     "e": "6 es par: salen tres parejas.",
+     "pic": "👟👟👟👟👟👟"
+    },
+    {
+     "q": "Haz parejas. ¿Sobra uno?",
+     "a": "sobra uno",
+     "o": [
+      "no sobra ninguno"
+     ],
+     "e": "3 es impar: sale una pareja y sobra uno.",
+     "pic": "🎈🎈🎈"
+    },
+    {
+     "q": "¿Cuál es par?",
+     "a": "8",
+     "o": [
+      "7",
+      "5"
+     ],
+     "e": "8 es par: son cuatro parejas."
+    },
+    {
+     "q": "¿Cuál es impar?",
+     "a": "9",
+     "o": [
+      "6",
+      "2"
+     ],
+     "e": "9 es impar: siempre sobra uno."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los pares.",
+     "a": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "sep": " ",
+     "e": "Dos, cuatro, seis y ocho: de dos en dos."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los impares.",
+     "a": [
+      "1",
+      "3",
+      "5",
+      "7"
+     ],
+     "sep": " ",
+     "e": "Uno, tres, cinco y siete: de dos en dos."
+    }
+   ],
+   "gen": [
+    {
+     "g": "evenodd",
+     "n": 6,
+     "min": 1,
+     "max": 20
+    },
+    {
+     "g": "parity",
+     "n": 2,
+     "min": 1,
+     "max": 20
+    }
+   ],
+   "count": 6,
+   "piece": "balanza-de-plata"
   },
   {
    "id": "m1-prob-2",
-   "zone": "problemas",
+   "zone": "noventa",
    "title": "Problemas de restar",
    "emoji": "🎈",
    "reading": {
@@ -1469,11 +1726,739 @@
     }
    ],
    "gen": [],
-   "count": 6
+   "count": 6,
+   "piece": "martillo-del-herrero",
+   "tras": "m1-prob-1"
+  },
+  {
+   "id": "m1-med-1",
+   "zone": "noventa",
+   "title": "Largo, corto, alto, bajo",
+   "emoji": "📏",
+   "reading": {
+    "kind": "ficha",
+    "title": "Comparar tamaños",
+    "emoji": "📏",
+    "text": "Para comparar, pon las cosas juntas.\nTambién puedes medir con palmos o con pasos."
+   },
+   "items": [
+    {
+     "q": "¿Qué barra es la más larga?",
+     "a": "la roja",
+     "o": [
+      "la azul",
+      "la amarilla"
+     ],
+     "e": "La roja llega más lejos.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"10\" y=\"26\" width=\"175\" height=\"28\" rx=\"8\" fill=\"#e2493b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"86\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#2f6fd0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"146\" width=\"60\" height=\"28\" rx=\"8\" fill=\"#f2b705\" stroke=\"#1b2a38\" stroke-width=\"4\"/></svg>"
+    },
+    {
+     "q": "¿Qué barra es la más corta?",
+     "a": "la azul",
+     "o": [
+      "la roja",
+      "la amarilla"
+     ],
+     "e": "La azul es la que menos ocupa.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"10\" y=\"26\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#e2493b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"86\" width=\"50\" height=\"28\" rx=\"8\" fill=\"#2f6fd0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"146\" width=\"170\" height=\"28\" rx=\"8\" fill=\"#f2b705\" stroke=\"#1b2a38\" stroke-width=\"4\"/></svg>"
+    },
+    {
+     "q": "¿Qué barra es la más larga?",
+     "a": "la amarilla",
+     "o": [
+      "la roja",
+      "la azul"
+     ],
+     "e": "La amarilla llega más lejos.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"10\" y=\"26\" width=\"70\" height=\"28\" rx=\"8\" fill=\"#e2493b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"86\" width=\"130\" height=\"28\" rx=\"8\" fill=\"#2f6fd0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"146\" width=\"180\" height=\"28\" rx=\"8\" fill=\"#f2b705\" stroke=\"#1b2a38\" stroke-width=\"4\"/></svg>"
+    },
+    {
+     "q": "¿Qué barra es la más corta?",
+     "a": "la roja",
+     "o": [
+      "la azul",
+      "la amarilla"
+     ],
+     "e": "La roja es la que menos ocupa.",
+     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"10\" y=\"26\" width=\"45\" height=\"28\" rx=\"8\" fill=\"#e2493b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"86\" width=\"160\" height=\"28\" rx=\"8\" fill=\"#2f6fd0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"146\" width=\"100\" height=\"28\" rx=\"8\" fill=\"#f2b705\" stroke=\"#1b2a38\" stroke-width=\"4\"/></svg>"
+    },
+    {
+     "q": "¿Cuál es el más alto?",
+     "a": "🦒",
+     "o": [
+      "🐶",
+      "🐔"
+     ],
+     "e": "La jirafa es el animal más alto."
+    },
+    {
+     "q": "¿Cuál es el más bajo?",
+     "a": "🐜",
+     "o": [
+      "🐴",
+      "🐑"
+     ],
+     "e": "La hormiga es muy bajita."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los animales, del más pequeño al más grande.",
+     "a": [
+      "🐜",
+      "🐱",
+      "🐘"
+     ],
+     "sep": " ",
+     "e": "Hormiga, gato, elefante."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los animales, del más pequeño al más grande.",
+     "a": [
+      "🐝",
+      "🐔",
+      "🐄"
+     ],
+     "sep": " ",
+     "e": "Abeja, gallina, vaca."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los animales, del más grande al más pequeño.",
+     "a": [
+      "🐋",
+      "🐴",
+      "🐭"
+     ],
+     "sep": " ",
+     "e": "Ballena, caballo, ratón."
+    },
+    {
+     "q": "¿Con qué mides mejor una mesa?",
+     "a": "con palmos",
+     "o": [
+      "con pasos",
+      "con un reloj"
+     ],
+     "e": "La mesa se puede medir con la mano: en palmos."
+    },
+    {
+     "q": "¿Con qué mides mejor el patio?",
+     "a": "con pasos",
+     "o": [
+      "con dedos",
+      "con una balanza"
+     ],
+     "e": "El patio es grande: se mide con pasos."
+    },
+    {
+     "q": "Un lápiz es más corto que…",
+     "a": "un coche",
+     "o": [
+      "un dedal",
+      "una hormiga"
+     ],
+     "e": "El coche es mucho más largo."
+    }
+   ],
+   "gen": [],
+   "count": 6,
+   "piece": "castillo-de-bloques",
+   "tras": "m1-prob-3"
+  },
+  {
+   "id": "m1-cien-3",
+   "zone": "medir",
+   "title": "¿Mayor, menor o igual?",
+   "emoji": "🐊",
+   "reading": {
+    "kind": "ficha",
+    "title": "El cocodrilo tiene hambre",
+    "emoji": "🐊",
+    "text": "El cocodrilo abre la boca hacia el número más grande.\n8 > 3\n2 < 6"
+   },
+   "items": [
+    {
+     "q": "¿Cuál es el mayor?",
+     "a": "21",
+     "o": [
+      "12",
+      "15"
+     ],
+     "e": "El 21 es el mayor."
+    },
+    {
+     "q": "¿Cuál es el menor?",
+     "a": "30",
+     "o": [
+      "34",
+      "43"
+     ],
+     "e": "El 30 es el menor."
+    },
+    {
+     "q": "¿Cuál es el mayor?",
+     "a": "76",
+     "o": [
+      "67",
+      "70"
+     ],
+     "e": "El 76 es el mayor."
+    },
+    {
+     "q": "¿Cuál es el menor?",
+     "a": "19",
+     "o": [
+      "91",
+      "50"
+     ],
+     "e": "El 19 es el menor."
+    },
+    {
+     "q": "¿Cuál es el mayor?",
+     "a": "80",
+     "o": [
+      "8",
+      "18"
+     ],
+     "e": "El 80 es el mayor."
+    }
+   ],
+   "gen": [
+    {
+     "g": "compare",
+     "n": 9,
+     "min": 1,
+     "max": 99
+    }
+   ],
+   "count": 6,
+   "piece": "reloj-de-arena",
+   "tras": "m1-cien-2"
+  },
+  {
+   "id": "m1-cien-5",
+   "zone": "medir",
+   "title": "Primero, segundo, tercero",
+   "emoji": "🏁",
+   "reading": {
+    "kind": "ficha",
+    "title": "El orden en la fila",
+    "emoji": "🏁",
+    "text": "Primero, segundo, tercero, cuarto, quinto.\nEl que está junto a la bandera es el primero."
+   },
+   "items": [
+    {
+     "q": "Después del primero va el…",
+     "a": "segundo",
+     "o": [
+      "tercero",
+      "quinto"
+     ],
+     "e": "Primero, segundo."
+    },
+    {
+     "q": "Después del segundo va el…",
+     "a": "tercero",
+     "o": [
+      "cuarto",
+      "sexto"
+     ],
+     "e": "Segundo, tercero."
+    },
+    {
+     "q": "Después del cuarto va el…",
+     "a": "quinto",
+     "o": [
+      "segundo",
+      "octavo"
+     ],
+     "e": "Cuarto, quinto."
+    },
+    {
+     "q": "Después del sexto va el…",
+     "a": "séptimo",
+     "o": [
+      "cuarto",
+      "noveno"
+     ],
+     "e": "Sexto, séptimo."
+    },
+    {
+     "q": "Después del octavo va el…",
+     "a": "noveno",
+     "o": [
+      "décimo",
+      "tercero"
+     ],
+     "e": "Octavo, noveno."
+    },
+    {
+     "q": "Después del noveno va el…",
+     "a": "décimo",
+     "o": [
+      "séptimo",
+      "segundo"
+     ],
+     "e": "Noveno, décimo."
+    },
+    {
+     "t": "order",
+     "q": "Ordena.",
+     "a": [
+      "primero",
+      "segundo",
+      "tercero"
+     ],
+     "sep": " ",
+     "e": "Así van en orden."
+    },
+    {
+     "t": "order",
+     "q": "Ordena.",
+     "a": [
+      "tercero",
+      "cuarto",
+      "quinto"
+     ],
+     "sep": " ",
+     "e": "Así van en orden."
+    },
+    {
+     "t": "order",
+     "q": "Ordena.",
+     "a": [
+      "primero",
+      "segundo",
+      "tercero",
+      "cuarto"
+     ],
+     "sep": " ",
+     "e": "Así van en orden."
+    }
+   ],
+   "gen": [
+    {
+     "g": "fila",
+     "n": 9
+    }
+   ],
+   "count": 6,
+   "piece": "castillo-de-bloques",
+   "tras": "m1-for-5"
+  },
+  {
+   "id": "m1-cta-7",
+   "zone": "medir",
+   "title": "Decenas enteras",
+   "emoji": "🔟",
+   "reading": {
+    "kind": "ficha",
+    "title": "De diez en diez",
+    "emoji": "🔟",
+    "text": "2 decenas y 3 decenas son 5 decenas.\n20 + 30 = 50"
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "decenas",
+     "n": 14
+    }
+   ],
+   "count": 6,
+   "piece": "moneda-de-oro",
+   "tras": "m1-med-6"
+  },
+  {
+   "id": "m1-cta-3",
+   "zone": "medir",
+   "title": "Sumas en vertical",
+   "emoji": "📝",
+   "reading": {
+    "kind": "ficha",
+    "title": "Una cifra debajo de otra",
+    "emoji": "📝",
+    "text": "Las unidades debajo de las unidades.\nLas decenas debajo de las decenas.\nEmpieza por las unidades."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "add",
+     "n": 12,
+     "min": 11,
+     "max": 88,
+     "limit": 99,
+     "carry": false
+    }
+   ],
+   "count": 6,
+   "piece": "martillo-del-herrero",
+   "tras": "m1-cta-7"
+  },
+  {
+   "id": "m1-cta-6",
+   "zone": "medir",
+   "title": "Restas en vertical",
+   "emoji": "📐",
+   "reading": {
+    "kind": "ficha",
+    "title": "El número grande, arriba",
+    "emoji": "📐",
+    "text": "Las unidades debajo de las unidades.\nPrimero restamos las unidades y después las decenas."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "sub",
+     "n": 12,
+     "min": 22,
+     "max": 99,
+     "min2": 11,
+     "carry": false
+    }
+   ],
+   "count": 6,
+   "piece": "regla-del-arquitecto",
+   "tras": "m1-cta-3"
+  },
+  {
+   "id": "m1-med-5",
+   "zone": "medir",
+   "title": "Días y meses",
+   "emoji": "📅",
+   "reading": {
+    "kind": "ficha",
+    "title": "La semana y el año",
+    "emoji": "📅",
+    "text": "La semana tiene 7 días: lunes, martes, miércoles, jueves, viernes, sábado y domingo.\nEl año tiene 12 meses. Empieza en enero y acaba en diciembre."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los días.",
+     "a": [
+      "lunes",
+      "martes",
+      "miércoles"
+     ],
+     "sep": " ",
+     "e": "Así van en la semana."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los días.",
+     "a": [
+      "miércoles",
+      "jueves",
+      "viernes"
+     ],
+     "sep": " ",
+     "e": "Así van en la semana."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los días.",
+     "a": [
+      "viernes",
+      "sábado",
+      "domingo"
+     ],
+     "sep": " ",
+     "e": "Así van en la semana."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los meses.",
+     "a": [
+      "enero",
+      "febrero",
+      "marzo"
+     ],
+     "sep": " ",
+     "e": "Así van en el año."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los meses.",
+     "a": [
+      "abril",
+      "mayo",
+      "junio"
+     ],
+     "sep": " ",
+     "e": "Así van en el año."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los meses.",
+     "a": [
+      "septiembre",
+      "octubre",
+      "noviembre"
+     ],
+     "sep": " ",
+     "e": "Así van en el año."
+    },
+    {
+     "q": "Hoy es lunes. ¿Qué día es mañana?",
+     "a": "martes",
+     "o": [
+      "domingo",
+      "jueves"
+     ],
+     "e": "Después del lunes va el martes."
+    },
+    {
+     "q": "Hoy es viernes. ¿Qué día fue ayer?",
+     "a": "jueves",
+     "o": [
+      "sábado",
+      "lunes"
+     ],
+     "e": "Antes del viernes va el jueves."
+    },
+    {
+     "q": "¿Cuántos días tiene la semana?",
+     "a": "7",
+     "o": [
+      "5",
+      "12"
+     ],
+     "e": "La semana tiene siete días."
+    },
+    {
+     "q": "¿Cuántos meses tiene el año?",
+     "a": "12",
+     "o": [
+      "7",
+      "10"
+     ],
+     "e": "El año tiene doce meses."
+    },
+    {
+     "q": "¿Cuál es el primer mes del año?",
+     "a": "enero",
+     "o": [
+      "diciembre",
+      "mayo"
+     ],
+     "e": "El año empieza en enero."
+    },
+    {
+     "q": "¿En qué mes es Navidad?",
+     "a": "diciembre",
+     "o": [
+      "agosto",
+      "abril"
+     ],
+     "e": "La Navidad es en diciembre."
+    },
+    {
+     "q": "Hoy es sábado. ¿Qué día es mañana?",
+     "a": "domingo",
+     "o": [
+      "viernes",
+      "martes"
+     ],
+     "e": "Después del sábado va el domingo."
+    },
+    {
+     "q": "Lo que pasó ayer…",
+     "a": "ya ha pasado",
+     "o": [
+      "pasará luego",
+      "pasa ahora"
+     ],
+     "e": "Ayer es antes de hoy."
+    }
+   ],
+   "gen": [],
+   "count": 6,
+   "piece": "balanza-de-plata",
+   "tras": "m1-med-4"
+  },
+  {
+   "id": "m1-med-3",
+   "zone": "medir",
+   "title": "El reloj en punto",
+   "emoji": "🕒",
+   "reading": {
+    "kind": "ficha",
+    "title": "En punto",
+    "emoji": "🕒",
+    "text": "La aguja larga está arriba, en el 12.\nLa aguja corta dice la hora.\nSi señala el 3, son las tres en punto."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "setclock",
+     "n": 6,
+     "modes": [
+      "oclock"
+     ]
+    },
+    {
+     "g": "clock",
+     "n": 7,
+     "facil": true,
+     "modes": [
+      "oclock"
+     ]
+    }
+   ],
+   "count": 6,
+   "piece": "dado-de-la-suerte",
+   "tras": "m1-med-2"
+  },
+  {
+   "id": "m1-med-4",
+   "zone": "medir",
+   "title": "El reloj y media",
+   "emoji": "🕞",
+   "reading": {
+    "kind": "ficha",
+    "title": "Y media",
+    "emoji": "🕞",
+    "text": "La aguja larga está abajo, en el 6.\nLa aguja corta está entre dos números.\nHan pasado 30 minutos."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "setclock",
+     "n": 5,
+     "modes": [
+      "half",
+      "half",
+      "oclock"
+     ]
+    },
+    {
+     "g": "clock",
+     "n": 6,
+     "facil": true,
+     "modes": [
+      "half",
+      "half",
+      "oclock"
+     ]
+    },
+    {
+     "g": "digital",
+     "n": 4,
+     "mins": [
+      0,
+      30
+     ]
+    }
+   ],
+   "count": 6,
+   "piece": "escudo-azul",
+   "tras": "m1-med-3"
+  },
+  {
+   "id": "m1-med-7",
+   "zone": "medir",
+   "title": "El reloj digital",
+   "emoji": "⏱️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Un reloj con números",
+    "emoji": "⏱️",
+    "text": "Los primeros números son la hora.\nCon 00, es la hora en punto.\nCon 30, es la hora y media."
+   },
+   "items": [
+    {
+     "q": "¿Qué hora es?",
+     "a": "las ocho en punto",
+     "o": [
+      "las ocho y media",
+      "las tres en punto"
+     ],
+     "e": "Con dos ceros, es en punto.",
+     "show": "08:00",
+     "mudo": false
+    },
+    {
+     "q": "¿Qué reloj marca las tres y media?",
+     "a": "03:30",
+     "o": [
+      "03:00",
+      "08:30"
+     ],
+     "e": "Con 30, es la hora y media."
+    },
+    {
+     "q": "¿Qué reloj marca las cinco en punto?",
+     "a": "05:00",
+     "o": [
+      "05:30",
+      "10:00"
+     ],
+     "e": "Con dos ceros, es en punto."
+    },
+    {
+     "q": "¿Qué reloj marca las diez y media?",
+     "a": "10:30",
+     "o": [
+      "10:00",
+      "01:30"
+     ],
+     "e": "Con 30, es la hora y media."
+    },
+    {
+     "q": "El colegio empieza a las nueve en punto. ¿Qué marca el reloj?",
+     "a": "09:00",
+     "o": [
+      "09:30",
+      "06:00"
+     ],
+     "e": "Las nueve en punto es 09:00.",
+     "pic": "🎒"
+    }
+   ],
+   "gen": [
+    {
+     "g": "digital",
+     "n": 9,
+     "mins": [
+      0,
+      30
+     ]
+    }
+   ],
+   "count": 6,
+   "piece": "martillo-del-herrero"
+  },
+  {
+   "id": "m1-cta-10",
+   "zone": "cuentas",
+   "title": "Sumas llevando",
+   "emoji": "🎒",
+   "reading": {
+    "kind": "ficha",
+    "title": "Me llevo una",
+    "emoji": "🎒",
+    "text": "17 + 5\n7 y 5 son 12: escribo el 2 y me llevo 1.\nEse 1 se suma con las decenas."
+   },
+   "items": [],
+   "gen": [
+    {
+     "g": "add",
+     "n": 14,
+     "min": 12,
+     "max": 68,
+     "min2": 5,
+     "max2": 29,
+     "limit": 99,
+     "carry": true
+    }
+   ],
+   "count": 6,
+   "piece": "diana-del-torneo"
   },
   {
    "id": "m1-prob-3",
-   "zone": "problemas",
+   "zone": "cuentas",
    "title": "¿Sumo o resto?",
    "emoji": "⚖️",
    "reading": {
@@ -1629,500 +2614,13 @@
     }
    ],
    "gen": [],
-   "count": 6
-  },
-  {
-   "id": "m1-med-1",
-   "zone": "medir",
-   "title": "Largo, corto, alto, bajo",
-   "emoji": "📏",
-   "reading": {
-    "kind": "ficha",
-    "title": "Comparar tamaños",
-    "emoji": "📏",
-    "text": "Para comparar, pon las cosas juntas.\nTambién puedes medir con palmos o con pasos."
-   },
-   "items": [
-    {
-     "q": "¿Qué barra es la más larga?",
-     "a": "la roja",
-     "o": [
-      "la azul",
-      "la amarilla"
-     ],
-     "e": "La roja llega más lejos.",
-     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"10\" y=\"26\" width=\"175\" height=\"28\" rx=\"8\" fill=\"#e2493b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"86\" width=\"110\" height=\"28\" rx=\"8\" fill=\"#2f6fd0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"146\" width=\"60\" height=\"28\" rx=\"8\" fill=\"#f2b705\" stroke=\"#1b2a38\" stroke-width=\"4\"/></svg>"
-    },
-    {
-     "q": "¿Qué barra es la más corta?",
-     "a": "la azul",
-     "o": [
-      "la roja",
-      "la amarilla"
-     ],
-     "e": "La azul es la que menos ocupa.",
-     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"10\" y=\"26\" width=\"120\" height=\"28\" rx=\"8\" fill=\"#e2493b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"86\" width=\"50\" height=\"28\" rx=\"8\" fill=\"#2f6fd0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"146\" width=\"170\" height=\"28\" rx=\"8\" fill=\"#f2b705\" stroke=\"#1b2a38\" stroke-width=\"4\"/></svg>"
-    },
-    {
-     "q": "¿Qué barra es la más larga?",
-     "a": "la amarilla",
-     "o": [
-      "la roja",
-      "la azul"
-     ],
-     "e": "La amarilla llega más lejos.",
-     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"10\" y=\"26\" width=\"70\" height=\"28\" rx=\"8\" fill=\"#e2493b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"86\" width=\"130\" height=\"28\" rx=\"8\" fill=\"#2f6fd0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"146\" width=\"180\" height=\"28\" rx=\"8\" fill=\"#f2b705\" stroke=\"#1b2a38\" stroke-width=\"4\"/></svg>"
-    },
-    {
-     "q": "¿Qué barra es la más corta?",
-     "a": "la roja",
-     "o": [
-      "la azul",
-      "la amarilla"
-     ],
-     "e": "La roja es la que menos ocupa.",
-     "picSvg": "<svg viewBox=\"0 0 200 200\"><rect x=\"10\" y=\"26\" width=\"45\" height=\"28\" rx=\"8\" fill=\"#e2493b\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"86\" width=\"160\" height=\"28\" rx=\"8\" fill=\"#2f6fd0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><rect x=\"10\" y=\"146\" width=\"100\" height=\"28\" rx=\"8\" fill=\"#f2b705\" stroke=\"#1b2a38\" stroke-width=\"4\"/></svg>"
-    },
-    {
-     "q": "¿Cuál es el más alto?",
-     "a": "🦒",
-     "o": [
-      "🐶",
-      "🐔"
-     ],
-     "e": "La jirafa es el animal más alto."
-    },
-    {
-     "q": "¿Cuál es el más bajo?",
-     "a": "🐜",
-     "o": [
-      "🐴",
-      "🐑"
-     ],
-     "e": "La hormiga es muy bajita."
-    },
-    {
-     "t": "order",
-     "q": "Ordena los animales, del más pequeño al más grande.",
-     "a": [
-      "🐜",
-      "🐱",
-      "🐘"
-     ],
-     "sep": " ",
-     "e": "Hormiga, gato, elefante."
-    },
-    {
-     "t": "order",
-     "q": "Ordena los animales, del más pequeño al más grande.",
-     "a": [
-      "🐝",
-      "🐔",
-      "🐄"
-     ],
-     "sep": " ",
-     "e": "Abeja, gallina, vaca."
-    },
-    {
-     "t": "order",
-     "q": "Ordena los animales, del más grande al más pequeño.",
-     "a": [
-      "🐋",
-      "🐴",
-      "🐭"
-     ],
-     "sep": " ",
-     "e": "Ballena, caballo, ratón."
-    },
-    {
-     "q": "¿Con qué mides mejor una mesa?",
-     "a": "con palmos",
-     "o": [
-      "con pasos",
-      "con un reloj"
-     ],
-     "e": "La mesa se puede medir con la mano: en palmos."
-    },
-    {
-     "q": "¿Con qué mides mejor el patio?",
-     "a": "con pasos",
-     "o": [
-      "con dedos",
-      "con una balanza"
-     ],
-     "e": "El patio es grande: se mide con pasos."
-    },
-    {
-     "q": "Un lápiz es más corto que…",
-     "a": "un coche",
-     "o": [
-      "un dedal",
-      "una hormiga"
-     ],
-     "e": "El coche es mucho más largo."
-    }
-   ],
-   "gen": [],
-   "count": 6
-  },
-  {
-   "id": "m1-med-2",
-   "zone": "medir",
-   "title": "¿Pesa más? ¿Cabe más?",
-   "emoji": "⚖️",
-   "reading": {
-    "kind": "ficha",
-    "title": "Peso y capacidad",
-    "emoji": "⚖️",
-    "text": "Los kilos dicen cuánto pesa algo.\nLos litros dicen cuánto cabe en una botella."
-   },
-   "items": [
-    {
-     "q": "¿Qué pesa más?",
-     "a": "🐘",
-     "o": [
-      "🐱",
-      "🦆"
-     ],
-     "e": "El elefante pesa muchísimo."
-    },
-    {
-     "q": "¿Qué pesa menos?",
-     "a": "🍃",
-     "o": [
-      "🍉",
-      "🚗"
-     ],
-     "e": "La hoja es muy ligera."
-    },
-    {
-     "q": "¿Qué pesa más?",
-     "a": "🚗",
-     "o": [
-      "🚲",
-      "⚽"
-     ],
-     "e": "El coche pesa más."
-    },
-    {
-     "q": "¿Qué pesa menos?",
-     "a": "🎈",
-     "o": [
-      "📖",
-      "🔨"
-     ],
-     "e": "El globo casi no pesa."
-    },
-    {
-     "q": "¿Qué pesa más?",
-     "a": "🍉",
-     "o": [
-      "🍓",
-      "🍒"
-     ],
-     "e": "La sandía pesa más."
-    },
-    {
-     "q": "¿Dónde cabe más agua?",
-     "a": "🛁",
-     "o": [
-      "☕",
-      "🥛"
-     ],
-     "e": "En la bañera cabe mucha agua."
-    },
-    {
-     "q": "¿Dónde cabe menos agua?",
-     "a": "🥄",
-     "o": [
-      "🛁",
-      "🍲"
-     ],
-     "e": "En la cuchara cabe muy poca."
-    },
-    {
-     "q": "¿Dónde cabe más?",
-     "a": "en una piscina",
-     "o": [
-      "en un vaso",
-      "en un cubo"
-     ],
-     "e": "En la piscina cabe mucha más agua."
-    },
-    {
-     "q": "¿Cómo se mide el peso de las patatas?",
-     "a": "en kilos",
-     "o": [
-      "en litros",
-      "en horas"
-     ],
-     "e": "El peso se mide en kilos."
-    },
-    {
-     "q": "¿Cómo se mide la leche?",
-     "a": "en litros",
-     "o": [
-      "en metros",
-      "en días"
-     ],
-     "e": "La leche se mide en litros.",
-     "pic": "🥛"
-    },
-    {
-     "q": "¿Con qué pesamos la fruta?",
-     "a": "con una balanza",
-     "o": [
-      "con una regla",
-      "con un reloj"
-     ],
-     "e": "La balanza sirve para pesar."
-    },
-    {
-     "t": "order",
-     "q": "Ordena del que menos pesa al que más.",
-     "a": [
-      "🍒",
-      "🍉",
-      "🚗"
-     ],
-     "sep": " ",
-     "e": "Cereza, sandía, coche."
-    }
-   ],
-   "gen": [],
-   "count": 6
-  },
-  {
-   "id": "m1-med-3",
-   "zone": "medir",
-   "title": "El reloj en punto",
-   "emoji": "🕒",
-   "reading": {
-    "kind": "ficha",
-    "title": "En punto",
-    "emoji": "🕒",
-    "text": "La aguja larga está arriba, en el 12.\nLa aguja corta dice la hora.\nSi señala el 3, son las tres en punto."
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "setclock",
-     "n": 6,
-     "modes": [
-      "oclock"
-     ]
-    },
-    {
-     "g": "clock",
-     "n": 7,
-     "facil": true,
-     "modes": [
-      "oclock"
-     ]
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-med-4",
-   "zone": "medir",
-   "title": "El reloj y media",
-   "emoji": "🕞",
-   "reading": {
-    "kind": "ficha",
-    "title": "Y media",
-    "emoji": "🕞",
-    "text": "La aguja larga está abajo, en el 6.\nLa aguja corta está entre dos números.\nHan pasado 30 minutos."
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "setclock",
-     "n": 5,
-     "modes": [
-      "half",
-      "half",
-      "oclock"
-     ]
-    },
-    {
-     "g": "clock",
-     "n": 6,
-     "facil": true,
-     "modes": [
-      "half",
-      "half",
-      "oclock"
-     ]
-    },
-    {
-     "g": "digital",
-     "n": 4,
-     "mins": [
-      0,
-      30
-     ]
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-med-5",
-   "zone": "medir",
-   "title": "Días y meses",
-   "emoji": "📅",
-   "reading": {
-    "kind": "ficha",
-    "title": "La semana y el año",
-    "emoji": "📅",
-    "text": "La semana tiene 7 días: lunes, martes, miércoles, jueves, viernes, sábado y domingo.\nEl año tiene 12 meses. Empieza en enero y acaba en diciembre."
-   },
-   "items": [
-    {
-     "t": "order",
-     "q": "Ordena los días.",
-     "a": [
-      "lunes",
-      "martes",
-      "miércoles"
-     ],
-     "sep": " ",
-     "e": "Así van en la semana."
-    },
-    {
-     "t": "order",
-     "q": "Ordena los días.",
-     "a": [
-      "miércoles",
-      "jueves",
-      "viernes"
-     ],
-     "sep": " ",
-     "e": "Así van en la semana."
-    },
-    {
-     "t": "order",
-     "q": "Ordena los días.",
-     "a": [
-      "viernes",
-      "sábado",
-      "domingo"
-     ],
-     "sep": " ",
-     "e": "Así van en la semana."
-    },
-    {
-     "t": "order",
-     "q": "Ordena los meses.",
-     "a": [
-      "enero",
-      "febrero",
-      "marzo"
-     ],
-     "sep": " ",
-     "e": "Así van en el año."
-    },
-    {
-     "t": "order",
-     "q": "Ordena los meses.",
-     "a": [
-      "abril",
-      "mayo",
-      "junio"
-     ],
-     "sep": " ",
-     "e": "Así van en el año."
-    },
-    {
-     "t": "order",
-     "q": "Ordena los meses.",
-     "a": [
-      "septiembre",
-      "octubre",
-      "noviembre"
-     ],
-     "sep": " ",
-     "e": "Así van en el año."
-    },
-    {
-     "q": "Hoy es lunes. ¿Qué día es mañana?",
-     "a": "martes",
-     "o": [
-      "domingo",
-      "jueves"
-     ],
-     "e": "Después del lunes va el martes."
-    },
-    {
-     "q": "Hoy es viernes. ¿Qué día fue ayer?",
-     "a": "jueves",
-     "o": [
-      "sábado",
-      "lunes"
-     ],
-     "e": "Antes del viernes va el jueves."
-    },
-    {
-     "q": "¿Cuántos días tiene la semana?",
-     "a": "7",
-     "o": [
-      "5",
-      "12"
-     ],
-     "e": "La semana tiene siete días."
-    },
-    {
-     "q": "¿Cuántos meses tiene el año?",
-     "a": "12",
-     "o": [
-      "7",
-      "10"
-     ],
-     "e": "El año tiene doce meses."
-    },
-    {
-     "q": "¿Cuál es el primer mes del año?",
-     "a": "enero",
-     "o": [
-      "diciembre",
-      "mayo"
-     ],
-     "e": "El año empieza en enero."
-    },
-    {
-     "q": "¿En qué mes es Navidad?",
-     "a": "diciembre",
-     "o": [
-      "agosto",
-      "abril"
-     ],
-     "e": "La Navidad es en diciembre."
-    },
-    {
-     "q": "Hoy es sábado. ¿Qué día es mañana?",
-     "a": "domingo",
-     "o": [
-      "viernes",
-      "martes"
-     ],
-     "e": "Después del sábado va el domingo."
-    },
-    {
-     "q": "Lo que pasó ayer…",
-     "a": "ya ha pasado",
-     "o": [
-      "pasará luego",
-      "pasa ahora"
-     ],
-     "e": "Ayer es antes de hoy."
-    }
-   ],
-   "gen": [],
-   "count": 6
+   "count": 6,
+   "piece": "corona-de-los-numeros",
+   "tras": "m1-prob-2"
   },
   {
    "id": "m1-med-6",
-   "zone": "medir",
+   "zone": "cuentas",
    "title": "Monedas y billetes",
    "emoji": "💶",
    "reading": {
@@ -2201,75 +2699,9 @@
      "maxCoins": 2
     }
    ],
-   "count": 6
-  },
-  {
-   "id": "m1-cta-7",
-   "zone": "cuentas",
-   "title": "Decenas enteras",
-   "emoji": "🔟",
-   "reading": {
-    "kind": "ficha",
-    "title": "De diez en diez",
-    "emoji": "🔟",
-    "text": "2 decenas y 3 decenas son 5 decenas.\n20 + 30 = 50"
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "decenas",
-     "n": 14
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-cta-3",
-   "zone": "cuentas",
-   "title": "Sumas en vertical",
-   "emoji": "📝",
-   "reading": {
-    "kind": "ficha",
-    "title": "Una cifra debajo de otra",
-    "emoji": "📝",
-    "text": "Las unidades debajo de las unidades.\nLas decenas debajo de las decenas.\nEmpieza por las unidades."
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "add",
-     "n": 12,
-     "min": 11,
-     "max": 88,
-     "limit": 99,
-     "carry": false
-    }
-   ],
-   "count": 6
-  },
-  {
-   "id": "m1-cta-6",
-   "zone": "cuentas",
-   "title": "Restas en vertical",
-   "emoji": "📐",
-   "reading": {
-    "kind": "ficha",
-    "title": "El número grande, arriba",
-    "emoji": "📐",
-    "text": "Las unidades debajo de las unidades.\nPrimero restamos las unidades y después las decenas."
-   },
-   "items": [],
-   "gen": [
-    {
-     "g": "sub",
-     "n": 12,
-     "min": 22,
-     "max": 99,
-     "min2": 11,
-     "carry": false
-    }
-   ],
-   "count": 6
+   "count": 6,
+   "piece": "corona-de-los-numeros",
+   "tras": "m1-med-5"
   }
  ]
 }

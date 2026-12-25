@@ -725,3 +725,25 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
 .habla .wrap.play .match button{font-size:clamp(22px,5.6vw,34px)}
 .habla .wrap.play .match .emoji,.habla .wrap.play .sortpool .emoji{font-size:clamp(34px,9.5vw,56px);line-height:1.1}
 .habla .wrap.play .tile:not(.emoji){font-size:clamp(18px,4.8vw,26px)}
+/* Curso todavía sin voces grabadas (tema-curso.js › sinVoz): fuera los altavoces */
+.sinvoz .spk{display:none}
+
+/* 5º: números con coma, tocar un dibujo o una frase */
+.colbox .coma{position:relative;overflow:visible}
+.colbox .coma::after{content:",";position:absolute;right:-.27em;bottom:-.1em;line-height:1;color:var(--coral);z-index:1;pointer-events:none}
+.pad.dec .go{grid-column:1/-1}
+.pic.tap{filter:none}
+.pic.tap svg{width:min(100%,clamp(250px,70vw,340px));overflow:visible}
+.pic.tap.ancho svg{width:min(100%,460px)}
+.wrap.play .pic.tap.ancho svg{max-width:620px}
+.tap [data-z]{cursor:pointer;outline:none;transition:opacity .2s}
+.tap [data-z]:focus-visible{filter:drop-shadow(0 0 4px var(--coral))}
+.tap [data-z].out{opacity:.22;pointer-events:none}
+.tap [data-z].ok,.tap [data-z].ok .z{fill:#3fbf6f!important}
+.tap [data-z].ko,.tap [data-z].ko .z{fill:#ff7a5c!important}
+.tap.hecho [data-z]{pointer-events:none}
+.frase{display:flex;flex-wrap:wrap;gap:10px 8px;justify-content:center}
+.frase .trozo{font-size:clamp(20px,5vw,28px);min-height:54px;padding:8px 14px}
+.frase .trozo.ok{border-color:var(--ok);background:#d8f5e3;color:#14532d;opacity:1}
+.frase .trozo.ko{border-color:var(--bad);background:#ffe1d6;color:#7a1f0c;opacity:1}
+.frase .trozo.out{opacity:.35}

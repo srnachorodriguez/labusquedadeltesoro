@@ -9,6 +9,7 @@ import { confetti, sparkleAt } from './fx.js';
 import { mascotSvg, phrase, newUnlocks } from './avatar.js';
 import { manipular, clockSvg, coinSvg } from './manipular.js';
 import { pistaNumero } from './pistas.js';
+import { cifra } from './numwords.js';
 import { ICON } from './icons.js';
 import { diPregunta, diOpcion, diExplicacion, diPista, diLectura, FRASES } from './habla.js';
 
@@ -65,7 +66,7 @@ function showReading(again) {
   const r = S.level.reading;
   const lang = r.lang || 'es';
   const wrap = h('div', { class: 'card qcard' });
-  const parts = T.habla ? diLectura(r) : [[r.title, lang], [r.text, lang]];
+  const parts = T.habla ? diLectura(r) : [[r.vozTitulo || r.title, lang], [r.voz || r.text, lang]]; // voz: lo mismo dicho sin cifras ni abreviaturas repetidas
   wrap.append(
     h('div', { class: 'ask' }, h('h2', {}, `${r.emoji || '📜'} ${r.title}`), spkBtn(parts, lang === 'en')),
     h('p', { class: 'reading' + (lang === 'en' ? ' en' : '') }, r.text),
@@ -206,9 +207,13 @@ const optClass = opts => {
 };
 
 // ---------- Cuentas como en papel: un hueco para cada cifra ----------
-const PLACES = ['unidades', 'decenas', 'centenas', 'unidades de millar', 'decenas de millar', 'centenas de millar'];
+const PLACES = ['unidades', 'decenas', 'centenas', 'unidades de millar', 'decenas de millar', 'centenas de millar', 'unidades de millón', 'decenas de millón'];
+const DECIMALES = ['décimas', 'centésimas', 'milésimas'];
+/** Cifras de un número («3,45» o 345); «coma» marca la que lleva la coma detrás. */
+const cifras = num => { const [e, d = ''] = String(num).split(','); return [...e + d].map((c, i) => ({ c, coma: !!d && i === e.length - 1, lugar: i < e.length ? PLACES[e.length - 1 - i] : DECIMALES[i - e.length] })); };
+const largo = num => cifras(num).length;
 /** Huecos de un número, de izquierda a derecha. */
-const boxes = (num, name = '') => [...String(num)].map((sol, i, all) => ({ sol, val: '', name: name + PLACES[all.length - 1 - i], el: h('button', { class: 'cell' }) }));
+const boxes = (num, name = '') => cifras(num).map(({ c, coma, lugar }) => ({ sol: c, val: '', name: name + lugar, el: h('button', { class: 'cell' + (coma ? ' coma' : '') }) }));
 
 /** Teclado que rellena los huecos en el orden de «cells». Acierta si todas las cifras están bien. */
 function fillBoxes(q, node, cells, tipText, shown, notes = []) {
@@ -377,33 +382,41 @@ const RENDER = {
     S.hint = () => pistaNumero(q);
     let val = '';
     const out = h('div', { class: 'numout', 'aria-live': 'polite' }, '?');
-    const set = v => { val = v.slice(0, 4); out.textContent = val || '?'; };
-    const pad = h('div', { class: 'pad' });
-    const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', '✓'];
+    // 4 cifras bastan casi siempre; con números grandes o con coma, más. q.u: unidad que se escribe detrás (cm², %…)
+    const max = q.dec ? 8 : Math.max(4, String(q.a).length);
+    const set = v => {
+      if (q.dec) v = v.replace(/^,/, '0,').replace(/^(\d*,\d*),$/, '$1');
+      val = v.slice(0, max);
+      const [e, ...d] = val.split(',');
+      out.textContent = (val ? [e.length > 4 ? cifra(Number(e)) : e, ...d].join(',') : '?') + (q.u ? ' ' + q.u : '');
+    };
+    const pad = h('div', { class: 'pad' + (q.dec ? ' dec' : '') });
+    const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', q.dec ? ',' : '', '✓'].filter(Boolean);
     for (const k of keys) {
-      pad.append(h('button', { class: k === '✓' ? 'go' : '', 'aria-label': k === '⌫' ? 'Borrar' : k === '✓' ? 'Comprobar' : k, on: { click: () => {
+      pad.append(h('button', { class: k === '✓' ? 'go' : '', 'aria-label': k === '⌫' ? 'Borrar' : k === '✓' ? 'Comprobar' : k === ',' ? 'Coma' : k, on: { click: () => {
         if (S.answered) return;
         sfx('tap');
         if (k === '⌫') return set(val.slice(0, -1));
         if (k === '✓') {
           if (!val) return;
-          const ok = Number(val) === Number(q.a);
+          const ok = Math.abs(Number(val.replace(',', '.')) - Number(q.a)) < 1e-6;
           out.classList.add(ok ? 'ok' : 'ko');
           pad.querySelectorAll('button').forEach(b => b.disabled = true);
-          return finish(ok, q, ok ? null : String(q.a));
+          return finish(ok, q, ok ? null : cifra(Number(q.a)) + (q.u ? ' ' + q.u : ''));
         }
         set(val + k);
       } } }, k));
     }
     // Cuentas largas: no hay tiempo límite, así que se anima a hacerlas en papel con calma
+    if (q.u) set('');
     const tip = q.paper ? h('p', { class: 'tip paper' }, '✏️ Truco: coge papel y lápiz, haz la cuenta con calma y luego escribe el resultado. ¡No hay prisa!') : null;
     return h('div', { style: 'display:grid;gap:14px;justify-items:center' }, out, pad, tip);
   },
   /** Suma, resta o multiplicación en vertical, con un hueco para cada cifra. q.parts: resultados parciales al multiplicar por dos cifras. */
   column(q) {
     const op = q.op || '+', parts = q.parts || [];
-    const cols = Math.max(String(q.a).length, ...q.col.map(x => String(x).length), ...parts.map((x, i) => String(x).length + i));
-    const node = h('div', { class: 'colsum' + (parts.length ? ' tall' : ''), role: 'group', 'aria-label': q.show, style: `--n:${cols}` });
+    const cols = Math.max(largo(q.res ?? q.a), ...q.col.map(largo), ...parts.map((x, i) => largo(x) + i));
+    const node = h('div', { class: 'colsum' + (parts.length || cols > 5 ? ' tall' : ''), role: 'group', 'aria-label': q.show, style: `--n:${cols}` });
     const rule = () => h('span', { class: 'rule', 'aria-hidden': 'true' });
     const gap = n => Array.from({ length: n }, () => h('span'));
     const cells = [], notes = [];
@@ -416,29 +429,32 @@ const RENDER = {
       cells.push(...line.reverse());
     };
     if (q.paper || op === '×') {
-      const top = parts.length ? cols : Math.max(...q.col.map(x => String(x).length));
+      const top = parts.length ? cols : Math.max(...q.col.map(largo));
       for (let p = top - 1; p > 0; p--) notes.push({ val: '', name: `me llevo, ${PLACES[p]}`, el: h('button', { class: 'cell carry' }) });
       node.append(...gap(1 + cols - top), ...notes.map(c => c.el), h('span'));
     }
     q.col.forEach((x, i) => {
       node.append(h('span', { class: 'sign', 'aria-hidden': 'true' }, i === q.col.length - 1 ? op : ''));
-      for (const c of String(x).padStart(cols)) node.append(h('span', { class: 'dg', 'aria-hidden': 'true' }, c.trim()));
+      node.append(...gap(cols - largo(x)), ...cifras(x).map(d => h('span', { class: 'dg' + (d.coma ? ' coma' : ''), 'aria-hidden': 'true' }, d.c)));
     });
     node.append(rule());
-    parts.forEach((x, i) => row(x, i ? 'por las decenas, ' : 'por las unidades, ', i, i ? '+' : ''));
+    parts.forEach((x, i) => row(x, ['por las unidades, ', 'por las decenas, ', 'por las centenas, '][i], i, i && i === parts.length - 1 ? '+' : ''));
     if (parts.length) node.append(rule());
-    row(q.a, parts.length ? 'total, ' : '');
-    const tip = parts.length ? '✏️ Multiplica primero por las unidades y luego por las decenas. Al final, suma las dos filas. ¡No hay prisa!'
+    row(q.res ?? q.a, parts.length ? 'total, ' : '');
+    const coma = q.col.some(x => String(x).includes(','));
+    const tip = parts.length > 2 ? '✏️ Multiplica por las unidades, por las decenas y por las centenas. Al final, suma las tres filas. ¡No hay prisa!'
+      : coma ? `✏️ Empieza por la última cifra de la derecha${op === '×' ? ', como si no hubiera coma' : '. La coma va debajo de la coma'}. ¡No hay prisa!`
+      : parts.length ? '✏️ Multiplica primero por las unidades y luego por las decenas. Al final, suma las dos filas. ¡No hay prisa!'
       : q.paper ? `✏️ Empieza por las unidades, a la derecha, y no olvides ${op === '+' ? 'sumar ' : ''}lo que te llevas. ¡No hay prisa!`
         : '✏️ Empieza por las unidades, a la derecha.';
-    return fillBoxes(q, node, cells, tip + (notes.length ? ' Arriba, en los huecos pequeños, puedes apuntar lo que te llevas.' : ''), String(q.a), notes);
+    return fillBoxes(q, node, cells, tip + (notes.length ? ' Arriba, en los huecos pequeños, puedes apuntar lo que te llevas.' : ''), cifra(q.a), notes);
   },
   /** División en caja: huecos para el cociente y, si la pregunta lo pide, para el resto. */
   division(q) {
     const { a, b, c, r } = q.div;
     const quo = boxes(c, 'cociente, '), rest = r == null ? [] : boxes(r, 'resto, ');
     const node = h('div', { class: 'divbox', role: 'group', 'aria-label': q.show },
-      h('span', { class: 'dvd', 'aria-hidden': 'true' }, String(a)), h('span', { class: 'dvs', 'aria-hidden': 'true' }, String(b)),
+      h('span', { class: 'dvd', 'aria-hidden': 'true' }, typeof a === 'number' ? cifra(a) : a), h('span', { class: 'dvs', 'aria-hidden': 'true' }, String(b)),
       h('div', { class: 'rst' }, ...(rest.length ? [h('small', {}, 'resto'), h('div', { class: 'cells' }, ...rest.map(x => x.el))] : [])),
       h('div', { class: 'quo' }, h('div', { class: 'cells' }, ...quo.map(x => x.el)), h('small', {}, 'cociente')));
     const tip = `✏️ Haz los pasos en un papel, empezando por la izquierda, y escribe aquí el cociente${rest.length ? ' y el resto' : ''}. ¡No hay prisa!`;

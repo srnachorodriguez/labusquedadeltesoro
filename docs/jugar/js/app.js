@@ -1,6 +1,6 @@
 // La Búsqueda del Tesoro (2º Primaria) · pantallas y navegación
 import { h, $, starsEl, rand, today, hash, SPEAKER_SVG } from './util.js';
-import { C, loadContent, islandStats, globalStats, isUnlocked, zoneOf } from './content.js';
+import { C, loadContent, ponAlDia, islandStats, globalStats, isUnlocked, zoneOf } from './content.js';
 import { save, load, persist, resetAll, tickPlaytime, playedTodayMin, backupFile, readBackup, restoreBackup } from './store.js';
 import { speak, stop, sfx, music, audioRunning, loadClips } from './audio.js';
 import { native } from './platform.js';
@@ -302,7 +302,7 @@ function importBackup() {
     const when = d.exported ? ` del ${d.exported.slice(0, 10).split('-').reverse().join('/')}` : '';
     if (!await ask(`Se cargará la copia${when} de ${d.profile.name}: ${g.won} niveles superados y ★ ${g.stars}. Lo que hay ahora en este dispositivo se sustituirá. ¿Continuar?`, 'Sí, importar')) return;
     modal.remove();
-    restoreBackup(d); applyTheme(); music(save.settings.music); sfx('ok');
+    restoreBackup(d); ponAlDia(); applyTheme(); music(save.settings.music); sfx('ok');
     home();
     setTimeout(() => ask(`¡Avance recuperado! Hola de nuevo, ${titleOf()} ${save.profile.name}.`, '¡A jugar!', null), 400);
   });
@@ -648,10 +648,10 @@ function parents() {
       h('button', { class: 'gold', on: { click: exportBackup } }, '💾 Exportar'),
       h('button', { on: { click: importBackup } }, '📥 Importar copia')), 'center'),
     S(`Borrar el progreso (mantiene nombre y ${T.avatar})`, h('button', { class: 'pri', on: { click: async () => {
-      if (await ask('¿Seguro? Se borrarán estrellas, trofeos, medallas y amigos.', 'Sí, borrar') && await ask('Última confirmación: esto no se puede deshacer.', 'Borrar progreso')) { resetAll(true); sfx('ko'); home(); }
+      if (await ask('¿Seguro? Se borrarán estrellas, trofeos, medallas y amigos.', 'Sí, borrar') && await ask('Última confirmación: esto no se puede deshacer.', 'Borrar progreso')) { resetAll(true); ponAlDia(); sfx('ko'); home(); }
     } } }, 'Borrar progreso'), 'center'),
     S('Empezar desde cero (nuevo jugador)', h('button', { on: { click: async () => {
-      if (await ask(`¿Seguro? Se borrará todo, también el nombre y el ${T.avatar}.`, 'Sí, borrar') && await ask('Última confirmación: esto no se puede deshacer.', 'Borrar todo')) { resetAll(false); onboarding(0); }
+      if (await ask(`¿Seguro? Se borrará todo, también el nombre y el ${T.avatar}.`, 'Sí, borrar') && await ask('Última confirmación: esto no se puede deshacer.', 'Borrar todo')) { resetAll(false); ponAlDia(); onboarding(0); }
     } } }, 'Borrar todo'), 'center')));
   wrap.append(h('div', { class: 'card' }, creditsBody(true)));
   if (!save.settings.pin) wrap.children[0].after(h('p', { class: 'tip', style: 'margin:0' }, '💡 Consejo: crea un PIN de padres en Ajustes para que solo vosotros podáis entrar aquí.'));
@@ -770,6 +770,7 @@ async function boot() {
   try { await loadContent(); }
   catch (e) { app.replaceChildren(h('div', { class: 'rest' }, h('div', { class: 'card' }, h('h2', {}, 'No se pudo cargar el contenido'), h('p', {}, String(e))))); return; }
   await loadClips();
+  ponAlDia();
   if (save.contentVersion !== C.manifest.contentVersion) { save.contentVersion = C.manifest.contentVersion; persist(); }
   applyTheme();
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme);
