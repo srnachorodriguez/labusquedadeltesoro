@@ -149,6 +149,15 @@ export const ESCENAS = {
       const alto = Math.min(240, Math.hypot(b.x - a.x, b.y - a.y) * .2);
       return [a, { x: (a.x + b.x) / 2, y: Math.min(a.y, b.y) + Math.abs(a.y - b.y) / 2 - alto }, b];
     }
+  },
+  // Antiguo Egipto: el coche va por la carretera (rejilla «water» del mapa) y solo da la vuelta cuando el camino cambia de lado de verdad
+  desierto: {
+    fondo: '#f0cf8c', giro: .45,
+    sombra: w => `<ellipse cx="0" cy="-3" rx="${w * .44}" ry="${w * .06}" fill="#6b3d12" opacity=".28"/>`,
+    detras: (W, H) => `<g class="twinkles">${twinkles(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="gulls">${gull(W * .3, H * .1, 1 * sc, 0)}${gull(W * .36, H * .115, .8 * sc, -.4)}${gull(W * .68, H * .07, .9 * sc, -.8)}</g>
+    <g class="clouds">${cloud(0, H * .02, .9 * sc)}${cloud(1, H * .07, .7 * sc)}</g>`,
+    ruta: (a, b) => [a, b]
   }
 };
 const ESC = ESCENAS[T.escena] || ESCENAS.mar;
@@ -224,6 +233,7 @@ export function renderMap(container, onOpen) {
     ${dbg}
     <g class="labels">${labels.join('')}</g>
     <g id="ship" pointer-events="none">${shipMarkup()}</g>
+    ${layout.tapa ? `<clipPath id="tapaC"><path d="M${layout.tapa.map(p => p.join(' ')).join('L')}Z"/></clipPath><image href="${esc(layout.image)}" width="${W}" height="${H}" preserveAspectRatio="none" clip-path="url(#tapaC)" pointer-events="none"/>` : ''}
     ${ESC.delante(W, H, sc)}
   </svg>`;
   svgEl = container.querySelector('svg');
@@ -286,7 +296,7 @@ function wake(x, y) {
 }
 
 // ---------- Rutas por el mar ----------
-// manifest → map.layouts.*.water: rejilla de casillas donde cabe el casco (la genera tools/map-water.py).
+// manifest → map.layouts.*.water: rejilla de casillas donde cabe el casco (la genera tools/map-water.py) o, si el transporte va por tierra, la carretera (tools/authoring/carretera5.py).
 const waterCache = new WeakMap();
 function water() {
   const w = layout.water;
@@ -388,13 +398,13 @@ function travel(id) {
   const total = path.getTotalLength();
   const dur = Math.min(4200, 900 + total * 1.1 * 1200 / layout.w);
   const t0 = performance.now();
-  let lastW = 0;
+  let lastW = 0, dir = path.getPointAtLength(Math.min(total, 60)).x >= a.x ? 1 : -1;
   const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
   const step = now => {
     const t = Math.min(1, (now - t0) / dur);
     const d = total * ease(t);
     const p = path.getPointAtLength(d), q = path.getPointAtLength(Math.min(total, d + 2));
-    const dir = q.x >= p.x ? 1 : -1;
+    if (Math.abs(q.x - p.x) >= (ESC.giro || 0) * 2) dir = q.x >= p.x ? 1 : -1; // (en una carretera casi vertical no se gira a cada curva)
     placeShip(p.x, p.y, dir);
     if (now - lastW > 60) { wake(p.x - dir * (layout.shipWidth || 200) * .42, p.y); lastW = now; }
     if (t < 1) requestAnimationFrame(step); else setTimeout(finish, 180);

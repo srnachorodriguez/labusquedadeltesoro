@@ -453,7 +453,7 @@ const RENDER = {
   division(q) {
     const { a, b, c, r } = q.div;
     const quo = boxes(c, 'cociente, '), rest = r == null ? [] : boxes(r, 'resto, ');
-    const node = h('div', { class: 'divbox', role: 'group', 'aria-label': q.show },
+    const node = h('div', { class: 'divbox' + (String(typeof a === 'number' ? cifra(a) : a).length > 5 ? ' largo' : ''), role: 'group', 'aria-label': q.show },
       h('span', { class: 'dvd', 'aria-hidden': 'true' }, typeof a === 'number' ? cifra(a) : a), h('span', { class: 'dvs', 'aria-hidden': 'true' }, String(b)),
       h('div', { class: 'rst' }, ...(rest.length ? [h('small', {}, 'resto'), h('div', { class: 'cells' }, ...rest.map(x => x.el))] : [])),
       h('div', { class: 'quo' }, h('div', { class: 'cells' }, ...quo.map(x => x.el)), h('small', {}, 'cociente')));
