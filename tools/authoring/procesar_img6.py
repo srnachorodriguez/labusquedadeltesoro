@@ -37,8 +37,10 @@ def recorta(img, centro=False, n='', dentro=None):
     bg = np.isin(lab, list(fuera))
     if n in ABIERTOS: bg = ndi.binary_dilation(bg, iterations=9) & blanco
     if n in HUECOS:
-        puro, k = ndi.label((mn > 249) & ~bg); idx = range(1, k + 1)
-        for i in 1 + np.where(ndi.sum(puro > 0, puro, idx) > 50)[0]:
+        alto = np.arange(H)[:, None] < .36 * H; puro = (mn > np.where(alto, 244, 249)) & ~bg # junto al pelo quedan rendijas finas
+        if n != 'nave': puro[round(.17 * H):round(.335 * H), round(.42 * W):round(.58 * W)] = False # los dientes y los ojos no son huecos
+        puro, k = ndi.label(puro); idx = range(1, k + 1); area = ndi.sum(puro > 0, puro, idx); y = ndi.mean(np.broadcast_to(alto, puro.shape), puro, idx)
+        for i in 1 + np.where(area > np.where(y > .5, 12, 50))[0]:
             bg |= ndi.binary_dilation(puro == i, iterations=2) & (mn > 228)
     cerca = ndi.binary_dilation(bg, iterations=3) & ~bg
     alpha = np.where(bg, 0., 1.)
@@ -70,13 +72,13 @@ def cara(body):
     return lienzo.crop((x0 + side, y0 + side, x0 + 2 * side, y0 + 2 * side)).resize((256, 256), Image.LANCZOS)
 
 # Hombro libre de cada personaje (el del brazo que no saluda), en fracción de su dibujo recortado
-# Se retocan al ver los dibujos; mientras, vale el mismo sitio para todos.
+# Se retocan al ver los dibujos; de momento vale el mismo sitio para todos.
 HOMBRO = dict()
 av = ROOT / 'cursos/6/content/avatar.json'; avatar = json.loads(av.read_text(encoding='utf-8'))
 for p in avatar['pirates']:
     if im := abre(p['id']):
         body = ajusta(recorta(im, n=p['id']), 440); guarda(body, f"personajes/{p['id']}.webp"); guarda(cara(body), f"personajes/{p['id']}-cara.webp")
-        fx, fy = HOMBRO.get(p['id'], (.82, .43)); p.update(size=list(body.size), shoulder=[round(440 * fx), round(body.height * fy)])
+        fx, fy = HOMBRO.get(p['id'], (.89, .36)); p.update(size=list(body.size), shoulder=[round(440 * fx), round(body.height * fy)])
 for n in 'tic trici mamu luba oca vinci cuco dodo bit'.split():
     if im := abre(n): guarda(ajusta(recorta(im, n=n), 520), f'mascots/{n}.webp')
 for n in ('pteranodon', 'reloj'):
@@ -89,8 +91,8 @@ for n in 'lengua mates ciencias sociedad ingles'.split():
 # La nave lleva dentro al personaje que elige el niño: una imagen por personaje. Va delante del asiento y detrás del costado.
 # BORDE: la línea del costado por delante del asiento, de izquierda a derecha, en fracción del original; de ahí para abajo, la nave tapa al personaje.
 # ALTO_P: alto del personaje entero; ASOMA: qué parte de él se ve por encima del borde; BASE: hasta dónde llega lo que se ve; EJE: el centro del asiento.
-BORDE = [(.2, .6), (.8, .6)]
-ALTO_P, ASOMA, BASE, EJE = .72, .56, .66, .5
+BORDE = [(0.347, 0.562), (0.358, 0.592), (0.375, 0.612), (0.400, 0.624), (0.439, 0.629), (0.488, 0.634), (0.537, 0.635), (0.563, 0.634), (0.580, 0.625), (0.591, 0.609), (0.605, 0.583), (0.619, 0.563)]
+ALTO_P, ASOMA, BASE, EJE = .74, .56, .66, .47
 CENTRO = dict()
 if im := abre('nave'):
     d = recorta(im, n='nave'); W, H = d.size

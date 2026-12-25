@@ -45,91 +45,91 @@
   "map": {
     "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; hit = zona táctil propia, si la general no cubre el dibujo (x, y desde el centro, ancho y alto); dock = desplazamiento del punto donde se para la nave, o \"cartel\" para que se pose encima de su cartel. labelScale y shipWidth ajustan el tamaño del cartel y dla nave. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 6º la nave vuela libre: no hay rejilla.",
     "ship": "img/map/nave-{personaje}.webp",
-    "shipRatio": 0.729,
+    "shipRatio": 0.877,
     "layouts": {
       "vertical": {
         "image": "img/map/mapa-vertical.webp",
         "w": 1530,
         "h": 2720,
         "labelScale": 1.1,
-        "shipWidth": 210,
+        "shipWidth": 240,
         "islands": {
           "lengua": {
-            "x": 390,
-            "y": 600,
+            "x": 350,
+            "y": 590,
             "s": 1.05,
             "label": [
               0,
-              250
+              200
             ],
             "dock": [
-              -210,
-              170
+              410,
+              135
             ]
           },
           "mates": {
-            "x": 1150,
-            "y": 640,
+            "x": 1165,
+            "y": 520,
             "s": 1.05,
             "label": [
               0,
-              250
+              180
             ],
             "dock": [
-              -210,
-              170
+              70,
+              475
             ]
           },
           "tesoro": {
-            "x": 765,
-            "y": 1240,
+            "x": 760,
+            "y": 1080,
             "s": 1.05,
             "label": [
               0,
-              250
+              215
             ],
             "dock": [
-              -210,
-              170
+              -400,
+              20
             ]
           },
           "ciencias": {
-            "x": 330,
-            "y": 1560,
+            "x": 340,
+            "y": 1570,
             "s": 1.05,
             "label": [
               0,
-              250
+              225
             ],
             "dock": [
-              -210,
-              170
+              400,
+              190
             ]
           },
           "sociedad": {
-            "x": 1200,
-            "y": 1700,
+            "x": 1185,
+            "y": 1440,
             "s": 1.05,
             "label": [
               0,
-              250
+              215
             ],
             "dock": [
-              -210,
-              170
+              -385,
+              120
             ]
           },
           "ingles": {
-            "x": 1090,
-            "y": 2260,
+            "x": 1145,
+            "y": 2130,
             "s": 1.05,
             "label": [
               0,
-              250
+              260
             ],
             "dock": [
-              -210,
-              170
+              -455,
+              140
             ]
           }
         }
@@ -139,84 +139,84 @@
         "w": 2720,
         "h": 1530,
         "labelScale": 1.05,
-        "shipWidth": 210,
+        "shipWidth": 240,
         "islands": {
           "lengua": {
-            "x": 560,
-            "y": 440,
+            "x": 700,
+            "y": 480,
             "s": 1,
             "label": [
               0,
-              220
+              170
             ],
             "dock": [
-              -230,
-              140
+              -312,
+              160
             ]
           },
           "mates": {
-            "x": 2120,
-            "y": 430,
+            "x": 1970,
+            "y": 450,
             "s": 1,
             "label": [
               0,
-              220
+              160
             ],
             "dock": [
-              -230,
-              140
+              -320,
+              130
             ]
           },
           "tesoro": {
-            "x": 1360,
-            "y": 760,
+            "x": 1340,
+            "y": 800,
             "s": 1,
             "label": [
               0,
-              220
+              215
             ],
             "dock": [
-              -230,
-              140
+              -410,
+              180
             ]
           },
           "ciencias": {
-            "x": 420,
-            "y": 1050,
+            "x": 510,
+            "y": 1080,
             "s": 1,
             "label": [
               0,
-              220
+              180
             ],
             "dock": [
-              -230,
+              440,
               140
             ]
           },
           "sociedad": {
-            "x": 1980,
-            "y": 900,
+            "x": 2330,
+            "y": 780,
             "s": 1,
             "label": [
               0,
-              220
+              180
             ],
             "dock": [
-              -230,
-              140
+              10,
+              465
             ]
           },
           "ingles": {
-            "x": 2300,
-            "y": 1220,
+            "x": 1910,
+            "y": 1190,
             "s": 1,
             "label": [
               0,
-              220
+              140
             ],
             "dock": [
-              -230,
-              140
+              -360,
+              80
             ]
           }
         }

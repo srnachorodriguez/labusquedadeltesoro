@@ -102,7 +102,7 @@ Lo suyo está en `cursos/5/` y su web en `docs/jugar5/`. Se prueba con `npm run 
 
 ### 6º · El tesoro milenario (viaje en el tiempo)
 
-Lo suyo está en `cursos/6/` y su web en `docs/jugar6/`. Se prueba con `npm run serve6` y se compila con `tools\compilar-todo.ps1 -Cursos 6`. La nave vuela libre: no hay carretera ni trazado que calcular. Las preguntas salen de `tools/authoring/build_*6.py`, los dibujos de `dibujos6.py` y los ejercicios que cambian en cada partida de `www/js/generators6.js`. Las imágenes se preparan con `tools/authoring/procesar_img6.py`. **Las imágenes que hay ahora son provisionales**: no se publica hasta poner las definitivas.
+Lo suyo está en `cursos/6/` y su web en `docs/jugar6/`. Se prueba con `npm run serve6` y se compila con `tools\compilar-todo.ps1 -Cursos 6`. La nave vuela libre: no hay carretera ni trazado que calcular. Las preguntas salen de `tools/authoring/build_*6.py`, los dibujos de `dibujos6.py` y los ejercicios que cambian en cada partida de `www/js/generators6.js`. Las imágenes se preparan con `tools/authoring/procesar_img6.py`.
 
 ## Probar en el ordenador
 

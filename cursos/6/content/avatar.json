@@ -12,11 +12,11 @@
       "face": "img/personajes/carmen-cara.webp",
       "size": [
         440,
-        732
+        980
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        353
       ]
     },
     {
@@ -25,11 +25,11 @@
       "face": "img/personajes/izan-cara.webp",
       "size": [
         440,
-        732
+        993
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        357
       ]
     },
     {
@@ -38,11 +38,11 @@
       "face": "img/personajes/yasmin-cara.webp",
       "size": [
         440,
-        732
+        947
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        341
       ]
     },
     {
@@ -51,11 +51,11 @@
       "face": "img/personajes/diego-cara.webp",
       "size": [
         440,
-        732
+        981
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        353
       ]
     },
     {
@@ -64,11 +64,11 @@
       "face": "img/personajes/rocio-cara.webp",
       "size": [
         440,
-        732
+        948
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        341
       ]
     },
     {
@@ -77,11 +77,11 @@
       "face": "img/personajes/bruno-cara.webp",
       "size": [
         440,
-        732
+        990
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        356
       ]
     },
     {
@@ -90,11 +90,11 @@
       "face": "img/personajes/amina-cara.webp",
       "size": [
         440,
-        732
+        939
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        338
       ]
     },
     {
@@ -103,11 +103,11 @@
       "face": "img/personajes/hugo-cara.webp",
       "size": [
         440,
-        732
+        988
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        356
       ]
     },
     {
@@ -116,11 +116,11 @@
       "face": "img/personajes/kenji-cara.webp",
       "size": [
         440,
-        732
+        968
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        348
       ]
     },
     {
@@ -129,11 +129,11 @@
       "face": "img/personajes/noa-cara.webp",
       "size": [
         440,
-        732
+        979
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        352
       ]
     },
     {
@@ -142,11 +142,11 @@
       "face": "img/personajes/samuel-cara.webp",
       "size": [
         440,
-        732
+        977
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        352
       ]
     },
     {
@@ -155,11 +155,11 @@
       "face": "img/personajes/alba-cara.webp",
       "size": [
         440,
-        732
+        973
       ],
       "shoulder": [
-        361,
-        315
+        392,
+        350
       ]
     }
   ],
@@ -223,7 +223,7 @@
       },
       "posa": {
         "w": 0.27,
-        "ratio": 1.93,
+        "ratio": 1.173,
         "footX": 0.5,
         "footY": 0.95
       }
@@ -237,7 +237,7 @@
       },
       "posa": {
         "w": 0.27,
-        "ratio": 1.907,
+        "ratio": 1.157,
         "footX": 0.5,
         "footY": 0.95
       }
