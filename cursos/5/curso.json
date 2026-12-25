@@ -10,12 +10,12 @@
   "color": "#b5532b",
   "web": "jugar5",
   "apk": "la-busqueda-del-tesoro-5.apk",
-  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/quinto-1.0.0/la-busqueda-del-tesoro-5.apk",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/quinto-1.1.0/la-busqueda-del-tesoro-5.apk",
   "cache": "tesoro5-",
   "vozPropia": true,
   "version": {
     "codigo": 1,
-    "nombre": "1.0.0"
+    "nombre": "1.1.0"
   },
   "pagina": {
     "archivo": "quinto.html",
