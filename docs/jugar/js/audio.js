@@ -85,6 +85,7 @@ async function speakOne(text, lang, myToken) {
 
 /** Lee una o varias partes: speak('Hola') o speak([['¿Qué es?', 'es'], ['dog', 'en']]) */
 export async function speak(parts, lang = 'es', force = false) {
+  if (T.sinVoz) return;
   if (!save.settings.voice && !force) return;
   stop();
   const my = ++token;
@@ -261,13 +262,13 @@ function pluck(c, f, t, vol) {
     o.connect(g); g.connect(lute); o.start(t); o.stop(t + len + 0.05);
   }
 }
-function trino(c, t) {
+function trino(c, t, salida = lute) {
   const n = 2 + Math.floor(Math.random() * 3), base = 2100 + Math.random() * 500;
   for (let i = 0; i < n; i++) {
     const o = c.createOscillator(), g = c.createGain(), s = t + i * .16;
     o.frequency.setValueAtTime(base, s); o.frequency.exponentialRampToValueAtTime(base * 1.25, s + .08);
     g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(.006, s + .02); g.gain.exponentialRampToValueAtTime(.0001, s + .12);
-    o.connect(g); g.connect(lute); o.start(s); o.stop(s + .15);
+    o.connect(g); g.connect(salida); o.start(s); o.stop(s + .15);
   }
 }
 function laud(c) {
@@ -275,6 +276,71 @@ function laud(c) {
   [0, 2, 3, 4, 3, 2, 1, 2].forEach((k, i) => { if (i && Math.random() < .15) return; pluck(c, ch[k], t + i * paso, i ? .034 : .05); });
   if (Math.random() < .3) trino(c, t + 1 + Math.random() * 2);
   return 8 * paso;
+}
+
+// ---------- Música «bosque»: kalimba con brisa y pájaros (generada, sin archivos) ----------
+// Notas sueltas de la escala pentatónica de sol sobre un bajo muy suave; la brisa sube y baja despacio.
+const KALIMBA = [392, 440, 493.9, 587.3, 659.3, 784], BAJO = [98, 82.4, 130.8, 146.8];
+let forest = null, bosqueI = 0;
+function forestBus(c) {
+  const input = c.createGain(), delay = c.createDelay(1), fb = c.createGain(), wet = c.createGain();
+  delay.delayTime.value = .36; fb.gain.value = .3; wet.gain.value = .35;
+  input.connect(musicGain); input.connect(delay); delay.connect(fb); fb.connect(delay); delay.connect(wet); wet.connect(musicGain);
+  const n = c.createBufferSource(); n.buffer = noiseBuffer(c, 8); n.loop = true;
+  const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 700;
+  const g = c.createGain(); g.gain.value = .03;
+  const lfo = c.createOscillator(), lg = c.createGain(); lfo.frequency.value = .07; lg.gain.value = .015;
+  lfo.connect(lg); lg.connect(g.gain); n.connect(lp); lp.connect(g); g.connect(musicGain); n.start(); lfo.start();
+  return input;
+}
+function kalimba(c) {
+  const t = c.currentTime + .1, paso = .6, toca = (f, s, vol, len, tipo = 'sine') => {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = tipo; o.frequency.value = f;
+    g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(vol, s + .01); g.gain.exponentialRampToValueAtTime(.0001, s + len);
+    o.connect(g); g.connect(forest); o.start(s); o.stop(s + len + .05);
+  };
+  toca(BAJO[bosqueI++ % BAJO.length] * 2, t, .035, 4, 'triangle');
+  let k = Math.floor(Math.random() * KALIMBA.length);
+  for (let i = 0; i < 8; i++) {
+    if (Math.random() < .35) continue;
+    k = Math.max(0, Math.min(KALIMBA.length - 1, k + Math.floor(Math.random() * 5) - 2)); // melodía a pasos cortos
+    toca(KALIMBA[k], t + i * paso, .04, 1.8); toca(KALIMBA[k] * 3, t + i * paso, .006, .35);
+  }
+  if (Math.random() < .35) trino(c, t + 1 + Math.random() * 3, forest);
+  return 8 * paso;
+}
+
+// ---------- Música «egipto»: laúd árabe, flauta de caña y pandero muy suave (generada, sin archivos) ----------
+// Escala oriental de re (re, mi bemol, fa sostenido, sol, la, si bemol, do) sobre un bajo fijo de re y la, que casa con todas las notas largas.
+const HIYAZ = [293.7, 311.1, 370, 392, 440, 466.2, 523.3, 587.3];
+// Frases del laúd: grados de la escala, uno por medio pulso (-1, silencio). Todas acaban en re o en la.
+const FRASES = [[0, -1, 1, 2, 3, -1, 2, 1, 0, -1, -1, -1], [4, -1, 5, 4, 3, 2, 3, -1, 4, -1, -1, -1], [7, -1, 6, 5, 4, -1, 3, 2, 3, 1, 0, -1], [0, 2, 3, -1, 4, -1, 3, 2, 1, -1, 0, -1], [4, 3, 2, -1, 3, 2, 1, -1, 0, -1, -1, -1]];
+let oud = null, fraseI = 0;
+function egipto(c) {
+  const t = c.currentTime + .1, paso = .36, fr = FRASES[fraseI++ % FRASES.length];
+  const toca = (f, s, vol, len, tipo = 'triangle') => {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = tipo; o.frequency.value = f;
+    g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(vol, s + .012); g.gain.exponentialRampToValueAtTime(.0001, s + len);
+    o.connect(g); g.connect(oud); o.start(s); o.stop(s + len + .05);
+  };
+  toca(146.8, t, .045, 3.6); toca(220, t + 6 * paso, .03, 3);
+  fr.forEach((k, i) => { if (k < 0) return; toca(HIYAZ[k], t + i * paso, .034, 1.6); toca(HIYAZ[k] * 2, t + i * paso, .009, .8, 'sine'); });
+  // pandero: un golpe grave y dos flojos
+  [[0, .05], [6, .035], [9, .022]].forEach(([i, v]) => {
+    const o = c.createOscillator(), g = c.createGain(), s = t + i * paso;
+    o.frequency.setValueAtTime(120, s); o.frequency.exponentialRampToValueAtTime(62, s + .12);
+    g.gain.setValueAtTime(v, s); g.gain.exponentialRampToValueAtTime(.0001, s + .3); o.connect(g); g.connect(musicGain); o.start(s); o.stop(s + .32);
+  });
+  // flauta: una nota larga de vez en cuando, con un vibrato muy leve
+  if (fraseI % 3 === 0) {
+    const o = c.createOscillator(), g = c.createGain(), v = c.createOscillator(), vg = c.createGain(), s = t + 7 * paso;
+    o.type = 'sine'; o.frequency.value = fraseI % 2 ? 587.3 : 440; v.frequency.value = 4.6; vg.gain.value = 3; v.connect(vg); vg.connect(o.frequency);
+    g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(.018, s + .7); g.gain.linearRampToValueAtTime(0, s + 2.6);
+    o.connect(g); g.connect(oud); o.start(s); v.start(s); o.stop(s + 2.7); v.stop(s + 2.7);
+  }
+  return (12 + (fraseI % 2 ? 2 : 0)) * paso;
 }
 
 // Músicas disponibles: la ficha de cada curso (tema-curso.js › musica) elige una. Para añadir otra, ponla aquí.
@@ -302,6 +368,16 @@ export const MUSICAS = {
       lute.connect(lp); lp.connect(musicGain); lp.connect(d); d.connect(fb); fb.connect(d); d.connect(wet); wet.connect(musicGain);
     }
     const loop = () => { musicTimer = setTimeout(loop, laud(c) * 1000); };
+    loop();
+  },
+  bosque(c) {
+    if (!forest) forest = forestBus(c);
+    const loop = () => { musicTimer = setTimeout(loop, kalimba(c) * 1000); };
+    loop();
+  },
+  egipto(c) {
+    if (!oud) oud = forestBus(c); // el mismo eco suave y la misma brisa que el bosque
+    const loop = () => { musicTimer = setTimeout(loop, egipto(c) * 1000); };
     loop();
   }
 };

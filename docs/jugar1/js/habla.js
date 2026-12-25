@@ -59,9 +59,10 @@ function opcion(q, t, nombres) {
   if (q.mudo || String(t).startsWith('<svg')) return [];
   if (q.ol) return tieneLetras(t) ? [[t, q.ol]] : [];
   if (enIngles(q).has(t)) return [[t, 'en']];
-  const nombre = nombres[t] || (q.gen && NOMBRES[t]);
+  const propio = o => (Object.prototype.hasOwnProperty.call(o, t) ? o[t] : null);   // «constructor» es una palabra de 5º y también algo que todo objeto trae de serie
+  const nombre = propio(nombres) || (q.gen && propio(NOMBRES));
   if (nombre) return [[nombre, 'es']];
-  if (OPCIONES[t]) return [[OPCIONES[t], 'es']];
+  if (propio(OPCIONES)) return [[OPCIONES[t], 'es']];
   if (/^\d+( €)?$/.test(t)) return trozos(t);
   return tieneLetras(t) ? [[t, 'es']] : [];
 }

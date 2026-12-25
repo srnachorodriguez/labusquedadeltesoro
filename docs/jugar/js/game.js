@@ -37,7 +37,7 @@ export function playLevel(screen, level, nav) {
   const readBtn = level.reading ? h('button', { class: 'ghost round', 'aria-label': 'Volver a leer el texto', svg: ICON.scroll, on: { click: () => showReading(true) } }) : null;
   const bar = h('div', { class: 'bar' },
     h('button', { class: 'ghost round backbtn', 'aria-label': `Volver ${T.toThePlace}`, svg: ICON.back, on: { click: () => { stop(); nav.island(isl.id); } } }),
-    h('span', { class: 'ttl' }, `${level.emoji || ''} ${level.title}`), readBtn, voiceBtn, S.dots);
+    h('span', { class: 'ttl' }, `${level.emoji || ''} ${level.title}`), readBtn, T.sinVoz ? null : voiceBtn, S.dots);
   S.card = h('div', { class: 'card qcard', 'aria-live': 'polite' });
   S.bubble = h('div', { class: 'bubble' }, phrase('start'));
   S.mascot = h('div', { class: 'mascot', svg: mascotSvg() });
@@ -453,7 +453,7 @@ const RENDER = {
   division(q) {
     const { a, b, c, r } = q.div;
     const quo = boxes(c, 'cociente, '), rest = r == null ? [] : boxes(r, 'resto, ');
-    const node = h('div', { class: 'divbox', role: 'group', 'aria-label': q.show },
+    const node = h('div', { class: 'divbox' + (String(typeof a === 'number' ? cifra(a) : a).length > 5 ? ' largo' : ''), role: 'group', 'aria-label': q.show },
       h('span', { class: 'dvd', 'aria-hidden': 'true' }, typeof a === 'number' ? cifra(a) : a), h('span', { class: 'dvs', 'aria-hidden': 'true' }, String(b)),
       h('div', { class: 'rst' }, ...(rest.length ? [h('small', {}, 'resto'), h('div', { class: 'cells' }, ...rest.map(x => x.el))] : [])),
       h('div', { class: 'quo' }, h('div', { class: 'cells' }, ...quo.map(x => x.el)), h('small', {}, 'cociente')));

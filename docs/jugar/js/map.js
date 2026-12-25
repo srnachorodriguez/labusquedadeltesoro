@@ -28,7 +28,7 @@ function shipMarkup() {
     <image href="${esc(shipImg())}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
 }
 
-let labels = [];
+let labels = [], movido = {}; // movido: lo que fitLabels ha corrido cada cartel
 let svgEl, shipEl, shipPos = null, sailing = false, wakeG, layout, onOpenCb, roObs, lastKind;
 
 function pickLayout(box) {
@@ -41,6 +41,8 @@ const center = () => place(TREASURE) || { x: layout.w / 2, y: layout.h / 2, s: 1
 
 function anchor(id) {
   const p = place(id) || center();
+  // dock: 'cartel' → se posa justo encima de su cartel, también cuando fitLabels lo ha corrido para que quepa
+  if (p.dock === 'cartel') { const l = labelPos(p), m = movido[id] || [0, 0]; return { x: l.x + m[0], y: l.y + m[1] - LOCAL.label.h / 2 * (layout.labelScale || 1) - 4 }; }
   if (p.dock) return { x: p.x + p.dock[0], y: p.y + p.dock[1] };
   const c = center();
   const side = id === TREASURE ? 1 : (c.x >= p.x ? 1 : -1);
@@ -83,6 +85,24 @@ function glints(W, H) {
   return out;
 }
 
+// Bosque: pétalos que caen y luciérnagas que se encienden (se mueven en cursos/3/css/curso.css)
+function petals(W, H, sc) {
+  let out = '';
+  for (let i = 0; i < 9; i++) {
+    const x = (i * 397 % 1000) / 1000 * W;
+    out += `<g transform="translate(${x.toFixed(0)} 0)"><g class="petalo" style="--cae:${H}px;animation-delay:${-(i * 3.7) % 16}s"><path transform="scale(${(sc * (1 + i % 3 * .25)).toFixed(2)})" d="M0 -12Q12 -4 0 12Q-12 -4 0 -12Z"/></g></g>`;
+  }
+  return out;
+}
+function fireflies(W, H) {
+  let out = '';
+  for (let i = 0; i < 16; i++) {
+    const x = (i * 397 % 1000) / 1000 * W, y = (i * 613 % 1000) / 1000 * H;
+    out += `<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><g class="luci" style="animation-delay:${-(i * .83) % 5}s"><circle r="26" fill="url(#mglow)"/><circle r="6" fill="#fffbe0"/></g></g>`;
+  }
+  return out;
+}
+
 // Ambientes del mapa: la ficha de cada curso (tema-curso.js › escena) elige uno. Para un curso con otro ambiente, añádelo aquí.
 //   fondo: color mientras carga el dibujo · sombra: bajo el transporte · detras / delante: animaciones bajo las islas y por encima de todo
 //   ruta: camino entre dos paradas cuando el mapa no tiene rejilla de agua
@@ -117,6 +137,27 @@ export const ESCENAS = {
       const alto = Math.min(260, Math.hypot(b.x - a.x, b.y - a.y) * .22); // siempre hacia arriba, como al despegar
       return [a, { x: (a.x + b.x) / 2, y: Math.min(a.y, b.y) + Math.abs(a.y - b.y) / 2 - alto }, b];
     }
+  },
+  // Bosque mágico: el globo flota por encima y su sombra queda en el suelo; sube antes de ir a otro sitio
+  bosque: {
+    fondo: '#cfe9b8',
+    sombra: w => `<ellipse cx="0" cy="${w * .1}" rx="${w * .36}" ry="${w * .07}" fill="#234018" opacity=".24"/>`,
+    detras: (W, H) => `<g class="lucis">${fireflies(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="petalos">${petals(W, H, sc)}</g>
+    <g class="clouds">${cloud(0, H * .03, 1 * sc)}${cloud(1, H * .1, .8 * sc)}</g>`,
+    ruta: (a, b) => {
+      const alto = Math.min(240, Math.hypot(b.x - a.x, b.y - a.y) * .2);
+      return [a, { x: (a.x + b.x) / 2, y: Math.min(a.y, b.y) + Math.abs(a.y - b.y) / 2 - alto }, b];
+    }
+  },
+  // Antiguo Egipto: el coche va por la carretera (rejilla «water» del mapa) y solo da la vuelta cuando el camino cambia de lado de verdad
+  desierto: {
+    fondo: '#f0cf8c', giro: .45,
+    sombra: w => `<ellipse cx="0" cy="-3" rx="${w * .44}" ry="${w * .06}" fill="#6b3d12" opacity=".28"/>`,
+    detras: (W, H) => `<g class="twinkles">${twinkles(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="gulls">${gull(W * .3, H * .1, 1 * sc, 0)}${gull(W * .36, H * .115, .8 * sc, -.4)}${gull(W * .68, H * .07, .9 * sc, -.8)}</g>
+    <g class="clouds">${cloud(0, H * .02, .9 * sc)}${cloud(1, H * .07, .7 * sc)}</g>`,
+    ruta: (a, b) => [a, b]
   }
 };
 const ESC = ESCENAS[T.escena] || ESCENAS.mar;
@@ -172,7 +213,7 @@ export function renderMap(container, onOpen) {
   const { w: W, h: H } = layout;
   const ids = [TREASURE, ...C.islands.map(i => i.id)].filter(place);
   const sc = W / 1200;
-  labels = [];
+  labels = []; movido = {};
   const isles = ids.map(islandGroup).join('');
   const debug = /[?&]mapa\b/.test(location.search);
   const dbg = debug ? ids.map(id => { const a = anchor(id); return `<g opacity=".55" transform="translate(${a.x} ${a.y})">${shipMarkup()}</g><circle cx="${a.x}" cy="${a.y}" r="10" fill="red"/>`; }).join('') : '';
@@ -192,6 +233,7 @@ export function renderMap(container, onOpen) {
     ${dbg}
     <g class="labels">${labels.join('')}</g>
     <g id="ship" pointer-events="none">${shipMarkup()}</g>
+    ${layout.tapa ? `<clipPath id="tapaC"><path d="M${layout.tapa.map(p => p.join(' ')).join('L')}Z"/></clipPath><image href="${esc(layout.image)}" width="${W}" height="${H}" preserveAspectRatio="none" clip-path="url(#tapaC)" pointer-events="none"/>` : ''}
     ${ESC.delante(W, H, sc)}
   </svg>`;
   svgEl = container.querySelector('svg');
@@ -231,12 +273,14 @@ function fitLabels() {
     let dx = 0, dy = 0;
     if (r.top < minY) dy = minY - r.top; else if (r.bottom > maxY) dy = Math.max(maxY - r.bottom, minY - r.top);
     if (r.left < minX) dx = minX - r.left; else if (r.right > maxX) dx = maxX - r.right;
+    movido[g.dataset.id] = [dx / m.a, dy / m.d];
     if (dx || dy) g.setAttribute('transform', `translate(${dx / m.a} ${dy / m.d}) ${g.dataset.tf}`);
   });
+  if (!sailing && place(save.ship)?.dock === 'cartel') { shipPos = anchor(save.ship); placeShip(shipPos.x, shipPos.y, shipDir(save.ship)); }
 }
 
 const shipScale = () => (layout.shipWidth || 200) / 130;
-function shipDir(id) { const p = place(id) || center(); return anchor(id).x >= p.x ? -1 : 1; }
+function shipDir(id) { const p = place(id) || center(); if (p.dock === 'cartel') return 1; return anchor(id).x >= p.x ? -1 : 1; }
 function placeShip(x, y, dir) {
   shipEl.setAttribute('transform', `translate(${x} ${y}) scale(${dir} 1)`);
 }
@@ -252,7 +296,7 @@ function wake(x, y) {
 }
 
 // ---------- Rutas por el mar ----------
-// manifest → map.layouts.*.water: rejilla de casillas donde cabe el casco (la genera tools/map-water.py).
+// manifest → map.layouts.*.water: rejilla de casillas donde cabe el casco (la genera tools/map-water.py) o, si el transporte va por tierra, la carretera (tools/authoring/carretera5.py).
 const waterCache = new WeakMap();
 function water() {
   const w = layout.water;
@@ -354,13 +398,13 @@ function travel(id) {
   const total = path.getTotalLength();
   const dur = Math.min(4200, 900 + total * 1.1 * 1200 / layout.w);
   const t0 = performance.now();
-  let lastW = 0;
+  let lastW = 0, dir = path.getPointAtLength(Math.min(total, 60)).x >= a.x ? 1 : -1;
   const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
   const step = now => {
     const t = Math.min(1, (now - t0) / dur);
     const d = total * ease(t);
     const p = path.getPointAtLength(d), q = path.getPointAtLength(Math.min(total, d + 2));
-    const dir = q.x >= p.x ? 1 : -1;
+    if (Math.abs(q.x - p.x) >= (ESC.giro || 0) * 2) dir = q.x >= p.x ? 1 : -1; // (en una carretera casi vertical no se gira a cada curva)
     placeShip(p.x, p.y, dir);
     if (now - lastW > 60) { wake(p.x - dir * (layout.shipWidth || 200) * .42, p.y); lastW = now; }
     if (t < 1) requestAnimationFrame(step); else setTimeout(finish, 180);
