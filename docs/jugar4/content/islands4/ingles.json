@@ -9,51 +9,45 @@
  "zones": [
   {
    "id": "voc1",
-   "name": "Cráter de los Números y las Fechas",
+   "name": "Cráter de las Fechas",
    "emoji": "📅",
-   "description": "Numbers, months, seasons and dates."
+   "description": "Numbers, months, birthdays and feelings."
+  },
+  {
+   "id": "voc3",
+   "name": "Ciudad de las Estrellas",
+   "emoji": "🏙️",
+   "description": "Places in town, my house and jobs."
+  },
+  {
+   "id": "voc5",
+   "name": "Cocina Espacial",
+   "emoji": "👩‍🍳",
+   "description": "Food, cooking and ordering in a restaurant."
   },
   {
    "id": "voc2",
    "name": "Reloj de la Rutina",
    "emoji": "⏰",
-   "description": "Daily routines and telling the time."
-  },
-  {
-   "id": "voc3",
-   "name": "Ciudad Galáctica",
-   "emoji": "🏙️",
-   "description": "My house, my town and prepositions."
-  },
-  {
-   "id": "voc4",
-   "name": "Estación de las Personas",
-   "emoji": "🧑‍🚀",
-   "description": "Jobs, feelings and describing people."
-  },
-  {
-   "id": "voc5",
-   "name": "Jardín Saludable",
-   "emoji": "🥗",
-   "description": "Healthy food, sports and hobbies."
-  },
-  {
-   "id": "voc6",
-   "name": "Mirador del Cielo",
-   "emoji": "🌦️",
-   "description": "Weather, clothes, the planet and space."
+   "description": "My day, the time and how often."
   },
   {
    "id": "gra",
-   "name": "Taller de Frases",
-   "emoji": "🛠️",
-   "description": "Present simple, there is/are, have got, can and questions."
+   "name": "Laboratorio del Can",
+   "emoji": "💪",
+   "description": "What I can do and what they are doing."
   },
   {
-   "id": "red",
-   "name": "Biblioteca Estelar",
-   "emoji": "📚",
-   "description": "Short stories in English."
+   "id": "voc4",
+   "name": "Bazar de las Cosas",
+   "emoji": "🎒",
+   "description": "My things, people and shopping."
+  },
+  {
+   "id": "voc6",
+   "name": "Playa Lunar",
+   "emoji": "🏖️",
+   "description": "Summer, the weather and our planet."
   }
  ],
  "levels": [
@@ -351,7 +345,9 @@
      "sayAfter": "Fifty plus fifty is one hundred.",
      "sayLang": "en"
     }
-   ]
+   ],
+   "piece": "tetera-cosmica",
+   "tras": ""
   },
   {
    "id": "i4-cal-1",
@@ -827,7 +823,9 @@
      ],
      "e": "Months son los meses y seasons son las estaciones."
     }
-   ]
+   ],
+   "piece": "anillo-saturno",
+   "tras": "i4-num-1"
   },
   {
    "id": "i4-cal-2",
@@ -1092,292 +1090,362 @@
      "sayLang": "en",
      "e": "1st se lee «first», que significa primero. Luego vienen second (2nd) y third (3rd)."
     }
-   ]
+   ],
+   "piece": "campana-big-ben",
+   "tras": "i4-cal-1"
   },
   {
-   "id": "i4-dia-1",
-   "zone": "voc2",
-   "title": "My daily routine",
-   "emoji": "⏰",
+   "id": "i4-gen-2",
+   "zone": "voc1",
+   "title": "Feelings",
+   "emoji": "😊",
    "count": 10,
    "reading": {
     "kind": "ficha",
-    "title": "My daily routine",
+    "title": "Feelings",
     "emoji": "📘",
-    "text": "La rutina diaria: get up (levantarse), have breakfast (desayunar), brush my teeth (lavarme los dientes), go to school (ir al colegio), have lunch (comer), do my homework (hacer los deberes), have a shower (ducharme), go to bed (acostarme).\nI get up at 8 o'clock = Me levanto a las 8."
+    "text": "Las emociones: happy (feliz), sad (triste), angry (enfadado), scared (asustado), tired (cansado), hungry (hambriento), thirsty (sediento), bored (aburrido), excited (emocionado), surprised (sorprendido).\nHow are you? — I'm tired."
    },
    "items": [
     {
      "q": "Escucha y elige",
-     "en": "get up",
+     "en": "happy",
      "listen": true,
-     "a": "🛏️",
+     "a": "😊",
      "o": [
-      "🌙",
-      "🥣"
+      "😢",
+      "😴"
      ],
-     "e": "get up = levantarse 🛏️"
+     "e": "happy = feliz 😊"
     },
     {
      "q": "¿Qué significa?",
-     "en": "get up",
-     "show": "get up",
-     "a": "levantarse",
+     "en": "happy",
+     "show": "happy",
+     "a": "feliz",
      "o": [
-      "acostarme",
-      "desayunar"
+      "triste",
+      "cansado"
      ],
-     "e": "get up significa «levantarse»."
+     "e": "happy significa «feliz»."
     },
     {
-     "q": "¿Cómo se dice «levantarse» en inglés?",
-     "a": "get up",
+     "q": "¿Cómo se dice «feliz» en inglés?",
+     "a": "happy",
      "o": [
-      "go to bed",
-      "have breakfast"
+      "sad",
+      "tired"
      ],
-     "e": "«levantarse» en inglés es «get up».",
-     "sayAfter": "get up",
+     "e": "«feliz» en inglés es «happy».",
+     "sayAfter": "happy",
      "sayLang": "en",
-     "pic": "🛏️"
+     "pic": "😊"
     },
     {
      "q": "Escucha y elige",
-     "en": "have breakfast",
+     "en": "sad",
      "listen": true,
-     "a": "🥣",
+     "a": "😢",
      "o": [
-      "🚿",
-      "📓"
+      "😠",
+      "😴"
      ],
-     "e": "have breakfast = desayunar 🥣"
+     "e": "sad = triste 😢"
     },
     {
      "q": "¿Qué significa?",
-     "en": "have breakfast",
-     "show": "have breakfast",
-     "a": "desayunar",
+     "en": "sad",
+     "show": "sad",
+     "a": "triste",
      "o": [
-      "ducharme",
-      "hacer los deberes"
+      "enfadado",
+      "cansado"
      ],
-     "e": "have breakfast significa «desayunar»."
+     "e": "sad significa «triste»."
     },
     {
-     "q": "¿Cómo se dice «desayunar» en inglés?",
-     "a": "have breakfast",
+     "q": "¿Cómo se dice «triste» en inglés?",
+     "a": "sad",
      "o": [
-      "have a shower",
-      "do my homework"
+      "angry",
+      "tired"
      ],
-     "e": "«desayunar» en inglés es «have breakfast».",
-     "sayAfter": "have breakfast",
+     "e": "«triste» en inglés es «sad».",
+     "sayAfter": "sad",
      "sayLang": "en",
-     "pic": "🥣"
+     "pic": "😢"
     },
     {
      "q": "Escucha y elige",
-     "en": "brush my teeth",
+     "en": "angry",
      "listen": true,
-     "a": "🦷",
+     "a": "😠",
      "o": [
-      "🍽️",
-      "🛏️"
+      "😊",
+      "😱"
      ],
-     "e": "brush my teeth = lavarme los dientes 🦷"
+     "e": "angry = enfadado 😠"
     },
     {
      "q": "¿Qué significa?",
-     "en": "brush my teeth",
-     "show": "brush my teeth",
-     "a": "lavarme los dientes",
+     "en": "angry",
+     "show": "angry",
+     "a": "enfadado",
      "o": [
-      "comer",
-      "levantarse"
+      "feliz",
+      "asustado"
      ],
-     "e": "brush my teeth significa «lavarme los dientes»."
+     "e": "angry significa «enfadado»."
     },
     {
-     "q": "¿Cómo se dice «lavarme los dientes» en inglés?",
-     "a": "brush my teeth",
+     "q": "¿Cómo se dice «enfadado» en inglés?",
+     "a": "angry",
      "o": [
-      "have lunch",
-      "get up"
+      "happy",
+      "scared"
      ],
-     "e": "«lavarme los dientes» en inglés es «brush my teeth».",
-     "sayAfter": "brush my teeth",
+     "e": "«enfadado» en inglés es «angry».",
+     "sayAfter": "angry",
      "sayLang": "en",
-     "pic": "🦷"
+     "pic": "😠"
     },
     {
      "q": "Escucha y elige",
-     "en": "go to school",
+     "en": "scared",
      "listen": true,
-     "a": "🏫",
+     "a": "😱",
      "o": [
-      "🥣",
-      "🌙"
+      "😢",
+      "😠"
      ],
-     "e": "go to school = ir al colegio 🏫"
+     "e": "scared = asustado 😱"
     },
     {
      "q": "¿Qué significa?",
-     "en": "go to school",
-     "show": "go to school",
-     "a": "ir al colegio",
+     "en": "scared",
+     "show": "scared",
+     "a": "asustado",
      "o": [
-      "desayunar",
-      "acostarme"
+      "triste",
+      "enfadado"
      ],
-     "e": "go to school significa «ir al colegio»."
+     "e": "scared significa «asustado»."
     },
     {
-     "q": "¿Cómo se dice «ir al colegio» en inglés?",
-     "a": "go to school",
+     "q": "¿Cómo se dice «asustado» en inglés?",
+     "a": "scared",
      "o": [
-      "have breakfast",
-      "go to bed"
+      "sad",
+      "angry"
      ],
-     "e": "«ir al colegio» en inglés es «go to school».",
-     "sayAfter": "go to school",
+     "e": "«asustado» en inglés es «scared».",
+     "sayAfter": "scared",
      "sayLang": "en",
-     "pic": "🏫"
+     "pic": "😱"
     },
     {
      "q": "Escucha y elige",
-     "en": "have lunch",
+     "en": "tired",
      "listen": true,
-     "a": "🍽️",
+     "a": "😴",
      "o": [
-      "🚿",
-      "🌙"
+      "😮",
+      "😢"
      ],
-     "e": "have lunch = comer 🍽️"
+     "e": "tired = cansado 😴"
     },
     {
      "q": "¿Qué significa?",
-     "en": "have lunch",
-     "show": "have lunch",
-     "a": "comer",
+     "en": "tired",
+     "show": "tired",
+     "a": "cansado",
      "o": [
-      "ducharme",
-      "acostarme"
+      "sorprendido",
+      "triste"
      ],
-     "e": "have lunch significa «comer»."
+     "e": "tired significa «cansado»."
     },
     {
-     "q": "¿Cómo se dice «comer» en inglés?",
-     "a": "have lunch",
+     "q": "¿Cómo se dice «cansado» en inglés?",
+     "a": "tired",
      "o": [
-      "have a shower",
-      "go to bed"
+      "surprised",
+      "sad"
      ],
-     "e": "«comer» en inglés es «have lunch».",
-     "sayAfter": "have lunch",
+     "e": "«cansado» en inglés es «tired».",
+     "sayAfter": "tired",
      "sayLang": "en",
-     "pic": "🍽️"
+     "pic": "😴"
     },
     {
      "q": "Escucha y elige",
-     "en": "do my homework",
+     "en": "hungry",
      "listen": true,
-     "a": "📓",
+     "a": "🤤",
      "o": [
-      "🌙",
-      "🛏️"
+      "😠",
+      "🥱"
      ],
-     "e": "do my homework = hacer los deberes 📓"
+     "e": "hungry = hambriento 🤤"
     },
     {
      "q": "¿Qué significa?",
-     "en": "do my homework",
-     "show": "do my homework",
-     "a": "hacer los deberes",
+     "en": "hungry",
+     "show": "hungry",
+     "a": "hambriento",
      "o": [
-      "acostarme",
-      "levantarse"
+      "enfadado",
+      "aburrido"
      ],
-     "e": "do my homework significa «hacer los deberes»."
+     "e": "hungry significa «hambriento»."
     },
     {
-     "q": "¿Cómo se dice «hacer los deberes» en inglés?",
-     "a": "do my homework",
+     "q": "¿Cómo se dice «hambriento» en inglés?",
+     "a": "hungry",
      "o": [
-      "go to bed",
-      "get up"
+      "angry",
+      "bored"
      ],
-     "e": "«hacer los deberes» en inglés es «do my homework».",
-     "sayAfter": "do my homework",
+     "e": "«hambriento» en inglés es «hungry».",
+     "sayAfter": "hungry",
      "sayLang": "en",
-     "pic": "📓"
+     "pic": "🤤"
     },
     {
      "q": "Escucha y elige",
-     "en": "have a shower",
+     "en": "thirsty",
      "listen": true,
-     "a": "🚿",
+     "a": "🥤",
      "o": [
-      "🍽️",
-      "📓"
+      "😴",
+      "🥱"
      ],
-     "e": "have a shower = ducharme 🚿"
+     "e": "thirsty = sediento 🥤"
     },
     {
      "q": "¿Qué significa?",
-     "en": "have a shower",
-     "show": "have a shower",
-     "a": "ducharme",
+     "en": "thirsty",
+     "show": "thirsty",
+     "a": "sediento",
      "o": [
-      "comer",
-      "hacer los deberes"
+      "cansado",
+      "aburrido"
      ],
-     "e": "have a shower significa «ducharme»."
+     "e": "thirsty significa «sediento»."
     },
     {
-     "q": "¿Cómo se dice «ducharme» en inglés?",
-     "a": "have a shower",
+     "q": "¿Cómo se dice «sediento» en inglés?",
+     "a": "thirsty",
      "o": [
-      "have lunch",
-      "do my homework"
+      "tired",
+      "bored"
      ],
-     "e": "«ducharme» en inglés es «have a shower».",
-     "sayAfter": "have a shower",
+     "e": "«sediento» en inglés es «thirsty».",
+     "sayAfter": "thirsty",
      "sayLang": "en",
-     "pic": "🚿"
+     "pic": "🥤"
     },
     {
      "q": "Escucha y elige",
-     "en": "go to bed",
+     "en": "bored",
      "listen": true,
-     "a": "🌙",
+     "a": "🥱",
      "o": [
-      "🦷",
-      "📓"
+      "🤤",
+      "😱"
      ],
-     "e": "go to bed = acostarme 🌙"
+     "e": "bored = aburrido 🥱"
     },
     {
      "q": "¿Qué significa?",
-     "en": "go to bed",
-     "show": "go to bed",
-     "a": "acostarme",
+     "en": "bored",
+     "show": "bored",
+     "a": "aburrido",
      "o": [
-      "lavarme los dientes",
-      "hacer los deberes"
+      "hambriento",
+      "asustado"
      ],
-     "e": "go to bed significa «acostarme»."
+     "e": "bored significa «aburrido»."
     },
     {
-     "q": "¿Cómo se dice «acostarme» en inglés?",
-     "a": "go to bed",
+     "q": "¿Cómo se dice «aburrido» en inglés?",
+     "a": "bored",
      "o": [
-      "brush my teeth",
-      "do my homework"
+      "hungry",
+      "scared"
      ],
-     "e": "«acostarme» en inglés es «go to bed».",
-     "sayAfter": "go to bed",
+     "e": "«aburrido» en inglés es «bored».",
+     "sayAfter": "bored",
      "sayLang": "en",
-     "pic": "🌙"
+     "pic": "🥱"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "excited",
+     "listen": true,
+     "a": "🤩",
+     "o": [
+      "😴",
+      "😠"
+     ],
+     "e": "excited = emocionado 🤩"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "excited",
+     "show": "excited",
+     "a": "emocionado",
+     "o": [
+      "cansado",
+      "enfadado"
+     ],
+     "e": "excited significa «emocionado»."
+    },
+    {
+     "q": "¿Cómo se dice «emocionado» en inglés?",
+     "a": "excited",
+     "o": [
+      "tired",
+      "angry"
+     ],
+     "e": "«emocionado» en inglés es «excited».",
+     "sayAfter": "excited",
+     "sayLang": "en",
+     "pic": "🤩"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "surprised",
+     "listen": true,
+     "a": "😮",
+     "o": [
+      "😴",
+      "🤩"
+     ],
+     "e": "surprised = sorprendido 😮"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "surprised",
+     "show": "surprised",
+     "a": "sorprendido",
+     "o": [
+      "cansado",
+      "emocionado"
+     ],
+     "e": "surprised significa «sorprendido»."
+    },
+    {
+     "q": "¿Cómo se dice «sorprendido» en inglés?",
+     "a": "surprised",
+     "o": [
+      "tired",
+      "excited"
+     ],
+     "e": "«sorprendido» en inglés es «surprised».",
+     "sayAfter": "surprised",
+     "sayLang": "en",
+     "pic": "😮"
     },
     {
      "t": "match",
@@ -1385,23 +1453,23 @@
      "enSide": "L",
      "p": [
       [
-       "have breakfast",
-       "desayunar"
+       "thirsty",
+       "sediento"
       ],
       [
-       "brush my teeth",
-       "lavarme los dientes"
+       "angry",
+       "enfadado"
       ],
       [
-       "get up",
-       "levantarse"
+       "excited",
+       "emocionado"
       ],
       [
-       "do my homework",
-       "hacer los deberes"
+       "scared",
+       "asustado"
       ]
      ],
-     "e": "have breakfast = desayunar, brush my teeth = lavarme los dientes, get up = levantarse, do my homework = hacer los deberes"
+     "e": "thirsty = sediento, angry = enfadado, excited = emocionado, scared = asustado"
     },
     {
      "t": "match",
@@ -1409,561 +1477,269 @@
      "enSide": "L",
      "p": [
       [
-       "have a shower",
-       "ducharme"
+       "angry",
+       "enfadado"
       ],
       [
-       "brush my teeth",
-       "lavarme los dientes"
+       "tired",
+       "cansado"
       ],
       [
-       "have breakfast",
-       "desayunar"
+       "bored",
+       "aburrido"
       ],
       [
-       "have lunch",
-       "comer"
+       "scared",
+       "asustado"
       ]
      ],
-     "e": "have a shower = ducharme, brush my teeth = lavarme los dientes, have breakfast = desayunar, have lunch = comer"
+     "e": "angry = enfadado, tired = cansado, bored = aburrido, scared = asustado"
+    },
+    {
+     "q": "Quieres agua. You are…",
+     "a": "thirsty",
+     "o": [
+      "hungry",
+      "angry"
+     ],
+     "sayAfter": "I'm thirsty.",
+     "sayLang": "en",
+     "e": "«Thirsty» es tener sed. «Hungry» es tener hambre y «angry», estar enfadado."
+    },
+    {
+     "q": "Quieres dormir. You are…",
+     "a": "tired",
+     "o": [
+      "excited",
+      "happy"
+     ],
+     "sayAfter": "I'm tired.",
+     "sayLang": "en",
+     "e": "«Tired» es estar cansado. «Excited» es estar emocionado."
+    },
+    {
+     "q": "¿Qué significa «How are you?»",
+     "a": "¿Cómo estás?",
+     "o": [
+      "¿Quién eres?",
+      "¿Cuántos años tienes?"
+     ],
+     "en": "How are you?",
+     "sayAfter": "How are you?",
+     "sayLang": "en",
+     "e": "«How are you?» significa «¿Cómo estás?». Se responde «I'm fine, thank you»."
+    }
+   ],
+   "piece": "postal-londres",
+   "tras": "i4-gen-1"
+  },
+  {
+   "id": "i4-gra-2",
+   "zone": "voc1",
+   "title": "There is / there are",
+   "emoji": "🏞️",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "There is / there are",
+    "emoji": "📘",
+    "text": "There is + una cosa: There is a park (hay un parque).\nThere are + varias: There are two schools (hay dos colegios).\nPregunta: Is there a cinema? Are there any shops?\nNegativa: There isn't a zoo. There aren't any trees."
+   },
+   "items": [
+    {
+     "q": "Completa: «There ___ a cat in the garden.»",
+     "a": "is",
+     "o": [
+      "are",
+      "am"
+     ],
+     "e": "Un gato: there is.",
+     "sayAfter": "There is a cat in the garden.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «There ___ three planets in the picture.»",
+     "a": "are",
+     "o": [
+      "is",
+      "be"
+     ],
+     "e": "Varios: there are.",
+     "sayAfter": "There are three planets in the picture.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «___ there a library in your town?»",
+     "a": "Is",
+     "o": [
+      "Are",
+      "Do"
+     ],
+     "sayAfter": "Is there a library in your town?",
+     "sayLang": "en",
+     "e": "«A library» es singular, así que se pregunta con «Is there...?»."
+    },
+    {
+     "q": "Completa: «There ___ any trees in the desert.»",
+     "a": "aren't",
+     "o": [
+      "isn't",
+      "don't"
+     ],
+     "sayAfter": "There aren't any trees in the desert.",
+     "sayLang": "en",
+     "e": "«Trees» es plural y la frase es negativa: There aren't any trees."
+    },
+    {
+     "q": "¿Qué significa «There are eight planets»?",
+     "a": "Hay ocho planetas.",
+     "o": [
+      "Son las ocho.",
+      "Ocho planetas son grandes."
+     ],
+     "en": "There are eight planets.",
+     "sayAfter": "There are eight planets.",
+     "sayLang": "en",
+     "e": "«There are» significa «hay», con plural: hay ocho planetas."
+    },
+    {
+     "q": "Completa: «There ___ a big castle in my town.»",
+     "a": "is",
+     "o": [
+      "are",
+      "have"
+     ],
+     "sayAfter": "There is a big castle in my town.",
+     "sayLang": "en",
+     "e": "«A big castle» es singular, así que se usa «There is»."
+    },
+    {
+     "q": "How many legs are there on a spider?",
+     "a": "There are eight.",
+     "o": [
+      "There is eight.",
+      "There are six."
+     ],
+     "sayAfter": "There are eight.",
+     "sayLang": "en",
+     "e": "Las arañas tienen ocho patas. «Eight» es plural, así que se dice «There are»."
     },
     {
      "t": "order",
-     "q": "Ordena la frase: «Me levanto a las siete»",
+     "q": "Ordena la frase",
      "a": [
-      "I",
-      "get",
-      "up",
-      "at",
-      "seven."
+      "There",
+      "is",
+      "a",
+      "rocket",
+      "on",
+      "the",
+      "Moon."
      ],
      "sep": " ",
-     "e": "I get up at seven. = Me levanto a las siete.",
-     "sayAfter": "I get up at seven.",
+     "e": "There is a rocket on the Moon.",
+     "sayAfter": "There is a rocket on the Moon.",
      "sayLang": "en"
     },
     {
-     "q": "¿Qué haces primero por la mañana?",
-     "a": "I get up.",
-     "o": [
-      "I go to bed.",
-      "I have dinner."
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "Are",
+      "there",
+      "any",
+      "stars?"
      ],
-     "sayAfter": "I get up.",
+     "sep": " ",
+     "e": "Are there any stars?",
+     "sayAfter": "Are there any stars?",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «There ___ a zoo in my village.»",
+     "a": "isn't",
+     "o": [
+      "aren't",
+      "don't"
+     ],
+     "sayAfter": "There isn't a zoo in my village.",
      "sayLang": "en",
-     "e": "«I get up» es «me levanto», lo primero que hacemos por la mañana. «I go to bed» es acostarse."
+     "e": "«A zoo» es singular, así que la negativa es «There isn't»."
+    }
+   ],
+   "piece": "estrella-fugaz",
+   "tras": "i4-gra-1"
+  },
+  {
+   "id": "i4-red-1",
+   "zone": "voc1",
+   "title": "Nova the robot",
+   "emoji": "🤖",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "lang": "en",
+    "title": "Nova the robot",
+    "emoji": "🤖",
+    "text": "Nova is a small robot. She lives on a spaceship with Captain Leo. Every day Nova gets up at seven o'clock. She cleans the spaceship and checks the engines. Nova can talk, but she can't swim. In the afternoon, she plays chess with Leo. Nova loves the stars. At night, she looks at the planets with her telescope.",
+    "es": "Nova es un pequeño robot. Vive en una nave espacial con el capitán Leo. Cada día Nova se levanta a las siete. Limpia la nave y revisa los motores. Nova sabe hablar, pero no sabe nadar. Por la tarde juega al ajedrez con Leo. A Nova le encantan las estrellas. Por la noche mira los planetas con su telescopio."
+   },
+   "items": [
+    {
+     "q": "¿Dónde vive Nova?",
+     "a": "en una nave espacial",
+     "o": [
+      "en un colegio",
+      "en una casa de campo"
+     ],
+     "e": "She lives on a spaceship."
+    },
+    {
+     "q": "¿A qué hora se levanta?",
+     "a": "a las siete",
+     "o": [
+      "a las ocho",
+      "a las nueve"
+     ],
+     "e": "At seven o'clock."
+    },
+    {
+     "q": "¿Qué no sabe hacer Nova?",
+     "a": "nadar",
+     "o": [
+      "hablar",
+      "jugar al ajedrez"
+     ],
+     "e": "She can't swim."
+    },
+    {
+     "q": "¿Con quién juega al ajedrez?",
+     "a": "con el capitán Leo",
+     "o": [
+      "con un extraterrestre",
+      "con su madre"
+     ],
+     "wide": true,
+     "e": "En la lectura, Nova juega al ajedrez con el capitán Leo."
+    },
+    {
+     "q": "¿Qué usa para mirar los planetas?",
+     "a": "🔭",
+     "o": [
+      "🚲",
+      "☂️"
+     ],
+     "e": "Her telescope."
     },
     {
      "t": "tf",
-     "q": "«I go to bed in the morning.» ¿Es lógico?",
-     "a": false,
-     "e": "Normalmente: I go to bed at night.",
-     "sayAfter": "I go to bed at night.",
-     "sayLang": "en"
+     "q": "A Nova le encantan las estrellas.",
+     "a": true,
+     "e": "Nova loves the stars."
     }
-   ]
-  },
-  {
-   "id": "i4-dia-2",
-   "zone": "voc2",
-   "title": "What time is it?",
-   "emoji": "🕒",
-   "count": 10,
-   "reading": {
-    "kind": "ficha",
-    "title": "What time is it?",
-    "emoji": "📘",
-    "text": "Las horas: It's three o'clock (las 3 en punto). It's half past three (las 3 y media). It's quarter past three (las 3 y cuarto). It's quarter to four (las 4 menos cuarto)."
-   },
-   "items": [
-    {
-     "q": "¿Qué hora es «It's half past two»?",
-     "a": "las dos y media",
-     "o": [
-      "las dos y cuarto",
-      "las tres menos cuarto"
-     ],
-     "en": "It's half past two.",
-     "sayAfter": "It's half past two.",
-     "sayLang": "en",
-     "e": "«Half past» significa «y media»: half past two son las dos y media."
-    },
-    {
-     "q": "¿Qué hora es «It's quarter past five»?",
-     "a": "las cinco y cuarto",
-     "o": [
-      "las cinco y media",
-      "las seis menos cuarto"
-     ],
-     "en": "It's quarter past five.",
-     "sayAfter": "It's quarter past five.",
-     "sayLang": "en",
-     "e": "«Quarter past» significa «y cuarto»: quarter past five son las cinco y cuarto."
-    },
-    {
-     "q": "¿Qué hora es «It's quarter to nine»?",
-     "a": "las nueve menos cuarto",
-     "o": [
-      "las nueve y cuarto",
-      "las ocho y media"
-     ],
-     "en": "It's quarter to nine.",
-     "sayAfter": "It's quarter to nine.",
-     "sayLang": "en",
-     "e": "«Quarter to» significa «menos cuarto»: quarter to nine son las nueve menos cuarto."
-    },
-    {
-     "q": "¿Qué hora es «It's seven o'clock»?",
-     "a": "las siete en punto",
-     "o": [
-      "las siete y media",
-      "las once"
-     ],
-     "en": "It's seven o'clock.",
-     "sayAfter": "It's seven o'clock.",
-     "sayLang": "en",
-     "e": "«O'clock» significa «en punto»: seven o'clock son las siete en punto."
-    },
-    {
-     "q": "¿Cómo se dice «las diez y media»?",
-     "a": "It's half past ten.",
-     "o": [
-      "It's half to ten.",
-      "It's ten half."
-     ],
-     "sayAfter": "It's half past ten.",
-     "sayLang": "en",
-     "wide": true,
-     "e": "«Y media» se dice «half past»: It's half past ten."
-    },
-    {
-     "q": "¿Cómo se dice «las cuatro y cuarto»?",
-     "a": "It's quarter past four.",
-     "o": [
-      "It's quarter to four.",
-      "It's four quarter."
-     ],
-     "sayAfter": "It's quarter past four.",
-     "sayLang": "en",
-     "wide": true,
-     "e": "«Y cuarto» se dice «quarter past»: It's quarter past four."
-    },
-    {
-     "q": "¿Cómo se dice «las doce en punto»?",
-     "a": "It's twelve o'clock.",
-     "o": [
-      "It's twelve half.",
-      "It's twenty o'clock."
-     ],
-     "sayAfter": "It's twelve o'clock.",
-     "sayLang": "en",
-     "wide": true,
-     "e": "«En punto» se dice «o'clock»: It's twelve o'clock."
-    },
-    {
-     "q": "¿Qué significa «What time is it?»",
-     "a": "¿Qué hora es?",
-     "o": [
-      "¿Qué tiempo hace?",
-      "¿Cuántos años tienes?"
-     ],
-     "en": "What time is it?",
-     "sayAfter": "What time is it?",
-     "sayLang": "en",
-     "e": "«What time is it?» pregunta la hora. «¿Qué tiempo hace?» sería «What's the weather like?»."
-    },
-    {
-     "q": "¿Qué significa «I have lunch at two o'clock»?",
-     "a": "Como a las dos.",
-     "o": [
-      "Desayuno a las dos.",
-      "Ceno a las dos."
-     ],
-     "en": "I have lunch at two o'clock.",
-     "wide": true,
-     "e": "«Have lunch» es comer al mediodía. «Have breakfast» es desayunar y «have dinner», cenar."
-    },
-    {
-     "q": "¿Qué hora es «It's quarter to twelve»?",
-     "a": "las doce menos cuarto",
-     "o": [
-      "las doce y cuarto",
-      "las once y media"
-     ],
-     "en": "It's quarter to twelve.",
-     "sayAfter": "It's quarter to twelve.",
-     "sayLang": "en",
-     "e": "«Quarter to twelve» son las doce menos cuarto."
-    }
-   ]
-  },
-  {
-   "id": "i4-cas-1",
-   "zone": "voc3",
-   "title": "Rooms in the house",
-   "emoji": "🏠",
-   "count": 10,
-   "reading": {
-    "kind": "ficha",
-    "title": "Rooms in the house",
-    "emoji": "📘",
-    "text": "Las partes de la casa: living room (salón), kitchen (cocina), bedroom (dormitorio), bathroom (baño), dining room (comedor), garden (jardín), garage (garaje), stairs (escaleras)."
-   },
-   "items": [
-    {
-     "q": "Escucha y elige",
-     "en": "living room",
-     "listen": true,
-     "a": "🛋️",
-     "o": [
-      "🚗",
-      "📶"
-     ],
-     "e": "living room = salón 🛋️"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "living room",
-     "show": "living room",
-     "a": "salón",
-     "o": [
-      "garaje",
-      "escaleras"
-     ],
-     "e": "living room significa «salón»."
-    },
-    {
-     "q": "¿Cómo se dice «salón» en inglés?",
-     "a": "living room",
-     "o": [
-      "garage",
-      "stairs"
-     ],
-     "e": "«salón» en inglés es «living room».",
-     "sayAfter": "living room",
-     "sayLang": "en",
-     "pic": "🛋️"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "kitchen",
-     "listen": true,
-     "a": "🍳",
-     "o": [
-      "🛏️",
-      "🛋️"
-     ],
-     "e": "kitchen = cocina 🍳"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "kitchen",
-     "show": "kitchen",
-     "a": "cocina",
-     "o": [
-      "dormitorio",
-      "salón"
-     ],
-     "e": "kitchen significa «cocina»."
-    },
-    {
-     "q": "¿Cómo se dice «cocina» en inglés?",
-     "a": "kitchen",
-     "o": [
-      "bedroom",
-      "living room"
-     ],
-     "e": "«cocina» en inglés es «kitchen».",
-     "sayAfter": "kitchen",
-     "sayLang": "en",
-     "pic": "🍳"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "bedroom",
-     "listen": true,
-     "a": "🛏️",
-     "o": [
-      "🛁",
-      "🍽️"
-     ],
-     "e": "bedroom = dormitorio 🛏️"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "bedroom",
-     "show": "bedroom",
-     "a": "dormitorio",
-     "o": [
-      "baño",
-      "comedor"
-     ],
-     "e": "bedroom significa «dormitorio»."
-    },
-    {
-     "q": "¿Cómo se dice «dormitorio» en inglés?",
-     "a": "bedroom",
-     "o": [
-      "bathroom",
-      "dining room"
-     ],
-     "e": "«dormitorio» en inglés es «bedroom».",
-     "sayAfter": "bedroom",
-     "sayLang": "en",
-     "pic": "🛏️"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "bathroom",
-     "listen": true,
-     "a": "🛁",
-     "o": [
-      "🛏️",
-      "🛋️"
-     ],
-     "e": "bathroom = baño 🛁"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "bathroom",
-     "show": "bathroom",
-     "a": "baño",
-     "o": [
-      "dormitorio",
-      "salón"
-     ],
-     "e": "bathroom significa «baño»."
-    },
-    {
-     "q": "¿Cómo se dice «baño» en inglés?",
-     "a": "bathroom",
-     "o": [
-      "bedroom",
-      "living room"
-     ],
-     "e": "«baño» en inglés es «bathroom».",
-     "sayAfter": "bathroom",
-     "sayLang": "en",
-     "pic": "🛁"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "dining room",
-     "listen": true,
-     "a": "🍽️",
-     "o": [
-      "🌳",
-      "📶"
-     ],
-     "e": "dining room = comedor 🍽️"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "dining room",
-     "show": "dining room",
-     "a": "comedor",
-     "o": [
-      "jardín",
-      "escaleras"
-     ],
-     "e": "dining room significa «comedor»."
-    },
-    {
-     "q": "¿Cómo se dice «comedor» en inglés?",
-     "a": "dining room",
-     "o": [
-      "garden",
-      "stairs"
-     ],
-     "e": "«comedor» en inglés es «dining room».",
-     "sayAfter": "dining room",
-     "sayLang": "en",
-     "pic": "🍽️"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "garden",
-     "listen": true,
-     "a": "🌳",
-     "o": [
-      "🛏️",
-      "🍽️"
-     ],
-     "e": "garden = jardín 🌳"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "garden",
-     "show": "garden",
-     "a": "jardín",
-     "o": [
-      "dormitorio",
-      "comedor"
-     ],
-     "e": "garden significa «jardín»."
-    },
-    {
-     "q": "¿Cómo se dice «jardín» en inglés?",
-     "a": "garden",
-     "o": [
-      "bedroom",
-      "dining room"
-     ],
-     "e": "«jardín» en inglés es «garden».",
-     "sayAfter": "garden",
-     "sayLang": "en",
-     "pic": "🌳"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "garage",
-     "listen": true,
-     "a": "🚗",
-     "o": [
-      "📶",
-      "🛁"
-     ],
-     "e": "garage = garaje 🚗"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "garage",
-     "show": "garage",
-     "a": "garaje",
-     "o": [
-      "escaleras",
-      "baño"
-     ],
-     "e": "garage significa «garaje»."
-    },
-    {
-     "q": "¿Cómo se dice «garaje» en inglés?",
-     "a": "garage",
-     "o": [
-      "stairs",
-      "bathroom"
-     ],
-     "e": "«garaje» en inglés es «garage».",
-     "sayAfter": "garage",
-     "sayLang": "en",
-     "pic": "🚗"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "stairs",
-     "listen": true,
-     "a": "📶",
-     "o": [
-      "🛋️",
-      "🛏️"
-     ],
-     "e": "stairs = escaleras 📶"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "stairs",
-     "show": "stairs",
-     "a": "escaleras",
-     "o": [
-      "salón",
-      "dormitorio"
-     ],
-     "e": "stairs significa «escaleras»."
-    },
-    {
-     "q": "¿Cómo se dice «escaleras» en inglés?",
-     "a": "stairs",
-     "o": [
-      "living room",
-      "bedroom"
-     ],
-     "e": "«escaleras» en inglés es «stairs».",
-     "sayAfter": "stairs",
-     "sayLang": "en",
-     "pic": "📶"
-    },
-    {
-     "t": "match",
-     "q": "Une cada palabra con su pareja",
-     "enSide": "L",
-     "p": [
-      [
-       "stairs",
-       "escaleras"
-      ],
-      [
-       "bedroom",
-       "dormitorio"
-      ],
-      [
-       "bathroom",
-       "baño"
-      ],
-      [
-       "garden",
-       "jardín"
-      ]
-     ],
-     "e": "stairs = escaleras, bedroom = dormitorio, bathroom = baño, garden = jardín"
-    },
-    {
-     "t": "match",
-     "q": "Une cada palabra con su pareja",
-     "enSide": "L",
-     "p": [
-      [
-       "dining room",
-       "comedor"
-      ],
-      [
-       "stairs",
-       "escaleras"
-      ],
-      [
-       "bathroom",
-       "baño"
-      ],
-      [
-       "living room",
-       "salón"
-      ]
-     ],
-     "e": "dining room = comedor, stairs = escaleras, bathroom = baño, living room = salón"
-    },
-    {
-     "q": "¿Dónde cocinas?",
-     "a": "in the kitchen",
-     "o": [
-      "in the garage",
-      "in the bedroom"
-     ],
-     "sayAfter": "I cook in the kitchen.",
-     "sayLang": "en",
-     "e": "«Kitchen» es la cocina, donde se cocina."
-    },
-    {
-     "q": "¿Dónde duermes?",
-     "a": "in the bedroom",
-     "o": [
-      "in the bathroom",
-      "in the garden"
-     ],
-     "sayAfter": "I sleep in the bedroom.",
-     "sayLang": "en",
-     "e": "«Bedroom» es el dormitorio, donde dormimos. «Bed» significa cama."
-    },
-    {
-     "q": "¿Qué significa «There is a sofa in the living room»?",
-     "a": "Hay un sofá en el salón.",
-     "o": [
-      "Hay una cama en el salón.",
-      "El sofá está en la cocina."
-     ],
-     "en": "There is a sofa in the living room.",
-     "wide": true,
-     "e": "«There is» es «hay», «sofa» es sofá y «living room» es el salón."
-    }
-   ]
+   ],
+   "piece": "casco-astronauta",
+   "tras": "i4-gra-4"
   },
   {
    "id": "i4-cas-2",
@@ -2425,7 +2201,9 @@
      "sayLang": "en",
      "e": "«Go straight on» significa seguir todo recto."
     }
-   ]
+   ],
+   "piece": "collar-perlas-lunares",
+   "tras": "i4-cas-1"
   },
   {
    "id": "i4-cas-3",
@@ -2762,11 +2540,383 @@
      "wide": true,
      "e": "«Behind» significa detrás: The dog is behind the tree."
     }
-   ]
+   ],
+   "piece": "cohete-juguete",
+   "tras": "i4-cas-2"
+  },
+  {
+   "id": "i4-cas-1",
+   "zone": "voc3",
+   "title": "Rooms in the house",
+   "emoji": "🏠",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Rooms in the house",
+    "emoji": "📘",
+    "text": "Las partes de la casa: living room (salón), kitchen (cocina), bedroom (dormitorio), bathroom (baño), dining room (comedor), garden (jardín), garage (garaje), stairs (escaleras)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "living room",
+     "listen": true,
+     "a": "🛋️",
+     "o": [
+      "🚗",
+      "📶"
+     ],
+     "e": "living room = salón 🛋️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "living room",
+     "show": "living room",
+     "a": "salón",
+     "o": [
+      "garaje",
+      "escaleras"
+     ],
+     "e": "living room significa «salón»."
+    },
+    {
+     "q": "¿Cómo se dice «salón» en inglés?",
+     "a": "living room",
+     "o": [
+      "garage",
+      "stairs"
+     ],
+     "e": "«salón» en inglés es «living room».",
+     "sayAfter": "living room",
+     "sayLang": "en",
+     "pic": "🛋️"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "kitchen",
+     "listen": true,
+     "a": "🍳",
+     "o": [
+      "🛏️",
+      "🛋️"
+     ],
+     "e": "kitchen = cocina 🍳"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "kitchen",
+     "show": "kitchen",
+     "a": "cocina",
+     "o": [
+      "dormitorio",
+      "salón"
+     ],
+     "e": "kitchen significa «cocina»."
+    },
+    {
+     "q": "¿Cómo se dice «cocina» en inglés?",
+     "a": "kitchen",
+     "o": [
+      "bedroom",
+      "living room"
+     ],
+     "e": "«cocina» en inglés es «kitchen».",
+     "sayAfter": "kitchen",
+     "sayLang": "en",
+     "pic": "🍳"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "bedroom",
+     "listen": true,
+     "a": "🛏️",
+     "o": [
+      "🛁",
+      "🍽️"
+     ],
+     "e": "bedroom = dormitorio 🛏️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bedroom",
+     "show": "bedroom",
+     "a": "dormitorio",
+     "o": [
+      "baño",
+      "comedor"
+     ],
+     "e": "bedroom significa «dormitorio»."
+    },
+    {
+     "q": "¿Cómo se dice «dormitorio» en inglés?",
+     "a": "bedroom",
+     "o": [
+      "bathroom",
+      "dining room"
+     ],
+     "e": "«dormitorio» en inglés es «bedroom».",
+     "sayAfter": "bedroom",
+     "sayLang": "en",
+     "pic": "🛏️"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "bathroom",
+     "listen": true,
+     "a": "🛁",
+     "o": [
+      "🛏️",
+      "🛋️"
+     ],
+     "e": "bathroom = baño 🛁"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bathroom",
+     "show": "bathroom",
+     "a": "baño",
+     "o": [
+      "dormitorio",
+      "salón"
+     ],
+     "e": "bathroom significa «baño»."
+    },
+    {
+     "q": "¿Cómo se dice «baño» en inglés?",
+     "a": "bathroom",
+     "o": [
+      "bedroom",
+      "living room"
+     ],
+     "e": "«baño» en inglés es «bathroom».",
+     "sayAfter": "bathroom",
+     "sayLang": "en",
+     "pic": "🛁"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "dining room",
+     "listen": true,
+     "a": "🍽️",
+     "o": [
+      "🌳",
+      "📶"
+     ],
+     "e": "dining room = comedor 🍽️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "dining room",
+     "show": "dining room",
+     "a": "comedor",
+     "o": [
+      "jardín",
+      "escaleras"
+     ],
+     "e": "dining room significa «comedor»."
+    },
+    {
+     "q": "¿Cómo se dice «comedor» en inglés?",
+     "a": "dining room",
+     "o": [
+      "garden",
+      "stairs"
+     ],
+     "e": "«comedor» en inglés es «dining room».",
+     "sayAfter": "dining room",
+     "sayLang": "en",
+     "pic": "🍽️"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "garden",
+     "listen": true,
+     "a": "🌳",
+     "o": [
+      "🛏️",
+      "🍽️"
+     ],
+     "e": "garden = jardín 🌳"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "garden",
+     "show": "garden",
+     "a": "jardín",
+     "o": [
+      "dormitorio",
+      "comedor"
+     ],
+     "e": "garden significa «jardín»."
+    },
+    {
+     "q": "¿Cómo se dice «jardín» en inglés?",
+     "a": "garden",
+     "o": [
+      "bedroom",
+      "dining room"
+     ],
+     "e": "«jardín» en inglés es «garden».",
+     "sayAfter": "garden",
+     "sayLang": "en",
+     "pic": "🌳"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "garage",
+     "listen": true,
+     "a": "🚗",
+     "o": [
+      "📶",
+      "🛁"
+     ],
+     "e": "garage = garaje 🚗"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "garage",
+     "show": "garage",
+     "a": "garaje",
+     "o": [
+      "escaleras",
+      "baño"
+     ],
+     "e": "garage significa «garaje»."
+    },
+    {
+     "q": "¿Cómo se dice «garaje» en inglés?",
+     "a": "garage",
+     "o": [
+      "stairs",
+      "bathroom"
+     ],
+     "e": "«garaje» en inglés es «garage».",
+     "sayAfter": "garage",
+     "sayLang": "en",
+     "pic": "🚗"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "stairs",
+     "listen": true,
+     "a": "📶",
+     "o": [
+      "🛋️",
+      "🛏️"
+     ],
+     "e": "stairs = escaleras 📶"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "stairs",
+     "show": "stairs",
+     "a": "escaleras",
+     "o": [
+      "salón",
+      "dormitorio"
+     ],
+     "e": "stairs significa «escaleras»."
+    },
+    {
+     "q": "¿Cómo se dice «escaleras» en inglés?",
+     "a": "stairs",
+     "o": [
+      "living room",
+      "bedroom"
+     ],
+     "e": "«escaleras» en inglés es «stairs».",
+     "sayAfter": "stairs",
+     "sayLang": "en",
+     "pic": "📶"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "stairs",
+       "escaleras"
+      ],
+      [
+       "bedroom",
+       "dormitorio"
+      ],
+      [
+       "bathroom",
+       "baño"
+      ],
+      [
+       "garden",
+       "jardín"
+      ]
+     ],
+     "e": "stairs = escaleras, bedroom = dormitorio, bathroom = baño, garden = jardín"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "dining room",
+       "comedor"
+      ],
+      [
+       "stairs",
+       "escaleras"
+      ],
+      [
+       "bathroom",
+       "baño"
+      ],
+      [
+       "living room",
+       "salón"
+      ]
+     ],
+     "e": "dining room = comedor, stairs = escaleras, bathroom = baño, living room = salón"
+    },
+    {
+     "q": "¿Dónde cocinas?",
+     "a": "in the kitchen",
+     "o": [
+      "in the garage",
+      "in the bedroom"
+     ],
+     "sayAfter": "I cook in the kitchen.",
+     "sayLang": "en",
+     "e": "«Kitchen» es la cocina, donde se cocina."
+    },
+    {
+     "q": "¿Dónde duermes?",
+     "a": "in the bedroom",
+     "o": [
+      "in the bathroom",
+      "in the garden"
+     ],
+     "sayAfter": "I sleep in the bedroom.",
+     "sayLang": "en",
+     "e": "«Bedroom» es el dormitorio, donde dormimos. «Bed» significa cama."
+    },
+    {
+     "q": "¿Qué significa «There is a sofa in the living room»?",
+     "a": "Hay un sofá en el salón.",
+     "o": [
+      "Hay una cama en el salón.",
+      "El sofá está en la cocina."
+     ],
+     "en": "There is a sofa in the living room.",
+     "wide": true,
+     "e": "«There is» es «hay», «sofa» es sofá y «living room» es el salón."
+    }
+   ],
+   "piece": "copa-campeones",
+   "tras": "i4-dia-2"
   },
   {
    "id": "i4-gen-1",
-   "zone": "voc4",
+   "zone": "voc3",
    "title": "Jobs",
    "emoji": "👩‍🚀",
    "count": 10,
@@ -3209,818 +3359,80 @@
      "wide": true,
      "e": "«What do you want to be?» significa «¿Qué quieres ser de mayor?»."
     }
-   ]
+   ],
+   "piece": "casco-astronauta",
+   "tras": "i4-cas-3"
   },
   {
-   "id": "i4-gen-2",
-   "zone": "voc4",
-   "title": "Feelings",
-   "emoji": "😊",
-   "count": 10,
+   "id": "i4-red-2",
+   "zone": "voc3",
+   "title": "A day in Seville",
+   "emoji": "🏰",
+   "count": 6,
    "reading": {
-    "kind": "ficha",
-    "title": "Feelings",
-    "emoji": "📘",
-    "text": "Las emociones: happy (feliz), sad (triste), angry (enfadado), scared (asustado), tired (cansado), hungry (hambriento), thirsty (sediento), bored (aburrido), excited (emocionado), surprised (sorprendido).\nHow are you? — I'm tired."
+    "kind": "lectura",
+    "lang": "en",
+    "title": "A day in Seville",
+    "emoji": "🏰",
+    "text": "Hi! My name is Carmen and I live in Seville. Seville is a big city in the south of Spain. There is a beautiful river, the Guadalquivir. On Saturdays I go to the park with my family. We have lunch at my grandma's house. She cooks gazpacho in summer. In April there is a big fair with music and dancing. I love my city!",
+    "es": "Hola, me llamo Carmen y vivo en Sevilla. Sevilla es una gran ciudad del sur de España. Hay un río precioso, el Guadalquivir. Los sábados voy al parque con mi familia. Comemos en casa de mi abuela. Ella cocina gazpacho en verano. En abril hay una gran feria con música y baile. ¡Me encanta mi ciudad!"
    },
    "items": [
     {
-     "q": "Escucha y elige",
-     "en": "happy",
-     "listen": true,
-     "a": "😊",
+     "q": "¿Dónde vive Carmen?",
+     "a": "en Sevilla",
      "o": [
-      "😢",
-      "😴"
+      "en Londres",
+      "en Málaga"
      ],
-     "e": "happy = feliz 😊"
+     "e": "La lectura dice que Carmen vive en Sevilla."
     },
     {
-     "q": "¿Qué significa?",
-     "en": "happy",
-     "show": "happy",
-     "a": "feliz",
+     "q": "¿Cómo se llama el río?",
+     "a": "Guadalquivir",
      "o": [
-      "triste",
-      "cansado"
+      "Thames",
+      "Genil"
      ],
-     "e": "happy significa «feliz»."
+     "e": "El río de Sevilla es el Guadalquivir."
     },
     {
-     "q": "¿Cómo se dice «feliz» en inglés?",
-     "a": "happy",
+     "q": "¿Qué hace los sábados?",
+     "a": "va al parque con su familia",
      "o": [
-      "sad",
-      "tired"
+      "va al colegio",
+      "juega al tenis"
      ],
-     "e": "«feliz» en inglés es «happy».",
-     "sayAfter": "happy",
-     "sayLang": "en",
-     "pic": "😊"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "sad",
-     "listen": true,
-     "a": "😢",
-     "o": [
-      "😠",
-      "😴"
-     ],
-     "e": "sad = triste 😢"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "sad",
-     "show": "sad",
-     "a": "triste",
-     "o": [
-      "enfadado",
-      "cansado"
-     ],
-     "e": "sad significa «triste»."
-    },
-    {
-     "q": "¿Cómo se dice «triste» en inglés?",
-     "a": "sad",
-     "o": [
-      "angry",
-      "tired"
-     ],
-     "e": "«triste» en inglés es «sad».",
-     "sayAfter": "sad",
-     "sayLang": "en",
-     "pic": "😢"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "angry",
-     "listen": true,
-     "a": "😠",
-     "o": [
-      "😊",
-      "😱"
-     ],
-     "e": "angry = enfadado 😠"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "angry",
-     "show": "angry",
-     "a": "enfadado",
-     "o": [
-      "feliz",
-      "asustado"
-     ],
-     "e": "angry significa «enfadado»."
-    },
-    {
-     "q": "¿Cómo se dice «enfadado» en inglés?",
-     "a": "angry",
-     "o": [
-      "happy",
-      "scared"
-     ],
-     "e": "«enfadado» en inglés es «angry».",
-     "sayAfter": "angry",
-     "sayLang": "en",
-     "pic": "😠"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "scared",
-     "listen": true,
-     "a": "😱",
-     "o": [
-      "😢",
-      "😠"
-     ],
-     "e": "scared = asustado 😱"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "scared",
-     "show": "scared",
-     "a": "asustado",
-     "o": [
-      "triste",
-      "enfadado"
-     ],
-     "e": "scared significa «asustado»."
-    },
-    {
-     "q": "¿Cómo se dice «asustado» en inglés?",
-     "a": "scared",
-     "o": [
-      "sad",
-      "angry"
-     ],
-     "e": "«asustado» en inglés es «scared».",
-     "sayAfter": "scared",
-     "sayLang": "en",
-     "pic": "😱"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "tired",
-     "listen": true,
-     "a": "😴",
-     "o": [
-      "😮",
-      "😢"
-     ],
-     "e": "tired = cansado 😴"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "tired",
-     "show": "tired",
-     "a": "cansado",
-     "o": [
-      "sorprendido",
-      "triste"
-     ],
-     "e": "tired significa «cansado»."
-    },
-    {
-     "q": "¿Cómo se dice «cansado» en inglés?",
-     "a": "tired",
-     "o": [
-      "surprised",
-      "sad"
-     ],
-     "e": "«cansado» en inglés es «tired».",
-     "sayAfter": "tired",
-     "sayLang": "en",
-     "pic": "😴"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "hungry",
-     "listen": true,
-     "a": "🤤",
-     "o": [
-      "😠",
-      "🥱"
-     ],
-     "e": "hungry = hambriento 🤤"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "hungry",
-     "show": "hungry",
-     "a": "hambriento",
-     "o": [
-      "enfadado",
-      "aburrido"
-     ],
-     "e": "hungry significa «hambriento»."
-    },
-    {
-     "q": "¿Cómo se dice «hambriento» en inglés?",
-     "a": "hungry",
-     "o": [
-      "angry",
-      "bored"
-     ],
-     "e": "«hambriento» en inglés es «hungry».",
-     "sayAfter": "hungry",
-     "sayLang": "en",
-     "pic": "🤤"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "thirsty",
-     "listen": true,
-     "a": "🥤",
-     "o": [
-      "😴",
-      "🥱"
-     ],
-     "e": "thirsty = sediento 🥤"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "thirsty",
-     "show": "thirsty",
-     "a": "sediento",
-     "o": [
-      "cansado",
-      "aburrido"
-     ],
-     "e": "thirsty significa «sediento»."
-    },
-    {
-     "q": "¿Cómo se dice «sediento» en inglés?",
-     "a": "thirsty",
-     "o": [
-      "tired",
-      "bored"
-     ],
-     "e": "«sediento» en inglés es «thirsty».",
-     "sayAfter": "thirsty",
-     "sayLang": "en",
-     "pic": "🥤"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "bored",
-     "listen": true,
-     "a": "🥱",
-     "o": [
-      "🤤",
-      "😱"
-     ],
-     "e": "bored = aburrido 🥱"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "bored",
-     "show": "bored",
-     "a": "aburrido",
-     "o": [
-      "hambriento",
-      "asustado"
-     ],
-     "e": "bored significa «aburrido»."
-    },
-    {
-     "q": "¿Cómo se dice «aburrido» en inglés?",
-     "a": "bored",
-     "o": [
-      "hungry",
-      "scared"
-     ],
-     "e": "«aburrido» en inglés es «bored».",
-     "sayAfter": "bored",
-     "sayLang": "en",
-     "pic": "🥱"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "excited",
-     "listen": true,
-     "a": "🤩",
-     "o": [
-      "😴",
-      "😠"
-     ],
-     "e": "excited = emocionado 🤩"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "excited",
-     "show": "excited",
-     "a": "emocionado",
-     "o": [
-      "cansado",
-      "enfadado"
-     ],
-     "e": "excited significa «emocionado»."
-    },
-    {
-     "q": "¿Cómo se dice «emocionado» en inglés?",
-     "a": "excited",
-     "o": [
-      "tired",
-      "angry"
-     ],
-     "e": "«emocionado» en inglés es «excited».",
-     "sayAfter": "excited",
-     "sayLang": "en",
-     "pic": "🤩"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "surprised",
-     "listen": true,
-     "a": "😮",
-     "o": [
-      "😴",
-      "🤩"
-     ],
-     "e": "surprised = sorprendido 😮"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "surprised",
-     "show": "surprised",
-     "a": "sorprendido",
-     "o": [
-      "cansado",
-      "emocionado"
-     ],
-     "e": "surprised significa «sorprendido»."
-    },
-    {
-     "q": "¿Cómo se dice «sorprendido» en inglés?",
-     "a": "surprised",
-     "o": [
-      "tired",
-      "excited"
-     ],
-     "e": "«sorprendido» en inglés es «surprised».",
-     "sayAfter": "surprised",
-     "sayLang": "en",
-     "pic": "😮"
-    },
-    {
-     "t": "match",
-     "q": "Une cada palabra con su pareja",
-     "enSide": "L",
-     "p": [
-      [
-       "thirsty",
-       "sediento"
-      ],
-      [
-       "angry",
-       "enfadado"
-      ],
-      [
-       "excited",
-       "emocionado"
-      ],
-      [
-       "scared",
-       "asustado"
-      ]
-     ],
-     "e": "thirsty = sediento, angry = enfadado, excited = emocionado, scared = asustado"
-    },
-    {
-     "t": "match",
-     "q": "Une cada palabra con su pareja",
-     "enSide": "L",
-     "p": [
-      [
-       "angry",
-       "enfadado"
-      ],
-      [
-       "tired",
-       "cansado"
-      ],
-      [
-       "bored",
-       "aburrido"
-      ],
-      [
-       "scared",
-       "asustado"
-      ]
-     ],
-     "e": "angry = enfadado, tired = cansado, bored = aburrido, scared = asustado"
-    },
-    {
-     "q": "Quieres agua. You are…",
-     "a": "thirsty",
-     "o": [
-      "hungry",
-      "angry"
-     ],
-     "sayAfter": "I'm thirsty.",
-     "sayLang": "en",
-     "e": "«Thirsty» es tener sed. «Hungry» es tener hambre y «angry», estar enfadado."
-    },
-    {
-     "q": "Quieres dormir. You are…",
-     "a": "tired",
-     "o": [
-      "excited",
-      "happy"
-     ],
-     "sayAfter": "I'm tired.",
-     "sayLang": "en",
-     "e": "«Tired» es estar cansado. «Excited» es estar emocionado."
-    },
-    {
-     "q": "¿Qué significa «How are you?»",
-     "a": "¿Cómo estás?",
-     "o": [
-      "¿Quién eres?",
-      "¿Cuántos años tienes?"
-     ],
-     "en": "How are you?",
-     "sayAfter": "How are you?",
-     "sayLang": "en",
-     "e": "«How are you?» significa «¿Cómo estás?». Se responde «I'm fine, thank you»."
-    }
-   ]
-  },
-  {
-   "id": "i4-gen-3",
-   "zone": "voc4",
-   "title": "Describing people",
-   "emoji": "🧑‍🦱",
-   "count": 10,
-   "reading": {
-    "kind": "ficha",
-    "title": "Describing people",
-    "emoji": "📘",
-    "text": "Describir personas: tall (alto), short (bajo), young (joven), old (mayor), long hair (pelo largo), short hair (pelo corto), curly hair (pelo rizado), straight hair (pelo liso), blue eyes (ojos azules), glasses (gafas).\nShe has got long curly hair. He is tall."
-   },
-   "items": [
-    {
-     "q": "Escucha y elige",
-     "en": "tall",
-     "listen": true,
-     "a": "🦒",
-     "o": [
-      "👩‍🦱",
-      "👴"
-     ],
-     "e": "tall = alto 🦒"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "tall",
-     "show": "tall",
-     "a": "alto",
-     "o": [
-      "pelo rizado",
-      "mayor"
-     ],
-     "e": "tall significa «alto»."
-    },
-    {
-     "q": "¿Cómo se dice «alto» en inglés?",
-     "a": "tall",
-     "o": [
-      "curly hair",
-      "old"
-     ],
-     "e": "«alto» en inglés es «tall».",
-     "sayAfter": "tall",
-     "sayLang": "en",
-     "pic": "🦒"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "short",
-     "listen": true,
-     "a": "🐭",
-     "o": [
-      "🔵",
-      "👴"
-     ],
-     "e": "short = bajo 🐭"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "short",
-     "show": "short",
-     "a": "bajo",
-     "o": [
-      "ojos azules",
-      "mayor"
-     ],
-     "e": "short significa «bajo»."
-    },
-    {
-     "q": "¿Cómo se dice «bajo» en inglés?",
-     "a": "short",
-     "o": [
-      "blue eyes",
-      "old"
-     ],
-     "e": "«bajo» en inglés es «short».",
-     "sayAfter": "short",
-     "sayLang": "en",
-     "pic": "🐭"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "young",
-     "listen": true,
-     "a": "👶",
-     "o": [
-      "👓",
-      "👱‍♀️"
-     ],
-     "e": "young = joven 👶"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "young",
-     "show": "young",
-     "a": "joven",
-     "o": [
-      "gafas",
-      "pelo liso"
-     ],
-     "e": "young significa «joven»."
-    },
-    {
-     "q": "¿Cómo se dice «joven» en inglés?",
-     "a": "young",
-     "o": [
-      "glasses",
-      "straight hair"
-     ],
-     "e": "«joven» en inglés es «young».",
-     "sayAfter": "young",
-     "sayLang": "en",
-     "pic": "👶"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "old",
-     "listen": true,
-     "a": "👴",
-     "o": [
-      "👩‍🦱",
-      "🔵"
-     ],
-     "e": "old = mayor 👴"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "old",
-     "show": "old",
-     "a": "mayor",
-     "o": [
-      "pelo rizado",
-      "ojos azules"
-     ],
-     "e": "old significa «mayor»."
-    },
-    {
-     "q": "¿Cómo se dice «mayor» en inglés?",
-     "a": "old",
-     "o": [
-      "curly hair",
-      "blue eyes"
-     ],
-     "e": "«mayor» en inglés es «old».",
-     "sayAfter": "old",
-     "sayLang": "en",
-     "pic": "👴"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "curly hair",
-     "listen": true,
-     "a": "👩‍🦱",
-     "o": [
-      "👴",
-      "🔵"
-     ],
-     "e": "curly hair = pelo rizado 👩‍🦱"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "curly hair",
-     "show": "curly hair",
-     "a": "pelo rizado",
-     "o": [
-      "mayor",
-      "ojos azules"
-     ],
-     "e": "curly hair significa «pelo rizado»."
-    },
-    {
-     "q": "¿Cómo se dice «pelo rizado» en inglés?",
-     "a": "curly hair",
-     "o": [
-      "old",
-      "blue eyes"
-     ],
-     "e": "«pelo rizado» en inglés es «curly hair».",
-     "sayAfter": "curly hair",
-     "sayLang": "en",
-     "pic": "👩‍🦱"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "straight hair",
-     "listen": true,
-     "a": "👱‍♀️",
-     "o": [
-      "👴",
-      "🦒"
-     ],
-     "e": "straight hair = pelo liso 👱‍♀️"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "straight hair",
-     "show": "straight hair",
-     "a": "pelo liso",
-     "o": [
-      "mayor",
-      "alto"
-     ],
-     "e": "straight hair significa «pelo liso»."
-    },
-    {
-     "q": "¿Cómo se dice «pelo liso» en inglés?",
-     "a": "straight hair",
-     "o": [
-      "old",
-      "tall"
-     ],
-     "e": "«pelo liso» en inglés es «straight hair».",
-     "sayAfter": "straight hair",
-     "sayLang": "en",
-     "pic": "👱‍♀️"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "glasses",
-     "listen": true,
-     "a": "👓",
-     "o": [
-      "🔵",
-      "👱‍♀️"
-     ],
-     "e": "glasses = gafas 👓"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "glasses",
-     "show": "glasses",
-     "a": "gafas",
-     "o": [
-      "ojos azules",
-      "pelo liso"
-     ],
-     "e": "glasses significa «gafas»."
-    },
-    {
-     "q": "¿Cómo se dice «gafas» en inglés?",
-     "a": "glasses",
-     "o": [
-      "blue eyes",
-      "straight hair"
-     ],
-     "e": "«gafas» en inglés es «glasses».",
-     "sayAfter": "glasses",
-     "sayLang": "en",
-     "pic": "👓"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "blue eyes",
-     "listen": true,
-     "a": "🔵",
-     "o": [
-      "👶",
-      "👩‍🦱"
-     ],
-     "e": "blue eyes = ojos azules 🔵"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "blue eyes",
-     "show": "blue eyes",
-     "a": "ojos azules",
-     "o": [
-      "joven",
-      "pelo rizado"
-     ],
-     "e": "blue eyes significa «ojos azules»."
-    },
-    {
-     "q": "¿Cómo se dice «ojos azules» en inglés?",
-     "a": "blue eyes",
-     "o": [
-      "young",
-      "curly hair"
-     ],
-     "e": "«ojos azules» en inglés es «blue eyes».",
-     "sayAfter": "blue eyes",
-     "sayLang": "en",
-     "pic": "🔵"
-    },
-    {
-     "t": "match",
-     "q": "Une cada palabra con su pareja",
-     "enSide": "L",
-     "p": [
-      [
-       "old",
-       "mayor"
-      ],
-      [
-       "young",
-       "joven"
-      ],
-      [
-       "short",
-       "bajo"
-      ],
-      [
-       "blue eyes",
-       "ojos azules"
-      ]
-     ],
-     "e": "old = mayor, young = joven, short = bajo, blue eyes = ojos azules"
-    },
-    {
-     "t": "match",
-     "q": "Une cada palabra con su pareja",
-     "enSide": "L",
-     "p": [
-      [
-       "young",
-       "joven"
-      ],
-      [
-       "blue eyes",
-       "ojos azules"
-      ],
-      [
-       "tall",
-       "alto"
-      ],
-      [
-       "glasses",
-       "gafas"
-      ]
-     ],
-     "e": "young = joven, blue eyes = ojos azules, tall = alto, glasses = gafas"
-    },
-    {
-     "q": "¿Qué significa «She has got long curly hair»?",
-     "a": "Ella tiene el pelo largo y rizado.",
-     "o": [
-      "Ella tiene el pelo corto y liso.",
-      "Él tiene el pelo largo."
-     ],
-     "en": "She has got long curly hair.",
      "wide": true,
-     "e": "«Long» es largo y «curly» es rizado. «She» es ella."
+     "e": "Los sábados, Carmen va al parque con su familia."
     },
     {
-     "q": "¿Cómo se dice «Él lleva gafas»?",
-     "a": "He wears glasses.",
+     "q": "¿Qué cocina su abuela en verano?",
+     "a": "gazpacho",
      "o": [
-      "He has glasses eyes.",
-      "She wears glasses."
+      "paella",
+      "pizza"
      ],
-     "sayAfter": "He wears glasses.",
-     "sayLang": "en",
-     "wide": true,
-     "e": "Para hablar de gafas se usa «wear», llevar puesto. «He» es él: He wears glasses."
+     "e": "En verano, su abuela cocina gazpacho, una sopa fría de tomate."
     },
     {
-     "t": "order",
-     "q": "Ordena: «Mi abuela es mayor y simpática»",
-     "a": [
-      "My",
-      "grandma",
-      "is",
-      "old",
-      "and",
-      "kind."
+     "q": "¿Cuándo es la feria?",
+     "a": "en abril",
+     "o": [
+      "en diciembre",
+      "en agosto"
      ],
-     "sep": " ",
-     "e": "My grandma is old and kind.",
-     "sayAfter": "My grandma is old and kind.",
-     "sayLang": "en"
+     "e": "La Feria de Sevilla se celebra en abril."
+    },
+    {
+     "t": "tf",
+     "q": "Sevilla está en el norte de España.",
+     "a": false,
+     "e": "In the south of Spain."
     }
-   ]
+   ],
+   "piece": "copa-campeones",
+   "tras": "i4-red-1"
   },
   {
    "id": "i4-sal-1",
@@ -4489,11 +3901,2177 @@
      ],
      "e": "Healthy es saludable. Los dulces y las patatas fritas, mejor solo de vez en cuando."
     }
-   ]
+   ],
+   "piece": "corona-reina",
+   "tras": "i4-gen-3"
+  },
+  {
+   "id": "i4-coc-1",
+   "zone": "voc5",
+   "title": "Let's cook!",
+   "emoji": "👩‍🍳",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Some and any",
+    "emoji": "📘",
+    "text": "rice (arroz), noodles (fideos), meat (carne), prawns (gambas), soup (sopa), onion (cebolla), salt (sal).\nThere is some rice. (Hay arroz.) There are some prawns. (Hay gambas.)\nThere isn't any cheese. (No hay queso.) There aren't any onions. (No hay cebollas.)"
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "rice",
+     "listen": true,
+     "a": "🍚",
+     "o": [
+      "🍜",
+      "🥩"
+     ],
+     "e": "rice = arroz 🍚"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "rice",
+     "show": "rice",
+     "a": "arroz",
+     "o": [
+      "fideos",
+      "carne"
+     ],
+     "e": "rice significa «arroz»."
+    },
+    {
+     "q": "¿Cómo se dice «arroz» en inglés?",
+     "pic": "🍚",
+     "a": "rice",
+     "o": [
+      "noodles",
+      "meat"
+     ],
+     "e": "«arroz» en inglés es «rice».",
+     "sayAfter": "rice",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "noodles",
+     "listen": true,
+     "a": "🍜",
+     "o": [
+      "🥩",
+      "🍤"
+     ],
+     "e": "noodles = fideos 🍜"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "noodles",
+     "show": "noodles",
+     "a": "fideos",
+     "o": [
+      "carne",
+      "gambas"
+     ],
+     "e": "noodles significa «fideos»."
+    },
+    {
+     "q": "¿Cómo se dice «fideos» en inglés?",
+     "pic": "🍜",
+     "a": "noodles",
+     "o": [
+      "meat",
+      "prawns"
+     ],
+     "e": "«fideos» en inglés es «noodles».",
+     "sayAfter": "noodles",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "meat",
+     "listen": true,
+     "a": "🥩",
+     "o": [
+      "🍤",
+      "🥣"
+     ],
+     "e": "meat = carne 🥩"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "meat",
+     "show": "meat",
+     "a": "carne",
+     "o": [
+      "gambas",
+      "sopa"
+     ],
+     "e": "meat significa «carne»."
+    },
+    {
+     "q": "¿Cómo se dice «carne» en inglés?",
+     "pic": "🥩",
+     "a": "meat",
+     "o": [
+      "prawns",
+      "soup"
+     ],
+     "e": "«carne» en inglés es «meat».",
+     "sayAfter": "meat",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "prawns",
+     "listen": true,
+     "a": "🍤",
+     "o": [
+      "🥣",
+      "🧂"
+     ],
+     "e": "prawns = gambas 🍤"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "prawns",
+     "show": "prawns",
+     "a": "gambas",
+     "o": [
+      "sopa",
+      "cebolla"
+     ],
+     "e": "prawns significa «gambas»."
+    },
+    {
+     "q": "¿Cómo se dice «gambas» en inglés?",
+     "pic": "🍤",
+     "a": "prawns",
+     "o": [
+      "soup",
+      "onion"
+     ],
+     "e": "«gambas» en inglés es «prawns».",
+     "sayAfter": "prawns",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "soup",
+     "listen": true,
+     "a": "🥣",
+     "o": [
+      "🧂",
+      "🥜"
+     ],
+     "e": "soup = sopa 🥣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "soup",
+     "show": "soup",
+     "a": "sopa",
+     "o": [
+      "cebolla",
+      "sal"
+     ],
+     "e": "soup significa «sopa»."
+    },
+    {
+     "q": "¿Cómo se dice «sopa» en inglés?",
+     "pic": "🥣",
+     "a": "soup",
+     "o": [
+      "onion",
+      "salt"
+     ],
+     "e": "«sopa» en inglés es «soup».",
+     "sayAfter": "soup",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "onion",
+     "show": "onion",
+     "a": "cebolla",
+     "o": [
+      "sal",
+      "frutos secos"
+     ],
+     "e": "onion significa «cebolla»."
+    },
+    {
+     "q": "¿Cómo se dice «cebolla» en inglés?",
+     "a": "onion",
+     "o": [
+      "salt",
+      "nuts"
+     ],
+     "e": "«cebolla» en inglés es «onion».",
+     "sayAfter": "onion",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "salt",
+     "listen": true,
+     "a": "🧂",
+     "o": [
+      "🥜",
+      "🍚"
+     ],
+     "e": "salt = sal 🧂"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "salt",
+     "show": "salt",
+     "a": "sal",
+     "o": [
+      "frutos secos",
+      "alubias"
+     ],
+     "e": "salt significa «sal»."
+    },
+    {
+     "q": "¿Cómo se dice «sal» en inglés?",
+     "pic": "🧂",
+     "a": "salt",
+     "o": [
+      "nuts",
+      "beans"
+     ],
+     "e": "«sal» en inglés es «salt».",
+     "sayAfter": "salt",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "nuts",
+     "listen": true,
+     "a": "🥜",
+     "o": [
+      "🍚",
+      "🍜"
+     ],
+     "e": "nuts = frutos secos 🥜"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "nuts",
+     "show": "nuts",
+     "a": "frutos secos",
+     "o": [
+      "alubias",
+      "arroz"
+     ],
+     "e": "nuts significa «frutos secos»."
+    },
+    {
+     "q": "¿Cómo se dice «frutos secos» en inglés?",
+     "pic": "🥜",
+     "a": "nuts",
+     "o": [
+      "beans",
+      "rice"
+     ],
+     "e": "«frutos secos» en inglés es «nuts».",
+     "sayAfter": "nuts",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "beans",
+     "show": "beans",
+     "a": "alubias",
+     "o": [
+      "arroz",
+      "fideos"
+     ],
+     "e": "beans significa «alubias»."
+    },
+    {
+     "q": "¿Cómo se dice «alubias» en inglés?",
+     "a": "beans",
+     "o": [
+      "rice",
+      "noodles"
+     ],
+     "e": "«alubias» en inglés es «beans».",
+     "sayAfter": "beans",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "There is ___ rice.",
+     "a": "some",
+     "o": [
+      "any",
+      "a"
+     ],
+     "e": "En frases afirmativas: some.",
+     "sayAfter": "There is some rice.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "There aren't ___ onions.",
+     "a": "any",
+     "o": [
+      "some",
+      "a"
+     ],
+     "e": "En frases negativas: any.",
+     "sayAfter": "There aren't any onions.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «There isn't any cheese»?",
+     "en": "There isn't any cheese.",
+     "a": "No hay queso.",
+     "o": [
+      "Hay queso.",
+      "No me gusta el queso."
+     ],
+     "wide": true,
+     "e": "«There isn't any cheese» significa «No hay queso.».",
+     "pic": "🧀"
+    },
+    {
+     "q": "¿Qué significa «There are some prawns»?",
+     "en": "There are some prawns.",
+     "a": "Hay gambas.",
+     "o": [
+      "No hay gambas.",
+      "Quiero gambas."
+     ],
+     "wide": true,
+     "e": "«There are some prawns» significa «Hay gambas.».",
+     "pic": "🍤"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Hay sopa»",
+     "a": [
+      "There",
+      "is",
+      "some",
+      "soup."
+     ],
+     "sep": " ",
+     "e": "There is some soup.",
+     "sayAfter": "There is some soup.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "rice",
+       "arroz"
+      ],
+      [
+       "meat",
+       "carne"
+      ],
+      [
+       "salt",
+       "sal"
+      ],
+      [
+       "beans",
+       "alubias"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    }
+   ],
+   "piece": "tetera-cosmica"
+  },
+  {
+   "id": "i4-coc-2",
+   "zone": "voc5",
+   "title": "What would you like?",
+   "emoji": "🍽️",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "At the restaurant",
+    "emoji": "📘",
+    "text": "What would you like? (¿Qué le gustaría tomar?)\nI'd like some soup, please. (Me gustaría sopa, por favor.)\nAnything else? (¿Algo más?)\nIs there any salt? (¿Hay sal?) Yes, there is. / No, there isn't.\nAre there any nuts? (¿Hay frutos secos?) Yes, there are. / No, there aren't."
+   },
+   "items": [
+    {
+     "q": "¿Qué significa «What would you like?»?",
+     "en": "What would you like?",
+     "a": "¿Qué te gustaría tomar?",
+     "o": [
+      "¿Qué hora es?",
+      "¿Te gusta?"
+     ],
+     "wide": true,
+     "e": "«What would you like?» significa «¿Qué te gustaría tomar?»."
+    },
+    {
+     "q": "¿Qué significa «I'd like a sandwich, please»?",
+     "en": "I'd like a sandwich, please.",
+     "a": "Me gustaría un bocadillo, por favor.",
+     "o": [
+      "Me gustan los bocadillos.",
+      "No quiero bocadillo."
+     ],
+     "wide": true,
+     "e": "«I'd like a sandwich, please» significa «Me gustaría un bocadillo, por favor.».",
+     "pic": "🥪"
+    },
+    {
+     "q": "¿Qué significa «Anything else?»?",
+     "en": "Anything else?",
+     "a": "¿Algo más?",
+     "o": [
+      "¿Cuánto es?",
+      "¿Dónde está?"
+     ],
+     "wide": true,
+     "e": "«Anything else?» significa «¿Algo más?»."
+    },
+    {
+     "q": "¿Qué significa «Is there any salt?»?",
+     "en": "Is there any salt?",
+     "a": "¿Hay sal?",
+     "o": [
+      "¿Quieres sal?",
+      "No hay sal."
+     ],
+     "wide": true,
+     "e": "«Is there any salt?» significa «¿Hay sal?».",
+     "pic": "🧂"
+    },
+    {
+     "q": "¿Qué significa «Are there any eggs?»?",
+     "en": "Are there any eggs?",
+     "a": "¿Hay huevos?",
+     "o": [
+      "Hay huevos.",
+      "¿Te gustan los huevos?"
+     ],
+     "wide": true,
+     "e": "«Are there any eggs?» significa «¿Hay huevos?».",
+     "pic": "🥚"
+    },
+    {
+     "q": "Is there any water?",
+     "a": "Yes, there is.",
+     "o": [
+      "Yes, there are.",
+      "Yes, it does."
+     ],
+     "e": "Con «is there», contestamos «there is».",
+     "en": "Is there any water?",
+     "wide": true
+    },
+    {
+     "q": "Are there any nuts?",
+     "a": "No, there aren't.",
+     "o": [
+      "No, there isn't.",
+      "No, I don't."
+     ],
+     "e": "Con «are there», contestamos «there aren't».",
+     "en": "Are there any nuts?",
+     "wide": true
+    },
+    {
+     "q": "What would you like?",
+     "a": "I'd like some rice, please.",
+     "o": [
+      "I'm ten.",
+      "It's Monday."
+     ],
+     "e": "Pedimos con «I'd like».",
+     "en": "What would you like?",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se dice «Me gustaría sopa, por favor»?",
+     "a": "I'd like some soup, please.",
+     "o": [
+      "I like soup.",
+      "There is soup, please."
+     ],
+     "wide": true,
+     "e": "I'd like some soup, please.",
+     "sayAfter": "I'd like some soup, please.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Hay queso?»",
+     "a": [
+      "Is",
+      "there",
+      "any",
+      "cheese?"
+     ],
+     "sep": " ",
+     "e": "Is there any cheese?",
+     "sayAfter": "Is there any cheese?",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Qué te gustaría?»",
+     "a": [
+      "What",
+      "would",
+      "you",
+      "like?"
+     ],
+     "sep": " ",
+     "e": "What would you like?",
+     "sayAfter": "What would you like?",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "please",
+       "por favor"
+      ],
+      [
+       "thank you",
+       "gracias"
+      ],
+      [
+       "anything else?",
+       "¿algo más?"
+      ],
+      [
+       "here you are",
+       "aquí tienes"
+      ]
+     ],
+     "e": "Frases para el restaurante."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la conversación",
+     "a": [
+      "What would you like?",
+      "I'd like a pizza, please.",
+      "Here you are.",
+      "Thank you!"
+     ],
+     "e": "Así se pide en un restaurante."
+    }
+   ],
+   "piece": "postal-londres"
+  },
+  {
+   "id": "i4-dia-1",
+   "zone": "voc2",
+   "title": "My daily routine",
+   "emoji": "⏰",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "My daily routine",
+    "emoji": "📘",
+    "text": "La rutina diaria: get up (levantarse), have breakfast (desayunar), brush my teeth (lavarme los dientes), go to school (ir al colegio), have lunch (comer), do my homework (hacer los deberes), have a shower (ducharme), go to bed (acostarme).\nI get up at 8 o'clock = Me levanto a las 8."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "get up",
+     "listen": true,
+     "a": "🛏️",
+     "o": [
+      "🌙",
+      "🥣"
+     ],
+     "e": "get up = levantarse 🛏️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "get up",
+     "show": "get up",
+     "a": "levantarse",
+     "o": [
+      "acostarme",
+      "desayunar"
+     ],
+     "e": "get up significa «levantarse»."
+    },
+    {
+     "q": "¿Cómo se dice «levantarse» en inglés?",
+     "a": "get up",
+     "o": [
+      "go to bed",
+      "have breakfast"
+     ],
+     "e": "«levantarse» en inglés es «get up».",
+     "sayAfter": "get up",
+     "sayLang": "en",
+     "pic": "🛏️"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "have breakfast",
+     "listen": true,
+     "a": "🥣",
+     "o": [
+      "🚿",
+      "📓"
+     ],
+     "e": "have breakfast = desayunar 🥣"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "have breakfast",
+     "show": "have breakfast",
+     "a": "desayunar",
+     "o": [
+      "ducharme",
+      "hacer los deberes"
+     ],
+     "e": "have breakfast significa «desayunar»."
+    },
+    {
+     "q": "¿Cómo se dice «desayunar» en inglés?",
+     "a": "have breakfast",
+     "o": [
+      "have a shower",
+      "do my homework"
+     ],
+     "e": "«desayunar» en inglés es «have breakfast».",
+     "sayAfter": "have breakfast",
+     "sayLang": "en",
+     "pic": "🥣"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "brush my teeth",
+     "listen": true,
+     "a": "🦷",
+     "o": [
+      "🍽️",
+      "🛏️"
+     ],
+     "e": "brush my teeth = lavarme los dientes 🦷"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "brush my teeth",
+     "show": "brush my teeth",
+     "a": "lavarme los dientes",
+     "o": [
+      "comer",
+      "levantarse"
+     ],
+     "e": "brush my teeth significa «lavarme los dientes»."
+    },
+    {
+     "q": "¿Cómo se dice «lavarme los dientes» en inglés?",
+     "a": "brush my teeth",
+     "o": [
+      "have lunch",
+      "get up"
+     ],
+     "e": "«lavarme los dientes» en inglés es «brush my teeth».",
+     "sayAfter": "brush my teeth",
+     "sayLang": "en",
+     "pic": "🦷"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "go to school",
+     "listen": true,
+     "a": "🏫",
+     "o": [
+      "🥣",
+      "🌙"
+     ],
+     "e": "go to school = ir al colegio 🏫"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "go to school",
+     "show": "go to school",
+     "a": "ir al colegio",
+     "o": [
+      "desayunar",
+      "acostarme"
+     ],
+     "e": "go to school significa «ir al colegio»."
+    },
+    {
+     "q": "¿Cómo se dice «ir al colegio» en inglés?",
+     "a": "go to school",
+     "o": [
+      "have breakfast",
+      "go to bed"
+     ],
+     "e": "«ir al colegio» en inglés es «go to school».",
+     "sayAfter": "go to school",
+     "sayLang": "en",
+     "pic": "🏫"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "have lunch",
+     "listen": true,
+     "a": "🍽️",
+     "o": [
+      "🚿",
+      "🌙"
+     ],
+     "e": "have lunch = comer 🍽️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "have lunch",
+     "show": "have lunch",
+     "a": "comer",
+     "o": [
+      "ducharme",
+      "acostarme"
+     ],
+     "e": "have lunch significa «comer»."
+    },
+    {
+     "q": "¿Cómo se dice «comer» en inglés?",
+     "a": "have lunch",
+     "o": [
+      "have a shower",
+      "go to bed"
+     ],
+     "e": "«comer» en inglés es «have lunch».",
+     "sayAfter": "have lunch",
+     "sayLang": "en",
+     "pic": "🍽️"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "do my homework",
+     "listen": true,
+     "a": "📓",
+     "o": [
+      "🌙",
+      "🛏️"
+     ],
+     "e": "do my homework = hacer los deberes 📓"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "do my homework",
+     "show": "do my homework",
+     "a": "hacer los deberes",
+     "o": [
+      "acostarme",
+      "levantarse"
+     ],
+     "e": "do my homework significa «hacer los deberes»."
+    },
+    {
+     "q": "¿Cómo se dice «hacer los deberes» en inglés?",
+     "a": "do my homework",
+     "o": [
+      "go to bed",
+      "get up"
+     ],
+     "e": "«hacer los deberes» en inglés es «do my homework».",
+     "sayAfter": "do my homework",
+     "sayLang": "en",
+     "pic": "📓"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "have a shower",
+     "listen": true,
+     "a": "🚿",
+     "o": [
+      "🍽️",
+      "📓"
+     ],
+     "e": "have a shower = ducharme 🚿"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "have a shower",
+     "show": "have a shower",
+     "a": "ducharme",
+     "o": [
+      "comer",
+      "hacer los deberes"
+     ],
+     "e": "have a shower significa «ducharme»."
+    },
+    {
+     "q": "¿Cómo se dice «ducharme» en inglés?",
+     "a": "have a shower",
+     "o": [
+      "have lunch",
+      "do my homework"
+     ],
+     "e": "«ducharme» en inglés es «have a shower».",
+     "sayAfter": "have a shower",
+     "sayLang": "en",
+     "pic": "🚿"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "go to bed",
+     "listen": true,
+     "a": "🌙",
+     "o": [
+      "🦷",
+      "📓"
+     ],
+     "e": "go to bed = acostarme 🌙"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "go to bed",
+     "show": "go to bed",
+     "a": "acostarme",
+     "o": [
+      "lavarme los dientes",
+      "hacer los deberes"
+     ],
+     "e": "go to bed significa «acostarme»."
+    },
+    {
+     "q": "¿Cómo se dice «acostarme» en inglés?",
+     "a": "go to bed",
+     "o": [
+      "brush my teeth",
+      "do my homework"
+     ],
+     "e": "«acostarme» en inglés es «go to bed».",
+     "sayAfter": "go to bed",
+     "sayLang": "en",
+     "pic": "🌙"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "have breakfast",
+       "desayunar"
+      ],
+      [
+       "brush my teeth",
+       "lavarme los dientes"
+      ],
+      [
+       "get up",
+       "levantarse"
+      ],
+      [
+       "do my homework",
+       "hacer los deberes"
+      ]
+     ],
+     "e": "have breakfast = desayunar, brush my teeth = lavarme los dientes, get up = levantarse, do my homework = hacer los deberes"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "have a shower",
+       "ducharme"
+      ],
+      [
+       "brush my teeth",
+       "lavarme los dientes"
+      ],
+      [
+       "have breakfast",
+       "desayunar"
+      ],
+      [
+       "have lunch",
+       "comer"
+      ]
+     ],
+     "e": "have a shower = ducharme, brush my teeth = lavarme los dientes, have breakfast = desayunar, have lunch = comer"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase: «Me levanto a las siete»",
+     "a": [
+      "I",
+      "get",
+      "up",
+      "at",
+      "seven."
+     ],
+     "sep": " ",
+     "e": "I get up at seven. = Me levanto a las siete.",
+     "sayAfter": "I get up at seven.",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué haces primero por la mañana?",
+     "a": "I get up.",
+     "o": [
+      "I go to bed.",
+      "I have dinner."
+     ],
+     "sayAfter": "I get up.",
+     "sayLang": "en",
+     "e": "«I get up» es «me levanto», lo primero que hacemos por la mañana. «I go to bed» es acostarse."
+    },
+    {
+     "t": "tf",
+     "q": "«I go to bed in the morning.» ¿Es lógico?",
+     "a": false,
+     "e": "Normalmente: I go to bed at night.",
+     "sayAfter": "I go to bed at night.",
+     "sayLang": "en"
+    }
+   ],
+   "piece": "paraguas-meteoritos",
+   "tras": "i4-cal-2"
+  },
+  {
+   "id": "i4-dia-2",
+   "zone": "voc2",
+   "title": "What time is it?",
+   "emoji": "🕒",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "What time is it?",
+    "emoji": "📘",
+    "text": "Las horas: It's three o'clock (las 3 en punto). It's half past three (las 3 y media). It's quarter past three (las 3 y cuarto). It's quarter to four (las 4 menos cuarto)."
+   },
+   "items": [
+    {
+     "q": "¿Qué hora es «It's half past two»?",
+     "a": "las dos y media",
+     "o": [
+      "las dos y cuarto",
+      "las tres menos cuarto"
+     ],
+     "en": "It's half past two.",
+     "sayAfter": "It's half past two.",
+     "sayLang": "en",
+     "e": "«Half past» significa «y media»: half past two son las dos y media."
+    },
+    {
+     "q": "¿Qué hora es «It's quarter past five»?",
+     "a": "las cinco y cuarto",
+     "o": [
+      "las cinco y media",
+      "las seis menos cuarto"
+     ],
+     "en": "It's quarter past five.",
+     "sayAfter": "It's quarter past five.",
+     "sayLang": "en",
+     "e": "«Quarter past» significa «y cuarto»: quarter past five son las cinco y cuarto."
+    },
+    {
+     "q": "¿Qué hora es «It's quarter to nine»?",
+     "a": "las nueve menos cuarto",
+     "o": [
+      "las nueve y cuarto",
+      "las ocho y media"
+     ],
+     "en": "It's quarter to nine.",
+     "sayAfter": "It's quarter to nine.",
+     "sayLang": "en",
+     "e": "«Quarter to» significa «menos cuarto»: quarter to nine son las nueve menos cuarto."
+    },
+    {
+     "q": "¿Qué hora es «It's seven o'clock»?",
+     "a": "las siete en punto",
+     "o": [
+      "las siete y media",
+      "las once"
+     ],
+     "en": "It's seven o'clock.",
+     "sayAfter": "It's seven o'clock.",
+     "sayLang": "en",
+     "e": "«O'clock» significa «en punto»: seven o'clock son las siete en punto."
+    },
+    {
+     "q": "¿Cómo se dice «las diez y media»?",
+     "a": "It's half past ten.",
+     "o": [
+      "It's half to ten.",
+      "It's ten half."
+     ],
+     "sayAfter": "It's half past ten.",
+     "sayLang": "en",
+     "wide": true,
+     "e": "«Y media» se dice «half past»: It's half past ten."
+    },
+    {
+     "q": "¿Cómo se dice «las cuatro y cuarto»?",
+     "a": "It's quarter past four.",
+     "o": [
+      "It's quarter to four.",
+      "It's four quarter."
+     ],
+     "sayAfter": "It's quarter past four.",
+     "sayLang": "en",
+     "wide": true,
+     "e": "«Y cuarto» se dice «quarter past»: It's quarter past four."
+    },
+    {
+     "q": "¿Cómo se dice «las doce en punto»?",
+     "a": "It's twelve o'clock.",
+     "o": [
+      "It's twelve half.",
+      "It's twenty o'clock."
+     ],
+     "sayAfter": "It's twelve o'clock.",
+     "sayLang": "en",
+     "wide": true,
+     "e": "«En punto» se dice «o'clock»: It's twelve o'clock."
+    },
+    {
+     "q": "¿Qué significa «What time is it?»",
+     "a": "¿Qué hora es?",
+     "o": [
+      "¿Qué tiempo hace?",
+      "¿Cuántos años tienes?"
+     ],
+     "en": "What time is it?",
+     "sayAfter": "What time is it?",
+     "sayLang": "en",
+     "e": "«What time is it?» pregunta la hora. «¿Qué tiempo hace?» sería «What's the weather like?»."
+    },
+    {
+     "q": "¿Qué significa «I have lunch at two o'clock»?",
+     "a": "Como a las dos.",
+     "o": [
+      "Desayuno a las dos.",
+      "Ceno a las dos."
+     ],
+     "en": "I have lunch at two o'clock.",
+     "wide": true,
+     "e": "«Have lunch» es comer al mediodía. «Have breakfast» es desayunar y «have dinner», cenar."
+    },
+    {
+     "q": "¿Qué hora es «It's quarter to twelve»?",
+     "a": "las doce menos cuarto",
+     "o": [
+      "las doce y cuarto",
+      "las once y media"
+     ],
+     "en": "It's quarter to twelve.",
+     "sayAfter": "It's quarter to twelve.",
+     "sayLang": "en",
+     "e": "«Quarter to twelve» son las doce menos cuarto."
+    }
+   ],
+   "piece": "bus-espacial",
+   "tras": "i4-dia-1"
+  },
+  {
+   "id": "i4-dia-3",
+   "zone": "voc2",
+   "title": "How often…?",
+   "emoji": "🔁",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Always, often, sometimes, never",
+    "emoji": "📘",
+    "text": "always (siempre), often (a menudo), sometimes (a veces), never (nunca).\nHow often do you go to the library? (¿Cada cuánto vas a la biblioteca?)\nI sometimes go to the library.\nDo you tidy up at the weekend? Yes, I do. / No, I don't."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "borrow a book",
+     "listen": true,
+     "a": "📖",
+     "o": [
+      "🛒",
+      "👫"
+     ],
+     "e": "borrow a book = sacar un libro prestado 📖"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "borrow a book",
+     "show": "borrow a book",
+     "a": "sacar un libro prestado",
+     "o": [
+      "comprar comida",
+      "quedar con amigos"
+     ],
+     "e": "borrow a book significa «sacar un libro prestado»."
+    },
+    {
+     "q": "¿Cómo se dice «sacar un libro prestado» en inglés?",
+     "pic": "📖",
+     "a": "borrow a book",
+     "o": [
+      "buy food",
+      "meet friends"
+     ],
+     "e": "«sacar un libro prestado» en inglés es «borrow a book».",
+     "sayAfter": "borrow a book",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "buy food",
+     "listen": true,
+     "a": "🛒",
+     "o": [
+      "👫",
+      "💌"
+     ],
+     "e": "buy food = comprar comida 🛒"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "buy food",
+     "show": "buy food",
+     "a": "comprar comida",
+     "o": [
+      "quedar con amigos",
+      "mandar una tarjeta"
+     ],
+     "e": "buy food significa «comprar comida»."
+    },
+    {
+     "q": "¿Cómo se dice «comprar comida» en inglés?",
+     "pic": "🛒",
+     "a": "buy food",
+     "o": [
+      "meet friends",
+      "send a card"
+     ],
+     "e": "«comprar comida» en inglés es «buy food».",
+     "sayAfter": "buy food",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "meet friends",
+     "listen": true,
+     "a": "👫",
+     "o": [
+      "💌",
+      "✍️"
+     ],
+     "e": "meet friends = quedar con amigos 👫"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "meet friends",
+     "show": "meet friends",
+     "a": "quedar con amigos",
+     "o": [
+      "mandar una tarjeta",
+      "escribir un cuento"
+     ],
+     "e": "meet friends significa «quedar con amigos»."
+    },
+    {
+     "q": "¿Cómo se dice «quedar con amigos» en inglés?",
+     "pic": "👫",
+     "a": "meet friends",
+     "o": [
+      "send a card",
+      "write a story"
+     ],
+     "e": "«quedar con amigos» en inglés es «meet friends».",
+     "sayAfter": "meet friends",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "send a card",
+     "listen": true,
+     "a": "💌",
+     "o": [
+      "✍️",
+      "🧹"
+     ],
+     "e": "send a card = mandar una tarjeta 💌"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "send a card",
+     "show": "send a card",
+     "a": "mandar una tarjeta",
+     "o": [
+      "escribir un cuento",
+      "ordenar"
+     ],
+     "e": "send a card significa «mandar una tarjeta»."
+    },
+    {
+     "q": "¿Cómo se dice «mandar una tarjeta» en inglés?",
+     "pic": "💌",
+     "a": "send a card",
+     "o": [
+      "write a story",
+      "tidy up"
+     ],
+     "e": "«mandar una tarjeta» en inglés es «send a card».",
+     "sayAfter": "send a card",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "write a story",
+     "listen": true,
+     "a": "✍️",
+     "o": [
+      "🧹",
+      "💻"
+     ],
+     "e": "write a story = escribir un cuento ✍️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "write a story",
+     "show": "write a story",
+     "a": "escribir un cuento",
+     "o": [
+      "ordenar",
+      "conectarse a internet"
+     ],
+     "e": "write a story significa «escribir un cuento»."
+    },
+    {
+     "q": "¿Cómo se dice «escribir un cuento» en inglés?",
+     "pic": "✍️",
+     "a": "write a story",
+     "o": [
+      "tidy up",
+      "go online"
+     ],
+     "e": "«escribir un cuento» en inglés es «write a story».",
+     "sayAfter": "write a story",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "tidy up",
+     "listen": true,
+     "a": "🧹",
+     "o": [
+      "💻",
+      "📖"
+     ],
+     "e": "tidy up = ordenar 🧹"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "tidy up",
+     "show": "tidy up",
+     "a": "ordenar",
+     "o": [
+      "conectarse a internet",
+      "sacar un libro prestado"
+     ],
+     "e": "tidy up significa «ordenar»."
+    },
+    {
+     "q": "¿Cómo se dice «ordenar» en inglés?",
+     "pic": "🧹",
+     "a": "tidy up",
+     "o": [
+      "go online",
+      "borrow a book"
+     ],
+     "e": "«ordenar» en inglés es «tidy up».",
+     "sayAfter": "tidy up",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "go online",
+     "listen": true,
+     "a": "💻",
+     "o": [
+      "📖",
+      "🛒"
+     ],
+     "e": "go online = conectarse a internet 💻"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "go online",
+     "show": "go online",
+     "a": "conectarse a internet",
+     "o": [
+      "sacar un libro prestado",
+      "comprar comida"
+     ],
+     "e": "go online significa «conectarse a internet»."
+    },
+    {
+     "q": "¿Cómo se dice «conectarse a internet» en inglés?",
+     "pic": "💻",
+     "a": "go online",
+     "o": [
+      "borrow a book",
+      "buy food"
+     ],
+     "e": "«conectarse a internet» en inglés es «go online».",
+     "sayAfter": "go online",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «I always brush my teeth»?",
+     "en": "I always brush my teeth.",
+     "a": "Siempre me cepillo los dientes.",
+     "o": [
+      "A veces me cepillo los dientes.",
+      "Nunca me cepillo los dientes."
+     ],
+     "wide": true,
+     "e": "«I always brush my teeth» significa «Siempre me cepillo los dientes.».",
+     "pic": "🦷"
+    },
+    {
+     "q": "¿Qué significa «She never watches TV»?",
+     "en": "She never watches TV.",
+     "a": "Ella nunca ve la tele.",
+     "o": [
+      "Ella siempre ve la tele.",
+      "Ella ve la tele a veces."
+     ],
+     "wide": true,
+     "e": "«She never watches TV» significa «Ella nunca ve la tele.».",
+     "pic": "📺"
+    },
+    {
+     "q": "¿Qué significa «How often do you go to the cinema?»?",
+     "en": "How often do you go to the cinema?",
+     "a": "¿Cada cuánto vas al cine?",
+     "o": [
+      "¿Dónde está el cine?",
+      "¿Cuándo empieza la película?"
+     ],
+     "wide": true,
+     "e": "«How often do you go to the cinema?» significa «¿Cada cuánto vas al cine?»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena de más a menos veces",
+     "a": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "e": "Siempre, a menudo, a veces, nunca."
+    },
+    {
+     "q": "Do you go online at the weekend?",
+     "a": "Yes, I do.",
+     "o": [
+      "Yes, I am.",
+      "Yes, it is."
+     ],
+     "e": "Con «do you», contestamos «I do».",
+     "en": "Do you go online at the weekend?"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «A veces quedo con amigos»",
+     "a": [
+      "I",
+      "sometimes",
+      "meet",
+      "friends."
+     ],
+     "sep": " ",
+     "e": "I sometimes meet friends.",
+     "sayAfter": "I sometimes meet friends.",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "always",
+       "siempre"
+      ],
+      [
+       "often",
+       "a menudo"
+      ],
+      [
+       "sometimes",
+       "a veces"
+      ],
+      [
+       "never",
+       "nunca"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    }
+   ],
+   "piece": "cohete-juguete"
+  },
+  {
+   "id": "i4-gra-4",
+   "zone": "voc2",
+   "title": "Questions",
+   "emoji": "❓",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Questions",
+    "emoji": "📘",
+    "text": "Para preguntar: What? (¿qué?), Where? (¿dónde?), When? (¿cuándo?), Who? (¿quién?), How many? (¿cuántos?), How old? (¿cuántos años?), What time? (¿a qué hora?).\nWhere do you live? — I live in Málaga."
+   },
+   "items": [
+    {
+     "q": "¿Qué palabra pregunta por un lugar?",
+     "a": "Where",
+     "o": [
+      "When",
+      "Who"
+     ],
+     "e": "«Where» pregunta dónde. «When» es cuándo y «who», quién."
+    },
+    {
+     "q": "¿Qué palabra pregunta por una persona?",
+     "a": "Who",
+     "o": [
+      "What",
+      "Where"
+     ],
+     "e": "«Who» pregunta quién. «What» es qué y «where», dónde."
+    },
+    {
+     "q": "Where do you live?",
+     "a": "I live in Granada.",
+     "o": [
+      "I'm nine.",
+      "At five o'clock."
+     ],
+     "sayAfter": "I live in Granada.",
+     "sayLang": "en",
+     "e": "«Where do you live?» pregunta dónde vives, y se responde con un lugar."
+    },
+    {
+     "q": "How old are you?",
+     "a": "I'm nine years old.",
+     "o": [
+      "I live in Jaén.",
+      "I like pizza."
+     ],
+     "sayAfter": "I'm nine years old.",
+     "sayLang": "en",
+     "e": "«How old are you?» pregunta tu edad: I'm nine years old."
+    },
+    {
+     "q": "What time do you get up?",
+     "a": "At eight o'clock.",
+     "o": [
+      "In Córdoba.",
+      "My mum."
+     ],
+     "sayAfter": "I get up at eight o'clock.",
+     "sayLang": "en",
+     "e": "«What time...?» pregunta a qué hora, y se responde con una hora: At eight o'clock."
+    },
+    {
+     "q": "How many brothers have you got?",
+     "a": "I've got two.",
+     "o": [
+      "I'm two.",
+      "It's two o'clock."
+     ],
+     "sayAfter": "I've got two brothers.",
+     "sayLang": "en",
+     "e": "«How many...?» pregunta cuántos. «Have you got» se responde con «I've got»."
+    },
+    {
+     "q": "Who is your best friend?",
+     "a": "My best friend is Lucía.",
+     "o": [
+      "It is Monday.",
+      "I am happy."
+     ],
+     "sayAfter": "My best friend is Lucía.",
+     "sayLang": "en",
+     "wide": true,
+     "e": "«Who» pregunta por una persona, así que la respuesta es un nombre."
+    },
+    {
+     "q": "When is your birthday?",
+     "a": "It's in June.",
+     "o": [
+      "It's in Sevilla.",
+      "It's my dog."
+     ],
+     "sayAfter": "My birthday is in June.",
+     "sayLang": "en",
+     "e": "«When» pregunta cuándo, y respondemos con un mes: It's in June."
+    },
+    {
+     "q": "What is your favourite subject?",
+     "a": "Science!",
+     "o": [
+      "Six!",
+      "Yesterday!"
+     ],
+     "sayAfter": "My favourite subject is science.",
+     "sayLang": "en",
+     "e": "«Favourite subject» es la asignatura favorita: Science, Ciencias."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la pregunta",
+     "a": [
+      "Where",
+      "is",
+      "the",
+      "museum?"
+     ],
+     "sep": " ",
+     "e": "Where is the museum?",
+     "sayAfter": "Where is the museum?",
+     "sayLang": "en"
+    }
+   ],
+   "piece": "casco-astronauta",
+   "tras": "i4-gra-3"
+  },
+  {
+   "id": "i4-red-5",
+   "zone": "voc2",
+   "title": "Focus on Andalusia",
+   "emoji": "🏰",
+   "count": 6,
+   "reading": {
+    "kind": "cuento",
+    "title": "Focus on Andalusia",
+    "emoji": "🏰",
+    "text": "Hello! My name is Carmen and I live in Andalusia, in the south of Spain.\nIn Granada there is a famous palace: the Alhambra. It's very old and beautiful. In Seville there is a tall tower: the Giralda.\nAndalusia is very sunny, so there are many solar panels. The sun gives us clean energy!\nI like adventure sports. In winter I go skiing in Sierra Nevada, and in summer I go windsurfing in Tarifa.\nWhat about you?"
+   },
+   "items": [
+    {
+     "q": "Where is Andalusia?",
+     "a": "in the south of Spain",
+     "o": [
+      "in the north of Spain",
+      "in Scotland"
+     ],
+     "e": "Carmen lives in the south of Spain.",
+     "wide": true,
+     "en": "Where is Andalusia?"
+    },
+    {
+     "q": "What is the Alhambra?",
+     "a": "a palace",
+     "o": [
+      "a beach",
+      "a sport"
+     ],
+     "e": "It's a famous palace in Granada.",
+     "pic": "🏰",
+     "en": "What is the Alhambra?"
+    },
+    {
+     "q": "Where is the Giralda?",
+     "a": "in Seville",
+     "o": [
+      "in Granada",
+      "in Tarifa"
+     ],
+     "e": "It's a tall tower in Seville.",
+     "en": "Where is the Giralda?"
+    },
+    {
+     "q": "What gives us clean energy?",
+     "a": "the sun",
+     "o": [
+      "the snow",
+      "the sea"
+     ],
+     "e": "There are many solar panels.",
+     "pic": "☀️",
+     "en": "What gives us clean energy?"
+    },
+    {
+     "q": "Where does Carmen go skiing?",
+     "a": "in Sierra Nevada",
+     "o": [
+      "in Tarifa",
+      "in Seville"
+     ],
+     "e": "In winter she goes skiing in Sierra Nevada.",
+     "pic": "⛷️",
+     "wide": true,
+     "en": "Where does Carmen go skiing?"
+    },
+    {
+     "t": "tf",
+     "q": "Carmen goes windsurfing in winter.",
+     "a": false,
+     "e": "She goes windsurfing in summer.",
+     "en": "Carmen goes windsurfing in winter."
+    },
+    {
+     "t": "tf",
+     "q": "The Alhambra is very old.",
+     "a": true,
+     "e": "It's very old and beautiful.",
+     "en": "The Alhambra is very old."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "palace",
+       "palacio"
+      ],
+      [
+       "tower",
+       "torre"
+      ],
+      [
+       "solar panels",
+       "placas solares"
+      ],
+      [
+       "skiing",
+       "esquiar"
+      ]
+     ],
+     "e": "Repasa las palabras en inglés."
+    }
+   ],
+   "piece": "bus-espacial"
+  },
+  {
+   "id": "i4-gra-3",
+   "zone": "gra",
+   "title": "Have got and can",
+   "emoji": "🦸",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Have got and can",
+    "emoji": "📘",
+    "text": "Have got = tener: I have got a brother. She has got a dog.\nNegativa: I haven't got a cat. He hasn't got a bike.\nCan = saber/poder: I can swim. Birds can fly. Fish can't walk.\nPregunta: Have you got…? Can you…?"
+   },
+   "items": [
+    {
+     "q": "Completa: «She ___ got two sisters.»",
+     "a": "has",
+     "o": [
+      "have",
+      "is"
+     ],
+     "e": "Con she: has got.",
+     "sayAfter": "She has got two sisters.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «I ___ got a pet.»",
+     "a": "have",
+     "o": [
+      "has",
+      "am"
+     ],
+     "sayAfter": "I have got a pet.",
+     "sayLang": "en",
+     "e": "Con «I» se usa «have got»: I have got a pet."
+    },
+    {
+     "q": "Completa: «He ___ got a bike.» (negativa)",
+     "a": "hasn't",
+     "o": [
+      "haven't",
+      "isn't"
+     ],
+     "sayAfter": "He hasn't got a bike.",
+     "sayLang": "en",
+     "e": "Con he, she o it se usa «has got», y en negativa «hasn't got»."
+    },
+    {
+     "q": "Completa: «Birds ___ fly.»",
+     "a": "can",
+     "o": [
+      "can't",
+      "has"
+     ],
+     "sayAfter": "Birds can fly.",
+     "sayLang": "en",
+     "e": "Los pájaros pueden volar: Birds can fly."
+    },
+    {
+     "q": "Completa: «Fish ___ walk.»",
+     "a": "can't",
+     "o": [
+      "can",
+      "have"
+     ],
+     "sayAfter": "Fish can't walk.",
+     "sayLang": "en",
+     "e": "Los peces no pueden andar: Fish can't walk."
+    },
+    {
+     "q": "Have you got a brother? (Sí)",
+     "a": "Yes, I have.",
+     "o": [
+      "Yes, I can.",
+      "Yes, I am."
+     ],
+     "sayAfter": "Yes, I have.",
+     "sayLang": "en",
+     "e": "Si preguntan con «Have you got...?», se responde con have: Yes, I have."
+    },
+    {
+     "q": "Can a penguin fly?",
+     "a": "No, it can't.",
+     "o": [
+      "Yes, it can.",
+      "No, it hasn't."
+     ],
+     "e": "Los pingüinos no vuelan, pero nadan muy bien.",
+     "sayAfter": "No, it can't.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "My",
+      "robot",
+      "can",
+      "talk."
+     ],
+     "sep": " ",
+     "e": "My robot can talk.",
+     "sayAfter": "My robot can talk.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "Have",
+      "you",
+      "got",
+      "a",
+      "telescope?"
+     ],
+     "sep": " ",
+     "e": "Have you got a telescope?",
+     "sayAfter": "Have you got a telescope?",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «An astronaut can float in space»?",
+     "a": "Un astronauta puede flotar en el espacio.",
+     "o": [
+      "Un astronauta tiene un espacio.",
+      "Un astronauta no puede flotar."
+     ],
+     "en": "An astronaut can float in space.",
+     "wide": true,
+     "e": "«Can» significa «puede» y «float», flotar."
+    }
+   ],
+   "piece": "postal-londres",
+   "tras": "i4-gra-2"
+  },
+  {
+   "id": "i4-can-1",
+   "zone": "gra",
+   "title": "What are they doing?",
+   "emoji": "🎨",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "What's she doing?",
+    "emoji": "📘",
+    "text": "What's he doing? (¿Qué está haciendo él?) He's doing maths.\nWhat are they doing? (¿Qué están haciendo?) They're making a poster.\nIs she smiling? Yes, she is. / No, she isn't.\nAre they crying? Yes, they are. / No, they aren't."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "doing maths",
+     "listen": true,
+     "a": "🧮",
+     "o": [
+      "✏️",
+      "🌱"
+     ],
+     "e": "doing maths = haciendo matemáticas 🧮"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "doing maths",
+     "show": "doing maths",
+     "a": "haciendo matemáticas",
+     "o": [
+      "haciendo un cartel",
+      "dibujando viñetas"
+     ],
+     "e": "doing maths significa «haciendo matemáticas»."
+    },
+    {
+     "q": "¿Cómo se dice «haciendo matemáticas» en inglés?",
+     "pic": "🧮",
+     "a": "doing maths",
+     "o": [
+      "making a poster",
+      "drawing cartoons"
+     ],
+     "e": "«haciendo matemáticas» en inglés es «doing maths».",
+     "sayAfter": "doing maths",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "making a poster",
+     "show": "making a poster",
+     "a": "haciendo un cartel",
+     "o": [
+      "dibujando viñetas",
+      "cultivando una planta"
+     ],
+     "e": "making a poster significa «haciendo un cartel»."
+    },
+    {
+     "q": "¿Cómo se dice «haciendo un cartel» en inglés?",
+     "a": "making a poster",
+     "o": [
+      "drawing cartoons",
+      "growing a plant"
+     ],
+     "e": "«haciendo un cartel» en inglés es «making a poster».",
+     "sayAfter": "making a poster",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "drawing cartoons",
+     "listen": true,
+     "a": "✏️",
+     "o": [
+      "🌱",
+      "😊"
+     ],
+     "e": "drawing cartoons = dibujando viñetas ✏️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "drawing cartoons",
+     "show": "drawing cartoons",
+     "a": "dibujando viñetas",
+     "o": [
+      "cultivando una planta",
+      "sonriendo"
+     ],
+     "e": "drawing cartoons significa «dibujando viñetas»."
+    },
+    {
+     "q": "¿Cómo se dice «dibujando viñetas» en inglés?",
+     "pic": "✏️",
+     "a": "drawing cartoons",
+     "o": [
+      "growing a plant",
+      "smiling"
+     ],
+     "e": "«dibujando viñetas» en inglés es «drawing cartoons».",
+     "sayAfter": "drawing cartoons",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "growing a plant",
+     "listen": true,
+     "a": "🌱",
+     "o": [
+      "😊",
+      "😢"
+     ],
+     "e": "growing a plant = cultivando una planta 🌱"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "growing a plant",
+     "show": "growing a plant",
+     "a": "cultivando una planta",
+     "o": [
+      "sonriendo",
+      "llorando"
+     ],
+     "e": "growing a plant significa «cultivando una planta»."
+    },
+    {
+     "q": "¿Cómo se dice «cultivando una planta» en inglés?",
+     "pic": "🌱",
+     "a": "growing a plant",
+     "o": [
+      "smiling",
+      "crying"
+     ],
+     "e": "«cultivando una planta» en inglés es «growing a plant».",
+     "sayAfter": "growing a plant",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "smiling",
+     "listen": true,
+     "a": "😊",
+     "o": [
+      "😢",
+      "😂"
+     ],
+     "e": "smiling = sonriendo 😊"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "smiling",
+     "show": "smiling",
+     "a": "sonriendo",
+     "o": [
+      "llorando",
+      "riendo"
+     ],
+     "e": "smiling significa «sonriendo»."
+    },
+    {
+     "q": "¿Cómo se dice «sonriendo» en inglés?",
+     "pic": "😊",
+     "a": "smiling",
+     "o": [
+      "crying",
+      "laughing"
+     ],
+     "e": "«sonriendo» en inglés es «smiling».",
+     "sayAfter": "smiling",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "crying",
+     "listen": true,
+     "a": "😢",
+     "o": [
+      "😂",
+      "🤫"
+     ],
+     "e": "crying = llorando 😢"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "crying",
+     "show": "crying",
+     "a": "llorando",
+     "o": [
+      "riendo",
+      "susurrando"
+     ],
+     "e": "crying significa «llorando»."
+    },
+    {
+     "q": "¿Cómo se dice «llorando» en inglés?",
+     "pic": "😢",
+     "a": "crying",
+     "o": [
+      "laughing",
+      "whispering"
+     ],
+     "e": "«llorando» en inglés es «crying».",
+     "sayAfter": "crying",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "laughing",
+     "listen": true,
+     "a": "😂",
+     "o": [
+      "🤫",
+      "🧮"
+     ],
+     "e": "laughing = riendo 😂"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "laughing",
+     "show": "laughing",
+     "a": "riendo",
+     "o": [
+      "susurrando",
+      "haciendo matemáticas"
+     ],
+     "e": "laughing significa «riendo»."
+    },
+    {
+     "q": "¿Cómo se dice «riendo» en inglés?",
+     "pic": "😂",
+     "a": "laughing",
+     "o": [
+      "whispering",
+      "doing maths"
+     ],
+     "e": "«riendo» en inglés es «laughing».",
+     "sayAfter": "laughing",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "whispering",
+     "listen": true,
+     "a": "🤫",
+     "o": [
+      "🧮",
+      "✏️"
+     ],
+     "e": "whispering = susurrando 🤫"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "whispering",
+     "show": "whispering",
+     "a": "susurrando",
+     "o": [
+      "haciendo matemáticas",
+      "haciendo un cartel"
+     ],
+     "e": "whispering significa «susurrando»."
+    },
+    {
+     "q": "¿Cómo se dice «susurrando» en inglés?",
+     "pic": "🤫",
+     "a": "whispering",
+     "o": [
+      "doing maths",
+      "making a poster"
+     ],
+     "e": "«susurrando» en inglés es «whispering».",
+     "sayAfter": "whispering",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «What's she doing?»?",
+     "en": "What's she doing?",
+     "a": "¿Qué está haciendo ella?",
+     "o": [
+      "¿Dónde está ella?",
+      "¿Quién es ella?"
+     ],
+     "wide": true,
+     "e": "«What's she doing?» significa «¿Qué está haciendo ella?»."
+    },
+    {
+     "q": "¿Qué significa «They're making a robot»?",
+     "en": "They're making a robot.",
+     "a": "Están haciendo un robot.",
+     "o": [
+      "Está haciendo un robot.",
+      "Quieren un robot."
+     ],
+     "wide": true,
+     "e": "«They're making a robot» significa «Están haciendo un robot.».",
+     "pic": "🤖"
+    },
+    {
+     "q": "¿Qué significa «We're learning to play chess»?",
+     "en": "We're learning to play chess.",
+     "a": "Estamos aprendiendo a jugar al ajedrez.",
+     "o": [
+      "Están jugando al ajedrez.",
+      "Sabemos jugar al ajedrez."
+     ],
+     "wide": true,
+     "e": "«We're learning to play chess» significa «Estamos aprendiendo a jugar al ajedrez.»."
+    },
+    {
+     "q": "Is he laughing?",
+     "a": "Yes, he is.",
+     "o": [
+      "Yes, he does.",
+      "Yes, she is."
+     ],
+     "e": "Con «is he», contestamos «he is».",
+     "pic": "😂",
+     "en": "Is he laughing?"
+    },
+    {
+     "q": "Are they crying?",
+     "a": "No, they aren't.",
+     "o": [
+      "No, they don't.",
+      "No, he isn't."
+     ],
+     "e": "Con «are they», contestamos «they aren't».",
+     "pic": "😊",
+     "en": "Are they crying?",
+     "wide": true
+    },
+    {
+     "q": "¿Qué significa «Don't worry! You can do it!»?",
+     "en": "Don't worry! You can do it!",
+     "a": "¡No te preocupes! ¡Puedes hacerlo!",
+     "o": [
+      "¡Ten cuidado!",
+      "¡No puedes hacerlo!"
+     ],
+     "wide": true,
+     "e": "«Don't worry! You can do it!» significa «¡No te preocupes! ¡Puedes hacerlo!»."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Él está haciendo matemáticas»",
+     "a": [
+      "He's",
+      "doing",
+      "maths."
+     ],
+     "sep": " ",
+     "e": "He's doing maths.",
+     "sayAfter": "He's doing maths.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Qué están haciendo ellos?»",
+     "a": [
+      "What",
+      "are",
+      "they",
+      "doing?"
+     ],
+     "sep": " ",
+     "e": "What are they doing?",
+     "sayAfter": "What are they doing?",
+     "sayLang": "en"
+    }
+   ],
+   "piece": "postal-londres"
   },
   {
    "id": "i4-sal-2",
-   "zone": "voc5",
+   "zone": "gra",
    "title": "Sports and hobbies",
    "emoji": "⚽",
    "count": 10,
@@ -4926,7 +6504,1515 @@
      "sayLang": "en",
      "e": "Si la pregunta empieza con «Can you...?», respondemos con can: Yes, I can."
     }
-   ]
+   ],
+   "piece": "estrella-fugaz",
+   "tras": "i4-sal-1"
+  },
+  {
+   "id": "i4-esp-1",
+   "zone": "gra",
+   "title": "Space words",
+   "emoji": "🚀",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Space words",
+    "emoji": "📘",
+    "text": "El espacio: planet (planeta), star (estrella), moon (luna), Sun (Sol), Earth (Tierra), rocket (cohete), astronaut (astronauta), spaceship (nave espacial), alien (extraterrestre), telescope (telescopio), comet (cometa)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "planet",
+     "listen": true,
+     "a": "🪐",
+     "o": [
+      "👽",
+      "🧑‍🚀"
+     ],
+     "e": "planet = planeta 🪐"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "planet",
+     "show": "planet",
+     "a": "planeta",
+     "o": [
+      "extraterrestre",
+      "astronauta"
+     ],
+     "e": "planet significa «planeta»."
+    },
+    {
+     "q": "¿Cómo se dice «planeta» en inglés?",
+     "a": "planet",
+     "o": [
+      "alien",
+      "astronaut"
+     ],
+     "e": "«planeta» en inglés es «planet».",
+     "sayAfter": "planet",
+     "sayLang": "en",
+     "pic": "🪐"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "star",
+     "listen": true,
+     "a": "⭐",
+     "o": [
+      "🪐",
+      "👽"
+     ],
+     "e": "star = estrella ⭐"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "star",
+     "show": "star",
+     "a": "estrella",
+     "o": [
+      "planeta",
+      "extraterrestre"
+     ],
+     "e": "star significa «estrella»."
+    },
+    {
+     "q": "¿Cómo se dice «estrella» en inglés?",
+     "a": "star",
+     "o": [
+      "planet",
+      "alien"
+     ],
+     "e": "«estrella» en inglés es «star».",
+     "sayAfter": "star",
+     "sayLang": "en",
+     "pic": "⭐"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "moon",
+     "listen": true,
+     "a": "🌙",
+     "o": [
+      "🧑‍🚀",
+      "🔭"
+     ],
+     "e": "moon = luna 🌙"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "moon",
+     "show": "moon",
+     "a": "luna",
+     "o": [
+      "astronauta",
+      "telescopio"
+     ],
+     "e": "moon significa «luna»."
+    },
+    {
+     "q": "¿Cómo se dice «luna» en inglés?",
+     "a": "moon",
+     "o": [
+      "astronaut",
+      "telescope"
+     ],
+     "e": "«luna» en inglés es «moon».",
+     "sayAfter": "moon",
+     "sayLang": "en",
+     "pic": "🌙"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "Sun",
+     "listen": true,
+     "a": "☀️",
+     "o": [
+      "☄️",
+      "🚀"
+     ],
+     "e": "Sun = Sol ☀️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "Sun",
+     "show": "Sun",
+     "a": "Sol",
+     "o": [
+      "cometa",
+      "cohete"
+     ],
+     "e": "Sun significa «Sol»."
+    },
+    {
+     "q": "¿Cómo se dice «Sol» en inglés?",
+     "a": "Sun",
+     "o": [
+      "comet",
+      "rocket"
+     ],
+     "e": "«Sol» en inglés es «Sun».",
+     "sayAfter": "Sun",
+     "sayLang": "en",
+     "pic": "☀️"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "Earth",
+     "listen": true,
+     "a": "🌍",
+     "o": [
+      "🧑‍🚀",
+      "🌙"
+     ],
+     "e": "Earth = Tierra 🌍"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "Earth",
+     "show": "Earth",
+     "a": "Tierra",
+     "o": [
+      "astronauta",
+      "luna"
+     ],
+     "e": "Earth significa «Tierra»."
+    },
+    {
+     "q": "¿Cómo se dice «Tierra» en inglés?",
+     "a": "Earth",
+     "o": [
+      "astronaut",
+      "moon"
+     ],
+     "e": "«Tierra» en inglés es «Earth».",
+     "sayAfter": "Earth",
+     "sayLang": "en",
+     "pic": "🌍"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "rocket",
+     "listen": true,
+     "a": "🚀",
+     "o": [
+      "🪐",
+      "🔭"
+     ],
+     "e": "rocket = cohete 🚀"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "rocket",
+     "show": "rocket",
+     "a": "cohete",
+     "o": [
+      "planeta",
+      "telescopio"
+     ],
+     "e": "rocket significa «cohete»."
+    },
+    {
+     "q": "¿Cómo se dice «cohete» en inglés?",
+     "a": "rocket",
+     "o": [
+      "planet",
+      "telescope"
+     ],
+     "e": "«cohete» en inglés es «rocket».",
+     "sayAfter": "rocket",
+     "sayLang": "en",
+     "pic": "🚀"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "astronaut",
+     "listen": true,
+     "a": "🧑‍🚀",
+     "o": [
+      "🔭",
+      "⭐"
+     ],
+     "e": "astronaut = astronauta 🧑‍🚀"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "astronaut",
+     "show": "astronaut",
+     "a": "astronauta",
+     "o": [
+      "telescopio",
+      "estrella"
+     ],
+     "e": "astronaut significa «astronauta»."
+    },
+    {
+     "q": "¿Cómo se dice «astronauta» en inglés?",
+     "a": "astronaut",
+     "o": [
+      "telescope",
+      "star"
+     ],
+     "e": "«astronauta» en inglés es «astronaut».",
+     "sayAfter": "astronaut",
+     "sayLang": "en",
+     "pic": "🧑‍🚀"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "alien",
+     "listen": true,
+     "a": "👽",
+     "o": [
+      "🌍",
+      "☄️"
+     ],
+     "e": "alien = extraterrestre 👽"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "alien",
+     "show": "alien",
+     "a": "extraterrestre",
+     "o": [
+      "Tierra",
+      "cometa"
+     ],
+     "e": "alien significa «extraterrestre»."
+    },
+    {
+     "q": "¿Cómo se dice «extraterrestre» en inglés?",
+     "a": "alien",
+     "o": [
+      "Earth",
+      "comet"
+     ],
+     "e": "«extraterrestre» en inglés es «alien».",
+     "sayAfter": "alien",
+     "sayLang": "en",
+     "pic": "👽"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "telescope",
+     "listen": true,
+     "a": "🔭",
+     "o": [
+      "☀️",
+      "🌍"
+     ],
+     "e": "telescope = telescopio 🔭"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "telescope",
+     "show": "telescope",
+     "a": "telescopio",
+     "o": [
+      "Sol",
+      "Tierra"
+     ],
+     "e": "telescope significa «telescopio»."
+    },
+    {
+     "q": "¿Cómo se dice «telescopio» en inglés?",
+     "a": "telescope",
+     "o": [
+      "Sun",
+      "Earth"
+     ],
+     "e": "«telescopio» en inglés es «telescope».",
+     "sayAfter": "telescope",
+     "sayLang": "en",
+     "pic": "🔭"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "comet",
+     "listen": true,
+     "a": "☄️",
+     "o": [
+      "🔭",
+      "☀️"
+     ],
+     "e": "comet = cometa ☄️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "comet",
+     "show": "comet",
+     "a": "cometa",
+     "o": [
+      "telescopio",
+      "Sol"
+     ],
+     "e": "comet significa «cometa»."
+    },
+    {
+     "q": "¿Cómo se dice «cometa» en inglés?",
+     "a": "comet",
+     "o": [
+      "telescope",
+      "Sun"
+     ],
+     "e": "«cometa» en inglés es «comet».",
+     "sayAfter": "comet",
+     "sayLang": "en",
+     "pic": "☄️"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "alien",
+       "extraterrestre"
+      ],
+      [
+       "planet",
+       "planeta"
+      ],
+      [
+       "star",
+       "estrella"
+      ],
+      [
+       "comet",
+       "cometa"
+      ]
+     ],
+     "e": "alien = extraterrestre, planet = planeta, star = estrella, comet = cometa"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "alien",
+       "extraterrestre"
+      ],
+      [
+       "Earth",
+       "Tierra"
+      ],
+      [
+       "Sun",
+       "Sol"
+      ],
+      [
+       "telescope",
+       "telescopio"
+      ]
+     ],
+     "e": "alien = extraterrestre, Earth = Tierra, Sun = Sol, telescope = telescopio"
+    },
+    {
+     "q": "¿Qué significa «The Earth goes round the Sun»?",
+     "a": "La Tierra gira alrededor del Sol.",
+     "o": [
+      "El Sol gira alrededor de la Tierra.",
+      "La Luna es una estrella."
+     ],
+     "en": "The Earth goes round the Sun.",
+     "sayAfter": "The Earth goes round the Sun.",
+     "sayLang": "en",
+     "wide": true,
+     "e": "«Goes round» significa «gira alrededor de»: la Tierra gira alrededor del Sol."
+    },
+    {
+     "q": "Mars is the red…",
+     "a": "planet",
+     "o": [
+      "star",
+      "moon"
+     ],
+     "sayAfter": "Mars is the red planet.",
+     "sayLang": "en",
+     "e": "Marte es «the red planet», el planeta rojo."
+    },
+    {
+     "q": "We look at the stars with a…",
+     "a": "telescope",
+     "o": [
+      "rocket",
+      "umbrella"
+     ],
+     "sayAfter": "We look at the stars with a telescope.",
+     "sayLang": "en",
+     "e": "Las estrellas se miran con un «telescope», un telescopio."
+    }
+   ],
+   "piece": "corona-reina",
+   "tras": "i4-tie-2"
+  },
+  {
+   "id": "i4-gen-3",
+   "zone": "voc4",
+   "title": "Describing people",
+   "emoji": "🧑‍🦱",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Describing people",
+    "emoji": "📘",
+    "text": "Describir personas: tall (alto), short (bajo), young (joven), old (mayor), long hair (pelo largo), short hair (pelo corto), curly hair (pelo rizado), straight hair (pelo liso), blue eyes (ojos azules), glasses (gafas).\nShe has got long curly hair. He is tall."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "tall",
+     "listen": true,
+     "a": "🦒",
+     "o": [
+      "👩‍🦱",
+      "👴"
+     ],
+     "e": "tall = alto 🦒"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "tall",
+     "show": "tall",
+     "a": "alto",
+     "o": [
+      "pelo rizado",
+      "mayor"
+     ],
+     "e": "tall significa «alto»."
+    },
+    {
+     "q": "¿Cómo se dice «alto» en inglés?",
+     "a": "tall",
+     "o": [
+      "curly hair",
+      "old"
+     ],
+     "e": "«alto» en inglés es «tall».",
+     "sayAfter": "tall",
+     "sayLang": "en",
+     "pic": "🦒"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "short",
+     "listen": true,
+     "a": "🐭",
+     "o": [
+      "🔵",
+      "👴"
+     ],
+     "e": "short = bajo 🐭"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "short",
+     "show": "short",
+     "a": "bajo",
+     "o": [
+      "ojos azules",
+      "mayor"
+     ],
+     "e": "short significa «bajo»."
+    },
+    {
+     "q": "¿Cómo se dice «bajo» en inglés?",
+     "a": "short",
+     "o": [
+      "blue eyes",
+      "old"
+     ],
+     "e": "«bajo» en inglés es «short».",
+     "sayAfter": "short",
+     "sayLang": "en",
+     "pic": "🐭"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "young",
+     "listen": true,
+     "a": "👶",
+     "o": [
+      "👓",
+      "👱‍♀️"
+     ],
+     "e": "young = joven 👶"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "young",
+     "show": "young",
+     "a": "joven",
+     "o": [
+      "gafas",
+      "pelo liso"
+     ],
+     "e": "young significa «joven»."
+    },
+    {
+     "q": "¿Cómo se dice «joven» en inglés?",
+     "a": "young",
+     "o": [
+      "glasses",
+      "straight hair"
+     ],
+     "e": "«joven» en inglés es «young».",
+     "sayAfter": "young",
+     "sayLang": "en",
+     "pic": "👶"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "old",
+     "listen": true,
+     "a": "👴",
+     "o": [
+      "👩‍🦱",
+      "🔵"
+     ],
+     "e": "old = mayor 👴"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "old",
+     "show": "old",
+     "a": "mayor",
+     "o": [
+      "pelo rizado",
+      "ojos azules"
+     ],
+     "e": "old significa «mayor»."
+    },
+    {
+     "q": "¿Cómo se dice «mayor» en inglés?",
+     "a": "old",
+     "o": [
+      "curly hair",
+      "blue eyes"
+     ],
+     "e": "«mayor» en inglés es «old».",
+     "sayAfter": "old",
+     "sayLang": "en",
+     "pic": "👴"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "curly hair",
+     "listen": true,
+     "a": "👩‍🦱",
+     "o": [
+      "👴",
+      "🔵"
+     ],
+     "e": "curly hair = pelo rizado 👩‍🦱"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "curly hair",
+     "show": "curly hair",
+     "a": "pelo rizado",
+     "o": [
+      "mayor",
+      "ojos azules"
+     ],
+     "e": "curly hair significa «pelo rizado»."
+    },
+    {
+     "q": "¿Cómo se dice «pelo rizado» en inglés?",
+     "a": "curly hair",
+     "o": [
+      "old",
+      "blue eyes"
+     ],
+     "e": "«pelo rizado» en inglés es «curly hair».",
+     "sayAfter": "curly hair",
+     "sayLang": "en",
+     "pic": "👩‍🦱"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "straight hair",
+     "listen": true,
+     "a": "👱‍♀️",
+     "o": [
+      "👴",
+      "🦒"
+     ],
+     "e": "straight hair = pelo liso 👱‍♀️"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "straight hair",
+     "show": "straight hair",
+     "a": "pelo liso",
+     "o": [
+      "mayor",
+      "alto"
+     ],
+     "e": "straight hair significa «pelo liso»."
+    },
+    {
+     "q": "¿Cómo se dice «pelo liso» en inglés?",
+     "a": "straight hair",
+     "o": [
+      "old",
+      "tall"
+     ],
+     "e": "«pelo liso» en inglés es «straight hair».",
+     "sayAfter": "straight hair",
+     "sayLang": "en",
+     "pic": "👱‍♀️"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "glasses",
+     "listen": true,
+     "a": "👓",
+     "o": [
+      "🔵",
+      "👱‍♀️"
+     ],
+     "e": "glasses = gafas 👓"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "glasses",
+     "show": "glasses",
+     "a": "gafas",
+     "o": [
+      "ojos azules",
+      "pelo liso"
+     ],
+     "e": "glasses significa «gafas»."
+    },
+    {
+     "q": "¿Cómo se dice «gafas» en inglés?",
+     "a": "glasses",
+     "o": [
+      "blue eyes",
+      "straight hair"
+     ],
+     "e": "«gafas» en inglés es «glasses».",
+     "sayAfter": "glasses",
+     "sayLang": "en",
+     "pic": "👓"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "blue eyes",
+     "listen": true,
+     "a": "🔵",
+     "o": [
+      "👶",
+      "👩‍🦱"
+     ],
+     "e": "blue eyes = ojos azules 🔵"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "blue eyes",
+     "show": "blue eyes",
+     "a": "ojos azules",
+     "o": [
+      "joven",
+      "pelo rizado"
+     ],
+     "e": "blue eyes significa «ojos azules»."
+    },
+    {
+     "q": "¿Cómo se dice «ojos azules» en inglés?",
+     "a": "blue eyes",
+     "o": [
+      "young",
+      "curly hair"
+     ],
+     "e": "«ojos azules» en inglés es «blue eyes».",
+     "sayAfter": "blue eyes",
+     "sayLang": "en",
+     "pic": "🔵"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "old",
+       "mayor"
+      ],
+      [
+       "young",
+       "joven"
+      ],
+      [
+       "short",
+       "bajo"
+      ],
+      [
+       "blue eyes",
+       "ojos azules"
+      ]
+     ],
+     "e": "old = mayor, young = joven, short = bajo, blue eyes = ojos azules"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su pareja",
+     "enSide": "L",
+     "p": [
+      [
+       "young",
+       "joven"
+      ],
+      [
+       "blue eyes",
+       "ojos azules"
+      ],
+      [
+       "tall",
+       "alto"
+      ],
+      [
+       "glasses",
+       "gafas"
+      ]
+     ],
+     "e": "young = joven, blue eyes = ojos azules, tall = alto, glasses = gafas"
+    },
+    {
+     "q": "¿Qué significa «She has got long curly hair»?",
+     "a": "Ella tiene el pelo largo y rizado.",
+     "o": [
+      "Ella tiene el pelo corto y liso.",
+      "Él tiene el pelo largo."
+     ],
+     "en": "She has got long curly hair.",
+     "wide": true,
+     "e": "«Long» es largo y «curly» es rizado. «She» es ella."
+    },
+    {
+     "q": "¿Cómo se dice «Él lleva gafas»?",
+     "a": "He wears glasses.",
+     "o": [
+      "He has glasses eyes.",
+      "She wears glasses."
+     ],
+     "sayAfter": "He wears glasses.",
+     "sayLang": "en",
+     "wide": true,
+     "e": "Para hablar de gafas se usa «wear», llevar puesto. «He» es él: He wears glasses."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Mi abuela es mayor y simpática»",
+     "a": [
+      "My",
+      "grandma",
+      "is",
+      "old",
+      "and",
+      "kind."
+     ],
+     "sep": " ",
+     "e": "My grandma is old and kind.",
+     "sayAfter": "My grandma is old and kind.",
+     "sayLang": "en"
+    }
+   ],
+   "piece": "estrella-fugaz",
+   "tras": "i4-gen-2"
+  },
+  {
+   "id": "i4-cos-1",
+   "zone": "voc4",
+   "title": "Whose is this?",
+   "emoji": "🎒",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Whose is it?",
+    "emoji": "📘",
+    "text": "Whose backpack is this? (¿De quién es esta mochila?) It's mine. (Es mía.)\nWhose trainers are these? (¿De quién son estas zapatillas?) They're hers. (Son de ella.)\nmine (mío), yours (tuyo), his (de él), hers (de ella)."
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "backpack",
+     "listen": true,
+     "a": "🎒",
+     "o": [
+      "🎧",
+      "👟"
+     ],
+     "e": "backpack = mochila 🎒"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "backpack",
+     "show": "backpack",
+     "a": "mochila",
+     "o": [
+      "pulsera",
+      "chanclas"
+     ],
+     "e": "backpack significa «mochila»."
+    },
+    {
+     "q": "¿Cómo se dice «mochila» en inglés?",
+     "pic": "🎒",
+     "a": "backpack",
+     "o": [
+      "bracelet",
+      "flip flops"
+     ],
+     "e": "«mochila» en inglés es «backpack».",
+     "sayAfter": "backpack",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "bracelet",
+     "show": "bracelet",
+     "a": "pulsera",
+     "o": [
+      "chanclas",
+      "auriculares"
+     ],
+     "e": "bracelet significa «pulsera»."
+    },
+    {
+     "q": "¿Cómo se dice «pulsera» en inglés?",
+     "a": "bracelet",
+     "o": [
+      "flip flops",
+      "headphones"
+     ],
+     "e": "«pulsera» en inglés es «bracelet».",
+     "sayAfter": "bracelet",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "flip flops",
+     "show": "flip flops",
+     "a": "chanclas",
+     "o": [
+      "auriculares",
+      "zapatillas"
+     ],
+     "e": "flip flops significa «chanclas»."
+    },
+    {
+     "q": "¿Cómo se dice «chanclas» en inglés?",
+     "a": "flip flops",
+     "o": [
+      "headphones",
+      "trainers"
+     ],
+     "e": "«chanclas» en inglés es «flip flops».",
+     "sayAfter": "flip flops",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "headphones",
+     "listen": true,
+     "a": "🎧",
+     "o": [
+      "👟",
+      "🛹"
+     ],
+     "e": "headphones = auriculares 🎧"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "headphones",
+     "show": "headphones",
+     "a": "auriculares",
+     "o": [
+      "zapatillas",
+      "monopatín"
+     ],
+     "e": "headphones significa «auriculares»."
+    },
+    {
+     "q": "¿Cómo se dice «auriculares» en inglés?",
+     "pic": "🎧",
+     "a": "headphones",
+     "o": [
+      "trainers",
+      "skateboard"
+     ],
+     "e": "«auriculares» en inglés es «headphones».",
+     "sayAfter": "headphones",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "trainers",
+     "listen": true,
+     "a": "👟",
+     "o": [
+      "🛹",
+      "📱"
+     ],
+     "e": "trainers = zapatillas 👟"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "trainers",
+     "show": "trainers",
+     "a": "zapatillas",
+     "o": [
+      "monopatín",
+      "teléfono"
+     ],
+     "e": "trainers significa «zapatillas»."
+    },
+    {
+     "q": "¿Cómo se dice «zapatillas» en inglés?",
+     "pic": "👟",
+     "a": "trainers",
+     "o": [
+      "skateboard",
+      "phone"
+     ],
+     "e": "«zapatillas» en inglés es «trainers».",
+     "sayAfter": "trainers",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "skateboard",
+     "listen": true,
+     "a": "🛹",
+     "o": [
+      "📱",
+      "🎒"
+     ],
+     "e": "skateboard = monopatín 🛹"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "skateboard",
+     "show": "skateboard",
+     "a": "monopatín",
+     "o": [
+      "teléfono",
+      "sudadera"
+     ],
+     "e": "skateboard significa «monopatín»."
+    },
+    {
+     "q": "¿Cómo se dice «monopatín» en inglés?",
+     "pic": "🛹",
+     "a": "skateboard",
+     "o": [
+      "phone",
+      "hoody"
+     ],
+     "e": "«monopatín» en inglés es «skateboard».",
+     "sayAfter": "skateboard",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "phone",
+     "listen": true,
+     "a": "📱",
+     "o": [
+      "🎒",
+      "🎧"
+     ],
+     "e": "phone = teléfono 📱"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "phone",
+     "show": "phone",
+     "a": "teléfono",
+     "o": [
+      "sudadera",
+      "mochila"
+     ],
+     "e": "phone significa «teléfono»."
+    },
+    {
+     "q": "¿Cómo se dice «teléfono» en inglés?",
+     "pic": "📱",
+     "a": "phone",
+     "o": [
+      "hoody",
+      "backpack"
+     ],
+     "e": "«teléfono» en inglés es «phone».",
+     "sayAfter": "phone",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "hoody",
+     "show": "hoody",
+     "a": "sudadera",
+     "o": [
+      "mochila",
+      "pulsera"
+     ],
+     "e": "hoody significa «sudadera»."
+    },
+    {
+     "q": "¿Cómo se dice «sudadera» en inglés?",
+     "a": "hoody",
+     "o": [
+      "backpack",
+      "bracelet"
+     ],
+     "e": "«sudadera» en inglés es «hoody».",
+     "sayAfter": "hoody",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «Whose phone is this?»?",
+     "en": "Whose phone is this?",
+     "a": "¿De quién es este teléfono?",
+     "o": [
+      "¿Dónde está el teléfono?",
+      "¿Cómo es este teléfono?"
+     ],
+     "wide": true,
+     "e": "«Whose phone is this?» significa «¿De quién es este teléfono?».",
+     "pic": "📱"
+    },
+    {
+     "q": "¿Qué significa «It's mine»?",
+     "en": "It's mine.",
+     "a": "Es mío.",
+     "o": [
+      "Es tuyo.",
+      "Es de ella."
+     ],
+     "wide": true,
+     "e": "«It's mine» significa «Es mío.»."
+    },
+    {
+     "q": "¿Qué significa «They're hers»?",
+     "en": "They're hers.",
+     "a": "Son de ella.",
+     "o": [
+      "Son de él.",
+      "Son míos."
+     ],
+     "wide": true,
+     "e": "«They're hers» significa «Son de ella.»."
+    },
+    {
+     "q": "¿Qué significa «It's his»?",
+     "en": "It's his.",
+     "a": "Es de él.",
+     "o": [
+      "Es de ella.",
+      "Es mío."
+     ],
+     "wide": true,
+     "e": "«It's his» significa «Es de él.»."
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Whose shoes are ___?",
+     "a": "these",
+     "o": [
+      "this",
+      "that"
+     ],
+     "e": "Con plural: these.",
+     "sayAfter": "Whose shoes are these?",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Cómo se dice «Es tuyo»?",
+     "a": "It's yours.",
+     "o": [
+      "It's mine.",
+      "It's you."
+     ],
+     "wide": true,
+     "e": "It's yours.",
+     "sayAfter": "It's yours.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿De quién es esta mochila?»",
+     "a": [
+      "Whose",
+      "backpack",
+      "is",
+      "this?"
+     ],
+     "sep": " ",
+     "e": "Whose backpack is this?",
+     "sayAfter": "Whose backpack is this?",
+     "sayLang": "en"
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con su significado",
+     "enSide": "L",
+     "p": [
+      [
+       "mine",
+       "mío"
+      ],
+      [
+       "yours",
+       "tuyo"
+      ],
+      [
+       "his",
+       "de él"
+      ],
+      [
+       "hers",
+       "de ella"
+      ]
+     ],
+     "e": "Dicen de quién es."
+    }
+   ],
+   "piece": "casco-astronauta"
+  },
+  {
+   "id": "i4-cos-2",
+   "zone": "voc4",
+   "title": "How much is it?",
+   "emoji": "💷",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "At the shop",
+    "emoji": "📘",
+    "text": "How much is it? (¿Cuánto cuesta?) It's fifteen pounds. (Quince libras.)\nThis is cheap. (Esto, aquí, es barato.) That is expensive. (Eso, allí, es caro.)\nThese are nice. (Estos son bonitos.) Those are horrible. (Esos son horribles.)\nI'll have it! (¡Me lo quedo!)"
+   },
+   "items": [
+    {
+     "q": "¿Qué significa?",
+     "en": "cheap",
+     "show": "cheap",
+     "a": "barato",
+     "o": [
+      "caro",
+      "bonito"
+     ],
+     "e": "cheap significa «barato»."
+    },
+    {
+     "q": "¿Cómo se dice «barato» en inglés?",
+     "a": "cheap",
+     "o": [
+      "expensive",
+      "nice"
+     ],
+     "e": "«barato» en inglés es «cheap».",
+     "sayAfter": "cheap",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "expensive",
+     "show": "expensive",
+     "a": "caro",
+     "o": [
+      "bonito",
+      "horrible"
+     ],
+     "e": "expensive significa «caro»."
+    },
+    {
+     "q": "¿Cómo se dice «caro» en inglés?",
+     "a": "expensive",
+     "o": [
+      "nice",
+      "horrible"
+     ],
+     "e": "«caro» en inglés es «expensive».",
+     "sayAfter": "expensive",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "nice",
+     "show": "nice",
+     "a": "bonito",
+     "o": [
+      "horrible",
+      "diferente"
+     ],
+     "e": "nice significa «bonito»."
+    },
+    {
+     "q": "¿Cómo se dice «bonito» en inglés?",
+     "a": "nice",
+     "o": [
+      "horrible",
+      "different"
+     ],
+     "e": "«bonito» en inglés es «nice».",
+     "sayAfter": "nice",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "horrible",
+     "show": "horrible",
+     "a": "horrible",
+     "o": [
+      "diferente",
+      "igual"
+     ],
+     "e": "horrible significa «horrible»."
+    },
+    {
+     "q": "¿Cómo se dice «horrible» en inglés?",
+     "a": "horrible",
+     "o": [
+      "different",
+      "the same"
+     ],
+     "e": "«horrible» en inglés es «horrible».",
+     "sayAfter": "horrible",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "different",
+     "show": "different",
+     "a": "diferente",
+     "o": [
+      "igual",
+      "barato"
+     ],
+     "e": "different significa «diferente»."
+    },
+    {
+     "q": "¿Cómo se dice «diferente» en inglés?",
+     "a": "different",
+     "o": [
+      "the same",
+      "cheap"
+     ],
+     "e": "«diferente» en inglés es «different».",
+     "sayAfter": "different",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "the same",
+     "show": "the same",
+     "a": "igual",
+     "o": [
+      "barato",
+      "caro"
+     ],
+     "e": "the same significa «igual»."
+    },
+    {
+     "q": "¿Cómo se dice «igual» en inglés?",
+     "a": "the same",
+     "o": [
+      "cheap",
+      "expensive"
+     ],
+     "e": "«igual» en inglés es «the same».",
+     "sayAfter": "the same",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «How much is it?»?",
+     "en": "How much is it?",
+     "a": "¿Cuánto cuesta?",
+     "o": [
+      "¿Cuántos hay?",
+      "¿De quién es?"
+     ],
+     "wide": true,
+     "e": "«How much is it?» significa «¿Cuánto cuesta?».",
+     "pic": "💰"
+    },
+    {
+     "q": "¿Qué significa «It's fifteen pounds»?",
+     "en": "It's fifteen pounds.",
+     "a": "Cuesta quince libras.",
+     "o": [
+      "Cuesta cincuenta libras.",
+      "Pesa quince kilos."
+     ],
+     "wide": true,
+     "e": "«It's fifteen pounds» significa «Cuesta quince libras.»."
+    },
+    {
+     "q": "¿Qué significa «I'll have it!»?",
+     "en": "I'll have it!",
+     "a": "¡Me lo quedo!",
+     "o": [
+      "¡No lo quiero!",
+      "¡Lo tengo!"
+     ],
+     "wide": true,
+     "e": "«I'll have it!» significa «¡Me lo quedo!»."
+    },
+    {
+     "q": "Está cerca y es uno: ___ is nice.",
+     "a": "This",
+     "o": [
+      "Those",
+      "These"
+     ],
+     "e": "This: esto, cerca, uno."
+    },
+    {
+     "q": "Están lejos y son varios: ___ are horrible.",
+     "a": "Those",
+     "o": [
+      "This",
+      "That"
+     ],
+     "e": "Those: esos, lejos, varios."
+    },
+    {
+     "q": "Están cerca y son varios: ___ are cheap.",
+     "a": "These",
+     "o": [
+      "That",
+      "This"
+     ],
+     "e": "These: estos, cerca, varios."
+    },
+    {
+     "t": "sort",
+     "q": "¿Uno o varios?",
+     "g": [
+      [
+       "Uno",
+       [
+        "this",
+        "that",
+        "it is"
+       ]
+      ],
+      [
+       "Varios",
+       [
+        "these",
+        "those",
+        "they are"
+       ]
+      ]
+     ],
+     "e": "This y that, uno. These y those, varios."
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Cuánto cuesta?»",
+     "a": [
+      "How",
+      "much",
+      "is",
+      "it?"
+     ],
+     "sep": " ",
+     "e": "How much is it?",
+     "sayAfter": "How much is it?",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la conversación",
+     "a": [
+      "How much is it?",
+      "It's ten pounds.",
+      "Great! I'll have it."
+     ],
+     "e": "Así se compra en una tienda."
+    }
+   ],
+   "piece": "copa-campeones"
+  },
+  {
+   "id": "i4-red-3",
+   "zone": "voc4",
+   "title": "Tom goes to London",
+   "emoji": "🇬🇧",
+   "count": 6,
+   "reading": {
+    "kind": "lectura",
+    "lang": "en",
+    "title": "Tom goes to London",
+    "emoji": "🇬🇧",
+    "text": "Tom is ten years old. He lives in Málaga, but his cousin Emma lives in London. In December Tom visits Emma. It's cold and rainy, so he wears a coat, a scarf and gloves. They go on a red double-decker bus and they see Big Ben. In the afternoon they drink hot chocolate in a café. Tom thinks London is fantastic, but he misses the sun!",
+    "es": "Tom tiene diez años. Vive en Málaga, pero su prima Emma vive en Londres. En diciembre Tom visita a Emma. Hace frío y llueve, así que lleva abrigo, bufanda y guantes. Suben a un autobús rojo de dos pisos y ven el Big Ben. Por la tarde toman chocolate caliente en una cafetería. A Tom Londres le parece fantástico, ¡pero echa de menos el sol!"
+   },
+   "items": [
+    {
+     "q": "¿Cuántos años tiene Tom?",
+     "a": "10",
+     "o": [
+      "9",
+      "12"
+     ],
+     "e": "La lectura dice que Tom tiene 10 años."
+    },
+    {
+     "q": "¿Dónde vive Emma?",
+     "a": "en Londres",
+     "o": [
+      "en Málaga",
+      "en Madrid"
+     ],
+     "e": "Emma vive en Londres, la capital de Inglaterra."
+    },
+    {
+     "q": "¿Qué tiempo hace en Londres?",
+     "a": "frío y lluvia",
+     "o": [
+      "sol y calor",
+      "nieve y viento"
+     ],
+     "wide": true,
+     "e": "En Londres hace frío y llueve mucho."
+    },
+    {
+     "q": "¿Qué ropa lleva Tom?",
+     "a": "🧥🧣🧤",
+     "o": [
+      "🩳👕🕶️",
+      "👙🕶️👒"
+     ],
+     "e": "Hace frío, así que Tom lleva abrigo, bufanda y guantes."
+    },
+    {
+     "q": "¿Qué beben por la tarde?",
+     "a": "chocolate caliente",
+     "o": [
+      "té frío",
+      "zumo de naranja"
+     ],
+     "e": "Por la tarde beben chocolate caliente para entrar en calor."
+    },
+    {
+     "q": "¿Qué echa de menos Tom?",
+     "a": "el sol",
+     "o": [
+      "la nieve",
+      "el autobús"
+     ],
+     "e": "Tom echa de menos el sol de su casa."
+    }
+   ],
+   "piece": "collar-perlas-lunares",
+   "tras": "i4-red-2"
   },
   {
    "id": "i4-tie-1",
@@ -5390,7 +8476,657 @@
      ],
      "e": "Weather es el tiempo que hace y clothes es la ropa."
     }
-   ]
+   ],
+   "piece": "anillo-saturno",
+   "tras": "i4-sal-2"
+  },
+  {
+   "id": "i4-ver-1",
+   "zone": "voc6",
+   "title": "Summer fun",
+   "emoji": "🏖️",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Summer fun",
+    "emoji": "📘",
+    "text": "go canoeing (ir en canoa), go snorkelling (bucear con tubo), have a picnic (hacer un picnic), collect shells (coger conchas), play volleyball (jugar al voleibol).\nWhat shall we do? (¿Qué hacemos?) I prefer playing tennis. (Prefiero jugar al tenis.)"
+   },
+   "items": [
+    {
+     "q": "Escucha y elige",
+     "en": "go canoeing",
+     "listen": true,
+     "a": "🛶",
+     "o": [
+      "🤿",
+      "🧺"
+     ],
+     "e": "go canoeing = ir en canoa 🛶"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "go canoeing",
+     "show": "go canoeing",
+     "a": "ir en canoa",
+     "o": [
+      "bucear con tubo",
+      "hacer un picnic"
+     ],
+     "e": "go canoeing significa «ir en canoa»."
+    },
+    {
+     "q": "¿Cómo se dice «ir en canoa» en inglés?",
+     "pic": "🛶",
+     "a": "go canoeing",
+     "o": [
+      "go snorkelling",
+      "have a picnic"
+     ],
+     "e": "«ir en canoa» en inglés es «go canoeing».",
+     "sayAfter": "go canoeing",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "go snorkelling",
+     "listen": true,
+     "a": "🤿",
+     "o": [
+      "🧺",
+      "🐚"
+     ],
+     "e": "go snorkelling = bucear con tubo 🤿"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "go snorkelling",
+     "show": "go snorkelling",
+     "a": "bucear con tubo",
+     "o": [
+      "hacer un picnic",
+      "coger conchas"
+     ],
+     "e": "go snorkelling significa «bucear con tubo»."
+    },
+    {
+     "q": "¿Cómo se dice «bucear con tubo» en inglés?",
+     "pic": "🤿",
+     "a": "go snorkelling",
+     "o": [
+      "have a picnic",
+      "collect shells"
+     ],
+     "e": "«bucear con tubo» en inglés es «go snorkelling».",
+     "sayAfter": "go snorkelling",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "have a picnic",
+     "listen": true,
+     "a": "🧺",
+     "o": [
+      "🐚",
+      "🏐"
+     ],
+     "e": "have a picnic = hacer un picnic 🧺"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "have a picnic",
+     "show": "have a picnic",
+     "a": "hacer un picnic",
+     "o": [
+      "coger conchas",
+      "jugar al voleibol"
+     ],
+     "e": "have a picnic significa «hacer un picnic»."
+    },
+    {
+     "q": "¿Cómo se dice «hacer un picnic» en inglés?",
+     "pic": "🧺",
+     "a": "have a picnic",
+     "o": [
+      "collect shells",
+      "play volleyball"
+     ],
+     "e": "«hacer un picnic» en inglés es «have a picnic».",
+     "sayAfter": "have a picnic",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "collect shells",
+     "listen": true,
+     "a": "🐚",
+     "o": [
+      "🏐",
+      "🍖"
+     ],
+     "e": "collect shells = coger conchas 🐚"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "collect shells",
+     "show": "collect shells",
+     "a": "coger conchas",
+     "o": [
+      "jugar al voleibol",
+      "hacer una barbacoa"
+     ],
+     "e": "collect shells significa «coger conchas»."
+    },
+    {
+     "q": "¿Cómo se dice «coger conchas» en inglés?",
+     "pic": "🐚",
+     "a": "collect shells",
+     "o": [
+      "play volleyball",
+      "have a barbecue"
+     ],
+     "e": "«coger conchas» en inglés es «collect shells».",
+     "sayAfter": "collect shells",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "play volleyball",
+     "listen": true,
+     "a": "🏐",
+     "o": [
+      "🍖",
+      "🥏"
+     ],
+     "e": "play volleyball = jugar al voleibol 🏐"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "play volleyball",
+     "show": "play volleyball",
+     "a": "jugar al voleibol",
+     "o": [
+      "hacer una barbacoa",
+      "jugar al frisbee"
+     ],
+     "e": "play volleyball significa «jugar al voleibol»."
+    },
+    {
+     "q": "¿Cómo se dice «jugar al voleibol» en inglés?",
+     "pic": "🏐",
+     "a": "play volleyball",
+     "o": [
+      "have a barbecue",
+      "play frisbee"
+     ],
+     "e": "«jugar al voleibol» en inglés es «play volleyball».",
+     "sayAfter": "play volleyball",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "have a barbecue",
+     "listen": true,
+     "a": "🍖",
+     "o": [
+      "🥏",
+      "🛶"
+     ],
+     "e": "have a barbecue = hacer una barbacoa 🍖"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "have a barbecue",
+     "show": "have a barbecue",
+     "a": "hacer una barbacoa",
+     "o": [
+      "jugar al frisbee",
+      "ir en canoa"
+     ],
+     "e": "have a barbecue significa «hacer una barbacoa»."
+    },
+    {
+     "q": "¿Cómo se dice «hacer una barbacoa» en inglés?",
+     "pic": "🍖",
+     "a": "have a barbecue",
+     "o": [
+      "play frisbee",
+      "go canoeing"
+     ],
+     "e": "«hacer una barbacoa» en inglés es «have a barbecue».",
+     "sayAfter": "have a barbecue",
+     "sayLang": "en"
+    },
+    {
+     "q": "Escucha y elige",
+     "en": "play frisbee",
+     "listen": true,
+     "a": "🥏",
+     "o": [
+      "🛶",
+      "🤿"
+     ],
+     "e": "play frisbee = jugar al frisbee 🥏"
+    },
+    {
+     "q": "¿Qué significa?",
+     "en": "play frisbee",
+     "show": "play frisbee",
+     "a": "jugar al frisbee",
+     "o": [
+      "ir en canoa",
+      "bucear con tubo"
+     ],
+     "e": "play frisbee significa «jugar al frisbee»."
+    },
+    {
+     "q": "¿Cómo se dice «jugar al frisbee» en inglés?",
+     "pic": "🥏",
+     "a": "play frisbee",
+     "o": [
+      "go canoeing",
+      "go snorkelling"
+     ],
+     "e": "«jugar al frisbee» en inglés es «play frisbee».",
+     "sayAfter": "play frisbee",
+     "sayLang": "en"
+    },
+    {
+     "q": "¿Qué significa «What shall we do this morning?»?",
+     "en": "What shall we do this morning?",
+     "a": "¿Qué hacemos esta mañana?",
+     "o": [
+      "¿Qué hicimos ayer?",
+      "¿A qué hora salimos?"
+     ],
+     "wide": true,
+     "e": "«What shall we do this morning?» significa «¿Qué hacemos esta mañana?»."
+    },
+    {
+     "q": "¿Qué significa «I prefer playing tennis»?",
+     "en": "I prefer playing tennis.",
+     "a": "Prefiero jugar al tenis.",
+     "o": [
+      "No me gusta el tenis.",
+      "Juego al tenis fatal."
+     ],
+     "wide": true,
+     "e": "«I prefer playing tennis» significa «Prefiero jugar al tenis.».",
+     "pic": "🎾"
+    },
+    {
+     "q": "¿Qué significa «They have a picnic»?",
+     "en": "They have a picnic.",
+     "a": "Hacen un picnic.",
+     "o": [
+      "Hace un picnic.",
+      "No hacen un picnic."
+     ],
+     "wide": true,
+     "e": "«They have a picnic» significa «Hacen un picnic.».",
+     "pic": "🧺"
+    },
+    {
+     "q": "¿Qué significa «We don't go canoeing»?",
+     "en": "We don't go canoeing.",
+     "a": "No vamos en canoa.",
+     "o": [
+      "Vamos en canoa.",
+      "No van en canoa."
+     ],
+     "wide": true,
+     "e": "«We don't go canoeing» significa «No vamos en canoa.»."
+    },
+    {
+     "q": "¿Cómo se dice «Voy a la playa»?",
+     "a": "I go to the beach.",
+     "o": [
+      "I go to the park.",
+      "She goes to the beach."
+     ],
+     "wide": true,
+     "e": "I go to the beach.",
+     "sayAfter": "I go to the beach.",
+     "sayLang": "en",
+     "pic": "🏖️"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Ellos juegan al voleibol»",
+     "a": [
+      "They",
+      "play",
+      "volleyball."
+     ],
+     "sep": " ",
+     "e": "They play volleyball.",
+     "sayAfter": "They play volleyball.",
+     "sayLang": "en"
+    }
+   ],
+   "piece": "campana-big-ben"
+  },
+  {
+   "id": "i4-gra-1",
+   "zone": "voc6",
+   "title": "He plays, she watches",
+   "emoji": "🎮",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "He plays, she watches",
+    "emoji": "📘",
+    "text": "Presente simple: I play, you play, we play, they play… pero con he, she, it se añade -s: he plays, she watches, it goes.\nNegativa: I don't play / He doesn't play.\nPregunta: Do you play? / Does she play?"
+   },
+   "items": [
+    {
+     "q": "Completa: «She ___ tennis on Mondays.»",
+     "a": "plays",
+     "o": [
+      "play",
+      "playing"
+     ],
+     "e": "Con she se añade -s: plays.",
+     "sayAfter": "She plays tennis on Mondays.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «My dad ___ to work by bus.»",
+     "a": "goes",
+     "o": [
+      "go",
+      "gos"
+     ],
+     "e": "Go → goes.",
+     "sayAfter": "My dad goes to work by bus.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «They ___ football every day.»",
+     "a": "play",
+     "o": [
+      "plays",
+      "playes"
+     ],
+     "e": "Con they no se añade -s.",
+     "sayAfter": "They play football every day.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «He ___ like spiders.»",
+     "a": "doesn't",
+     "o": [
+      "don't",
+      "not"
+     ],
+     "e": "Con he: doesn't.",
+     "sayAfter": "He doesn't like spiders.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «___ you like pizza?»",
+     "a": "Do",
+     "o": [
+      "Does",
+      "Are"
+     ],
+     "sayAfter": "Do you like pizza?",
+     "sayLang": "en",
+     "e": "Con «you» la pregunta empieza por «Do»: Do you like pizza?"
+    },
+    {
+     "q": "Completa: «___ your sister read comics?»",
+     "a": "Does",
+     "o": [
+      "Do",
+      "Is"
+     ],
+     "sayAfter": "Does your sister read comics?",
+     "sayLang": "en",
+     "e": "Con he, she o it (your sister es she) la pregunta empieza por «Does»."
+    },
+    {
+     "q": "Completa: «My cat ___ milk.»",
+     "a": "drinks",
+     "o": [
+      "drink",
+      "drinking"
+     ],
+     "sayAfter": "My cat drinks milk.",
+     "sayLang": "en",
+     "e": "Con he, she o it (my cat es it) el verbo añade -s: drinks."
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "She",
+      "watches",
+      "TV",
+      "after",
+      "school."
+     ],
+     "sep": " ",
+     "e": "She watches TV after school.",
+     "sayAfter": "She watches TV after school.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena la frase",
+     "a": [
+      "I",
+      "don't",
+      "eat",
+      "meat."
+     ],
+     "sep": " ",
+     "e": "I don't eat meat.",
+     "sayAfter": "I don't eat meat.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Completa: «We ___ to the beach in summer.»",
+     "a": "go",
+     "o": [
+      "goes",
+      "going"
+     ],
+     "sayAfter": "We go to the beach in summer.",
+     "sayLang": "en",
+     "e": "Con «we» el verbo no cambia: We go."
+    }
+   ],
+   "piece": "corona-reina",
+   "tras": "i4-esp-1"
+  },
+  {
+   "id": "i4-ver-2",
+   "zone": "voc6",
+   "title": "Where does she go?",
+   "emoji": "🏕️",
+   "count": 10,
+   "reading": {
+    "kind": "ficha",
+    "title": "Does she…? Yes, she does",
+    "emoji": "📘",
+    "text": "Con he y she, el verbo lleva -s: She goes to the beach. He plays frisbee.\nPara negar: She doesn't study. He doesn't swim.\nPara preguntar: Where does Mary go? What does he do?\nDoes she swim? Yes, she does. / No, she doesn't."
+   },
+   "items": [
+    {
+     "q": "¿Qué significa «Where does Mary go?»?",
+     "en": "Where does Mary go?",
+     "a": "¿Adónde va Mary?",
+     "o": [
+      "¿Quién es Mary?",
+      "¿Cuándo va Mary?"
+     ],
+     "wide": true,
+     "e": "«Where does Mary go?» significa «¿Adónde va Mary?»."
+    },
+    {
+     "q": "¿Qué significa «She doesn't study in summer»?",
+     "en": "She doesn't study in summer.",
+     "a": "Ella no estudia en verano.",
+     "o": [
+      "Ella estudia en verano.",
+      "Él no estudia en verano."
+     ],
+     "wide": true,
+     "e": "«She doesn't study in summer» significa «Ella no estudia en verano.»."
+    },
+    {
+     "q": "¿Qué significa «Does Jake collect shells?»?",
+     "en": "Does Jake collect shells?",
+     "a": "¿Jake coge conchas?",
+     "o": [
+      "Jake coge conchas.",
+      "¿Jake tiene conchas?"
+     ],
+     "wide": true,
+     "e": "«Does Jake collect shells?» significa «¿Jake coge conchas?».",
+     "pic": "🐚"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "She ___ to the beach.",
+     "a": "goes",
+     "o": [
+      "go",
+      "going"
+     ],
+     "e": "Con she: goes.",
+     "sayAfter": "She goes to the beach.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "He ___ play frisbee.",
+     "a": "doesn't",
+     "o": [
+      "don't",
+      "isn't"
+     ],
+     "e": "Con he: doesn't.",
+     "sayAfter": "He doesn't play frisbee.",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "Where ___ he go?",
+     "a": "does",
+     "o": [
+      "do",
+      "is"
+     ],
+     "e": "Con he: does.",
+     "sayAfter": "Where does he go?",
+     "sayLang": "en"
+    },
+    {
+     "t": "fill",
+     "q": "Completa la frase",
+     "show": "They ___ a barbecue.",
+     "a": "have",
+     "o": [
+      "has",
+      "having"
+     ],
+     "e": "Con they: have.",
+     "sayAfter": "They have a barbecue.",
+     "sayLang": "en"
+    },
+    {
+     "q": "Does she swim?",
+     "a": "Yes, she does.",
+     "o": [
+      "Yes, she is.",
+      "Yes, she swim."
+     ],
+     "e": "Con «does she», contestamos «she does».",
+     "pic": "🏊‍♀️",
+     "en": "Does she swim?"
+    },
+    {
+     "q": "Does he go canoeing?",
+     "a": "No, he doesn't.",
+     "o": [
+      "No, he isn't.",
+      "No, he don't."
+     ],
+     "e": "Con «does he», contestamos «he doesn't».",
+     "en": "Does he go canoeing?",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Ella juega al voleibol»",
+     "a": [
+      "She",
+      "plays",
+      "volleyball."
+     ],
+     "sep": " ",
+     "e": "She plays volleyball.",
+     "sayAfter": "She plays volleyball.",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «¿Qué hace él?»",
+     "a": [
+      "What",
+      "does",
+      "he",
+      "do?"
+     ],
+     "sep": " ",
+     "e": "What does he do?",
+     "sayAfter": "What does he do?",
+     "sayLang": "en"
+    },
+    {
+     "t": "order",
+     "q": "Ordena: «Él no estudia matemáticas»",
+     "a": [
+      "He",
+      "doesn't",
+      "study",
+      "maths."
+     ],
+     "sep": " ",
+     "e": "He doesn't study maths.",
+     "sayAfter": "He doesn't study maths.",
+     "sayLang": "en"
+    },
+    {
+     "t": "sort",
+     "q": "¿Con I o con she?",
+     "g": [
+      [
+       "I…",
+       [
+        "play",
+        "go",
+        "have"
+       ]
+      ],
+      [
+       "She…",
+       [
+        "plays",
+        "goes",
+        "has"
+       ]
+      ]
+     ],
+     "e": "Con he, she, it el verbo cambia."
+    }
+   ],
+   "piece": "paraguas-meteoritos"
   },
   {
    "id": "i4-tie-2",
@@ -5690,1183 +9426,13 @@
      "sayAfter": "We must save water.",
      "sayLang": "en"
     }
-   ]
-  },
-  {
-   "id": "i4-esp-1",
-   "zone": "voc6",
-   "title": "Space words",
-   "emoji": "🚀",
-   "count": 10,
-   "reading": {
-    "kind": "ficha",
-    "title": "Space words",
-    "emoji": "📘",
-    "text": "El espacio: planet (planeta), star (estrella), moon (luna), Sun (Sol), Earth (Tierra), rocket (cohete), astronaut (astronauta), spaceship (nave espacial), alien (extraterrestre), telescope (telescopio), comet (cometa)."
-   },
-   "items": [
-    {
-     "q": "Escucha y elige",
-     "en": "planet",
-     "listen": true,
-     "a": "🪐",
-     "o": [
-      "👽",
-      "🧑‍🚀"
-     ],
-     "e": "planet = planeta 🪐"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "planet",
-     "show": "planet",
-     "a": "planeta",
-     "o": [
-      "extraterrestre",
-      "astronauta"
-     ],
-     "e": "planet significa «planeta»."
-    },
-    {
-     "q": "¿Cómo se dice «planeta» en inglés?",
-     "a": "planet",
-     "o": [
-      "alien",
-      "astronaut"
-     ],
-     "e": "«planeta» en inglés es «planet».",
-     "sayAfter": "planet",
-     "sayLang": "en",
-     "pic": "🪐"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "star",
-     "listen": true,
-     "a": "⭐",
-     "o": [
-      "🪐",
-      "👽"
-     ],
-     "e": "star = estrella ⭐"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "star",
-     "show": "star",
-     "a": "estrella",
-     "o": [
-      "planeta",
-      "extraterrestre"
-     ],
-     "e": "star significa «estrella»."
-    },
-    {
-     "q": "¿Cómo se dice «estrella» en inglés?",
-     "a": "star",
-     "o": [
-      "planet",
-      "alien"
-     ],
-     "e": "«estrella» en inglés es «star».",
-     "sayAfter": "star",
-     "sayLang": "en",
-     "pic": "⭐"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "moon",
-     "listen": true,
-     "a": "🌙",
-     "o": [
-      "🧑‍🚀",
-      "🔭"
-     ],
-     "e": "moon = luna 🌙"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "moon",
-     "show": "moon",
-     "a": "luna",
-     "o": [
-      "astronauta",
-      "telescopio"
-     ],
-     "e": "moon significa «luna»."
-    },
-    {
-     "q": "¿Cómo se dice «luna» en inglés?",
-     "a": "moon",
-     "o": [
-      "astronaut",
-      "telescope"
-     ],
-     "e": "«luna» en inglés es «moon».",
-     "sayAfter": "moon",
-     "sayLang": "en",
-     "pic": "🌙"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "Sun",
-     "listen": true,
-     "a": "☀️",
-     "o": [
-      "☄️",
-      "🚀"
-     ],
-     "e": "Sun = Sol ☀️"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "Sun",
-     "show": "Sun",
-     "a": "Sol",
-     "o": [
-      "cometa",
-      "cohete"
-     ],
-     "e": "Sun significa «Sol»."
-    },
-    {
-     "q": "¿Cómo se dice «Sol» en inglés?",
-     "a": "Sun",
-     "o": [
-      "comet",
-      "rocket"
-     ],
-     "e": "«Sol» en inglés es «Sun».",
-     "sayAfter": "Sun",
-     "sayLang": "en",
-     "pic": "☀️"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "Earth",
-     "listen": true,
-     "a": "🌍",
-     "o": [
-      "🧑‍🚀",
-      "🌙"
-     ],
-     "e": "Earth = Tierra 🌍"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "Earth",
-     "show": "Earth",
-     "a": "Tierra",
-     "o": [
-      "astronauta",
-      "luna"
-     ],
-     "e": "Earth significa «Tierra»."
-    },
-    {
-     "q": "¿Cómo se dice «Tierra» en inglés?",
-     "a": "Earth",
-     "o": [
-      "astronaut",
-      "moon"
-     ],
-     "e": "«Tierra» en inglés es «Earth».",
-     "sayAfter": "Earth",
-     "sayLang": "en",
-     "pic": "🌍"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "rocket",
-     "listen": true,
-     "a": "🚀",
-     "o": [
-      "🪐",
-      "🔭"
-     ],
-     "e": "rocket = cohete 🚀"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "rocket",
-     "show": "rocket",
-     "a": "cohete",
-     "o": [
-      "planeta",
-      "telescopio"
-     ],
-     "e": "rocket significa «cohete»."
-    },
-    {
-     "q": "¿Cómo se dice «cohete» en inglés?",
-     "a": "rocket",
-     "o": [
-      "planet",
-      "telescope"
-     ],
-     "e": "«cohete» en inglés es «rocket».",
-     "sayAfter": "rocket",
-     "sayLang": "en",
-     "pic": "🚀"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "astronaut",
-     "listen": true,
-     "a": "🧑‍🚀",
-     "o": [
-      "🔭",
-      "⭐"
-     ],
-     "e": "astronaut = astronauta 🧑‍🚀"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "astronaut",
-     "show": "astronaut",
-     "a": "astronauta",
-     "o": [
-      "telescopio",
-      "estrella"
-     ],
-     "e": "astronaut significa «astronauta»."
-    },
-    {
-     "q": "¿Cómo se dice «astronauta» en inglés?",
-     "a": "astronaut",
-     "o": [
-      "telescope",
-      "star"
-     ],
-     "e": "«astronauta» en inglés es «astronaut».",
-     "sayAfter": "astronaut",
-     "sayLang": "en",
-     "pic": "🧑‍🚀"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "alien",
-     "listen": true,
-     "a": "👽",
-     "o": [
-      "🌍",
-      "☄️"
-     ],
-     "e": "alien = extraterrestre 👽"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "alien",
-     "show": "alien",
-     "a": "extraterrestre",
-     "o": [
-      "Tierra",
-      "cometa"
-     ],
-     "e": "alien significa «extraterrestre»."
-    },
-    {
-     "q": "¿Cómo se dice «extraterrestre» en inglés?",
-     "a": "alien",
-     "o": [
-      "Earth",
-      "comet"
-     ],
-     "e": "«extraterrestre» en inglés es «alien».",
-     "sayAfter": "alien",
-     "sayLang": "en",
-     "pic": "👽"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "telescope",
-     "listen": true,
-     "a": "🔭",
-     "o": [
-      "☀️",
-      "🌍"
-     ],
-     "e": "telescope = telescopio 🔭"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "telescope",
-     "show": "telescope",
-     "a": "telescopio",
-     "o": [
-      "Sol",
-      "Tierra"
-     ],
-     "e": "telescope significa «telescopio»."
-    },
-    {
-     "q": "¿Cómo se dice «telescopio» en inglés?",
-     "a": "telescope",
-     "o": [
-      "Sun",
-      "Earth"
-     ],
-     "e": "«telescopio» en inglés es «telescope».",
-     "sayAfter": "telescope",
-     "sayLang": "en",
-     "pic": "🔭"
-    },
-    {
-     "q": "Escucha y elige",
-     "en": "comet",
-     "listen": true,
-     "a": "☄️",
-     "o": [
-      "🔭",
-      "☀️"
-     ],
-     "e": "comet = cometa ☄️"
-    },
-    {
-     "q": "¿Qué significa?",
-     "en": "comet",
-     "show": "comet",
-     "a": "cometa",
-     "o": [
-      "telescopio",
-      "Sol"
-     ],
-     "e": "comet significa «cometa»."
-    },
-    {
-     "q": "¿Cómo se dice «cometa» en inglés?",
-     "a": "comet",
-     "o": [
-      "telescope",
-      "Sun"
-     ],
-     "e": "«cometa» en inglés es «comet».",
-     "sayAfter": "comet",
-     "sayLang": "en",
-     "pic": "☄️"
-    },
-    {
-     "t": "match",
-     "q": "Une cada palabra con su pareja",
-     "enSide": "L",
-     "p": [
-      [
-       "alien",
-       "extraterrestre"
-      ],
-      [
-       "planet",
-       "planeta"
-      ],
-      [
-       "star",
-       "estrella"
-      ],
-      [
-       "comet",
-       "cometa"
-      ]
-     ],
-     "e": "alien = extraterrestre, planet = planeta, star = estrella, comet = cometa"
-    },
-    {
-     "t": "match",
-     "q": "Une cada palabra con su pareja",
-     "enSide": "L",
-     "p": [
-      [
-       "alien",
-       "extraterrestre"
-      ],
-      [
-       "Earth",
-       "Tierra"
-      ],
-      [
-       "Sun",
-       "Sol"
-      ],
-      [
-       "telescope",
-       "telescopio"
-      ]
-     ],
-     "e": "alien = extraterrestre, Earth = Tierra, Sun = Sol, telescope = telescopio"
-    },
-    {
-     "q": "¿Qué significa «The Earth goes round the Sun»?",
-     "a": "La Tierra gira alrededor del Sol.",
-     "o": [
-      "El Sol gira alrededor de la Tierra.",
-      "La Luna es una estrella."
-     ],
-     "en": "The Earth goes round the Sun.",
-     "sayAfter": "The Earth goes round the Sun.",
-     "sayLang": "en",
-     "wide": true,
-     "e": "«Goes round» significa «gira alrededor de»: la Tierra gira alrededor del Sol."
-    },
-    {
-     "q": "Mars is the red…",
-     "a": "planet",
-     "o": [
-      "star",
-      "moon"
-     ],
-     "sayAfter": "Mars is the red planet.",
-     "sayLang": "en",
-     "e": "Marte es «the red planet», el planeta rojo."
-    },
-    {
-     "q": "We look at the stars with a…",
-     "a": "telescope",
-     "o": [
-      "rocket",
-      "umbrella"
-     ],
-     "sayAfter": "We look at the stars with a telescope.",
-     "sayLang": "en",
-     "e": "Las estrellas se miran con un «telescope», un telescopio."
-    }
-   ]
-  },
-  {
-   "id": "i4-gra-1",
-   "zone": "gra",
-   "title": "He plays, she watches",
-   "emoji": "🎮",
-   "count": 10,
-   "reading": {
-    "kind": "ficha",
-    "title": "He plays, she watches",
-    "emoji": "📘",
-    "text": "Presente simple: I play, you play, we play, they play… pero con he, she, it se añade -s: he plays, she watches, it goes.\nNegativa: I don't play / He doesn't play.\nPregunta: Do you play? / Does she play?"
-   },
-   "items": [
-    {
-     "q": "Completa: «She ___ tennis on Mondays.»",
-     "a": "plays",
-     "o": [
-      "play",
-      "playing"
-     ],
-     "e": "Con she se añade -s: plays.",
-     "sayAfter": "She plays tennis on Mondays.",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «My dad ___ to work by bus.»",
-     "a": "goes",
-     "o": [
-      "go",
-      "gos"
-     ],
-     "e": "Go → goes.",
-     "sayAfter": "My dad goes to work by bus.",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «They ___ football every day.»",
-     "a": "play",
-     "o": [
-      "plays",
-      "playes"
-     ],
-     "e": "Con they no se añade -s.",
-     "sayAfter": "They play football every day.",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «He ___ like spiders.»",
-     "a": "doesn't",
-     "o": [
-      "don't",
-      "not"
-     ],
-     "e": "Con he: doesn't.",
-     "sayAfter": "He doesn't like spiders.",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «___ you like pizza?»",
-     "a": "Do",
-     "o": [
-      "Does",
-      "Are"
-     ],
-     "sayAfter": "Do you like pizza?",
-     "sayLang": "en",
-     "e": "Con «you» la pregunta empieza por «Do»: Do you like pizza?"
-    },
-    {
-     "q": "Completa: «___ your sister read comics?»",
-     "a": "Does",
-     "o": [
-      "Do",
-      "Is"
-     ],
-     "sayAfter": "Does your sister read comics?",
-     "sayLang": "en",
-     "e": "Con he, she o it (your sister es she) la pregunta empieza por «Does»."
-    },
-    {
-     "q": "Completa: «My cat ___ milk.»",
-     "a": "drinks",
-     "o": [
-      "drink",
-      "drinking"
-     ],
-     "sayAfter": "My cat drinks milk.",
-     "sayLang": "en",
-     "e": "Con he, she o it (my cat es it) el verbo añade -s: drinks."
-    },
-    {
-     "t": "order",
-     "q": "Ordena la frase",
-     "a": [
-      "She",
-      "watches",
-      "TV",
-      "after",
-      "school."
-     ],
-     "sep": " ",
-     "e": "She watches TV after school.",
-     "sayAfter": "She watches TV after school.",
-     "sayLang": "en"
-    },
-    {
-     "t": "order",
-     "q": "Ordena la frase",
-     "a": [
-      "I",
-      "don't",
-      "eat",
-      "meat."
-     ],
-     "sep": " ",
-     "e": "I don't eat meat.",
-     "sayAfter": "I don't eat meat.",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «We ___ to the beach in summer.»",
-     "a": "go",
-     "o": [
-      "goes",
-      "going"
-     ],
-     "sayAfter": "We go to the beach in summer.",
-     "sayLang": "en",
-     "e": "Con «we» el verbo no cambia: We go."
-    }
-   ]
-  },
-  {
-   "id": "i4-gra-2",
-   "zone": "gra",
-   "title": "There is / there are",
-   "emoji": "🏞️",
-   "count": 10,
-   "reading": {
-    "kind": "ficha",
-    "title": "There is / there are",
-    "emoji": "📘",
-    "text": "There is + una cosa: There is a park (hay un parque).\nThere are + varias: There are two schools (hay dos colegios).\nPregunta: Is there a cinema? Are there any shops?\nNegativa: There isn't a zoo. There aren't any trees."
-   },
-   "items": [
-    {
-     "q": "Completa: «There ___ a cat in the garden.»",
-     "a": "is",
-     "o": [
-      "are",
-      "am"
-     ],
-     "e": "Un gato: there is.",
-     "sayAfter": "There is a cat in the garden.",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «There ___ three planets in the picture.»",
-     "a": "are",
-     "o": [
-      "is",
-      "be"
-     ],
-     "e": "Varios: there are.",
-     "sayAfter": "There are three planets in the picture.",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «___ there a library in your town?»",
-     "a": "Is",
-     "o": [
-      "Are",
-      "Do"
-     ],
-     "sayAfter": "Is there a library in your town?",
-     "sayLang": "en",
-     "e": "«A library» es singular, así que se pregunta con «Is there...?»."
-    },
-    {
-     "q": "Completa: «There ___ any trees in the desert.»",
-     "a": "aren't",
-     "o": [
-      "isn't",
-      "don't"
-     ],
-     "sayAfter": "There aren't any trees in the desert.",
-     "sayLang": "en",
-     "e": "«Trees» es plural y la frase es negativa: There aren't any trees."
-    },
-    {
-     "q": "¿Qué significa «There are eight planets»?",
-     "a": "Hay ocho planetas.",
-     "o": [
-      "Son las ocho.",
-      "Ocho planetas son grandes."
-     ],
-     "en": "There are eight planets.",
-     "sayAfter": "There are eight planets.",
-     "sayLang": "en",
-     "e": "«There are» significa «hay», con plural: hay ocho planetas."
-    },
-    {
-     "q": "Completa: «There ___ a big castle in my town.»",
-     "a": "is",
-     "o": [
-      "are",
-      "have"
-     ],
-     "sayAfter": "There is a big castle in my town.",
-     "sayLang": "en",
-     "e": "«A big castle» es singular, así que se usa «There is»."
-    },
-    {
-     "q": "How many legs are there on a spider?",
-     "a": "There are eight.",
-     "o": [
-      "There is eight.",
-      "There are six."
-     ],
-     "sayAfter": "There are eight.",
-     "sayLang": "en",
-     "e": "Las arañas tienen ocho patas. «Eight» es plural, así que se dice «There are»."
-    },
-    {
-     "t": "order",
-     "q": "Ordena la frase",
-     "a": [
-      "There",
-      "is",
-      "a",
-      "rocket",
-      "on",
-      "the",
-      "Moon."
-     ],
-     "sep": " ",
-     "e": "There is a rocket on the Moon.",
-     "sayAfter": "There is a rocket on the Moon.",
-     "sayLang": "en"
-    },
-    {
-     "t": "order",
-     "q": "Ordena la frase",
-     "a": [
-      "Are",
-      "there",
-      "any",
-      "stars?"
-     ],
-     "sep": " ",
-     "e": "Are there any stars?",
-     "sayAfter": "Are there any stars?",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «There ___ a zoo in my village.»",
-     "a": "isn't",
-     "o": [
-      "aren't",
-      "don't"
-     ],
-     "sayAfter": "There isn't a zoo in my village.",
-     "sayLang": "en",
-     "e": "«A zoo» es singular, así que la negativa es «There isn't»."
-    }
-   ]
-  },
-  {
-   "id": "i4-gra-3",
-   "zone": "gra",
-   "title": "Have got and can",
-   "emoji": "🦸",
-   "count": 10,
-   "reading": {
-    "kind": "ficha",
-    "title": "Have got and can",
-    "emoji": "📘",
-    "text": "Have got = tener: I have got a brother. She has got a dog.\nNegativa: I haven't got a cat. He hasn't got a bike.\nCan = saber/poder: I can swim. Birds can fly. Fish can't walk.\nPregunta: Have you got…? Can you…?"
-   },
-   "items": [
-    {
-     "q": "Completa: «She ___ got two sisters.»",
-     "a": "has",
-     "o": [
-      "have",
-      "is"
-     ],
-     "e": "Con she: has got.",
-     "sayAfter": "She has got two sisters.",
-     "sayLang": "en"
-    },
-    {
-     "q": "Completa: «I ___ got a pet.»",
-     "a": "have",
-     "o": [
-      "has",
-      "am"
-     ],
-     "sayAfter": "I have got a pet.",
-     "sayLang": "en",
-     "e": "Con «I» se usa «have got»: I have got a pet."
-    },
-    {
-     "q": "Completa: «He ___ got a bike.» (negativa)",
-     "a": "hasn't",
-     "o": [
-      "haven't",
-      "isn't"
-     ],
-     "sayAfter": "He hasn't got a bike.",
-     "sayLang": "en",
-     "e": "Con he, she o it se usa «has got», y en negativa «hasn't got»."
-    },
-    {
-     "q": "Completa: «Birds ___ fly.»",
-     "a": "can",
-     "o": [
-      "can't",
-      "has"
-     ],
-     "sayAfter": "Birds can fly.",
-     "sayLang": "en",
-     "e": "Los pájaros pueden volar: Birds can fly."
-    },
-    {
-     "q": "Completa: «Fish ___ walk.»",
-     "a": "can't",
-     "o": [
-      "can",
-      "have"
-     ],
-     "sayAfter": "Fish can't walk.",
-     "sayLang": "en",
-     "e": "Los peces no pueden andar: Fish can't walk."
-    },
-    {
-     "q": "Have you got a brother? (Sí)",
-     "a": "Yes, I have.",
-     "o": [
-      "Yes, I can.",
-      "Yes, I am."
-     ],
-     "sayAfter": "Yes, I have.",
-     "sayLang": "en",
-     "e": "Si preguntan con «Have you got...?», se responde con have: Yes, I have."
-    },
-    {
-     "q": "Can a penguin fly?",
-     "a": "No, it can't.",
-     "o": [
-      "Yes, it can.",
-      "No, it hasn't."
-     ],
-     "e": "Los pingüinos no vuelan, pero nadan muy bien.",
-     "sayAfter": "No, it can't.",
-     "sayLang": "en"
-    },
-    {
-     "t": "order",
-     "q": "Ordena la frase",
-     "a": [
-      "My",
-      "robot",
-      "can",
-      "talk."
-     ],
-     "sep": " ",
-     "e": "My robot can talk.",
-     "sayAfter": "My robot can talk.",
-     "sayLang": "en"
-    },
-    {
-     "t": "order",
-     "q": "Ordena la frase",
-     "a": [
-      "Have",
-      "you",
-      "got",
-      "a",
-      "telescope?"
-     ],
-     "sep": " ",
-     "e": "Have you got a telescope?",
-     "sayAfter": "Have you got a telescope?",
-     "sayLang": "en"
-    },
-    {
-     "q": "¿Qué significa «An astronaut can float in space»?",
-     "a": "Un astronauta puede flotar en el espacio.",
-     "o": [
-      "Un astronauta tiene un espacio.",
-      "Un astronauta no puede flotar."
-     ],
-     "en": "An astronaut can float in space.",
-     "wide": true,
-     "e": "«Can» significa «puede» y «float», flotar."
-    }
-   ]
-  },
-  {
-   "id": "i4-gra-4",
-   "zone": "gra",
-   "title": "Questions",
-   "emoji": "❓",
-   "count": 10,
-   "reading": {
-    "kind": "ficha",
-    "title": "Questions",
-    "emoji": "📘",
-    "text": "Para preguntar: What? (¿qué?), Where? (¿dónde?), When? (¿cuándo?), Who? (¿quién?), How many? (¿cuántos?), How old? (¿cuántos años?), What time? (¿a qué hora?).\nWhere do you live? — I live in Málaga."
-   },
-   "items": [
-    {
-     "q": "¿Qué palabra pregunta por un lugar?",
-     "a": "Where",
-     "o": [
-      "When",
-      "Who"
-     ],
-     "e": "«Where» pregunta dónde. «When» es cuándo y «who», quién."
-    },
-    {
-     "q": "¿Qué palabra pregunta por una persona?",
-     "a": "Who",
-     "o": [
-      "What",
-      "Where"
-     ],
-     "e": "«Who» pregunta quién. «What» es qué y «where», dónde."
-    },
-    {
-     "q": "Where do you live?",
-     "a": "I live in Granada.",
-     "o": [
-      "I'm nine.",
-      "At five o'clock."
-     ],
-     "sayAfter": "I live in Granada.",
-     "sayLang": "en",
-     "e": "«Where do you live?» pregunta dónde vives, y se responde con un lugar."
-    },
-    {
-     "q": "How old are you?",
-     "a": "I'm nine years old.",
-     "o": [
-      "I live in Jaén.",
-      "I like pizza."
-     ],
-     "sayAfter": "I'm nine years old.",
-     "sayLang": "en",
-     "e": "«How old are you?» pregunta tu edad: I'm nine years old."
-    },
-    {
-     "q": "What time do you get up?",
-     "a": "At eight o'clock.",
-     "o": [
-      "In Córdoba.",
-      "My mum."
-     ],
-     "sayAfter": "I get up at eight o'clock.",
-     "sayLang": "en",
-     "e": "«What time...?» pregunta a qué hora, y se responde con una hora: At eight o'clock."
-    },
-    {
-     "q": "How many brothers have you got?",
-     "a": "I've got two.",
-     "o": [
-      "I'm two.",
-      "It's two o'clock."
-     ],
-     "sayAfter": "I've got two brothers.",
-     "sayLang": "en",
-     "e": "«How many...?» pregunta cuántos. «Have you got» se responde con «I've got»."
-    },
-    {
-     "q": "Who is your best friend?",
-     "a": "My best friend is Lucía.",
-     "o": [
-      "It is Monday.",
-      "I am happy."
-     ],
-     "sayAfter": "My best friend is Lucía.",
-     "sayLang": "en",
-     "wide": true,
-     "e": "«Who» pregunta por una persona, así que la respuesta es un nombre."
-    },
-    {
-     "q": "When is your birthday?",
-     "a": "It's in June.",
-     "o": [
-      "It's in Sevilla.",
-      "It's my dog."
-     ],
-     "sayAfter": "My birthday is in June.",
-     "sayLang": "en",
-     "e": "«When» pregunta cuándo, y respondemos con un mes: It's in June."
-    },
-    {
-     "q": "What is your favourite subject?",
-     "a": "Science!",
-     "o": [
-      "Six!",
-      "Yesterday!"
-     ],
-     "sayAfter": "My favourite subject is science.",
-     "sayLang": "en",
-     "e": "«Favourite subject» es la asignatura favorita: Science, Ciencias."
-    },
-    {
-     "t": "order",
-     "q": "Ordena la pregunta",
-     "a": [
-      "Where",
-      "is",
-      "the",
-      "museum?"
-     ],
-     "sep": " ",
-     "e": "Where is the museum?",
-     "sayAfter": "Where is the museum?",
-     "sayLang": "en"
-    }
-   ]
-  },
-  {
-   "id": "i4-red-1",
-   "zone": "red",
-   "title": "Nova the robot",
-   "emoji": "🤖",
-   "count": 6,
-   "reading": {
-    "kind": "lectura",
-    "lang": "en",
-    "title": "Nova the robot",
-    "emoji": "🤖",
-    "text": "Nova is a small robot. She lives on a spaceship with Captain Leo. Every day Nova gets up at seven o'clock. She cleans the spaceship and checks the engines. Nova can talk, but she can't swim. In the afternoon, she plays chess with Leo. Nova loves the stars. At night, she looks at the planets with her telescope.",
-    "es": "Nova es un pequeño robot. Vive en una nave espacial con el capitán Leo. Cada día Nova se levanta a las siete. Limpia la nave y revisa los motores. Nova sabe hablar, pero no sabe nadar. Por la tarde juega al ajedrez con Leo. A Nova le encantan las estrellas. Por la noche mira los planetas con su telescopio."
-   },
-   "items": [
-    {
-     "q": "¿Dónde vive Nova?",
-     "a": "en una nave espacial",
-     "o": [
-      "en un colegio",
-      "en una casa de campo"
-     ],
-     "e": "She lives on a spaceship."
-    },
-    {
-     "q": "¿A qué hora se levanta?",
-     "a": "a las siete",
-     "o": [
-      "a las ocho",
-      "a las nueve"
-     ],
-     "e": "At seven o'clock."
-    },
-    {
-     "q": "¿Qué no sabe hacer Nova?",
-     "a": "nadar",
-     "o": [
-      "hablar",
-      "jugar al ajedrez"
-     ],
-     "e": "She can't swim."
-    },
-    {
-     "q": "¿Con quién juega al ajedrez?",
-     "a": "con el capitán Leo",
-     "o": [
-      "con un extraterrestre",
-      "con su madre"
-     ],
-     "wide": true,
-     "e": "En la lectura, Nova juega al ajedrez con el capitán Leo."
-    },
-    {
-     "q": "¿Qué usa para mirar los planetas?",
-     "a": "🔭",
-     "o": [
-      "🚲",
-      "☂️"
-     ],
-     "e": "Her telescope."
-    },
-    {
-     "t": "tf",
-     "q": "A Nova le encantan las estrellas.",
-     "a": true,
-     "e": "Nova loves the stars."
-    }
-   ]
-  },
-  {
-   "id": "i4-red-2",
-   "zone": "red",
-   "title": "A day in Seville",
-   "emoji": "🏰",
-   "count": 6,
-   "reading": {
-    "kind": "lectura",
-    "lang": "en",
-    "title": "A day in Seville",
-    "emoji": "🏰",
-    "text": "Hi! My name is Carmen and I live in Seville. Seville is a big city in the south of Spain. There is a beautiful river, the Guadalquivir. On Saturdays I go to the park with my family. We have lunch at my grandma's house. She cooks gazpacho in summer. In April there is a big fair with music and dancing. I love my city!",
-    "es": "Hola, me llamo Carmen y vivo en Sevilla. Sevilla es una gran ciudad del sur de España. Hay un río precioso, el Guadalquivir. Los sábados voy al parque con mi familia. Comemos en casa de mi abuela. Ella cocina gazpacho en verano. En abril hay una gran feria con música y baile. ¡Me encanta mi ciudad!"
-   },
-   "items": [
-    {
-     "q": "¿Dónde vive Carmen?",
-     "a": "en Sevilla",
-     "o": [
-      "en Londres",
-      "en Málaga"
-     ],
-     "e": "La lectura dice que Carmen vive en Sevilla."
-    },
-    {
-     "q": "¿Cómo se llama el río?",
-     "a": "Guadalquivir",
-     "o": [
-      "Thames",
-      "Genil"
-     ],
-     "e": "El río de Sevilla es el Guadalquivir."
-    },
-    {
-     "q": "¿Qué hace los sábados?",
-     "a": "va al parque con su familia",
-     "o": [
-      "va al colegio",
-      "juega al tenis"
-     ],
-     "wide": true,
-     "e": "Los sábados, Carmen va al parque con su familia."
-    },
-    {
-     "q": "¿Qué cocina su abuela en verano?",
-     "a": "gazpacho",
-     "o": [
-      "paella",
-      "pizza"
-     ],
-     "e": "En verano, su abuela cocina gazpacho, una sopa fría de tomate."
-    },
-    {
-     "q": "¿Cuándo es la feria?",
-     "a": "en abril",
-     "o": [
-      "en diciembre",
-      "en agosto"
-     ],
-     "e": "La Feria de Sevilla se celebra en abril."
-    },
-    {
-     "t": "tf",
-     "q": "Sevilla está en el norte de España.",
-     "a": false,
-     "e": "In the south of Spain."
-    }
-   ]
-  },
-  {
-   "id": "i4-red-3",
-   "zone": "red",
-   "title": "Tom goes to London",
-   "emoji": "🇬🇧",
-   "count": 6,
-   "reading": {
-    "kind": "lectura",
-    "lang": "en",
-    "title": "Tom goes to London",
-    "emoji": "🇬🇧",
-    "text": "Tom is ten years old. He lives in Málaga, but his cousin Emma lives in London. In December Tom visits Emma. It's cold and rainy, so he wears a coat, a scarf and gloves. They go on a red double-decker bus and they see Big Ben. In the afternoon they drink hot chocolate in a café. Tom thinks London is fantastic, but he misses the sun!",
-    "es": "Tom tiene diez años. Vive en Málaga, pero su prima Emma vive en Londres. En diciembre Tom visita a Emma. Hace frío y llueve, así que lleva abrigo, bufanda y guantes. Suben a un autobús rojo de dos pisos y ven el Big Ben. Por la tarde toman chocolate caliente en una cafetería. A Tom Londres le parece fantástico, ¡pero echa de menos el sol!"
-   },
-   "items": [
-    {
-     "q": "¿Cuántos años tiene Tom?",
-     "a": "10",
-     "o": [
-      "9",
-      "12"
-     ],
-     "e": "La lectura dice que Tom tiene 10 años."
-    },
-    {
-     "q": "¿Dónde vive Emma?",
-     "a": "en Londres",
-     "o": [
-      "en Málaga",
-      "en Madrid"
-     ],
-     "e": "Emma vive en Londres, la capital de Inglaterra."
-    },
-    {
-     "q": "¿Qué tiempo hace en Londres?",
-     "a": "frío y lluvia",
-     "o": [
-      "sol y calor",
-      "nieve y viento"
-     ],
-     "wide": true,
-     "e": "En Londres hace frío y llueve mucho."
-    },
-    {
-     "q": "¿Qué ropa lleva Tom?",
-     "a": "🧥🧣🧤",
-     "o": [
-      "🩳👕🕶️",
-      "👙🕶️👒"
-     ],
-     "e": "Hace frío, así que Tom lleva abrigo, bufanda y guantes."
-    },
-    {
-     "q": "¿Qué beben por la tarde?",
-     "a": "chocolate caliente",
-     "o": [
-      "té frío",
-      "zumo de naranja"
-     ],
-     "e": "Por la tarde beben chocolate caliente para entrar en calor."
-    },
-    {
-     "q": "¿Qué echa de menos Tom?",
-     "a": "el sol",
-     "o": [
-      "la nieve",
-      "el autobús"
-     ],
-     "e": "Tom echa de menos el sol de su casa."
-    }
-   ]
+   ],
+   "piece": "bus-espacial",
+   "tras": "i4-tie-1"
   },
   {
    "id": "i4-red-4",
-   "zone": "red",
+   "zone": "voc6",
    "title": "Save our planet",
    "emoji": "🌍",
    "count": 6,
@@ -6933,7 +9499,9 @@
      "a": false,
      "e": "We don't use the car."
     }
-   ]
+   ],
+   "piece": "paraguas-meteoritos",
+   "tras": "i4-red-3"
   }
  ]
 }

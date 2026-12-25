@@ -1,7 +1,8 @@
 {
   "info": "Índice del contenido de 1º (El tesoro encantado): lugares, mapa del reino, compañeros y personajes.",
-  "appVersion": "1.0.1",
-  "contentVersion": "2026.12.1",
+  "appVersion": "1.1.0",
+  "contentVersion": "2026.12.24",
+  "orden": "2026-27",
   "mascots": "content/mascots.json",
   "avatar": "content/avatar.json",
   "treasure": "content/treasure.json",
