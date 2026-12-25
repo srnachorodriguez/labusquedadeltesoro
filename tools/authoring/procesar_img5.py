@@ -6,7 +6,7 @@ import json
 import sys
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageChops, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageOps
 from scipy import ndimage as ndi
 ROOT = Path(__file__).resolve().parents[2]
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'img5'
@@ -99,6 +99,8 @@ VOLANTE = [(1118, 1175), (1118, 1120), (1165, 1050), (1205, 1010), (1238, 1008),
 # ALTO_P: alto del personaje entero; ASOMA: qué parte de él se ve por encima del borde de la puerta; CENTRO: su eje, a lo ancho del dibujo
 ALTO_P, ASOMA, BASE, EJE = 1500, .56, 1375, 1010
 CENTRO = dict()
+# El coche va hacia la derecha y los personajes están dibujados mirando a la izquierda: dentro del coche van girados. Estos ya miran de frente.
+DE_FRENTE = {'nicolas'}
 if im := abre('coche'):
     d = recorta(im, n='coche'); k = d.width / 2048
     def mascara(poli):
@@ -107,7 +109,7 @@ if im := abre('coche'):
     for p in avatar['pirates']:
         f = OUT / f"personajes/{p['id']}.webp"
         if not f.exists(): continue
-        q = Image.open(f).convert('RGBA'); alto = q.height; q = q.crop((0, 0, q.width, round(alto * ASOMA)))
+        q = Image.open(f).convert('RGBA'); q = q if p['id'] in DE_FRENTE else ImageOps.mirror(q); alto = q.height; q = q.crop((0, 0, q.width, round(alto * ASOMA)))
         # Todos a la misma altura: el dibujo se escala por alto, no por ancho (hay sombreros y coletas que ensanchan)
         esc = ALTO_P * k / alto; q = q.resize((round(q.width * esc), round(q.height * esc)), Image.LANCZOS)
         a = np.asarray(q)[..., 3]; cols = np.where(a[int(a.shape[0] * .9)] > 12)[0]; eje = CENTRO.get(p['id']); eje = eje * q.width if eje else (cols[0] + cols[-1]) / 2
