@@ -10,12 +10,12 @@
   "color": "#6a4a9c",
   "web": "jugar6",
   "apk": "la-busqueda-del-tesoro-6.apk",
-  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/sexto-1.0.0/la-busqueda-del-tesoro-6.apk",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/sexto-1.1.0/la-busqueda-del-tesoro-6.apk",
   "cache": "tesoro6-",
   "vozPropia": true,
   "version": {
     "codigo": 1,
-    "nombre": "1.0.0"
+    "nombre": "1.1.0"
   },
   "pagina": {
     "archivo": "sexto.html",
