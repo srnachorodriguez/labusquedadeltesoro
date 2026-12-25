@@ -452,6 +452,11 @@ Object.assign(GEN, {
     const a = rand(1, 8), b = rand(1, 10 - a), [x, y] = shuffle(CONTAR);
     return { t: 'num', q: '¿Cuántos hay en total?', picSvg: filas([...Array(a).fill(x), ...Array(b).fill(y)]), show: `${a} + ${b}`, say: `¿Cuánto es ${a} + ${b}`, a: a + b, e: `${a} + ${b} = ${a + b}.` };
   },
+  /** Sumar tres números de una cifra. */
+  tres() {
+    const a = rand(1, 7), b = rand(1, 7), c = rand(1, 6), s = `${a} + ${b} + ${c}`;
+    return { t: 'num', q: '¿Cuánto es?', show: s, say: `¿Cuánto es ${s}`, a: a + b + c, e: `${a} + ${b} = ${a + b}. ${a + b} + ${c} = ${a + b + c}.` };
+  },
   /** Resta con dibujos tachados, hasta 10. */
   restadib() {
     const a = rand(2, 10), b = rand(1, a - 1);
@@ -518,5 +523,5 @@ const DECIR = {
 export function generate(spec) {
   const fn = GEN[spec.g];
   if (!fn) { console.warn('Generador desconocido', spec.g); return []; }
-  return Array.from({ length: spec.n ?? 4 }, () => { const q = fn(spec), say = q.say || DECIR[spec.g]?.(q); return { ...q, ...(say ? { say } : {}), gen: spec.g, hint: pistaDe(spec.g, q) }; });
+  return Array.from({ length: spec.n ?? 4 }, () => { const q = fn(spec), say = q.say || DECIR[spec.g]?.(q); return { ...q, ...(say ? { say } : {}), gen: spec.g, hint: q.hint || pistaDe(spec.g, q) }; });
 }

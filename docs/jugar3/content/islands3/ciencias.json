@@ -7,25 +7,1848 @@
  "description": "Animales y plantas, el cuerpo humano, la salud, los materiales, la energía y cómo se investiga.",
  "zones": [
   {
-   "id": "ser",
-   "name": "Los seres vivos",
-   "emoji": "🐸",
-   "description": "Animales, plantas y la vida del bosque."
+   "id": "cue",
+   "name": "La orilla del cuerpo",
+   "emoji": "❤️",
+   "description": "Sentidos, huesos y músculos, hábitos saludables y emociones."
   },
   {
-   "id": "cue",
-   "name": "Mi cuerpo",
-   "emoji": "❤️",
-   "description": "Huesos, órganos, sentidos y buenos hábitos."
+   "id": "exp",
+   "name": "El laboratorio de la rana",
+   "emoji": "🔬",
+   "description": "Investigar, los materiales, los cambios y las mezclas."
+  },
+  {
+   "id": "ser",
+   "name": "La laguna de los seres vivos",
+   "emoji": "🐸",
+   "description": "Plantas, animales y ecosistemas de Andalucía."
+  },
+  {
+   "id": "agu",
+   "name": "La fuente del agua",
+   "emoji": "💧",
+   "description": "El ciclo del agua, cuidarla y reciclar."
   },
   {
    "id": "mat",
-   "name": "La materia y las máquinas",
-   "emoji": "🔧",
-   "description": "Materiales, luz, sonido, máquinas, energía y experimentos."
+   "name": "El taller de las máquinas",
+   "emoji": "⚙️",
+   "description": "Luz y sonido, robots, fuerzas, máquinas y proyectos."
   }
  ],
  "levels": [
+  {
+   "id": "c3-cue-3",
+   "zone": "cue",
+   "title": "Los sentidos",
+   "emoji": "👀",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cinco sentidos",
+    "emoji": "📘",
+    "text": "Vista: ojos. Oído: orejas. Olfato: nariz. Gusto: lengua. Tacto: piel.\nHay que cuidarlos: gafas de sol, volumen bajo, manos limpias."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada sentido con su órgano",
+     "p": [
+      [
+       "vista",
+       "ojos"
+      ],
+      [
+       "oído",
+       "orejas"
+      ],
+      [
+       "olfato",
+       "nariz"
+      ],
+      [
+       "tacto",
+       "piel"
+      ]
+     ],
+     "e": "Vista, ojos; oído, orejas; olfato, nariz; tacto, piel."
+    },
+    {
+     "t": "match",
+     "q": "Une cada cosa con su sentido",
+     "p": [
+      [
+       "un perfume",
+       "olfato"
+      ],
+      [
+       "una canción",
+       "oído"
+      ],
+      [
+       "un arcoíris",
+       "vista"
+      ],
+      [
+       "un limón ácido",
+       "gusto"
+      ]
+     ],
+     "e": "El perfume se huele, la canción se oye, el arcoíris se ve y el limón se saborea."
+    },
+    {
+     "q": "¿Con qué notas si el agua está fría?",
+     "a": "con la piel",
+     "o": [
+      "con los ojos",
+      "con la nariz"
+     ],
+     "e": "El tacto está en la piel."
+    },
+    {
+     "q": "¿Dónde está el sentido del gusto?",
+     "a": "en la lengua",
+     "o": [
+      "en los dientes",
+      "en la nariz"
+     ],
+     "e": "La lengua nota si algo es dulce, salado, ácido o amargo.",
+     "pic": "👅"
+    },
+    {
+     "q": "¿Qué protege tus ojos del sol?",
+     "a": "unas gafas de sol",
+     "o": [
+      "un paraguas roto",
+      "un espejo"
+     ],
+     "e": "Y nunca hay que mirar al sol directamente.",
+     "pic": "☀️"
+    },
+    {
+     "q": "¿Qué cuida tus oídos?",
+     "a": "poner el volumen bajo",
+     "o": [
+      "meter bastoncillos",
+      "gritar"
+     ],
+     "e": "Los ruidos fuertes dañan el oído.",
+     "pic": "🎧"
+    },
+    {
+     "q": "¿Qué usan las personas ciegas para leer con los dedos?",
+     "a": "el braille",
+     "o": [
+      "la lupa",
+      "el teléfono"
+     ],
+     "e": "Son puntitos en relieve que se leen con el tacto."
+    },
+    {
+     "q": "¿Cómo se comunican muchas personas sordas?",
+     "a": "con la lengua de signos",
+     "o": [
+      "con silbatos",
+      "con campanas"
+     ],
+     "e": "Se habla con las manos y con la cara.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué sentido usas para saber si huele a quemado?",
+     "a": "el olfato",
+     "o": [
+      "el gusto",
+      "la vista"
+     ],
+     "e": "La nariz avisa del peligro.",
+     "pic": "🔥"
+    },
+    {
+     "t": "tf",
+     "q": "Mirar la pantalla muy cerca y mucho rato cansa los ojos.",
+     "a": true,
+     "e": "Hay que descansar y mirar de vez en cuando a lo lejos."
+    }
+   ]
+  },
+  {
+   "id": "c3-cue-6",
+   "zone": "cue",
+   "title": "La función de relación",
+   "emoji": "🧠",
+   "reading": {
+    "kind": "ficha",
+    "title": "Notar, pensar y responder",
+    "emoji": "📘",
+    "text": "Gracias a la función de relación sabemos qué pasa alrededor y respondemos.\n1. Los sentidos reciben la información: oigo un claxon.\n2. Los nervios la llevan al cerebro.\n3. El cerebro la entiende y decide: ¡apártate!\n4. Los nervios llevan la orden a los músculos y me muevo."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena lo que pasa",
+     "a": [
+      "Los ojos ven un balón.",
+      "Los nervios avisan al cerebro.",
+      "El cerebro decide.",
+      "Los músculos se mueven."
+     ],
+     "e": "Sentidos, nervios, cerebro y músculos.",
+     "pic": "⚽"
+    },
+    {
+     "q": "¿Quién decide lo que hacemos?",
+     "a": "el cerebro",
+     "o": [
+      "el estómago",
+      "la piel"
+     ],
+     "e": "Es el que manda.",
+     "pic": "🧠"
+    },
+    {
+     "q": "¿Quién lleva los mensajes al cerebro?",
+     "a": "los nervios",
+     "o": [
+      "los huesos",
+      "los dientes"
+     ],
+     "e": "Son como cables muy finos."
+    },
+    {
+     "q": "¿Dónde está el cerebro?",
+     "a": "dentro del cráneo",
+     "o": [
+      "en el pecho",
+      "en la barriga"
+     ],
+     "e": "El cráneo lo protege."
+    },
+    {
+     "q": "¿Qué protege el cerebro en la bici?",
+     "a": "el casco",
+     "o": [
+      "los guantes",
+      "la mochila"
+     ],
+     "e": "Protege la cabeza en una caída.",
+     "pic": "🚲"
+    },
+    {
+     "q": "Tocas algo que quema y quitas la mano. ¿Qué sentido avisó?",
+     "a": "el tacto",
+     "o": [
+      "el oído",
+      "el gusto"
+     ],
+     "e": "La piel nota el calor.",
+     "pic": "🔥"
+    },
+    {
+     "q": "¿Qué forma el sistema nervioso?",
+     "a": "el cerebro y los nervios",
+     "o": [
+      "el corazón y las venas",
+      "los huesos y la piel"
+     ],
+     "e": "Llevan y entienden los mensajes.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué forma el aparato locomotor?",
+     "a": "los huesos y los músculos",
+     "o": [
+      "el cerebro y los nervios",
+      "la boca y el estómago"
+     ],
+     "e": "Sirven para movernos.",
+     "pic": "💪",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada parte con su trabajo",
+     "p": [
+      [
+       "ojo",
+       "recibe la luz"
+      ],
+      [
+       "nervio",
+       "lleva el mensaje"
+      ],
+      [
+       "cerebro",
+       "decide"
+      ],
+      [
+       "músculo",
+       "se mueve"
+      ]
+     ],
+     "e": "Cada parte hace una cosa."
+    },
+    {
+     "t": "sort",
+     "q": "¿Lo decides tú o lo hace solo el cuerpo?",
+     "g": [
+      [
+       "Lo decido yo",
+       [
+        "saltar",
+        "escribir",
+        "saludar"
+       ]
+      ],
+      [
+       "Lo hace solo",
+       [
+        "latir el corazón",
+        "digerir",
+        "sudar"
+       ]
+      ]
+     ],
+     "e": "El cerebro se ocupa de las dos cosas."
+    },
+    {
+     "t": "tf",
+     "q": "Dormir bien ayuda al cerebro.",
+     "a": true,
+     "e": "Mientras dormimos descansa y ordena lo aprendido.",
+     "pic": "😴"
+    },
+    {
+     "t": "tf",
+     "q": "Los huesos piensan.",
+     "a": false,
+     "e": "Piensa el cerebro. Los huesos sostienen."
+    }
+   ]
+  },
+  {
+   "id": "c3-cue-1",
+   "zone": "cue",
+   "title": "Huesos, músculos y articulaciones",
+   "emoji": "💪",
+   "reading": {
+    "kind": "ficha",
+    "title": "Lo que nos sostiene y nos mueve",
+    "emoji": "📘",
+    "text": "Huesos: son duros y sostienen el cuerpo. Todos juntos son el esqueleto.\nMúsculos: tiran de los huesos para moverlos.\nArticulaciones: donde se unen los huesos y el cuerpo se dobla. Codo, rodilla, tobillo."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Qué es?",
+     "g": [
+      [
+       "Hueso",
+       [
+        "cráneo",
+        "costilla",
+        "fémur"
+       ]
+      ],
+      [
+       "Músculo",
+       [
+        "bíceps",
+        "gemelo",
+        "abdominales"
+       ]
+      ],
+      [
+       "Articulación",
+       [
+        "codo",
+        "rodilla",
+        "tobillo"
+       ]
+      ]
+     ],
+     "e": "Los huesos sostienen, los músculos mueven y las articulaciones doblan."
+    },
+    {
+     "q": "¿Por dónde se dobla el brazo?",
+     "a": "por el codo",
+     "o": [
+      "por la rodilla",
+      "por el cuello"
+     ],
+     "e": "El codo es la articulación del brazo.",
+     "pic": "💪"
+    },
+    {
+     "q": "¿Por dónde se dobla la pierna?",
+     "a": "por la rodilla",
+     "o": [
+      "por el codo",
+      "por la muñeca"
+     ],
+     "e": "La rodilla es la articulación de la pierna."
+    },
+    {
+     "q": "¿Qué protege el cráneo?",
+     "a": "el cerebro",
+     "o": [
+      "el corazón",
+      "el estómago"
+     ],
+     "e": "El cráneo es como un casco."
+    },
+    {
+     "q": "¿Qué protegen las costillas?",
+     "a": "el corazón y los pulmones",
+     "o": [
+      "las rodillas",
+      "los ojos"
+     ],
+     "e": "Forman una caja alrededor del pecho.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo se llama el conjunto de todos los huesos?",
+     "a": "esqueleto",
+     "o": [
+      "músculo",
+      "piel"
+     ],
+     "e": "El esqueleto sostiene el cuerpo."
+    },
+    {
+     "q": "¿Qué hace que se muevan los huesos?",
+     "a": "los músculos",
+     "o": [
+      "el pelo",
+      "la piel"
+     ],
+     "e": "Los músculos tiran de los huesos."
+    },
+    {
+     "q": "¿Cuál es el hueso más largo del cuerpo?",
+     "a": "el fémur",
+     "o": [
+      "la costilla",
+      "el cráneo"
+     ],
+     "e": "El fémur está en el muslo."
+    },
+    {
+     "t": "tf",
+     "q": "El corazón es un músculo.",
+     "a": true,
+     "e": "Es un músculo que late sin que tengamos que pensarlo.",
+     "pic": "❤️"
+    },
+    {
+     "t": "tf",
+     "q": "Los huesos de los niños ya no crecen.",
+     "a": false,
+     "e": "Crecen hasta que somos adultos. La leche y el sol ayudan."
+    },
+    {
+     "q": "¿Qué articulación une la mano con el brazo?",
+     "a": "la muñeca",
+     "o": [
+      "el tobillo",
+      "el hombro"
+     ],
+     "e": "Gira la mano y la notarás.",
+     "pic": "✋"
+    }
+   ]
+  },
+  {
+   "id": "c3-cue-2",
+   "zone": "cue",
+   "title": "Los órganos importantes",
+   "emoji": "❤️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dentro del cuerpo",
+    "emoji": "📘",
+    "text": "Corazón: mueve la sangre por todo el cuerpo.\nPulmones: cogen el aire al respirar.\nEstómago: ayuda a digerir la comida.\nCerebro: piensa, recuerda y da las órdenes."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada órgano con su trabajo",
+     "p": [
+      [
+       "corazón",
+       "mueve la sangre"
+      ],
+      [
+       "pulmones",
+       "respirar"
+      ],
+      [
+       "estómago",
+       "digerir"
+      ],
+      [
+       "cerebro",
+       "pensar"
+      ]
+     ],
+     "e": "Corazón, sangre; pulmones, respirar; estómago, digerir; cerebro, pensar."
+    },
+    {
+     "t": "match",
+     "q": "Une cada órgano con su sitio",
+     "p": [
+      [
+       "cerebro",
+       "cabeza"
+      ],
+      [
+       "corazón",
+       "pecho"
+      ],
+      [
+       "intestino",
+       "barriga"
+      ]
+     ],
+     "e": "El cerebro está en la cabeza, el corazón en el pecho y el intestino en la barriga."
+    },
+    {
+     "q": "¿Qué órgano late?",
+     "a": "el corazón",
+     "o": [
+      "el estómago",
+      "el cerebro"
+     ],
+     "e": "Late unas 80 o 90 veces por minuto en los niños.",
+     "pic": "❤️"
+    },
+    {
+     "q": "¿Qué órganos se llenan de aire?",
+     "a": "los pulmones",
+     "o": [
+      "los ojos",
+      "los riñones"
+     ],
+     "e": "Al coger aire se hinchan, y al soltarlo se vacían."
+    },
+    {
+     "q": "Después de correr, ¿qué le pasa al corazón?",
+     "a": "late más deprisa",
+     "o": [
+      "se para",
+      "se encoge"
+     ],
+     "e": "El cuerpo necesita más sangre y más aire.",
+     "pic": "🏃"
+    },
+    {
+     "q": "¿A dónde va la comida después de tragarla?",
+     "a": "al estómago",
+     "o": [
+      "a los pulmones",
+      "al corazón"
+     ],
+     "e": "Baja por un tubo, el esófago, hasta el estómago.",
+     "pic": "🍎"
+    },
+    {
+     "q": "¿Qué órgano nos permite recordar?",
+     "a": "el cerebro",
+     "o": [
+      "el hígado",
+      "el corazón"
+     ],
+     "e": "El cerebro guarda los recuerdos."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino de la comida",
+     "a": [
+      "boca",
+      "estómago",
+      "intestino"
+     ],
+     "sep": " ",
+     "e": "De la boca al estómago y del estómago al intestino."
+    },
+    {
+     "t": "tf",
+     "q": "Tenemos dos pulmones.",
+     "a": true,
+     "e": "Uno a cada lado del pecho."
+    },
+    {
+     "t": "tf",
+     "q": "El estómago sirve para respirar.",
+     "a": false,
+     "e": "Sirve para digerir la comida. Para respirar están los pulmones."
+    }
+   ]
+  },
+  {
+   "id": "c3-cue-4",
+   "zone": "cue",
+   "title": "Comer bien",
+   "emoji": "🥗",
+   "reading": {
+    "kind": "ficha",
+    "title": "Un plato completo",
+    "emoji": "📘",
+    "text": "Frutas y verduras: cinco veces al día.\nCereales y legumbres: dan energía. Pan, arroz, pasta, lentejas.\nLeche, carne, pescado y huevos: ayudan a crecer.\nDulces y bolsas de aperitivos: solo de vez en cuando. Y para beber, agua."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Cada cuánto conviene comerlo?",
+     "g": [
+      [
+       "Todos los días",
+       [
+        "fruta",
+        "verdura",
+        "pan",
+        "aceite de oliva"
+       ]
+      ],
+      [
+       "De vez en cuando",
+       [
+        "caramelos",
+        "patatas de bolsa",
+        "refrescos",
+        "bollos"
+       ]
+      ]
+     ],
+     "e": "Fruta, verdura, pan y aceite de oliva, a diario. Los dulces, de vez en cuando."
+    },
+    {
+     "t": "sort",
+     "q": "¿De dónde viene?",
+     "g": [
+      [
+       "De plantas",
+       [
+        "lentejas",
+        "arroz",
+        "tomate",
+        "aceite"
+       ]
+      ],
+      [
+       "De animales",
+       [
+        "queso",
+        "huevos",
+        "miel",
+        "pescado"
+       ]
+      ]
+     ],
+     "e": "La miel la hacen las abejas y el queso sale de la leche."
+    },
+    {
+     "q": "¿Qué desayuno es más sano?",
+     "a": "tostada con aceite, fruta y leche",
+     "o": [
+      "bollo de chocolate y refresco",
+      "nada"
+     ],
+     "e": "El desayuno da energía para toda la mañana.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es lo mejor para la sed?",
+     "a": "agua",
+     "o": [
+      "refresco",
+      "batido"
+     ],
+     "e": "El agua es lo que necesita el cuerpo.",
+     "pic": "💧"
+    },
+    {
+     "q": "¿Qué alimentos ayudan a crecer?",
+     "a": "huevos, pescado y legumbres",
+     "o": [
+      "caramelos",
+      "patatas de bolsa"
+     ],
+     "e": "Tienen proteínas, que hacen crecer músculos y huesos.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué grasa sana se hace en Andalucía con aceitunas?",
+     "a": "el aceite de oliva",
+     "o": [
+      "la mantequilla",
+      "la nata"
+     ],
+     "e": "Jaén es la provincia que más produce."
+    },
+    {
+     "q": "¿Cuántas veces al día conviene comer fruta y verdura?",
+     "a": "5",
+     "o": [
+      "1",
+      "0"
+     ],
+     "e": "Entre fruta y verdura, unas cinco raciones.",
+     "pic": "🍎"
+    },
+    {
+     "q": "¿Qué hay que hacer antes de comer?",
+     "a": "lavarse las manos",
+     "o": [
+      "correr mucho",
+      "dormir la siesta"
+     ],
+     "e": "Así no entran microbios en el cuerpo."
+    },
+    {
+     "q": "¿Cuál es una legumbre?",
+     "a": "los garbanzos",
+     "o": [
+      "las fresas",
+      "el atún"
+     ],
+     "e": "Garbanzos, lentejas y alubias son legumbres."
+    },
+    {
+     "t": "tf",
+     "q": "Todas las personas pueden comer de todo.",
+     "a": false,
+     "e": "Hay quien tiene alergias o es celíaco: hay que preguntar antes de compartir comida."
+    }
+   ]
+  },
+  {
+   "id": "c3-cue-5",
+   "zone": "cue",
+   "title": "Hábitos saludables",
+   "emoji": "🛌",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuidarse cada día",
+    "emoji": "📘",
+    "text": "Dormir unas 10 horas. Moverse al menos una hora al día.\nLavarse los dientes después de comer y las manos muchas veces.\nDescansar de las pantallas y contar a un adulto cómo te sientes."
+   },
+   "items": [
+    {
+     "q": "¿Cuántas horas conviene dormir a tu edad?",
+     "a": "unas 10",
+     "o": [
+      "unas 5",
+      "unas 2"
+     ],
+     "e": "Al dormir, el cuerpo descansa y crece.",
+     "pic": "😴"
+    },
+    {
+     "q": "¿Cuándo hay que lavarse los dientes?",
+     "a": "después de comer",
+     "o": [
+      "una vez al mes",
+      "solo los domingos"
+     ],
+     "e": "Sobre todo antes de ir a dormir."
+    },
+    {
+     "q": "¿Qué es mejor justo antes de dormir?",
+     "a": "leer un cuento",
+     "o": [
+      "jugar con la tableta",
+      "beber un refresco"
+     ],
+     "e": "La luz de las pantallas quita el sueño.",
+     "pic": "📖"
+    },
+    {
+     "q": "Llevas la mochila muy cargada. ¿Qué haces?",
+     "a": "sacar lo que no necesitas",
+     "o": [
+      "llevarla en un solo hombro",
+      "correr con ella"
+     ],
+     "e": "Así cuidas la espalda.",
+     "wide": true,
+     "pic": "🎒"
+    },
+    {
+     "q": "¿Cómo es mejor sentarse en clase?",
+     "a": "con la espalda recta",
+     "o": [
+      "tumbado en la mesa",
+      "con un pie en la silla"
+     ],
+     "e": "Una buena postura cuida la espalda."
+    },
+    {
+     "q": "Te sientes triste desde hace días. ¿Qué haces?",
+     "a": "contárselo a alguien de confianza",
+     "o": [
+      "esconderlo siempre",
+      "enfadarte con todos"
+     ],
+     "e": "Hablar de lo que sentimos también es salud.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué te pones en la piel antes de ir a la playa?",
+     "a": "crema solar",
+     "o": [
+      "aceite de cocina",
+      "pintura"
+     ],
+     "e": "Protege la piel del sol.",
+     "pic": "🏖️"
+    },
+    {
+     "q": "Toses. ¿Dónde te tapas la boca?",
+     "a": "en el codo",
+     "o": [
+      "en la mano",
+      "en ningún sitio"
+     ],
+     "e": "Así no pasas los microbios con las manos."
+    },
+    {
+     "t": "tf",
+     "q": "Jugar en el parque es hacer ejercicio.",
+     "a": true,
+     "e": "Correr, saltar y trepar cuentan como ejercicio."
+    },
+    {
+     "t": "sort",
+     "q": "¿Es un buen hábito?",
+     "g": [
+      [
+       "Sí",
+       [
+        "ducharse",
+        "jugar al aire libre",
+        "beber agua"
+       ]
+      ],
+      [
+       "No",
+       [
+        "acostarse muy tarde",
+        "no lavarse",
+        "ver pantallas sin parar"
+       ]
+      ]
+     ],
+     "e": "Los buenos hábitos se aprenden repitiéndolos cada día."
+    }
+   ]
+  },
+  {
+   "id": "c3-cue-7",
+   "zone": "cue",
+   "title": "Mis emociones",
+   "emoji": "💛",
+   "reading": {
+    "kind": "ficha",
+    "title": "Todas las emociones valen",
+    "emoji": "📘",
+    "text": "Alegría, tristeza, miedo, enfado, sorpresa y calma. Todas son normales.\nPrimero les ponemos nombre: estoy enfadado.\nDespués nos calmamos: respirar hondo, contar hasta diez, dar un paseo.\nY lo hablamos con alguien de confianza."
+   },
+   "items": [
+    {
+     "q": "Se ha perdido tu perro. ¿Qué puedes sentir?",
+     "a": "tristeza",
+     "o": [
+      "alegría",
+      "calma"
+     ],
+     "e": "Es normal estar triste.",
+     "pic": "🐕"
+    },
+    {
+     "q": "Te regalan algo que no esperabas. ¿Qué sientes?",
+     "a": "sorpresa",
+     "o": [
+      "miedo",
+      "enfado"
+     ],
+     "e": "No te lo esperabas.",
+     "pic": "🎁"
+    },
+    {
+     "q": "Oyes un ruido fuerte de noche. ¿Qué puedes sentir?",
+     "a": "miedo",
+     "o": [
+      "calma",
+      "alegría"
+     ],
+     "e": "El miedo nos avisa de un peligro.",
+     "pic": "🌩️"
+    },
+    {
+     "q": "Alguien rompe tu dibujo. ¿Qué puedes sentir?",
+     "a": "enfado",
+     "o": [
+      "alegría",
+      "calma"
+     ],
+     "e": "Se puede estar enfadado sin hacer daño.",
+     "pic": "😠"
+    },
+    {
+     "q": "Estás muy enfadado. ¿Qué ayuda?",
+     "a": "respirar hondo",
+     "o": [
+      "empujar",
+      "romper cosas"
+     ],
+     "e": "Así el cuerpo se calma.",
+     "pic": "🌬️"
+    },
+    {
+     "q": "Un compañero está solo y triste. ¿Qué haces?",
+     "a": "me acerco y le pregunto",
+     "o": [
+      "me río",
+      "miro para otro lado"
+     ],
+     "e": "A eso se le llama empatía.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es la empatía?",
+     "a": "ponerse en el lugar de otro",
+     "o": [
+      "correr mucho",
+      "ganar siempre"
+     ],
+     "e": "Entender cómo se siente la otra persona.",
+     "wide": true
+    },
+    {
+     "q": "Algo te preocupa desde hace días. ¿Qué haces?",
+     "a": "lo cuento a un adulto de confianza",
+     "o": [
+      "me lo guardo",
+      "dejo de comer"
+     ],
+     "e": "Hablarlo ayuda mucho.",
+     "wide": true
+    },
+    {
+     "t": "match",
+     "q": "Une cada cara con su emoción",
+     "p": [
+      [
+       "😀",
+       "alegría"
+      ],
+      [
+       "😢",
+       "tristeza"
+      ],
+      [
+       "😡",
+       "enfado"
+      ],
+      [
+       "😱",
+       "miedo"
+      ]
+     ],
+     "e": "La cara dice mucho de cómo estamos."
+    },
+    {
+     "t": "sort",
+     "q": "Cuando estás nervioso, ¿qué ayuda?",
+     "g": [
+      [
+       "Ayuda",
+       [
+        "contar hasta diez",
+        "dar un paseo",
+        "hablarlo"
+       ]
+      ],
+      [
+       "No ayuda",
+       [
+        "gritar",
+        "insultar",
+        "dar patadas"
+       ]
+      ]
+     ],
+     "e": "Busca lo que te calma sin hacer daño."
+    },
+    {
+     "t": "tf",
+     "q": "Llorar es de débiles.",
+     "a": false,
+     "e": "Llorar es normal y ayuda a desahogarse."
+    },
+    {
+     "t": "tf",
+     "q": "Equivocarse sirve para aprender.",
+     "a": true,
+     "e": "Todas las personas se equivocan."
+    }
+   ]
+  },
+  {
+   "id": "c3-mat-12",
+   "zone": "cue",
+   "title": "Buscar en internet con cabeza",
+   "emoji": "💻",
+   "reading": {
+    "kind": "ficha",
+    "title": "Buscar bien y seguro",
+    "emoji": "📘",
+    "text": "Escribe pocas palabras y claras: animales laguna.\nMira quién lo dice: un museo, una universidad o una enciclopedia son buenas fuentes.\nCompara al menos dos páginas.\nNunca des tu nombre completo, tu dirección, tu cole ni tus contraseñas. Si algo te asusta, avisa a un adulto."
+   },
+   "items": [
+    {
+     "q": "Quieres saber qué come el erizo. ¿Qué escribes?",
+     "a": "qué come el erizo",
+     "o": [
+      "hola buenos días",
+      "animales"
+     ],
+     "e": "Pocas palabras y que digan lo que buscas.",
+     "pic": "🦔",
+     "wide": true
+    },
+    {
+     "q": "¿Qué página es más fiable?",
+     "a": "la de un museo de ciencias",
+     "o": [
+      "la de un desconocido",
+      "la de un anuncio"
+     ],
+     "e": "La escriben personas que saben del tema.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué NO se debe escribir nunca?",
+     "a": "la dirección de tu casa",
+     "o": [
+      "el nombre de un animal",
+      "una pregunta"
+     ],
+     "e": "Es un dato privado.",
+     "pic": "🏠",
+     "wide": true
+    },
+    {
+     "q": "Una web dice que las ranas vuelan. ¿Qué haces?",
+     "a": "lo compruebo en otra",
+     "o": [
+      "me lo creo",
+      "lo copio"
+     ],
+     "e": "En internet hay cosas falsas.",
+     "pic": "🐸",
+     "wide": true
+    },
+    {
+     "q": "Un desconocido te pide una foto. ¿Qué haces?",
+     "a": "se lo digo a un adulto",
+     "o": [
+      "se la mando",
+      "le pido otra"
+     ],
+     "e": "Nunca se mandan fotos a desconocidos.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo es una buena contraseña?",
+     "a": "larga y secreta",
+     "o": [
+      "1234",
+      "tu nombre"
+     ],
+     "e": "Con letras y números, y no se cuenta.",
+     "pic": "🔑"
+    },
+    {
+     "q": "¿Cuánto rato de pantalla es buena idea?",
+     "a": "un rato corto",
+     "o": [
+      "toda la tarde",
+      "toda la noche"
+     ],
+     "e": "Hay que moverse, jugar y dormir."
+    },
+    {
+     "t": "order",
+     "q": "Ordena los pasos",
+     "a": [
+      "Pensar qué quiero saber.",
+      "Escribir palabras clave.",
+      "Elegir una página fiable.",
+      "Contarlo con mis palabras."
+     ],
+     "e": "Copiar y pegar no es aprender."
+    },
+    {
+     "t": "sort",
+     "q": "¿Dato público o privado?",
+     "g": [
+      [
+       "Se puede decir",
+       [
+        "mi color favorito",
+        "un animal que me gusta",
+        "un libro divertido"
+       ]
+      ],
+      [
+       "Es privado",
+       [
+        "mi dirección",
+        "mi teléfono",
+        "mi contraseña"
+       ]
+      ]
+     ],
+     "e": "Los datos privados no se dan."
+    },
+    {
+     "t": "tf",
+     "q": "Todo lo que sale en internet es verdad.",
+     "a": false,
+     "e": "Cualquiera puede escribir cosas falsas."
+    },
+    {
+     "t": "tf",
+     "q": "Hay que decir de dónde has sacado la información.",
+     "a": true,
+     "e": "Es respetar el trabajo de los demás."
+    }
+   ]
+  },
+  {
+   "id": "c3-mat-6",
+   "zone": "exp",
+   "title": "Investigo como un científico",
+   "emoji": "🔬",
+   "reading": {
+    "kind": "ficha",
+    "title": "Los pasos para investigar",
+    "emoji": "📘",
+    "text": "1. Observar algo que nos llama la atención.\n2. Hacer una pregunta.\n3. Pensar una respuesta posible: la hipótesis.\n4. Probar con un experimento.\n5. Contar lo que hemos descubierto."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena los pasos",
+     "a": [
+      "observar",
+      "preguntar",
+      "probar",
+      "contar"
+     ],
+     "sep": " ",
+     "e": "Observar, preguntar, probar y contar."
+    },
+    {
+     "t": "order",
+     "q": "Ordena el experimento",
+     "a": [
+      "¿Crecen las plantas sin luz?",
+      "Pongo una en un armario.",
+      "Miro cada día.",
+      "Cuento lo que pasa."
+     ],
+     "sep": " ",
+     "e": "Pregunta, prueba, observación y resultado."
+    },
+    {
+     "q": "¿Qué es una hipótesis?",
+     "a": "lo que crees que va a pasar",
+     "o": [
+      "el resultado final",
+      "un aparato"
+     ],
+     "e": "Luego el experimento dice si era verdad.",
+     "wide": true
+    },
+    {
+     "q": "¿Con qué miras algo muy pequeño?",
+     "a": "con un microscopio",
+     "o": [
+      "con un telescopio",
+      "con una regla"
+     ],
+     "e": "El microscopio lo aumenta muchísimo.",
+     "pic": "🔬"
+    },
+    {
+     "q": "¿Con qué miras las estrellas?",
+     "a": "con un telescopio",
+     "o": [
+      "con un microscopio",
+      "con una báscula"
+     ],
+     "e": "El telescopio acerca lo que está lejos.",
+     "pic": "🔭"
+    },
+    {
+     "q": "¿Con qué mides la temperatura?",
+     "a": "con un termómetro",
+     "o": [
+      "con una regla",
+      "con un reloj"
+     ],
+     "e": "Se mide en grados."
+    },
+    {
+     "q": "El experimento no sale como pensabas. ¿Qué haces?",
+     "a": "pensar por qué y volver a probar",
+     "o": [
+      "inventar el resultado",
+      "no contárselo a nadie"
+     ],
+     "e": "Equivocarse también enseña.",
+     "wide": true
+    },
+    {
+     "q": "Quieres saber qué bola rueda más lejos. ¿Qué tienes que hacer igual?",
+     "a": "lanzarlas desde la misma rampa",
+     "o": [
+      "usar bolas del mismo color",
+      "hacerlo de noche"
+     ],
+     "e": "Si cambias más cosas, no sabrás cuál ha influido.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué usamos para no hacernos daño en los ojos en un experimento?",
+     "a": "gafas de protección",
+     "o": [
+      "un sombrero",
+      "auriculares"
+     ],
+     "e": "La seguridad va primero.",
+     "pic": "🧪"
+    },
+    {
+     "t": "tf",
+     "q": "Los científicos cuentan a los demás lo que descubren.",
+     "a": true,
+     "e": "Así otros pueden comprobarlo y seguir investigando."
+    }
+   ]
+  },
+  {
+   "id": "c3-mat-1",
+   "zone": "exp",
+   "title": "Materiales y para qué sirven",
+   "emoji": "🧱",
+   "reading": {
+    "kind": "ficha",
+    "title": "De qué están hechas las cosas",
+    "emoji": "📘",
+    "text": "Madera: resistente y sale de los árboles. Metal: duro. Vidrio: transparente y frágil.\nPlástico: ligero y no se moja por dentro. Tela: suave y flexible.\nElegimos el material según para qué lo queremos."
+   },
+   "items": [
+    {
+     "t": "match",
+     "q": "Une cada objeto con su material",
+     "p": [
+      [
+       "ventana",
+       "vidrio"
+      ],
+      [
+       "llave",
+       "metal"
+      ],
+      [
+       "camiseta",
+       "tela"
+      ],
+      [
+       "tronco",
+       "madera"
+      ]
+     ],
+     "e": "Ventana de vidrio, llave de metal, camiseta de tela y tronco de madera."
+    },
+    {
+     "t": "match",
+     "q": "Une cada material con cómo es",
+     "p": [
+      [
+       "vidrio",
+       "transparente"
+      ],
+      [
+       "goma",
+       "elástica"
+      ],
+      [
+       "algodón",
+       "suave"
+      ],
+      [
+       "hierro",
+       "muy duro"
+      ]
+     ],
+     "e": "El vidrio deja ver, la goma se estira, el algodón es suave y el hierro, muy duro."
+    },
+    {
+     "q": "¿Qué material es transparente?",
+     "a": "vidrio",
+     "o": [
+      "madera",
+      "hierro"
+     ],
+     "e": "Deja pasar la luz y se ve a través de él."
+    },
+    {
+     "q": "¿Qué material atrae un imán?",
+     "a": "hierro",
+     "o": [
+      "madera",
+      "plástico"
+     ],
+     "e": "Los imanes atraen el hierro.",
+     "pic": "🧲"
+    },
+    {
+     "q": "¿De qué harías un paraguas?",
+     "a": "de tela impermeable",
+     "o": [
+      "de papel",
+      "de azúcar"
+     ],
+     "e": "Impermeable quiere decir que no deja pasar el agua.",
+     "pic": "☂️"
+    },
+    {
+     "q": "¿De dónde sale la madera?",
+     "a": "de los árboles",
+     "o": [
+      "de las rocas",
+      "de las ovejas"
+     ],
+     "e": "Se corta de los troncos.",
+     "pic": "🌳"
+    },
+    {
+     "q": "¿De dónde sale la lana?",
+     "a": "de las ovejas",
+     "o": [
+      "de una planta",
+      "del petróleo"
+     ],
+     "e": "Se esquila a las ovejas y se hila.",
+     "pic": "🐑"
+    },
+    {
+     "q": "¿Qué se rompe más fácil al caer?",
+     "a": "un vaso de vidrio",
+     "o": [
+      "una pelota de goma",
+      "un jersey"
+     ],
+     "e": "El vidrio es frágil."
+    },
+    {
+     "q": "¿Por qué el mango de la sartén suele ser de plástico o madera?",
+     "a": "para no quemarnos",
+     "o": [
+      "para que pese más",
+      "para que brille"
+     ],
+     "e": "El metal se calienta mucho; la madera y el plástico duro, menos.",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Natural o hecho por las personas?",
+     "g": [
+      [
+       "Natural",
+       [
+        "madera",
+        "lana",
+        "algodón",
+        "piedra"
+       ]
+      ],
+      [
+       "Hecho por personas",
+       [
+        "plástico",
+        "vidrio",
+        "papel",
+        "acero"
+       ]
+      ]
+     ],
+     "e": "Los naturales se toman de la naturaleza. Los otros se fabrican."
+    }
+   ]
+  },
+  {
+   "id": "c3-mat-2",
+   "zone": "exp",
+   "title": "Sólido, líquido y gas",
+   "emoji": "🧊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tres formas de estar",
+    "emoji": "📘",
+    "text": "Sólido: tiene su propia forma. El hielo, una piedra.\nLíquido: toma la forma del vaso. El agua, la leche.\nGas: ocupa todo el sitio. El aire, el vapor.\nCon calor el hielo se derrite y el agua se evapora. Con frío, el agua se congela."
+   },
+   "items": [
+    {
+     "t": "sort",
+     "q": "¿Cómo está?",
+     "g": [
+      [
+       "Sólido",
+       [
+        "hielo",
+        "piedra",
+        "cuchara"
+       ]
+      ],
+      [
+       "Líquido",
+       [
+        "leche",
+        "aceite",
+        "zumo"
+       ]
+      ],
+      [
+       "Gas",
+       [
+        "aire",
+        "vapor de agua",
+        "lo que llena un globo"
+       ]
+      ]
+     ],
+     "e": "Sólido, forma propia; líquido, la del vaso; gas, ocupa todo."
+    },
+    {
+     "q": "Dejas un hielo al sol. ¿Qué pasa?",
+     "a": "se derrite",
+     "o": [
+      "se congela",
+      "crece"
+     ],
+     "e": "Pasa de sólido a líquido.",
+     "pic": "☀️"
+    },
+    {
+     "q": "Metes agua en el congelador. ¿Qué pasa?",
+     "a": "se hace hielo",
+     "o": [
+      "se evapora",
+      "nada"
+     ],
+     "e": "Pasa de líquido a sólido a los 0 grados.",
+     "pic": "❄️"
+    },
+    {
+     "q": "El charco desaparece con el sol. ¿Qué ha pasado con el agua?",
+     "a": "se ha evaporado",
+     "o": [
+      "se ha congelado",
+      "se la han bebido"
+     ],
+     "e": "Ha pasado de líquido a gas y está en el aire."
+    },
+    {
+     "q": "¿Qué estado tiene su propia forma?",
+     "a": "el sólido",
+     "o": [
+      "el líquido",
+      "el gas"
+     ],
+     "e": "Una piedra tiene la misma forma en cualquier sitio."
+    },
+    {
+     "q": "Echas zumo de una jarra a un vaso. ¿Qué cambia?",
+     "a": "su forma",
+     "o": [
+      "su sabor",
+      "su color"
+     ],
+     "e": "El líquido toma la forma del vaso.",
+     "pic": "🍊"
+    },
+    {
+     "q": "¿Qué hay dentro de una pompa de jabón?",
+     "a": "aire",
+     "o": [
+      "nada",
+      "agua"
+     ],
+     "e": "El aire es un gas y ocupa sitio."
+    },
+    {
+     "t": "order",
+     "q": "Ordena de más frío a más caliente",
+     "a": [
+      "hielo",
+      "agua",
+      "vapor"
+     ],
+     "sep": " ",
+     "e": "Hielo, agua y vapor: tres formas del agua."
+    },
+    {
+     "t": "tf",
+     "q": "El vapor de agua es agua en forma de gas.",
+     "a": true,
+     "e": "Sale, por ejemplo, de una olla hirviendo."
+    },
+    {
+     "t": "tf",
+     "q": "El aire no ocupa sitio.",
+     "a": false,
+     "e": "Sí ocupa: por eso se hincha un globo.",
+     "pic": "🎈"
+    }
+   ]
+  },
+  {
+   "id": "c3-mat-7",
+   "zone": "exp",
+   "title": "Cambios que vuelven y cambios que no",
+   "emoji": "🍳",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Se puede volver atrás?",
+    "emoji": "📘",
+    "text": "Cambio reversible: se puede deshacer. El agua se hace hielo y el hielo se hace agua.\nCambio irreversible: no se puede deshacer. Un huevo frito no vuelve a estar crudo, y un papel quemado ya es ceniza."
+   },
+   "items": [
+    {
+     "q": "El chocolate se derrite. ¿Qué cambio es?",
+     "a": "reversible",
+     "o": [
+      "irreversible"
+     ],
+     "e": "Si se enfría, vuelve a estar duro.",
+     "pic": "🍫",
+     "fixed": [
+      "reversible",
+      "irreversible"
+     ]
+    },
+    {
+     "q": "Se quema un tronco. ¿Qué cambio es?",
+     "a": "irreversible",
+     "o": [
+      "reversible"
+     ],
+     "e": "La ceniza no vuelve a ser madera.",
+     "pic": "🔥",
+     "fixed": [
+      "reversible",
+      "irreversible"
+     ]
+    },
+    {
+     "q": "Se fríe un huevo. ¿Qué cambio es?",
+     "a": "irreversible",
+     "o": [
+      "reversible"
+     ],
+     "e": "No vuelve a estar crudo.",
+     "pic": "🍳",
+     "fixed": [
+      "reversible",
+      "irreversible"
+     ]
+    },
+    {
+     "q": "Se congela el agua. ¿Qué cambio es?",
+     "a": "reversible",
+     "o": [
+      "irreversible"
+     ],
+     "e": "Con calor vuelve a ser líquida.",
+     "pic": "🧊",
+     "fixed": [
+      "reversible",
+      "irreversible"
+     ]
+    },
+    {
+     "q": "Se estira una goma del pelo. ¿Qué cambio es?",
+     "a": "reversible",
+     "o": [
+      "irreversible"
+     ],
+     "e": "Al soltarla vuelve a su forma.",
+     "fixed": [
+      "reversible",
+      "irreversible"
+     ]
+    },
+    {
+     "q": "Un clavo se oxida. ¿Qué cambio es?",
+     "a": "irreversible",
+     "o": [
+      "reversible"
+     ],
+     "e": "El óxido ya no es hierro.",
+     "fixed": [
+      "reversible",
+      "irreversible"
+     ]
+    },
+    {
+     "q": "¿Cómo se llama pasar de sólido a líquido?",
+     "a": "fusión",
+     "o": [
+      "solidificación",
+      "evaporación"
+     ],
+     "e": "El hielo se funde.",
+     "pic": "🧊"
+    },
+    {
+     "q": "¿Cómo se llama pasar de líquido a sólido?",
+     "a": "solidificación",
+     "o": [
+      "fusión",
+      "condensación"
+     ],
+     "e": "El agua se hace hielo."
+    },
+    {
+     "q": "¿Cómo se llama pasar de líquido a gas?",
+     "a": "evaporación",
+     "o": [
+      "fusión",
+      "solidificación"
+     ],
+     "e": "El charco se seca con el sol.",
+     "pic": "💧"
+    },
+    {
+     "q": "El vapor toca un espejo frío y salen gotas. ¿Qué es?",
+     "a": "condensación",
+     "o": [
+      "fusión",
+      "evaporación"
+     ],
+     "e": "De gas a líquido.",
+     "pic": "🚿"
+    },
+    {
+     "t": "sort",
+     "q": "¿Se puede deshacer?",
+     "g": [
+      [
+       "Reversible",
+       [
+        "doblar un papel",
+        "derretir mantequilla",
+        "inflar un globo"
+       ]
+      ],
+      [
+       "Irreversible",
+       [
+        "quemar papel",
+        "asar una patata",
+        "romper un plato"
+       ]
+      ]
+     ],
+     "e": "Piensa si puede volver a estar como antes."
+    },
+    {
+     "t": "tf",
+     "q": "La fruta podrida puede volver a estar fresca.",
+     "a": false,
+     "e": "Es un cambio irreversible.",
+     "pic": "🍌"
+    },
+    {
+     "t": "tf",
+     "q": "Los cambios de estado del agua son reversibles.",
+     "a": true,
+     "e": "Hielo, agua y vapor son siempre agua."
+    }
+   ]
+  },
+  {
+   "id": "c3-mat-8",
+   "zone": "exp",
+   "title": "Sustancias puras y mezclas",
+   "emoji": "🥣",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Una cosa o varias?",
+    "emoji": "📘",
+    "text": "Sustancia pura: tiene una sola cosa. Oro, sal, azúcar.\nMezcla: tiene dos o más. Una ensalada, el agua del mar.\nEn algunas mezclas se ven las partes: heterogénea. En otras no se distinguen: homogénea.\nSe separan con un colador, un imán, un filtro o dejando que el agua se evapore."
+   },
+   "items": [
+    {
+     "q": "¿Qué es una ensalada?",
+     "a": "una mezcla",
+     "o": [
+      "una sustancia pura"
+     ],
+     "e": "Tiene varios alimentos.",
+     "pic": "🥗",
+     "fixed": [
+      "una mezcla",
+      "una sustancia pura"
+     ]
+    },
+    {
+     "q": "¿Qué es el oro?",
+     "a": "una sustancia pura",
+     "o": [
+      "una mezcla"
+     ],
+     "e": "Es una sola cosa.",
+     "fixed": [
+      "una mezcla",
+      "una sustancia pura"
+     ]
+    },
+    {
+     "q": "¿Qué es el agua del mar?",
+     "a": "una mezcla",
+     "o": [
+      "una sustancia pura"
+     ],
+     "e": "Lleva agua, sal y más cosas.",
+     "pic": "🌊",
+     "fixed": [
+      "una mezcla",
+      "una sustancia pura"
+     ]
+    },
+    {
+     "q": "Echas azúcar en la leche y remueves. ¿Se ven las partes?",
+     "a": "no, es homogénea",
+     "o": [
+      "sí, es heterogénea"
+     ],
+     "e": "El azúcar se disuelve.",
+     "pic": "🥛",
+     "wide": true
+    },
+    {
+     "q": "Agua con piedras. ¿Se ven las partes?",
+     "a": "sí, es heterogénea",
+     "o": [
+      "no, es homogénea"
+     ],
+     "e": "Las piedras se ven muy bien.",
+     "wide": true
+    },
+    {
+     "q": "¿Cómo separas los macarrones del agua?",
+     "a": "con un colador",
+     "o": [
+      "con un imán",
+      "con una lupa"
+     ],
+     "e": "El agua pasa y los macarrones no.",
+     "pic": "🍝"
+    },
+    {
+     "q": "¿Cómo separas clavos de hierro y arena?",
+     "a": "con un imán",
+     "o": [
+      "con un colador grande",
+      "con un vaso"
+     ],
+     "e": "El imán atrae el hierro.",
+     "pic": "🧲"
+    },
+    {
+     "q": "¿Cómo sacas la sal del agua del mar?",
+     "a": "dejando que el agua se evapore",
+     "o": [
+      "con un imán",
+      "soplando"
+     ],
+     "e": "Así se hace en las salinas de Cádiz.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuál NO se mezcla con el agua?",
+     "a": "el aceite",
+     "o": [
+      "la sal",
+      "el azúcar"
+     ],
+     "e": "El aceite se queda arriba."
+    },
+    {
+     "t": "sort",
+     "q": "¿Pura o mezcla?",
+     "g": [
+      [
+       "Pura",
+       [
+        "sal",
+        "azúcar",
+        "hierro"
+       ]
+      ],
+      [
+       "Mezcla",
+       [
+        "sopa",
+        "zumo",
+        "macedonia"
+       ]
+      ]
+     ],
+     "e": "¿Tiene una cosa o varias?"
+    },
+    {
+     "t": "match",
+     "q": "Une cada mezcla con cómo se separa",
+     "p": [
+      [
+       "arena y clavos",
+       "imán"
+      ],
+      [
+       "agua y arroz",
+       "colador"
+      ],
+      [
+       "agua y sal",
+       "evaporar"
+      ]
+     ],
+     "e": "Cada mezcla tiene su truco."
+    },
+    {
+     "t": "tf",
+     "q": "El aire es una mezcla de gases.",
+     "a": true,
+     "e": "Lleva nitrógeno, oxígeno y otros."
+    },
+    {
+     "t": "tf",
+     "q": "En todas las mezclas se ven las partes.",
+     "a": false,
+     "e": "En las homogéneas no se ven."
+    }
+   ]
+  },
   {
    "id": "c3-ser-1",
    "zone": "ser",
@@ -146,6 +1969,453 @@
    ]
   },
   {
+   "id": "c3-ser-7",
+   "zone": "ser",
+   "title": "Las partes de la planta",
+   "emoji": "🌷",
+   "reading": {
+    "kind": "ficha",
+    "title": "Las partes y para qué sirven",
+    "emoji": "📘",
+    "text": "Raíz: sujeta la planta y toma agua de la tierra.\nTallo: la sostiene y lleva el agua a las hojas.\nHojas: fabrican el alimento con la luz del sol.\nFlor: de ella sale el fruto. Fruto: guarda las semillas."
+   },
+   "items": [
+    {
+     "q": "¿Qué parte señala la flecha?",
+     "a": "la raíz",
+     "o": [
+      "el tallo",
+      "la flor"
+     ],
+     "e": "Está bajo tierra: sujeta la planta y toma agua.",
+     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M184 206H156\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M164 197L152 206L164 215\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué parte señala la flecha?",
+     "a": "el tallo",
+     "o": [
+      "la hoja",
+      "el fruto"
+     ],
+     "e": "Sostiene la planta y lleva el agua hacia arriba.",
+     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M184 150H156\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M164 141L152 150L164 159\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué parte señala la flecha?",
+     "a": "la hoja",
+     "o": [
+      "la flor",
+      "la raíz"
+     ],
+     "e": "Con la luz del sol fabrica el alimento de la planta.",
+     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#d92662\" stroke-width=\"6\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M212 118H184\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M192 109L180 118L192 127\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué parte señala la flecha?",
+     "a": "la flor",
+     "o": [
+      "el fruto",
+      "el tallo"
+     ],
+     "e": "De ella salen el fruto y las semillas.",
+     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M186 42H158\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M166 33L154 42L166 51\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué parte señala la flecha?",
+     "a": "el fruto",
+     "o": [
+      "la raíz",
+      "la hoja"
+     ],
+     "e": "Guarda las semillas dentro.",
+     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M6 92H38\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M30 83L44 92L30 101\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "t": "match",
+     "q": "Une cada parte con su trabajo",
+     "p": [
+      [
+       "raíz",
+       "toma agua"
+      ],
+      [
+       "tallo",
+       "sostiene"
+      ],
+      [
+       "hoja",
+       "fabrica alimento"
+      ],
+      [
+       "fruto",
+       "guarda semillas"
+      ]
+     ],
+     "e": "La raíz toma agua, el tallo sostiene, la hoja fabrica alimento y el fruto guarda las semillas."
+    },
+    {
+     "q": "Cuando comes zanahoria, ¿qué parte de la planta comes?",
+     "a": "la raíz",
+     "o": [
+      "la flor",
+      "la hoja"
+     ],
+     "e": "La zanahoria crece bajo tierra: es una raíz.",
+     "pic": "🥕"
+    },
+    {
+     "q": "Cuando comes lechuga, ¿qué parte comes?",
+     "a": "las hojas",
+     "o": [
+      "el fruto",
+      "la raíz"
+     ],
+     "e": "La lechuga son hojas.",
+     "pic": "🥬"
+    },
+    {
+     "q": "¿Qué necesitan las hojas para fabricar alimento?",
+     "a": "luz del sol",
+     "o": [
+      "oscuridad",
+      "música"
+     ],
+     "e": "Sin luz, la planta no puede fabricar su alimento.",
+     "pic": "☀️"
+    },
+    {
+     "q": "¿Qué llevan las abejas de flor en flor?",
+     "a": "polen",
+     "o": [
+      "semillas",
+      "agua"
+     ],
+     "e": "El polen ayuda a que las flores den fruto.",
+     "pic": "🐝"
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué parte comemos?",
+     "g": [
+      [
+       "Raíz",
+       [
+        "zanahoria",
+        "rábano",
+        "remolacha"
+       ]
+      ],
+      [
+       "Hoja",
+       [
+        "lechuga",
+        "espinaca",
+        "col"
+       ]
+      ],
+      [
+       "Fruto",
+       [
+        "tomate",
+        "manzana",
+        "naranja"
+       ]
+      ]
+     ],
+     "e": "Zanahoria, rábano y remolacha crecen bajo tierra. Lechuga, espinaca y col son hojas."
+    }
+   ]
+  },
+  {
+   "id": "c3-ser-10",
+   "zone": "ser",
+   "title": "Cómo viven las plantas",
+   "emoji": "🌿",
+   "reading": {
+    "kind": "ficha",
+    "title": "Comer sin moverse",
+    "emoji": "📘",
+    "text": "Las plantas también se alimentan, respiran y se reproducen.\nLa raíz toma agua y minerales. El tallo los sube. Las hojas fabrican el alimento con la luz del sol y el aire: es la fotosíntesis. Así sueltan oxígeno.\nRespiran de día y de noche.\nPara cuidarlas: luz, agua sin pasarse, tierra buena y maceta grande."
+   },
+   "items": [
+    {
+     "q": "¿Cómo se llama fabricar alimento con la luz del sol?",
+     "a": "fotosíntesis",
+     "o": [
+      "digestión",
+      "polinización"
+     ],
+     "e": "La hacen las hojas.",
+     "pic": "☀️"
+    },
+    {
+     "q": "¿Dónde se hace la fotosíntesis?",
+     "a": "en las hojas",
+     "o": [
+      "en la raíz",
+      "en las semillas"
+     ],
+     "e": "Por eso buscan la luz.",
+     "pic": "🍃"
+    },
+    {
+     "q": "¿Qué gas sueltan las plantas en la fotosíntesis?",
+     "a": "oxígeno",
+     "o": [
+      "humo",
+      "vapor de sal"
+     ],
+     "e": "Es el que necesitamos para respirar."
+    },
+    {
+     "q": "¿Cuándo respiran las plantas?",
+     "a": "de día y de noche",
+     "o": [
+      "solo de día",
+      "nunca"
+     ],
+     "e": "Respiran siempre.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué le pasa a una planta sin luz?",
+     "a": "se pone amarilla y débil",
+     "o": [
+      "crece más verde",
+      "da más flores"
+     ],
+     "e": "No puede fabricar su alimento.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué pasa si la riegas demasiado?",
+     "a": "se pudren las raíces",
+     "o": [
+      "crece el doble",
+      "nada"
+     ],
+     "e": "Hay que regar sin pasarse.",
+     "pic": "💧",
+     "wide": true
+    },
+    {
+     "q": "¿Quién lleva el polen de flor en flor?",
+     "a": "las abejas",
+     "o": [
+      "las lombrices",
+      "los peces"
+     ],
+     "e": "Así se forman frutos y semillas.",
+     "pic": "🐝"
+    },
+    {
+     "t": "order",
+     "q": "Ordena el camino del agua",
+     "a": [
+      "tierra",
+      "raíz",
+      "tallo",
+      "hoja"
+     ],
+     "e": "Sube desde la tierra hasta las hojas."
+    },
+    {
+     "t": "match",
+     "q": "Une cada función con la parte",
+     "p": [
+      [
+       "tomar agua",
+       "raíz"
+      ],
+      [
+       "subir el agua",
+       "tallo"
+      ],
+      [
+       "hacer alimento",
+       "hoja"
+      ],
+      [
+       "dar semillas",
+       "flor"
+      ]
+     ],
+     "e": "Cada parte hace un trabajo."
+    },
+    {
+     "t": "sort",
+     "q": "¿Qué necesita una planta?",
+     "g": [
+      [
+       "Sí",
+       [
+        "luz",
+        "agua",
+        "aire"
+       ]
+      ],
+      [
+       "No",
+       [
+        "música",
+        "chuches",
+        "zapatos"
+       ]
+      ]
+     ],
+     "e": "Con luz, agua, aire y tierra crece bien."
+    },
+    {
+     "t": "tf",
+     "q": "Las plantas son seres vivos.",
+     "a": true,
+     "e": "Nacen, se alimentan, crecen y se reproducen."
+    },
+    {
+     "t": "tf",
+     "q": "Las plantas comen insectos siempre.",
+     "a": false,
+     "e": "Solo unas pocas plantas carnívoras."
+    },
+    {
+     "t": "order",
+     "q": "Ordena para plantar",
+     "a": [
+      "Llenar la maceta de tierra.",
+      "Hacer un agujero.",
+      "Poner la semilla.",
+      "Tapar y regar."
+     ],
+     "e": "Primero la tierra y al final el agua."
+    }
+   ]
+  },
+  {
+   "id": "c3-ser-8",
+   "zone": "ser",
+   "title": "De la semilla al árbol",
+   "emoji": "🌳",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cómo crece una planta",
+    "emoji": "📘",
+    "text": "La semilla cae en la tierra y, con agua y calor, germina: sale una raíz y un brote.\nLa planta crece, da flores y las flores, frutos con semillas nuevas.\nPara vivir necesita agua, luz, aire y tierra con alimento."
+   },
+   "items": [
+    {
+     "t": "order",
+     "q": "Ordena cómo crece",
+     "a": [
+      "semilla",
+      "brote",
+      "planta pequeña",
+      "árbol"
+     ],
+     "sep": " ",
+     "e": "De la semilla sale un brote, que crece hasta ser un árbol."
+    },
+    {
+     "t": "order",
+     "q": "Ordena lo que pasa",
+     "a": [
+      "flor",
+      "fruto",
+      "semilla",
+      "planta nueva"
+     ],
+     "sep": " ",
+     "e": "De la flor sale el fruto, dentro está la semilla y de ella nace otra planta."
+    },
+    {
+     "q": "¿Qué quiere decir que una semilla germina?",
+     "a": "que empieza a crecer",
+     "o": [
+      "que se seca",
+      "que se rompe"
+     ],
+     "e": "Le sale una raíz pequeña y un brote.",
+     "pic": "🌱"
+    },
+    {
+     "q": "¿Qué le falta a una planta encerrada en un armario?",
+     "a": "luz",
+     "o": [
+      "música",
+      "compañía"
+     ],
+     "e": "Sin luz no puede fabricar su alimento."
+    },
+    {
+     "q": "¿De qué semilla nace una encina?",
+     "a": "de la bellota",
+     "o": [
+      "del piñón",
+      "de la castaña"
+     ],
+     "e": "La bellota es el fruto de la encina y del roble."
+    },
+    {
+     "q": "¿De qué semilla nace un pino?",
+     "a": "del piñón",
+     "o": [
+      "de la bellota",
+      "de la nuez"
+     ],
+     "e": "Los piñones están dentro de la piña.",
+     "pic": "🌲"
+    },
+    {
+     "q": "¿Cómo viajan las semillas del diente de león?",
+     "a": "con el viento",
+     "o": [
+      "andando",
+      "en barco"
+     ],
+     "e": "Vuelan como paracaídas pequeños."
+    },
+    {
+     "q": "¿Cómo ayuda la ardilla a plantar árboles?",
+     "a": "entierra semillas y olvida algunas",
+     "o": [
+      "riega las plantas",
+      "corta ramas"
+     ],
+     "e": "De las semillas olvidadas nacen árboles nuevos.",
+     "wide": true,
+     "pic": "🐿️"
+    },
+    {
+     "t": "tf",
+     "q": "Las plantas necesitan agua para vivir.",
+     "a": true,
+     "e": "La toman por las raíces."
+    },
+    {
+     "t": "sort",
+     "q": "¿Le ayuda o le hace daño?",
+     "g": [
+      [
+       "Le ayuda a crecer",
+       [
+        "regarla",
+        "darle luz",
+        "buena tierra"
+       ]
+      ],
+      [
+       "Le hace daño",
+       [
+        "arrancar sus hojas",
+        "no regarla",
+        "pisarla"
+       ]
+      ]
+     ],
+     "e": "Agua, luz y buena tierra: así crece sana."
+    }
+   ]
+  },
+  {
    "id": "c3-ser-2",
    "zone": "ser",
    "title": "Con huesos o sin huesos",
@@ -261,6 +2531,157 @@
      ],
      "e": "La concha es su refugio.",
      "pic": "🐌"
+    }
+   ]
+  },
+  {
+   "id": "c3-ser-11",
+   "zone": "ser",
+   "title": "Grupos de invertebrados",
+   "emoji": "🐙",
+   "reading": {
+    "kind": "ficha",
+    "title": "Animales sin huesos",
+    "emoji": "📘",
+    "text": "Artrópodos: patas con articulaciones. Insectos (6 patas), arácnidos (8), crustáceos y ciempiés.\nMoluscos: cuerpo blando y muchos con concha. Caracol, mejillón, pulpo.\nGusanos: cuerpo blando y alargado. Lombriz.\nEn el mar: medusas, estrellas y erizos de mar, y esponjas."
+   },
+   "items": [
+    {
+     "q": "¿De qué grupo es el caracol?",
+     "a": "moluscos",
+     "o": [
+      "artrópodos",
+      "gusanos"
+     ],
+     "e": "Cuerpo blando y concha.",
+     "pic": "🐌"
+    },
+    {
+     "q": "¿De qué grupo es la araña?",
+     "a": "arácnidos",
+     "o": [
+      "insectos",
+      "moluscos"
+     ],
+     "e": "Tiene ocho patas.",
+     "pic": "🕷️"
+    },
+    {
+     "q": "¿De qué grupo es la hormiga?",
+     "a": "insectos",
+     "o": [
+      "arácnidos",
+      "gusanos"
+     ],
+     "e": "Tiene seis patas.",
+     "pic": "🐜"
+    },
+    {
+     "q": "¿De qué grupo es el cangrejo?",
+     "a": "crustáceos",
+     "o": [
+      "insectos",
+      "moluscos"
+     ],
+     "e": "Tiene caparazón y pinzas.",
+     "pic": "🦀"
+    },
+    {
+     "q": "¿De qué grupo es el pulpo?",
+     "a": "moluscos",
+     "o": [
+      "crustáceos",
+      "gusanos"
+     ],
+     "e": "Cuerpo blando y sin concha.",
+     "pic": "🐙"
+    },
+    {
+     "q": "¿De qué grupo es la lombriz?",
+     "a": "gusanos",
+     "o": [
+      "insectos",
+      "moluscos"
+     ],
+     "e": "Cuerpo blando, alargado y sin patas."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas patas tiene un insecto?",
+     "a": 6,
+     "e": "Tres a cada lado.",
+     "pic": "🐞"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas patas tiene una araña?",
+     "a": 8,
+     "e": "Cuatro a cada lado.",
+     "pic": "🕷️"
+    },
+    {
+     "t": "sort",
+     "q": "¿Insecto o no?",
+     "g": [
+      [
+       "Insecto",
+       [
+        "abeja",
+        "mariposa",
+        "mosca"
+       ]
+      ],
+      [
+       "No es insecto",
+       [
+        "araña",
+        "caracol",
+        "gamba"
+       ]
+      ]
+     ],
+     "e": "Los insectos tienen seis patas."
+    },
+    {
+     "t": "match",
+     "q": "Une cada animal con su grupo",
+     "p": [
+      [
+       "mejillón",
+       "molusco"
+      ],
+      [
+       "escarabajo",
+       "insecto"
+      ],
+      [
+       "escorpión",
+       "arácnido"
+      ],
+      [
+       "gamba",
+       "crustáceo"
+      ]
+     ],
+     "e": "Fíjate en las patas y en la concha."
+    },
+    {
+     "t": "tf",
+     "q": "Los artrópodos tienen patas con articulaciones.",
+     "a": true,
+     "e": "Eso quiere decir su nombre."
+    },
+    {
+     "t": "tf",
+     "q": "La medusa tiene columna vertebral.",
+     "a": false,
+     "e": "Es un invertebrado."
+    },
+    {
+     "t": "tf",
+     "q": "Las lombrices son buenas para la tierra.",
+     "a": true,
+     "e": "Hacen túneles y entra el aire."
     }
    ]
   },
@@ -685,6 +3106,146 @@
    ]
   },
   {
+   "id": "c3-ser-12",
+   "zone": "ser",
+   "title": "Ovíparos, vivíparos y ovovivíparos",
+   "emoji": "🥚",
+   "reading": {
+    "kind": "ficha",
+    "title": "Tres formas de nacer",
+    "emoji": "📘",
+    "text": "Ovíparos: nacen de un huevo que pone la madre. Gallina, tortuga, rana.\nVivíparos: crecen dentro de la madre y nacen ya formados. Zorro, delfín, persona.\nOvovivíparos: el huevo se queda dentro de la madre y se abre allí. Algunos tiburones y la víbora."
+   },
+   "items": [
+    {
+     "q": "¿Qué es la gallina?",
+     "a": "ovípara",
+     "o": [
+      "vivípara",
+      "ovovivípara"
+     ],
+     "e": "Pone huevos.",
+     "pic": "🐔"
+    },
+    {
+     "q": "¿Qué es la vaca?",
+     "a": "vivípara",
+     "o": [
+      "ovípara",
+      "ovovivípara"
+     ],
+     "e": "El ternero crece dentro de la madre.",
+     "pic": "🐄"
+    },
+    {
+     "q": "¿Qué es la víbora?",
+     "a": "ovovivípara",
+     "o": [
+      "ovípara",
+      "vivípara"
+     ],
+     "e": "Los huevos se abren dentro de la madre.",
+     "pic": "🐍"
+    },
+    {
+     "q": "¿Qué es el delfín?",
+     "a": "vivíparo",
+     "o": [
+      "ovíparo",
+      "ovovivíparo"
+     ],
+     "e": "Es un mamífero, no un pez.",
+     "pic": "🐬"
+    },
+    {
+     "q": "¿Qué es la rana?",
+     "a": "ovípara",
+     "o": [
+      "vivípara",
+      "ovovivípara"
+     ],
+     "e": "Pone los huevos en el agua.",
+     "pic": "🐸"
+    },
+    {
+     "q": "¿Qué mamífero raro pone huevos?",
+     "a": "el ornitorrinco",
+     "o": [
+      "el murciélago",
+      "el conejo"
+     ],
+     "e": "Es de los pocos que lo hacen."
+    },
+    {
+     "q": "¿Dónde pone sus huevos la tortuga marina?",
+     "a": "en la arena",
+     "o": [
+      "en un árbol",
+      "en el agua"
+     ],
+     "e": "Los entierra en la playa.",
+     "pic": "🐢"
+    },
+    {
+     "q": "«Ovo» quiere decir…",
+     "a": "huevo",
+     "o": [
+      "vida",
+      "agua"
+     ],
+     "e": "Ovíparo: que nace de un huevo."
+    },
+    {
+     "t": "sort",
+     "q": "¿Ovíparo o vivíparo?",
+     "g": [
+      [
+       "Ovíparo",
+       [
+        "búho",
+        "mariposa",
+        "salmón"
+       ]
+      ],
+      [
+       "Vivíparo",
+       [
+        "ardilla",
+        "ballena",
+        "caballo"
+       ]
+      ]
+     ],
+     "e": "Casi todos los mamíferos son vivíparos."
+    },
+    {
+     "t": "order",
+     "q": "Ordena",
+     "a": [
+      "La gallina pone el huevo.",
+      "Lo calienta.",
+      "El pollito rompe la cáscara.",
+      "Sale el pollito."
+     ],
+     "e": "La gallina lo calienta unos 21 días.",
+     "pic": "🐣"
+    },
+    {
+     "t": "tf",
+     "q": "Las personas somos vivíparas.",
+     "a": true,
+     "e": "Crecemos dentro de nuestra madre."
+    },
+    {
+     "t": "tf",
+     "q": "Todos los tiburones ponen huevos en la arena.",
+     "a": false,
+     "e": "Muchos son ovovivíparos y viven siempre en el agua.",
+     "pic": "🦈"
+    }
+   ]
+  },
+  {
    "id": "c3-ser-6",
    "zone": "ser",
    "title": "De renacuajo a rana",
@@ -787,289 +3348,6 @@
      "q": "La rana pequeña respira como los peces.",
      "a": true,
      "e": "El renacuajo tiene branquias. De mayor respira por pulmones y por la piel."
-    }
-   ]
-  },
-  {
-   "id": "c3-ser-7",
-   "zone": "ser",
-   "title": "Las partes de la planta",
-   "emoji": "🌷",
-   "reading": {
-    "kind": "ficha",
-    "title": "Las partes y para qué sirven",
-    "emoji": "📘",
-    "text": "Raíz: sujeta la planta y toma agua de la tierra.\nTallo: la sostiene y lleva el agua a las hojas.\nHojas: fabrican el alimento con la luz del sol.\nFlor: de ella sale el fruto. Fruto: guarda las semillas."
-   },
-   "items": [
-    {
-     "q": "¿Qué parte señala la flecha?",
-     "a": "la raíz",
-     "o": [
-      "el tallo",
-      "la flor"
-     ],
-     "e": "Está bajo tierra: sujeta la planta y toma agua.",
-     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M184 206H156\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M164 197L152 206L164 215\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
-    },
-    {
-     "q": "¿Qué parte señala la flecha?",
-     "a": "el tallo",
-     "o": [
-      "la hoja",
-      "el fruto"
-     ],
-     "e": "Sostiene la planta y lleva el agua hacia arriba.",
-     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M184 150H156\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M164 141L152 150L164 159\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
-    },
-    {
-     "q": "¿Qué parte señala la flecha?",
-     "a": "la hoja",
-     "o": [
-      "la flor",
-      "la raíz"
-     ],
-     "e": "Con la luz del sol fabrica el alimento de la planta.",
-     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#d92662\" stroke-width=\"6\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M212 118H184\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M192 109L180 118L192 127\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
-    },
-    {
-     "q": "¿Qué parte señala la flecha?",
-     "a": "la flor",
-     "o": [
-      "el fruto",
-      "el tallo"
-     ],
-     "e": "De ella salen el fruto y las semillas.",
-     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M186 42H158\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M166 33L154 42L166 51\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
-    },
-    {
-     "q": "¿Qué parte señala la flecha?",
-     "a": "el fruto",
-     "o": [
-      "la raíz",
-      "la hoja"
-     ],
-     "e": "Guarda las semillas dentro.",
-     "picSvg": "<svg viewBox=\"0 0 220 230\"><rect y=\"172\" width=\"220\" height=\"58\" fill=\"#b98556\"/><path d=\"M0 172H220\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M110 172V215M110 184L84 212M110 186L136 212M110 198L98 220M110 198L122 220\" fill=\"none\" stroke=\"#f3e2c0\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M110 176V66\" stroke=\"#3f8f3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M112 132Q140 96 166 118Q144 144 112 132Z\" fill=\"#6cbf57\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M108 112L72 92\" stroke=\"#3f8f3a\" stroke-width=\"6\"/><circle cx=\"64\" cy=\"92\" r=\"16\" fill=\"#e5483f\" stroke=\"#d92662\" stroke-width=\"6\"/><circle cx=\"110\" cy=\"24\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"129\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"122\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"98\" cy=\"60\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"91\" cy=\"38\" r=\"14\" fill=\"#f7a8c0\" stroke=\"#1b2a38\" stroke-width=\"3\"/><circle cx=\"110\" cy=\"44\" r=\"12\" fill=\"#f3c04b\" stroke=\"#1b2a38\" stroke-width=\"3\"/><path d=\"M6 92H38\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M30 83L44 92L30 101\" fill=\"none\" stroke=\"#d92662\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
-    },
-    {
-     "t": "match",
-     "q": "Une cada parte con su trabajo",
-     "p": [
-      [
-       "raíz",
-       "toma agua"
-      ],
-      [
-       "tallo",
-       "sostiene"
-      ],
-      [
-       "hoja",
-       "fabrica alimento"
-      ],
-      [
-       "fruto",
-       "guarda semillas"
-      ]
-     ],
-     "e": "La raíz toma agua, el tallo sostiene, la hoja fabrica alimento y el fruto guarda las semillas."
-    },
-    {
-     "q": "Cuando comes zanahoria, ¿qué parte de la planta comes?",
-     "a": "la raíz",
-     "o": [
-      "la flor",
-      "la hoja"
-     ],
-     "e": "La zanahoria crece bajo tierra: es una raíz.",
-     "pic": "🥕"
-    },
-    {
-     "q": "Cuando comes lechuga, ¿qué parte comes?",
-     "a": "las hojas",
-     "o": [
-      "el fruto",
-      "la raíz"
-     ],
-     "e": "La lechuga son hojas.",
-     "pic": "🥬"
-    },
-    {
-     "q": "¿Qué necesitan las hojas para fabricar alimento?",
-     "a": "luz del sol",
-     "o": [
-      "oscuridad",
-      "música"
-     ],
-     "e": "Sin luz, la planta no puede fabricar su alimento.",
-     "pic": "☀️"
-    },
-    {
-     "q": "¿Qué llevan las abejas de flor en flor?",
-     "a": "polen",
-     "o": [
-      "semillas",
-      "agua"
-     ],
-     "e": "El polen ayuda a que las flores den fruto.",
-     "pic": "🐝"
-    },
-    {
-     "t": "sort",
-     "q": "¿Qué parte comemos?",
-     "g": [
-      [
-       "Raíz",
-       [
-        "zanahoria",
-        "rábano",
-        "remolacha"
-       ]
-      ],
-      [
-       "Hoja",
-       [
-        "lechuga",
-        "espinaca",
-        "col"
-       ]
-      ],
-      [
-       "Fruto",
-       [
-        "tomate",
-        "manzana",
-        "naranja"
-       ]
-      ]
-     ],
-     "e": "Zanahoria, rábano y remolacha crecen bajo tierra. Lechuga, espinaca y col son hojas."
-    }
-   ]
-  },
-  {
-   "id": "c3-ser-8",
-   "zone": "ser",
-   "title": "De la semilla al árbol",
-   "emoji": "🌳",
-   "reading": {
-    "kind": "ficha",
-    "title": "Cómo crece una planta",
-    "emoji": "📘",
-    "text": "La semilla cae en la tierra y, con agua y calor, germina: sale una raíz y un brote.\nLa planta crece, da flores y las flores, frutos con semillas nuevas.\nPara vivir necesita agua, luz, aire y tierra con alimento."
-   },
-   "items": [
-    {
-     "t": "order",
-     "q": "Ordena cómo crece",
-     "a": [
-      "semilla",
-      "brote",
-      "planta pequeña",
-      "árbol"
-     ],
-     "sep": " ",
-     "e": "De la semilla sale un brote, que crece hasta ser un árbol."
-    },
-    {
-     "t": "order",
-     "q": "Ordena lo que pasa",
-     "a": [
-      "flor",
-      "fruto",
-      "semilla",
-      "planta nueva"
-     ],
-     "sep": " ",
-     "e": "De la flor sale el fruto, dentro está la semilla y de ella nace otra planta."
-    },
-    {
-     "q": "¿Qué quiere decir que una semilla germina?",
-     "a": "que empieza a crecer",
-     "o": [
-      "que se seca",
-      "que se rompe"
-     ],
-     "e": "Le sale una raíz pequeña y un brote.",
-     "pic": "🌱"
-    },
-    {
-     "q": "¿Qué le falta a una planta encerrada en un armario?",
-     "a": "luz",
-     "o": [
-      "música",
-      "compañía"
-     ],
-     "e": "Sin luz no puede fabricar su alimento."
-    },
-    {
-     "q": "¿De qué semilla nace una encina?",
-     "a": "de la bellota",
-     "o": [
-      "del piñón",
-      "de la castaña"
-     ],
-     "e": "La bellota es el fruto de la encina y del roble."
-    },
-    {
-     "q": "¿De qué semilla nace un pino?",
-     "a": "del piñón",
-     "o": [
-      "de la bellota",
-      "de la nuez"
-     ],
-     "e": "Los piñones están dentro de la piña.",
-     "pic": "🌲"
-    },
-    {
-     "q": "¿Cómo viajan las semillas del diente de león?",
-     "a": "con el viento",
-     "o": [
-      "andando",
-      "en barco"
-     ],
-     "e": "Vuelan como paracaídas pequeños."
-    },
-    {
-     "q": "¿Cómo ayuda la ardilla a plantar árboles?",
-     "a": "entierra semillas y olvida algunas",
-     "o": [
-      "riega las plantas",
-      "corta ramas"
-     ],
-     "e": "De las semillas olvidadas nacen árboles nuevos.",
-     "wide": true,
-     "pic": "🐿️"
-    },
-    {
-     "t": "tf",
-     "q": "Las plantas necesitan agua para vivir.",
-     "a": true,
-     "e": "La toman por las raíces."
-    },
-    {
-     "t": "sort",
-     "q": "¿Le ayuda o le hace daño?",
-     "g": [
-      [
-       "Le ayuda a crecer",
-       [
-        "regarla",
-        "darle luz",
-        "buena tierra"
-       ]
-      ],
-      [
-       "Le hace daño",
-       [
-        "arrancar sus hojas",
-        "no regarla",
-        "pisarla"
-       ]
-      ]
-     ],
-     "e": "Agua, luz y buena tierra: así crece sana."
     }
    ]
   },
@@ -1219,933 +3497,599 @@
    ]
   },
   {
-   "id": "c3-cue-1",
-   "zone": "cue",
-   "title": "Huesos, músculos y articulaciones",
-   "emoji": "💪",
+   "id": "c3-ser-13",
+   "zone": "ser",
+   "title": "Ecosistemas de Andalucía",
+   "emoji": "🦅",
    "reading": {
     "kind": "ficha",
-    "title": "Lo que nos sostiene y nos mueve",
+    "title": "Cada uno en su casa",
     "emoji": "📘",
-    "text": "Huesos: son duros y sostienen el cuerpo. Todos juntos son el esqueleto.\nMúsculos: tiran de los huesos para moverlos.\nArticulaciones: donde se unen los huesos y el cuerpo se dobla. Codo, rodilla, tobillo."
+    "text": "Un ecosistema es un lugar con los seres vivos que viven en él.\nMarisma de Doñana: flamencos, patos y linces.\nBosque mediterráneo: encinas, ciervos y jabalíes.\nAlta montaña de Sierra Nevada: cabra montés.\nDesierto de Tabernas: poca agua, lagartos y palmitos.\nCosta: gaviotas, peces y posidonia."
    },
    "items": [
     {
-     "t": "sort",
-     "q": "¿Qué es?",
-     "g": [
-      [
-       "Hueso",
-       [
-        "cráneo",
-        "costilla",
-        "fémur"
-       ]
-      ],
-      [
-       "Músculo",
-       [
-        "bíceps",
-        "gemelo",
-        "abdominales"
-       ]
-      ],
-      [
-       "Articulación",
-       [
-        "codo",
-        "rodilla",
-        "tobillo"
-       ]
-      ]
+     "q": "¿Dónde viven los flamencos?",
+     "a": "en Doñana",
+     "o": [
+      "en Sierra Nevada",
+      "en Tabernas"
      ],
-     "e": "Los huesos sostienen, los músculos mueven y las articulaciones doblan."
+     "e": "En la marisma encuentran agua y comida.",
+     "pic": "🦩"
     },
     {
-     "q": "¿Por dónde se dobla el brazo?",
-     "a": "por el codo",
+     "q": "¿Dónde vive la cabra montés?",
+     "a": "en la montaña",
      "o": [
-      "por la rodilla",
-      "por el cuello"
+      "en la playa",
+      "en la marisma"
      ],
-     "e": "El codo es la articulación del brazo.",
-     "pic": "💪"
+     "e": "Trepa muy bien por las rocas.",
+     "pic": "🐐"
     },
     {
-     "q": "¿Por dónde se dobla la pierna?",
-     "a": "por la rodilla",
+     "q": "¿Dónde está el desierto de Tabernas?",
+     "a": "en Almería",
      "o": [
-      "por el codo",
-      "por la muñeca"
+      "en Huelva",
+      "en Córdoba"
      ],
-     "e": "La rodilla es la articulación de la pierna."
+     "e": "Es una de las zonas más secas de Europa.",
+     "pic": "🌵"
     },
     {
-     "q": "¿Qué protege el cráneo?",
-     "a": "el cerebro",
+     "q": "¿Qué felino en peligro vive en Doñana y en Sierra Morena?",
+     "a": "el lince ibérico",
      "o": [
-      "el corazón",
-      "el estómago"
+      "el tigre",
+      "el león"
      ],
-     "e": "El cráneo es como un casco."
-    },
-    {
-     "q": "¿Qué protegen las costillas?",
-     "a": "el corazón y los pulmones",
-     "o": [
-      "las rodillas",
-      "los ojos"
-     ],
-     "e": "Forman una caja alrededor del pecho.",
+     "e": "Cada vez hay más gracias a quienes lo cuidan.",
      "wide": true
     },
     {
-     "q": "¿Cómo se llama el conjunto de todos los huesos?",
-     "a": "esqueleto",
+     "q": "¿Qué árbol es típico del bosque mediterráneo?",
+     "a": "la encina",
      "o": [
-      "músculo",
-      "piel"
+      "la palmera",
+      "el cocotero"
      ],
-     "e": "El esqueleto sostiene el cuerpo."
+     "e": "Da bellotas.",
+     "pic": "🌳"
     },
     {
-     "q": "¿Qué hace que se muevan los huesos?",
-     "a": "los músculos",
+     "q": "¿Qué come sobre todo el lince?",
+     "a": "conejos",
      "o": [
-      "el pelo",
-      "la piel"
+      "bellotas",
+      "peces"
      ],
-     "e": "Los músculos tiran de los huesos."
+     "e": "Si faltan conejos, falta el lince.",
+     "pic": "🐇"
     },
     {
-     "q": "¿Cuál es el hueso más largo del cuerpo?",
-     "a": "el fémur",
+     "q": "¿Qué es la posidonia?",
+     "a": "una planta del mar",
      "o": [
-      "la costilla",
-      "el cráneo"
+      "un pez",
+      "una roca"
      ],
-     "e": "El fémur está en el muslo."
-    },
-    {
-     "t": "tf",
-     "q": "El corazón es un músculo.",
-     "a": true,
-     "e": "Es un músculo que late sin que tengamos que pensarlo.",
-     "pic": "❤️"
-    },
-    {
-     "t": "tf",
-     "q": "Los huesos de los niños ya no crecen.",
-     "a": false,
-     "e": "Crecen hasta que somos adultos. La leche y el sol ayudan."
-    },
-    {
-     "q": "¿Qué articulación une la mano con el brazo?",
-     "a": "la muñeca",
-     "o": [
-      "el tobillo",
-      "el hombro"
-     ],
-     "e": "Gira la mano y la notarás.",
-     "pic": "✋"
-    }
-   ]
-  },
-  {
-   "id": "c3-cue-2",
-   "zone": "cue",
-   "title": "Los órganos importantes",
-   "emoji": "❤️",
-   "reading": {
-    "kind": "ficha",
-    "title": "Dentro del cuerpo",
-    "emoji": "📘",
-    "text": "Corazón: mueve la sangre por todo el cuerpo.\nPulmones: cogen el aire al respirar.\nEstómago: ayuda a digerir la comida.\nCerebro: piensa, recuerda y da las órdenes."
-   },
-   "items": [
-    {
-     "t": "match",
-     "q": "Une cada órgano con su trabajo",
-     "p": [
-      [
-       "corazón",
-       "mueve la sangre"
-      ],
-      [
-       "pulmones",
-       "respirar"
-      ],
-      [
-       "estómago",
-       "digerir"
-      ],
-      [
-       "cerebro",
-       "pensar"
-      ]
-     ],
-     "e": "Corazón, sangre; pulmones, respirar; estómago, digerir; cerebro, pensar."
+     "e": "Forma praderas bajo el agua y da refugio."
     },
     {
      "t": "match",
-     "q": "Une cada órgano con su sitio",
+     "q": "Une cada lugar con su animal",
      "p": [
       [
-       "cerebro",
-       "cabeza"
+       "marisma",
+       "flamenco"
       ],
       [
-       "corazón",
-       "pecho"
+       "montaña",
+       "cabra montés"
       ],
       [
-       "intestino",
-       "barriga"
+       "bosque",
+       "jabalí"
+      ],
+      [
+       "mar",
+       "delfín"
       ]
      ],
-     "e": "El cerebro está en la cabeza, el corazón en el pecho y el intestino en la barriga."
+     "e": "Cada animal vive donde encuentra lo que necesita."
     },
     {
-     "q": "¿Qué órgano late?",
-     "a": "el corazón",
-     "o": [
-      "el estómago",
-      "el cerebro"
+     "t": "sort",
+     "q": "¿Protege o daña?",
+     "g": [
+      [
+       "Protege",
+       [
+        "llevarse la basura",
+        "no hacer fuego",
+        "ir por el camino"
+       ]
+      ],
+      [
+       "Daña",
+       [
+        "arrancar plantas",
+        "tirar plásticos",
+        "molestar a los nidos"
+       ]
+      ]
      ],
-     "e": "Late unas 80 o 90 veces por minuto en los niños.",
-     "pic": "❤️"
-    },
-    {
-     "q": "¿Qué órganos se llenan de aire?",
-     "a": "los pulmones",
-     "o": [
-      "los ojos",
-      "los riñones"
-     ],
-     "e": "Al coger aire se hinchan, y al soltarlo se vacían."
-    },
-    {
-     "q": "Después de correr, ¿qué le pasa al corazón?",
-     "a": "late más deprisa",
-     "o": [
-      "se para",
-      "se encoge"
-     ],
-     "e": "El cuerpo necesita más sangre y más aire.",
-     "pic": "🏃"
-    },
-    {
-     "q": "¿A dónde va la comida después de tragarla?",
-     "a": "al estómago",
-     "o": [
-      "a los pulmones",
-      "al corazón"
-     ],
-     "e": "Baja por un tubo, el esófago, hasta el estómago.",
-     "pic": "🍎"
-    },
-    {
-     "q": "¿Qué órgano nos permite recordar?",
-     "a": "el cerebro",
-     "o": [
-      "el hígado",
-      "el corazón"
-     ],
-     "e": "El cerebro guarda los recuerdos."
+     "e": "Visitamos sin dejar huella."
     },
     {
      "t": "order",
-     "q": "Ordena el camino de la comida",
+     "q": "Ordena la cadena",
      "a": [
-      "boca",
-      "estómago",
-      "intestino"
+      "hierba",
+      "conejo",
+      "lince"
      ],
-     "sep": " ",
-     "e": "De la boca al estómago y del estómago al intestino."
+     "e": "El conejo come hierba y el lince, conejos."
     },
     {
      "t": "tf",
-     "q": "Tenemos dos pulmones.",
+     "q": "Doñana es un parque nacional.",
      "a": true,
-     "e": "Uno a cada lado del pecho."
+     "e": "Está protegido para cuidar sus animales."
     },
     {
      "t": "tf",
-     "q": "El estómago sirve para respirar.",
+     "q": "En el desierto no vive nada.",
      "a": false,
-     "e": "Sirve para digerir la comida. Para respirar están los pulmones."
+     "e": "Viven plantas y animales que necesitan poca agua.",
+     "pic": "🦎"
     }
    ]
   },
   {
-   "id": "c3-cue-3",
-   "zone": "cue",
-   "title": "Los sentidos",
-   "emoji": "👀",
+   "id": "c3-mat-10",
+   "zone": "agu",
+   "title": "El ciclo del agua",
+   "emoji": "💧",
    "reading": {
     "kind": "ficha",
-    "title": "Cinco sentidos",
+    "title": "El viaje de una gota",
     "emoji": "📘",
-    "text": "Vista: ojos. Oído: orejas. Olfato: nariz. Gusto: lengua. Tacto: piel.\nHay que cuidarlos: gafas de sol, volumen bajo, manos limpias."
+    "text": "El agua de la Tierra es la hidrosfera: mares, ríos, lagos, hielo y agua bajo tierra.\n1. El sol calienta el agua y se evapora.\n2. Arriba se enfría y forma nubes: condensación.\n3. Cae en forma de lluvia, nieve o granizo: precipitación.\n4. Vuelve a los ríos, a la tierra y al mar. Y otra vez a empezar."
    },
    "items": [
     {
-     "t": "match",
-     "q": "Une cada sentido con su órgano",
-     "p": [
-      [
-       "vista",
-       "ojos"
-      ],
-      [
-       "oído",
-       "orejas"
-      ],
-      [
-       "olfato",
-       "nariz"
-      ],
-      [
-       "tacto",
-       "piel"
-      ]
+     "t": "order",
+     "q": "Ordena el ciclo del agua",
+     "a": [
+      "El sol evapora el agua.",
+      "Se forman las nubes.",
+      "Llueve.",
+      "El río vuelve al mar."
      ],
-     "e": "Vista, ojos; oído, orejas; olfato, nariz; tacto, piel."
+     "e": "Y vuelve a empezar.",
+     "pic": "🌧️"
     },
     {
-     "t": "match",
-     "q": "Une cada cosa con su sentido",
-     "p": [
-      [
-       "un perfume",
-       "olfato"
-      ],
-      [
-       "una canción",
-       "oído"
-      ],
-      [
-       "un arcoíris",
-       "vista"
-      ],
-      [
-       "un limón ácido",
-       "gusto"
-      ]
-     ],
-     "e": "El perfume se huele, la canción se oye, el arcoíris se ve y el limón se saborea."
-    },
-    {
-     "q": "¿Con qué notas si el agua está fría?",
-     "a": "con la piel",
+     "q": "¿Qué hace que el agua se evapore?",
+     "a": "el calor del sol",
      "o": [
-      "con los ojos",
-      "con la nariz"
+      "la luna",
+      "el frío"
      ],
-     "e": "El tacto está en la piel."
-    },
-    {
-     "q": "¿Dónde está el sentido del gusto?",
-     "a": "en la lengua",
-     "o": [
-      "en los dientes",
-      "en la nariz"
-     ],
-     "e": "La lengua nota si algo es dulce, salado, ácido o amargo.",
-     "pic": "👅"
-    },
-    {
-     "q": "¿Qué protege tus ojos del sol?",
-     "a": "unas gafas de sol",
-     "o": [
-      "un paraguas roto",
-      "un espejo"
-     ],
-     "e": "Y nunca hay que mirar al sol directamente.",
+     "e": "El calor la convierte en vapor.",
      "pic": "☀️"
     },
     {
-     "q": "¿Qué cuida tus oídos?",
-     "a": "poner el volumen bajo",
+     "q": "¿Qué son las nubes?",
+     "a": "gotitas de agua",
      "o": [
-      "meter bastoncillos",
-      "gritar"
+      "humo",
+      "algodón"
      ],
-     "e": "Los ruidos fuertes dañan el oído.",
-     "pic": "🎧"
+     "e": "Son gotas muy pequeñas que flotan.",
+     "pic": "☁️"
     },
     {
-     "q": "¿Qué usan las personas ciegas para leer con los dedos?",
-     "a": "el braille",
+     "q": "¿Cómo se llama cuando cae agua de las nubes?",
+     "a": "precipitación",
      "o": [
-      "la lupa",
-      "el teléfono"
+      "evaporación",
+      "condensación"
      ],
-     "e": "Son puntitos en relieve que se leen con el tacto."
+     "e": "Puede ser lluvia, nieve o granizo."
     },
     {
-     "q": "¿Cómo se comunican muchas personas sordas?",
-     "a": "con la lengua de signos",
+     "q": "¿Cómo se llama el vapor que se vuelve gotitas?",
+     "a": "condensación",
      "o": [
-      "con silbatos",
-      "con campanas"
+      "evaporación",
+      "precipitación"
      ],
-     "e": "Se habla con las manos y con la cara.",
+     "e": "Pasa cuando el vapor se enfría."
+    },
+    {
+     "q": "Hace mucho frío en la nube. ¿Qué cae?",
+     "a": "nieve",
+     "o": [
+      "arena",
+      "vapor"
+     ],
+     "e": "El agua se congela.",
+     "pic": "❄️"
+    },
+    {
+     "q": "¿Qué es la hidrosfera?",
+     "a": "toda el agua de la Tierra",
+     "o": [
+      "todo el aire",
+      "todas las rocas"
+     ],
+     "e": "Hidro quiere decir agua.",
      "wide": true
     },
     {
-     "q": "¿Qué sentido usas para saber si huele a quemado?",
-     "a": "el olfato",
+     "q": "¿Dónde está casi toda el agua?",
+     "a": "en los mares y océanos",
      "o": [
-      "el gusto",
-      "la vista"
+      "en los ríos",
+      "en las nubes"
      ],
-     "e": "La nariz avisa del peligro.",
-     "pic": "🔥"
+     "e": "Y es salada.",
+     "pic": "🌊",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Dónde hay agua dulce?",
+     "g": [
+      [
+       "Dulce",
+       [
+        "río",
+        "glaciar",
+        "pozo"
+       ]
+      ],
+      [
+       "Salada",
+       [
+        "mar",
+        "océano",
+        "salina"
+       ]
+      ]
+     ],
+     "e": "La dulce es la que podemos beber si está limpia."
+    },
+    {
+     "t": "match",
+     "q": "Une cada palabra con lo que pasa",
+     "p": [
+      [
+       "evaporación",
+       "de líquido a gas"
+      ],
+      [
+       "condensación",
+       "de gas a líquido"
+      ],
+      [
+       "precipitación",
+       "cae de la nube"
+      ]
+     ],
+     "e": "Son los pasos del ciclo."
     },
     {
      "t": "tf",
-     "q": "Mirar la pantalla muy cerca y mucho rato cansa los ojos.",
+     "q": "El agua que bebemos ya la bebieron los dinosaurios.",
      "a": true,
-     "e": "Hay que descansar y mirar de vez en cuando a lo lejos."
-    }
-   ]
-  },
-  {
-   "id": "c3-cue-4",
-   "zone": "cue",
-   "title": "Comer bien",
-   "emoji": "🥗",
-   "reading": {
-    "kind": "ficha",
-    "title": "Un plato completo",
-    "emoji": "📘",
-    "text": "Frutas y verduras: cinco veces al día.\nCereales y legumbres: dan energía. Pan, arroz, pasta, lentejas.\nLeche, carne, pescado y huevos: ayudan a crecer.\nDulces y bolsas de aperitivos: solo de vez en cuando. Y para beber, agua."
-   },
-   "items": [
-    {
-     "t": "sort",
-     "q": "¿Cada cuánto conviene comerlo?",
-     "g": [
-      [
-       "Todos los días",
-       [
-        "fruta",
-        "verdura",
-        "pan",
-        "aceite de oliva"
-       ]
-      ],
-      [
-       "De vez en cuando",
-       [
-        "caramelos",
-        "patatas de bolsa",
-        "refrescos",
-        "bollos"
-       ]
-      ]
-     ],
-     "e": "Fruta, verdura, pan y aceite de oliva, a diario. Los dulces, de vez en cuando."
-    },
-    {
-     "t": "sort",
-     "q": "¿De dónde viene?",
-     "g": [
-      [
-       "De plantas",
-       [
-        "lentejas",
-        "arroz",
-        "tomate",
-        "aceite"
-       ]
-      ],
-      [
-       "De animales",
-       [
-        "queso",
-        "huevos",
-        "miel",
-        "pescado"
-       ]
-      ]
-     ],
-     "e": "La miel la hacen las abejas y el queso sale de la leche."
-    },
-    {
-     "q": "¿Qué desayuno es más sano?",
-     "a": "tostada con aceite, fruta y leche",
-     "o": [
-      "bollo de chocolate y refresco",
-      "nada"
-     ],
-     "e": "El desayuno da energía para toda la mañana.",
-     "wide": true
-    },
-    {
-     "q": "¿Qué es lo mejor para la sed?",
-     "a": "agua",
-     "o": [
-      "refresco",
-      "batido"
-     ],
-     "e": "El agua es lo que necesita el cuerpo.",
-     "pic": "💧"
-    },
-    {
-     "q": "¿Qué alimentos ayudan a crecer?",
-     "a": "huevos, pescado y legumbres",
-     "o": [
-      "caramelos",
-      "patatas de bolsa"
-     ],
-     "e": "Tienen proteínas, que hacen crecer músculos y huesos.",
-     "wide": true
-    },
-    {
-     "q": "¿Qué grasa sana se hace en Andalucía con aceitunas?",
-     "a": "el aceite de oliva",
-     "o": [
-      "la mantequilla",
-      "la nata"
-     ],
-     "e": "Jaén es la provincia que más produce."
-    },
-    {
-     "q": "¿Cuántas veces al día conviene comer fruta y verdura?",
-     "a": "5",
-     "o": [
-      "1",
-      "0"
-     ],
-     "e": "Entre fruta y verdura, unas cinco raciones.",
-     "pic": "🍎"
-    },
-    {
-     "q": "¿Qué hay que hacer antes de comer?",
-     "a": "lavarse las manos",
-     "o": [
-      "correr mucho",
-      "dormir la siesta"
-     ],
-     "e": "Así no entran microbios en el cuerpo."
-    },
-    {
-     "q": "¿Cuál es una legumbre?",
-     "a": "los garbanzos",
-     "o": [
-      "las fresas",
-      "el atún"
-     ],
-     "e": "Garbanzos, lentejas y alubias son legumbres."
+     "e": "El agua da vueltas desde hace millones de años.",
+     "pic": "🦕"
     },
     {
      "t": "tf",
-     "q": "Todas las personas pueden comer de todo.",
+     "q": "El agua del ciclo se acaba y hay que fabricar más.",
      "a": false,
-     "e": "Hay quien tiene alergias o es celíaco: hay que preguntar antes de compartir comida."
+     "e": "Es siempre la misma, que da vueltas."
     }
    ]
   },
   {
-   "id": "c3-cue-5",
-   "zone": "cue",
-   "title": "Hábitos saludables",
-   "emoji": "🛌",
+   "id": "c3-mat-9",
+   "zone": "agu",
+   "title": "Cuidar el agua",
+   "emoji": "🚰",
    "reading": {
     "kind": "ficha",
-    "title": "Cuidarse cada día",
+    "title": "El agua no se malgasta",
     "emoji": "📘",
-    "text": "Dormir unas 10 horas. Moverse al menos una hora al día.\nLavarse los dientes después de comer y las manos muchas veces.\nDescansar de las pantallas y contar a un adulto cómo te sientes."
+    "text": "Contaminan el agua los plásticos, el aceite, los jabones y los productos de las fábricas.\nEl agua sucia de casa va a la depuradora, que la limpia antes de devolverla al río.\nLa potabilizadora la prepara para beber.\nPara ahorrar: ducha corta, grifo cerrado y lavadora llena."
    },
    "items": [
     {
-     "q": "¿Cuántas horas conviene dormir a tu edad?",
-     "a": "unas 10",
+     "q": "¿Qué gasta menos agua?",
+     "a": "una ducha corta",
      "o": [
-      "unas 5",
-      "unas 2"
+      "un baño lleno",
+      "una ducha larga"
      ],
-     "e": "Al dormir, el cuerpo descansa y crece.",
-     "pic": "😴"
+     "e": "La bañera gasta mucho más.",
+     "pic": "🚿"
     },
     {
-     "q": "¿Cuándo hay que lavarse los dientes?",
-     "a": "después de comer",
+     "q": "Mientras te lavas los dientes, el grifo…",
+     "a": "cerrado",
      "o": [
-      "una vez al mes",
-      "solo los domingos"
+      "abierto",
+      "a medias"
      ],
-     "e": "Sobre todo antes de ir a dormir."
+     "e": "Se ahorran muchos litros.",
+     "pic": "🦷"
     },
     {
-     "q": "¿Qué es mejor justo antes de dormir?",
-     "a": "leer un cuento",
+     "q": "¿Dónde se tira el aceite usado?",
+     "a": "en un punto de recogida",
      "o": [
-      "jugar con la tableta",
-      "beber un refresco"
+      "por el fregadero",
+      "al río"
      ],
-     "e": "La luz de las pantallas quita el sueño.",
-     "pic": "📖"
-    },
-    {
-     "q": "Llevas la mochila muy cargada. ¿Qué haces?",
-     "a": "sacar lo que no necesitas",
-     "o": [
-      "llevarla en un solo hombro",
-      "correr con ella"
-     ],
-     "e": "Así cuidas la espalda.",
-     "wide": true,
-     "pic": "🎒"
-    },
-    {
-     "q": "¿Cómo es mejor sentarse en clase?",
-     "a": "con la espalda recta",
-     "o": [
-      "tumbado en la mesa",
-      "con un pie en la silla"
-     ],
-     "e": "Una buena postura cuida la espalda."
-    },
-    {
-     "q": "Te sientes triste desde hace días. ¿Qué haces?",
-     "a": "contárselo a alguien de confianza",
-     "o": [
-      "esconderlo siempre",
-      "enfadarte con todos"
-     ],
-     "e": "Hablar de lo que sentimos también es salud.",
+     "e": "Un litro ensucia muchísima agua.",
      "wide": true
     },
     {
-     "q": "¿Qué te pones en la piel antes de ir a la playa?",
-     "a": "crema solar",
+     "q": "¿Dónde se limpia el agua sucia de las casas?",
+     "a": "en la depuradora",
      "o": [
-      "aceite de cocina",
-      "pintura"
+      "en la nube",
+      "en el pozo"
      ],
-     "e": "Protege la piel del sol.",
-     "pic": "🏖️"
+     "e": "Luego vuelve al río más limpia."
     },
     {
-     "q": "Toses. ¿Dónde te tapas la boca?",
-     "a": "en el codo",
+     "q": "¿Dónde se prepara el agua para beber?",
+     "a": "en la potabilizadora",
      "o": [
-      "en la mano",
-      "en ningún sitio"
+      "en la lavadora",
+      "en la depuradora"
      ],
-     "e": "Así no pasas los microbios con las manos."
+     "e": "Agua potable: la que se puede beber.",
+     "wide": true
     },
     {
-     "t": "tf",
-     "q": "Jugar en el parque es hacer ejercicio.",
-     "a": true,
-     "e": "Correr, saltar y trepar cuentan como ejercicio."
+     "q": "¿Cuándo se riegan mejor las plantas?",
+     "a": "al anochecer",
+     "o": [
+      "a mediodía",
+      "cuando llueve"
+     ],
+     "e": "Con menos sol se evapora menos.",
+     "pic": "🌙"
+    },
+    {
+     "q": "¿Qué puede tragarse una tortuga y hacerle daño?",
+     "a": "una bolsa de plástico",
+     "o": [
+      "un alga",
+      "una medusa"
+     ],
+     "e": "La confunde con una medusa.",
+     "pic": "🐢",
+     "wide": true
+    },
+    {
+     "q": "¿Qué es una sequía?",
+     "a": "mucho tiempo sin llover",
+     "o": [
+      "mucha nieve",
+      "una ola grande"
+     ],
+     "e": "Entonces hay que ahorrar todavía más.",
+     "wide": true
     },
     {
      "t": "sort",
-     "q": "¿Es un buen hábito?",
+     "q": "¿Ahorra o malgasta?",
+     "g": [
+      [
+       "Ahorra",
+       [
+        "cerrar el grifo",
+        "lavadora llena",
+        "recoger lluvia"
+       ]
+      ],
+      [
+       "Malgasta",
+       [
+        "grifo goteando",
+        "lavar con manguera",
+        "llenar la bañera"
+       ]
+      ]
+     ],
+     "e": "Cada gota cuenta."
+    },
+    {
+     "t": "sort",
+     "q": "¿Al váter?",
      "g": [
       [
        "Sí",
        [
-        "ducharse",
-        "jugar al aire libre",
-        "beber agua"
+        "papel higiénico",
+        "pis",
+        "caca"
        ]
       ],
       [
        "No",
        [
-        "acostarse muy tarde",
-        "no lavarse",
-        "ver pantallas sin parar"
+        "toallitas",
+        "bastoncillos",
+        "aceite"
        ]
       ]
      ],
-     "e": "Los buenos hábitos se aprenden repitiéndolos cada día."
+     "e": "Las toallitas atascan las tuberías."
+    },
+    {
+     "t": "num",
+     "q": "Un grifo goteando pierde 10 litros al día. ¿Cuántos pierde en 7 días?",
+     "a": 70,
+     "e": "10 × 7 = 70.",
+     "u": "litros",
+     "long": true
+    },
+    {
+     "t": "tf",
+     "q": "El agua de los ríos siempre se puede beber.",
+     "a": false,
+     "e": "Puede estar contaminada."
     }
    ]
   },
   {
-   "id": "c3-mat-1",
-   "zone": "mat",
-   "title": "Materiales y para qué sirven",
-   "emoji": "🧱",
+   "id": "c3-mat-5",
+   "zone": "agu",
+   "title": "Energía y reciclaje",
+   "emoji": "♻️",
    "reading": {
     "kind": "ficha",
-    "title": "De qué están hechas las cosas",
+    "title": "Cuidar lo que usamos",
     "emoji": "📘",
-    "text": "Madera: resistente y sale de los árboles. Metal: duro. Vidrio: transparente y frágil.\nPlástico: ligero y no se moja por dentro. Tela: suave y flexible.\nElegimos el material según para qué lo queremos."
-   },
-   "items": [
-    {
-     "t": "match",
-     "q": "Une cada objeto con su material",
-     "p": [
-      [
-       "ventana",
-       "vidrio"
-      ],
-      [
-       "llave",
-       "metal"
-      ],
-      [
-       "camiseta",
-       "tela"
-      ],
-      [
-       "tronco",
-       "madera"
-      ]
-     ],
-     "e": "Ventana de vidrio, llave de metal, camiseta de tela y tronco de madera."
-    },
-    {
-     "t": "match",
-     "q": "Une cada material con cómo es",
-     "p": [
-      [
-       "vidrio",
-       "transparente"
-      ],
-      [
-       "goma",
-       "elástica"
-      ],
-      [
-       "algodón",
-       "suave"
-      ],
-      [
-       "hierro",
-       "muy duro"
-      ]
-     ],
-     "e": "El vidrio deja ver, la goma se estira, el algodón es suave y el hierro, muy duro."
-    },
-    {
-     "q": "¿Qué material es transparente?",
-     "a": "vidrio",
-     "o": [
-      "madera",
-      "hierro"
-     ],
-     "e": "Deja pasar la luz y se ve a través de él."
-    },
-    {
-     "q": "¿Qué material atrae un imán?",
-     "a": "hierro",
-     "o": [
-      "madera",
-      "plástico"
-     ],
-     "e": "Los imanes atraen el hierro.",
-     "pic": "🧲"
-    },
-    {
-     "q": "¿De qué harías un paraguas?",
-     "a": "de tela impermeable",
-     "o": [
-      "de papel",
-      "de azúcar"
-     ],
-     "e": "Impermeable quiere decir que no deja pasar el agua.",
-     "pic": "☂️"
-    },
-    {
-     "q": "¿De dónde sale la madera?",
-     "a": "de los árboles",
-     "o": [
-      "de las rocas",
-      "de las ovejas"
-     ],
-     "e": "Se corta de los troncos.",
-     "pic": "🌳"
-    },
-    {
-     "q": "¿De dónde sale la lana?",
-     "a": "de las ovejas",
-     "o": [
-      "de una planta",
-      "del petróleo"
-     ],
-     "e": "Se esquila a las ovejas y se hila.",
-     "pic": "🐑"
-    },
-    {
-     "q": "¿Qué se rompe más fácil al caer?",
-     "a": "un vaso de vidrio",
-     "o": [
-      "una pelota de goma",
-      "un jersey"
-     ],
-     "e": "El vidrio es frágil."
-    },
-    {
-     "q": "¿Por qué el mango de la sartén suele ser de plástico o madera?",
-     "a": "para no quemarnos",
-     "o": [
-      "para que pese más",
-      "para que brille"
-     ],
-     "e": "El metal se calienta mucho; la madera y el plástico duro, menos.",
-     "wide": true
-    },
-    {
-     "t": "sort",
-     "q": "¿Natural o hecho por las personas?",
-     "g": [
-      [
-       "Natural",
-       [
-        "madera",
-        "lana",
-        "algodón",
-        "piedra"
-       ]
-      ],
-      [
-       "Hecho por personas",
-       [
-        "plástico",
-        "vidrio",
-        "papel",
-        "acero"
-       ]
-      ]
-     ],
-     "e": "Los naturales se toman de la naturaleza. Los otros se fabrican."
-    }
-   ]
-  },
-  {
-   "id": "c3-mat-2",
-   "zone": "mat",
-   "title": "Sólido, líquido y gas",
-   "emoji": "🧊",
-   "reading": {
-    "kind": "ficha",
-    "title": "Tres formas de estar",
-    "emoji": "📘",
-    "text": "Sólido: tiene su propia forma. El hielo, una piedra.\nLíquido: toma la forma del vaso. El agua, la leche.\nGas: ocupa todo el sitio. El aire, el vapor.\nCon calor el hielo se derrite y el agua se evapora. Con frío, el agua se congela."
+    "text": "La energía mueve, calienta e ilumina. El sol y el viento no se gastan; el petróleo y el gas, sí.\nReducir, reutilizar y reciclar.\nAmarillo: envases, latas y briks. Azul: papel y cartón. Verde: botellas de vidrio. Marrón: restos de comida."
    },
    "items": [
     {
      "t": "sort",
-     "q": "¿Cómo está?",
+     "q": "¿A qué contenedor va?",
      "g": [
       [
-       "Sólido",
+       "Amarillo",
        [
-        "hielo",
-        "piedra",
-        "cuchara"
+        "lata de refresco",
+        "botella de plástico",
+        "brik de leche"
        ]
       ],
       [
-       "Líquido",
+       "Azul",
        [
-        "leche",
-        "aceite",
-        "zumo"
+        "periódico",
+        "caja de cartón",
+        "cuaderno usado"
        ]
       ],
       [
-       "Gas",
+       "Verde",
        [
-        "aire",
-        "vapor de agua",
-        "lo que llena un globo"
+        "tarro de cristal",
+        "botella de vidrio",
+        "frasco de mermelada"
        ]
       ]
      ],
-     "e": "Sólido, forma propia; líquido, la del vaso; gas, ocupa todo."
+     "e": "Envases al amarillo, papel y cartón al azul y vidrio al verde."
     },
     {
-     "q": "Dejas un hielo al sol. ¿Qué pasa?",
-     "a": "se derrite",
-     "o": [
-      "se congela",
-      "crece"
+     "t": "sort",
+     "q": "¿Ahorra o malgasta?",
+     "g": [
+      [
+       "Ahorra",
+       [
+        "apagar la luz al salir",
+        "ducha corta",
+        "ir andando"
+       ]
+      ],
+      [
+       "Malgasta",
+       [
+        "dejar el grifo abierto",
+        "nevera abierta",
+        "tele sin mirar"
+       ]
+      ]
      ],
-     "e": "Pasa de sólido a líquido.",
+     "e": "Ahorrar energía y agua es cosa de todos."
+    },
+    {
+     "q": "¿A qué contenedor va una piel de plátano?",
+     "a": "marrón",
+     "o": [
+      "azul",
+      "verde"
+     ],
+     "e": "Los restos de comida van al marrón, para hacer abono.",
+     "pic": "🍌"
+    },
+    {
+     "q": "¿A dónde se llevan las pilas gastadas?",
+     "a": "a su contenedor especial",
+     "o": [
+      "al azul",
+      "al amarillo"
+     ],
+     "e": "Las pilas contaminan mucho: van a un punto especial."
+    },
+    {
+     "q": "¿Qué energía viene del viento?",
+     "a": "la eólica",
+     "o": [
+      "la solar",
+      "la del gas"
+     ],
+     "e": "Los molinos modernos giran con el viento y dan electricidad."
+    },
+    {
+     "q": "¿Qué energía usan los paneles de los tejados?",
+     "a": "la del sol",
+     "o": [
+      "la del viento",
+      "la del petróleo"
+     ],
+     "e": "Se llama energía solar.",
      "pic": "☀️"
     },
     {
-     "q": "Metes agua en el congelador. ¿Qué pasa?",
-     "a": "se hace hielo",
+     "q": "¿Qué es reutilizar?",
+     "a": "volver a usar algo",
      "o": [
-      "se evapora",
+      "tirarlo",
+      "comprar otro"
+     ],
+     "e": "Un tarro de cristal puede ser un bote para lápices."
+    },
+    {
+     "q": "¿Qué gasta menos agua?",
+     "a": "la ducha",
+     "o": [
+      "la bañera llena",
+      "el grifo abierto"
+     ],
+     "e": "Una ducha corta gasta mucha menos agua.",
+     "pic": "🚿"
+    },
+    {
+     "t": "tf",
+     "q": "El petróleo se puede acabar.",
+     "a": true,
+     "e": "Tarda millones de años en formarse: no se renueva a tiempo."
+    },
+    {
+     "q": "¿Qué es mejor llevar a la compra?",
+     "a": "una bolsa de tela",
+     "o": [
+      "muchas bolsas de plástico",
       "nada"
      ],
-     "e": "Pasa de líquido a sólido a los 0 grados.",
-     "pic": "❄️"
-    },
-    {
-     "q": "El charco desaparece con el sol. ¿Qué ha pasado con el agua?",
-     "a": "se ha evaporado",
-     "o": [
-      "se ha congelado",
-      "se la han bebido"
-     ],
-     "e": "Ha pasado de líquido a gas y está en el aire."
-    },
-    {
-     "q": "¿Qué estado tiene su propia forma?",
-     "a": "el sólido",
-     "o": [
-      "el líquido",
-      "el gas"
-     ],
-     "e": "Una piedra tiene la misma forma en cualquier sitio."
-    },
-    {
-     "q": "Echas zumo de una jarra a un vaso. ¿Qué cambia?",
-     "a": "su forma",
-     "o": [
-      "su sabor",
-      "su color"
-     ],
-     "e": "El líquido toma la forma del vaso.",
-     "pic": "🍊"
-    },
-    {
-     "q": "¿Qué hay dentro de una pompa de jabón?",
-     "a": "aire",
-     "o": [
-      "nada",
-      "agua"
-     ],
-     "e": "El aire es un gas y ocupa sitio."
-    },
-    {
-     "t": "order",
-     "q": "Ordena de más frío a más caliente",
-     "a": [
-      "hielo",
-      "agua",
-      "vapor"
-     ],
-     "sep": " ",
-     "e": "Hielo, agua y vapor: tres formas del agua."
-    },
-    {
-     "t": "tf",
-     "q": "El vapor de agua es agua en forma de gas.",
-     "a": true,
-     "e": "Sale, por ejemplo, de una olla hirviendo."
-    },
-    {
-     "t": "tf",
-     "q": "El aire no ocupa sitio.",
-     "a": false,
-     "e": "Sí ocupa: por eso se hincha un globo.",
-     "pic": "🎈"
+     "e": "Se usa muchas veces y no genera basura.",
+     "pic": "🛒"
     }
    ]
   },
@@ -2280,6 +4224,294 @@
      ],
      "e": "La luz va mucho más rápido que el sonido.",
      "pic": "⚡"
+    }
+   ]
+  },
+  {
+   "id": "c3-mat-11",
+   "zone": "mat",
+   "title": "Robots y programas",
+   "emoji": "🤖",
+   "reading": {
+    "kind": "ficha",
+    "title": "Dar órdenes a una máquina",
+    "emoji": "📘",
+    "text": "Un robot hace lo que le dice un programa: una lista de órdenes en orden.\nAlgoritmo: los pasos para resolver algo. Adelante, adelante, gira.\nBucle: repetir. Repite 3 veces: adelante.\nSensor: con él el robot nota la luz, un sonido o una pared."
+   },
+   "items": [
+    {
+     "q": "¿Qué es un programa?",
+     "a": "una lista de órdenes",
+     "o": [
+      "un robot",
+      "un cable"
+     ],
+     "e": "El robot las hace una detrás de otra.",
+     "wide": true
+    },
+    {
+     "q": "¿Qué usa un robot para notar una pared?",
+     "a": "un sensor",
+     "o": [
+      "un bucle",
+      "una rueda"
+     ],
+     "e": "Es como un sentido.",
+     "pic": "🤖"
+    },
+    {
+     "q": "«Repite 4 veces: salta.» ¿Qué es?",
+     "a": "un bucle",
+     "o": [
+      "un sensor",
+      "un motor"
+     ],
+     "e": "Sirve para no escribir lo mismo muchas veces."
+    },
+    {
+     "q": "Robot: ➡️ ➡️ ⬆️. ¿Cuántos pasos da?",
+     "a": "3",
+     "o": [
+      "2",
+      "4"
+     ],
+     "e": "Dos a la derecha y uno arriba."
+    },
+    {
+     "q": "El robot está debajo de la estrella. ¿Qué orden le das?",
+     "a": "⬆️",
+     "o": [
+      "⬇️",
+      "➡️"
+     ],
+     "e": "La estrella está arriba.",
+     "pic": "⭐"
+    },
+    {
+     "q": "Va a la derecha y tiene que volver. ¿Qué orden le das?",
+     "a": "⬅️",
+     "o": [
+      "➡️",
+      "⬆️"
+     ],
+     "e": "Volver es ir al revés."
+    },
+    {
+     "t": "num",
+     "q": "Repite 5 veces: da 2 pasos. ¿Cuántos pasos da en total?",
+     "a": 10,
+     "e": "5 × 2 = 10."
+    },
+    {
+     "q": "El robot no llega a la meta. ¿Qué haces?",
+     "a": "busco el fallo y pruebo otra vez",
+     "o": [
+      "lo tiro",
+      "grito"
+     ],
+     "e": "A eso se le llama depurar.",
+     "wide": true
+    },
+    {
+     "t": "order",
+     "q": "Ordena el algoritmo para lavarte las manos",
+     "a": [
+      "Mojar las manos.",
+      "Poner jabón.",
+      "Frotar.",
+      "Aclarar y secar."
+     ],
+     "e": "También en casa seguimos algoritmos.",
+     "pic": "🧼"
+    },
+    {
+     "q": "¿Qué secuencia es igual a «repite 3 veces ⬆️»?",
+     "a": "⬆️⬆️⬆️",
+     "o": [
+      "⬆️⬆️",
+      "⬆️➡️⬆️"
+     ],
+     "e": "Tres veces arriba."
+    },
+    {
+     "t": "sort",
+     "q": "¿Lleva programa?",
+     "g": [
+      [
+       "Sí",
+       [
+        "lavadora",
+        "robot aspirador",
+        "móvil"
+       ]
+      ],
+      [
+       "No",
+       [
+        "tijeras",
+        "martillo",
+        "botijo"
+       ]
+      ]
+     ],
+     "e": "Las máquinas con programa siguen órdenes."
+    },
+    {
+     "t": "tf",
+     "q": "Un robot hace siempre lo que quiere.",
+     "a": false,
+     "e": "Hace lo que dice su programa."
+    }
+   ]
+  },
+  {
+   "id": "c3-mat-14",
+   "zone": "mat",
+   "title": "Las fuerzas",
+   "emoji": "🧲",
+   "reading": {
+    "kind": "ficha",
+    "title": "Empujar y tirar",
+    "emoji": "📘",
+    "text": "Una fuerza puede mover algo, pararlo, cambiar su dirección o cambiar su forma.\nFuerza de contacto: tocando. Dar una patada a un balón.\nFuerza a distancia: sin tocar. El imán y la gravedad, que tira de todo hacia el suelo.\nEl rozamiento frena: por eso cuesta arrastrar algo en la alfombra."
+   },
+   "items": [
+    {
+     "q": "Sueltas una piña. ¿Qué fuerza la hace caer?",
+     "a": "la gravedad",
+     "o": [
+      "el imán",
+      "el viento"
+     ],
+     "e": "Tira de todo hacia el suelo.",
+     "pic": "🌲"
+    },
+    {
+     "q": "¿Qué fuerza hace el imán con un clavo?",
+     "a": "lo atrae",
+     "o": [
+      "lo empuja al suelo",
+      "lo rompe"
+     ],
+     "e": "Los imanes atraen el hierro.",
+     "pic": "🧲"
+    },
+    {
+     "q": "Aprietas plastilina. ¿Qué cambia?",
+     "a": "su forma",
+     "o": [
+      "su color",
+      "su olor"
+     ],
+     "e": "La fuerza la deforma."
+    },
+    {
+     "q": "Paras un balón con las manos. ¿Qué hace la fuerza?",
+     "a": "lo detiene",
+     "o": [
+      "lo infla",
+      "lo pinta"
+     ],
+     "e": "Una fuerza también puede frenar.",
+     "pic": "🥅"
+    },
+    {
+     "q": "¿Dónde se frena antes una pelota que rueda?",
+     "a": "en la hierba",
+     "o": [
+      "en el hielo",
+      "en el suelo liso"
+     ],
+     "e": "La hierba roza más.",
+     "pic": "🌱"
+    },
+    {
+     "q": "¿Dónde hay menos rozamiento?",
+     "a": "en el hielo",
+     "o": [
+      "en la alfombra",
+      "en la arena"
+     ],
+     "e": "Por eso resbala tanto.",
+     "pic": "⛸️"
+    },
+    {
+     "q": "Para mover algo que pesa mucho hace falta…",
+     "a": "más fuerza",
+     "o": [
+      "menos fuerza",
+      "ninguna fuerza"
+     ],
+     "e": "O la ayuda de una máquina."
+    },
+    {
+     "q": "Los astronautas saltan más en la Luna porque…",
+     "a": "hay menos gravedad",
+     "o": [
+      "hace viento",
+      "son más altos"
+     ],
+     "e": "La Luna tira menos que la Tierra.",
+     "pic": "👩‍🚀",
+     "wide": true
+    },
+    {
+     "t": "sort",
+     "q": "¿Empujar o tirar?",
+     "g": [
+      [
+       "Empujar",
+       [
+        "un columpio",
+        "un carrito de bebé",
+        "un timbre"
+       ]
+      ],
+      [
+       "Tirar",
+       [
+        "una cuerda",
+        "la correa del perro",
+        "un cajón al abrirlo"
+       ]
+      ]
+     ],
+     "e": "Empujar aleja. Tirar acerca."
+    },
+    {
+     "t": "sort",
+     "q": "¿Tocando o a distancia?",
+     "g": [
+      [
+       "Tocando",
+       [
+        "dar una patada",
+        "estirar un muelle",
+        "remar"
+       ]
+      ],
+      [
+       "A distancia",
+       [
+        "la gravedad",
+        "un imán",
+        "globo que atrae el pelo"
+       ]
+      ]
+     ],
+     "e": "Algunas fuerzas actúan sin tocar."
+    },
+    {
+     "t": "tf",
+     "q": "El imán atrae la madera.",
+     "a": false,
+     "e": "Atrae el hierro y pocos metales más."
+    },
+    {
+     "t": "tf",
+     "q": "Sin fuerza, una pelota quieta no se mueve sola.",
+     "a": true,
+     "e": "Hace falta empujarla."
     }
    ]
   },
@@ -2433,256 +4665,306 @@
    ]
   },
   {
-   "id": "c3-mat-5",
+   "id": "c3-mat-13",
    "zone": "mat",
-   "title": "Energía y reciclaje",
-   "emoji": "♻️",
+   "title": "Máquinas simples y complejas",
+   "emoji": "⚙️",
    "reading": {
     "kind": "ficha",
-    "title": "Cuidar lo que usamos",
+    "title": "De la palanca a la bici",
     "emoji": "📘",
-    "text": "La energía mueve, calienta e ilumina. El sol y el viento no se gastan; el petróleo y el gas, sí.\nReducir, reutilizar y reciclar.\nAmarillo: envases, latas y briks. Azul: papel y cartón. Verde: botellas de vidrio. Marrón: restos de comida."
+    "text": "Máquina simple: tiene pocas piezas. Palanca, rueda, rampa o plano inclinado, polea, tornillo.\nMáquina compleja: junta muchas máquinas simples. Bicicleta, coche, lavadora.\nPara funcionar necesitan energía: nuestra fuerza, electricidad o gasolina."
    },
    "items": [
     {
+     "q": "¿Qué máquina simple sube cubos de un pozo?",
+     "a": "la polea",
+     "o": [
+      "el tornillo",
+      "la rampa"
+     ],
+     "e": "Una rueda con una cuerda."
+    },
+    {
+     "q": "¿Qué máquina simple es un balancín?",
+     "a": "la palanca",
+     "o": [
+      "la polea",
+      "la rueda"
+     ],
+     "e": "Una barra apoyada en un punto."
+    },
+    {
+     "q": "¿Qué máquina simple es un tobogán?",
+     "a": "la rampa",
+     "o": [
+      "la polea",
+      "el tornillo"
+     ],
+     "e": "También se llama plano inclinado."
+    },
+    {
+     "q": "¿Cuál es una máquina compleja?",
+     "a": "la bicicleta",
+     "o": [
+      "la rampa",
+      "la palanca"
+     ],
+     "e": "Junta ruedas, palancas y engranajes.",
+     "pic": "🚲"
+    },
+    {
+     "q": "¿Qué necesita una lavadora para funcionar?",
+     "a": "electricidad",
+     "o": [
+      "gasolina",
+      "viento"
+     ],
+     "e": "Se enchufa.",
+     "pic": "🔌"
+    },
+    {
+     "q": "¿Qué necesita una bici para moverse?",
+     "a": "la fuerza de tus piernas",
+     "o": [
+      "gasolina",
+      "un enchufe"
+     ],
+     "e": "Tú eres el motor.",
+     "pic": "🚲",
+     "wide": true
+    },
+    {
+     "q": "¿Qué son los engranajes?",
+     "a": "ruedas con dientes",
+     "o": [
+      "cuerdas",
+      "botones"
+     ],
+     "e": "Una mueve a la otra.",
+     "pic": "⚙️"
+    },
+    {
+     "q": "Las tijeras son dos…",
+     "a": "palancas",
+     "o": [
+      "poleas",
+      "rampas"
+     ],
+     "e": "Se unen en un punto.",
+     "pic": "✂️"
+    },
+    {
      "t": "sort",
-     "q": "¿A qué contenedor va?",
+     "q": "¿Simple o compleja?",
      "g": [
       [
-       "Amarillo",
+       "Simple",
        [
-        "lata de refresco",
-        "botella de plástico",
-        "brik de leche"
+        "palanca",
+        "polea",
+        "rampa"
        ]
       ],
       [
-       "Azul",
+       "Compleja",
        [
-        "periódico",
-        "caja de cartón",
-        "cuaderno usado"
-       ]
-      ],
-      [
-       "Verde",
-       [
-        "tarro de cristal",
-        "botella de vidrio",
-        "frasco de mermelada"
+        "coche",
+        "lavadora",
+        "grúa"
        ]
       ]
      ],
-     "e": "Envases al amarillo, papel y cartón al azul y vidrio al verde."
+     "e": "La compleja tiene muchas piezas."
     },
     {
-     "t": "sort",
-     "q": "¿Ahorra o malgasta?",
-     "g": [
+     "t": "match",
+     "q": "Une cada máquina con su trabajo",
+     "p": [
       [
-       "Ahorra",
-       [
-        "apagar la luz al salir",
-        "ducha corta",
-        "ir andando"
-       ]
+       "grúa",
+       "levantar peso"
       ],
       [
-       "Malgasta",
-       [
-        "dejar el grifo abierto",
-        "nevera abierta",
-        "tele sin mirar"
-       ]
+       "batidora",
+       "mezclar"
+      ],
+      [
+       "ventilador",
+       "mover el aire"
+      ],
+      [
+       "tren",
+       "transportar"
       ]
      ],
-     "e": "Ahorrar energía y agua es cosa de todos."
-    },
-    {
-     "q": "¿A qué contenedor va una piel de plátano?",
-     "a": "marrón",
-     "o": [
-      "azul",
-      "verde"
-     ],
-     "e": "Los restos de comida van al marrón, para hacer abono.",
-     "pic": "🍌"
-    },
-    {
-     "q": "¿A dónde se llevan las pilas gastadas?",
-     "a": "a su contenedor especial",
-     "o": [
-      "al azul",
-      "al amarillo"
-     ],
-     "e": "Las pilas contaminan mucho: van a un punto especial."
-    },
-    {
-     "q": "¿Qué energía viene del viento?",
-     "a": "la eólica",
-     "o": [
-      "la solar",
-      "la del gas"
-     ],
-     "e": "Los molinos modernos giran con el viento y dan electricidad."
-    },
-    {
-     "q": "¿Qué energía usan los paneles de los tejados?",
-     "a": "la del sol",
-     "o": [
-      "la del viento",
-      "la del petróleo"
-     ],
-     "e": "Se llama energía solar.",
-     "pic": "☀️"
-    },
-    {
-     "q": "¿Qué es reutilizar?",
-     "a": "volver a usar algo",
-     "o": [
-      "tirarlo",
-      "comprar otro"
-     ],
-     "e": "Un tarro de cristal puede ser un bote para lápices."
-    },
-    {
-     "q": "¿Qué gasta menos agua?",
-     "a": "la ducha",
-     "o": [
-      "la bañera llena",
-      "el grifo abierto"
-     ],
-     "e": "Una ducha corta gasta mucha menos agua.",
-     "pic": "🚿"
+     "e": "Las máquinas nos ayudan."
     },
     {
      "t": "tf",
-     "q": "El petróleo se puede acabar.",
+     "q": "Una rampa larga y suave cuesta menos esfuerzo.",
      "a": true,
-     "e": "Tarda millones de años en formarse: no se renueva a tiempo."
+     "e": "Se sube poco a poco."
     },
     {
-     "q": "¿Qué es mejor llevar a la compra?",
-     "a": "una bolsa de tela",
-     "o": [
-      "muchas bolsas de plástico",
-      "nada"
-     ],
-     "e": "Se usa muchas veces y no genera basura.",
-     "pic": "🛒"
+     "t": "tf",
+     "q": "Las máquinas simples necesitan pilas.",
+     "a": false,
+     "e": "Se mueven con nuestra fuerza."
     }
    ]
   },
   {
-   "id": "c3-mat-6",
+   "id": "c3-mat-15",
    "zone": "mat",
-   "title": "Investigo como un científico",
-   "emoji": "🔬",
+   "title": "Mi proyecto: diseñar y construir",
+   "emoji": "🛠️",
    "reading": {
     "kind": "ficha",
-    "title": "Los pasos para investigar",
+    "title": "De la idea al invento",
     "emoji": "📘",
-    "text": "1. Observar algo que nos llama la atención.\n2. Hacer una pregunta.\n3. Pensar una respuesta posible: la hipótesis.\n4. Probar con un experimento.\n5. Contar lo que hemos descubierto."
+    "text": "1. Pensar: ¿qué problema quiero resolver?\n2. Diseñar: hago un dibujo con las medidas y los materiales.\n3. Construir un prototipo: la primera prueba.\n4. Probar y mejorar.\n5. Contarlo a los demás.\nEn equipo, cada uno tiene una tarea."
    },
    "items": [
     {
      "t": "order",
-     "q": "Ordena los pasos",
+     "q": "Ordena las fases",
      "a": [
-      "observar",
-      "preguntar",
-      "probar",
-      "contar"
+      "Pensar el problema.",
+      "Dibujar el diseño.",
+      "Construir el prototipo.",
+      "Probar y mejorar."
      ],
-     "sep": " ",
-     "e": "Observar, preguntar, probar y contar."
+     "e": "Al final se cuenta a los demás."
     },
     {
-     "t": "order",
-     "q": "Ordena el experimento",
-     "a": [
-      "¿Crecen las plantas sin luz?",
-      "Pongo una en un armario.",
-      "Miro cada día.",
-      "Cuento lo que pasa."
-     ],
-     "sep": " ",
-     "e": "Pregunta, prueba, observación y resultado."
-    },
-    {
-     "q": "¿Qué es una hipótesis?",
-     "a": "lo que crees que va a pasar",
+     "q": "¿Qué es un prototipo?",
+     "a": "la primera prueba de un invento",
      "o": [
-      "el resultado final",
-      "un aparato"
+      "el dibujo",
+      "el nombre"
      ],
-     "e": "Luego el experimento dice si era verdad.",
+     "e": "Sirve para ver si funciona.",
      "wide": true
     },
     {
-     "q": "¿Con qué miras algo muy pequeño?",
-     "a": "con un microscopio",
+     "q": "Tu puente de palitos se cae. ¿Qué haces?",
+     "a": "miro por qué y lo mejoro",
      "o": [
-      "con un telescopio",
+      "lo dejo",
+      "culpo a otro"
+     ],
+     "e": "Los fallos ayudan a mejorar.",
+     "pic": "🌉",
+     "wide": true
+    },
+    {
+     "q": "Quieres una casita para pájaros que no se moje. ¿Qué material pones en el techo?",
+     "a": "plástico",
+     "o": [
+      "papel",
+      "algodón"
+     ],
+     "e": "El plástico no deja pasar el agua.",
+     "pic": "🐦"
+    },
+    {
+     "q": "¿Con qué cortas cartulina?",
+     "a": "con tijeras",
+     "o": [
+      "con un martillo",
+      "con pegamento"
+     ],
+     "e": "Tijeras de punta redonda.",
+     "pic": "✂️"
+    },
+    {
+     "q": "¿Con qué unes dos maderas?",
+     "a": "con clavos",
+     "o": [
+      "con un lápiz",
       "con una regla"
      ],
-     "e": "El microscopio lo aumenta muchísimo.",
-     "pic": "🔬"
+     "e": "Y con ayuda de un adulto.",
+     "pic": "🔨"
     },
     {
-     "q": "¿Con qué miras las estrellas?",
-     "a": "con un telescopio",
+     "q": "¿Qué lleva un buen diseño?",
+     "a": "dibujo, medidas y materiales",
      "o": [
-      "con un microscopio",
-      "con una báscula"
+      "solo el título",
+      "una canción"
      ],
-     "e": "El telescopio acerca lo que está lejos.",
-     "pic": "🔭"
-    },
-    {
-     "q": "¿Con qué mides la temperatura?",
-     "a": "con un termómetro",
-     "o": [
-      "con una regla",
-      "con un reloj"
-     ],
-     "e": "Se mide en grados."
-    },
-    {
-     "q": "El experimento no sale como pensabas. ¿Qué haces?",
-     "a": "pensar por qué y volver a probar",
-     "o": [
-      "inventar el resultado",
-      "no contárselo a nadie"
-     ],
-     "e": "Equivocarse también enseña.",
+     "e": "Así todos saben qué hacer.",
      "wide": true
     },
     {
-     "q": "Quieres saber qué bola rueda más lejos. ¿Qué tienes que hacer igual?",
-     "a": "lanzarlas desde la misma rampa",
+     "q": "En un equipo, lo mejor es…",
+     "a": "repartir las tareas",
      "o": [
-      "usar bolas del mismo color",
-      "hacerlo de noche"
+      "que lo haga uno",
+      "discutir"
      ],
-     "e": "Si cambias más cosas, no sabrás cuál ha influido.",
-     "wide": true
+     "e": "Cada uno aporta algo."
     },
     {
-     "q": "¿Qué usamos para no hacernos daño en los ojos en un experimento?",
-     "a": "gafas de protección",
-     "o": [
-      "un sombrero",
-      "auriculares"
+     "t": "match",
+     "q": "Une cada herramienta con su uso",
+     "p": [
+      [
+       "regla",
+       "medir"
+      ],
+      [
+       "tijeras",
+       "cortar"
+      ],
+      [
+       "pegamento",
+       "unir"
+      ],
+      [
+       "lápiz",
+       "dibujar"
+      ]
      ],
-     "e": "La seguridad va primero.",
-     "pic": "🧪"
+     "e": "Cada herramienta tiene su trabajo."
+    },
+    {
+     "t": "sort",
+     "q": "Seguridad en el taller",
+     "g": [
+      [
+       "Bien",
+       [
+        "recoger al acabar",
+        "pedir ayuda",
+        "llevar gafas"
+       ]
+      ],
+      [
+       "Mal",
+       [
+        "correr con tijeras",
+        "jugar con el martillo",
+        "tocar enchufes"
+       ]
+      ]
+     ],
+     "e": "Primero, la seguridad."
     },
     {
      "t": "tf",
-     "q": "Los científicos cuentan a los demás lo que descubren.",
+     "q": "Los inventores aciertan siempre a la primera.",
+     "a": false,
+     "e": "Prueban muchas veces."
+    },
+    {
+     "t": "tf",
+     "q": "Reutilizar cajas y botellas sirve para construir.",
      "a": true,
-     "e": "Así otros pueden comprobarlo y seguir investigando."
+     "e": "Y además gastamos menos.",
+     "pic": "📦"
     }
    ]
   }
