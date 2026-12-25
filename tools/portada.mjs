@@ -22,7 +22,7 @@ const nombres = lista.map(D => D.curso + 'º');
 const texto = (nombres.length > 1 ? nombres.slice(0, -1).join(', ') + ' y ' : '') + nombres.at(-1) + ' de Primaria';
 
 // Con «nueva: true», la tarjeta avisa: «¡Nueva!» en la primera versión de una app y «¡Nueva versión 1.0.3!» en las siguientes
-const aviso = D => D.pagina.nueva ? `<span class="nuevo">¡Nueva${D.version.nombre === '1.0.0' ? '' : ` versión ${D.version.nombre}`}!</span>` : '';
+const aviso = D => D.pagina.nueva ? `<span class="nuevo">¡Nueva${D.version.codigo === 1 ? '' : ` versión ${D.version.nombre}`}!</span>` : '';
 
 // En las demás páginas solo va una fila de botones, para que la app elegida quede arriba del todo
 const selector = actual => `<nav class="wrap cursel" aria-label="Elegir curso">

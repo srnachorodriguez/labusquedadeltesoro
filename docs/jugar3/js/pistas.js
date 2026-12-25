@@ -47,6 +47,7 @@ const PISTAS = {
   fila: () => 'El primero es el que está junto a la bandera. Cuenta desde ahí.',
   sumadib: () => 'Cuenta todos los dibujos seguidos.',
   restadib: () => 'Los tachados ya no están. Cuenta solo los demás.',
+  tres: () => 'Suma primero dos números. Después, suma el otro.',
   decenas: () => 'Quita los ceros, haz la cuenta y vuelve a ponerlos.',
   huecosuma: () => 'Empieza en el número que tienes y cuenta con los dedos hasta llegar al resultado.',
   monedas: () => 'Empieza por lo que más vale y ve sumando.',
@@ -58,15 +59,18 @@ const PISTAS = {
 
 /** Primer paso de una cuenta en vertical: solo las unidades. */
 function cuenta(q) {
-  const [a, b] = q.col.map(x => x % 10);
-  if (q.op === '−') return a >= b ? `Empieza por las unidades: ${a} − ${b}.` : `Empieza por las unidades: a ${a} no le puedes quitar ${b}, así que haz ${a + 10} − ${b} y te llevas 1.`;
+  const [a, b] = q.col.map(x => Number(String(x).slice(-1))), coma = q.col.some(x => String(x).includes(','));
+  const ini = coma ? 'Empieza por la última cifra de la derecha' : 'Empieza por las unidades';
+  if (q.op === '−') return a >= b ? `${ini}: ${a} − ${b}.` : `${ini}: a ${a} no le puedes quitar ${b}, así que haz ${a + 10} − ${b} y te llevas 1.`;
   const r = q.op === '×' ? a * b : a + b, llevo = Math.floor(r / 10);
-  return `Empieza por las unidades: ${a} ${q.op || '+'} ${b} = ${r}.${llevo ? ` Escribe el ${r % 10} y te llevas ${llevo}.` : ''}`;
+  return `${ini}: ${a} ${q.op || '+'} ${b} = ${r}.${llevo ? ` Escribe el ${r % 10} y te llevas ${llevo}.` : ''}`;
 }
 
 function caja({ a, b, c }) {
+  if (String(a).includes(',')) return 'Divide como si no hubiera coma. Cuando bajes la primera cifra decimal, pon la coma en el cociente.';
+  if (c < 10 && b > 9) return `Prueba a multiplicar ${b} por 2, por 3, por 4… hasta acercarte a ${a} sin pasarte.`;
   if (c < 10) return `Busca en la tabla del ${b} el número que más se acerca a ${a} sin pasarse.`;
-  const s = String(a), n = Number(s[0]) >= b ? 1 : 2;
+  const s = String(a), n = [1, 2, 3, 4].find(k => Number(s.slice(0, k)) >= b);
   return `Empieza por la izquierda: ¿cuántas veces cabe el ${b} en ${s.slice(0, n)}? Esa es la primera cifra del cociente.`;
 }
 
