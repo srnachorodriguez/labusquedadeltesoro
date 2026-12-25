@@ -213,11 +213,10 @@
       "unlock": {
         "trophies": 10
       },
-      "posa": {
-        "w": 0.32,
-        "ratio": 1.157,
-        "footX": 0.4,
-        "footY": 0.93
+      "sitio": {
+        "w": 46,
+        "right": -22,
+        "bottom": -1
       }
     },
     {
