@@ -29,7 +29,11 @@ const LETRAS = { b: 'be', c: 'ce', d: 'de', f: 'efe', g: 'ge', h: 'hache', j: 'j
 const nombreLetra = x => LETRAS[x.toLowerCase()] || (/^y$/i.test(x) ? 'i griega' : x.toLowerCase());
 const PAREJA = /(?<![\p{L}'’-])(\p{Lu}\p{Ll}?) (\p{Ll}{1,2})(?![\p{L}'’-])/gu; // «M m», «Ch ch»
 const SUELTA = /(?<![\p{L}'’-])(ch|ll|rr|qu|gu|bl|br|[bcdfghjklmnñpqrstvwxz])(?![\p{L}'’-])/giu; // la «y» no: casi siempre es una palabra
+// Los relojes digitales se dicen cifra a cifra («tres, cero cero»): con «tres en punto» se oiría ya la respuesta.
+const RELOJ = /\b(\d\d):(\d\d)\b/g;
+const relojDigital = (_, h, m) => `${words(Number(h))}, ${m === '00' ? 'cero cero' : words(Number(m))}`;
 function conLetras(t) {
+  t = t.replace(RELOJ, relojDigital).replace(/\b00\b/g, 'cero cero');
   if (/^\p{L}$/u.test(t)) return nombreLetra(t) + (t !== t.toLowerCase() ? ' mayúscula' : '');
   return t.replace(PAREJA, (m, a, b) => (a.toLowerCase() === b ? nombreLetra(b) : m)).replace(SUELTA, nombreLetra).replace(/([\p{L} ]+): \1(?!\p{L})/gu, '$1');
 }

@@ -10,49 +10,37 @@
    "id": "num",
    "name": "Cráter de los Números",
    "emoji": "🔢",
-   "description": "Números hasta el 9999, redondeo, ordinales y números romanos."
-  },
-  {
-   "id": "cal",
-   "name": "Anillo del Cálculo",
-   "emoji": "➕",
-   "description": "Sumas y restas grandes, cálculo mental y la prueba de las cuentas."
+   "description": "Números de hasta siete cifras, sumas, restas, rectas y ángulos."
   },
   {
    "id": "mul",
-   "name": "Órbita de la Multiplicación",
+   "name": "Cinturón de las Tablas",
    "emoji": "✖️",
-   "description": "Las tablas, multiplicar por una y dos cifras y dividir."
+   "description": "Comparar y redondear, multiplicar, la moda y los movimientos."
+  },
+  {
+   "id": "geo",
+   "name": "Estación de la Geometría",
+   "emoji": "📐",
+   "description": "Números romanos, dividir, polígonos, perímetro y área."
   },
   {
    "id": "fra",
    "name": "Luna de las Fracciones",
    "emoji": "🍕",
-   "description": "Fracciones propias: leerlas, compararlas y calcularlas."
+   "description": "Fracciones, circunferencia, cuerpos geométricos y gráficos."
   },
   {
    "id": "med",
-   "name": "Estación de las Medidas",
-   "emoji": "📏",
-   "description": "Longitud, masa, capacidad, tiempo y dinero."
-  },
-  {
-   "id": "geo",
-   "name": "Nebulosa de las Formas",
-   "emoji": "🔺",
-   "description": "Figuras, perímetros, ángulos, rectas y simetrías."
-  },
-  {
-   "id": "dat",
-   "name": "Observatorio de los Datos",
-   "emoji": "📊",
-   "description": "Gráficos, la moda y la probabilidad."
+   "name": "Galaxia de los Decimales",
+   "emoji": "🔟",
+   "description": "Décimas y centésimas, el dinero, las medidas y más gráficos."
   },
   {
    "id": "pro",
-   "name": "Base de los Problemas",
+   "name": "Observatorio de los Problemas",
    "emoji": "🧩",
-   "description": "Lee, piensa, calcula y comprueba como una comandante."
+   "description": "Problemas de dos pasos, el tiempo y el azar."
   }
  ],
  "levels": [
@@ -78,7 +66,9 @@
      "min": 999,
      "max": 9998
     }
-   ]
+   ],
+   "piece": "cristal-estelar",
+   "tras": ""
   },
   {
    "id": "m4-num-2",
@@ -102,11 +92,474 @@
      "g": "place4",
      "n": 3
     }
-   ]
+   ],
+   "piece": "abaco-orbital",
+   "tras": "m4-num-1"
+  },
+  {
+   "id": "m4-num-6",
+   "zone": "num",
+   "title": "Números hasta siete cifras",
+   "emoji": "🌌",
+   "reading": {
+    "kind": "ficha",
+    "title": "De los miles al millón",
+    "emoji": "📘",
+    "text": "10 000: una decena de millar. 100 000: una centena de millar. 1 000 000: un millón.\nPara leerlos, haz grupos de tres cifras desde la derecha: 45 320 se lee «cuarenta y cinco mil trescientos veinte».\nCada cifra vale según su sitio: en 52 000, el 5 vale 50 000.",
+    "voz": "Diez mil es una decena de millar. Cien mil, una centena de millar. Y mil veces mil, un millón.\nPara leerlos, haz grupos de tres cifras desde la derecha. Por ejemplo: cuarenta y cinco mil trescientos veinte.\nCada cifra vale según su sitio: en cincuenta y dos mil, el cinco vale cincuenta mil."
+   },
+   "gen": [
+    {
+     "g": "grande",
+     "n": 6,
+     "min": 10000,
+     "max": 999999
+    },
+    {
+     "g": "grande",
+     "n": 2,
+     "min": 1000000,
+     "max": 9999999
+    },
+    {
+     "g": "valor",
+     "n": 5,
+     "min": 10000,
+     "max": 999999
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Cómo se lee 12 006?",
+     "a": "doce mil seis",
+     "o": [
+      "ciento veinte mil seis",
+      "doce mil sesenta"
+     ],
+     "e": "12 mil y 6.",
+     "wide": true
+    },
+    {
+     "q": "¿Cuántos miles hay en un millón?",
+     "a": "1 000",
+     "o": [
+      "100",
+      "10"
+     ],
+     "e": "Mil veces mil es un millón."
+    },
+    {
+     "t": "tf",
+     "q": "Un número de seis cifras es mayor que uno de cinco.",
+     "a": true,
+     "e": "Cuantas más cifras, mayor."
+    }
+   ],
+   "piece": "brujula-galactica"
+  },
+  {
+   "id": "m4-cal-1",
+   "zone": "num",
+   "title": "Sumas de cuatro cifras",
+   "emoji": "➕",
+   "reading": {
+    "kind": "ficha",
+    "title": "Sumar llevando",
+    "emoji": "📘",
+    "text": "Coloca los números en columnas: unidades debajo de unidades, decenas debajo de decenas…\nEmpieza a sumar por las unidades.\nSi una columna pasa de 9, escribe las unidades y lleva 1 a la siguiente columna."
+   },
+   "gen": [
+    {
+     "g": "add",
+     "n": 10,
+     "min": 1000,
+     "max": 6000,
+     "min2": 100,
+     "max2": 3999,
+     "limit": 9999
+    }
+   ],
+   "piece": "regla-laser",
+   "tras": "m4-num-5"
+  },
+  {
+   "id": "m4-cal-2",
+   "zone": "num",
+   "title": "Restas de cuatro cifras",
+   "emoji": "➖",
+   "reading": {
+    "kind": "ficha",
+    "title": "Restar llevando",
+    "emoji": "📘",
+    "text": "Empieza por las unidades.\nSi la cifra de arriba es más pequeña, añádele 10 y lleva 1 a la cifra de abajo de la columna siguiente.\nPrueba de la resta: resultado + lo que restas = el número de arriba."
+   },
+   "gen": [
+    {
+     "g": "sub",
+     "n": 10,
+     "min": 1000,
+     "max": 9999,
+     "min2": 100,
+     "max2": 4999
+    }
+   ],
+   "piece": "balanza-lunar",
+   "tras": "m4-cal-1"
+  },
+  {
+   "id": "m4-cal-4",
+   "zone": "num",
+   "title": "Números que faltan y la prueba",
+   "emoji": "🔍",
+   "reading": {
+    "kind": "ficha",
+    "title": "Sumar y restar son operaciones contrarias",
+    "emoji": "📘",
+    "text": "Si 2.500 + ? = 4.000, el número que falta es 4.000 − 2.500 = 1.500.\nPara comprobar una suma, resta uno de los sumandos al resultado.\nPara comprobar una resta, suma el resultado y lo que restaste."
+   },
+   "gen": [
+    {
+     "g": "missing",
+     "n": 5,
+     "min": 100,
+     "max": 2000
+    },
+    {
+     "g": "check",
+     "n": 5
+    }
+   ],
+   "piece": "llave-nebulosa",
+   "tras": "m4-cal-3"
+  },
+  {
+   "id": "m4-cal-5",
+   "zone": "num",
+   "title": "Operaciones combinadas",
+   "emoji": "🧮",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Qué va primero?",
+    "emoji": "📘",
+    "text": "Primero, lo que está entre paréntesis.\nDespués, las multiplicaciones y divisiones.\nAl final, sumas y restas, de izquierda a derecha.\n3 + 2 × 4 = 3 + 8 = 11.\n(3 + 2) × 4 = 5 × 4 = 20.",
+    "voz": "Primero, lo que está entre paréntesis.\nDespués, las multiplicaciones y divisiones.\nAl final, sumas y restas, de izquierda a derecha.\nPor ejemplo, tres más dos por cuatro: primero, dos por cuatro, ocho. Y tres más ocho, once.\nPero si tres más dos va entre paréntesis, primero son cinco. Y cinco por cuatro, veinte."
+   },
+   "gen": [
+    {
+     "g": "combinadas",
+     "n": 9
+    }
+   ],
+   "items": [
+    {
+     "q": "En 5 + 3 × 2, ¿qué haces primero?",
+     "a": "3 × 2",
+     "o": [
+      "5 + 3",
+      "5 + 2"
+     ],
+     "e": "Primero la multiplicación."
+    },
+    {
+     "q": "En (5 + 3) × 2, ¿qué haces primero?",
+     "a": "5 + 3",
+     "o": [
+      "3 × 2",
+      "5 × 2"
+     ],
+     "e": "Primero el paréntesis."
+    },
+    {
+     "t": "num",
+     "q": "20 − (6 + 4)",
+     "a": 10,
+     "e": "6 + 4 = 10 y 20 − 10 = 10."
+    },
+    {
+     "t": "num",
+     "q": "20 − 6 + 4",
+     "a": 18,
+     "e": "Sin paréntesis, de izquierda a derecha: 14 + 4 = 18."
+    },
+    {
+     "t": "tf",
+     "q": "(2 + 3) + 5 da lo mismo que 2 + (3 + 5).",
+     "a": true,
+     "e": "Es la propiedad asociativa de la suma."
+    }
+   ],
+   "piece": "cofre-cristales"
+  },
+  {
+   "id": "m4-pro-1",
+   "zone": "num",
+   "title": "Problemas de sumar y restar",
+   "emoji": "🧩",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cómo resolver un problema",
+    "emoji": "📘",
+    "text": "1. Lee el problema despacio y piensa qué te preguntan.\n2. Busca los datos y piensa qué operación necesitas.\n3. Haz la cuenta.\n4. Comprueba si el resultado tiene sentido."
+   },
+   "gen": [
+    {
+     "g": "problem",
+     "n": 12,
+     "templates": [
+      {
+       "q": "La nave Estrella recorre {a} km el lunes y {b} km el martes. ¿Cuántos km ha recorrido?",
+       "pic": "🚀",
+       "v": {
+        "a": [
+         1200,
+         4500
+        ],
+        "b": [
+         800,
+         3900
+        ]
+       },
+       "r": "a+b",
+       "e": "{a} + {b} = {r} km."
+      },
+      {
+       "q": "En la biblioteca del colegio hay {a} libros y llegan {b} nuevos. ¿Cuántos libros hay ahora?",
+       "pic": "📚",
+       "v": {
+        "a": [
+         1500,
+         5000
+        ],
+        "b": [
+         120,
+         900
+        ]
+       },
+       "r": "a+b",
+       "e": "{a} + {b} = {r} libros."
+      },
+      {
+       "q": "Un estadio tiene {a} asientos y ya hay {b} personas sentadas. ¿Cuántos asientos quedan libres?",
+       "pic": "🏟️",
+       "v": {
+        "a": [
+         5000,
+         9999
+        ],
+        "b": [
+         1200,
+         4900
+        ]
+       },
+       "r": "a-b",
+       "e": "{a} − {b} = {r} asientos."
+      },
+      {
+       "q": "Sierra Nevada mide unos 3479 metros y una montaña mide {a} metros. ¿Cuántos metros más mide Sierra Nevada?",
+       "pic": "🏔️",
+       "v": {
+        "a": [
+         1000,
+         3000
+        ]
+       },
+       "r": "3479-a",
+       "e": "3479 − {a} = {r} metros."
+      },
+      {
+       "q": "Un astronauta tenía {a} fotos de la Tierra y borra {b}. ¿Cuántas fotos le quedan?",
+       "pic": "📸",
+       "v": {
+        "a": [
+         2000,
+         6000
+        ],
+        "b": [
+         150,
+         1900
+        ]
+       },
+       "r": "a-b",
+       "e": "{a} − {b} = {r} fotos."
+      }
+     ]
+    }
+   ],
+   "piece": "llave-nebulosa",
+   "tras": "m4-dat-2"
+  },
+  {
+   "id": "m4-geo-2",
+   "zone": "num",
+   "title": "Rectas y ángulos",
+   "emoji": "📐",
+   "reading": {
+    "kind": "ficha",
+    "title": "Rectas y ángulos",
+    "emoji": "📘",
+    "text": "Rectas paralelas: nunca se cortan, como las vías del tren.\nRectas perpendiculares: se cortan formando 4 ángulos rectos, como una cruz +.\nUn ángulo recto mide como la esquina de un folio. Si es más pequeño es agudo; si es más grande, obtuso."
+   },
+   "items": [
+    {
+     "q": "¿Cómo son las vías del tren?",
+     "a": "paralelas",
+     "o": [
+      "perpendiculares",
+      "secantes"
+     ],
+     "e": "Las vías nunca se cortan: son paralelas."
+    },
+    {
+     "q": "La esquina de un folio forma un ángulo…",
+     "a": "recto",
+     "o": [
+      "agudo",
+      "obtuso"
+     ],
+     "e": "La esquina de un folio forma un ángulo recto, de 90°."
+    },
+    {
+     "q": "Un ángulo más pequeño que un ángulo recto es…",
+     "a": "agudo",
+     "o": [
+      "obtuso",
+      "llano"
+     ],
+     "e": "Un ángulo agudo mide menos de 90°: es más cerrado que la esquina de un folio."
+    },
+    {
+     "q": "Un ángulo más grande que un ángulo recto (y menor que un llano) es…",
+     "a": "obtuso",
+     "o": [
+      "agudo",
+      "recto"
+     ],
+     "e": "Un ángulo obtuso mide más de 90° y menos de 180°: es más abierto que un recto."
+    },
+    {
+     "q": "¿Cómo son las rectas que forman una cruz +?",
+     "a": "perpendiculares",
+     "o": [
+      "paralelas",
+      "curvas"
+     ],
+     "e": "Las rectas perpendiculares se cortan formando cuatro ángulos rectos, como en la cruz +."
+    },
+    {
+     "q": "¿Cuántos ángulos rectos tiene un rectángulo?",
+     "a": "4",
+     "o": [
+      "2",
+      "3"
+     ],
+     "e": "El rectángulo tiene 4 ángulos, y todos son rectos."
+    },
+    {
+     "t": "tf",
+     "q": "Dos rectas paralelas se cortan en un punto.",
+     "a": false,
+     "e": "Las paralelas nunca se cortan."
+    },
+    {
+     "q": "Las agujas del reloj a las 3 en punto forman un ángulo…",
+     "a": "recto",
+     "o": [
+      "agudo",
+      "obtuso"
+     ],
+     "e": "A las 3 en punto, una aguja apunta al 12 y la otra al 3: forman un ángulo recto."
+    },
+    {
+     "q": "¿Qué figura tiene todos sus lados iguales y 4 ángulos rectos?",
+     "a": "cuadrado",
+     "o": [
+      "rombo",
+      "trapecio"
+     ],
+     "e": "El cuadrado tiene los 4 lados iguales y 4 ángulos rectos. El rombo tiene los lados iguales, pero no los ángulos rectos."
+    },
+    {
+     "q": "Un triángulo con un ángulo recto se llama…",
+     "a": "rectángulo",
+     "o": [
+      "equilátero",
+      "isósceles"
+     ],
+     "e": "Un triángulo con un ángulo recto se llama triángulo rectángulo."
+    }
+   ],
+   "piece": "cofre-cristales",
+   "tras": "m4-geo-1"
+  },
+  {
+   "id": "m4-geo-8",
+   "zone": "num",
+   "title": "Medir ángulos",
+   "emoji": "📐",
+   "reading": {
+    "kind": "ficha",
+    "title": "Grados y transportador",
+    "emoji": "📘",
+    "text": "Los ángulos se miden en grados (°) con el transportador.\nAgudo: menos de 90°. Recto: 90°. Obtuso: más de 90°. Llano: 180°.\nCuanto más se abren los lados, mayor es el ángulo.",
+    "voz": "Los ángulos se miden en grados con el transportador.\nAgudo: menos de noventa grados. Recto: noventa grados. Obtuso: más de noventa. Llano: ciento ochenta grados.\nCuanto más se abren los lados, mayor es el ángulo."
+   },
+   "gen": [
+    {
+     "g": "angulo",
+     "n": 9
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Con qué se miden los ángulos?",
+     "a": "con el transportador",
+     "o": [
+      "con la regla",
+      "con la balanza"
+     ],
+     "e": "Tiene los grados marcados.",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos grados mide un ángulo recto?",
+     "a": 90,
+     "e": "Es como la esquina de un folio.",
+     "u": "°"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos grados mide un ángulo llano?",
+     "a": 180,
+     "e": "Es una línea recta.",
+     "u": "°"
+    },
+    {
+     "q": "Las agujas marcan las tres en punto. ¿Qué ángulo forman?",
+     "a": "recto",
+     "o": [
+      "agudo",
+      "llano"
+     ],
+     "e": "Es un cuarto de vuelta: 90°.",
+     "pic": "🕒"
+    },
+    {
+     "q": "Las agujas marcan las seis en punto. ¿Qué ángulo forman?",
+     "a": "llano",
+     "o": [
+      "recto",
+      "agudo"
+     ],
+     "e": "Media vuelta: 180°.",
+     "pic": "🕕"
+    }
+   ],
+   "piece": "calculadora-robot"
   },
   {
    "id": "m4-num-3",
-   "zone": "num",
+   "zone": "mul",
    "title": "Comparar y ordenar",
    "emoji": "⚖️",
    "reading": {
@@ -141,11 +594,13 @@
      "max": 5000,
      "round": true
     }
-   ]
+   ],
+   "piece": "brujula-galactica",
+   "tras": "m4-num-2"
   },
   {
    "id": "m4-num-4",
-   "zone": "num",
+   "zone": "mul",
    "title": "Redondear y estimar",
    "emoji": "🎯",
    "reading": {
@@ -186,82 +641,67 @@
      ],
      "e": "498 ≈ 500 y 302 ≈ 300, así que da unos 800."
     }
-   ]
+   ],
+   "piece": "reloj-cuantico",
+   "tras": "m4-num-3"
   },
   {
-   "id": "m4-num-5",
-   "zone": "num",
-   "title": "Ordinales y números romanos",
-   "emoji": "🏛️",
+   "id": "m4-num-7",
+   "zone": "mul",
+   "title": "Comparar y redondear números grandes",
+   "emoji": "⚖️",
    "reading": {
     "kind": "ficha",
-    "title": "Ordinales y romanos",
+    "title": "Mira de izquierda a derecha",
     "emoji": "📘",
-    "text": "Los ordinales dicen el orden: 1.º primero, 10.º décimo, 20.º vigésimo, 33.º trigésimo tercero.\nLos romanos usaban letras: I=1, V=5, X=10, L=50, C=100, D=500, M=1000.\nUna letra pequeña delante de una grande resta: IV=4, IX=9, XL=40.\nLos verás en relojes, en los siglos y en monumentos romanos de Andalucía, como Itálica."
+    "text": "Gana el que tiene más cifras. Si tienen las mismas, compara desde la izquierda.\nPara redondear, mira la cifra que va a la derecha: menos de 5, se queda; 5 o más, sube.\n47 800 al millar: 48 000.",
+    "voz": "Gana el que tiene más cifras. Si tienen las mismas, compara desde la izquierda.\nPara redondear, mira la cifra que va a la derecha: menos de cinco, se queda; cinco o más, sube.\nPor ejemplo, cuarenta y siete mil ochocientos, redondeado al millar, es cuarenta y ocho mil."
    },
    "gen": [
     {
-     "g": "ordinal",
+     "g": "comparar",
      "n": 5,
-     "min": 1,
-     "max": 99
+     "min": 10000,
+     "max": 999999
     },
     {
-     "g": "roman",
-     "n": 6,
-     "min": 1,
-     "max": 100
-    }
-   ]
-  },
-  {
-   "id": "m4-cal-1",
-   "zone": "cal",
-   "title": "Sumas de cuatro cifras",
-   "emoji": "➕",
-   "reading": {
-    "kind": "ficha",
-    "title": "Sumar llevando",
-    "emoji": "📘",
-    "text": "Coloca los números en columnas: unidades debajo de unidades, decenas debajo de decenas…\nEmpieza a sumar por las unidades.\nSi una columna pasa de 9, escribe las unidades y lleva 1 a la siguiente columna."
-   },
-   "gen": [
+     "g": "ordena",
+     "n": 3
+    },
     {
-     "g": "add",
-     "n": 10,
-     "min": 1000,
-     "max": 6000,
-     "min2": 100,
-     "max2": 3999,
-     "limit": 9999
+     "g": "redondear",
+     "n": 5,
+     "to": [
+      1000,
+      10000
+     ]
     }
-   ]
-  },
-  {
-   "id": "m4-cal-2",
-   "zone": "cal",
-   "title": "Restas de cuatro cifras",
-   "emoji": "➖",
-   "reading": {
-    "kind": "ficha",
-    "title": "Restar llevando",
-    "emoji": "📘",
-    "text": "Empieza por las unidades.\nSi la cifra de arriba es más pequeña, añádele 10 y lleva 1 a la cifra de abajo de la columna siguiente.\nPrueba de la resta: resultado + lo que restas = el número de arriba."
-   },
-   "gen": [
+   ],
+   "items": [
     {
-     "g": "sub",
-     "n": 10,
-     "min": 1000,
-     "max": 9999,
-     "min2": 100,
-     "max2": 4999
+     "q": "¿Cuál es mayor?",
+     "a": "102 000",
+     "o": [
+      "98 500",
+      "100 900"
+     ],
+     "e": "Compara cifra a cifra desde la izquierda."
+    },
+    {
+     "q": "El viaje es de 38 900 km. ¿Cuánto es, más o menos?",
+     "a": "39 000 km",
+     "o": [
+      "30 000 km",
+      "49 000 km"
+     ],
+     "e": "Está a solo 100 de 39 000."
     }
-   ]
+   ],
+   "piece": "abaco-orbital"
   },
   {
    "id": "m4-cal-3",
-   "zone": "cal",
+   "zone": "mul",
    "title": "Cálculo mental",
    "emoji": "🧠",
    "reading": {
@@ -315,31 +755,9 @@
      "e": "Suma 100 (350) y quita 1: 349.",
      "show": "250 + 99"
     }
-   ]
-  },
-  {
-   "id": "m4-cal-4",
-   "zone": "cal",
-   "title": "Números que faltan y la prueba",
-   "emoji": "🔍",
-   "reading": {
-    "kind": "ficha",
-    "title": "Sumar y restar son operaciones contrarias",
-    "emoji": "📘",
-    "text": "Si 2.500 + ? = 4.000, el número que falta es 4.000 − 2.500 = 1.500.\nPara comprobar una suma, resta uno de los sumandos al resultado.\nPara comprobar una resta, suma el resultado y lo que restaste."
-   },
-   "gen": [
-    {
-     "g": "missing",
-     "n": 5,
-     "min": 100,
-     "max": 2000
-    },
-    {
-     "g": "check",
-     "n": 5
-    }
-   ]
+   ],
+   "piece": "meteorito-oro",
+   "tras": "m4-cal-2"
   },
   {
    "id": "m4-mul-1",
@@ -365,7 +783,9 @@
      "from": 2,
      "to": 10
     }
-   ]
+   ],
+   "piece": "calculadora-robot",
+   "tras": "m4-cal-4"
   },
   {
    "id": "m4-mul-2",
@@ -387,7 +807,9 @@
      "min2": 2,
      "max2": 9
     }
-   ]
+   ],
+   "piece": "compas-planetario",
+   "tras": "m4-mul-1"
   },
   {
    "id": "m4-mul-3",
@@ -409,11 +831,252 @@
      "min2": 11,
      "max2": 49
     }
-   ]
+   ],
+   "piece": "cofre-cristales",
+   "tras": "m4-mul-2"
+  },
+  {
+   "id": "m4-mul-6",
+   "zone": "mul",
+   "title": "Propiedades y multiplicar con ceros",
+   "emoji": "✖️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Trucos para multiplicar",
+    "emoji": "📘",
+    "text": "Conmutativa: el orden no importa. 4 × 7 = 7 × 4.\nAsociativa: puedes agrupar como quieras. (2 × 5) × 8 = 2 × (5 × 8).\nPara multiplicar por 10, 100 o 1000, añade 1, 2 o 3 ceros.\nPara 30 × 20: 3 × 2 = 6 y dos ceros: 600.",
+    "voz": "Conmutativa: el orden no importa. Cuatro por siete es lo mismo que siete por cuatro.\nAsociativa: puedes agrupar como quieras. Dos por cinco, y luego por ocho, es lo mismo que cinco por ocho, y luego por dos.\nPara multiplicar por diez, por cien o por mil, añade uno, dos o tres ceros.\nPara treinta por veinte: tres por dos, seis, y dos ceros. Seiscientos."
+   },
+   "gen": [
+    {
+     "g": "ceros",
+     "n": 7
+    },
+    {
+     "g": "by10",
+     "n": 2
+    }
+   ],
+   "items": [
+    {
+     "t": "fill",
+     "q": "Completa",
+     "show": "6 × 9 = 9 × ___",
+     "a": "6",
+     "o": [
+      "54",
+      "9"
+     ],
+     "e": "El orden de los factores no importa."
+    },
+    {
+     "t": "num",
+     "q": "2 × 17 × 5",
+     "a": 170,
+     "e": "2 × 5 = 10 y 10 × 17 = 170."
+    },
+    {
+     "t": "num",
+     "q": "30 × 40",
+     "a": 1200,
+     "e": "3 × 4 = 12 y dos ceros: 1200."
+    },
+    {
+     "t": "num",
+     "q": "4 × 13 × 25",
+     "a": 1300,
+     "e": "4 × 25 = 100 y 100 × 13 = 1300."
+    },
+    {
+     "q": "¿Qué propiedad es 8 × 3 = 3 × 8?",
+     "a": "conmutativa",
+     "o": [
+      "asociativa",
+      "distributiva"
+     ],
+     "e": "Cambia el orden de los factores."
+    },
+    {
+     "q": "5 × (10 + 2) es lo mismo que…",
+     "a": "5 × 10 + 5 × 2",
+     "o": [
+      "5 × 10 + 2",
+      "5 + 10 × 2"
+     ],
+     "e": "Es la propiedad distributiva: 50 + 10 = 60.",
+     "wide": true
+    }
+   ],
+   "piece": "llave-nebulosa"
+  },
+  {
+   "id": "m4-geo-7",
+   "zone": "mul",
+   "title": "Giros, traslaciones y simetrías",
+   "emoji": "🔄",
+   "reading": {
+    "kind": "ficha",
+    "title": "Mover figuras",
+    "emoji": "📘",
+    "text": "Traslación: la figura se desliza sin girar.\nGiro: la figura da vueltas alrededor de un punto.\nSimetría: la figura se refleja como en un espejo.\nEn los tres casos la figura no cambia de forma ni de tamaño."
+   },
+   "items": [
+    {
+     "q": "¿Qué movimiento se ha hecho?",
+     "a": "simetría",
+     "o": [
+      "traslación",
+      "giro"
+     ],
+     "e": "Es como mirarse en un espejo.",
+     "picSvg": "<svg viewBox=\"0 0 200 110\"><path d=\"M100 5V105\" stroke=\"#d92626\" stroke-width=\"3\" stroke-dasharray=\"7 6\"/><g fill=\"#1f6fd1\"><path d=\"M30 90V20H75V35H46V48H68V62H46V90Z\"/><g transform=\"translate(200 0) scale(-1 1)\"><path d=\"M30 90V20H75V35H46V48H68V62H46V90Z\"/></g></g></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué movimiento se ha hecho?",
+     "a": "traslación",
+     "o": [
+      "simetría",
+      "giro"
+     ],
+     "e": "Se ha deslizado sin girar.",
+     "picSvg": "<svg viewBox=\"0 0 200 110\"><g fill=\"#1f6fd1\"><path d=\"M30 90V20H75V35H46V48H68V62H46V90Z\"/><g transform=\"translate(100 0)\"><path d=\"M30 90V20H75V35H46V48H68V62H46V90Z\"/></g></g></svg>",
+     "ancho": true
+    },
+    {
+     "q": "¿Qué movimiento se ha hecho?",
+     "a": "giro",
+     "o": [
+      "simetría",
+      "traslación"
+     ],
+     "e": "Ha dado media vuelta.",
+     "picSvg": "<svg viewBox=\"0 0 200 110\"><g fill=\"#1f6fd1\"><path d=\"M30 90V20H75V35H46V48H68V62H46V90Z\"/><g transform=\"rotate(180 100 55)\"><path d=\"M30 90V20H75V35H46V48H68V62H46V90Z\"/></g></g></svg>",
+     "ancho": true
+    },
+    {
+     "q": "Las aspas de un molino hacen un…",
+     "a": "giro",
+     "o": [
+      "traslación",
+      "simetría"
+     ],
+     "e": "Dan vueltas alrededor del centro.",
+     "pic": "🌀"
+    },
+    {
+     "q": "Un ascensor hace una…",
+     "a": "traslación",
+     "o": [
+      "simetría",
+      "giro"
+     ],
+     "e": "Se desliza hacia arriba o hacia abajo."
+    },
+    {
+     "q": "Tu cara en el espejo es una…",
+     "a": "simetría",
+     "o": [
+      "traslación",
+      "giro"
+     ],
+     "e": "Se refleja.",
+     "pic": "🙂"
+    },
+    {
+     "q": "Un cuarto de vuelta son…",
+     "a": "90 grados",
+     "o": [
+      "180 grados",
+      "360 grados"
+     ],
+     "e": "La vuelta entera son 360 grados."
+    },
+    {
+     "q": "Media vuelta son…",
+     "a": "180 grados",
+     "o": [
+      "90 grados",
+      "360 grados"
+     ],
+     "e": "La mitad de 360."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos ejes de simetría tiene un cuadrado?",
+     "a": 4,
+     "e": "Dos por el centro de los lados y dos por las esquinas."
+    },
+    {
+     "t": "sort",
+     "q": "¿Giro o traslación?",
+     "g": [
+      [
+       "Giro",
+       [
+        "noria",
+        "rueda",
+        "manecilla del reloj"
+       ]
+      ],
+      [
+       "Traslación",
+       [
+        "cajón",
+        "tren en línea recta",
+        "ascensor"
+       ]
+      ]
+     ],
+     "e": "Girar es dar vueltas. Trasladar es deslizar."
+    },
+    {
+     "t": "tf",
+     "q": "Al trasladar una figura, se hace más grande.",
+     "a": false,
+     "e": "No cambia ni la forma ni el tamaño."
+    },
+    {
+     "t": "tf",
+     "q": "Una mariposa con las alas abiertas tiene un eje de simetría.",
+     "a": true,
+     "e": "Pasa por su cuerpo.",
+     "pic": "🦋"
+    }
+   ],
+   "piece": "llave-nebulosa"
+  },
+  {
+   "id": "m4-num-5",
+   "zone": "geo",
+   "title": "Ordinales y números romanos",
+   "emoji": "🏛️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Ordinales y romanos",
+    "emoji": "📘",
+    "text": "Los ordinales dicen el orden: 1.º primero, 10.º décimo, 20.º vigésimo, 33.º trigésimo tercero.\nLos romanos usaban letras: I=1, V=5, X=10, L=50, C=100, D=500, M=1000.\nUna letra pequeña delante de una grande resta: IV=4, IX=9, XL=40.\nLos verás en relojes, en los siglos y en monumentos romanos de Andalucía, como Itálica."
+   },
+   "gen": [
+    {
+     "g": "ordinal",
+     "n": 5,
+     "min": 1,
+     "max": 99
+    },
+    {
+     "g": "roman",
+     "n": 6,
+     "min": 1,
+     "max": 100
+    }
+   ],
+   "piece": "dado-asteroide",
+   "tras": "m4-num-4"
   },
   {
    "id": "m4-mul-4",
-   "zone": "mul",
+   "zone": "geo",
    "title": "Dividir entre una cifra",
    "emoji": "➗",
    "reading": {
@@ -431,11 +1094,13 @@
      "min2": 2,
      "max2": 9
     }
-   ]
+   ],
+   "piece": "balanza-lunar",
+   "tras": "m4-mul-3"
   },
   {
    "id": "m4-mul-5",
-   "zone": "mul",
+   "zone": "geo",
    "title": "Divisiones con resto",
    "emoji": "🍬",
    "reading": {
@@ -454,7 +1119,386 @@
      "max2": 9,
      "rest": true
     }
-   ]
+   ],
+   "piece": "regla-laser",
+   "tras": "m4-mul-4"
+  },
+  {
+   "id": "m4-mul-7",
+   "zone": "geo",
+   "title": "Dividir entre dos cifras",
+   "emoji": "➗",
+   "reading": {
+    "kind": "ficha",
+    "title": "Divisor de dos cifras",
+    "emoji": "📘",
+    "text": "Para 96 : 24 busca cuántas veces cabe el 24 en el 96.\nTruco: tapa la última cifra. 9 : 2 son 4. Prueba: 24 × 4 = 96.\nSi te pasas, baja uno.\nPara dividir entre 10, 100 o 1000, quita ceros: 4500 : 100 = 45.",
+    "voz": "Para dividir noventa y seis entre veinticuatro, busca cuántas veces cabe el veinticuatro en el noventa y seis.\nTruco: tapa la última cifra. Nueve entre dos son cuatro. Prueba: veinticuatro por cuatro, noventa y seis.\nSi te pasas, baja uno.\nPara dividir entre diez, cien o mil, quita ceros. Cuatro mil quinientos entre cien son cuarenta y cinco."
+   },
+   "gen": [
+    {
+     "g": "entre",
+     "n": 7,
+     "min2": 11,
+     "max2": 39,
+     "min": 2,
+     "max": 9
+    },
+    {
+     "g": "entre",
+     "n": 4,
+     "min2": 11,
+     "max2": 29,
+     "min": 11,
+     "max": 49
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "80 : 20",
+     "a": 4,
+     "e": "20 × 4 = 80."
+    },
+    {
+     "t": "num",
+     "q": "4500 : 100",
+     "a": 45,
+     "e": "Se quitan dos ceros."
+    },
+    {
+     "t": "num",
+     "q": "96 alumnos van en autobuses de 48 plazas. ¿Cuántos autobuses hacen falta?",
+     "a": 2,
+     "e": "96 : 48 = 2.",
+     "pic": "🚌",
+     "long": true
+    }
+   ],
+   "piece": "meteorito-oro"
+  },
+  {
+   "id": "m4-pro-2",
+   "zone": "geo",
+   "title": "Problemas de multiplicar y dividir",
+   "emoji": "🛸",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Multiplicar o dividir?",
+    "emoji": "📘",
+    "text": "Multiplica cuando tienes varios grupos iguales y quieres saber el total.\nDivide cuando quieres repartir en partes iguales o saber cuántos grupos salen.\nComprueba: si multiplicas, el resultado es mayor; si divides, más pequeño."
+   },
+   "gen": [
+    {
+     "g": "problem",
+     "n": 12,
+     "templates": [
+      {
+       "q": "Cada cohete lleva {a} tornillos. ¿Cuántos tornillos hacen falta para {b} cohetes?",
+       "pic": "🔩",
+       "v": {
+        "a": [
+         125,
+         480
+        ],
+        "b": [
+         2,
+         9
+        ]
+       },
+       "r": "a*b",
+       "e": "{a} × {b} = {r} tornillos."
+      },
+      {
+       "q": "Un autobús lleva {a} pasajeros. ¿Cuántos pasajeros llevan {b} autobuses?",
+       "pic": "🚌",
+       "v": {
+        "a": [
+         35,
+         55
+        ],
+        "b": [
+         12,
+         25
+        ]
+       },
+       "r": "a*b",
+       "e": "{a} × {b} = {r} pasajeros."
+      },
+      {
+       "q": "Se reparten cromos a partes iguales entre {b} amigos y a cada uno le tocan {c}. ¿Cuántos cromos había?",
+       "pic": "🃏",
+       "v": {
+        "b": [
+         2,
+         9
+        ],
+        "c": [
+         11,
+         60
+        ]
+       },
+       "r": "b*c",
+       "e": "{b} × {c} = {r} cromos."
+      },
+      {
+       "q": "Hay {k} cajas de 6 huevos. ¿Cuántos huevos hay?",
+       "pic": "🥚",
+       "v": {
+        "k": [
+         10,
+         99
+        ]
+       },
+       "r": "k*6",
+       "e": "{k} × 6 = {r} huevos."
+      },
+      {
+       "q": "Un tren recorre {a} km cada hora. ¿Cuántos km recorre en {b} horas?",
+       "pic": "🚆",
+       "v": {
+        "a": [
+         120,
+         300
+        ],
+        "b": [
+         2,
+         6
+        ]
+       },
+       "r": "a*b",
+       "e": "{a} × {b} = {r} km."
+      }
+     ]
+    }
+   ],
+   "piece": "regla-laser",
+   "tras": "m4-pro-1"
+  },
+  {
+   "id": "m4-geo-1",
+   "zone": "geo",
+   "title": "Polígonos y perímetro",
+   "emoji": "🔷",
+   "reading": {
+    "kind": "ficha",
+    "title": "El perímetro",
+    "emoji": "📘",
+    "text": "Un polígono es una figura plana cerrada con lados rectos.\nEl perímetro es lo que mide su borde: la suma de todos sus lados.\nUn cuadrado de 5 cm de lado tiene 5 + 5 + 5 + 5 = 20 cm de perímetro."
+   },
+   "gen": [
+    {
+     "g": "perim",
+     "n": 6
+    },
+    {
+     "g": "shape",
+     "n": 4
+    }
+   ],
+   "piece": "compas-planetario",
+   "tras": "m4-med-4"
+  },
+  {
+   "id": "m4-geo-4",
+   "zone": "geo",
+   "title": "Triángulos y cuadriláteros",
+   "emoji": "🔺",
+   "reading": {
+    "kind": "ficha",
+    "title": "Se llaman según sus lados",
+    "emoji": "📘",
+    "text": "Triángulos. Equilátero: tres lados iguales. Isósceles: dos iguales. Escaleno: los tres distintos.\nCuadriláteros con lados paralelos dos a dos: cuadrado, rectángulo, rombo y romboide.\nEl trapecio solo tiene dos lados paralelos. El trapezoide, ninguno."
+   },
+   "items": [
+    {
+     "q": "¿Qué triángulo es?",
+     "a": "equilátero",
+     "o": [
+      "isósceles",
+      "escaleno"
+     ],
+     "e": "Sus tres lados son iguales.",
+     "picSvg": "<svg viewBox=\"0 0 200 140\"><polygon points=\"100,15 40,119 160,119\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué triángulo es?",
+     "a": "isósceles",
+     "o": [
+      "equilátero",
+      "escaleno"
+     ],
+     "e": "Tiene dos lados iguales y uno distinto.",
+     "picSvg": "<svg viewBox=\"0 0 200 140\"><polygon points=\"100,10 70,125 130,125\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué triángulo es?",
+     "a": "escaleno",
+     "o": [
+      "equilátero",
+      "isósceles"
+     ],
+     "e": "Los tres lados son distintos.",
+     "picSvg": "<svg viewBox=\"0 0 200 140\"><polygon points=\"40,120 180,120 70,30\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué cuadrilátero es?",
+     "a": "rombo",
+     "o": [
+      "rectángulo",
+      "trapecio"
+     ],
+     "e": "Cuatro lados iguales y ángulos que no son rectos.",
+     "picSvg": "<svg viewBox=\"0 0 200 140\"><polygon points=\"100,10 145,70 100,130 55,70\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué cuadrilátero es?",
+     "a": "romboide",
+     "o": [
+      "cuadrado",
+      "trapecio"
+     ],
+     "e": "Lados iguales dos a dos y sin ángulos rectos.",
+     "picSvg": "<svg viewBox=\"0 0 200 140\"><polygon points=\"55,35 185,35 145,105 15,105\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué cuadrilátero es?",
+     "a": "trapecio",
+     "o": [
+      "rombo",
+      "rectángulo"
+     ],
+     "e": "Solo dos de sus lados son paralelos.",
+     "picSvg": "<svg viewBox=\"0 0 200 140\"><polygon points=\"65,35 135,35 180,110 20,110\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "¿Qué cuadrilátero es?",
+     "a": "rectángulo",
+     "o": [
+      "cuadrado",
+      "rombo"
+     ],
+     "e": "Cuatro ángulos rectos y lados iguales dos a dos.",
+     "picSvg": "<svg viewBox=\"0 0 200 140\"><polygon points=\"25,35 175,35 175,105 25,105\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+    },
+    {
+     "q": "Toca el cuadrado.",
+     "a": "<svg viewBox=\"0 0 200 140\"><polygon points=\"55,25 145,25 145,115 55,115\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+     "o": [
+      "<svg viewBox=\"0 0 200 140\"><polygon points=\"100,10 145,70 100,130 55,70\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+      "<svg viewBox=\"0 0 200 140\"><polygon points=\"25,35 175,35 175,105 25,105\" fill=\"#7fc4f0\" stroke=\"#1b2a38\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>"
+     ],
+     "e": "Cuatro lados iguales y cuatro ángulos rectos."
+    },
+    {
+     "q": "Un triángulo tiene un ángulo recto. ¿Cómo se llama?",
+     "a": "rectángulo",
+     "o": [
+      "acutángulo",
+      "obtusángulo"
+     ],
+     "e": "Triángulo rectángulo: tiene un ángulo de 90 grados.",
+     "wide": true
+    },
+    {
+     "q": "Los lados de un triángulo miden 5, 5 y 3 cm. ¿Cuál es?",
+     "a": "isósceles",
+     "o": [
+      "equilátero",
+      "escaleno"
+     ],
+     "e": "Dos lados iguales."
+    },
+    {
+     "t": "sort",
+     "q": "¿Paralelogramo o no?",
+     "g": [
+      [
+       "Sí",
+       [
+        "cuadrado",
+        "rombo",
+        "romboide"
+       ]
+      ],
+      [
+       "No",
+       [
+        "trapecio",
+        "trapezoide",
+        "triángulo"
+       ]
+      ]
+     ],
+     "e": "Los paralelogramos tienen los lados paralelos dos a dos."
+    },
+    {
+     "t": "tf",
+     "q": "Un triángulo equilátero tiene los tres ángulos iguales.",
+     "a": true,
+     "e": "Cada uno mide 60 grados."
+    },
+    {
+     "t": "tf",
+     "q": "El trapezoide tiene todos los lados paralelos.",
+     "a": false,
+     "e": "No tiene ningún lado paralelo a otro."
+    }
+   ],
+   "piece": "regla-laser"
+  },
+  {
+   "id": "m4-geo-5",
+   "zone": "geo",
+   "title": "El área",
+   "emoji": "🟦",
+   "reading": {
+    "kind": "ficha",
+    "title": "¿Cuánto ocupa por dentro?",
+    "emoji": "📘",
+    "text": "El área es lo que ocupa una figura por dentro. Se mide en cuadraditos o en centímetros cuadrados (cm²).\nÁrea del rectángulo: base × altura.\nÁrea del cuadrado: lado × lado.\nNo es lo mismo que el perímetro, que es la vuelta por fuera.",
+    "voz": "El área es lo que ocupa una figura por dentro. Se mide en cuadraditos o en centímetros cuadrados.\nÁrea del rectángulo: base por altura.\nÁrea del cuadrado: lado por lado.\nNo es lo mismo que el perímetro, que es la vuelta por fuera."
+   },
+   "gen": [
+    {
+     "g": "area",
+     "n": 10,
+     "kinds": [
+      "cuad",
+      "rect"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "Para poner césped en un campo hay que saber…",
+     "a": "el área",
+     "o": [
+      "el perímetro",
+      "el peso"
+     ],
+     "e": "El césped cubre todo el suelo.",
+     "pic": "⚽"
+    },
+    {
+     "q": "Para poner una valla alrededor hay que saber…",
+     "a": "el perímetro",
+     "o": [
+      "el área",
+      "la altura"
+     ],
+     "e": "La valla da la vuelta por fuera."
+    },
+    {
+     "t": "num",
+     "q": "Un cuadrado mide 4 cm de lado. ¿Cuál es su área?",
+     "a": 16,
+     "e": "4 × 4 = 16.",
+     "u": "cm²",
+     "long": true
+    }
+   ],
+   "piece": "balanza-lunar"
   },
   {
    "id": "m4-fra-1",
@@ -486,7 +1530,9 @@
      ],
      "maxd": 12
     }
-   ]
+   ],
+   "piece": "dado-asteroide",
+   "tras": "m4-mul-5"
   },
   {
    "id": "m4-fra-2",
@@ -534,7 +1580,9 @@
      ],
      "e": "Si partes en menos trozos, cada trozo es más grande."
     }
-   ]
+   ],
+   "piece": "abaco-orbital",
+   "tras": "m4-fra-1"
   },
   {
    "id": "m4-fra-3",
@@ -569,218 +1617,473 @@
      "a": 15,
      "e": "60 : 4 = 15 minutos."
     }
-   ]
+   ],
+   "piece": "brujula-galactica",
+   "tras": "m4-fra-2"
   },
   {
-   "id": "m4-med-1",
+   "id": "m4-geo-6",
+   "zone": "fra",
+   "title": "Circunferencia y círculo",
+   "emoji": "⭕",
+   "reading": {
+    "kind": "ficha",
+    "title": "La línea y lo de dentro",
+    "emoji": "📘",
+    "text": "La circunferencia es la línea, como un aro. El círculo es también lo de dentro, como una moneda.\nCentro: el punto del medio.\nRadio: del centro al borde.\nDiámetro: de borde a borde pasando por el centro. Mide dos radios.\nCuerda: une dos puntos del borde. Arco: un trozo de la línea."
+   },
+   "items": [
+    {
+     "q": "¿Qué está pintado de rojo?",
+     "a": "radio",
+     "o": [
+      "diámetro",
+      "cuerda"
+     ],
+     "e": "Va del centro al borde.",
+     "picSvg": "<svg viewBox=\"0 0 200 180\"><circle cx=\"100\" cy=\"90\" r=\"72\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"90\" r=\"4\" fill=\"#1b2a38\"/><path d=\"M100 90H172\" stroke=\"#d92626\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "q": "¿Qué está pintado de rojo?",
+     "a": "diámetro",
+     "o": [
+      "radio",
+      "arco"
+     ],
+     "e": "Va de borde a borde por el centro.",
+     "picSvg": "<svg viewBox=\"0 0 200 180\"><circle cx=\"100\" cy=\"90\" r=\"72\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"90\" r=\"4\" fill=\"#1b2a38\"/><path d=\"M28 90H172\" stroke=\"#d92626\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "q": "¿Qué está pintado de rojo?",
+     "a": "cuerda",
+     "o": [
+      "radio",
+      "diámetro"
+     ],
+     "e": "Une dos puntos del borde sin pasar por el centro.",
+     "picSvg": "<svg viewBox=\"0 0 200 180\"><circle cx=\"100\" cy=\"90\" r=\"72\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"90\" r=\"4\" fill=\"#1b2a38\"/><path d=\"M55 34L160 50\" stroke=\"#d92626\" stroke-width=\"6\"/></svg>"
+    },
+    {
+     "q": "¿Qué está pintado de rojo?",
+     "a": "arco",
+     "o": [
+      "cuerda",
+      "radio"
+     ],
+     "e": "Es un trozo de la circunferencia.",
+     "picSvg": "<svg viewBox=\"0 0 200 180\"><circle cx=\"100\" cy=\"90\" r=\"72\" fill=\"#fff3d0\" stroke=\"#1b2a38\" stroke-width=\"4\"/><circle cx=\"100\" cy=\"90\" r=\"4\" fill=\"#1b2a38\"/><path d=\"M100 18A72 72 0 0 1 172 90\" stroke=\"#d92626\" stroke-width=\"8\" fill=\"none\"/></svg>"
+    },
+    {
+     "t": "num",
+     "q": "El radio mide 5 cm. ¿Cuánto mide el diámetro?",
+     "a": 10,
+     "e": "Son dos radios: 5 + 5.",
+     "u": "cm",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "El diámetro mide 18 cm. ¿Cuánto mide el radio?",
+     "a": 9,
+     "e": "Es la mitad: 18 : 2.",
+     "u": "cm",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "El radio de una rueda mide 30 cm. ¿Cuánto mide el diámetro?",
+     "a": 60,
+     "e": "30 × 2 = 60.",
+     "u": "cm",
+     "long": true
+    },
+    {
+     "q": "Un aro es como…",
+     "a": "una circunferencia",
+     "o": [
+      "un círculo",
+      "un cuadrado"
+     ],
+     "e": "Solo tiene la línea.",
+     "wide": true
+    },
+    {
+     "q": "Una moneda es como…",
+     "a": "un círculo",
+     "o": [
+      "una circunferencia",
+      "un arco"
+     ],
+     "e": "Está llena por dentro.",
+     "pic": "💰",
+     "wide": true
+    },
+    {
+     "q": "¿Con qué se dibuja una circunferencia?",
+     "a": "con el compás",
+     "o": [
+      "con la regla",
+      "con el metro"
+     ],
+     "e": "La punta se clava en el centro."
+    },
+    {
+     "t": "sort",
+     "q": "¿Circunferencia o círculo?",
+     "g": [
+      [
+       "Circunferencia",
+       [
+        "anillo",
+        "aro",
+        "pulsera"
+       ]
+      ],
+      [
+       "Círculo",
+       [
+        "moneda",
+        "plato",
+        "galleta"
+       ]
+      ]
+     ],
+     "e": "La circunferencia es solo la línea."
+    },
+    {
+     "t": "tf",
+     "q": "Todos los radios de una circunferencia miden lo mismo.",
+     "a": true,
+     "e": "El borde está siempre a la misma distancia del centro."
+    },
+    {
+     "t": "tf",
+     "q": "El diámetro es más corto que el radio.",
+     "a": false,
+     "e": "Mide el doble."
+    }
+   ],
+   "piece": "meteorito-oro"
+  },
+  {
+   "id": "m4-geo-3",
+   "zone": "fra",
+   "title": "Cuerpos, simetría y posiciones",
+   "emoji": "🧊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Cuerpos y simetría",
+    "emoji": "📘",
+    "text": "Los cuerpos geométricos ocupan espacio: cubo, prisma, pirámide, cilindro, cono y esfera.\nLos prismas y las pirámides tienen caras planas; el cilindro, el cono y la esfera tienen superficies curvas.\nUna figura es simétrica si al doblarla por una línea (eje de simetría) las dos mitades coinciden."
+   },
+   "items": [
+    {
+     "q": "¿Cuántas caras tiene un cubo?",
+     "a": "6",
+     "o": [
+      "4",
+      "8"
+     ],
+     "e": "Un cubo tiene 6 caras cuadradas, como un dado."
+    },
+    {
+     "q": "¿Qué cuerpo geométrico parece una lata de refresco?",
+     "a": "cilindro",
+     "o": [
+      "cono",
+      "prisma"
+     ],
+     "e": "Una lata tiene dos bases redondas y es como un tubo: un cilindro."
+    },
+    {
+     "q": "¿Qué cuerpo tiene forma de balón?",
+     "a": "esfera",
+     "o": [
+      "cilindro",
+      "cubo"
+     ],
+     "e": "Un balón es redondo por todas partes: una esfera."
+    },
+    {
+     "q": "Las pirámides de Egipto tienen forma de…",
+     "a": "pirámide",
+     "o": [
+      "prisma",
+      "cono"
+     ],
+     "e": "Las pirámides de Egipto tienen base cuadrada y caras triangulares que se juntan arriba: son pirámides."
+    },
+    {
+     "q": "¿Cuántos ejes de simetría tiene un cuadrado?",
+     "a": "4",
+     "o": [
+      "1",
+      "2"
+     ],
+     "e": "El cuadrado tiene 4 ejes de simetría: el vertical, el horizontal y las dos diagonales."
+    },
+    {
+     "t": "tf",
+     "q": "La letra A es simétrica.",
+     "a": true,
+     "e": "Si la doblas por la mitad de arriba abajo, las dos partes coinciden."
+    },
+    {
+     "t": "tf",
+     "q": "Un cono tiene todas sus caras planas.",
+     "a": false,
+     "e": "El cono tiene una base plana y una superficie curva."
+    },
+    {
+     "q": "Si giras a la derecha y luego otra vez a la derecha, miras…",
+     "a": "hacia atrás",
+     "o": [
+      "hacia delante",
+      "a la izquierda"
+     ],
+     "e": "Cada giro a la derecha es un cuarto de vuelta. Dos cuartos son media vuelta: miras hacia atrás."
+    },
+    {
+     "q": "¿Cuántos vértices tiene un cubo?",
+     "a": "8",
+     "o": [
+      "6",
+      "12"
+     ],
+     "e": "Un cubo tiene 8 vértices, que son sus esquinas."
+    },
+    {
+     "q": "¿Cuántas aristas tiene un cubo?",
+     "a": "12",
+     "o": [
+      "8",
+      "6"
+     ],
+     "e": "Un cubo tiene 12 aristas: 4 arriba, 4 abajo y 4 de lado."
+    }
+   ],
+   "piece": "cristal-estelar",
+   "tras": "m4-geo-2"
+  },
+  {
+   "id": "m4-dat-1",
+   "zone": "fra",
+   "title": "Gráficos de barras",
+   "emoji": "📊",
+   "reading": {
+    "kind": "ficha",
+    "title": "Leer un gráfico",
+    "emoji": "📘",
+    "text": "En un gráfico de barras, cada barra muestra cuántas veces aparece un dato.\nLa barra más alta es la del dato más frecuente: la moda.\nPara comparar dos barras, resta sus valores."
+   },
+   "gen": [
+    {
+     "g": "chart",
+     "n": 10
+    }
+   ],
+   "piece": "brujula-galactica",
+   "tras": "m4-geo-3"
+  },
+  {
+   "id": "m4-dec-1",
    "zone": "med",
-   "title": "Longitud: km, m, cm y mm",
+   "title": "Décimas y centésimas",
+   "emoji": "🔟",
+   "reading": {
+    "kind": "ficha",
+    "title": "Partes más pequeñas que uno",
+    "emoji": "📘",
+    "text": "Si partes la unidad en 10 partes, cada una es una décima: 0,1.\nSi la partes en 100, cada una es una centésima: 0,01.\nEn 3,25 hay 3 unidades, 2 décimas y 5 centésimas.\nLa coma separa la parte entera de la decimal.",
+    "voz": "Si partes la unidad en diez partes, cada una es una décima. Se escribe cero coma uno.\nSi la partes en cien, cada una es una centésima. Se escribe cero coma cero uno.\nEn tres coma veinticinco hay tres unidades, dos décimas y cinco centésimas.\nLa coma separa la parte entera de la decimal."
+   },
+   "gen": [
+    {
+     "g": "coma",
+     "n": 11,
+     "kinds": [
+      "recta",
+      "leer",
+      "valor",
+      "fraccion"
+     ],
+     "dec": [
+      1,
+      2
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Cómo se escribe «cuatro unidades y siete décimas»?",
+     "a": "4,7",
+     "o": [
+      "47",
+      "7,4"
+     ],
+     "e": "Las unidades, antes de la coma."
+    },
+    {
+     "q": "¿Cuántas décimas hacen una unidad?",
+     "a": "10",
+     "o": [
+      "100",
+      "2"
+     ],
+     "e": "10 décimas son 1 unidad."
+    },
+    {
+     "q": "Un café cuesta 1,50 euros. ¿Qué es el 50?",
+     "a": "50 céntimos",
+     "o": [
+      "50 euros",
+      "5 céntimos"
+     ],
+     "e": "Un céntimo es una centésima de euro.",
+     "pic": "☕"
+    }
+   ],
+   "piece": "cofre-cristales"
+  },
+  {
+   "id": "m4-dec-2",
+   "zone": "med",
+   "title": "Comparar y redondear decimales",
    "emoji": "📏",
    "reading": {
     "kind": "ficha",
-    "title": "Medir longitudes",
+    "title": "¿Cuál es mayor?",
     "emoji": "📘",
-    "text": "1 kilómetro (km) = 1000 metros.\n1 metro (m) = 100 centímetros.\n1 centímetro (cm) = 10 milímetros (mm).\nUsamos km para distancias entre ciudades, m para una habitación, cm para un lápiz y mm para una hormiga."
+    "text": "Primero compara la parte entera.\nSi es igual, compara las décimas y después las centésimas.\n2,5 es mayor que 2,35, porque 5 décimas son más que 3.\n2,5 y 2,50 son el mismo número.",
+    "voz": "Primero compara la parte entera.\nSi es igual, compara las décimas y después las centésimas.\nDos coma cinco es mayor que dos coma treinta y cinco, porque cinco décimas son más que tres.\nDos coma cinco y dos coma cincuenta son el mismo número."
    },
    "gen": [
     {
-     "g": "units",
-     "n": 6,
-     "only": [
-      "km-m",
-      "m-cm",
-      "cm-mm"
+     "g": "coma",
+     "n": 11,
+     "kinds": [
+      "comparar",
+      "orden",
+      "redondear"
+     ],
+     "dec": [
+      1,
+      2
      ]
     }
    ],
    "items": [
     {
-     "q": "¿Qué unidad usarías para medir la distancia de Sevilla a Málaga?",
-     "a": "kilómetros",
-     "o": [
-      "centímetros",
-      "milímetros"
-     ],
-     "e": "Entre ciudades hay mucha distancia, así que se mide en kilómetros. Sevilla y Málaga están a unos 200 km."
-    },
-    {
-     "q": "¿Cuánto mide, más o menos, un lápiz?",
-     "a": "15 cm",
-     "o": [
-      "15 m",
-      "15 km"
-     ],
-     "e": "Un lápiz mide más o menos lo que un palmo: unos 15 cm. 15 m sería tan largo como un autobús."
+     "t": "tf",
+     "q": "3,4 es igual que 3,40.",
+     "a": true,
+     "e": "Los ceros del final no cambian el valor."
     },
     {
      "t": "tf",
-     "q": "Una hormiga mide unos 5 milímetros.",
-     "a": true,
-     "e": "Verdadero. Una hormiga es muy pequeña: unos 5 mm, medio centímetro."
+     "q": "1,25 es mayor que 1,3, porque tiene más cifras.",
+     "a": false,
+     "e": "Mira las décimas: 3 es más que 2."
     },
     {
-     "q": "¿Qué es más largo?",
-     "a": "2 m",
+     "q": "¿Quién salta más? Leo, 2,8 m. Ana, 2,75 m.",
+     "a": "Leo",
      "o": [
-      "150 cm",
-      "1.500 mm"
+      "Ana",
+      "igual"
      ],
-     "e": "2 m = 200 cm, que es más que 150 cm (1.500 mm)."
+     "e": "8 décimas son más que 7."
     }
-   ]
+   ],
+   "piece": "compas-planetario"
   },
   {
-   "id": "m4-med-2",
+   "id": "m4-dec-3",
    "zone": "med",
-   "title": "Masa y capacidad",
-   "emoji": "⚖️",
+   "title": "Sumar y restar con decimales",
+   "emoji": "➕",
    "reading": {
     "kind": "ficha",
-    "title": "Kilos, gramos, litros y mililitros",
+    "title": "La coma debajo de la coma",
     "emoji": "📘",
-    "text": "1 kilogramo (kg) = 1000 gramos (g). Medio kilo son 500 g.\n1 litro (l) = 1000 mililitros (ml). Medio litro son 500 ml.\nUn cartón de leche tiene 1 litro; una cuchara de jarabe, unos 5 ml."
+    "text": "Coloca los números con las comas en la misma columna.\nSi faltan cifras, puedes poner ceros: 4,5 = 4,50.\nSuma o resta como siempre y baja la coma a su sitio.",
+    "voz": "Coloca los números con las comas en la misma columna.\nSi faltan cifras, puedes poner ceros: cuatro coma cinco es igual que cuatro coma cincuenta.\nSuma o resta como siempre y baja la coma a su sitio."
    },
    "gen": [
     {
-     "g": "units",
-     "n": 6,
-     "only": [
-      "kg-g",
-      "l-ml"
-     ]
+     "g": "comamas",
+     "n": 12
     }
    ],
    "items": [
     {
-     "q": "¿Cuánto pesa, más o menos, una manzana?",
-     "a": "200 g",
+     "q": "¿Cómo colocas 12,5 + 3,25?",
+     "a": "coma debajo de coma",
      "o": [
-      "200 kg",
-      "2 kg"
+      "todo a la derecha",
+      "todo a la izquierda"
      ],
-     "e": "Una manzana pesa unos 200 gramos. 2 kg serían unas diez manzanas."
-    },
-    {
-     "q": "¿Qué capacidad tiene un vaso de agua?",
-     "a": "250 ml",
-     "o": [
-      "250 l",
-      "25 l"
-     ],
-     "e": "Un vaso de agua tiene unos 250 ml, un cuarto de litro."
+     "e": "Así sumas décimas con décimas.",
+     "wide": true
     },
     {
      "t": "num",
-     "q": "¿Cuántos gramos son medio kilo?",
-     "a": 500,
-     "e": "Un kilo son 1.000 gramos, así que medio kilo son 500 gramos."
-    },
-    {
-     "t": "num",
-     "q": "¿Cuántos mililitros son un cuarto de litro?",
-     "a": 250,
-     "e": "1 l = 1000 ml; 1000 : 4 = 250 ml."
-    },
-    {
-     "t": "tf",
-     "q": "1 kg de plumas pesa lo mismo que 1 kg de hierro.",
-     "a": true,
-     "e": "Las dos cosas pesan 1 kg: ¡es una pregunta trampa!"
+     "q": "0,5 + 0,5",
+     "a": 1,
+     "e": "5 décimas y 5 décimas son 10 décimas: 1 unidad."
     }
-   ]
+   ],
+   "piece": "calculadora-robot"
   },
   {
-   "id": "m4-med-3",
+   "id": "m4-dec-4",
    "zone": "med",
-   "title": "El tiempo",
-   "emoji": "⏰",
+   "title": "Multiplicar con decimales",
+   "emoji": "✖️",
    "reading": {
     "kind": "ficha",
-    "title": "Medir el tiempo",
+    "title": "Multiplica y pon la coma",
     "emoji": "📘",
-    "text": "1 año = 12 meses = 365 días (366 si es bisiesto).\n1 semana = 7 días. 1 día = 24 horas. 1 hora = 60 minutos.\nPara saber cuánto dura algo, cuenta desde la hora de inicio hasta la de final."
+    "text": "Multiplica como si no hubiera coma.\nDespués cuenta las cifras decimales y pon la coma: 2,4 × 3 = 7,2.\nPara multiplicar por 10, la coma se mueve un lugar a la derecha: 3,45 × 10 = 34,5.",
+    "voz": "Multiplica como si no hubiera coma.\nDespués cuenta las cifras decimales y pon la coma: dos coma cuatro por tres son siete coma dos.\nPara multiplicar por diez, la coma se mueve un lugar a la derecha: tres coma cuarenta y cinco por diez son treinta y cuatro coma cinco."
    },
    "gen": [
     {
-     "g": "clock",
-     "n": 3,
-     "modes": [
-      "quarter",
-      "quarterto",
-      "five"
-     ]
-    },
-    {
-     "g": "setclock",
-     "n": 4,
-     "modes": [
-      "quarter",
-      "quarterto",
-      "five",
-      "half"
-     ]
-    },
-    {
-     "g": "digital",
-     "n": 2,
-     "mins": [
-      5,
-      10,
-      20,
-      25,
-      35,
-      40,
-      50,
-      55
-     ]
+     "g": "comapor",
+     "n": 9
     }
    ],
    "items": [
     {
-     "t": "num",
-     "q": "¿Cuántos días tiene una semana?",
-     "a": 7,
-     "e": "Una semana tiene 7 días: de lunes a domingo."
+     "q": "3,45 × 10 =",
+     "a": "34,5",
+     "o": [
+      "3,450",
+      "345"
+     ],
+     "e": "La coma se mueve un lugar a la derecha."
     },
     {
-     "t": "num",
-     "q": "¿Cuántas horas tiene un día?",
-     "a": 24,
-     "e": "Un día tiene 24 horas."
+     "q": "1,2 × 100 =",
+     "a": "120",
+     "o": [
+      "12",
+      "1,200"
+     ],
+     "e": "La coma se mueve dos lugares a la derecha."
     },
     {
-     "t": "num",
-     "q": "¿Cuántos minutos tiene una hora?",
-     "a": 60,
-     "e": "Una hora tiene 60 minutos."
-    },
-    {
-     "t": "num",
-     "q": "¿Cuántos meses tiene un año?",
-     "a": 12,
-     "e": "Un año tiene 12 meses: de enero a diciembre."
-    },
-    {
-     "t": "num",
-     "q": "¿Cuántos días son 3 semanas?",
-     "a": 21,
-     "e": "3 × 7 = 21 días."
-    },
-    {
-     "t": "num",
-     "q": "Una película empieza a las 17:00 y termina a las 18:30. ¿Cuántos minutos dura?",
-     "a": 90,
-     "e": "De 17:00 a 18:00 hay 60 min y luego 30 más: 90 minutos.",
-     "long": true
-    },
-    {
-     "t": "num",
-     "q": "Una nave despega a las 9:15 y llega a las 9:50. ¿Cuántos minutos ha tardado?",
-     "a": 35,
-     "e": "50 − 15 = 35 minutos.",
-     "long": true
+     "q": "Tres barras de pan de 1,20 euros cuestan…",
+     "a": "3,60 euros",
+     "o": [
+      "36 euros",
+      "1,60 euros"
+     ],
+     "e": "1,20 × 3 = 3,60.",
+     "pic": "🥖"
     }
-   ]
+   ],
+   "piece": "dado-asteroide"
   },
   {
    "id": "m4-med-4",
@@ -905,539 +2208,332 @@
      ],
      "e": "Los euros van antes de la coma y los céntimos después: 2,75 €."
     }
-   ]
+   ],
+   "piece": "balanza-lunar",
+   "tras": "m4-med-3"
   },
   {
-   "id": "m4-geo-1",
-   "zone": "geo",
-   "title": "Polígonos y perímetro",
-   "emoji": "🔷",
+   "id": "m4-dec-5",
+   "zone": "med",
+   "title": "Problemas con decimales",
+   "emoji": "🛒",
    "reading": {
     "kind": "ficha",
-    "title": "El perímetro",
+    "title": "Compras y medidas",
     "emoji": "📘",
-    "text": "Un polígono es una figura plana cerrada con lados rectos.\nEl perímetro es lo que mide su borde: la suma de todos sus lados.\nUn cuadrado de 5 cm de lado tiene 5 + 5 + 5 + 5 = 20 cm de perímetro."
+    "text": "Los precios y las medidas suelen llevar decimales.\nLee dos veces, piensa qué operación hace falta y coloca bien las comas.\nAl final, mira si el resultado tiene sentido."
+   },
+   "items": [
+    {
+     "t": "num",
+     "q": "Un zumo cuesta 1,50 euros y un bocadillo, 2,75. ¿Cuánto cuesta todo?",
+     "a": 4.25,
+     "e": "1,50 + 2,75 = 4,25.",
+     "dec": true,
+     "long": true,
+     "pic": "🧃",
+     "u": "€"
+    },
+    {
+     "t": "num",
+     "q": "Pago 3,60 euros con un billete de 5. ¿Cuánto me devuelven?",
+     "a": 1.4,
+     "e": "5 − 3,60 = 1,40.",
+     "dec": true,
+     "long": true,
+     "pic": "💶",
+     "u": "€"
+    },
+    {
+     "t": "num",
+     "q": "Ana mide 1,42 metros y Leo mide 1,35. ¿Cuántos metros más mide Ana?",
+     "a": 0.07,
+     "e": "1,42 − 1,35 = 0,07.",
+     "dec": true,
+     "long": true,
+     "pic": "📏",
+     "u": "m"
+    },
+    {
+     "t": "num",
+     "q": "Una caja pesa 2,5 kilos. ¿Cuánto pesan 4 cajas iguales?",
+     "a": 10,
+     "e": "2,5 × 4 = 10.",
+     "dec": true,
+     "long": true,
+     "pic": "📦",
+     "u": "kg"
+    },
+    {
+     "t": "num",
+     "q": "Un robot recorre 0,8 kilómetros cada hora. ¿Cuánto recorre en 3 horas?",
+     "a": 2.4,
+     "e": "0,8 × 3 = 2,4.",
+     "dec": true,
+     "long": true,
+     "pic": "🤖",
+     "u": "km"
+    },
+    {
+     "t": "num",
+     "q": "Tengo 12,30 euros y me regalan 5,70. ¿Cuánto tengo?",
+     "a": 18,
+     "e": "12,30 + 5,70 = 18.",
+     "dec": true,
+     "long": true,
+     "pic": "🎁",
+     "u": "€"
+    },
+    {
+     "t": "num",
+     "q": "Una botella tiene 1,5 litros. Bebemos 0,75. ¿Cuánto queda?",
+     "a": 0.75,
+     "e": "1,5 − 0,75 = 0,75.",
+     "dec": true,
+     "long": true,
+     "pic": "🍶",
+     "u": "l"
+    },
+    {
+     "t": "num",
+     "q": "Una cinta de 6,4 metros se corta en 2 trozos iguales. ¿Cuánto mide cada uno?",
+     "a": 3.2,
+     "e": "La mitad de 6,4 es 3,2.",
+     "dec": true,
+     "long": true,
+     "pic": "🎀",
+     "u": "m"
+    },
+    {
+     "t": "num",
+     "q": "Tres entradas cuestan 4,50 euros cada una. ¿Cuánto cuestan en total?",
+     "a": 13.5,
+     "e": "4,50 × 3 = 13,50.",
+     "dec": true,
+     "long": true,
+     "pic": "🎟️",
+     "u": "€"
+    },
+    {
+     "t": "num",
+     "q": "El lunes corrí 3,2 kilómetros y el martes, 2,9. ¿Cuánto corrí en total?",
+     "a": 6.1,
+     "e": "3,2 + 2,9 = 6,1.",
+     "dec": true,
+     "long": true,
+     "pic": "🏃",
+     "u": "km"
+    }
+   ],
+   "piece": "reloj-cuantico"
+  },
+  {
+   "id": "m4-med-1",
+   "zone": "med",
+   "title": "Longitud: km, m, cm y mm",
+   "emoji": "📏",
+   "reading": {
+    "kind": "ficha",
+    "title": "Medir longitudes",
+    "emoji": "📘",
+    "text": "1 kilómetro (km) = 1000 metros.\n1 metro (m) = 100 centímetros.\n1 centímetro (cm) = 10 milímetros (mm).\nUsamos km para distancias entre ciudades, m para una habitación, cm para un lápiz y mm para una hormiga."
    },
    "gen": [
     {
-     "g": "perim",
-     "n": 6
-    },
-    {
-     "g": "shape",
-     "n": 4
+     "g": "units",
+     "n": 6,
+     "only": [
+      "km-m",
+      "m-cm",
+      "cm-mm"
+     ]
     }
-   ]
-  },
-  {
-   "id": "m4-geo-2",
-   "zone": "geo",
-   "title": "Rectas y ángulos",
-   "emoji": "📐",
-   "reading": {
-    "kind": "ficha",
-    "title": "Rectas y ángulos",
-    "emoji": "📘",
-    "text": "Rectas paralelas: nunca se cortan, como las vías del tren.\nRectas perpendiculares: se cortan formando 4 ángulos rectos, como una cruz +.\nUn ángulo recto mide como la esquina de un folio. Si es más pequeño es agudo; si es más grande, obtuso."
-   },
+   ],
    "items": [
     {
-     "q": "¿Cómo son las vías del tren?",
-     "a": "paralelas",
+     "q": "¿Qué unidad usarías para medir la distancia de Sevilla a Málaga?",
+     "a": "kilómetros",
      "o": [
-      "perpendiculares",
-      "secantes"
+      "centímetros",
+      "milímetros"
      ],
-     "e": "Las vías nunca se cortan: son paralelas."
+     "e": "Entre ciudades hay mucha distancia, así que se mide en kilómetros. Sevilla y Málaga están a unos 200 km."
     },
     {
-     "q": "La esquina de un folio forma un ángulo…",
-     "a": "recto",
+     "q": "¿Cuánto mide, más o menos, un lápiz?",
+     "a": "15 cm",
      "o": [
-      "agudo",
-      "obtuso"
+      "15 m",
+      "15 km"
      ],
-     "e": "La esquina de un folio forma un ángulo recto, de 90°."
-    },
-    {
-     "q": "Un ángulo más pequeño que un ángulo recto es…",
-     "a": "agudo",
-     "o": [
-      "obtuso",
-      "llano"
-     ],
-     "e": "Un ángulo agudo mide menos de 90°: es más cerrado que la esquina de un folio."
-    },
-    {
-     "q": "Un ángulo más grande que un ángulo recto (y menor que un llano) es…",
-     "a": "obtuso",
-     "o": [
-      "agudo",
-      "recto"
-     ],
-     "e": "Un ángulo obtuso mide más de 90° y menos de 180°: es más abierto que un recto."
-    },
-    {
-     "q": "¿Cómo son las rectas que forman una cruz +?",
-     "a": "perpendiculares",
-     "o": [
-      "paralelas",
-      "curvas"
-     ],
-     "e": "Las rectas perpendiculares se cortan formando cuatro ángulos rectos, como en la cruz +."
-    },
-    {
-     "q": "¿Cuántos ángulos rectos tiene un rectángulo?",
-     "a": "4",
-     "o": [
-      "2",
-      "3"
-     ],
-     "e": "El rectángulo tiene 4 ángulos, y todos son rectos."
+     "e": "Un lápiz mide más o menos lo que un palmo: unos 15 cm. 15 m sería tan largo como un autobús."
     },
     {
      "t": "tf",
-     "q": "Dos rectas paralelas se cortan en un punto.",
-     "a": false,
-     "e": "Las paralelas nunca se cortan."
-    },
-    {
-     "q": "Las agujas del reloj a las 3 en punto forman un ángulo…",
-     "a": "recto",
-     "o": [
-      "agudo",
-      "obtuso"
-     ],
-     "e": "A las 3 en punto, una aguja apunta al 12 y la otra al 3: forman un ángulo recto."
-    },
-    {
-     "q": "¿Qué figura tiene todos sus lados iguales y 4 ángulos rectos?",
-     "a": "cuadrado",
-     "o": [
-      "rombo",
-      "trapecio"
-     ],
-     "e": "El cuadrado tiene los 4 lados iguales y 4 ángulos rectos. El rombo tiene los lados iguales, pero no los ángulos rectos."
-    },
-    {
-     "q": "Un triángulo con un ángulo recto se llama…",
-     "a": "rectángulo",
-     "o": [
-      "equilátero",
-      "isósceles"
-     ],
-     "e": "Un triángulo con un ángulo recto se llama triángulo rectángulo."
-    }
-   ]
-  },
-  {
-   "id": "m4-geo-3",
-   "zone": "geo",
-   "title": "Cuerpos, simetría y posiciones",
-   "emoji": "🧊",
-   "reading": {
-    "kind": "ficha",
-    "title": "Cuerpos y simetría",
-    "emoji": "📘",
-    "text": "Los cuerpos geométricos ocupan espacio: cubo, prisma, pirámide, cilindro, cono y esfera.\nLos prismas y las pirámides tienen caras planas; el cilindro, el cono y la esfera tienen superficies curvas.\nUna figura es simétrica si al doblarla por una línea (eje de simetría) las dos mitades coinciden."
-   },
-   "items": [
-    {
-     "q": "¿Cuántas caras tiene un cubo?",
-     "a": "6",
-     "o": [
-      "4",
-      "8"
-     ],
-     "e": "Un cubo tiene 6 caras cuadradas, como un dado."
-    },
-    {
-     "q": "¿Qué cuerpo geométrico parece una lata de refresco?",
-     "a": "cilindro",
-     "o": [
-      "cono",
-      "prisma"
-     ],
-     "e": "Una lata tiene dos bases redondas y es como un tubo: un cilindro."
-    },
-    {
-     "q": "¿Qué cuerpo tiene forma de balón?",
-     "a": "esfera",
-     "o": [
-      "cilindro",
-      "cubo"
-     ],
-     "e": "Un balón es redondo por todas partes: una esfera."
-    },
-    {
-     "q": "Las pirámides de Egipto tienen forma de…",
-     "a": "pirámide",
-     "o": [
-      "prisma",
-      "cono"
-     ],
-     "e": "Las pirámides de Egipto tienen base cuadrada y caras triangulares que se juntan arriba: son pirámides."
-    },
-    {
-     "q": "¿Cuántos ejes de simetría tiene un cuadrado?",
-     "a": "4",
-     "o": [
-      "1",
-      "2"
-     ],
-     "e": "El cuadrado tiene 4 ejes de simetría: el vertical, el horizontal y las dos diagonales."
-    },
-    {
-     "t": "tf",
-     "q": "La letra A es simétrica.",
+     "q": "Una hormiga mide unos 5 milímetros.",
      "a": true,
-     "e": "Si la doblas por la mitad de arriba abajo, las dos partes coinciden."
+     "e": "Verdadero. Una hormiga es muy pequeña: unos 5 mm, medio centímetro."
+    },
+    {
+     "q": "¿Qué es más largo?",
+     "a": "2 m",
+     "o": [
+      "150 cm",
+      "1.500 mm"
+     ],
+     "e": "2 m = 200 cm, que es más que 150 cm (1.500 mm)."
+    }
+   ],
+   "piece": "calculadora-robot",
+   "tras": "m4-fra-3"
+  },
+  {
+   "id": "m4-med-2",
+   "zone": "med",
+   "title": "Masa y capacidad",
+   "emoji": "⚖️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Kilos, gramos, litros y mililitros",
+    "emoji": "📘",
+    "text": "1 kilogramo (kg) = 1000 gramos (g). Medio kilo son 500 g.\n1 litro (l) = 1000 mililitros (ml). Medio litro son 500 ml.\nUn cartón de leche tiene 1 litro; una cuchara de jarabe, unos 5 ml."
+   },
+   "gen": [
+    {
+     "g": "units",
+     "n": 6,
+     "only": [
+      "kg-g",
+      "l-ml"
+     ]
+    }
+   ],
+   "items": [
+    {
+     "q": "¿Cuánto pesa, más o menos, una manzana?",
+     "a": "200 g",
+     "o": [
+      "200 kg",
+      "2 kg"
+     ],
+     "e": "Una manzana pesa unos 200 gramos. 2 kg serían unas diez manzanas."
+    },
+    {
+     "q": "¿Qué capacidad tiene un vaso de agua?",
+     "a": "250 ml",
+     "o": [
+      "250 l",
+      "25 l"
+     ],
+     "e": "Un vaso de agua tiene unos 250 ml, un cuarto de litro."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos gramos son medio kilo?",
+     "a": 500,
+     "e": "Un kilo son 1.000 gramos, así que medio kilo son 500 gramos."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos mililitros son un cuarto de litro?",
+     "a": 250,
+     "e": "1 l = 1000 ml; 1000 : 4 = 250 ml."
     },
     {
      "t": "tf",
-     "q": "Un cono tiene todas sus caras planas.",
-     "a": false,
-     "e": "El cono tiene una base plana y una superficie curva."
-    },
-    {
-     "q": "Si giras a la derecha y luego otra vez a la derecha, miras…",
-     "a": "hacia atrás",
-     "o": [
-      "hacia delante",
-      "a la izquierda"
-     ],
-     "e": "Cada giro a la derecha es un cuarto de vuelta. Dos cuartos son media vuelta: miras hacia atrás."
-    },
-    {
-     "q": "¿Cuántos vértices tiene un cubo?",
-     "a": "8",
-     "o": [
-      "6",
-      "12"
-     ],
-     "e": "Un cubo tiene 8 vértices, que son sus esquinas."
-    },
-    {
-     "q": "¿Cuántas aristas tiene un cubo?",
-     "a": "12",
-     "o": [
-      "8",
-      "6"
-     ],
-     "e": "Un cubo tiene 12 aristas: 4 arriba, 4 abajo y 4 de lado."
+     "q": "1 kg de plumas pesa lo mismo que 1 kg de hierro.",
+     "a": true,
+     "e": "Las dos cosas pesan 1 kg: ¡es una pregunta trampa!"
     }
-   ]
+   ],
+   "piece": "cristal-estelar",
+   "tras": "m4-med-1"
   },
   {
-   "id": "m4-dat-1",
-   "zone": "dat",
-   "title": "Gráficos de barras",
+   "id": "m4-dat-3",
+   "zone": "med",
+   "title": "La moda, pictogramas e histogramas",
    "emoji": "📊",
    "reading": {
     "kind": "ficha",
-    "title": "Leer un gráfico",
+    "title": "Más gráficos",
     "emoji": "📘",
-    "text": "En un gráfico de barras, cada barra muestra cuántas veces aparece un dato.\nLa barra más alta es la del dato más frecuente: la moda.\nPara comparar dos barras, resta sus valores."
+    "text": "La moda es el dato que más se repite.\nEn un pictograma, cada dibujo vale una cantidad.\nUn histograma lleva las barras pegadas y sirve para grupos seguidos, como edades.\nLos datos pueden ser números (edad) o cualidades (color favorito)."
    },
    "gen": [
     {
+     "g": "datos",
+     "n": 4,
+     "tipo": "histo"
+    },
+    {
      "g": "chart",
-     "n": 10
+     "n": 4
     }
-   ]
-  },
-  {
-   "id": "m4-dat-2",
-   "zone": "dat",
-   "title": "Seguro, posible o imposible",
-   "emoji": "🎲",
-   "reading": {
-    "kind": "ficha",
-    "title": "La probabilidad",
-    "emoji": "📘",
-    "text": "Un suceso es seguro si pasa siempre; posible si puede pasar o no; imposible si no puede pasar nunca.\nAl lanzar un dado normal, sacar un 7 es imposible y sacar un número menor que 7 es seguro.\nSi en una bolsa hay más bolas rojas que azules, es más probable sacar una roja."
-   },
+   ],
    "items": [
     {
-     "q": "Al lanzar un dado normal, sacar un 7 es…",
-     "a": "imposible",
+     "q": "Notas: 7, 8, 7, 9, 7. ¿Cuál es la moda?",
+     "a": "7",
      "o": [
-      "seguro",
-      "posible"
+      "8",
+      "9"
      ],
-     "e": "El dado solo tiene del 1 al 6."
+     "e": "El 7 sale tres veces."
     },
     {
-     "q": "Al lanzar un dado, sacar un número menor que 7 es…",
-     "a": "seguro",
+     "q": "Colores: rojo, azul, azul, verde. ¿Cuál es la moda?",
+     "a": "azul",
      "o": [
-      "imposible",
-      "posible"
+      "rojo",
+      "verde"
      ],
-     "e": "Un dado tiene los números del 1 al 6, todos menores que 7: es seguro."
+     "e": "Azul sale dos veces."
     },
     {
-     "q": "Al lanzar una moneda, que salga cara es…",
-     "a": "posible",
+     "q": "En un pictograma, cada 🚀 vale 10 votos. Hay 🚀🚀🚀🚀. ¿Cuántos son?",
+     "a": "40",
      "o": [
-      "seguro",
-      "imposible"
+      "4",
+      "14"
      ],
-     "e": "Puede salir cara o cruz, así que es posible, pero no seguro."
+     "e": "10 × 4 = 40."
     },
     {
-     "q": "Que mañana amanezca es…",
-     "a": "seguro",
+     "q": "En un pictograma, cada ⭐ vale 5. ¿Cuántas ⭐ pones para 30?",
+     "a": "6",
      "o": [
-      "posible",
-      "imposible"
+      "5",
+      "30"
      ],
-     "e": "El Sol sale todos los días, así que es seguro."
+     "e": "30 : 5 = 6."
     },
     {
-     "q": "Que un gato hable por teléfono es…",
-     "a": "imposible",
+     "q": "¿Qué dato es un número?",
+     "a": "la edad",
      "o": [
-      "posible",
-      "seguro"
+      "el color del pelo",
+      "la comida favorita"
      ],
-     "e": "Los gatos no pueden hablar por teléfono: es imposible."
+     "e": "Es un dato cuantitativo."
     },
     {
-     "q": "En una bolsa hay 8 bolas rojas y 2 azules. ¿Qué es más probable sacar?",
-     "a": "roja",
+     "q": "¿Qué gráfico lleva las barras pegadas?",
+     "a": "el histograma",
      "o": [
-      "azul",
-      "es igual"
+      "el pictograma",
+      "la tabla"
      ],
-     "e": "Hay muchas más rojas."
-    },
-    {
-     "q": "En una bolsa hay 5 bolas verdes y 5 amarillas. ¿Qué es más probable sacar?",
-     "a": "es igual",
-     "o": [
-      "verde",
-      "amarilla"
-     ],
-     "e": "Hay las mismas bolas de cada color, así que las dos son igual de probables."
-    },
-    {
-     "q": "En una bolsa solo hay bolas azules. Sacar una azul es…",
-     "a": "seguro",
-     "o": [
-      "posible",
-      "imposible"
-     ],
-     "e": "Si todas las bolas son azules, siempre sacarás una azul: es seguro."
-    },
-    {
-     "q": "Que llueva el fin de semana es…",
-     "a": "posible",
-     "o": [
-      "seguro",
-      "imposible"
-     ],
-     "e": "Puede llover o no, así que es posible."
+     "e": "Sirve para grupos seguidos."
     },
     {
      "t": "tf",
-     "q": "Al lanzar un dado es igual de probable sacar un 2 que un 5.",
-     "a": true,
-     "e": "Cada número tiene una sola cara."
+     "q": "La moda es el dato que menos se repite.",
+     "a": false,
+     "e": "Es el que más se repite."
     }
-   ]
-  },
-  {
-   "id": "m4-pro-1",
-   "zone": "pro",
-   "title": "Problemas de sumar y restar",
-   "emoji": "🧩",
-   "reading": {
-    "kind": "ficha",
-    "title": "Cómo resolver un problema",
-    "emoji": "📘",
-    "text": "1. Lee el problema despacio y piensa qué te preguntan.\n2. Busca los datos y piensa qué operación necesitas.\n3. Haz la cuenta.\n4. Comprueba si el resultado tiene sentido."
-   },
-   "gen": [
-    {
-     "g": "problem",
-     "n": 12,
-     "templates": [
-      {
-       "q": "La nave Estrella recorre {a} km el lunes y {b} km el martes. ¿Cuántos km ha recorrido?",
-       "pic": "🚀",
-       "v": {
-        "a": [
-         1200,
-         4500
-        ],
-        "b": [
-         800,
-         3900
-        ]
-       },
-       "r": "a+b",
-       "e": "{a} + {b} = {r} km."
-      },
-      {
-       "q": "En la biblioteca del colegio hay {a} libros y llegan {b} nuevos. ¿Cuántos libros hay ahora?",
-       "pic": "📚",
-       "v": {
-        "a": [
-         1500,
-         5000
-        ],
-        "b": [
-         120,
-         900
-        ]
-       },
-       "r": "a+b",
-       "e": "{a} + {b} = {r} libros."
-      },
-      {
-       "q": "Un estadio tiene {a} asientos y ya hay {b} personas sentadas. ¿Cuántos asientos quedan libres?",
-       "pic": "🏟️",
-       "v": {
-        "a": [
-         5000,
-         9999
-        ],
-        "b": [
-         1200,
-         4900
-        ]
-       },
-       "r": "a-b",
-       "e": "{a} − {b} = {r} asientos."
-      },
-      {
-       "q": "Sierra Nevada mide unos 3479 metros y una montaña mide {a} metros. ¿Cuántos metros más mide Sierra Nevada?",
-       "pic": "🏔️",
-       "v": {
-        "a": [
-         1000,
-         3000
-        ]
-       },
-       "r": "3479-a",
-       "e": "3479 − {a} = {r} metros."
-      },
-      {
-       "q": "Un astronauta tenía {a} fotos de la Tierra y borra {b}. ¿Cuántas fotos le quedan?",
-       "pic": "📸",
-       "v": {
-        "a": [
-         2000,
-         6000
-        ],
-        "b": [
-         150,
-         1900
-        ]
-       },
-       "r": "a-b",
-       "e": "{a} − {b} = {r} fotos."
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "m4-pro-2",
-   "zone": "pro",
-   "title": "Problemas de multiplicar y dividir",
-   "emoji": "🛸",
-   "reading": {
-    "kind": "ficha",
-    "title": "¿Multiplicar o dividir?",
-    "emoji": "📘",
-    "text": "Multiplica cuando tienes varios grupos iguales y quieres saber el total.\nDivide cuando quieres repartir en partes iguales o saber cuántos grupos salen.\nComprueba: si multiplicas, el resultado es mayor; si divides, más pequeño."
-   },
-   "gen": [
-    {
-     "g": "problem",
-     "n": 12,
-     "templates": [
-      {
-       "q": "Cada cohete lleva {a} tornillos. ¿Cuántos tornillos hacen falta para {b} cohetes?",
-       "pic": "🔩",
-       "v": {
-        "a": [
-         125,
-         480
-        ],
-        "b": [
-         2,
-         9
-        ]
-       },
-       "r": "a*b",
-       "e": "{a} × {b} = {r} tornillos."
-      },
-      {
-       "q": "Un autobús lleva {a} pasajeros. ¿Cuántos pasajeros llevan {b} autobuses?",
-       "pic": "🚌",
-       "v": {
-        "a": [
-         35,
-         55
-        ],
-        "b": [
-         12,
-         25
-        ]
-       },
-       "r": "a*b",
-       "e": "{a} × {b} = {r} pasajeros."
-      },
-      {
-       "q": "Se reparten cromos a partes iguales entre {b} amigos y a cada uno le tocan {c}. ¿Cuántos cromos había?",
-       "pic": "🃏",
-       "v": {
-        "b": [
-         2,
-         9
-        ],
-        "c": [
-         11,
-         60
-        ]
-       },
-       "r": "b*c",
-       "e": "{b} × {c} = {r} cromos."
-      },
-      {
-       "q": "Hay {k} cajas de 6 huevos. ¿Cuántos huevos hay?",
-       "pic": "🥚",
-       "v": {
-        "k": [
-         10,
-         99
-        ]
-       },
-       "r": "k*6",
-       "e": "{k} × 6 = {r} huevos."
-      },
-      {
-       "q": "Un tren recorre {a} km cada hora. ¿Cuántos km recorre en {b} horas?",
-       "pic": "🚆",
-       "v": {
-        "a": [
-         120,
-         300
-        ],
-        "b": [
-         2,
-         6
-        ]
-       },
-       "r": "a*b",
-       "e": "{a} × {b} = {r} km."
-      }
-     ]
-    }
-   ]
+   ],
+   "piece": "dado-asteroide"
   },
   {
    "id": "m4-pro-3",
@@ -1535,7 +2631,324 @@
      "long": true,
      "paper": true
     }
-   ]
+   ],
+   "piece": "balanza-lunar",
+   "tras": "m4-pro-2"
+  },
+  {
+   "id": "m4-med-3",
+   "zone": "pro",
+   "title": "El tiempo",
+   "emoji": "⏰",
+   "reading": {
+    "kind": "ficha",
+    "title": "Medir el tiempo",
+    "emoji": "📘",
+    "text": "1 año = 12 meses = 365 días (366 si es bisiesto).\n1 semana = 7 días. 1 día = 24 horas. 1 hora = 60 minutos.\nPara saber cuánto dura algo, cuenta desde la hora de inicio hasta la de final."
+   },
+   "gen": [
+    {
+     "g": "clock",
+     "n": 3,
+     "modes": [
+      "quarter",
+      "quarterto",
+      "five"
+     ]
+    },
+    {
+     "g": "setclock",
+     "n": 4,
+     "modes": [
+      "quarter",
+      "quarterto",
+      "five",
+      "half"
+     ]
+    },
+    {
+     "g": "digital",
+     "n": 2,
+     "mins": [
+      5,
+      10,
+      20,
+      25,
+      35,
+      40,
+      50,
+      55
+     ]
+    }
+   ],
+   "items": [
+    {
+     "t": "num",
+     "q": "¿Cuántos días tiene una semana?",
+     "a": 7,
+     "e": "Una semana tiene 7 días: de lunes a domingo."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas horas tiene un día?",
+     "a": 24,
+     "e": "Un día tiene 24 horas."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos minutos tiene una hora?",
+     "a": 60,
+     "e": "Una hora tiene 60 minutos."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos meses tiene un año?",
+     "a": 12,
+     "e": "Un año tiene 12 meses: de enero a diciembre."
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos días son 3 semanas?",
+     "a": 21,
+     "e": "3 × 7 = 21 días."
+    },
+    {
+     "t": "num",
+     "q": "Una película empieza a las 17:00 y termina a las 18:30. ¿Cuántos minutos dura?",
+     "a": 90,
+     "e": "De 17:00 a 18:00 hay 60 min y luego 30 más: 90 minutos.",
+     "long": true
+    },
+    {
+     "t": "num",
+     "q": "Una nave despega a las 9:15 y llega a las 9:50. ¿Cuántos minutos ha tardado?",
+     "a": 35,
+     "e": "50 − 15 = 35 minutos.",
+     "long": true
+    }
+   ],
+   "piece": "cofre-cristales",
+   "tras": "m4-med-2"
+  },
+  {
+   "id": "m4-pro-4",
+   "zone": "pro",
+   "title": "Problemas con el tiempo",
+   "emoji": "⏱️",
+   "reading": {
+    "kind": "ficha",
+    "title": "Horas, minutos y segundos",
+    "emoji": "📘",
+    "text": "1 hora son 60 minutos. 1 minuto son 60 segundos. 1 día son 24 horas.\nPara saber cuánto dura algo, cuenta desde que empieza hasta que acaba.\nDe 5:40 a 6:00 van 20 minutos; de 6:00 a 6:15, otros 15. En total, 35.",
+    "voz": "Una hora son sesenta minutos. Un minuto son sesenta segundos. Un día son veinticuatro horas.\nPara saber cuánto dura algo, cuenta desde que empieza hasta que acaba.\nDe las seis menos veinte a las seis van veinte minutos. De las seis a las seis y cuarto, otros quince. En total, treinta y cinco."
+   },
+   "items": [
+    {
+     "t": "num",
+     "q": "La película empieza a las 5:00 y acaba a las 6:30. ¿Cuántos minutos dura?",
+     "a": 90,
+     "e": "1 hora y media: 60 + 30.",
+     "u": "min",
+     "long": true,
+     "pic": "🎬"
+    },
+    {
+     "t": "num",
+     "q": "Salgo a las 8:40 y llego a las 9:05. ¿Cuántos minutos tardo?",
+     "a": 25,
+     "e": "De 8:40 a 9:00 van 20, y 5 más.",
+     "u": "min",
+     "long": true,
+     "pic": "🎒"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos minutos son 3 horas?",
+     "a": 180,
+     "e": "60 × 3 = 180.",
+     "u": "min"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos segundos son 2 minutos?",
+     "a": 120,
+     "e": "60 × 2 = 120.",
+     "u": "s"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántas horas son 2 días?",
+     "a": 48,
+     "e": "24 × 2 = 48.",
+     "u": "h"
+    },
+    {
+     "t": "num",
+     "q": "¿Cuántos minutos son 2 horas y cuarto?",
+     "a": 135,
+     "e": "120 + 15 = 135.",
+     "u": "min"
+    },
+    {
+     "q": "Son las 10:50. ¿Qué hora será dentro de 20 minutos?",
+     "a": "las 11:10",
+     "o": [
+      "las 10:70",
+      "las 11:20"
+     ],
+     "e": "10 minutos hasta las 11 y otros 10.",
+     "wide": true
+    },
+    {
+     "q": "El tren sale a las 7:15 y tarda 2 horas. ¿A qué hora llega?",
+     "a": "a las 9:15",
+     "o": [
+      "a las 9:00",
+      "a las 8:15"
+     ],
+     "e": "7 + 2 = 9.",
+     "pic": "🚆",
+     "wide": true
+    },
+    {
+     "q": "El entrenamiento acaba a las 6:00 y dura 45 minutos. ¿A qué hora empieza?",
+     "a": "a las 5:15",
+     "o": [
+      "a las 5:45",
+      "a las 6:45"
+     ],
+     "e": "45 minutos antes de las 6:00.",
+     "pic": "⚽",
+     "wide": true
+    },
+    {
+     "t": "num",
+     "q": "Un siglo tiene 100 años. ¿Cuántos años son 5 siglos?",
+     "a": 500,
+     "e": "100 × 5 = 500."
+    },
+    {
+     "t": "num",
+     "q": "Una década tiene 10 años. ¿Cuántas décadas hay en 80 años?",
+     "a": 8,
+     "e": "80 : 10 = 8."
+    },
+    {
+     "t": "order",
+     "q": "Ordena de menos a más tiempo",
+     "a": [
+      "90 segundos",
+      "2 minutos",
+      "1 hora",
+      "90 minutos"
+     ],
+     "e": "90 segundos es un minuto y medio, y 90 minutos, una hora y media."
+    }
+   ],
+   "piece": "cofre-cristales"
+  },
+  {
+   "id": "m4-dat-2",
+   "zone": "pro",
+   "title": "Seguro, posible o imposible",
+   "emoji": "🎲",
+   "reading": {
+    "kind": "ficha",
+    "title": "La probabilidad",
+    "emoji": "📘",
+    "text": "Un suceso es seguro si pasa siempre; posible si puede pasar o no; imposible si no puede pasar nunca.\nAl lanzar un dado normal, sacar un 7 es imposible y sacar un número menor que 7 es seguro.\nSi en una bolsa hay más bolas rojas que azules, es más probable sacar una roja."
+   },
+   "items": [
+    {
+     "q": "Al lanzar un dado normal, sacar un 7 es…",
+     "a": "imposible",
+     "o": [
+      "seguro",
+      "posible"
+     ],
+     "e": "El dado solo tiene del 1 al 6."
+    },
+    {
+     "q": "Al lanzar un dado, sacar un número menor que 7 es…",
+     "a": "seguro",
+     "o": [
+      "imposible",
+      "posible"
+     ],
+     "e": "Un dado tiene los números del 1 al 6, todos menores que 7: es seguro."
+    },
+    {
+     "q": "Al lanzar una moneda, que salga cara es…",
+     "a": "posible",
+     "o": [
+      "seguro",
+      "imposible"
+     ],
+     "e": "Puede salir cara o cruz, así que es posible, pero no seguro."
+    },
+    {
+     "q": "Que mañana amanezca es…",
+     "a": "seguro",
+     "o": [
+      "posible",
+      "imposible"
+     ],
+     "e": "El Sol sale todos los días, así que es seguro."
+    },
+    {
+     "q": "Que un gato hable por teléfono es…",
+     "a": "imposible",
+     "o": [
+      "posible",
+      "seguro"
+     ],
+     "e": "Los gatos no pueden hablar por teléfono: es imposible."
+    },
+    {
+     "q": "En una bolsa hay 8 bolas rojas y 2 azules. ¿Qué es más probable sacar?",
+     "a": "roja",
+     "o": [
+      "azul",
+      "es igual"
+     ],
+     "e": "Hay muchas más rojas."
+    },
+    {
+     "q": "En una bolsa hay 5 bolas verdes y 5 amarillas. ¿Qué es más probable sacar?",
+     "a": "es igual",
+     "o": [
+      "verde",
+      "amarilla"
+     ],
+     "e": "Hay las mismas bolas de cada color, así que las dos son igual de probables."
+    },
+    {
+     "q": "En una bolsa solo hay bolas azules. Sacar una azul es…",
+     "a": "seguro",
+     "o": [
+      "posible",
+      "imposible"
+     ],
+     "e": "Si todas las bolas son azules, siempre sacarás una azul: es seguro."
+    },
+    {
+     "q": "Que llueva el fin de semana es…",
+     "a": "posible",
+     "o": [
+      "seguro",
+      "imposible"
+     ],
+     "e": "Puede llover o no, así que es posible."
+    },
+    {
+     "t": "tf",
+     "q": "Al lanzar un dado es igual de probable sacar un 2 que un 5.",
+     "a": true,
+     "e": "Cada número tiene una sola cara."
+    }
+   ],
+   "piece": "reloj-cuantico",
+   "tras": "m4-dat-1"
   }
  ]
 }

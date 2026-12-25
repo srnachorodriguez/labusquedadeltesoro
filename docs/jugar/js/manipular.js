@@ -146,6 +146,33 @@ export const manipular = juego => ({
     return box(pic, h('p', { class: 'help' }, 'Toca una parte para colorearla. Tócala otra vez para borrarla.'), check);
   },
 
+  /** Tocar la respuesta. q: a y, o bien svg (dibujo con zonas data-z="…"; los nombres para la corrección, en names) o bien w (trozos de una frase). */
+  tap(q) {
+    const pic = q.w ? h('div', { class: 'frase' }, ...q.w.map(t => h('button', { class: 'trozo', 'data-z': t }, t))) : h('div', { class: 'pic tap' + (q.ancho ? ' ancho' : ''), svg: q.svg });
+    const zonas = [...pic.querySelectorAll('[data-z]')], es = z => z.dataset.z === String(q.a);
+    zonas.forEach((z, i) => {
+      if (!q.w) { z.setAttribute('role', 'button'); z.setAttribute('tabindex', '0'); z.setAttribute('aria-label', `Zona ${i + 1}`); }
+      const tocar = () => {
+        if (juego.done() || z.classList.contains('out')) return;
+        zonas.forEach(x => { if (es(x)) x.classList.add('ok'); if (q.w) x.disabled = true; });
+        if (!es(z)) z.classList.add('ko');
+        pic.classList.add('hecho');
+        const n = k => q.names?.[k] ?? k;
+        juego.finish(es(z), q, null, es(z) ? '' : q.w ? `La respuesta es: ${q.a}. ` : q.mudo ? '' : `Has tocado: ${n(z.dataset.z)}. `);
+      };
+      z.addEventListener('click', tocar);
+      if (!q.w) z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tocar(); } });
+    });
+    juego.hint(() => {
+      if (q.hint) return q.hint;
+      const otras = zonas.filter(z => !es(z) && !z.classList.contains('out'));
+      if (otras.length < 2) return null;
+      shuffle(otras).slice(0, Math.ceil(otras.length / 2)).forEach(z => { z.classList.add('out'); if (q.w) z.disabled = true; });
+      return 'He quitado unas cuantas que no son. Mira las que quedan.';
+    });
+    return box(pic, h('p', { class: 'help' }, q.w ? 'Toca la parte de la frase.' : 'Toca el dibujo.'));
+  },
+
   /** Repartir en grupos. q: g: [[nombre del grupo, [elementos]], …]. En cada partida salen unos pocos de cada grupo. */
   sort(q) {
     const per = q.per ?? (q.g.length > 2 ? 2 : 3);
