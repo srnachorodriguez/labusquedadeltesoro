@@ -383,26 +383,28 @@ const RENDER = {
     let val = '';
     const out = h('div', { class: 'numout', 'aria-live': 'polite' }, '?');
     // 4 cifras bastan casi siempre; con números grandes o con coma, más. q.u: unidad que se escribe detrás (cm², %…)
-    const max = q.dec ? 8 : Math.max(4, String(q.a).length);
+    const max = q.dec ? 8 : Math.max(4, String(Math.abs(q.a)).length);
     const set = v => {
       if (q.dec) v = v.replace(/^,/, '0,').replace(/^(\d*,\d*),$/, '$1');
-      val = v.slice(0, max);
-      const [e, ...d] = val.split(',');
-      out.textContent = (val ? [e.length > 4 ? cifra(Number(e)) : e, ...d].join(',') : '?') + (q.u ? ' ' + q.u : '');
+      const menos = q.neg && v.startsWith('−') ? '−' : '';
+      val = menos + v.slice(menos.length, menos.length + max);
+      const [e, ...d] = val.slice(menos.length).split(',');
+      out.textContent = (val ? menos + [e.length > 4 ? cifra(Number(e)) : e, ...d].join(',') : '?') + (q.u ? ' ' + q.u : '');
     };
-    const pad = h('div', { class: 'pad' + (q.dec ? ' dec' : '') });
-    const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', q.dec ? ',' : '', '✓'].filter(Boolean);
+    const pad = h('div', { class: 'pad' + (q.dec || q.neg ? ' dec' : '') });
+    const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '⌫', '0', q.dec ? ',' : q.neg ? '−' : '', '✓'].filter(Boolean);
     for (const k of keys) {
-      pad.append(h('button', { class: k === '✓' ? 'go' : '', 'aria-label': k === '⌫' ? 'Borrar' : k === '✓' ? 'Comprobar' : k === ',' ? 'Coma' : k, on: { click: () => {
+      pad.append(h('button', { class: k === '✓' ? 'go' : '', 'aria-label': k === '⌫' ? 'Borrar' : k === '✓' ? 'Comprobar' : k === ',' ? 'Coma' : k === '−' ? 'Menos' : k, on: { click: () => {
         if (S.answered) return;
         sfx('tap');
         if (k === '⌫') return set(val.slice(0, -1));
+        if (k === '−') return set(val.startsWith('−') ? val.slice(1) : '−' + val);
         if (k === '✓') {
-          if (!val) return;
-          const ok = Math.abs(Number(val.replace(',', '.')) - Number(q.a)) < 1e-6;
+          if (!/\d/.test(val)) return;
+          const ok = Math.abs(Number(val.replace(',', '.').replace('−', '-')) - Number(q.a)) < 1e-6;
           out.classList.add(ok ? 'ok' : 'ko');
           pad.querySelectorAll('button').forEach(b => b.disabled = true);
-          return finish(ok, q, ok ? null : cifra(Number(q.a)) + (q.u ? ' ' + q.u : ''));
+          return finish(ok, q, ok ? null : cifra(Number(q.a)).replace('-', '−') + (q.u ? ' ' + q.u : ''));
         }
         set(val + k);
       } } }, k));

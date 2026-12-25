@@ -343,6 +343,27 @@ function egipto(c) {
   return (12 + (fraseI % 2 ? 2 : 0)) * paso;
 }
 
+// ---------- Música «reloj»: caja de música con un tictac muy suave (generada, sin archivos) ----------
+// Acordes de do mayor en compás de tres; cada frase toca las notas del acorde y termina en una nota larga.
+const CAJA = [[523.3, 659.3, 784, 1046.5], [440, 523.3, 659.3, 880], [349.2, 440, 698.5, 880], [392, 493.9, 587.3, 784]];
+const VUELTAS = [[0, 2, 1, 3, 2, 1], [3, 2, 1, 2, 0, -1], [1, 2, 3, 2, 1, 0], [2, -1, 3, 1, 2, -1]];
+let caja = null, cajaI = 0;
+function cajita(c) {
+  const t = c.currentTime + .1, paso = .42, ch = CAJA[cajaI % CAJA.length], v = VUELTAS[Math.floor(Math.random() * VUELTAS.length)];
+  const toca = (f, s, vol, len) => {
+    const o = c.createOscillator(), g = c.createGain();
+    o.type = 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(vol, s + .006); g.gain.exponentialRampToValueAtTime(.0001, s + len);
+    o.connect(g); g.connect(caja); o.start(s); o.stop(s + len + .05);
+  };
+  toca(ch[0] / 4, t, .045, 4.4); toca(ch[1] / 2, t + 6 * paso, .022, 2.6);
+  [...v, ...v.slice(0, 3), 0].forEach((k, i) => { if (k < 0) return; toca(ch[k], t + i * paso, .03, 1.9); toca(ch[k] * 3.01, t + i * paso, .005, .35); });
+  // tictac: dos golpecitos de madera, uno por tiempo
+  for (let i = 0; i < 12; i += 2) toca(i % 4 ? 1480 : 1860, t + i * paso, .005, .05);
+  cajaI++;
+  return 12 * paso;
+}
+
 // Músicas disponibles: la ficha de cada curso (tema-curso.js › musica) elige una. Para añadir otra, ponla aquí.
 export const MUSICAS = {
   mar(c) {
@@ -378,6 +399,11 @@ export const MUSICAS = {
   egipto(c) {
     if (!oud) oud = forestBus(c); // el mismo eco suave y la misma brisa que el bosque
     const loop = () => { musicTimer = setTimeout(loop, egipto(c) * 1000); };
+    loop();
+  },
+  reloj(c) {
+    if (!caja) caja = forestBus(c);
+    const loop = () => { musicTimer = setTimeout(loop, cajita(c) * 1000); };
     loop();
   }
 };

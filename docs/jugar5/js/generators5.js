@@ -4,21 +4,21 @@ import { rand, pick, shuffle, uniq } from './util.js';
 import { words, cifra } from './numwords.js';
 import { GEN, fracWords } from './generators.js';
 
-const INK = '#1b2a38', COL = ['#e8587a', '#3f8fd6', '#57a83d', '#e9a51f', '#8e6bc4'];
-const red = n => Math.round(n * 1e6) / 1e6; // quita el error de los decimales del ordenador
-const txt = (x, y, t, s = 18, c = INK, a = 'middle') => `<text x="${x}" y="${y}" font-size="${s}" font-weight="700" text-anchor="${a}" fill="${c}">${t}</text>`;
-const svg = (w, h, b) => `<svg viewBox="0 0 ${w} ${h}">${b}</svg>`;
-const mcd = (a, b) => (b ? mcd(b, a % b) : a);
+export const INK = '#1b2a38', COL = ['#e8587a', '#3f8fd6', '#57a83d', '#e9a51f', '#8e6bc4'];
+export const red = n => Math.round(n * 1e6) / 1e6; // quita el error de los decimales del ordenador
+export const txt = (x, y, t, s = 18, c = INK, a = 'middle') => `<text x="${x}" y="${y}" font-size="${s}" font-weight="700" text-anchor="${a}" fill="${c}">${t}</text>`;
+export const svg = (w, h, b) => `<svg viewBox="0 0 ${w} ${h}">${b}</svg>`;
+export const mcd = (a, b) => (b ? mcd(b, a % b) : a);
 /** Dos respuestas falsas distintas de la buena, sacadas de una lista de errores típicos. */
-const otras = (a, lista, n = 2) => uniq(shuffle(lista).filter(x => x !== a && x !== '' && !/NaN|undefined|-/.test(x))).slice(0, n);
-const signo = (a, b) => (a > b ? '>' : a < b ? '<' : '=');
+export const otras = (a, lista, n = 2) => uniq(shuffle(lista).filter(x => x !== a && x !== '' && !/NaN|undefined|-/.test(x))).slice(0, n);
+export const signo = (a, b) => (a > b ? '>' : a < b ? '<' : '=');
 const SIGNOS = ['<', '>', '='];
-const conSigno = (a, b, s, e) => ({ t: 'mc', q: '¿Qué signo va en el hueco?', show: `${a}  ___  ${b}`, a: s, o: SIGNOS.filter(x => x !== s), fixed: SIGNOS, e });
-const ordenar = (lista, asc, e) => { const a = [...lista].sort((x, y) => (asc ? x.v - y.v : y.v - x.v)).map(x => x.t); return { t: 'order', q: asc ? 'Ordena de menor a mayor' : 'Ordena de mayor a menor', a, sep: '  ', e: `${a.join(asc ? ' < ' : ' > ')}.${e ? ' ' + e : ''}` }; };
+export const conSigno = (a, b, s, e) => ({ t: 'mc', q: '¿Qué signo va en el hueco?', show: `${a}  ___  ${b}`, a: s, o: SIGNOS.filter(x => x !== s), fixed: SIGNOS, e });
+export const ordenar = (lista, asc, e) => { const a = [...lista].sort((x, y) => (asc ? x.v - y.v : y.v - x.v)).map(x => x.t); return { t: 'order', q: asc ? 'Ordena de menor a mayor' : 'Ordena de mayor a menor', a, sep: '  ', e: `${a.join(asc ? ' < ' : ' > ')}.${e ? ' ' + e : ''}` }; };
 /** Número con d decimales que no acaba en cero. */
-const dec = (lo, hi, d) => { const f = 10 ** d; let n; do { n = rand(Math.ceil(lo * f), Math.floor(hi * f)); } while (n % 10 === 0); return n / f; };
+export const dec = (lo, hi, d) => { const f = 10 ** d; let n; do { n = rand(Math.ceil(lo * f), Math.floor(hi * f)); } while (n % 10 === 0); return n / f; };
 /** Número de n cifras sin ningún cero, para multiplicar por él. */
-const sinCeros = n => Number(Array.from({ length: n }, () => rand(1, 9)).join(''));
+export const sinCeros = n => Number(Array.from({ length: n }, () => rand(1, 9)).join(''));
 
 const LUGAR = ['unidades', 'decenas', 'centenas', 'unidades de millar', 'decenas de millar', 'centenas de millar', 'unidades de millón', 'decenas de millón'];
 const suma = n => [...String(n)].map((c, i, all) => Number(c) * 10 ** (all.length - 1 - i)).filter(Boolean).map(x => cifra(x)).join(' + ');

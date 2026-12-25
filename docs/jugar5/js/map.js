@@ -158,6 +158,18 @@ export const ESCENAS = {
     delante: (W, H, sc) => `<g class="gulls">${gull(W * .3, H * .1, 1 * sc, 0)}${gull(W * .36, H * .115, .8 * sc, -.4)}${gull(W * .68, H * .07, .9 * sc, -.8)}</g>
     <g class="clouds">${cloud(0, H * .02, .9 * sc)}${cloud(1, H * .07, .7 * sc)}</g>`,
     ruta: (a, b) => [a, b]
+  },
+  // Viaje en el tiempo: islas en el cielo. La nave flota sobre un halo suave y vuela en arco entre las estrellas
+  tiempo: {
+    fondo: '#9fd8e6',
+    sombra: (w, hgt) => `<ellipse cx="0" cy="-${hgt * .32}" rx="${w * .6}" ry="${hgt * .5}" fill="url(#mglow)" opacity=".55"/>`,
+    detras: (W, H) => `<g class="twinkles">${twinkles(W, H)}</g>`,
+    delante: (W, H, sc) => `<g class="shoots">${shootingStar(W * .8, H * .1, .9 * sc, -2)}${shootingStar(W * .34, H * .42, .8 * sc, -7)}</g>
+    <g class="clouds">${cloud(0, H * .03, 1 * sc)}${cloud(1, H * .5, .7 * sc)}${cloud(2, H * .9, 1 * sc)}</g>`,
+    ruta: (a, b) => {
+      const alto = Math.min(240, Math.hypot(b.x - a.x, b.y - a.y) * .2);
+      return [a, { x: (a.x + b.x) / 2, y: Math.min(a.y, b.y) + Math.abs(a.y - b.y) / 2 - alto }, b];
+    }
   }
 };
 const ESC = ESCENAS[T.escena] || ESCENAS.mar;

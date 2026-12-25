@@ -83,8 +83,7 @@ for n in 'tic trici mamu luba oca vinci cuco dodo bit'.split():
     if im := abre(n): guarda(ajusta(recorta(im, n=n), 520), f'mascots/{n}.webp')
 for n in ('pteranodon', 'reloj'):
     if im := abre(f'premio-{n}'):
-        b = ajusta(recorta(im, n=n), 300); guarda(b, f'premios/{n}.webp')
-        next(q for q in avatar['pets'] if q['id'] == n)['posa'] = dict(w=.27, ratio=round(b.height / b.width, 3), footX=.5, footY=.95)
+        b = ajusta(recorta(im, n=n), 300); guarda(b, f'premios/{n}.webp')  # su sitio, en el suelo, está en avatar.json («sitio»)
 av.write_text(json.dumps(avatar, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 for n in 'lengua mates ciencias sociedad ingles'.split():
     if im := abre(f'medalla{n}'): guarda(ajusta(recorta(im, True, f'medalla{n}'), 520, 2), f'premios/marco-{n}.webp')

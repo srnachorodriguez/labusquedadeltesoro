@@ -3,6 +3,7 @@ import { shuffle, hash } from './util.js';
 import { generate } from './generators.js';
 import { T } from './tema.js';
 import './generators5.js';
+import './generators6.js';
 import { save, persist } from './store.js';
 
 export const C = { manifest: null, islands: [], byId: {}, levels: {}, mascots: [], avatar: null, treasure: null };
