@@ -51,6 +51,7 @@ for (const ref of m.islands) {
       if (t === 'tf' && typeof it.a !== 'boolean') errors.push(`${w}: verdadero/falso necesita a: true o false`);
       if (t === 'num' && typeof it.a !== 'number') errors.push(`${w}: la respuesta numérica debe ser un número`);
       if (t === 'order' && (!Array.isArray(it.a) || it.a.length < 2)) errors.push(`${w}: ordenar necesita al menos 2 piezas`);
+      if (it.alt && it.alt.some(o => [...o].sort().join('|') !== [...it.a].sort().join('|'))) errors.push(`${w}: un orden de «alt» no tiene las mismas piezas que «a»`);
       if (t === 'match') {
         if (!Array.isArray(it.p) || it.p.length < 2) errors.push(`${w}: relacionar necesita parejas`);
         else if (new Set(it.p.map(x => x[0])).size !== it.p.length) errors.push(`${w}: parejas repetidas a la izquierda`);
@@ -98,7 +99,7 @@ for (const [name, L] of Object.entries(m.map?.layouts || {})) {
 if (!m.map?.layouts) errors.push('manifest: falta map.layouts');
 // El transporte puede cambiar con el personaje: tiene que haber un dibujo por cada uno
 const transportes = m.map?.ship?.includes('{personaje}') ? read(m.avatar).pirates.map(p => m.map.ship.replace('{personaje}', p.id)) : [m.map?.ship];
-for (const f of [...transportes, m.treasureBg, m.treasureBgH, ...m.islands.flatMap(i => [i.bg, i.bgH]), ...Object.values(m.map?.layouts || {}).map(l => l.image), ...mascots.mascots.map(x => x.img)].filter(Boolean))
+for (const f of [...transportes, ...Object.values(m.map?.shipLeft || {}), m.treasureBg, m.treasureBgH, ...m.islands.flatMap(i => [i.bg, i.bgH]), ...Object.values(m.map?.layouts || {}).map(l => l.image), ...mascots.mascots.map(x => x.img)].filter(Boolean))
   if (!existsSync(at(f))) errors.push(`falta la imagen www/${f}`);
 
 // Ficha del curso (js/tema-curso.js) y sus datos (cursos/N/curso.json)

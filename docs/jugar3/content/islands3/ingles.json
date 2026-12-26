@@ -2990,7 +2990,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las estaciones",
+     "q": "Ordena las estaciones, empezando por la primavera",
      "a": [
       "spring",
       "summer",
@@ -3724,7 +3724,7 @@
       "Este es tu cuarto."
      ],
      "wide": true,
-     "e": "«This is our bedroom» significa «Este es nuestro cuarto.»."
+     "e": "«This is our bedroom» significa «Este es nuestro cuarto»."
     },
     {
      "t": "order",
@@ -3991,7 +3991,7 @@
       "La luz está debajo de la cama."
      ],
      "wide": true,
-     "e": "«The light is above the bed» significa «La luz está encima de la cama.».",
+     "e": "«The light is above the bed» significa «La luz está encima de la cama».",
      "pic": "💡"
     },
     {
@@ -4003,7 +4003,7 @@
       "El gato está encima de la puerta."
      ],
      "wide": true,
-     "e": "«The cat is behind the door» significa «El gato está detrás de la puerta.».",
+     "e": "«The cat is behind the door» significa «El gato está detrás de la puerta».",
      "pic": "🐱"
     },
     {
@@ -4015,7 +4015,7 @@
       "La pelota está detrás de las cajas."
      ],
      "wide": true,
-     "e": "«The ball is between the boxes» significa «La pelota está entre las cajas.».",
+     "e": "«The ball is between the boxes» significa «La pelota está entre las cajas».",
      "pic": "⚽"
     },
     {
@@ -4027,7 +4027,7 @@
       "La alfombra está encima de la cama."
      ],
      "wide": true,
-     "e": "«The rug is in front of the bed» significa «La alfombra está delante de la cama.»."
+     "e": "«The rug is in front of the bed» significa «La alfombra está delante de la cama»."
     },
     {
      "q": "¿Dónde está el zorro?",
@@ -4425,7 +4425,7 @@
       "Gracias."
      ],
      "wide": true,
-     "e": "«I'm sorry» significa «Lo siento.»."
+     "e": "«I'm sorry» significa «Lo siento»."
     },
     {
      "q": "¿Qué significa «Don't worry»?",
@@ -4436,7 +4436,7 @@
       "No lo toques."
      ],
      "wide": true,
-     "e": "«Don't worry» significa «No te preocupes.»."
+     "e": "«Don't worry» significa «No te preocupes»."
     },
     {
      "q": "¿Qué significa «Let's repair it»?",
@@ -4447,7 +4447,7 @@
       "Vamos a comprarlo."
      ],
      "wide": true,
-     "e": "«Let's repair it» significa «Vamos a arreglarlo.».",
+     "e": "«Let's repair it» significa «Vamos a arreglarlo».",
      "pic": "🔧"
     },
     {
@@ -6021,7 +6021,7 @@
       "Él quiere gafas de sol."
      ],
      "wide": true,
-     "e": "«He's wearing sunglasses» significa «Él lleva gafas de sol.».",
+     "e": "«He's wearing sunglasses» significa «Él lleva gafas de sol».",
      "pic": "🕶️"
     },
     {
@@ -6033,7 +6033,7 @@
       "Él no lleva sombrero."
      ],
      "wide": true,
-     "e": "«She isn't wearing a hat» significa «Ella no lleva sombrero.».",
+     "e": "«She isn't wearing a hat» significa «Ella no lleva sombrero».",
      "pic": "👒"
     },
     {
@@ -7108,7 +7108,7 @@
       "Es rápido."
      ],
      "wide": true,
-     "e": "«It's got wings» significa «Tiene alas.».",
+     "e": "«It's got wings» significa «Tiene alas».",
      "pic": "🦋"
     },
     {
@@ -7120,7 +7120,7 @@
       "No tiene alas."
      ],
      "wide": true,
-     "e": "«It hasn't got a tail» significa «No tiene cola.».",
+     "e": "«It hasn't got a tail» significa «No tiene cola».",
      "pic": "🐸"
     },
     {
@@ -7132,7 +7132,7 @@
       "No son grandes."
      ],
      "wide": true,
-     "e": "«They aren't quiet» significa «No son silenciosos.»."
+     "e": "«They aren't quiet» significa «No son silenciosos»."
     },
     {
      "q": "Elige la respuesta",
@@ -7289,7 +7289,7 @@
       "Emma es de Granada."
      ],
      "wide": true,
-     "e": "«Emma is from London» significa «Emma es de Londres.»."
+     "e": "«Emma is from London» significa «Emma es de Londres»."
     },
     {
      "q": "Where is Emma?",
@@ -7732,7 +7732,7 @@
     },
     {
      "t": "sort",
-     "q": "¿Play, do o go? Aquí solo dos",
+     "q": "¿Con «play» o con «go»?",
      "g": [
       [
        "play",
@@ -7845,7 +7845,7 @@
       "No me gustan las maquetas."
      ],
      "wide": true,
-     "e": "«I don't make models» significa «No hago maquetas.»."
+     "e": "«I don't make models» significa «No hago maquetas»."
     },
     {
      "q": "¿Qué significa «What about you?»?",
@@ -10898,7 +10898,7 @@
       "A ella le gustan las uvas."
      ],
      "wide": true,
-     "e": "«She wants some grapes» significa «Ella quiere uvas.».",
+     "e": "«She wants some grapes» significa «Ella quiere uvas».",
      "pic": "🍇"
     },
     {
@@ -10910,7 +10910,7 @@
       "Ella no quiere manzanas."
      ],
      "wide": true,
-     "e": "«He doesn't want any apples» significa «Él no quiere manzanas.».",
+     "e": "«He doesn't want any apples» significa «Él no quiere manzanas».",
      "pic": "🍎"
     },
     {
@@ -10922,7 +10922,7 @@
       "Es la una."
      ],
      "wide": true,
-     "e": "«It's lunchtime» significa «Es la hora de comer.»."
+     "e": "«It's lunchtime» significa «Es la hora de comer»."
     },
     {
      "t": "fill",
@@ -12145,7 +12145,7 @@
       "Ella quiere bailar."
      ],
      "wide": true,
-     "e": "«She can dance very well» significa «Ella baila muy bien.».",
+     "e": "«She can dance very well» significa «Ella baila muy bien».",
      "pic": "💃"
     },
     {
@@ -12157,7 +12157,7 @@
       "Nado muy mal."
      ],
      "wide": true,
-     "e": "«I can swim quite well» significa «Nado bastante bien.».",
+     "e": "«I can swim quite well» significa «Nado bastante bien».",
      "pic": "🏊"
     },
     {
@@ -12169,7 +12169,7 @@
       "No quieren cantar."
      ],
      "wide": true,
-     "e": "«They can't sing very well» significa «No cantan muy bien.».",
+     "e": "«They can't sing very well» significa «No cantan muy bien».",
      "pic": "🎤"
     },
     {

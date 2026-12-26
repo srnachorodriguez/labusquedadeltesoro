@@ -25,15 +25,15 @@ def vocab(V):
         if pic and len(dib) > 2:
             j = dib.index((en, pic, es)); d = [dib[(j + k) % len(dib)][1] for k in (1, 2)]
             out.append({"q": "Escucha y elige", "en": en, "listen": True, "a": pic, "o": d, "e": f"{en} = {es} {pic}"})
-        out.append({"q": "¿Qué significa?", "en": en, "show": en, "a": es, "o": [x[2] for x in o], "e": f"{en} significa «{es}»."})
-        out.append({"q": f"¿Cómo se dice «{es}» en inglés?", **({"pic": pic} if pic else {}), "a": en, "o": [x[0] for x in o], "e": f"«{es}» en inglés es «{en}».", "sayAfter": en, "sayLang": "en"})
+        out.append({"q": "¿Qué significa?", "en": en, "show": en, "a": es, "o": [x[2] for x in o], "e": f"{en} significa «{es.rstrip('.')}»."})
+        out.append({"q": f"¿Cómo se dice «{es}» en inglés?", **({"pic": pic} if pic else {}), "a": en, "o": [x[0] for x in o], "e": f"«{es}» en inglés es «{en.rstrip('.')}».", "sayAfter": en, "sayLang": "en"})
     return out
 def en(frase, es, o, e=None, **k):
     """¿Qué significa «frase»?"""
-    return {"q": f"¿Qué significa «{frase.rstrip('.')}»?", "en": frase, "a": es, "o": o, "wide": True, "e": e or f"«{frase.rstrip('.')}» significa «{es}».", **k}
+    return {"q": f"¿Qué significa «{frase.rstrip('.')}»?", "en": frase, "a": es, "o": o, "wide": True, "e": e or f"«{frase.rstrip('.')}» significa «{es.rstrip('.')}».", **k}
 def di(es, frase, o, **k):
     return {"q": f"¿Cómo se dice «{es}»?", "a": frase, "o": o, "wide": True, "e": frase, "sayAfter": frase, "sayLang": "en", **k}
-def forma(es, frase): return {"t": "order", "q": f"Ordena: «{es}»", "a": frase.split(), "sep": " ", "e": frase, "sayAfter": frase, "sayLang": "en"}
+def forma(es, frase, *alt): return {"t": "order", "q": f"Ordena: «{es}»", "a": frase.split(), **({"alt": [x.split() for x in alt]} if alt else {}), "sep": " ", "e": frase, "sayAfter": frase, "sayLang": "en"}
 def une(p, e="Repasa las palabras en inglés."): return {"t": "match", "q": "Une cada palabra con su significado", "enSide": "L", "p": [list(x) for x in p], "e": e}
 
 class Niveles:

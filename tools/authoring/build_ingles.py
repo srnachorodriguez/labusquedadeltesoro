@@ -219,9 +219,9 @@ def vocab_items(words):
         if visual:
             items.append({'q': 'Escucha y elige', 'en': en, 'listen': True, 'a': emo, 'o': [x[2] for x in d], 'e': f'{en} = {es} {emo}'})
         # 2. ¿Qué significa?
-        items.append({'q': '¿Qué significa?', 'en': en, 'show': en, 'a': es, 'o': [x[1] for x in d], 'e': f'{en} significa «{es}».'})
+        items.append({'q': '¿Qué significa?', 'en': en, 'show': en, 'a': es, 'o': [x[1] for x in d], 'e': f'{en} significa «{es.rstrip(".")}».'})
         # 3. ¿Cómo se dice en inglés?
-        items.append({'q': f'¿Cómo se dice «{es}» en inglés?', 'pic': emo if visual else None, 'a': en, 'o': [x[0] for x in d], 'e': f'«{es}» en inglés es «{en}».', 'sayAfter': en, 'sayLang': 'en'})
+        items.append({'q': f'¿Cómo se dice «{es}» en inglés?', 'pic': emo if visual else None, 'a': en, 'o': [x[0] for x in d], 'e': f'«{es}» en inglés es «{en.rstrip(".")}».', 'sayAfter': en, 'sayLang': 'en'})
     # Relacionar (3 juegos de 4 parejas)
     for k in range(3):
         sample = random.sample(words, min(4, len(words)))

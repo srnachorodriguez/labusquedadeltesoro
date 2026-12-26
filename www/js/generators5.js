@@ -166,7 +166,7 @@ Object.assign(GEN, {
     const cubo = Math.random() < .4, x = cubo ? rand(2, 5) : rand(2, 12), ex = cubo ? 3 : 2, S = cubo ? '³' : '²', v = x ** ex, mul = Array(ex).fill(x).join(' × '), k = pick(['calc', 'calc', 'mul', 'leer', 'base']);
     const e = `${x}${S} = ${mul} = ${v}.`, hint = 'El número pequeño dice cuántas veces se multiplica el grande por sí mismo.';
     if (k === 'calc') return { t: 'num', q: '¿Cuánto es?', show: `${x}${S}`, a: v, e, hint };
-    if (k === 'mul') return { t: 'mc', q: '¿Qué multiplicación es?', show: `${x}${S}`, a: mul, o: otras(mul, [`${x} × ${ex}`, Array(ex === 2 ? 3 : 2).fill(x).join(' × '), `${x} + ${ex}`]), e, hint };
+    if (k === 'mul') return { t: 'mc', q: '¿Qué multiplicación es?', show: `${x}${S}`, a: mul, o: otras(mul, [`${x} × ${ex}`, Array(ex === 2 ? 3 : 2).fill(x).join(' × '), x === 2 ? `2 + ${ex + 1}` : `${x} + ${ex}`]), e, hint };
     if (k === 'leer') return { t: 'mc', q: '¿Cómo se lee?', show: `${x}${S}`, a: `${words(x)} al ${cubo ? 'cubo' : 'cuadrado'}`, o: [`${words(x)} al ${cubo ? 'cuadrado' : 'cubo'}`, `${words(x)} por ${words(ex)}`], wide: true, e: `Con un ${ex} arriba se dice «al ${cubo ? 'cubo' : 'cuadrado'}».` };
     return { t: 'mc', q: '¿Cómo se escribe como potencia?', show: mul, a: `${x}${S}`, o: otras(`${x}${S}`, [`${x}${cubo ? '²' : '³'}`, `${ex}${x === 2 ? '²' : x === 3 ? '³' : ''}`.replace(/^\d$/, `${x + 1}${S}`), `${x + 1}${S}`]), e: `El ${x} se repite ${ex} veces: ${x}${S}.`, hint };
   },
@@ -265,7 +265,7 @@ Object.assign(GEN, {
   comapor() {
     if (Math.random() < .4) {
       const a = rand(12, 98), b = rand(2, 9), da = rand(1, 2), db = rand(0, 1), r = a * b, v = red(r / 10 ** (da + db)), X = cifra(a / 10 ** da), Y = cifra(b / 10 ** db), A = cifra(v);
-      return { t: 'mc', q: `Si ${a} × ${b} = ${r}, ¿cuánto es ${X} × ${Y}?`, a: A, o: otras(A, [cifra(red(v * 10)), cifra(red(v / 10)), cifra(red(v * 100))]), e: `Hay ${da + db} ${da + db === 1 ? 'cifra' : 'cifras'} detrás de la coma entre los dos números. El resultado también: ${A}.`, hint: 'Cuenta cuántas cifras hay detrás de la coma en los dos números juntos.' };
+      return { t: 'mc', q: `Si ${a} × ${b} = ${r}, ¿cuánto es ${X} × ${Y}?`, a: A, o: otras(A, [cifra(red(v * 10)), cifra(red(v / 10)), cifra(red(v * 100))]), e: `Hay ${da + db} ${da + db === 1 ? 'cifra' : 'cifras'} detrás de la coma entre los dos números. El resultado lleva las mismas: ${A}${(A.split(',')[1] || '').length < da + db ? ', porque los ceros del final se quitan' : ''}.`, hint: 'Cuenta cuántas cifras hay detrás de la coma en los dos números juntos.' };
     }
     const d = rand(1, 2), n = Number(String(sinCeros(d + 1))), a = n / 10 ** d, b = rand(2, 9), r = red(a * b);
     return { t: 'num', q: '¿Cuánto es?', show: `${cifra(a)} × ${b}`, col: [cifra(a, d), b], op: '×', a: r, res: r.toFixed(d).replace('.', ','), paper: true, e: `${n} × ${b} = ${n * b}. Con ${d} ${d === 1 ? 'cifra' : 'cifras'} detrás de la coma: ${cifra(r)}.` };

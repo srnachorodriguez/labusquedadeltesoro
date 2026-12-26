@@ -10,12 +10,12 @@
   "color": "#c2527c",
   "web": "jugar3",
   "apk": "la-busqueda-del-tesoro-3.apk",
-  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/tercero-1.1.0/la-busqueda-del-tesoro-3.apk",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/tercero-1.1.1/la-busqueda-del-tesoro-3.apk",
   "cache": "tesoro3-",
   "vozPropia": true,
   "version": {
-    "codigo": 1,
-    "nombre": "1.1.0"
+    "codigo": 2,
+    "nombre": "1.1.1"
   },
   "pagina": {
     "archivo": "tercero.html",

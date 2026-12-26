@@ -1002,7 +1002,7 @@
      "a": "gusto",
      "o": [
       "olfato",
-      "tacto"
+      "vista"
      ],
      "e": "La lengua es el órgano del gusto: con ella notamos lo dulce, lo salado, lo ácido y lo amargo."
     },
@@ -1039,7 +1039,7 @@
      "e": "Las articulaciones son las uniones entre huesos, como el codo o la rodilla, y nos dejan doblar el cuerpo."
     },
     {
-     "q": "¿Qué tiran de los huesos para moverlos?",
+     "q": "¿Qué tira de los huesos para moverlos?",
      "a": "los músculos",
      "o": [
       "los nervios",
@@ -1110,7 +1110,7 @@
      "a": "5",
      "o": [
       "3",
-      "7"
+      "10"
      ],
      "e": "Hay 5 reinos: animales, plantas, hongos, protoctistas (como las algas) y bacterias."
     },
@@ -1597,7 +1597,7 @@
       "sexual",
       "vivípara"
      ],
-     "e": "En la reproducción asexual basta un solo progenitor, como cuando una estrella de mar regenera un brazo."
+     "e": "En la reproducción asexual basta un solo progenitor: de un brazo suelto de algunas estrellas de mar puede salir otra estrella."
     },
     {
      "t": "tf",
@@ -2087,7 +2087,7 @@
       "Sierra Nevada",
       "Picos de Europa"
      ],
-     "e": "Doñana es un parque nacional entre Huelva, Sevilla y Cádiz, famoso por sus marismas y sus aves."
+     "e": "Doñana es un parque nacional famoso por sus marismas y sus aves."
     },
     {
      "q": "¿Qué parque natural está en Jaén?",
@@ -2324,7 +2324,7 @@
    "items": [
     {
      "t": "order",
-     "q": "Ordena el ciclo del agua",
+     "q": "Ordena el ciclo del agua, empezando por la evaporación",
      "a": [
       "evaporación",
       "condensación",
@@ -2902,7 +2902,7 @@
      "a": "con un imán",
      "o": [
       "evaporando",
-      "con agua"
+      "con una lupa"
      ],
      "e": "El imán atrae el hierro de los clavos y no la arena, así que los separa."
     },

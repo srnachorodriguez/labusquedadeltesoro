@@ -138,7 +138,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las estaciones",
+     "q": "Ordena las estaciones, empezando por la primavera",
      "a": [
       "primavera",
       "verano",
@@ -364,7 +364,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las fases",
+     "q": "Ordena las fases de la Luna, empezando por la nueva",
      "a": [
       "nueva",
       "creciente",
@@ -986,7 +986,7 @@
      "q": "Ordena de más pequeño a más grande",
      "a": [
       "Úbeda",
-      "Jaén provincia",
+      "la provincia de Jaén",
       "Andalucía",
       "España"
      ],
@@ -1447,7 +1447,7 @@
      "t": "tf",
      "q": "Todas las provincias andaluzas tienen costa.",
      "a": false,
-     "e": "Córdoba y Jaén están en el interior, y Sevilla casi no toca el mar."
+     "e": "Córdoba, Jaén y Sevilla no tienen costa. Las otras cinco, sí."
     }
    ]
   },
@@ -1890,7 +1890,7 @@
     },
     {
      "t": "tf",
-     "q": "Andalucía tiene costa en dos mares distintos.",
+     "q": "Andalucía tiene costa en un mar y en un océano.",
      "a": true,
      "e": "El mar Mediterráneo y el océano Atlántico."
     }
@@ -2019,7 +2019,7 @@
       "Huelva",
       "Almería"
      ],
-     "e": "Jaén está en el interior, igual que Córdoba."
+     "e": "Jaén está en el interior, igual que Córdoba y Sevilla."
     },
     {
      "q": "¿De qué color es la bandera de Andalucía?",

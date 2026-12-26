@@ -28,6 +28,7 @@ function shipMarkup() {
     <image href="${esc(shipImg())}" x="${-w / 2}" y="${-hgt + w * .06}" width="${w}" height="${hgt}"/></g>`;
 }
 
+let despeja = {};
 let labels = [], movido = {}; // movido: lo que fitLabels ha corrido cada cartel
 let svgEl, shipEl, shipPos = null, sailing = false, wakeG, layout, onOpenCb, roObs, lastKind;
 
@@ -39,7 +40,12 @@ function pickLayout(box) {
 const place = id => layout.islands[id];
 const center = () => place(TREASURE) || { x: layout.w / 2, y: layout.h / 2, s: 1 };
 
+// Donde se posa el transporte en cada lugar. «despeja» es lo que hay que correrlo para que no quede debajo de las barras
 function anchor(id) {
+  const a = muelle(id), d = despeja[id];
+  return d ? { x: a.x + d[0], y: a.y + d[1] } : a;
+}
+function muelle(id) {
   const p = place(id) || center();
   // dock: 'cartel' → se posa justo encima de su cartel, también cuando fitLabels lo ha corrido para que quepa
   if (p.dock === 'cartel') { const l = labelPos(p), m = movido[id] || [0, 0]; return { x: l.x + m[0], y: l.y + m[1] - LOCAL.label.h / 2 * (layout.labelScale || 1) - 4 }; }
@@ -204,7 +210,7 @@ export function renderMap(container, onOpen) {
   const { w: W, h: H } = layout;
   const ids = [TREASURE, ...C.islands.map(i => i.id)].filter(place);
   const sc = W / 1200;
-  labels = []; movido = {};
+  labels = []; movido = {}; despeja = {};
   const isles = ids.map(islandGroup).join('');
   const debug = /[?&]mapa\b/.test(location.search);
   const dbg = debug ? ids.map(id => { const a = anchor(id); return `<g opacity=".55" transform="translate(${a.x} ${a.y})">${shipMarkup()}</g><circle cx="${a.x}" cy="${a.y}" r="10" fill="red"/>`; }).join('') : '';
@@ -229,6 +235,7 @@ export function renderMap(container, onOpen) {
   svgEl = container.querySelector('svg');
   svgEl.style.setProperty('--W', `${W}px`);
   shipEl = svgEl.querySelector('#ship');
+  new Image().src = shipImg(-1); // que esté lista al girar
   wakeG = svgEl.querySelector('#wake');
   if (!place(save.ship)) save.ship = TREASURE;
   shipPos = anchor(save.ship);
@@ -266,13 +273,28 @@ function fitLabels() {
     movido[g.dataset.id] = [dx / m.a, dy / m.d];
     if (dx || dy) g.setAttribute('transform', `translate(${dx / m.a} ${dy / m.d}) ${g.dataset.tf}`);
   });
-  if (!sailing && place(save.ship)?.dock === 'cartel') { shipPos = anchor(save.ship); placeShip(shipPos.x, shipPos.y, shipDir(save.ship)); }
+  if (sailing) return;
+  // El transporte tampoco se queda debajo de las barras
+  const w = layout.shipWidth || 200, hgt = w * (C.manifest.map.shipRatio || 1);
+  despeja = {};
+  for (const id of Object.keys(layout.islands)) {
+    const a = muelle(id), X = x => x * m.a + m.e, Y = y => y * m.d + m.f;
+    const r = { left: X(a.x - w / 2), right: X(a.x + w / 2), top: Y(a.y - hgt + w * .06), bottom: Y(a.y + w * .06) };
+    const tapa = [...document.querySelectorAll('.hello,.gearbtn,.hud-bot > *')].map(e => e.getBoundingClientRect())
+      .filter(b => Math.min(b.right, r.right) - Math.max(b.left, r.left) > 4 && Math.min(b.bottom, r.bottom) - Math.max(b.top, r.top) > 4);
+    let dy = 0;
+    for (const b of tapa) dy = b.top < innerHeight / 2 ? Math.max(dy, b.bottom + 4 - r.top) : Math.min(dy, b.top - 4 - r.bottom);
+    if (dy) despeja[id] = [0, dy / m.d];
+  }
+  shipPos = anchor(save.ship); placeShip(shipPos.x, shipPos.y, shipDir(save.ship));
 }
 
 const shipScale = () => (layout.shipWidth || 200) / 130;
 function shipDir(id) { const p = place(id) || center(); if (p.dock === 'cartel') return 1; return anchor(id).x >= p.x ? -1 : 1; }
 function placeShip(x, y, dir) {
   shipEl.setAttribute('transform', `translate(${x} ${y}) scale(${dir} 1)`);
+  const im = shipEl.querySelector('image'), src = shipImg(dir);
+  if (im && im.getAttribute('href') !== src) im.setAttribute('href', src);
 }
 
 function wake(x, y) {

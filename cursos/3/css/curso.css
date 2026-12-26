@@ -26,4 +26,3 @@
 }
 /* Los nombres de los lugares son largos: caben en dos líneas en el móvil */
 [data-curso="3"] .ihead h1{font-size:clamp(21px,5.6vw,32px)}
-[data-curso="3"] .tstars .bigstars{font-size:clamp(40px,12vw,64px);white-space:nowrap}

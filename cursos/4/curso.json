@@ -10,11 +10,11 @@
   "color": "#2b2f7a",
   "web": "jugar4",
   "apk": "la-busqueda-del-tesoro-4.apk",
-  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/cuarto-1.1.0/la-busqueda-del-tesoro-4.apk",
+  "apkUrl": "https://github.com/srnachorodriguez/labusquedadeltesoro/releases/download/cuarto-1.1.1/la-busqueda-del-tesoro-4.apk",
   "cache": "tesoro4-",
   "version": {
-    "codigo": 6,
-    "nombre": "1.1.0"
+    "codigo": 7,
+    "nombre": "1.1.1"
   },
   "pagina": {
     "archivo": "cuarto.html",

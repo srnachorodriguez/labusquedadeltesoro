@@ -3261,7 +3261,7 @@
        [
         "hojas secas",
         "castañas",
-        "vuelta al cole"
+        "noviembre"
        ]
       ]
      ],
@@ -3295,12 +3295,9 @@
      "e": "En primavera florece el campo."
     },
     {
-     "q": "¿En qué estación empieza el cole?",
-     "a": "al final del verano",
-     "o": [
-      "en primavera",
-      "en Navidad"
-     ],
+     "t": "tf",
+     "q": "El cole empieza en septiembre.",
+     "a": true,
      "e": "El cole empieza en septiembre."
     },
     {

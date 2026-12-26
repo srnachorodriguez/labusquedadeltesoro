@@ -16,7 +16,7 @@ const enEuros = n => (n === 1 ? 'un euro' : `${words(n)} euros`);
 export function trozos(texto, nombres = {}) {
   const t = String(texto).replace(/\d\d:\d\d( →)?/g, ' ').replace(/___|→/g, ' ').replace(DIBUJO, x => (nombres[x] ? `«${nombres[x]}»` : ' '));
   return (t.match(/\d+ €|\d+|[+−=<>]|[^\d+−=<>.,:;…()«»\n]+/g) || [])
-    .map(x => (/€$/.test(x) ? enEuros(parseInt(x)) : /^\d/.test(x) ? words(Number(x)) : SIGNOS[x] || x.trim()))
+    .map(x => (/€$/.test(x) ? enEuros(parseInt(x)) : /^\d/.test(x) ? words(Number(x)) : Object.prototype.hasOwnProperty.call(SIGNOS, x) ? SIGNOS[x] : x.trim()))   // «constructor» (5º) también existe en todo objeto
     .filter(tieneLetras).map(x => [x, 'es']);
 }
 /** Los signos, con palabras: la voz los lee mejor así. */

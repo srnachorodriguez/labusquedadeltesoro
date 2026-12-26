@@ -258,7 +258,7 @@
           "wide": true
         },
         {
-          "q": "Repite 3 veces: «salta 2». ¿Cuántos saltos das?",
+          "q": "Repite 3 veces: «da 2 saltos». ¿Cuántos saltos das?",
           "a": "6",
           "o": [
             "5",

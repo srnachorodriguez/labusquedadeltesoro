@@ -1272,7 +1272,7 @@
      "a": "cocina",
      "o": [
       "cozina",
-      "coquina"
+      "cosina"
      ],
      "e": "Con i se escribe ci: cocina."
     },
@@ -2216,7 +2216,7 @@
      "q": "¿Cuál es el diminutivo de «pez»?",
      "a": "pececito",
      "o": [
-      "pezón",
+      "pezote",
       "pecera"
      ],
      "e": "Pez cambia la z por c: pececito.",
@@ -2487,7 +2487,7 @@
     {
      "t": "fill",
      "q": "¿Qué falta?",
-     "show": "Colgamos la ropa del ___ropa.",
+     "show": "Dejo el abrigo en el ___ropa.",
      "a": "guarda",
      "o": [
       "lava",
@@ -2881,12 +2881,12 @@
     },
     {
      "q": "¿Cuál está bien escrita?",
-     "a": "Necesito: agua, luz y tierra.",
+     "a": "Necesito tres cosas: agua, luz y tierra.",
      "o": [
-      "Necesito agua: luz: y tierra.",
-      "Necesito, agua luz y tierra:"
+      "Necesito tres cosas agua: luz: y tierra.",
+      "Necesito: tres cosas, agua luz y tierra."
      ],
-     "e": "Dos puntos antes de la lista y comas dentro.",
+     "e": "Dos puntos para anunciar la lista y comas dentro.",
      "pic": "🌱",
      "wide": true
     },
@@ -5510,7 +5510,7 @@
      "a": "alrededor",
      "o": [
       "alrrededor",
-      "al rededor"
+      "arrededor"
      ],
      "e": "Detrás de l, una sola r."
     },
@@ -6092,7 +6092,7 @@
      "a": "malagueña",
      "o": [
       "malagana",
-      "malaguesa"
+      "malagosa"
      ],
      "e": "Málaga, malagueño o malagueña."
     },
@@ -6101,7 +6101,7 @@
      "a": "gaditano",
      "o": [
       "cadizano",
-      "cadiceño"
+      "cadizés"
      ],
      "e": "Viene de Gades, su nombre antiguo.",
      "pic": "🌊"
@@ -6119,8 +6119,8 @@
      "q": "¿Cómo se llama quien es de Jaén?",
      "a": "jiennense",
      "o": [
-      "jaenés",
-      "jaenero"
+      "jaenino",
+      "jaenote"
      ],
      "e": "Jaén, jiennense."
     },

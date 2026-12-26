@@ -1,7 +1,7 @@
 {
   "info": "Índice del contenido de 3º (El tesoro silvestre): lugares, mapa del bosque, compañeros y personajes.",
-  "appVersion": "1.1.0",
-  "contentVersion": "2026.12.1",
+  "appVersion": "1.1.1",
+  "contentVersion": "2026.12.26",
   "mascots": "content/mascots.json",
   "avatar": "content/avatar.json",
   "treasure": "content/treasure.json",

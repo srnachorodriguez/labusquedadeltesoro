@@ -53,7 +53,8 @@
     "kind": "ficha",
     "title": "Unidades de millar",
     "emoji": "📘",
-    "text": "10 unidades forman 1 decena. 10 decenas forman 1 centena.\n10 centenas forman 1 unidad de millar (UM): 1000.\nEl número 4.586 tiene 4 UM, 5 centenas, 8 decenas y 6 unidades.\n4.586 = 4000 + 500 + 80 + 6."
+    "text": "10 unidades forman 1 decena. 10 decenas forman 1 centena.\n10 centenas forman 1 unidad de millar (UM): 1000.\nEl número 4586 tiene 4 UM, 5 centenas, 8 decenas y 6 unidades.\n4586 = 4000 + 500 + 80 + 6.",
+    "voz": "10 unidades forman 1 decena. 10 decenas forman 1 centena.\n10 centenas forman 1 unidad de millar (UM): 1000.\nEl número 4.586 tiene 4 UM, 5 centenas, 8 decenas y 6 unidades.\n4.586 = 4000 + 500 + 80 + 6."
    },
    "gen": [
     {
@@ -79,7 +80,8 @@
     "kind": "ficha",
     "title": "Cómo se leen",
     "emoji": "📘",
-    "text": "Se lee primero el millar y luego el resto: 3.250 se lee «tres mil doscientos cincuenta».\nEl 1000 se lee «mil», no «un mil».\nEl 2.007 se lee «dos mil siete»: el cero no se lee."
+    "text": "Se lee primero el millar y luego el resto: 3250 se lee «tres mil doscientos cincuenta».\nEl 1000 se lee «mil», no «un mil».\nEl 2007 se lee «dos mil siete»: el cero no se lee.",
+    "voz": "Se lee primero el millar y luego el resto: 3.250 se lee «tres mil doscientos cincuenta».\nEl 1000 se lee «mil», no «un mil».\nEl 2.007 se lee «dos mil siete»: el cero no se lee."
    },
    "gen": [
     {
@@ -141,7 +143,7 @@
     },
     {
      "q": "¿Cuántos miles hay en un millón?",
-     "a": "1 000",
+     "a": "1000",
      "o": [
       "100",
       "10"
@@ -215,7 +217,8 @@
     "kind": "ficha",
     "title": "Sumar y restar son operaciones contrarias",
     "emoji": "📘",
-    "text": "Si 2.500 + ? = 4.000, el número que falta es 4.000 − 2.500 = 1.500.\nPara comprobar una suma, resta uno de los sumandos al resultado.\nPara comprobar una resta, suma el resultado y lo que restaste."
+    "text": "Si 2500 + ? = 4000, el número que falta es 4000 − 2500 = 1500.\nPara comprobar una suma, resta uno de los sumandos al resultado.\nPara comprobar una resta, suma el resultado y lo que restaste.",
+    "voz": "Si 2.500 + ? = 4.000, el número que falta es 4.000 − 2.500 = 1.500.\nPara comprobar una suma, resta uno de los sumandos al resultado.\nPara comprobar una resta, suma el resultado y lo que restaste."
    },
    "gen": [
     {
@@ -566,7 +569,8 @@
     "kind": "ficha",
     "title": "Mayor y menor",
     "emoji": "📘",
-    "text": "Para comparar dos números, mira primero las unidades de millar; si son iguales, las centenas, y así sigues.\n5.120 > 4.980 porque 5 UM es más que 4 UM.\nEl signo < o > apunta siempre al número más pequeño."
+    "text": "Para comparar dos números, mira primero las unidades de millar; si son iguales, las centenas, y así sigues.\n5120 > 4980 porque 5 UM es más que 4 UM.\nEl signo < o > apunta siempre al número más pequeño.",
+    "voz": "Para comparar dos números, mira primero las unidades de millar; si son iguales, las centenas, y así sigues.\n5.120 > 4.980 porque 5 UM es más que 4 UM.\nEl signo < o > apunta siempre al número más pequeño."
    },
    "gen": [
     {
@@ -607,7 +611,8 @@
     "kind": "ficha",
     "title": "Redondear",
     "emoji": "📘",
-    "text": "Redondear es cambiar un número por otro «redondo» que esté cerca.\n4.380 redondeado a la centena es 4.400, porque está más cerca de 4.400 que de 4.300.\nSi la cifra que miras es 5 o más, se redondea hacia arriba."
+    "text": "Redondear es cambiar un número por otro «redondo» que esté cerca.\n4380 redondeado a la centena es 4400, porque está más cerca de 4400 que de 4300.\nSi la cifra que miras es 5 o más, se redondea hacia arriba.",
+    "voz": "Redondear es cambiar un número por otro «redondo» que esté cerca.\n4.380 redondeado a la centena es 4.400, porque está más cerca de 4.400 que de 4.300.\nSi la cifra que miras es 5 o más, se redondea hacia arriba."
    },
    "gen": [
     {
@@ -624,13 +629,13 @@
    ],
    "items": [
     {
-     "q": "Una nave recorre 2.890 km. ¿Cuántos km son, aproximadamente?",
-     "a": "Unos 3.000",
+     "q": "Una nave recorre 2890 km. ¿Cuántos km son, aproximadamente?",
+     "a": "Unos 3000",
      "o": [
-      "Unos 2.000",
-      "Unos 4.000"
+      "Unos 2000",
+      "Unos 4000"
      ],
-     "e": "2.890 está más cerca de 3.000."
+     "e": "2890 está más cerca de 3000."
     },
     {
      "q": "Para estimar 498 + 302, redondeo a la centena y sumo…",
@@ -708,7 +713,8 @@
     "kind": "ficha",
     "title": "Trucos",
     "emoji": "📘",
-    "text": "Para sumar 99, suma 100 y quita 1.\nPara sumar 1.000, solo cambia la cifra de los millares: 3.450 + 1.000 = 4.450.\nPara multiplicar por 10, 100 o 1000 añade uno, dos o tres ceros."
+    "text": "Para sumar 99, suma 100 y quita 1.\nPara sumar 1000, solo cambia la cifra de los millares: 3450 + 1000 = 4450.\nPara multiplicar por 10, 100 o 1000 añade uno, dos o tres ceros.",
+    "voz": "Para sumar 99, suma 100 y quita 1.\nPara sumar 1.000, solo cambia la cifra de los millares: 3.450 + 1.000 = 4.450.\nPara multiplicar por 10, 100 o 1000 añade uno, dos o tres ceros."
    },
    "gen": [
     {
@@ -729,24 +735,24 @@
    "items": [
     {
      "t": "num",
-     "q": "¿Cuánto es 3.450 + 1.000?",
+     "q": "¿Cuánto es 3450 + 1000?",
      "a": 4450,
-     "e": "Solo cambia la cifra de los millares: 4.450.",
+     "e": "Solo cambia la cifra de los millares: 4450.",
      "show": "3450 + 1000"
     },
     {
      "t": "num",
-     "q": "¿Cuánto es 2.600 + 400?",
+     "q": "¿Cuánto es 2600 + 400?",
      "a": 3000,
-     "e": "600 + 400 = 1.000, así que 2.600 + 400 = 3.000.",
+     "e": "600 + 400 = 1000, así que 2600 + 400 = 3000.",
      "show": "2600 + 400"
     },
     {
      "t": "num",
-     "q": "¿Cuánto es 5.000 − 1?",
+     "q": "¿Cuánto es 5000 − 1?",
      "a": 4999,
      "show": "5000 − 1",
-     "e": "Si a 5.000 le quitas 1, retrocedes una unidad: 4.999."
+     "e": "Si a 5000 le quitas 1, retrocedes una unidad: 4999."
     },
     {
      "t": "num",
@@ -2379,9 +2385,9 @@
      "a": "2 m",
      "o": [
       "150 cm",
-      "1.500 mm"
+      "1500 mm"
      ],
-     "e": "2 m = 200 cm, que es más que 150 cm (1.500 mm)."
+     "e": "2 m = 200 cm, que es más que 150 cm (1500 mm)."
     }
    ],
    "piece": "calculadora-robot",
@@ -2431,7 +2437,7 @@
      "t": "num",
      "q": "¿Cuántos gramos son medio kilo?",
      "a": 500,
-     "e": "Un kilo son 1.000 gramos, así que medio kilo son 500 gramos."
+     "e": "Un kilo son 1000 gramos, así que medio kilo son 500 gramos."
     },
     {
      "t": "num",

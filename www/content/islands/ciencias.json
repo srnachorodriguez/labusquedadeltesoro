@@ -1606,7 +1606,7 @@
           "e": "El corazón bombea la sangre por todo el cuerpo."
         },
         {
-          "q": "¿Con qué órgano respiramos?",
+          "q": "¿Qué órganos usamos para respirar?",
           "a": "los pulmones",
           "o": [
             "el corazón",
@@ -2478,7 +2478,7 @@
           "e": "La nube está hecha de gotitas de agua: es inerte."
         },
         {
-          "q": "¿Qué es un ser vivo de estos?",
+          "q": "¿Cuál de estos es un ser vivo?",
           "a": "Una persona",
           "o": [
             "Una mochila",
@@ -3011,44 +3011,44 @@
         },
         {
           "q": "La jirafa es…",
-          "a": "herbívoro",
+          "a": "herbívora",
           "o": [
-            "carnívoro",
-            "omnívoro"
+            "carnívora",
+            "omnívora"
           ],
           "fixed": [
-            "herbívoro",
-            "carnívoro",
-            "omnívoro"
+            "herbívora",
+            "carnívora",
+            "omnívora"
           ],
           "pic": "🦒",
           "e": "La jirafa come hojas de los árboles altos."
         },
         {
           "q": "Las personas somos…",
-          "a": "omnívoro",
+          "a": "omnívoros",
           "o": [
-            "herbívoro",
-            "carnívoro"
+            "herbívoros",
+            "carnívoros"
           ],
           "fixed": [
-            "herbívoro",
-            "carnívoro",
-            "omnívoro"
+            "herbívoros",
+            "carnívoros",
+            "omnívoros"
           ],
           "e": "Comemos verduras, frutas, carne, pescado… ¡de todo!"
         },
         {
           "q": "El águila es…",
-          "a": "carnívoro",
+          "a": "carnívora",
           "o": [
-            "herbívoro",
-            "omnívoro"
+            "herbívora",
+            "omnívora"
           ],
           "fixed": [
-            "herbívoro",
-            "carnívoro",
-            "omnívoro"
+            "herbívora",
+            "carnívora",
+            "omnívora"
           ],
           "pic": "🦅",
           "e": "El águila caza conejos y otros animales pequeños."
@@ -4313,11 +4313,11 @@
               "líquido"
             ],
             [
-              "vaho",
+              "vapor de agua",
               "gaseoso"
             ]
           ],
-          "e": "Nieve sólida, lluvia líquida y vaho gaseoso."
+          "e": "Nieve sólida, lluvia líquida y vapor gaseoso."
         },
         {
           "q": "¿Qué río pasa por Sevilla y Córdoba?",
@@ -5312,7 +5312,7 @@
           "q": "¿Cómo separas clavos de hierro y arena?",
           "a": "con un imán",
           "o": [
-            "con agua",
+            "con una lupa",
             "con un abanico"
           ],
           "e": "El imán atrae el hierro.",

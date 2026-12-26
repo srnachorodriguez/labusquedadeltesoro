@@ -232,7 +232,7 @@ Para añadir una **isla nueva**: crea `content/islands/nueva.json` (mismo format
 | `mc` (por defecto) | `q`, `a`, `o` (distractores), `pic` (emoji), `show` (texto grande), `wide`, `fixed` (orden fijo de opciones) | `{"q":"¿Qué palabra es un verbo?","a":"saltar","o":["sapo","verde"]}` |
 | `fill` | como `mc`, con `show` que contiene `___` | `{"t":"fill","q":"¿m o n?","show":"ca___pana","a":"m","o":["n"]}` |
 | `tf` | `q`, `a`: `true`/`false` | `{"t":"tf","q":"La ballena es un pez.","a":false}` |
-| `order` | `q`, `a` (piezas en orden), `sep` (`""` sílabas, `" "` palabras), `x` (piezas trampa) | `{"t":"order","q":"Ordena","a":["plá","ta","no"]}` |
+| `order` | `q`, `a` (piezas en orden), `sep` (`""` sílabas, `" "` palabras), `x` (piezas trampa), `alt` (otros órdenes también correctos) | `{"t":"order","q":"Ordena","a":["plá","ta","no"]}` |
 | `match` | `q`, `p` (parejas), `enSide: "L"` para pronunciar en inglés la columna izquierda | `{"t":"match","q":"Une","p":[["dog","perro"],["cat","gato"]]}` |
 | `num` | `q`, `a` (número) | `{"t":"num","q":"¿Cuántas patas tiene una araña?","a":8}` |
 | `clock` / `coins` | los crean los generadores `clock` y `coins` | |

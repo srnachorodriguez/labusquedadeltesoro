@@ -744,3 +744,57 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
 .frase .trozo.ok{border-color:var(--ok);background:#d8f5e3;color:#14532d;opacity:1}
 .frase .trozo.ko{border-color:var(--bad);background:#ffe1d6;color:#7a1f0c;opacity:1}
 .frase .trozo.out{opacity:.35}
+
+/* ---------- Pantallas pequeñas ---------- */
+/* Contar dibujos: con muchos, más pequeños y en filas de cinco, para que se vean todos */
+.pic.muchos{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;font-size:clamp(38px,11vw,56px);max-width:calc(5 * 1.45em + 24px)}
+.pic.muchos span{flex:0 0 auto;width:1.35em;text-align:center}
+/* Una palabra muy larga en un botón, un poco más pequeña para que quepa */
+@media(max-width:400px){.op.larga{font-size:19px;padding-inline:12px}.match button.larga{font-size:14.5px;padding-inline:4px;letter-spacing:-.2px}}
+.mezcla .op.dib{display:grid;place-items:center}.mezcla .op.dib svg{height:70px;width:70px}
+/* Cuentas con muchas cifras: las casillas se estrechan para caber */
+@media(max-width:480px){
+  .colsum{--c:min(54px,calc((100vw - 118px)/(var(--n) + 1.6) - 6px))}
+  .colsum.tall{--c:min(42px,calc((100vw - 118px)/(var(--n) + 1.6) - 6px));gap:3px 6px}
+}
+/* Tutorial */
+.tstars .bigstars{flex-wrap:nowrap}
+@media(max-width:480px){
+  .tuto{padding-top:58px;gap:10px!important}
+  .tart{height:clamp(140px,25vh,200px)}
+  .tpath{gap:10px;padding-right:14px}.tpath .here-tag{font-size:13px;padding:2px 8px}.tpath .lv{width:66px;height:66px;min-width:0;min-height:0}
+  .tstars{gap:14px}.tstars .bigstars{font-size:46px}
+  .tsay .tmini{width:54px;height:54px}
+  .tsay .bubble{font-size:18px}
+  .tsay .spk{width:48px;height:48px;min-width:48px;min-height:48px}
+  .tuto .erow{flex-wrap:nowrap}
+  .tuto .erow button{padding-inline:14px;font-size:19px}
+}
+/* Títulos largos junto al contador de estrellas */
+@media(max-width:480px){.ihead{gap:8px}.ihead h1{font-size:clamp(20px,5.8vw,26px);min-width:0;overflow-wrap:anywhere}}
+/* Mapa con el móvil tumbado: barras finas, para que se vean los edificios */
+@media(orientation:landscape) and (max-height:480px){
+  .hud-top{padding-top:calc(6px + var(--safe-t));padding-bottom:8px;justify-content:space-between}
+  .hud-top .hello{flex:0 1 auto;padding:4px 12px 4px 5px;gap:9px;border-radius:16px}
+  .hello button.av{width:42px;height:42px;border-width:3px}
+  .hinfo{display:flex;align-items:center;gap:10px}
+  .hinfo b{font-size:17px}
+  .chips{flex-wrap:nowrap;gap:6px}
+  .chip{min-height:30px;font-size:16px;padding:1px 10px 1px 4px}
+  .chip .ic{width:22px;height:22px}
+  .hud-bot{padding-top:8px;padding-bottom:calc(6px + var(--safe-b));justify-content:space-between}
+  .hud-top .gearbtn,.hud-bot .round{width:46px;height:46px;min-width:46px;min-height:46px}
+  .conq{flex:0 1 300px;padding:4px 12px 4px 7px;font-size:16px;border-radius:16px}
+  .conq .lbl2{display:none}
+  .conq .ic{width:26px;height:26px}
+  /* Tutorial: el dibujo a un lado y el texto al otro */
+  .modal .card.tuto{max-width:680px;grid-template-columns:240px 1fr;padding-top:56px;gap:10px 18px!important}
+  .tuto .tart{grid-row:span 3;height:100%;min-height:170px}
+  .tuto .tpath{gap:8px;padding-right:14px}.tuto .tpath .here-tag{font-size:12px;padding:2px 7px}.tuto .tpath .lv{width:58px;height:58px;min-width:0;min-height:0;font-size:28px}
+  .tuto .tq .opts{gap:8px}.tuto .tq .opts .op{min-width:56px}.tuto .tqq{font-size:20px}
+  .tuto .tstars{gap:10px}.tuto .tstars .bigstars{font-size:34px;letter-spacing:0}.tuto .tstars .lv{width:62px;height:62px;min-width:0;min-height:0}
+  .tuto .ttreasure .big{width:100px;height:100px}
+  .tuto .tsay .bubble{font-size:18px}
+  .tuto .tmascot .mascot img{height:140px}
+}
+@media(max-width:340px){.tstars{gap:8px}.tstars .bigstars{font-size:38px}.tstars .lv{width:62px;height:62px;min-width:0;min-height:0}.tuto .steps span{width:32px}.tpath{gap:6px}.tpath .lv{width:58px;height:58px}}
