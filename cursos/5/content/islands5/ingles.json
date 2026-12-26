@@ -521,7 +521,7 @@
       "El viernes no hay clase."
      ],
      "wide": true,
-     "e": "«The science fair is on Friday» significa «La feria de ciencias es el viernes.»."
+     "e": "«The science fair is on Friday» significa «La feria de ciencias es el viernes»."
     },
     {
      "q": "Lee: «Haru has Maths at nine, History at ten and drama club at four.» What does Haru do at four?",
@@ -696,7 +696,7 @@
       "A veces como dulces por el día."
      ],
      "wide": true,
-     "e": "«I never eat sweets at night» significa «Nunca como dulces por la noche.»."
+     "e": "«I never eat sweets at night» significa «Nunca como dulces por la noche»."
     },
     {
      "q": "¿Qué significa «She plays tennis twice a week»?",
@@ -707,7 +707,7 @@
       "Juega al tenis una vez al mes."
      ],
      "wide": true,
-     "e": "«She plays tennis twice a week» significa «Juega al tenis dos veces a la semana.»."
+     "e": "«She plays tennis twice a week» significa «Juega al tenis dos veces a la semana»."
     },
     {
      "q": "Elige la respuesta",
@@ -881,7 +881,7 @@
       "Durmió ayer."
      ],
      "wide": true,
-     "e": "«He is sleeping now» significa «Está durmiendo ahora.»."
+     "e": "«He is sleeping now» significa «Está durmiendo ahora»."
     },
     {
      "q": "¿Qué significa «We always drink water»?",
@@ -892,7 +892,7 @@
       "Nunca bebemos agua."
      ],
      "wide": true,
-     "e": "«We always drink water» significa «Siempre bebemos agua.»."
+     "e": "«We always drink water» significa «Siempre bebemos agua»."
     },
     {
      "q": "Elige la respuesta",
@@ -1538,7 +1538,7 @@
       "Tengo tos."
      ],
      "wide": true,
-     "e": "«My knee hurts» significa «Me duele la rodilla.»."
+     "e": "«My knee hurts» significa «Me duele la rodilla»."
     },
     {
      "q": "¿Qué significa «She has got a stomach ache»?",
@@ -1549,7 +1549,7 @@
       "Tiene fiebre."
      ],
      "wide": true,
-     "e": "«She has got a stomach ache» significa «Le duele la tripa.»."
+     "e": "«She has got a stomach ache» significa «Le duele la tripa»."
     },
     {
      "q": "Escucha y elige",
@@ -1795,7 +1795,7 @@
       "Este mapa es igual que ese."
      ],
      "wide": true,
-     "e": "«This map is older than that one» significa «Este mapa es más antiguo que ese.»."
+     "e": "«This map is older than that one» significa «Este mapa es más antiguo que ese»."
     },
     {
      "t": "tf",
@@ -2160,7 +2160,7 @@
       "Busca a sus amigos."
      ],
      "wide": true,
-     "e": "«She wakes up her friends» significa «Despierta a sus amigos.»."
+     "e": "«She wakes up her friends» significa «Despierta a sus amigos»."
     },
     {
      "t": "order",
@@ -2416,7 +2416,7 @@
       "Es una pirata de verdad."
      ],
      "wide": true,
-     "e": "«She is wearing a pirate costume» significa «Lleva un disfraz de pirata.»."
+     "e": "«She is wearing a pirate costume» significa «Lleva un disfraz de pirata»."
     },
     {
      "t": "fill",
@@ -2524,7 +2524,7 @@
      "show": "Are there ___ eggs?",
      "a": "any",
      "o": [
-      "some an",
+      "an",
       "a"
      ],
      "e": "Pregunta: any.",
@@ -2642,7 +2642,7 @@
       "Hay una zanahoria en la mesa."
      ],
      "wide": true,
-     "e": "«There are some carrots in the bag» significa «Hay unas zanahorias en la bolsa.»."
+     "e": "«There are some carrots in the bag» significa «Hay unas zanahorias en la bolsa»."
     },
     {
      "q": "Escucha y elige",
@@ -3034,7 +3034,7 @@
       "Había una torre."
      ],
      "wide": true,
-     "e": "«There were two old towers» significa «Había dos torres antiguas.»."
+     "e": "«There were two old towers» significa «Había dos torres antiguas»."
     },
     {
      "q": "Escucha y elige",
@@ -3610,7 +3610,7 @@
       "Tu idea es peor."
      ],
      "wide": true,
-     "e": "«Your idea is better than mine» significa «Tu idea es mejor que la mía.»."
+     "e": "«Your idea is better than mine» significa «Tu idea es mejor que la mía»."
     },
     {
      "q": "Escucha y elige",
@@ -3750,7 +3750,7 @@
       "Es un texto corto."
      ],
      "wide": true,
-     "e": "«It is the same text» significa «Es el mismo texto.»."
+     "e": "«It is the same text» significa «Es el mismo texto»."
     },
     {
      "t": "order",
@@ -3919,7 +3919,7 @@
       "Esta noche veré una película."
      ],
      "wide": true,
-     "e": "«I watched a film last night» significa «Anoche vi una película.»."
+     "e": "«I watched a film last night» significa «Anoche vi una película»."
     },
     {
      "q": "¿Qué significa «He cleaned his boots»?",
@@ -3930,7 +3930,7 @@
       "Perdió sus botas."
      ],
      "wide": true,
-     "e": "«He cleaned his boots» significa «Limpió sus botas.»."
+     "e": "«He cleaned his boots» significa «Limpió sus botas»."
     },
     {
      "q": "Escucha y elige",
@@ -4070,7 +4070,7 @@
      "a": "ate",
      "o": [
       "eated",
-      "eat did"
+      "eating"
      ],
      "e": "Eat, ate.",
      "sayAfter": "We ate ice cream.",
@@ -4083,7 +4083,7 @@
      "a": "took",
      "o": [
       "taked",
-      "takes did"
+      "taking"
      ],
      "e": "Take, took.",
      "sayAfter": "He took a photo.",
@@ -4098,7 +4098,7 @@
       "Buscan un cocodrilo."
      ],
      "wide": true,
-     "e": "«They saw a crocodile» significa «Vieron un cocodrilo.»."
+     "e": "«They saw a crocodile» significa «Vieron un cocodrilo»."
     },
     {
      "q": "¿Qué significa «I bought a present for my mum»?",
@@ -4109,7 +4109,7 @@
       "Hice un regalo para mi madre."
      ],
      "wide": true,
-     "e": "«I bought a present for my mum» significa «Compré un regalo para mi madre.»."
+     "e": "«I bought a present for my mum» significa «Compré un regalo para mi madre»."
     },
     {
      "q": "Escucha y elige",
@@ -4212,7 +4212,7 @@
      "show": "I ___ go to school on Friday.",
      "a": "didn't",
      "o": [
-      "don't was",
+      "isn't",
       "wasn't"
      ],
      "e": "No fui: didn't go.",
@@ -4337,7 +4337,7 @@
       "No buscan la puerta."
      ],
      "wide": true,
-     "e": "«They didn't find the door» significa «No encontraron la puerta.»."
+     "e": "«They didn't find the door» significa «No encontraron la puerta»."
     },
     {
      "t": "tf",
@@ -4988,7 +4988,7 @@
       "El avión ya ha salido."
      ],
      "wide": true,
-     "e": "«The plane is late» significa «El avión llega con retraso.»."
+     "e": "«The plane is late» significa «El avión llega con retraso»."
     }
    ]
   },
@@ -5122,7 +5122,7 @@
       "Cruza dos calles."
      ],
      "wide": true,
-     "e": "«Take the second street on the right» significa «Coge la segunda calle a la derecha.»."
+     "e": "«Take the second street on the right» significa «Coge la segunda calle a la derecha»."
     },
     {
      "t": "fill",
@@ -5287,7 +5287,7 @@
       "Este río es bonito."
      ],
      "wide": true,
-     "e": "«You mustn't swim in this river» significa «Está prohibido nadar en este río.»."
+     "e": "«You mustn't swim in this river» significa «Está prohibido nadar en este río»."
     },
     {
      "q": "¿Qué significa «We must leave before six»?",
@@ -5298,7 +5298,7 @@
       "Llegamos a las seis."
      ],
      "wide": true,
-     "e": "«We must leave before six» significa «Tenemos que irnos antes de las seis.»."
+     "e": "«We must leave before six» significa «Tenemos que irnos antes de las seis»."
     },
     {
      "t": "order",
@@ -5471,7 +5471,7 @@
       "Ha llovido."
      ],
      "wide": true,
-     "e": "«It's going to rain» significa «Va a llover.»."
+     "e": "«It's going to rain» significa «Va a llover»."
     },
     {
      "q": "¿Qué significa «I'm not going to eat that»?",
@@ -5482,7 +5482,7 @@
       "Voy a comerme eso."
      ],
      "wide": true,
-     "e": "«I'm not going to eat that» significa «No voy a comerme eso.»."
+     "e": "«I'm not going to eat that» significa «No voy a comerme eso»."
     },
     {
      "t": "order",
@@ -5629,7 +5629,7 @@
       "No hay calma."
      ],
      "wide": true,
-     "e": "«We must stay calm» significa «Debemos mantener la calma.»."
+     "e": "«We must stay calm» significa «Debemos mantener la calma»."
     },
     {
      "q": "¿Qué significa «Let's follow her»?",
@@ -5640,7 +5640,7 @@
       "Nos sigue."
      ],
      "wide": true,
-     "e": "«Let's follow her» significa «Vamos a seguirla.»."
+     "e": "«Let's follow her» significa «Vamos a seguirla»."
     },
     {
      "t": "order",

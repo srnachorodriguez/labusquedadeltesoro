@@ -484,7 +484,7 @@
      "e": "Es un verso de Federico García Lorca."
     },
     {
-     "q": "«(Entra ANA, enfadada.) ANA: ¡Quién ha sido!» es…",
+     "q": "«(Entra ANA, enfadada.) ANA: ¿Quién ha sido?» es…",
      "a": "teatro",
      "o": [
       "narrativa",
@@ -902,7 +902,7 @@
      "a": "medio",
      "o": [
       "dos",
-      "quinto lugar"
+      "quinto"
      ],
      "e": "Medio kilo: es partitivo."
     },
@@ -2280,7 +2280,7 @@
       "y",
       "o"
      ],
-     "e": "Delante de i- se usa e."
+     "e": "Delante del sonido i se usa e."
     },
     {
      "t": "fill",
@@ -3607,10 +3607,10 @@
     {
      "t": "fill",
      "q": "¿Qué falta?",
-     "show": "Nosotros ___ la verdad.",
+     "show": "Ayer nosotros ___ la verdad.",
      "a": "dijimos",
      "o": [
-      "decimos ayer",
+      "decimos",
       "dicimos"
      ],
      "e": "Decir: dije, dijimos."
@@ -4052,7 +4052,7 @@
     "kind": "ficha",
     "title": "Palabras recién llegadas",
     "emoji": "📘",
-    "text": "Neologismo: una palabra nueva, selfi, bloguera, reciclaje digital.\nTecnicismo: propia de un oficio o ciencia, bisturí, ecuación, estribillo.\nExtranjerismo: viene de otra lengua, pizza, software. Si hay palabra en español, mejor: enlace en vez de link.\nArcaísmo: ya casi no se usa."
+    "text": "Neologismo: una palabra nueva, selfi, bloguera, teletrabajo.\nTecnicismo: propia de un oficio o ciencia, bisturí, ecuación, estribillo.\nExtranjerismo: viene de otra lengua, pizza, software. Si hay palabra en español, mejor: enlace en vez de link.\nArcaísmo: ya casi no se usa."
    },
    "items": [
     {
@@ -4321,8 +4321,8 @@
     "kind": "ficha",
     "title": "Más corto",
     "emoji": "📘",
-    "text": "Sigla: las iniciales, sin puntos. ONU, DNI. En plural no cambia: los DNI.\nAcrónimo: se lee como una palabra. Ovni, láser, renfe.\nAbreviatura: acaba en punto. Sra., pág., etc. C/ es una excepción.\nSímbolo: sin punto ni plural. km, kg, h.",
-    "voz": "Sigla: las iniciales, sin puntos. ONU, DNI. En plural no cambia: los DNI.\nAcrónimo: se lee como una palabra. Ovni, láser, renfe.\nAbreviatura: acaba en punto. Sra., pág., etc. La de calle es una excepción.\nSímbolo: sin punto ni plural. El de kilómetro, el de kilo y el de hora."
+    "text": "Sigla: las iniciales, sin puntos. ONU, DNI. En plural no cambia: los DNI.\nAcrónimo: se lee como una palabra. Ovni, láser, Renfe.\nAbreviatura: acaba en punto. Sra., pág., etc. C/ es una excepción.\nSímbolo: sin punto ni plural. km, kg, h.",
+    "voz": "Sigla: las iniciales, sin puntos. ONU, DNI. En plural no cambia: los DNI.\nAcrónimo: se lee como una palabra. Ovni, láser, Renfe.\nAbreviatura: acaba en punto. Sra., pág., etc. La de calle es una excepción.\nSímbolo: sin punto ni plural. El de kilómetro, el de kilo y el de hora."
    },
    "items": [
     {
@@ -7294,7 +7294,7 @@
      "e": "La curiosidad es de personas."
     },
     {
-     "q": "¿Qué riman los versos?",
+     "q": "¿Cómo riman los versos?",
      "a": "los pares, en asonante",
      "o": [
       "todos, en consonante",

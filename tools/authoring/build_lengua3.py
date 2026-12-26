@@ -216,7 +216,7 @@ N("l3-voc-3", "voc", "Palabras compuestas", "🌻",
    mc("¿Cuál es una palabra compuesta?", "girasol", ["amapola", "rosal"], "Gira + sol = girasol.", pic="🌻"), mc("¿Cuál es una palabra compuesta?", "guardabosques", ["bosquecillo", "leñador"], "Guarda + bosques = guardabosques."),
    mc("¿Con qué palabras se forma «saltamontes»?", "salta + montes", ["sal + montes", "salta + monte"], "Salta + montes = saltamontes.", wide=True), mc("¿Con qué palabras se forma «ciempiés»?", "cien + pies", ["cien + piel", "cima + pies"], "Cien + pies = ciempiés. Delante de p, la n cambia a m.", wide=True),
    mc("¿Qué es un «quitanieves»?", "una máquina que quita nieve", ["un muñeco de nieve", "una montaña"], "Quita + nieves: quita la nieve de la carretera.", wide=True, pic="❄️"), fill("Para la lluvia uso el ___guas.", "para", ["quita", "salva"], "Para + aguas = paraguas.", pic="☂️"),
-   fill("Colgamos la ropa del ___ropa.", "guarda", ["lava", "salta"], "Guarda + ropa = guardarropa: el sitio donde se guarda la ropa."),
+   fill("Dejo el abrigo en el ___ropa.", "guarda", ["lava", "salta"], "Guarda + ropa = guardarropa: el sitio donde se guarda la ropa."),
    sort("¿Es compuesta?", [("Compuesta", "arcoíris|sacacorchos|pasatiempo|lavaplatos"), ("No es compuesta", "caramelo|elefante|calcetín|chocolate")], "Arco + iris, saca + corchos, pasa + tiempo y lava + platos.")])
 N("l3-voc-4", "voc", "Familias de palabras", "👨‍👩‍👧",
   ficha("Familias de palabras", "Son palabras que comparten una parte y tienen que ver con lo mismo.", "Flor, florero, florista, florecer.", "Con -ito y -ita algo parece pequeño: florecita. Con -ón y -azo, grande: zapatón."),

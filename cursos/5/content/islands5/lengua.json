@@ -525,7 +525,7 @@
        "Uno",
        [
         "microscopio",
-        "jirafa",
+        "bolígrafo",
         "lunes"
        ]
       ],
@@ -2009,7 +2009,7 @@
      "a": "amabilísimo",
      "o": [
       "amablísimo",
-      "amablísimo de"
+      "amablecísimo"
      ],
      "e": "Los acabados en -ble hacen -bilísimo."
     },
@@ -5880,7 +5880,7 @@
     "kind": "ficha",
     "title": "¿Elle o i griega?",
     "emoji": "📘",
-    "text": "Con ll: palabras en -illo, -illa, -ullo. Y las que empiezan por lla-, lle-, llo-, llu-: lluvia.\nCon y: los verbos en -uir: huyo, construyó. También oyó, leyó, cayó.\nCon y: detrás de ad-, dis-, sub-: inyección, subrayar.\nAl final: rey, ley, buey; en plural, reyes."
+    "text": "Con ll: palabras en -illo, -illa, -ullo. Y las que empiezan por lla-, lle-, llo-, llu-: lluvia.\nCon y: los verbos en -uir: huyo, construyó. También oyó, leyó, cayó.\nCon y: detrás de ad-, dis- y sub-, como adyacente, y en la sílaba -yec-: inyección, proyecto.\nAl final: rey, ley, buey; en plural, reyes."
    },
    "items": [
     {
@@ -6054,7 +6054,7 @@
     "kind": "ficha",
     "title": "Ex- y es-",
     "emoji": "📘",
-    "text": "Con x: extra- y ex- con el sentido de fuera: extranjero, exportar.\nCon x: ex- delante de vocal y de pr y pl: examen, exprimir, explorar. Menos espliego y esplendor.\nCon s: es- delante de b, f, g, m, q: esfinge, esbelto, esmeralda.\nCon s: esdrújula, espléndido, estricto."
+    "text": "Con x: extra- y ex- con el sentido de fuera: extranjero, exportar.\nCon x: ex- delante de vocal y de pr y pl: examen, exprimir, explorar. Menos espliego y esplendor.\nCon s: es- delante de b, f, g, m, q: esfinge, esbelto, esmeralda. Menos exquisito.\nCon s: esdrújula, espléndido, estricto."
    },
    "items": [
     {
@@ -7013,7 +7013,7 @@
     },
     {
      "t": "tf",
-     "q": "A alguien le habían robado la sandalia de verdad.",
+     "q": "Un ladrón había robado la sandalia.",
      "a": false,
      "e": "Estaba debajo de la gata."
     }
@@ -8084,7 +8084,7 @@
     },
     {
      "t": "tf",
-     "q": "«Autorretrato» lleva dos erres.",
+     "q": "«Autorretrato» se escribe con rr.",
      "a": true,
      "e": "Auto + retrato: el sonido queda entre vocales."
     }

@@ -113,7 +113,7 @@ lv(3, "ser", "Animales invertebrados", "🐝", "Invertebrados",
   tf("Los invertebrados son muy pocos en el planeta.", False, "Son la gran mayoría de los animales.")])
 lv(4, "ser", "Cómo se alimentan los animales", "🦊", "Alimentación y reproducción",
  "Según lo que comen, los animales son herbívoros (plantas), carnívoros (otros animales) u omnívoros (de todo).\nPara nutrirse usan los aparatos digestivo, respiratorio, circulatorio y excretor, igual que nosotros.\nSe reproducen de forma sexual (con un macho y una hembra) o asexual (un solo progenitor, como algunas estrellas de mar).",
- [mc("Un animal que solo come plantas es…", "herbívoro", ["carnívoro", "omnívoro"]),
+ [mc("Un animal que solo come plantas es…", "herbívora", ["carnívora", "omnívora"]),
   mc("El águila, que caza conejos, es…", "carnívora", ["herbívora", "omnívora"]),
   mc("El jabalí, que come bellotas, raíces e insectos, es…", "omnívoro", ["herbívoro", "carnívoro"]),
   match("Une cada animal con lo que come", [["vaca", "herbívoro"], ["lobo", "carnívoro"], ["oso", "omnívoro"]]),

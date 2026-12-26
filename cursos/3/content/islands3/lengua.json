@@ -2487,7 +2487,7 @@
     {
      "t": "fill",
      "q": "¿Qué falta?",
-     "show": "Colgamos la ropa del ___ropa.",
+     "show": "Dejo el abrigo en el ___ropa.",
      "a": "guarda",
      "o": [
       "lava",

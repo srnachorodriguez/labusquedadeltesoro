@@ -192,7 +192,7 @@ PHRASES = [
    mc('What time do you get up?', 'At eight o\'clock.', ['In Córdoba.', 'My mum.'], say="I get up at eight o'clock."),
    mc('How many brothers have you got?', "I've got two.", ["I'm two.", "It's two o'clock."], say="I've got two brothers."),
    mc('Who is your best friend?', 'My best friend is Lucía.', ['It is Monday.', 'I am happy.'], wide=True, say='My best friend is Lucía.'),
-   mc('When is your birthday?', "It's in June.", ["It's in Sevilla.", "It's my dog."], say="My birthday is in June."),
+   mc('When is your birthday?', "It's in June.", ["It's in Seville.", "It's my dog."], say="My birthday is in June."),
    mc('What is your favourite subject?', 'Science!', ['Six!', 'Yesterday!'], say='My favourite subject is science.'),
    order('Ordena la pregunta', ['Where', 'is', 'the', 'museum?']),
  ]),
@@ -256,8 +256,8 @@ def vocab_items(words):
         visual = not emo.isascii() and not any(c.isdigit() for c in emo)
         if visual:
             items.append({'q': 'Escucha y elige', 'en': en, 'listen': True, 'a': emo, 'o': [x[2] for x in d], 'e': f'{en} = {es} {emo}'})
-        items.append({'q': '¿Qué significa?', 'en': en, 'show': en, 'a': es, 'o': [x[1] for x in d], 'e': f'{en} significa «{es}».'})
-        it = {'q': f'¿Cómo se dice «{es}» en inglés?', 'a': en, 'o': [x[0] for x in d], 'e': f'«{es}» en inglés es «{en}».', 'sayAfter': en, 'sayLang': 'en'}
+        items.append({'q': '¿Qué significa?', 'en': en, 'show': en, 'a': es, 'o': [x[1] for x in d], 'e': f'{en} significa «{es.rstrip(".")}».'})
+        it = {'q': f'¿Cómo se dice «{es}» en inglés?', 'a': en, 'o': [x[0] for x in d], 'e': f'«{es}» en inglés es «{en.rstrip(".")}».', 'sayAfter': en, 'sayLang': 'en'}
         if visual: it['pic'] = emo
         items.append(it)
     for k in range(2):

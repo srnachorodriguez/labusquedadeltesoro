@@ -103,7 +103,7 @@ L.append({"id": "l4-orto-6", "zone": "orto", "title": "La h", "emoji": "🤫",
   fw("_ola", "h", ["(nada)"], "👋"), fw("_ermano", "h", ["(nada)"]), mc("¿Cuál está bien escrita?", "ahora", ["hahora", "ahorha"], "«Ahora» no lleva h."), 
   mc("Completa: «Mi hermana ___ llegado tarde».", "ha", ["a"], "Es el verbo haber: ha llegado.", fixed=["a", "ha"]),
   mc("Completa: «Vamos ___ la playa».", "a", ["ha"], "Es la preposición a.", fixed=["a", "ha"]),
-  mc("Completa: «¡___ qué bien!».", "Ay", ["Hay", "Ahí"], "«Ay» expresa una emoción.", fixed=["Ay", "Hay", "Ahí"]),
+  mc("Completa: «¡___, qué bien!».", "Ay", ["Hay", "Ahí"], "«Ay» expresa una emoción.", fixed=["Ay", "Hay", "Ahí"]),
   mc("Completa: «___ tres planetas en el cielo».", "Hay", ["Ay", "Ahí"], "«Hay» es del verbo haber.", fixed=["Ay", "Hay", "Ahí"]),
   mc("Completa: «El cohete está ___, detrás de la montaña».", "ahí", ["hay", "ay"], "«Ahí» indica un lugar.", fixed=["ay", "hay", "ahí"])]})
 L.append({"id": "l4-orto-7", "zone": "orto", "title": "ll o y, r o rr", "emoji": "🌧️",

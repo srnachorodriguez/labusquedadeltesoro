@@ -3251,7 +3251,7 @@
      "show": "Mañana nosotros ___ a Marte.",
      "a": "viajaremos",
      "o": [
-      "viajamos ayer",
+      "viajábamos",
       "viajaron"
      ],
      "e": "Mañana: futuro. Nosotros viajaremos."
@@ -3423,14 +3423,13 @@
      "wide": true
     },
     {
-     "q": "¿Qué palabra usamos hoy en lugar de «gramófono»?",
-     "a": "altavoz o tocadiscos",
+     "q": "¿Qué era un «gramófono»?",
+     "a": "un aparato para oír música",
      "o": [
-      "lavadora",
-      "linterna"
+      "una lavadora",
+      "una linterna"
      ],
-     "e": "Servía para oír música.",
-     "pic": "🎵",
+     "e": "Ponía discos. Después llegaron el tocadiscos y los altavoces.",
      "wide": true
     },
     {
@@ -3450,7 +3449,7 @@
        [
         "quinqué",
         "botica",
-        "lechería a caballo"
+        "candil"
        ]
       ]
      ],
@@ -3557,13 +3556,13 @@
      "wide": true
     },
     {
-     "q": "Las cartas empiezan así: «Querido Leo…»",
+     "q": "¿Qué signo va tras el saludo de una carta? «Querido Leo_»",
      "a": ":",
      "o": [
       ";",
       "!"
      ],
-     "e": "Querido Leo: Se ponen dos puntos tras el saludo."
+     "e": "Querido Leo: tras el saludo se ponen dos puntos."
     },
     {
      "q": "¿Qué pausa es más larga que la coma y más corta que el punto?",
@@ -4380,7 +4379,7 @@
     },
     {
      "q": "¿Qué enseña «No dejes para mañana lo que puedas hacer hoy»?",
-     "a": "a no dejar las cosas",
+     "a": "a no dejar las cosas para luego",
      "o": [
       "a dormir más",
       "a madrugar"
@@ -4705,7 +4704,7 @@
      ]
     },
     {
-     "q": "Completa: «¡___ qué bien!».",
+     "q": "Completa: «¡___, qué bien!».",
      "a": "Ay",
      "o": [
       "Hay",
@@ -4793,7 +4792,7 @@
    "items": [
     {
      "t": "fill",
-     "q": "¿Qué letra falta?",
+     "q": "Completa la palabra",
      "show": "___eso",
      "a": "qu",
      "o": [

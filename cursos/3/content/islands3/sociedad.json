@@ -986,7 +986,7 @@
      "q": "Ordena de más pequeño a más grande",
      "a": [
       "Úbeda",
-      "Jaén provincia",
+      "la provincia de Jaén",
       "Andalucía",
       "España"
      ],
@@ -1447,7 +1447,7 @@
      "t": "tf",
      "q": "Todas las provincias andaluzas tienen costa.",
      "a": false,
-     "e": "Córdoba y Jaén están en el interior, y Sevilla casi no toca el mar."
+     "e": "Córdoba, Jaén y Sevilla no tienen costa. Las otras cinco, sí."
     }
    ]
   },
@@ -2019,7 +2019,7 @@
       "Huelva",
       "Almería"
      ],
-     "e": "Jaén está en el interior, igual que Córdoba."
+     "e": "Jaén está en el interior, igual que Córdoba y Sevilla."
     },
     {
      "q": "¿De qué color es la bandera de Andalucía?",

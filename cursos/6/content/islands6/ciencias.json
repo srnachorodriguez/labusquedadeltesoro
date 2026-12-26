@@ -1946,7 +1946,7 @@
       "un hueso",
       "una herida"
      ],
-     "e": "Todos los mamíferos lo tienen."
+     "e": "Casi todos los mamíferos lo tienen."
     },
     {
      "q": "¿Qué protege al bebé de los golpes?",
@@ -2201,13 +2201,13 @@
      "e": "Llevan menos azúcar."
     },
     {
-     "q": "¿Qué se desaconseja a quien tiene celiaquía?",
+     "q": "¿Qué no puede comer una persona celíaca?",
      "a": "el pan de trigo",
      "o": [
       "el arroz",
       "el maíz"
      ],
-     "e": "No puede tomar gluten."
+     "e": "Lleva gluten. El arroz y el maíz no tienen."
     },
     {
      "q": "La dieta de nuestra tierra, patrimonio de la humanidad, es la…",
@@ -2561,7 +2561,7 @@
      "wide": true
     },
     {
-     "q": "Una avispa le pica y se le hincha la cara. ¿Qué haces?",
+     "q": "A un amigo le pica una avispa y se le hincha la cara. ¿Qué haces?",
      "a": "llamar al 112",
      "o": [
       "esperar a mañana"
