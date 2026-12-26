@@ -257,6 +257,7 @@ export function renderMap(container, onOpen) {
   svgEl = container.querySelector('svg');
   svgEl.style.setProperty('--W', `${W}px`);
   shipEl = svgEl.querySelector('#ship');
+  new Image().src = shipImg(-1); // que esté lista al girar
   wakeG = svgEl.querySelector('#wake');
   if (!place(save.ship)) save.ship = TREASURE;
   shipPos = anchor(save.ship);
@@ -314,6 +315,8 @@ const shipScale = () => (layout.shipWidth || 200) / 130;
 function shipDir(id) { const p = place(id) || center(); if (p.dock === 'cartel') return 1; return anchor(id).x >= p.x ? -1 : 1; }
 function placeShip(x, y, dir) {
   shipEl.setAttribute('transform', `translate(${x} ${y}) scale(${dir} 1)`);
+  const im = shipEl.querySelector('image'), src = shipImg(dir);
+  if (im && im.getAttribute('href') !== src) im.setAttribute('href', src);
 }
 
 function wake(x, y) {

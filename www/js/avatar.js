@@ -9,7 +9,8 @@ export const avatarCfg = (cfg = save.profile?.avatar) => {
   return { pirate: pick('pirates', c.pirate).id, frame: pick('frames', c.frame).id, pet: pick('pets', c.pet).id };
 };
 /** Dibujo del transporte del mapa. Si su nombre lleva {personaje}, va montado el que ha elegido el niño. */
-export const shipImg = () => (C.manifest.map.ship || '').replace('{personaje}', avatarCfg().pirate);
+/** Imagen del transporte. dir: -1 si va hacia la izquierda; algún personaje lleva entonces otro dibujo (manifest: map.shipLeft). */
+export const shipImg = (dir = 1) => (dir < 0 && C.manifest.map.shipLeft?.[avatarCfg().pirate]) || (C.manifest.map.ship || '').replace('{personaje}', avatarCfg().pirate);
 const esc = s => String(s).replace(/"/g, '&quot;');
 
 /** Retrato redondo (cara + marco de premio + compañero). Ocupa todo su contenedor. */

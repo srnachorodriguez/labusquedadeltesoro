@@ -94,10 +94,10 @@ BORDE = [(0.300, 0.545), (0.347, 0.545), (0.347, 0.562), (0.358, 0.592), (0.375,
          (0.635, 0.543), (0.650, 0.527), (0.665, 0.516), (0.680, 0.509), (0.700, 0.504), (0.715, 0.505), (0.740, 0.520), (0.800, 0.550)] # y por la derecha sube con el morro: el codo del brazo que saluda queda detrás
 ALTO_P, ASOMA, BASE, EJE = .74, .56, .66, .47
 CENTRO = dict()
-def gira(q, n):
+def gira(q, n, izq=False):
     """La nave va hacia la derecha y los personajes están dibujados mirando a la izquierda: dentro de la nave van girados."""
     g = ImageOps.mirror(q)
-    if n == 'kenji': # el kimono se cruza siempre el lado izquierdo sobre el derecho: el pecho se deja como en el original
+    if n == 'kenji' and not izq: # el kimono se cruza siempre el lado izquierdo sobre el derecho: el pecho se deja como en el original
         m = Image.new('L', q.size); ImageDraw.Draw(m).polygon([(182, 350), (207, 322), (228, 310), (290, 310), (309, 322), (326, 350), (330, 400), (328, 600), (170, 600), (168, 400)], fill=255)
         pecho = q.copy(); pecho.putalpha(ImageChops.multiply(q.getchannel('A'), m.filter(ImageFilter.GaussianBlur(2)))); capa = Image.new('RGBA', q.size); capa.paste(pecho, (-70, 0)); g.alpha_composite(capa)
     return g
@@ -105,13 +105,14 @@ if im := abre('nave'):
     d = recorta(im, n='nave'); W, H = d.size
     m = Image.new('L', (W * 2, H * 2)); ImageDraw.Draw(m).polygon([(x * W * 2, y * H * 2) for x, y in [*BORDE, (BORDE[-1][0], 1), (BORDE[0][0], 1)]], fill=255)
     cerca = d.copy(); cerca.putalpha(ImageChops.multiply(d.getchannel('A'), m.resize(d.size, Image.LANCZOS))); lienzos = {}
-    for p in avatar['pirates']:
-        f = OUT / f"personajes/{p['id']}.webp"
+    # Cuando la nave va hacia la izquierda, el mapa gira la imagen entera. «kenji-izq» lleva el pecho girado, para que así el kimono quede bien (shipLeft en manifest.json)
+    for n in [*(p['id'] for p in avatar['pirates']), 'kenji-izq']:
+        p = {'id': n.removesuffix('-izq')}; f = OUT / f"personajes/{p['id']}.webp"
         if not f.exists(): continue
-        q = gira(Image.open(f).convert('RGBA'), p['id']); esc = ALTO_P * H / q.height; q = q.crop((0, 0, q.width, round(q.height * ASOMA)))
+        q = gira(Image.open(f).convert('RGBA'), p['id'], n.endswith('-izq')); esc = ALTO_P * H / q.height; q = q.crop((0, 0, q.width, round(q.height * ASOMA)))
         q = q.resize((round(q.width * esc), round(q.height * esc)), Image.LANCZOS)
         a = np.asarray(q)[..., 3]; cols = np.where(a[int(a.shape[0] * .9)] > 12)[0]; eje = CENTRO.get(p['id']); eje = eje * q.width if eje else (cols[0] + cols[-1]) / 2
-        c = Image.new('RGBA', d.size); c.alpha_composite(d); c.alpha_composite(q, (max(0, round(EJE * W - eje)), max(0, round((BASE - ALTO_P * ASOMA) * H)))); c.alpha_composite(cerca); lienzos[p['id']] = c
+        c = Image.new('RGBA', d.size); c.alpha_composite(d); c.alpha_composite(q, (max(0, round(EJE * W - eje)), max(0, round((BASE - ALTO_P * ASOMA) * H)))); c.alpha_composite(cerca); lienzos[n] = c
     # Todas con el mismo encuadre, para que la nave no cambie de sitio al cambiar de personaje
     todo = Image.new('L', d.size)
     for c in lienzos.values(): todo = ImageChops.lighter(todo, c.getchannel('A'))

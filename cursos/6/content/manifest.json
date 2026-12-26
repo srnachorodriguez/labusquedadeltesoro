@@ -45,6 +45,9 @@
   "map": {
     "info": "Fondos del mapa (ilustraciones). Se usa el que mejor encaja con la pantalla y se recorta como object-fit: cover. Coordenadas en píxeles de la imagen. Para cada isla: x, y = centro de la isla; s = tamaño (zona táctil y banderas); label = desplazamiento del cartel desde el centro; hit = zona táctil propia, si la general no cubre el dibujo (x, y desde el centro, ancho y alto); dock = desplazamiento del punto donde se para la nave, o \"cartel\" para que se pose encima de su cartel. labelScale y shipWidth ajustan el tamaño del cartel y dla nave. Abre la app con ?mapa en la dirección para ver las zonas y los puertos al ajustar. En 6º la nave vuela libre: no hay rejilla.",
     "ship": "img/map/nave-{personaje}.webp",
+    "shipLeft": {
+      "kenji": "img/map/nave-kenji-izq.webp"
+    },
     "shipRatio": 0.877,
     "layouts": {
       "vertical": {
