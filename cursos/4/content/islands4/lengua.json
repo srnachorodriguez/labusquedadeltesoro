@@ -1740,7 +1740,7 @@
      "a": "gato",
      "o": [
       "gafas",
-      "galleta"
+      "gacela"
      ],
      "e": "galax… < gat…"
     },
@@ -3642,13 +3642,15 @@
      "t": "order",
      "q": "Ordena la frase",
      "a": [
-      "Compré:",
+      "Compré",
+      "tres",
+      "cosas:",
       "pan,",
       "leche",
       "y",
       "queso."
      ],
-     "e": "Los dos puntos van antes de la lista.",
+     "e": "Compré tres cosas: pan, leche y queso. Los dos puntos anuncian la lista.",
      "sep": " "
     }
    ],
@@ -3949,7 +3951,7 @@
      "a": "Unos 400 km",
      "o": [
       "Unos 4 km",
-      "Unos 40.000 km"
+      "Unos 40 000 km"
      ],
      "e": "La Estación Espacial está a unos 400 km de la Tierra."
     },

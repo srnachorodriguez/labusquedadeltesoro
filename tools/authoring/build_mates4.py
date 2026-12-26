@@ -47,7 +47,7 @@ L.append({"id": "m4-num-3", "zone": "num", "title": "Comparar y ordenar", "emoji
 L.append({"id": "m4-num-4", "zone": "num", "title": "Redondear y estimar", "emoji": "🎯",
  "reading": ficha("Redondear", "Redondear es cambiar un número por otro «redondo» que esté cerca.\n4.380 redondeado a la centena es 4.400, porque está más cerca de 4.400 que de 4.300.\nSi la cifra que miras es 5 o más, se redondea hacia arriba."),
  "gen": [{"g": "roundto", "n": 8, "to": [10, 100, 1000], "min": 100, "max": 9999}],
- "items": [mc("Una nave recorre 2.890 km. ¿Cuántos km son, aproximadamente?", "Unos 3.000", ["Unos 2.000", "Unos 4.000"], "2.890 está más cerca de 3.000."),
+ "items": [mc("Una nave recorre 2890 km. ¿Cuántos km son, aproximadamente?", "Unos 3000", ["Unos 2000", "Unos 4000"], "2890 está más cerca de 3000."),
            mc("Para estimar 498 + 302, redondeo a la centena y sumo…", "500 + 300", ["400 + 300", "500 + 400"], "498 ≈ 500 y 302 ≈ 300, así que da unos 800.")]})
 L.append({"id": "m4-num-5", "zone": "num", "title": "Ordinales y números romanos", "emoji": "🏛️",
  "reading": ficha("Ordinales y romanos", "Los ordinales dicen el orden: 1.º primero, 10.º décimo, 20.º vigésimo, 33.º trigésimo tercero.\nLos romanos usaban letras: I=1, V=5, X=10, L=50, C=100, D=500, M=1000.\nUna letra pequeña delante de una grande resta: IV=4, IX=9, XL=40.\nLos verás en relojes, en los siglos y en monumentos romanos de Andalucía, como Itálica."),
@@ -62,9 +62,9 @@ L.append({"id": "m4-cal-2", "zone": "cal", "title": "Restas de cuatro cifras", "
 L.append({"id": "m4-cal-3", "zone": "cal", "title": "Cálculo mental", "emoji": "🧠",
  "reading": ficha("Trucos", "Para sumar 99, suma 100 y quita 1.\nPara sumar 1.000, solo cambia la cifra de los millares: 3.450 + 1.000 = 4.450.\nPara multiplicar por 10, 100 o 1000 añade uno, dos o tres ceros."),
  "gen": [{"g": "by10", "n": 6, "max": 9999}, {"g": "add", "n": 3, "min": 100, "max": 900, "min2": 100, "max2": 900, "limit": 9999}],
- "items": [num("¿Cuánto es 3.450 + 1.000?", 4450, "Solo cambia la cifra de los millares: 4.450.", show="3450 + 1000"),
-           num("¿Cuánto es 2.600 + 400?", 3000, "600 + 400 = 1.000, así que 2.600 + 400 = 3.000.", show="2600 + 400"),
-           num("¿Cuánto es 5.000 − 1?", 4999, show="5000 − 1"),
+ "items": [num("¿Cuánto es 3450 + 1000?", 4450, "Solo cambia la cifra de los millares: 4450.", show="3450 + 1000"),
+           num("¿Cuánto es 2600 + 400?", 3000, "600 + 400 = 1000, así que 2600 + 400 = 3000.", show="2600 + 400"),
+           num("¿Cuánto es 5000 − 1?", 4999, show="5000 − 1"),
            num("¿Cuánto es 250 + 99?", 349, "Suma 100 (350) y quita 1: 349.", show="250 + 99")]})
 L.append({"id": "m4-cal-4", "zone": "cal", "title": "Números que faltan y la prueba", "emoji": "🔍",
  "reading": ficha("Sumar y restar son operaciones contrarias", "Si 2.500 + ? = 4.000, el número que falta es 4.000 − 2.500 = 1.500.\nPara comprobar una suma, resta uno de los sumandos al resultado.\nPara comprobar una resta, suma el resultado y lo que restaste."),
@@ -107,7 +107,7 @@ L.append({"id": "m4-med-1", "zone": "med", "title": "Longitud: km, m, cm y mm", 
  "items": [mc("¿Qué unidad usarías para medir la distancia de Sevilla a Málaga?", "kilómetros", ["centímetros", "milímetros"]),
            mc("¿Cuánto mide, más o menos, un lápiz?", "15 cm", ["15 m", "15 km"]),
            tf("Una hormiga mide unos 5 milímetros.", True),
-           mc("¿Qué es más largo?", "2 m", ["150 cm", "1.500 mm"], "2 m = 200 cm, que es más que 150 cm (1.500 mm).")]})
+           mc("¿Qué es más largo?", "2 m", ["150 cm", "1500 mm"], "2 m = 200 cm, que es más que 150 cm (1500 mm).")]})
 L.append({"id": "m4-med-2", "zone": "med", "title": "Masa y capacidad", "emoji": "⚖️",
  "reading": ficha("Kilos, gramos, litros y mililitros", "1 kilogramo (kg) = 1000 gramos (g). Medio kilo son 500 g.\n1 litro (l) = 1000 mililitros (ml). Medio litro son 500 ml.\nUn cartón de leche tiene 1 litro; una cuchara de jarabe, unos 5 ml."),
  "gen": [{"g": "units", "n": 6, "only": ["kg-g", "l-ml"]}],

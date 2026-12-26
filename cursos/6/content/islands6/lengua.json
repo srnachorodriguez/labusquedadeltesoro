@@ -4729,7 +4729,7 @@
     {
      "t": "fill",
      "q": "¿Qué falta?",
-     "show": "Para el lunes ya ___ terminado.",
+     "show": "El lunes que viene ya ___ terminado.",
      "a": "habré",
      "o": [
       "había",

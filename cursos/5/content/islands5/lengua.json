@@ -1877,11 +1877,11 @@
      "wide": true
     },
     {
-     "q": "¿Cómo se escribe en español «whisky»?",
-     "a": "güisqui",
+     "q": "¿Cómo se escribe en español «football»?",
+     "a": "fútbol",
      "o": [
-      "wiski",
-      "huiski"
+      "fúbol",
+      "futbol"
      ],
      "e": "Algunas palabras se adaptan a nuestra ortografía."
     },
@@ -2237,7 +2237,23 @@
       "del",
       "desierto"
      ],
-     "e": "Determinante, adjetivo, núcleo y complemento."
+     "e": "Determinante, adjetivo, núcleo y complemento.",
+     "alt": [
+      [
+       "aquella",
+       "cueva",
+       "misteriosa",
+       "del",
+       "desierto"
+      ],
+      [
+       "aquella",
+       "cueva",
+       "del",
+       "desierto",
+       "misteriosa"
+      ]
+     ]
     },
     {
      "t": "sort",
@@ -3761,7 +3777,7 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "El lunes ya ___ terminado.",
+     "show": "El lunes que viene ya ___ terminado.",
      "a": "habré",
      "o": [
       "he",
@@ -6471,8 +6487,8 @@
      "show": "Quizá ___ una puerta secreta.",
      "a": "haya",
      "o": [
-      "hay",
-      "había"
+      "haber",
+      "habed"
      ],
      "e": "Tras quizá, muchas veces subjuntivo."
     },
@@ -7794,7 +7810,72 @@
       "a la directora",
       "ayer"
      ],
-     "e": "Sujeto, verbo, directo, indirecto y circunstancial."
+     "e": "Sujeto, verbo, directo, indirecto y circunstancial.",
+     "alt": [
+      [
+       "Karim",
+       "entregó",
+       "a la directora",
+       "la llave",
+       "ayer"
+      ],
+      [
+       "ayer",
+       "Karim",
+       "entregó",
+       "la llave",
+       "a la directora"
+      ],
+      [
+       "ayer",
+       "Karim",
+       "entregó",
+       "a la directora",
+       "la llave"
+      ],
+      [
+       "Karim",
+       "ayer",
+       "entregó",
+       "la llave",
+       "a la directora"
+      ],
+      [
+       "Karim",
+       "ayer",
+       "entregó",
+       "a la directora",
+       "la llave"
+      ],
+      [
+       "Karim",
+       "entregó",
+       "ayer",
+       "la llave",
+       "a la directora"
+      ],
+      [
+       "Karim",
+       "entregó",
+       "ayer",
+       "a la directora",
+       "la llave"
+      ],
+      [
+       "Karim",
+       "entregó",
+       "la llave",
+       "ayer",
+       "a la directora"
+      ],
+      [
+       "Karim",
+       "entregó",
+       "a la directora",
+       "ayer",
+       "la llave"
+      ]
+     ]
     },
     {
      "q": "«Vi una estrella.» ¿Qué es «una estrella»?",

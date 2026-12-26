@@ -4120,7 +4120,15 @@
      "sep": " ",
      "e": "Whose is this cap",
      "sayAfter": "Whose is this cap",
-     "sayLang": "en"
+     "sayLang": "en",
+     "alt": [
+      [
+       "Whose",
+       "cap",
+       "is",
+       "this"
+      ]
+     ]
     },
     {
      "t": "tf",
@@ -5796,7 +5804,23 @@
      "sep": " ",
      "e": "Can you help me please",
      "sayAfter": "Can you help me please",
-     "sayLang": "en"
+     "sayLang": "en",
+     "alt": [
+      [
+       "Can",
+       "you",
+       "please",
+       "help",
+       "me"
+      ],
+      [
+       "please",
+       "Can",
+       "you",
+       "help",
+       "me"
+      ]
+     ]
     },
     {
      "q": "In a shop. The most polite is…",

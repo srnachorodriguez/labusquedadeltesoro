@@ -113,7 +113,7 @@ def pon(L):
         mc("¿Qué signo falta? «Mamá dijo_ «A cenar».»", ":", [",", "?"], "Van antes de las palabras exactas de alguien."),
         mc("¿Qué signo falta? «Traje fruta_ peras, uvas y kiwis.»", ":", ["!", "."], "Van antes de la lista.", pic="🍐"),
         mc("¿Qué signo falta? «Peras_ uvas y kiwis.»", ",", [":", "¿"], "Dentro de la lista se separa con comas."),
-        mc("¿Cuál está bien escrita?", "Necesito: agua, luz y tierra.", ["Necesito agua: luz: y tierra.", "Necesito, agua luz y tierra:"], "Dos puntos antes de la lista y comas dentro.", pic="🌱", wide=True),
+        mc("¿Cuál está bien escrita?", "Necesito tres cosas: agua, luz y tierra.", ["Necesito tres cosas agua: luz: y tierra.", "Necesito: tres cosas, agua luz y tierra."], "Dos puntos para anunciar la lista y comas dentro.", pic="🌱", wide=True),
         fill("Estimada directora ___", ":", ["?", ";"], "Después del saludo, dos puntos.", q="¿Qué signo falta?"),
         fill("Los días del fin de semana son dos ___ sábado y domingo.", ":", [",", "!"], "Dos puntos antes de decir cuáles.", q="¿Qué signo falta?"),
         sort("¿Dos puntos o coma?", [["Dos puntos", ["tras el saludo", "antes de la lista", "antes de una cita"]], ["Coma", ["dentro de una lista", "tras llamar a alguien", "en una pausa corta"]]], "Cada signo tiene su trabajo."),

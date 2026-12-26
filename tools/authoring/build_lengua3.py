@@ -63,7 +63,7 @@ N("l3-sil-4", "sil", "CA, QUE, QUI y ZA, CE, CI", "🧀",
    letra("mos_ito", "qu", ["c", "k"], R_C), letra("_ometa", "c", ["qu", "z"], R_C), letra("_orro", "z", ["c", "s"], R_Z, "🦊"), letra("ra_eta", "qu", ["c", "k"], R_C, "🎾"),
    letra("lu_es", "c", ["z", "qu"], "Luz termina en z, pero luces se escribe con c.", "💡"), letra("man_ana", "z", ["c", "s"], R_Z, "🍎"),
    mc("¿Cuál está bien escrita?", "paquete", ["pacete", "pakete"], "Con e se escribe que: paquete.", pic="📦"),
-   mc("¿Cuál está bien escrita?", "cocina", ["cozina", "coquina"], "Con i se escribe ci: cocina."),
+   mc("¿Cuál está bien escrita?", "cocina", ["cozina", "cosina"], "Con i se escribe ci: cocina."),
    sort("¿Cómo suena?", [("Como en «casa»", "queso|cuento|quitar|coche"), ("Como en «zapato»", "cena|zumo|cielo|azul")], "Queso, cuento, quitar y coche suenan como casa. Cena, zumo, cielo y azul, como zapato.")])
 N("l3-sil-5", "sil", "G, GU y GÜ", "🎸",
   ficha("La g suave", "Ga, go, gu: gato, goma, gusano.", "Con e, i se añade una u que no suena: gue, gui. Guerra, guitarra.", "Si la u suena, lleva dos puntitos encima (diéresis): pingüino, cigüeña."),

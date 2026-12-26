@@ -6356,12 +6356,12 @@
      "q": "Escucha y elige",
      "en": "skirt",
      "listen": true,
-     "a": "🩳",
+     "a": "<svg viewBox=\"0 0 120 120\"><path d=\"M38 24H82L106 98Q60 114 14 98Z\" fill=\"#e8558f\" stroke=\"#7a1f45\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M50 36L40 103M60 36V106M70 36L80 103\" stroke=\"#b83268\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"16\" width=\"48\" height=\"16\" rx=\"5\" fill=\"#ffcf3a\" stroke=\"#7a1f45\" stroke-width=\"4\"/></svg>",
      "o": [
       "🧤",
       "🧣"
      ],
-     "e": "skirt = falda 🩳"
+     "e": "skirt = falda"
     },
     {
      "q": "¿Qué significa?",
@@ -6376,7 +6376,6 @@
     },
     {
      "q": "¿Cómo se dice «falda» en inglés?",
-     "pic": "🩳",
      "a": "skirt",
      "o": [
       "gloves",
@@ -6384,7 +6383,8 @@
      ],
      "e": "«falda» en inglés es «skirt».",
      "sayAfter": "skirt",
-     "sayLang": "en"
+     "sayLang": "en",
+     "picSvg": "<svg viewBox=\"0 0 120 120\"><path d=\"M38 24H82L106 98Q60 114 14 98Z\" fill=\"#e8558f\" stroke=\"#7a1f45\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M50 36L40 103M60 36V106M70 36L80 103\" stroke=\"#b83268\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"36\" y=\"16\" width=\"48\" height=\"16\" rx=\"5\" fill=\"#ffcf3a\" stroke=\"#7a1f45\" stroke-width=\"4\"/></svg>"
     },
     {
      "q": "Escucha y elige",
@@ -6426,7 +6426,7 @@
      "listen": true,
      "a": "👟",
      "o": [
-      "🩳",
+      "👖",
       "👕"
      ],
      "e": "shoes = zapatos 👟"
@@ -6460,7 +6460,7 @@
      "listen": true,
      "a": "🧦",
      "o": [
-      "🩳",
+      "👖",
       "🧣"
      ],
      "e": "socks = calcetines 🧦"
@@ -6494,7 +6494,7 @@
      "listen": true,
      "a": "🎩",
      "o": [
-      "🩳",
+      "👖",
       "🧢"
      ],
      "e": "hat = sombrero 🎩"

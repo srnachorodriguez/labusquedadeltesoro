@@ -84,7 +84,8 @@ export const GEN = {
     const kind = pick(['c', 'd', 'u', 'compose', 'value']);
     if (kind === 'compose') return { t: 'num', q: '¿Qué número es?', show: `${c} C + ${d} D + ${u} U`, a: n, e: `${c} centenas, ${d} decenas y ${u} unidades forman el ${n}.` };
     if (kind === 'value') {
-      const digits = [[c, 100], [d, 10], [u, 1]].filter(([x]) => x > 0);
+      const digits = [[c, 100], [d, 10], [u, 1]].filter(([x], i, all) => x > 0 && all.filter(([y]) => y === x).length === 1); // una cifra repetida tendría dos respuestas
+      if (!digits.length) return GEN.place(p);
       const [dig, pos] = pick(digits);
       return { t: 'mc', q: `En el número ${n}, ¿cuánto vale la cifra ${dig}?`, show: String(n), a: String(dig * pos), o: uniq([dig, dig * 10, dig * 100].filter(x => x !== dig * pos)).map(String).slice(0, 2), e: `El ${dig} está en las ${pos === 100 ? 'centenas' : pos === 10 ? 'decenas' : 'unidades'}, así que vale ${dig * pos}.` };
     }
@@ -129,7 +130,7 @@ export const GEN = {
   },
   round10(p) {
     const n = rand(p.min ?? 11, p.max ?? 99);
-    if (n % 10 === 0) return GEN.round10(p);
+    if (n % 5 === 0) return GEN.round10(p); // el 15 está igual de cerca del 10 que del 20
     const r = Math.round(n / 10) * 10;
     return mcNum(`¿A qué decena está más cerca el ${n}?`, r, 0, { o: [String(Math.floor(n / 10) * 10 === r ? r + 10 : r - 10), String(r + 20)], show: String(n), e: `El ${n} está más cerca del ${r}.` });
   },
@@ -196,7 +197,7 @@ export const GEN = {
     do {
       for (const k of Object.keys(T.v)) v[k] = rand(T.v[k][0], T.v[k][1]);
       v.r = Function('v', `with(v){return ${T.r}}`)(v); // fórmula del propio JSON (p. ej. "a+b")
-    } while ((v.r < 0 || !Number.isInteger(v.r)) && g++ < 100);
+    } while ((v.r < 0 || !Number.isInteger(v.r)) && g++ < 5000);
     const fill = s => s.replace(/\{(\w+)\}/g, (_, k) => v[k]);
     return { t: 'num', q: fill(T.q), pic: T.pic, a: v.r, e: fill(T.e || 'La respuesta es {r}.'), long: true, paper: Object.values(v).some(x => x >= 20) };
   }
@@ -245,7 +246,8 @@ Object.assign(GEN, {
       return { t: 'mc', q: `¿Cuál es la descomposición del ${n}?`, show: String(n), a, o: uniq([bad1, bad2].filter(x => x !== a)), wide: true, e: `${n} = ${a}.` };
     }
     if (kind === 'value') {
-      const digits = [[um, 1000], [c, 100], [d, 10], [u, 1]].filter(([x]) => x > 0);
+      const digits = [[um, 1000], [c, 100], [d, 10], [u, 1]].filter(([x], i, all) => x > 0 && all.filter(([y]) => y === x).length === 1); // una cifra repetida tendría dos respuestas
+      if (!digits.length) return GEN.place4(p);
       const [dig, pos] = pick(digits);
       const names = { 1000: 'unidades de millar', 100: 'centenas', 10: 'decenas', 1: 'unidades' };
       return { t: 'mc', q: `En el número ${n}, ¿cuánto vale la cifra ${dig}?`, show: String(n), a: String(dig * pos), o: shuffle(uniq([dig, dig * 10, dig * 100, dig * 1000].filter(x => x !== dig * pos))).slice(0, 2).map(String), e: `El ${dig} está en las ${names[pos]}, así que vale ${dig * pos}.` };
@@ -259,7 +261,7 @@ Object.assign(GEN, {
     let n; do { n = rand(p.min ?? 100, p.max ?? 9999); } while (n % to === 0);
     const r = Math.round(n / to) * to, other = Math.floor(n / to) * to === r ? r + to : r - to;
     const nm = { 10: 'decena', 100: 'centena', 1000: 'unidad de millar' }[to];
-    return { t: 'mc', q: `Redondea el ${n} a la ${nm} más cercana`, show: String(n), a: String(r), o: uniq([other, r + to * (r > n ? 1 : -1) * 2].filter(x => x !== r && x >= 0)).map(String).slice(0, 2), e: `El ${n} está más cerca del ${r} que del ${other}.` };
+    return { t: 'mc', q: `Redondea el ${n} a la ${nm} más cercana`, show: String(n), a: String(r), o: uniq([other, r + to * (r > n ? 1 : -1) * 2].filter(x => x !== r && x >= 0)).map(String).slice(0, 2), e: n % to === to / 2 ? `El ${n} está justo en medio. En ese caso se redondea hacia arriba: ${r}.` : `El ${n} está más cerca del ${r} que del ${other}.` };
   },
   /** Multiplicar por una o dos cifras. { min, max, min2, max2 } */
   mulx(p) {

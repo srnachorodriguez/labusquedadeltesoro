@@ -33,7 +33,7 @@ def en(frase, es, o, e=None, **k):
     return {"q": f"¿Qué significa «{frase.rstrip('.')}»?", "en": frase, "a": es, "o": o, "wide": True, "e": e or f"«{frase.rstrip('.')}» significa «{es}».", **k}
 def di(es, frase, o, **k):
     return {"q": f"¿Cómo se dice «{es}»?", "a": frase, "o": o, "wide": True, "e": frase, "sayAfter": frase, "sayLang": "en", **k}
-def forma(es, frase): return {"t": "order", "q": f"Ordena: «{es}»", "a": frase.split(), "sep": " ", "e": frase, "sayAfter": frase, "sayLang": "en"}
+def forma(es, frase, *alt): return {"t": "order", "q": f"Ordena: «{es}»", "a": frase.split(), **({"alt": [x.split() for x in alt]} if alt else {}), "sep": " ", "e": frase, "sayAfter": frase, "sayLang": "en"}
 def une(p, e="Repasa las palabras en inglés."): return {"t": "match", "q": "Une cada palabra con su significado", "enSide": "L", "p": [list(x) for x in p], "e": e}
 
 class Niveles:

@@ -306,7 +306,7 @@ const RENDER = {
     const placed = [];
     const check = h('button', { class: 'gold big-btn', disabled: true, on: { click: () => {
       const got = placed.map(p => p.t);
-      const ok = got.join('|') === q.a.join('|');
+      const ok = [q.a, ...(q.alt || [])].some(a => a.join('|') === got.join('|')); // q.alt: otros órdenes también correctos
       [...slots.children].forEach(s => s.classList.add(ok ? 'ok' : 'ko'));
       pool.querySelectorAll('button').forEach(b => b.disabled = true);
       check.hidden = true;

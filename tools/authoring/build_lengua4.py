@@ -248,7 +248,7 @@ L.append({"id": "l4-voc-4", "zone": "voc", "title": "El diccionario y las palabr
   order("Ordena alfabéticamente", ["mapa", "mar", "masa", "mató"], "  ", "Empiezan por ma: mira la tercera letra (p, r, s, t)."),
   mc("¿Qué palabra buscarías en el diccionario para entender «corrieron»?", "correr", ["corrieron", "corrida"]),
   mc("¿Qué palabra va antes en el diccionario?", "astro", ["átomo", "azul"], "a-s va antes que a-t y a-z."),
-  mc("¿Qué palabra va después de «galaxia» en el diccionario?", "gato", ["gafas", "galleta"], "galax… < gat…"),
+  mc("¿Qué palabra va después de «galaxia» en el diccionario?", "gato", ["gafas", "gacela"], "galax… < gat…"),
   mc("En Andalucía, «estar arrecío» significa…", "tener mucho frío", ["tener hambre", "estar enfadado"]),
   mc("En el diccionario, los sustantivos aparecen en…", "singular", ["plural", "diminutivo"]),
   tf("Las palabras propias de Andalucía forman parte de la riqueza de nuestra lengua.", True),

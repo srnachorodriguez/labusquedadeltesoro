@@ -52,6 +52,7 @@ for (const ref of m.islands) {
       if (t === 'tf' && typeof it.a !== 'boolean') errors.push(`${w}: verdadero/falso necesita a: true o false`);
       if (t === 'num' && typeof it.a !== 'number') errors.push(`${w}: la respuesta numérica debe ser un número`);
       if (t === 'order' && (!Array.isArray(it.a) || it.a.length < 2)) errors.push(`${w}: ordenar necesita al menos 2 piezas`);
+      if (it.alt && it.alt.some(o => [...o].sort().join('|') !== [...it.a].sort().join('|'))) errors.push(`${w}: un orden de «alt» no tiene las mismas piezas que «a»`);
       if (t === 'match') {
         if (!Array.isArray(it.p) || it.p.length < 2) errors.push(`${w}: relacionar necesita parejas`);
         else if (new Set(it.p.map(x => x[0])).size !== it.p.length) errors.push(`${w}: parejas repetidas a la izquierda`);

@@ -1272,7 +1272,7 @@
      "a": "cocina",
      "o": [
       "cozina",
-      "coquina"
+      "cosina"
      ],
      "e": "Con i se escribe ci: cocina."
     },
@@ -2881,12 +2881,12 @@
     },
     {
      "q": "¿Cuál está bien escrita?",
-     "a": "Necesito: agua, luz y tierra.",
+     "a": "Necesito tres cosas: agua, luz y tierra.",
      "o": [
-      "Necesito agua: luz: y tierra.",
-      "Necesito, agua luz y tierra:"
+      "Necesito tres cosas agua: luz: y tierra.",
+      "Necesito: tres cosas, agua luz y tierra."
      ],
-     "e": "Dos puntos antes de la lista y comas dentro.",
+     "e": "Dos puntos para anunciar la lista y comas dentro.",
      "pic": "🌱",
      "wide": true
     },
