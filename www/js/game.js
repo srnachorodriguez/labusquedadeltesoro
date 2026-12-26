@@ -25,7 +25,7 @@ let S = null; // estado de la partida
 const di = (partes, force = false) => { if (T.habla && partes.length && (force || save.settings.voice)) return speak(partes, 'es', force); };
 const nombres = () => S.isl.names || {};
 /** Texto de una opción: puede ser un dibujo hecho por la app (figuras, mitades…) */
-const pinta = (el, t) => { if (String(t).startsWith('<svg')) { el.innerHTML = t; el.classList.add('dib'); } else { el.textContent = t; if (/^[\p{Extended_Pictographic}\uFE0F\u200D\p{Emoji_Modifier}]+$/u.test(t)) el.classList.add('emoji'); } return el; };
+const pinta = (el, t) => { if (String(t).startsWith('<svg')) { el.innerHTML = t; el.classList.add('dib'); } else { el.textContent = t; if (/[^\s-]{14}/.test(t)) el.classList.add('larga'); if (/^[\p{Extended_Pictographic}\uFE0F\u200D\p{Emoji_Modifier}]+$/u.test(t)) el.classList.add('emoji'); } return el; };
 
 export function playLevel(screen, level, nav) {
   stop();
@@ -97,7 +97,10 @@ function question() {
   if (S.review) card.append(h('p', { class: 'reviewtag' }, '🔁 Repaso: aquí no pierdes estrellas'));
   card.classList.toggle('tal', !!q.tal || S.isl.lang === 'en');
   card.append(h('div', { class: 'ask' }, h('h2', {}, q.q), T.habla ? spkBtn(diPregunta(q)) : q.listen ? spkBtn([[q.en, 'en']], true) : null));
-  if (q.pic) card.append(h('div', { class: 'pic', 'aria-hidden': 'true' }, q.pic));
+  if (q.pic) {
+    const DIB = /\p{Extended_Pictographic}(?:\uFE0F|\p{Emoji_Modifier}|\u200D\p{Extended_Pictographic})*/gu, dibujos = q.pic.match(DIB) || [];
+    card.append(dibujos.length > 4 && !q.pic.replace(DIB, '').trim() ? h('div', { class: 'pic muchos', 'aria-hidden': 'true' }, ...dibujos.map(d => h('span', {}, d))) : h('div', { class: 'pic', 'aria-hidden': 'true' }, q.pic));
+  }
   if (q.picSvg) card.append(h('div', { class: 'pic' + (q.ancho ? ' ancho' : ''), svg: q.picSvg }));
   if (q.show && !q.listen && !q.col && !q.div) {
     const show = h('div', { class: 'show' + (q.en ? ' en' : ''), style: q.small || q.show.length > 22 ? 'font-size:clamp(22px,4.6vw,34px)' : '' });
@@ -202,6 +205,7 @@ const optClass = opts => {
   const allEmoji = opts.every(o => /^\p{Extended_Pictographic}/u.test(o) && o.length <= 8);
   if (allEmoji) return 'opts emo';
   if (opts.every(o => o.startsWith('<svg'))) return 'opts dibs';
+  if (opts.every(o => o.startsWith('<svg') || /^\p{Extended_Pictographic}/u.test(o) && o.length <= 8)) return 'opts emo mezcla'; // un dibujo de la app entre emojis
   if (opts.every(o => /^[\p{Extended_Pictographic}\uFE0F]+$/u.test(o))) return 'opts grupos'; // varios dibujos por opción, para contar
   return opts.some(o => o.length > 14) ? 'opts wide' : 'opts';
 };
