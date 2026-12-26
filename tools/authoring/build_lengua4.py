@@ -91,7 +91,7 @@ L.append({"id": "l4-orto-4", "zone": "orto", "title": "b o v", "emoji": "🅱️
   mc("¿Cuál está bien escrita?", "hervir", ["herbir"], "Hervir, servir y vivir se escriben con v.", fixed=["herbir", "hervir"])]})
 L.append({"id": "l4-orto-5", "zone": "orto", "title": "g o j", "emoji": "🦒",
  "reading": ficha("La g y la j", "Ga, go, gu suenan suave: gato, goma, gusano.\nPara el sonido suave con e, i se escribe gue, gui: guerra, guitarra.\nSi la u suena, lleva diéresis: pingüino, cigüeña.\nGe, gi y je, ji suenan igual: gente, girasol, jefe, jirafa.\nLos verbos terminados en -ger y -gir van con g: coger, elegir (menos tejer)."),
- "items": [fw("_irafa", "j", ["g"], "🦒"), fw("_irasol", "g", ["j"], "🌻"), fw("_ente", "g", ["j"]), fw("ca_a", "j", ["g"], "📦"),
+ "items": [fw("_irafa", "j", ["g"], "🦒"), fw("_irasol", "g", ["j"], "🌻"), fw("_ente", "g", ["j"]), fw("te_ado", "j", ["g"], "🏠"),
   fw("co_er", "g", ["j"]), fw("ele_ir", "g", ["j"]), fw("re_alo", "g", ["j"], "🎁"), fw("ore_a", "j", ["g"], "👂"),
   fill("___itarra", "gu", ["g", "j"], "Para que suene suave delante de i se escribe gui: guitarra.", q="¿Qué letras faltan?", pic="🎸"),
   fill("ping___ino", "ü", ["u", "w"], "La u suena, por eso lleva diéresis: pingüino.", q="¿Qué letra falta?", pic="🐧"),

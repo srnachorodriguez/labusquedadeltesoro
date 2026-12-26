@@ -229,7 +229,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las fases de la Luna",
+     "q": "Ordena las fases de la Luna, empezando por la luna nueva",
      "a": [
       "luna nueva",
       "cuarto creciente",
@@ -599,7 +599,7 @@
      "e": "Allí están el Gobierno y el Congreso."
     },
     {
-     "q": "¿Qué comunidad está al norte de Andalucía?",
+     "q": "¿Qué comunidad limita con Andalucía por el norte?",
      "a": "Extremadura",
      "o": [
       "Galicia",

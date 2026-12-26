@@ -254,7 +254,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las fases de la Luna",
+     "q": "Ordena las fases de la Luna, empezando por la luna nueva",
      "a": [
       "luna nueva",
       "cuarto creciente",

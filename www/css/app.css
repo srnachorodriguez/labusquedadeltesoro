@@ -799,4 +799,4 @@ textarea{font:600 15px/1.35 Nunito,sans-serif;border:3px solid var(--parch-line)
   .tuto .tsay .bubble{font-size:18px}
   .tuto .tmascot .mascot img{height:140px}
 }
-@media(max-width:340px){.tstars .lv{width:62px;height:62px;min-width:0;min-height:0}.tuto .steps span{width:32px}.tpath{gap:6px}.tpath .lv{width:58px;height:58px}}
+@media(max-width:340px){.tstars{gap:8px}.tstars .bigstars{font-size:38px}.tstars .lv{width:62px;height:62px;min-width:0;min-height:0}.tuto .steps span{width:32px}.tpath{gap:6px}.tpath .lv{width:58px;height:58px}}

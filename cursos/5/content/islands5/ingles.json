@@ -730,7 +730,7 @@
      "a": "often",
      "o": [
       "always",
-      "much"
+      "never"
      ],
      "e": "How often…?",
      "sayAfter": "How often do you swim?",
@@ -999,7 +999,7 @@
      "a": "Where",
      "o": [
       "Who",
-      "Why"
+      "Which"
      ],
      "e": "Pregunta por el lugar.",
      "sayAfter": "Where do you live?",
@@ -1012,7 +1012,7 @@
      "a": "Who",
      "o": [
       "When",
-      "Where"
+      "Why"
      ],
      "e": "Pregunta por una persona.",
      "sayAfter": "Who is that man?",
@@ -1387,8 +1387,8 @@
      "show": "The sea is very ___.",
      "a": "deep",
      "o": [
-      "high",
-      "old"
+      "tall",
+      "happy"
      ],
      "e": "Deep, profundo.",
      "sayAfter": "The sea is very deep.",
@@ -3904,7 +3904,7 @@
        [
         "now",
         "every day",
-        "today"
+        "at the moment"
        ]
       ]
      ],
@@ -4183,14 +4183,14 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "___ you see the match?",
+     "show": "___ you see the match yesterday?",
      "a": "Did",
      "o": [
       "Do",
       "Was"
      ],
      "e": "Pasado: did.",
-     "sayAfter": "Did you see the match?",
+     "sayAfter": "Did you see the match yesterday?",
      "sayLang": "en"
     },
     {

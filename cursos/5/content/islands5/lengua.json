@@ -1647,7 +1647,7 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "Llovía mucho; ___, salimos.",
+     "show": "Llovía mucho; ___, fuimos de excursión.",
      "a": "sin embargo",
      "o": [
       "por eso",
@@ -1705,7 +1705,7 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "___, recogimos el campamento y nos fuimos.",
+     "show": "___, nos despedimos y terminó el viaje.",
      "a": "Por último",
      "o": [
       "Primero",
@@ -2017,7 +2017,7 @@
      "q": "¿Cuál es el comparativo de «bueno»?",
      "a": "mejor",
      "o": [
-      "más bueno",
+      "buenísimo",
       "óptimo"
      ],
      "e": "Bueno, mejor, óptimo."
@@ -3755,11 +3755,11 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "Hoy ___ encontrado una moneda.",
+     "show": "Hoy yo ___ encontrado una moneda.",
      "a": "he",
      "o": [
       "e",
-      "había"
+      "ha"
      ],
      "e": "Hoy: he encontrado. Haber va con h."
     },
@@ -3967,7 +3967,7 @@
      "q": "¿Qué falta? «Abrió la caja y dentro había_»",
      "a": "…",
      "o": [
-      ":",
+      ";",
       ","
      ],
      "e": "La frase queda sin acabar.",
@@ -4430,7 +4430,7 @@
      "a": "gaditano",
      "o": [
       "cadizeño",
-      "cadicense"
+      "cadizano"
      ],
      "e": "De Gades, su nombre antiguo."
     },
@@ -4438,7 +4438,7 @@
      "q": "¿Cómo se llama quien es de Huelva?",
      "a": "onubense",
      "o": [
-      "huelveño",
+      "huelvitano",
       "huelvino"
      ],
      "e": "De Onuba, su nombre antiguo."
@@ -4447,7 +4447,7 @@
      "q": "¿Cómo se llama quien es de Egipto?",
      "a": "egipcio",
      "o": [
-      "egiptano",
+      "egiptés",
       "egipteño"
      ],
      "e": "Egipto, egipcia, egipcio.",
@@ -5135,7 +5135,7 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "El grupo de turistas ___ fotos.",
+     "show": "El grupo ___ fotos.",
      "a": "hace",
      "o": [
       "hacen",
@@ -5738,7 +5738,7 @@
      "a": "hierro",
      "o": [
       "ierro",
-      "hiero"
+      "iero"
      ],
      "e": "Hie- va con h."
     },
@@ -7573,11 +7573,11 @@
        "ciclo"
       ],
       [
-       "bi",
-       "sílaba"
+       "ante",
+       "ayer"
       ]
      ],
-     "e": "Supermercado, deshacer, triciclo, bisílaba."
+     "e": "Supermercado, deshacer, triciclo, anteayer."
     },
     {
      "t": "match",

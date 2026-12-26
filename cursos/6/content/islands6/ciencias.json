@@ -813,15 +813,27 @@
      "wide": true
     },
     {
-     "t": "order",
-     "q": "¿Qué haces si te acosan por la red?",
-     "a": [
-      "no responder",
-      "guardar capturas",
-      "bloquear",
-      "contarlo"
+     "t": "sort",
+     "q": "Te acosan por la red. ¿Se hace o no?",
+     "g": [
+      [
+       "Sí",
+       [
+        "guardar capturas",
+        "bloquear",
+        "contarlo"
+       ]
+      ],
+      [
+       "No",
+       [
+        "insultar",
+        "callárselo",
+        "borrar las pruebas"
+       ]
+      ]
      ],
-     "e": "Las capturas son pruebas."
+     "e": "No respondas. Guarda las pruebas, bloquea y cuéntalo a un adulto."
     },
     {
      "q": "«¡Has ganado un móvil! Escribe aquí la tarjeta de tus padres.» Es…",

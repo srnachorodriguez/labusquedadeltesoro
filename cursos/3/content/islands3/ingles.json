@@ -2990,7 +2990,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las estaciones",
+     "q": "Ordena las estaciones, empezando por la primavera",
      "a": [
       "spring",
       "summer",

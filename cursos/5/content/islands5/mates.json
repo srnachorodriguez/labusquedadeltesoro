@@ -926,7 +926,30 @@
       "+",
       "resto"
      ],
-     "e": "Tiene que dar el dividendo."
+     "e": "Tiene que dar el dividendo.",
+     "alt": [
+      [
+       "cociente",
+       "×",
+       "divisor",
+       "+",
+       "resto"
+      ],
+      [
+       "resto",
+       "+",
+       "divisor",
+       "×",
+       "cociente"
+      ],
+      [
+       "resto",
+       "+",
+       "cociente",
+       "×",
+       "divisor"
+      ]
+     ]
     },
     {
      "t": "tf",

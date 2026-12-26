@@ -893,7 +893,15 @@
      "sep": " ",
      "e": "We played tennis yesterday",
      "sayAfter": "We played tennis yesterday",
-     "sayLang": "en"
+     "sayLang": "en",
+     "alt": [
+      [
+       "yesterday",
+       "We",
+       "played",
+       "tennis"
+      ]
+     ]
     },
     {
      "t": "tf",
@@ -2332,7 +2340,7 @@
      "a": "water",
      "o": [
       "waters",
-      "wash"
+      "read"
      ],
      "e": "Water también es regar.",
      "sayAfter": "You should water the plants every day.",
@@ -2704,7 +2712,7 @@
      "a": "between",
      "o": [
       "next",
-      "opposite"
+      "left"
      ],
      "e": "Entre dos cosas.",
      "sayAfter": "The museum is between the bank and the park.",
@@ -3034,14 +3042,14 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "There ___ a castle here.",
+     "show": "There ___ a castle here in 1500.",
      "a": "was",
      "o": [
       "were",
       "is"
      ],
      "e": "Una cosa, pasado.",
-     "sayAfter": "There was a castle here.",
+     "sayAfter": "There was a castle here in 1500.",
      "sayLang": "en"
     },
     {

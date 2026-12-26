@@ -138,7 +138,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las estaciones",
+     "q": "Ordena las estaciones, empezando por la primavera",
      "a": [
       "primavera",
       "verano",
@@ -364,7 +364,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las fases",
+     "q": "Ordena las fases de la Luna, empezando por la nueva",
      "a": [
       "nueva",
       "creciente",
@@ -1890,7 +1890,7 @@
     },
     {
      "t": "tf",
-     "q": "Andalucía tiene costa en dos mares distintos.",
+     "q": "Andalucía tiene costa en un mar y en un océano.",
      "a": true,
      "e": "El mar Mediterráneo y el océano Atlántico."
     }

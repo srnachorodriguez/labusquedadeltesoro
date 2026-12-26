@@ -54,7 +54,7 @@ export const GEN = {
   mulsum(p) {
     const t = pick(p.tables || [2, 3, 5]), k = rand(2, 5);
     const a = `${t} × ${k}`;
-    const o = uniq([`${k} × ${k}`, `${t} + ${k}`, `${t} × ${k + 1}`, `${t + 1} × ${k}`]).filter(x => x !== a).slice(0, 2);
+    const o = uniq([`${k} × ${k}`, `${t} + ${k}`, `${t} × ${k + 1}`, `${t + 1} × ${k}`]).filter(x => x !== a && !(x.includes('+') && t + k === t * k)).slice(0, 2);
     return { t: 'mc', q: '¿Qué multiplicación es igual a esta suma?', show: Array(k).fill(t).join(' + '), a, o, e: `Sumar ${k} veces el ${t} es ${t} × ${k} = ${t * k}.` };
   },
   emojimul(p) {
@@ -95,7 +95,7 @@ export const GEN = {
   words(p) {
     const n = rand(p.min ?? 100, p.max ?? 999);
     const top = p.max ?? 999, big = top >= 1000 ? 1000 : 100;
-    const fake = uniq(shuffle([n + 10, n - 10 > 0 ? n - 10 : n + 20, n + big <= top ? n + big : n - big, n + 100 <= top ? n + 100 : n - 100, Number(String(n).split('').reverse().join(''))]).filter(x => x !== n && x > 0 && x <= top)).slice(0, 2);
+    const fake = uniq(shuffle([n + 10, n - 10 > 0 ? n - 10 : n + 20, n + big <= top ? n + big : n - big, n + 100 <= top ? n + 100 : n - 100, Number(String(n).split('').reverse().join(''))]).concat(n - 1).filter(x => x !== n && x > 0 && x <= top)).slice(0, 2);
     if (Math.random() < .5) return { t: 'mc', q: '¿Cómo se escribe este número?', show: String(n), a: words(n), o: fake.map(words), wide: true, e: `${n} se escribe «${words(n)}».` };
     return { t: 'mc', q: '¿Qué número es?', show: words(n), small: true, a: String(n), o: fake.map(String), e: `«${words(n)}» es el ${n}.` };
   },
@@ -240,9 +240,10 @@ Object.assign(GEN, {
     const kind = pick(['um', 'c', 'd', 'compose', 'value', 'value', 'expand']);
     if (kind === 'compose') return { t: 'num', q: '¿Qué número es?', show: `${um} UM + ${c} C + ${d} D + ${u} U`, small: true, a: n, e: `${um} unidades de millar, ${c} centenas, ${d} decenas y ${u} unidades forman el ${n}.` };
     if (kind === 'expand') {
+      if (n % 1000 === 0) return GEN.place4(p); // «8000 = 8000» no enseña nada
       const a = [um * 1000, c * 100, d * 10, u].filter(Boolean).join(' + ');
       const bad1 = [um * 100, c * 10, d, u].filter(Boolean).join(' + ') || '0';
-      const bad2 = [um * 1000, c * 10, d * 100, u].filter(Boolean).join(' + ');
+      const bad2 = (c !== d ? [um * 1000, c * 10, d * 100, u] : c ? [um * 1000, c * 100, d, u] : [um * 1000, u * 10]).filter(Boolean).join(' + '); // con c = d, cambiarlas de sitio daría lo mismo
       return { t: 'mc', q: `¿Cuál es la descomposición del ${n}?`, show: String(n), a, o: uniq([bad1, bad2].filter(x => x !== a)), wide: true, e: `${n} = ${a}.` };
     }
     if (kind === 'value') {
@@ -258,10 +259,10 @@ Object.assign(GEN, {
   /** Redondear a la decena, centena o millar más cercano. { to: [10, 100, 1000] } */
   roundto(p) {
     const to = pick(p.to || [10, 100]);
-    let n; do { n = rand(p.min ?? 100, p.max ?? 9999); } while (n % to === 0);
+    let n; do { n = rand(p.min ?? 100, p.max ?? 9999); } while (n % to === 0 || n < to / 2);
     const r = Math.round(n / to) * to, other = Math.floor(n / to) * to === r ? r + to : r - to;
     const nm = { 10: 'decena', 100: 'centena', 1000: 'unidad de millar' }[to];
-    return { t: 'mc', q: `Redondea el ${n} a la ${nm} más cercana`, show: String(n), a: String(r), o: uniq([other, r + to * (r > n ? 1 : -1) * 2].filter(x => x !== r && x >= 0)).map(String).slice(0, 2), e: n % to === to / 2 ? `El ${n} está justo en medio. En ese caso se redondea hacia arriba: ${r}.` : `El ${n} está más cerca del ${r} que del ${other}.` };
+    return { t: 'mc', q: `Redondea el ${n} a la ${nm} más cercana`, show: String(n), a: String(r), o: uniq([other, r + to * (r > n ? 1 : -1) * 2, r + to * 2].filter(x => x !== r && x >= 0)).map(String).slice(0, 2), e: n % to === to / 2 ? `El ${n} está justo en medio. En ese caso se redondea hacia arriba: ${r}.` : `El ${n} está más cerca del ${r} que del ${other}.` };
   },
   /** Multiplicar por una o dos cifras. { min, max, min2, max2 } */
   mulx(p) {
@@ -294,7 +295,7 @@ Object.assign(GEN, {
       return { t: 'mc', q: '¿Qué fracción está coloreada?', picSvg: fracSvg(k, d), a: `${k}/${d}`, o, e: `Hay ${d} partes iguales (denominador) y ${k} coloreadas (numerador): ${k}/${d}.` };
     }
     if (kind === 'paint') { const dd = pick([2, 3, 4, 5, 6, 8, 9, 10, 12].filter(x => x <= (p.maxd ?? 12))), kk = rand(1, dd - 1); return { t: 'paint', q: `Colorea ${fracWords(kk, dd)}`, show: `${kk}/${dd}`, k: kk, d: dd, e: `Hay ${dd} partes iguales y se colorean ${kk}: ${kk}/${dd}.` }; }
-    if (kind === 'words') return { t: 'mc', q: '¿Cómo se lee esta fracción?', show: `${k}/${d}`, a: fracWords(k, d), o: uniq([d > 2 ? fracWords(k, d - 1) : fracWords(k, 3), fracWords(Math.min(k + 1, d - 1) === k ? 1 : k + 1, d)]).filter(x => x !== fracWords(k, d)).slice(0, 2), wide: true, e: `${k}/${d} se lee «${fracWords(k, d)}».` };
+    if (kind === 'words') return { t: 'mc', q: '¿Cómo se lee esta fracción?', show: `${k}/${d}`, a: fracWords(k, d), o: uniq([d > 2 ? fracWords(k, d - 1) : fracWords(k, 3), fracWords(Math.min(k + 1, d - 1) === k ? 1 : k + 1, d), fracWords(1, 4)]).filter(x => x !== fracWords(k, d)).slice(0, 2), wide: true, e: `${k}/${d} se lee «${fracWords(k, d)}».` };
     if (kind === 'of') {
       const dd = pick([2, 3, 4, 5, 10]), kk = rand(1, dd - 1), n = dd * rand(2, 10);
       return { t: 'num', q: `¿Cuánto es ${kk}/${dd} de ${n}?`, show: `${kk}/${dd} de ${n}`, a: n / dd * kk, paper: true, e: `Divide ${n} entre ${dd} (= ${n / dd}) y multiplica por ${kk}: ${n / dd * kk}.` };
@@ -367,7 +368,7 @@ Object.assign(GEN, {
     if (op === '-') { a = rand(1000, 9999); b = rand(100, a - 1); r = a - b; }
     if (op === '×') { a = rand(12, 999); b = rand(2, 9); r = a * b; }
     if (op === ':') { b = rand(2, 9); r = rand(12, 300); a = b * r; }
-    const wrong = Math.random() < .5, shown = wrong ? r + pick([-10, 10, -1, 1, 100]) : r;
+    const wrong = Math.random() < .5, shown = wrong ? r + pick(r > 10 ? [-10, 10, -1, 1, 100] : [1, 10, 100]) : r;
     const proof = { '+': `${shown} − ${b} = ${shown - b}`, '-': `${shown} + ${b} = ${shown + b}`, '×': `${shown} : ${b} debería dar ${a}`, ':': `${shown} × ${b} = ${shown * b}` }[op];
     return { t: 'tf', q: '¿Está bien hecha esta cuenta? Haz la prueba.', show: `${a} ${op} ${b} = ${shown}`, a: !wrong, paper: true, e: wrong ? `No: ${a} ${op} ${b} = ${r}. La prueba (${proof}) no da lo que debería.` : `Sí. La prueba lo confirma: ${proof}.` };
   }

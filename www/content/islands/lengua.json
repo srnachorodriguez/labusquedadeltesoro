@@ -3208,8 +3208,8 @@
      "show": "Yo quiero mucho a ___ madre.",
      "a": "mi",
      "o": [
-      "tu",
-      "vuestra"
+      "mis",
+      "mío"
      ],
      "e": "Es la madre de quien habla: mi."
     },
@@ -3220,7 +3220,7 @@
      "a": "nuestros",
      "o": [
       "nuestra",
-      "vuestros"
+      "nuestro"
      ],
      "e": "Son de nosotros y son varios: nuestros."
     },

@@ -1917,7 +1917,7 @@
      "listen": true,
      "a": "🥶",
      "o": [
-      "❄️",
+      "☀️",
       "⛈️"
      ],
      "e": "cold = frío 🥶"
@@ -1928,7 +1928,7 @@
      "show": "cold",
      "a": "frío",
      "o": [
-      "nevado",
+      "soleado",
       "tormenta"
      ],
      "e": "cold significa «frío»."
@@ -1938,7 +1938,7 @@
      "pic": "🥶",
      "a": "cold",
      "o": [
-      "snowy",
+      "sunny",
       "storm"
      ],
      "e": "«frío» en inglés es «cold».",
@@ -2336,7 +2336,7 @@
     },
     {
      "t": "order",
-     "q": "Ordena las estaciones",
+     "q": "Ordena las estaciones, empezando por la primavera",
      "a": [
       "spring",
       "summer",
@@ -6495,7 +6495,7 @@
      "a": "🎩",
      "o": [
       "👖",
-      "🧢"
+      "👟"
      ],
      "e": "hat = sombrero 🎩"
     },
@@ -6506,7 +6506,7 @@
      "a": "sombrero",
      "o": [
       "falda",
-      "gorra"
+      "zapatos"
      ],
      "e": "hat significa «sombrero»."
     },
@@ -6516,7 +6516,7 @@
      "a": "hat",
      "o": [
       "skirt",
-      "cap"
+      "shoes"
      ],
      "e": "«sombrero» en inglés es «hat».",
      "sayAfter": "hat",
