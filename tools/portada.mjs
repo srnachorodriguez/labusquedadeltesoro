@@ -104,6 +104,7 @@ const seccionOpiniones = D => {
   const l = opiniones.filter(o => !D || !o.curso || o.curso === D.curso).slice(0, 6);
   return l.length ? `  <section class="wrap" id="opiniones">
     <div class="tablon">
+      ${(D ? [D] : lista).map(x => `<span class="tb tb${x.curso}"></span>`).join('')}
       <h2>Lo que cuentan las familias${l.some(o => /profe|maestr/i.test(o.quien)) ? ' y los profes' : ''}</h2>
       <div class="opiniones">
 ${l.map(o => `        <figure><blockquote>${textoOpinion(o)}</blockquote><figcaption>${escapar(o.quien)}</figcaption></figure>\n`).join('')}      </div>

@@ -5,6 +5,11 @@
 @font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(fonts/nunito-latin-800-normal.woff2) format('woff2')}
 
 :root{
+  /* Dibujos que comparten la franja de cada curso y el tablón de opiniones */
+  --piedra:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='56'%3E%3Cg fill='none' stroke='%239a8258' stroke-width='2' opacity='.42'%3E%3Cpath d='M0 1h120M0 29h120M30 1v28M90 1v28M0 29v28M60 29v28'/%3E%3C/g%3E%3C/svg%3E");
+  --valla:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='150'%3E%3Cg fill='none' stroke='%23a8743f' stroke-width='2' opacity='.3'%3E%3Cpath d='M0 50h180M0 100h180M60 0v50M140 50v50M40 100v50'/%3E%3Cpath d='M8 18q22 8 44 0M70 30q40-10 100 2M10 74q50-10 120 0M150 82q12-6 26 0M50 128q50 10 120-2M6 122q14 6 28 0'/%3E%3C/g%3E%3C/svg%3E");
+  --seto:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='34'%3E%3Cpath d='M0 34V20q8-14 22-9 8-14 26-6 12-9 24 2 14-8 24 3 14-10 28 0 10-6 20 2 10-3 16 8v14z' fill='%235fa04e'/%3E%3Cpath d='M0 34v-7q12-8 24-3 14-8 28 0 14-7 28 1 14-8 28 0 14-7 26 1 14-6 26 3v5z' fill='%237dbb62'/%3E%3Cg transform='translate(28 18) scale(0.75)' opacity='1'%3E%3Ccircle cx='0' cy='-6' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='6' cy='-2' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='4' cy='5' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='-4' cy='5' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='-6' cy='-2' r='5' fill='%23ffd3e2'/%3E%3Ccircle r='3.4' fill='%23ffe28a'/%3E%3C/g%3E%3Cg transform='translate(76 24) scale(0.65)' opacity='1'%3E%3Ccircle cx='0' cy='-6' r='5' fill='%23fff'/%3E%3Ccircle cx='6' cy='-2' r='5' fill='%23fff'/%3E%3Ccircle cx='4' cy='5' r='5' fill='%23fff'/%3E%3Ccircle cx='-4' cy='5' r='5' fill='%23fff'/%3E%3Ccircle cx='-6' cy='-2' r='5' fill='%23fff'/%3E%3Ccircle r='3.4' fill='%23ffe28a'/%3E%3C/g%3E%3Cg transform='translate(122 17) scale(0.75)' opacity='1'%3E%3Ccircle cx='0' cy='-6' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='6' cy='-2' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='4' cy='5' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='-4' cy='5' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='-6' cy='-2' r='5' fill='%23ffd3e2'/%3E%3Ccircle r='3.4' fill='%23ffe28a'/%3E%3C/g%3E%3C/svg%3E");
+  --estrellas:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='90'%3E%3Cg fill='%23fff'%3E%3Ccircle cx='12' cy='16' r='1.1' opacity='.7'/%3E%3Ccircle cx='70' cy='8' r='.8' opacity='.5'/%3E%3Ccircle cx='130' cy='30' r='1.4' opacity='.8'/%3E%3Ccircle cx='44' cy='70' r='.9' opacity='.55'/%3E%3Ccircle cx='108' cy='78' r='1' opacity='.6'/%3E%3C/g%3E%3C/svg%3E");
   --sea:#1f9ad8;--sea2:#0f5f9e;--sea3:#5fd0f2;--deep:#0a3f73;
   --parch:#fdf2d8;--parch2:#f3dcaa;--parch-line:#e2c48a;--parch-hi:#fffaf0;
   --wood:#a5642f;--wood2:#7c4520;--wood3:#4a2810;--wood-hi:#c98a4f;--wood-txt:#fff3d6;
@@ -267,7 +272,7 @@ body.fondo4 .bar nav a:hover,body.fondo4 .bar nav a:focus-visible{color:#fff;bac
 /* Franja de 4º: nebulosa, planeta con anillo, estrella fugaz y asignaturas en chapas */
 .espacio .cbanner{padding:26px 0;border:0;
   background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='90'%3E%3Cg fill='%23fff'%3E%3Ccircle cx='12' cy='16' r='1.1' opacity='.7'/%3E%3Ccircle cx='70' cy='8' r='.8' opacity='.5'/%3E%3Ccircle cx='130' cy='30' r='1.4' opacity='.8'/%3E%3Ccircle cx='44' cy='70' r='.9' opacity='.55'/%3E%3Ccircle cx='108' cy='78' r='1' opacity='.6'/%3E%3C/g%3E%3C/svg%3E"),
+    var(--estrellas),
     radial-gradient(40% 120% at 18% 50%,rgba(255,138,216,.30),transparent 70%),
     radial-gradient(35% 140% at 70% 0%,rgba(95,208,242,.22),transparent 70%),
     linear-gradient(100deg,#1c1650 0,#3a2c92 45%,#251c66 100%);
@@ -339,11 +344,26 @@ h2 small{font:600 17px Nunito,sans-serif;color:var(--ink2);white-space:nowrap}
 .zona ul{margin:0;padding-left:22px}
 @media print{.top,.cursel,.botones,.arriba{display:none}body,.curso{background:none!important}.contenidos,.contenidos h1{color:#000;text-shadow:none}.card{box-shadow:none;background:none}}
 
-/* Opiniones: notas de papel clavadas en un tablón de madera */
-.tablon{padding:clamp(20px,3.4vw,36px);border-radius:26px;border:5px solid #4a2810;
+/* Opiniones: notas de papel clavadas en un tablón. El tablón es del material de cada curso: muralla en 1º, madera en 2º,
+   valla con flores en 3º y noche estrellada en 4º. En la portada están todos (.tb1, .tb2...), uno encima de otro, y se ve
+   el del diseño que toca (.temaN); en la página de un curso, solo el suyo. Un curso sin .tbN propio sale de madera. */
+.tablon{--rotulo:#fff3d6;--rotulo2:rgba(50,20,0,.6);--firma:#b3301c;--chincheta:#ec4a2e;position:relative;isolation:isolate;padding:clamp(25px,3.8vw,41px)}
+.tema1 .tablon,.reino .tablon{--rotulo:#1d438c;--rotulo2:#fff6df;--firma:#1f52ab;--chincheta:#2c5fb8}
+.tema3 .tablon,.bosque .tablon{--rotulo:#93365a;--rotulo2:#fff3da;--firma:#a02c58;--chincheta:#cf4f82}
+.tema4 .tablon,.espacio .tablon{--rotulo:#ffdf73;--rotulo2:#17123f;--firma:#5b49b8;--chincheta:#f6b81c}
+.tb{position:absolute;z-index:-1;inset:0;border-radius:26px;border:5px solid #4a2810;
   background:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 103px,rgba(45,18,3,.5) 103px 106px,rgba(255,220,170,.22) 106px 108px),repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 13px,rgba(60,25,5,.1) 13px 15px),linear-gradient(#b97842,#a5642f 50%,#8a4f25);
   box-shadow:inset 0 3px 0 rgba(255,220,170,.45),0 7px 0 #4a2810,0 16px 30px rgba(2,30,60,.35)}
-.tablon h2{margin-bottom:34px;color:#fff3d6;text-align:center;font-size:clamp(27px,5vw,38px);font-weight:700;text-shadow:0 3px 0 rgba(50,20,0,.6)}
+.tb1{border-color:#8d7650;border-width:0 4px 6px;border-radius:0 0 10px 10px;background:var(--piedra),linear-gradient(#f3e6c8,#dcc697);box-shadow:inset 0 4px 0 #fff6df,0 14px 26px rgba(10,30,80,.4)}
+.tb1::before{content:"";position:absolute;left:-4px;right:-4px;top:-20px;height:20px;background:linear-gradient(90deg,#f3e6c8 20px,#c9b283 20px 22px,transparent 22px 50px,#fff6df 50px 52px,#f3e6c8 52px) 0 0/72px 100% round}
+.tb3{border-color:#8a5a2e;border-width:0 4px 6px;border-radius:0 0 14px 14px;background:var(--valla),linear-gradient(#f6e2bd,#e2bf8a);box-shadow:inset 0 4px 0 #fff3da,0 14px 26px rgba(20,45,25,.4)}
+.tb3::before{content:"";position:absolute;left:-10px;right:-10px;top:-29px;height:34px;background:var(--seto) 0 0/160px 34px round}
+.tb4{border:3px solid transparent;
+  background:var(--estrellas) padding-box,radial-gradient(45% 70% at 12% 25%,rgba(255,138,216,.3),transparent 70%) padding-box,radial-gradient(45% 80% at 85% 90%,rgba(95,208,242,.2),transparent 70%) padding-box,linear-gradient(120deg,#1c1650,#3a2c92 50%,#251c66) padding-box,linear-gradient(100deg,#ffcf3a,#ff8ad8 35%,#8c7ae0 65%,#ffcf3a) border-box;
+  box-shadow:0 0 28px rgba(140,122,224,.45),0 16px 30px rgba(5,4,30,.5)}
+.general .tb{opacity:0;transition:opacity 1.2s}
+.tema1 .tb1,.tema2 .tb2,.tema3 .tb3,.tema4 .tb4,.tema5 .tb5,.tema6 .tb6{opacity:1}
+.tablon h2{margin-bottom:34px;color:var(--rotulo);text-align:center;font-size:clamp(27px,5vw,38px);font-weight:700;text-shadow:0 3px 0 var(--rotulo2);transition:color 1.2s,text-shadow 1.2s}
 .opiniones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:38px 36px;align-items:start}
 .opiniones figure{position:relative;margin:0;padding:36px 28px 22px;color:#3a2410;border-radius:4px;transform:rotate(-1.3deg);
   background:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 31px,rgba(70,130,180,.2) 31px 32px) 0 4px,#fffdf5;box-shadow:0 2px 3px rgba(40,15,0,.35),0 14px 20px rgba(40,15,0,.35)}
@@ -351,11 +371,12 @@ h2 small{font:600 17px Nunito,sans-serif;color:var(--ink2);white-space:nowrap}
 /* En tableta caben dos por fila: si son impares, la última va centrada */
 @media (min-width:660px) and (max-width:987px){.opiniones figure:last-child:nth-child(odd):not(:only-child){grid-column:1/-1;justify-self:center;width:calc(50% - 18px)}}
 .opiniones figure:only-child{width:min(620px,100%);justify-self:center}
-.opiniones figure::before{content:"";position:absolute;left:calc(50% - 13px);top:-11px;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb3a0,#ec4a2e 45%,#8a2212);box-shadow:0 5px 5px rgba(40,15,0,.45)}
+.opiniones figure::before{content:"";position:absolute;left:calc(50% - 13px);top:-11px;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.65),rgba(255,255,255,0) 45%,rgba(30,5,20,.5)) var(--chincheta);box-shadow:0 5px 5px rgba(40,15,0,.45);transition:background-color 1.2s}
 .opiniones blockquote{margin:0;font-size:18.5px;line-height:32px}
 .opiniones blockquote::before{content:"«"}.opiniones blockquote::after{content:"»"}
 .opiniones mark{margin:0 -3px;padding:0 3px;color:inherit;font-weight:800;background:linear-gradient(transparent 12%,#ffe27a 12% 88%,transparent 88%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.opiniones figcaption{font:600 18px/32px Fredoka,sans-serif;color:#b3301c;text-align:right}
+.opiniones figcaption{font:600 18px/32px Fredoka,sans-serif;color:var(--firma);text-align:right;transition:color 1.2s}
+@media (prefers-reduced-motion:reduce){.general .tb,.tablon h2,.opiniones figure::before,.opiniones figcaption{transition:none}}
 .contact .opinar{margin:20px auto 0}
 
 /* Dirección equivocada */
@@ -401,7 +422,7 @@ body.fondo1 .arriba{background:linear-gradient(#4a83dc,#2c5fb8);border-color:#ff
 /* Franja: muralla de piedra con almenas; el dragón vuela por encima */
 .curso.reino{margin-top:36px}
 .reino .cbanner{padding:26px 0;border:0;border-bottom:5px solid #8d7650;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='56'%3E%3Cg fill='none' stroke='%239a8258' stroke-width='2' opacity='.42'%3E%3Cpath d='M0 1h120M0 29h120M30 1v28M90 1v28M0 29v28M60 29v28'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(#f3e6c8,#dcc697);
+  background:var(--piedra),linear-gradient(#f3e6c8,#dcc697);
   box-shadow:inset 0 4px 0 #fff6df,0 8px 18px rgba(10,30,80,.35)}
 .reino .cbanner::before{content:"";position:absolute;left:0;right:0;top:-20px;height:20px;
   background:repeating-linear-gradient(90deg,#fff6df 0 2px,#f3e6c8 2px 42px,#c9b283 42px 44px,transparent 44px 72px)}
@@ -437,8 +458,8 @@ body.fondo3 .bar nav a{color:#fff}
 body.fondo3 .arriba{background:linear-gradient(#d4668f,#b04771);border-color:#ffcf3a;box-shadow:inset 0 3px 0 rgba(255,255,255,.35),0 4px 0 #6b2440,0 8px 16px rgba(0,0,0,.3)}
 /* Franja: valla de madera con un seto en flor; el globo flota por encima */
 .bosque .cbanner{padding:26px 0;border:0;border-bottom:5px solid #8a5a2e;color:#4a2c14;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='150'%3E%3Cg fill='none' stroke='%23a8743f' stroke-width='2' opacity='.3'%3E%3Cpath d='M0 50h180M0 100h180M60 0v50M140 50v50M40 100v50'/%3E%3Cpath d='M8 18q22 8 44 0M70 30q40-10 100 2M10 74q50-10 120 0M150 82q12-6 26 0M50 128q50 10 120-2M6 122q14 6 28 0'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(#f6e2bd,#e2bf8a);box-shadow:inset 0 4px 0 #fff3da,0 8px 18px rgba(20,45,25,.35)}
-.bosque .cbanner::before{content:"";position:absolute;left:0;right:0;top:-30px;height:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='34'%3E%3Cpath d='M0 34V20q8-14 22-9 8-14 26-6 12-9 24 2 14-8 24 3 14-10 28 0 10-6 20 2 10-3 16 8v14z' fill='%235fa04e'/%3E%3Cpath d='M0 34v-7q12-8 24-3 14-8 28 0 14-7 28 1 14-8 28 0 14-7 26 1 14-6 26 3v5z' fill='%237dbb62'/%3E%3Cg transform='translate(28 18) scale(0.75)' opacity='1'%3E%3Ccircle cx='0' cy='-6' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='6' cy='-2' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='4' cy='5' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='-4' cy='5' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='-6' cy='-2' r='5' fill='%23ffd3e2'/%3E%3Ccircle r='3.4' fill='%23ffe28a'/%3E%3C/g%3E%3Cg transform='translate(76 24) scale(0.65)' opacity='1'%3E%3Ccircle cx='0' cy='-6' r='5' fill='%23fff'/%3E%3Ccircle cx='6' cy='-2' r='5' fill='%23fff'/%3E%3Ccircle cx='4' cy='5' r='5' fill='%23fff'/%3E%3Ccircle cx='-4' cy='5' r='5' fill='%23fff'/%3E%3Ccircle cx='-6' cy='-2' r='5' fill='%23fff'/%3E%3Ccircle r='3.4' fill='%23ffe28a'/%3E%3C/g%3E%3Cg transform='translate(122 17) scale(0.75)' opacity='1'%3E%3Ccircle cx='0' cy='-6' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='6' cy='-2' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='4' cy='5' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='-4' cy='5' r='5' fill='%23ffd3e2'/%3E%3Ccircle cx='-6' cy='-2' r='5' fill='%23ffd3e2'/%3E%3Ccircle r='3.4' fill='%23ffe28a'/%3E%3C/g%3E%3C/svg%3E") 0 0/160px 34px repeat-x}
+  background:var(--valla),linear-gradient(#f6e2bd,#e2bf8a);box-shadow:inset 0 4px 0 #fff3da,0 8px 18px rgba(20,45,25,.35)}
+.bosque .cbanner::before{content:"";position:absolute;left:0;right:0;top:-30px;height:34px;background:var(--seto) 0 0/160px 34px repeat-x}
 .bosque .cbanner h2{color:#93365a;text-shadow:0 2px 0 #fff3da}
 .bosque .cb-k{color:#7a4316}
 .bosque .cb-in{position:relative;z-index:1}
