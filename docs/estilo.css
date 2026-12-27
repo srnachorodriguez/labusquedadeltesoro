@@ -348,6 +348,8 @@ h2 small{font:600 17px Nunito,sans-serif;color:var(--ink2);white-space:nowrap}
 .opiniones figure{position:relative;margin:0;padding:36px 28px 22px;color:#3a2410;border-radius:4px;transform:rotate(-1.3deg);
   background:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 31px,rgba(70,130,180,.2) 31px 32px) 0 4px,#fffdf5;box-shadow:0 2px 3px rgba(40,15,0,.35),0 14px 20px rgba(40,15,0,.35)}
 .opiniones figure:nth-child(even){transform:rotate(1.2deg);margin-top:14px}
+/* En tableta caben dos por fila: si son impares, la última va centrada */
+@media (min-width:660px) and (max-width:987px){.opiniones figure:last-child:nth-child(odd):not(:only-child){grid-column:1/-1;justify-self:center;width:calc(50% - 18px)}}
 .opiniones figure:only-child{width:min(620px,100%);justify-self:center}
 .opiniones figure::before{content:"";position:absolute;left:calc(50% - 13px);top:-11px;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb3a0,#ec4a2e 45%,#8a2212);box-shadow:0 5px 5px rgba(40,15,0,.45)}
 .opiniones blockquote{margin:0;font-size:18.5px;line-height:32px}
