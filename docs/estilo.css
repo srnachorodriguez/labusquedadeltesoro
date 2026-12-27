@@ -339,12 +339,21 @@ h2 small{font:600 17px Nunito,sans-serif;color:var(--ink2);white-space:nowrap}
 .zona ul{margin:0;padding-left:22px}
 @media print{.top,.cursel,.botones,.arriba{display:none}body,.curso{background:none!important}.contenidos,.contenidos h1{color:#000;text-shadow:none}.card{box-shadow:none;background:none}}
 
-/* Opiniones */
-.opiniones{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
-.opiniones figure{margin:0;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.55);border:2px solid var(--parch-line)}
-.opiniones blockquote{margin:0}
+/* Opiniones: notas de papel clavadas en un tablón de madera */
+.tablon{padding:clamp(20px,3.4vw,36px);border-radius:26px;border:5px solid #4a2810;
+  background:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 103px,rgba(45,18,3,.5) 103px 106px,rgba(255,220,170,.22) 106px 108px),repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 13px,rgba(60,25,5,.1) 13px 15px),linear-gradient(#b97842,#a5642f 50%,#8a4f25);
+  box-shadow:inset 0 3px 0 rgba(255,220,170,.45),0 7px 0 #4a2810,0 16px 30px rgba(2,30,60,.35)}
+.tablon h2{margin-bottom:34px;color:#fff3d6;text-align:center;font-size:clamp(27px,5vw,38px);font-weight:700;text-shadow:0 3px 0 rgba(50,20,0,.6)}
+.opiniones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:38px 36px;align-items:start}
+.opiniones figure{position:relative;margin:0;padding:36px 28px 22px;color:#3a2410;border-radius:4px;transform:rotate(-1.3deg);
+  background:repeating-linear-gradient(180deg,rgba(0,0,0,0) 0 31px,rgba(70,130,180,.2) 31px 32px) 0 4px,#fffdf5;box-shadow:0 2px 3px rgba(40,15,0,.35),0 14px 20px rgba(40,15,0,.35)}
+.opiniones figure:nth-child(even){transform:rotate(1.2deg);margin-top:14px}
+.opiniones figure:only-child{width:min(620px,100%);justify-self:center}
+.opiniones figure::before{content:"";position:absolute;left:calc(50% - 13px);top:-11px;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb3a0,#ec4a2e 45%,#8a2212);box-shadow:0 5px 5px rgba(40,15,0,.45)}
+.opiniones blockquote{margin:0;font-size:18.5px;line-height:32px}
 .opiniones blockquote::before{content:"«"}.opiniones blockquote::after{content:"»"}
-.opiniones figcaption{margin-top:10px;font:600 16px Fredoka,sans-serif;color:var(--wood2)}
+.opiniones mark{margin:0 -3px;padding:0 3px;color:inherit;font-weight:800;background:linear-gradient(transparent 12%,#ffe27a 12% 88%,transparent 88%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.opiniones figcaption{font:600 18px/32px Fredoka,sans-serif;color:#b3301c;text-align:right}
 .contact .opinar{margin:20px auto 0}
 
 /* Dirección equivocada */
