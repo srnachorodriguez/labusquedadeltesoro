@@ -15,6 +15,7 @@ export default {
   coin: 'doblones', coinEmoji: '💰', coinIco: 'coin', coinsArt: '💰💎💰',
   flagEmoji: '🏴‍☠️', profileEmoji: '🏴‍☠️',
   startIco: 'anchor', go: '¡Zarpar! ⛵', play: '¡A jugar! ⚓', closeCredits: '¡A navegar!',
+  invita: 'Únete a mi tripulación', aTuGrupo: 'a tu tripulación',
   shareHead: '🏴‍☠️ ¡Soy {name} y juego a La Búsqueda del Tesoro Pirata!', shareTitle: 'Mi tesoro pirata', notOurQr: 'Ese QR no es un tesoro pirata.',
   curriculum: 'Contenidos basados en el currículo de 2.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Conocimiento del Medio e Inglés.',
   say: {

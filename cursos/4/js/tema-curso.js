@@ -15,6 +15,7 @@ export default {
   coin: 'cristales', coinEmoji: '💎', coinIco: 'crystal', coinsArt: '💎⭐💎',
   flagEmoji: '🚩', profileEmoji: '🚀',
   startIco: 'rocket', go: '¡Despegar! 🚀', play: '¡A jugar! 🚀', closeCredits: '¡A volar!',
+  invita: 'Únete a mi tripulación', aTuGrupo: 'a tu tripulación',
   shareHead: '🚀 ¡Soy {name} y juego a La Búsqueda del Tesoro Galáctico!', shareTitle: 'Mi tesoro galáctico', notOurQr: 'Ese QR no es un tesoro galáctico.',
   curriculum: 'Contenidos basados en el currículo de 4.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Ciencias Naturales, Ciencias Sociales y Andalucía, e Inglés.',
   say: {
