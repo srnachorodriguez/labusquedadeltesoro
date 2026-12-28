@@ -10,7 +10,7 @@ const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 export function asignaturas(curso) {
   const leer = f => JSON.parse(readFileSync(join(carpetaPropia(curso), f), 'utf8'));
   return leer('content/manifest.json').islands.map(i => leer(i.file)).map(I => ({
-    id: I.id, nombre: I.short, emoji: I.emoji, lang: I.lang, descripcion: I.description, niveles: I.levels.length,
+    id: I.id, nombre: I.short, emoji: I.id === 'ingles' ? '🇬🇧' : I.emoji, lang: I.lang, descripcion: I.description, niveles: I.levels.length,
     zonas: I.zones.map(z => ({ nombre: z.name, emoji: z.emoji, descripcion: z.description, niveles: I.levels.filter(l => l.zone === z.id).map(l => l.title) })),
   }));
 }
