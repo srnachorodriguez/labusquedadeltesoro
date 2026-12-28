@@ -208,12 +208,13 @@ function saveFriend(r, nickTyped = '', target = null) {
   return [true, f ? `¡Tesoro de ${f.nick} actualizado!` : `¡${name} se ha unido a tu tripulación!`];
 }
 
-// Compartir mi código del tesoro (WhatsApp u otra app): el amigo lo mete en «Isla del Tesoro › Añadir con código»
+// Compartir mi código del tesoro (WhatsApp u otra app): el amigo toca el enlace, o mete el código en «Isla del Tesoro › Añadir con código»
 async function shareMyCode() {
   const name = save.profile.name;
   const text = `${T.shareHead.replace('{name}', name)} Únete a mi tripulación y compara tu tesoro con el mío.\n\n` +
+    `👉 Toca el enlace para añadirme: ${friendLink(C.manifest.friends?.linkBase || '')}\n\n` +
     `🔑 Mi código del tesoro: *${encode()}*\n\n` +
-    `Abre la app, entra ${T.inTreasurePlace} y escríbelo en «Añadir con código».`;
+    `Si el enlace no funciona, abre la app, entra ${T.inTreasurePlace} y escribe el código en «Añadir con código».`;
   try {
     if (native.share) return await native.share.share({ title: T.shareTitle, text, dialogTitle: 'Compartir mi tesoro' });
     if (navigator.share) return await navigator.share({ title: T.shareTitle, text });
@@ -311,8 +312,10 @@ function importBackup() {
 }
 
 // Llega un enlace de amigo (labusqueda://amigo/… o la página web con #TP1:…)
+let invitacion = null;   // enlace que llega antes de crear el jugador: se abre al acabar el tutorial
 function openFriendLink(url) {
-  if (!save.profile || !/amigo/i.test(url || '')) return;
+  if (!/amigo/i.test(url || '')) return;
+  if (!save.profile) { invitacion = url; return; }
   const r = findFriend(url);
   if (!r) return;
   const known = r.id && save.friends.find(x => x.id === r.id);
@@ -692,7 +695,7 @@ function tutorial() {
   let i = 0;
   const card = h('div', { class: 'card tuto', role: 'dialog', 'aria-label': 'Cómo se juega' });
   const modal = h('div', { class: 'modal' }, card);
-  const close = () => { stop(); modal.remove(); if (!save.tutorialSeen) { save.tutorialSeen = true; persist(); } };
+  const close = () => { stop(); modal.remove(); if (!save.tutorialSeen) { save.tutorialSeen = true; persist(); } if (invitacion) { openFriendLink(invitacion); invitacion = null; } };
   const draw = () => {
     const st = steps[i], last = i === steps.length - 1;
     card.replaceChildren(
