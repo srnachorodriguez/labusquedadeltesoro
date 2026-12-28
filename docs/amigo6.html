@@ -19,6 +19,9 @@
   code{display:inline-block;margin-top:8px;padding:8px 14px;border-radius:14px;background:#fff;border:3px dashed var(--sand2);font:700 22px Fredoka,monospace;letter-spacing:2px;user-select:all}
   .btn{width:100%;margin:16px 0 6px}
   [hidden]{display:none!important}
+  #qr{margin-top:14px}
+  #qrimg{width:190px;margin:8px auto 0;padding:6px;border-radius:14px;background:#fff}
+  #qrimg svg{display:block;width:100%}
 </style>
 </head>
 <body class="tiempo">
@@ -33,6 +36,10 @@
     <a class="btn" id="web" href="#" hidden></a>
     <p id="ios" hidden>En iPhone: toca el botón para copiar el código. Después abre <b>La Búsqueda del Tesoro de 6º</b> desde su icono, entra en el <b>Gran Reloj</b> y pégalo en <b>«Añadir con código»</b>.</p>
     <p id="manual" hidden>Si prefieres escribirlo, abre la app de 6º, entra en el <b>Gran Reloj</b> y escribe este código en <b>«Añadir con código»</b>:<br><code id="code"></code></p>
+    <div id="qr" hidden>
+      <p>¿Juegas en otro móvil o tablet? Ahí, abre la app, entra en el mismo sitio, toca <b>«Escanear su QR»</b> y apunta aquí:</p>
+      <div id="qrimg" role="img" aria-label="QR para añadir a tu amigo desde la app"></div>
+    </div>
     <p style="font-size:15px;margin-top:14px">¿Aún no tienes la app? <a href="sexto.html">Consíguela gratis</a> para Android o iPhone.</p>
   </div>
 </main>
