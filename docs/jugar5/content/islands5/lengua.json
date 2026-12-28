@@ -525,7 +525,7 @@
        "Uno",
        [
         "microscopio",
-        "jirafa",
+        "bolígrafo",
         "lunes"
        ]
       ],
@@ -1647,7 +1647,7 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "Llovía mucho; ___, salimos.",
+     "show": "Llovía mucho; ___, fuimos de excursión.",
      "a": "sin embargo",
      "o": [
       "por eso",
@@ -1705,7 +1705,7 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "___, recogimos el campamento y nos fuimos.",
+     "show": "___, nos despedimos y terminó el viaje.",
      "a": "Por último",
      "o": [
       "Primero",
@@ -1877,11 +1877,11 @@
      "wide": true
     },
     {
-     "q": "¿Cómo se escribe en español «whisky»?",
-     "a": "güisqui",
+     "q": "¿Cómo se escribe en español «football»?",
+     "a": "fútbol",
      "o": [
-      "wiski",
-      "huiski"
+      "fúbol",
+      "futbol"
      ],
      "e": "Algunas palabras se adaptan a nuestra ortografía."
     },
@@ -2009,7 +2009,7 @@
      "a": "amabilísimo",
      "o": [
       "amablísimo",
-      "amablísimo de"
+      "amablecísimo"
      ],
      "e": "Los acabados en -ble hacen -bilísimo."
     },
@@ -2017,7 +2017,7 @@
      "q": "¿Cuál es el comparativo de «bueno»?",
      "a": "mejor",
      "o": [
-      "más bueno",
+      "buenísimo",
       "óptimo"
      ],
      "e": "Bueno, mejor, óptimo."
@@ -2237,7 +2237,23 @@
       "del",
       "desierto"
      ],
-     "e": "Determinante, adjetivo, núcleo y complemento."
+     "e": "Determinante, adjetivo, núcleo y complemento.",
+     "alt": [
+      [
+       "aquella",
+       "cueva",
+       "misteriosa",
+       "del",
+       "desierto"
+      ],
+      [
+       "aquella",
+       "cueva",
+       "del",
+       "desierto",
+       "misteriosa"
+      ]
+     ]
     },
     {
      "t": "sort",
@@ -3739,11 +3755,11 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "Hoy ___ encontrado una moneda.",
+     "show": "Hoy yo ___ encontrado una moneda.",
      "a": "he",
      "o": [
       "e",
-      "había"
+      "ha"
      ],
      "e": "Hoy: he encontrado. Haber va con h."
     },
@@ -3761,7 +3777,7 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "El lunes ya ___ terminado.",
+     "show": "El lunes que viene ya ___ terminado.",
      "a": "habré",
      "o": [
       "he",
@@ -3951,7 +3967,7 @@
      "q": "¿Qué falta? «Abrió la caja y dentro había_»",
      "a": "…",
      "o": [
-      ":",
+      ";",
       ","
      ],
      "e": "La frase queda sin acabar.",
@@ -4414,7 +4430,7 @@
      "a": "gaditano",
      "o": [
       "cadizeño",
-      "cadicense"
+      "cadizano"
      ],
      "e": "De Gades, su nombre antiguo."
     },
@@ -4422,7 +4438,7 @@
      "q": "¿Cómo se llama quien es de Huelva?",
      "a": "onubense",
      "o": [
-      "huelveño",
+      "huelvitano",
       "huelvino"
      ],
      "e": "De Onuba, su nombre antiguo."
@@ -4431,7 +4447,7 @@
      "q": "¿Cómo se llama quien es de Egipto?",
      "a": "egipcio",
      "o": [
-      "egiptano",
+      "egiptés",
       "egipteño"
      ],
      "e": "Egipto, egipcia, egipcio.",
@@ -5119,7 +5135,7 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "El grupo de turistas ___ fotos.",
+     "show": "El grupo ___ fotos.",
      "a": "hace",
      "o": [
       "hacen",
@@ -5722,7 +5738,7 @@
      "a": "hierro",
      "o": [
       "ierro",
-      "hiero"
+      "iero"
      ],
      "e": "Hie- va con h."
     },
@@ -5864,7 +5880,7 @@
     "kind": "ficha",
     "title": "¿Elle o i griega?",
     "emoji": "📘",
-    "text": "Con ll: palabras en -illo, -illa, -ullo. Y las que empiezan por lla-, lle-, llo-, llu-: lluvia.\nCon y: los verbos en -uir: huyo, construyó. También oyó, leyó, cayó.\nCon y: detrás de ad-, dis-, sub-: inyección, subrayar.\nAl final: rey, ley, buey; en plural, reyes."
+    "text": "Con ll: palabras en -illo, -illa, -ullo. Y las que empiezan por lla-, lle-, llo-, llu-: lluvia.\nCon y: los verbos en -uir: huyo, construyó. También oyó, leyó, cayó.\nCon y: detrás de ad-, dis- y sub-, como adyacente, y en la sílaba -yec-: inyección, proyecto.\nAl final: rey, ley, buey; en plural, reyes."
    },
    "items": [
     {
@@ -6038,7 +6054,7 @@
     "kind": "ficha",
     "title": "Ex- y es-",
     "emoji": "📘",
-    "text": "Con x: extra- y ex- con el sentido de fuera: extranjero, exportar.\nCon x: ex- delante de vocal y de pr y pl: examen, exprimir, explorar. Menos espliego y esplendor.\nCon s: es- delante de b, f, g, m, q: esfinge, esbelto, esmeralda.\nCon s: esdrújula, espléndido, estricto."
+    "text": "Con x: extra- y ex- con el sentido de fuera: extranjero, exportar.\nCon x: ex- delante de vocal y de pr y pl: examen, exprimir, explorar. Menos espliego y esplendor.\nCon s: es- delante de b, f, g, m, q: esfinge, esbelto, esmeralda. Menos exquisito.\nCon s: esdrújula, espléndido, estricto."
    },
    "items": [
     {
@@ -6471,8 +6487,8 @@
      "show": "Quizá ___ una puerta secreta.",
      "a": "haya",
      "o": [
-      "hay",
-      "había"
+      "haber",
+      "habed"
      ],
      "e": "Tras quizá, muchas veces subjuntivo."
     },
@@ -6997,7 +7013,7 @@
     },
     {
      "t": "tf",
-     "q": "A alguien le habían robado la sandalia de verdad.",
+     "q": "Un ladrón había robado la sandalia.",
      "a": false,
      "e": "Estaba debajo de la gata."
     }
@@ -7557,11 +7573,11 @@
        "ciclo"
       ],
       [
-       "bi",
-       "sílaba"
+       "ante",
+       "ayer"
       ]
      ],
-     "e": "Supermercado, deshacer, triciclo, bisílaba."
+     "e": "Supermercado, deshacer, triciclo, anteayer."
     },
     {
      "t": "match",
@@ -7794,7 +7810,72 @@
       "a la directora",
       "ayer"
      ],
-     "e": "Sujeto, verbo, directo, indirecto y circunstancial."
+     "e": "Sujeto, verbo, directo, indirecto y circunstancial.",
+     "alt": [
+      [
+       "Karim",
+       "entregó",
+       "a la directora",
+       "la llave",
+       "ayer"
+      ],
+      [
+       "ayer",
+       "Karim",
+       "entregó",
+       "la llave",
+       "a la directora"
+      ],
+      [
+       "ayer",
+       "Karim",
+       "entregó",
+       "a la directora",
+       "la llave"
+      ],
+      [
+       "Karim",
+       "ayer",
+       "entregó",
+       "la llave",
+       "a la directora"
+      ],
+      [
+       "Karim",
+       "ayer",
+       "entregó",
+       "a la directora",
+       "la llave"
+      ],
+      [
+       "Karim",
+       "entregó",
+       "ayer",
+       "la llave",
+       "a la directora"
+      ],
+      [
+       "Karim",
+       "entregó",
+       "ayer",
+       "a la directora",
+       "la llave"
+      ],
+      [
+       "Karim",
+       "entregó",
+       "la llave",
+       "ayer",
+       "a la directora"
+      ],
+      [
+       "Karim",
+       "entregó",
+       "a la directora",
+       "ayer",
+       "la llave"
+      ]
+     ]
     },
     {
      "q": "«Vi una estrella.» ¿Qué es «una estrella»?",
@@ -8003,7 +8084,7 @@
     },
     {
      "t": "tf",
-     "q": "«Autorretrato» lleva dos erres.",
+     "q": "«Autorretrato» se escribe con rr.",
      "a": true,
      "e": "Auto + retrato: el sonido queda entre vocales."
     }

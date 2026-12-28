@@ -369,7 +369,7 @@
      "a": "❄️",
      "o": [
       "🌷",
-      "⛄"
+      "🎒"
      ],
      "e": "January = enero ❄️"
     },
@@ -402,7 +402,7 @@
      "listen": true,
      "a": "🌱",
      "o": [
-      "🌷",
+      "🏖️",
       "🎄"
      ],
      "e": "March = marzo 🌱"
@@ -436,8 +436,8 @@
      "listen": true,
      "a": "🌷",
      "o": [
-      "🌸",
-      "🌱"
+      "🎄",
+      "🎒"
      ],
      "e": "May = mayo 🌷"
     },
@@ -505,7 +505,7 @@
      "a": "🎒",
      "o": [
       "🌸",
-      "☀️"
+      "🎄"
      ],
      "e": "September = septiembre 🎒"
     },
@@ -539,7 +539,7 @@
      "a": "🎄",
      "o": [
       "🌱",
-      "🍂"
+      "🏖️"
      ],
      "e": "December = diciembre 🎄"
     },
@@ -606,8 +606,8 @@
      "listen": true,
      "a": "☀️",
      "o": [
-      "🏖️",
-      "🌷"
+      "⛄",
+      "🍂"
      ],
      "e": "summer = verano ☀️"
     },
@@ -640,7 +640,7 @@
      "listen": true,
      "a": "🍂",
      "o": [
-      "🎒",
+      "⛄",
       "🏖️"
      ],
      "e": "autumn = otoño 🍂"
@@ -674,7 +674,7 @@
      "listen": true,
      "a": "⛄",
      "o": [
-      "❄️",
+      "☀️",
       "🍂"
      ],
      "e": "winter = invierno ⛄"
@@ -2360,7 +2360,7 @@
      "listen": true,
      "a": "🔀",
      "o": [
-      "↔️",
+      "⬇️",
       "🔝"
      ],
      "e": "between = entre 🔀"
@@ -4235,7 +4235,7 @@
       "No me gusta el queso."
      ],
      "wide": true,
-     "e": "«There isn't any cheese» significa «No hay queso.».",
+     "e": "«There isn't any cheese» significa «No hay queso».",
      "pic": "🧀"
     },
     {
@@ -4247,7 +4247,7 @@
       "Quiero gambas."
      ],
      "wide": true,
-     "e": "«There are some prawns» significa «Hay gambas.».",
+     "e": "«There are some prawns» significa «Hay gambas».",
      "pic": "🍤"
     },
     {
@@ -4324,7 +4324,7 @@
       "No quiero bocadillo."
      ],
      "wide": true,
-     "e": "«I'd like a sandwich, please» significa «Me gustaría un bocadillo, por favor.».",
+     "e": "«I'd like a sandwich, please» significa «Me gustaría un bocadillo, por favor».",
      "pic": "🥪"
     },
     {
@@ -5240,7 +5240,7 @@
       "Nunca me cepillo los dientes."
      ],
      "wide": true,
-     "e": "«I always brush my teeth» significa «Siempre me cepillo los dientes.».",
+     "e": "«I always brush my teeth» significa «Siempre me cepillo los dientes».",
      "pic": "🦷"
     },
     {
@@ -5252,7 +5252,7 @@
       "Ella ve la tele a veces."
      ],
      "wide": true,
-     "e": "«She never watches TV» significa «Ella nunca ve la tele.».",
+     "e": "«She never watches TV» significa «Ella nunca ve la tele».",
      "pic": "📺"
     },
     {
@@ -5419,7 +5419,7 @@
      "q": "When is your birthday?",
      "a": "It's in June.",
      "o": [
-      "It's in Sevilla.",
+      "It's in Seville.",
       "It's my dog."
      ],
      "sayAfter": "My birthday is in June.",
@@ -5842,7 +5842,7 @@
      "a": "😊",
      "o": [
       "😢",
-      "😂"
+      "🌱"
      ],
      "e": "smiling = sonriendo 😊"
     },
@@ -5991,7 +5991,7 @@
       "Quieren un robot."
      ],
      "wide": true,
-     "e": "«They're making a robot» significa «Están haciendo un robot.».",
+     "e": "«They're making a robot» significa «Están haciendo un robot».",
      "pic": "🤖"
     },
     {
@@ -6003,7 +6003,7 @@
       "Sabemos jugar al ajedrez."
      ],
      "wide": true,
-     "e": "«We're learning to play chess» significa «Estamos aprendiendo a jugar al ajedrez.»."
+     "e": "«We're learning to play chess» significa «Estamos aprendiendo a jugar al ajedrez»."
     },
     {
      "q": "Is he laughing?",
@@ -7036,7 +7036,7 @@
      "a": "👶",
      "o": [
       "👓",
-      "👱‍♀️"
+      "👴"
      ],
      "e": "young = joven 👶"
     },
@@ -7594,7 +7594,7 @@
       "Es de ella."
      ],
      "wide": true,
-     "e": "«It's mine» significa «Es mío.»."
+     "e": "«It's mine» significa «Es mío»."
     },
     {
      "q": "¿Qué significa «They're hers»?",
@@ -7605,7 +7605,7 @@
       "Son míos."
      ],
      "wide": true,
-     "e": "«They're hers» significa «Son de ella.»."
+     "e": "«They're hers» significa «Son de ella»."
     },
     {
      "q": "¿Qué significa «It's his»?",
@@ -7616,7 +7616,7 @@
       "Es mío."
      ],
      "wide": true,
-     "e": "«It's his» significa «Es de él.»."
+     "e": "«It's his» significa «Es de él»."
     },
     {
      "t": "fill",
@@ -7850,7 +7850,7 @@
       "Pesa quince kilos."
      ],
      "wide": true,
-     "e": "«It's fifteen pounds» significa «Cuesta quince libras.»."
+     "e": "«It's fifteen pounds» significa «Cuesta quince libras»."
     },
     {
      "q": "¿Qué significa «I'll have it!»?",
@@ -8751,7 +8751,7 @@
       "Juego al tenis fatal."
      ],
      "wide": true,
-     "e": "«I prefer playing tennis» significa «Prefiero jugar al tenis.».",
+     "e": "«I prefer playing tennis» significa «Prefiero jugar al tenis».",
      "pic": "🎾"
     },
     {
@@ -8763,7 +8763,7 @@
       "No hacen un picnic."
      ],
      "wide": true,
-     "e": "«They have a picnic» significa «Hacen un picnic.».",
+     "e": "«They have a picnic» significa «Hacen un picnic».",
      "pic": "🧺"
     },
     {
@@ -8775,7 +8775,7 @@
       "No van en canoa."
      ],
      "wide": true,
-     "e": "«We don't go canoeing» significa «No vamos en canoa.»."
+     "e": "«We don't go canoeing» significa «No vamos en canoa»."
     },
     {
      "q": "¿Cómo se dice «Voy a la playa»?",
@@ -8973,7 +8973,7 @@
       "Él no estudia en verano."
      ],
      "wide": true,
-     "e": "«She doesn't study in summer» significa «Ella no estudia en verano.»."
+     "e": "«She doesn't study in summer» significa «Ella no estudia en verano»."
     },
     {
      "q": "¿Qué significa «Does Jake collect shells?»?",

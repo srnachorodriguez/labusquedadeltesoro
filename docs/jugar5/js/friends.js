@@ -103,7 +103,8 @@ export function findFriend(text) {
 
 /** Enlace para compartir: abre la app y añade al amigo. */
 export function friendLink(base = '') {
-  const payload = encodeURIComponent(qrText());
+  // Un nombre con punto o paréntesis al final, o con asteriscos, cortaría el enlace en WhatsApp
+  const payload = encodeURIComponent(qrText()).replace(/[!'()*._~]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase());
   return base ? `${base}#${payload}` : `labusqueda${CURSO === '2' ? '' : CURSO}://amigo/${payload}`;
 }
 

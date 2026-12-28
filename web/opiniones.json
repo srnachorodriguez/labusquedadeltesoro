@@ -1,5 +1,9 @@
 {
-  "info": "Opiniones reales de familias y profes que salen en la web. Solo con permiso de quien la escribe («permiso»: true). No pongas nombres de niños ni apellidos. «curso» es el número del curso, o null si habla de todas. La sección no aparece mientras la lista esté vacía. Al cambiarla, ejecuta npm run portada.",
-  "ejemplo": { "texto": "Lo que ha escrito, tal cual.", "quien": "Madre de una niña de 2º", "curso": 2, "permiso": true },
-  "opiniones": []
+  "info": "Opiniones reales de familias y profes que salen en la web. Solo con permiso de quien la escribe («permiso»: true). No pongas nombres de niños ni apellidos. «curso» es el número del curso, o null si habla de todas. La sección no aparece mientras la lista esté vacía. «destacado» (opcional) es el trozo del texto que sale subrayado en amarillo; tiene que estar escrito igual que en «texto». Al cambiarla, ejecuta npm run portada.",
+  "ejemplo": { "texto": "Lo que ha escrito, tal cual.", "destacado": "tal cual", "quien": "Madre de una niña de 2º", "curso": 2, "permiso": true },
+  "opiniones": [
+    { "texto": "Soy madre de un niño de 2º de primaria, le ha encantado el juego y los contenidos están perfectamente adaptados al curso en el que se encuentra, está repasando y aprendiendo de una forma lúdica y gratuita. Recomendada 100% Muchas gracias por esta aplicación.", "destacado": "le ha encantado el juego", "quien": "Madre de un niño de 2º", "curso": 2, "permiso": true },
+    { "texto": "Educativa, entretenida, y sin miedo a que haya cosas que no puedan ver ni hacer, además a mi hija le encanta y le engancha a la vez.", "destacado": "a mi hija le encanta y le engancha a la vez", "quien": "Madre de una niña de 2º", "curso": 2, "permiso": true },
+    { "texto": "Es una herramienta genial para poder dejarle el móvil y tener la tranquilidad de controlar qué está viendo, sin internet. Además es una forma de ver los contenidos de clase con objetivos y retos que le motivan mucho.", "destacado": "objetivos y retos que le motivan mucho", "quien": "Madre de una niña de 2º", "curso": 2, "permiso": true }
+  ]
 }

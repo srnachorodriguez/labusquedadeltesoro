@@ -1768,7 +1768,7 @@
      "q": "¿Cómo separas clavos de hierro y arena?",
      "a": "con un imán",
      "o": [
-      "con un colador grande",
+      "con una esponja",
       "con un vaso"
      ],
      "e": "El imán atrae el hierro.",
@@ -2514,7 +2514,7 @@
      "e": "Es una casa dura que lo protege, pero no es un hueso."
     },
     {
-     "q": "¿Qué hueso largo tienen todos los vertebrados?",
+     "q": "¿Qué parte del esqueleto tienen todos los vertebrados?",
      "a": "la columna vertebral",
      "o": [
       "el cuerno",
@@ -3345,7 +3345,7 @@
     },
     {
      "t": "tf",
-     "q": "La rana pequeña respira como los peces.",
+     "q": "El renacuajo respira como los peces.",
      "a": true,
      "e": "El renacuajo tiene branquias. De mayor respira por pulmones y por la piel."
     }
@@ -3662,7 +3662,7 @@
    "items": [
     {
      "t": "order",
-     "q": "Ordena el ciclo del agua",
+     "q": "Ordena el ciclo del agua, empezando por el sol",
      "a": [
       "El sol evapora el agua.",
       "Se forman las nubes.",

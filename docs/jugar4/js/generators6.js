@@ -50,7 +50,7 @@ Object.assign(GEN, {
     const k = pick(p.kinds || ['exp', 'diez', 'poli', 'raiz']);
     if (k === 'exp') {
       const [b, x] = pick([[2, 3], [2, 4], [2, 5], [2, 6], [3, 3], [3, 4], [4, 3], [5, 3], [5, 2], [6, 2], [7, 2], [8, 2], [9, 2], [11, 2], [12, 2], [1, 7], [10, 3]]), v = b ** x, mul = Array(x).fill(b).join(' × '), e = `${b}${EXP[x]} = ${mul} = ${cifra(v)}.`, hint = 'El exponente dice cuántas veces se multiplica la base por sí misma.';
-      if (Math.random() < .3) return { t: 'mc', q: '¿Cómo se escribe como potencia?', show: mul, a: `${b}${EXP[x]}`, o: otras(`${b}${EXP[x]}`, [`${b}${EXP[x + 1]}`, `${b + 1}${EXP[x]}`, x < 10 && b < 10 && b !== x ? `${x}${EXP[b]}` : `${b}${EXP[x - 1]}`]), e, hint };
+      if (Math.random() < .3) return { t: 'mc', q: '¿Cómo se escribe como potencia?', show: mul, a: `${b}${EXP[x]}`, o: otras(`${b}${EXP[x]}`, [b > 1 ? `${b}${EXP[x + 1]}` : '', `${b + 1}${EXP[x]}`, x < 10 && b < 10 && b !== x && x ** b !== v ? `${x}${EXP[b]}` : `${b}${EXP[x - 1]}`]), e, hint };
       return { t: 'num', q: '¿Cuánto es?', show: `${b}${EXP[x]}`, a: v, e, hint };
     }
     if (k === 'diez') {
@@ -174,7 +174,7 @@ Object.assign(GEN, {
     if (k === 'decimal') { const a = cifra(t / 100); return Math.random() < .5 ? { t: 'num', q: `Escribe el ${t} % con coma`, a: t / 100, dec: true, e: `${t} de cada 100 es ${t}/100 = ${a}.`, hint: 'Por ciento quiere decir dividido entre 100.' } : { t: 'mc', q: `¿Qué fracción es el ${t} %?`, a: simple(t, 100), o: otras(simple(t, 100), [`1/${t}`, simple(100 - t, 100), simple(t, 1000), `${t}/10`]), e: `${t}/100, simplificada, es ${simple(t, 100)}.`, hint: 'Ponla sobre 100 y simplifica.' }; }
     if (k === 'sube' || k === 'baja') { if (k === 'sube' && Math.random() < .4) { const m = rand(1, 5) * 100, i = m * .21; return { t: 'num', q: `Un móvil cuesta ${m} € sin IVA. El IVA es el 21 %. ¿Cuánto se paga?`, pic: '📱', a: Math.round(m + i), u: '€', long: true, e: `El 21 % de ${m} son ${Math.round(i)} €. ${m} + ${Math.round(i)} = ${Math.round(m + i)} €.`, hint: 'Calcula primero el 21 %. Después, súmalo.' }; }
       const s = k === 'sube', [q, pic] = pick(s ? [[`Una entrada de ${n} € sube un ${t} %. ¿Cuánto cuesta ahora?`, '🎟️'], [`El abono de ${n} € sube un ${t} %. ¿Cuánto cuesta ahora?`, '🎫']] : [[`Unas zapatillas de ${n} € se rebajan un ${t} %. ¿Cuánto cuestan ahora?`, '👟'], [`Un viaje de ${n} € tiene un ${t} % de descuento. ¿Cuánto se paga?`, '🚆']]); return { t: 'num', q, pic, a: s ? n + r : n - r, u: '€', long: true, e: `El ${t} % de ${n} son ${cifra(r)} €. ${n} ${s ? '+' : '−'} ${cifra(r)} = ${cifra(s ? n + r : n - r)} €.`, hint: `Calcula primero el ${t} %. Después, ${s ? 'súmalo' : 'réstalo'}.` }; }
-    if (k === 'parte') return { t: 'num', q: `De ${n} alumnos, ${r} van en bici. ¿Qué tanto por ciento es?`, pic: '🚲', a: t, u: '%', long: true, e: `${r} : ${n} × 100 = ${t} %.`, hint: 'Divide la parte entre el total y multiplica por 100.' };
+    if (k === 'parte') return { t: 'num', q: `De ${n} alumnos, ${r} ${r === 1 ? 'va' : 'van'} en bici. ¿Qué tanto por ciento es?`, pic: '🚲', a: t, u: '%', long: true, e: `${r} : ${n} × 100 = ${t} %.`, hint: 'Divide la parte entre el total y multiplica por 100.' };
     return { t: 'num', q: '¿Cuánto es?', show: `${t} % de ${n}`, a: r, e, hint };
   },
   /** Regla de tres directa. */
@@ -253,7 +253,7 @@ Object.assign(GEN, {
   },
   /** Contar combinaciones. */
   combina() {
-    const a = rand(2, 6), b = rand(2, 5), c = rand(2, 3), tres = Math.random() < .3, [q, pic] = pick([[`Tienes ${a} camisetas y ${b} pantalones${tres ? ` y ${c} gorras` : ''}. ¿De cuántas formas te puedes vestir?`, '👕'], [`Un menú tiene ${a} primeros y ${b} segundos${tres ? ` y ${c} postres` : ''}. ¿Cuántos menús distintos hay?`, '🍽️'], [`Un helado lleva un sabor de ${a} y un cucurucho de ${b} clases${tres ? ` y ${c} coberturas a elegir` : ''}. ¿Cuántos helados distintos hay?`, '🍦']]), r = a * b * (tres ? c : 1);
+    const a = rand(2, 6), b = rand(2, 5), c = rand(2, 3), tres = Math.random() < .3, [q, pic] = pick([[`Tienes ${a} camisetas y ${b} pantalones${tres ? ` y ${c} gorras` : ''}. ¿De cuántas formas te puedes vestir?`, '👕'], [`Un menú tiene ${a} primeros y ${b} segundos${tres ? ` y ${c} postres` : ''}. ¿Cuántos menús distintos hay?`, '🍽️'], [`Un helado lleva un sabor de ${a} y un cucurucho de ${b} clases${tres ? ` y una cobertura de ${c}` : ''}. ¿Cuántos helados distintos hay?`, '🍦']]), r = a * b * (tres ? c : 1);
     return { t: 'num', q: tres ? q.replace(' y ', ', ') : q, pic, a: r, long: true, e: `${a} × ${b}${tres ? ` × ${c}` : ''} = ${r}.`, hint: `Por cada una de las ${a} primeras cosas puedes elegir ${b} de las segundas.` };
   },
   /** Frecuencias, media, mediana. kinds: absoluta, relativa, mediana */

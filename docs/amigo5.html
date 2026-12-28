@@ -18,6 +18,7 @@
   .card img{width:110px;margin:0 auto 10px}
   code{display:inline-block;margin-top:8px;padding:8px 14px;border-radius:14px;background:#fff;border:3px dashed var(--sand2);font:700 22px Fredoka,monospace;letter-spacing:2px;user-select:all}
   .btn{width:100%;margin:16px 0 6px}
+  [hidden]{display:none!important}
 </style>
 </head>
 <body class="egipto">
@@ -25,47 +26,16 @@
   <div class="card">
     <img src="img/nefer.webp" alt="">
     <h2 id="t">¡Ven a mi pirámide!</h2>
-    <p>Toca el botón para abrir <b>La Búsqueda del Tesoro de 5º</b> y añadirme como amigo.</p>
+    <p id="intro">Toca el botón para abrir <b>La Búsqueda del Tesoro de 5º</b> y añadirme como amigo.</p>
+    <p id="sinapp" hidden>Parece que no tienes <b>La Búsqueda del Tesoro de 5º</b> en este móvil. <a href="quinto.html">Instálala gratis</a> y vuelve a tocar el enlace.</p>
+    <p id="pc" hidden>Abre este enlace en el móvil o la tablet donde juegas a <b>La Búsqueda del Tesoro de 5º</b>, o en el navegador donde tengas tu partida.</p>
     <a class="btn pri big" id="open" href="#">Abrir la app y añadir</a>
+    <a class="btn" id="web" href="#" hidden></a>
     <p id="ios" hidden>En iPhone: toca el botón para copiar el código. Después abre <b>La Búsqueda del Tesoro de 5º</b> desde su icono, entra en la <b>Gran Pirámide</b> y pégalo en <b>«Añadir con código»</b>.</p>
-    <p id="manual" hidden>¿No se abre? Abre la app de 5º, entra en la <b>Gran Pirámide</b> y escribe este código en <b>«Añadir con código»</b>:<br><code id="code"></code></p>
+    <p id="manual" hidden>Si prefieres escribirlo, abre la app de 5º, entra en la <b>Gran Pirámide</b> y escribe este código en <b>«Añadir con código»</b>:<br><code id="code"></code></p>
     <p style="font-size:15px;margin-top:14px">¿Aún no tienes la app? <a href="quinto.html">Consíguela gratis</a> para Android o iPhone.</p>
   </div>
 </main>
-<script>
-(() => {
-  const payload = decodeURIComponent(location.hash.slice(1));
-  const m = payload.match(/^TP5:([0-9A-Z]{6}):([0-9A-Z-]{15,17}):(.*)$/i);
-  const btn = document.getElementById('open'), manual = document.getElementById('manual');
-  if (m) {
-    let nick = ''; try { nick = decodeURIComponent(m[3]); } catch {}
-    if (nick) document.getElementById('t').textContent = `¡${nick} te invita a su pirámide!`;
-    document.getElementById('code').textContent = m[2];
-    const enc = encodeURIComponent(payload);
-    const ua = navigator.userAgent;
-    if (/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) {
-      // En iPhone la app vive en la pantalla de inicio y no se puede abrir desde un enlace: se copia la invitación
-      document.getElementById('ios').hidden = false;
-      document.querySelector('.card > p').hidden = true;
-      btn.textContent = 'Copiar código';
-      btn.href = '#';
-      btn.addEventListener('click', async e => {
-        e.preventDefault();
-        try { await navigator.clipboard.writeText(m[2]); btn.textContent = '¡Copiado! Ahora abre la app'; }
-        catch { manual.hidden = false; }
-      });
-      manual.hidden = false;
-      return;
-    }
-    btn.href = /android/i.test(navigator.userAgent)
-      ? `intent://amigo/${enc}#Intent;scheme=labusqueda5;package=es.eltesoropirata.quinto;end`
-      : `labusqueda5://amigo/${enc}`;
-    setTimeout(() => { manual.hidden = false; }, 1500);
-  } else {
-    btn.hidden = true; manual.hidden = false;
-    manual.textContent = 'Este enlace no tiene ningún código de amigo.';
-  }
-})();
-</script>
+<script src="js/amigo.js" data-marca="TP5" data-esquema="labusqueda5" data-paquete="es.eltesoropirata.quinto" data-partida="tesoro-pirata-save-5" data-juego="jugar5" data-grupo="pirámide"></script>
 </body>
 </html>

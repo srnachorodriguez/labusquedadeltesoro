@@ -3110,7 +3110,7 @@
      "a": "África",
      "o": [
       "la Antártida",
-      "Oceanía"
+      "Europa"
      ],
      "e": "Muchas fronteras se trazaron con regla."
     },
@@ -3637,7 +3637,7 @@
     "kind": "ficha",
     "title": "De la dictadura a la democracia",
     "emoji": "📘",
-    "text": "En 1975, Juan Carlos I fue rey. En 1976, Adolfo Suárez fue presidente y se legalizaron los partidos.\n15 de junio de 1977: primeras elecciones libres desde 1936. 6 de diciembre de 1978: Constitución.\n23 de febrero de 1981: un intento de golpe de Estado fracasó.\nHicieron falta acuerdos entre personas que pensaban muy distinto.",
+    "text": "En 1975, Juan Carlos I fue rey. En 1976, Adolfo Suárez fue presidente, y en 1977 se legalizaron los partidos.\n15 de junio de 1977: primeras elecciones libres desde 1936. 6 de diciembre de 1978: Constitución.\n23 de febrero de 1981: un intento de golpe de Estado fracasó.\nHicieron falta acuerdos entre personas que pensaban muy distinto.",
     "voz": "En mil novecientos setenta y cinco, Juan Carlos primero fue rey. En mil novecientos setenta y seis, Adolfo Suárez fue presidente y se legalizaron los partidos.\nQuince de junio de mil novecientos setenta y siete: primeras elecciones libres desde mil novecientos treinta y seis. Seis de diciembre de mil novecientos setenta y ocho: Constitución.\nVeintitrés de febrero de mil novecientos ochenta y uno: un intento de golpe de Estado fracasó.\nHicieron falta acuerdos entre personas que pensaban muy distinto."
    },
    "items": [
@@ -3905,11 +3905,11 @@
      "wide": true
     },
     {
-     "q": "¿Quién fue Concepción Arenal?",
-     "a": "fue a la universidad vestida de hombre",
+     "q": "¿Qué hizo Concepción Arenal?",
+     "a": "ir a la universidad vestida de hombre",
      "o": [
-      "una reina",
-      "una actriz"
+      "ser reina de España",
+      "ser actriz de cine"
      ],
      "e": "Hacia 1841 no dejaban entrar a mujeres.",
      "wide": true

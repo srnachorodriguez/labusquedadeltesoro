@@ -366,7 +366,7 @@
       "Estudia tres horas."
      ],
      "wide": true,
-     "e": "«He speaks three languages» significa «Habla tres idiomas.»."
+     "e": "«He speaks three languages» significa «Habla tres idiomas»."
     },
     {
      "q": "Lee: «Noah speaks French with his dad and Spanish with his mum.» Noah is…",
@@ -485,7 +485,7 @@
       "Baila muy bien."
      ],
      "wide": true,
-     "e": "«He isn't very good at dancing» significa «No se le da muy bien bailar.»."
+     "e": "«He isn't very good at dancing» significa «No se le da muy bien bailar»."
     },
     {
      "t": "order",
@@ -509,11 +509,11 @@
       "you",
       "good",
       "at",
-      "swimming"
+      "swimming?"
      ],
      "sep": " ",
-     "e": "Are you good at swimming",
-     "sayAfter": "Are you good at swimming",
+     "e": "Are you good at swimming?",
+     "sayAfter": "Are you good at swimming?",
      "sayLang": "en"
     },
     {
@@ -702,7 +702,7 @@
       "Se fue de un pueblo."
      ],
      "wide": true,
-     "e": "«He grew up in a small village» significa «Creció en un pueblo pequeño.»."
+     "e": "«He grew up in a small village» significa «Creció en un pueblo pequeño»."
     },
     {
      "q": "Escucha y elige",
@@ -879,7 +879,7 @@
       "Durmieron toda la noche."
      ],
      "wide": true,
-     "e": "«They danced all night» significa «Bailaron toda la noche.»."
+     "e": "«They danced all night» significa «Bailaron toda la noche»."
     },
     {
      "t": "order",
@@ -893,7 +893,15 @@
      "sep": " ",
      "e": "We played tennis yesterday",
      "sayAfter": "We played tennis yesterday",
-     "sayLang": "en"
+     "sayLang": "en",
+     "alt": [
+      [
+       "yesterday",
+       "We",
+       "played",
+       "tennis"
+      ]
+     ]
     },
     {
      "t": "tf",
@@ -1032,7 +1040,7 @@
       "Buscan una moneda."
      ],
      "wide": true,
-     "e": "«They found an old coin» significa «Encontraron una moneda antigua.»."
+     "e": "«They found an old coin» significa «Encontraron una moneda antigua»."
     },
     {
      "q": "Escucha y elige",
@@ -1190,11 +1198,11 @@
       "Where",
       "did",
       "you",
-      "go"
+      "go?"
      ],
      "sep": " ",
-     "e": "Where did you go",
-     "sayAfter": "Where did you go",
+     "e": "Where did you go?",
+     "sayAfter": "Where did you go?",
      "sayLang": "en"
     },
     {
@@ -1534,7 +1542,7 @@
       "Llegó tarde a casa."
      ],
      "wide": true,
-     "e": "«He came home safely» significa «Volvió a casa sano y salvo.»."
+     "e": "«He came home safely» significa «Volvió a casa sano y salvo»."
     },
     {
      "t": "tf",
@@ -2044,7 +2052,7 @@
       "Tienes que pagar."
      ],
      "wide": true,
-     "e": "«You don't have to pay» significa «No hace falta que pagues.»."
+     "e": "«You don't have to pay» significa «No hace falta que pagues»."
     },
     {
      "q": "¿Qué significa «I had to wait for an hour»?",
@@ -2055,7 +2063,7 @@
       "Esperaré una hora."
      ],
      "wide": true,
-     "e": "«I had to wait for an hour» significa «Tuve que esperar una hora.»."
+     "e": "«I had to wait for an hour» significa «Tuve que esperar una hora»."
     },
     {
      "t": "order",
@@ -2332,7 +2340,7 @@
      "a": "water",
      "o": [
       "waters",
-      "wash"
+      "read"
      ],
      "e": "Water también es regar.",
      "sayAfter": "You should water the plants every day.",
@@ -2460,7 +2468,7 @@
       "No quería a nadie."
      ],
      "wide": true,
-     "e": "«Nobody wanted me» significa «Nadie me quería.»."
+     "e": "«Nobody wanted me» significa «Nadie me quería»."
     },
     {
      "q": "What is the message?",
@@ -2704,7 +2712,7 @@
      "a": "between",
      "o": [
       "next",
-      "opposite"
+      "left"
      ],
      "e": "Entre dos cosas.",
      "sayAfter": "The museum is between the bank and the park.",
@@ -2987,7 +2995,7 @@
       "Para el próximo taxi."
      ],
      "wide": true,
-     "e": "«Get off at the next stop» significa «Bájate en la próxima parada.»."
+     "e": "«Get off at the next stop» significa «Bájate en la próxima parada»."
     },
     {
      "t": "sort",
@@ -3034,14 +3042,14 @@
     {
      "t": "fill",
      "q": "Completa la frase",
-     "show": "There ___ a castle here.",
+     "show": "There ___ a castle here in 1500.",
      "a": "was",
      "o": [
       "were",
       "is"
      ],
      "e": "Una cosa, pasado.",
-     "sayAfter": "There was a castle here.",
+     "sayAfter": "There was a castle here in 1500.",
      "sayLang": "en"
     },
     {
@@ -3153,7 +3161,7 @@
       "Había un río en la granja."
      ],
      "wide": true,
-     "e": "«There was a farm next to the river» significa «Había una granja al lado del río.»."
+     "e": "«There was a farm next to the river» significa «Había una granja al lado del río»."
     },
     {
      "t": "order",
@@ -3271,7 +3279,7 @@
       "Hay una cebra cruzando."
      ],
      "wide": true,
-     "e": "«You must cross at the zebra crossing» significa «Tienes que cruzar por el paso de cebra.»."
+     "e": "«You must cross at the zebra crossing» significa «Tienes que cruzar por el paso de cebra»."
     },
     {
      "q": "¿Qué significa «You don't have to bring food»?",
@@ -3282,7 +3290,7 @@
       "Tienes que traer comida."
      ],
      "wide": true,
-     "e": "«You don't have to bring food» significa «No hace falta que traigas comida.»."
+     "e": "«You don't have to bring food» significa «No hace falta que traigas comida»."
     },
     {
      "t": "match",
@@ -3839,7 +3847,7 @@
       "Por favor, no hables."
      ],
      "wide": true,
-     "e": "«Please speak quietly» significa «Por favor, habla bajito.»."
+     "e": "«Please speak quietly» significa «Por favor, habla bajito»."
     },
     {
      "q": "Escucha y elige",
@@ -4106,7 +4114,7 @@
       "Es nuestra hora."
      ],
      "wide": true,
-     "e": "«This book is ours» significa «Este libro es nuestro.»."
+     "e": "«This book is ours» significa «Este libro es nuestro»."
     },
     {
      "t": "order",
@@ -4120,7 +4128,15 @@
      "sep": " ",
      "e": "Whose is this cap",
      "sayAfter": "Whose is this cap",
-     "sayLang": "en"
+     "sayLang": "en",
+     "alt": [
+      [
+       "Whose",
+       "cap",
+       "is",
+       "this"
+      ]
+     ]
     },
     {
      "t": "tf",
@@ -4246,7 +4262,7 @@
       "Están completas."
      ],
      "wide": true,
-     "e": "«They are comfortable» significa «Son cómodas.»."
+     "e": "«They are comfortable» significa «Son cómodas»."
     },
     {
      "q": "Which job does the writer like?",
@@ -4650,7 +4666,7 @@
       "Es buena, no como el libro."
      ],
      "wide": true,
-     "e": "«It is as good as the book» significa «Es tan buena como el libro.»."
+     "e": "«It is as good as the book» significa «Es tan buena como el libro»."
     },
     {
      "t": "order",
@@ -4907,7 +4923,7 @@
       "El transporte es del público."
      ],
      "wide": true,
-     "e": "«We should use public transport» significa «Deberíamos usar el transporte público.»."
+     "e": "«We should use public transport» significa «Deberíamos usar el transporte público»."
     },
     {
      "q": "Lee: «The lynx was endangered, but now there are more than 2,000.» Now the lynx is…",
@@ -5289,7 +5305,7 @@
       "Nunca olvides el portátil."
      ],
      "wide": true,
-     "e": "«Never share your password» significa «Nunca compartas tu contraseña.»."
+     "e": "«Never share your password» significa «Nunca compartas tu contraseña»."
     },
     {
      "q": "Escucha y elige",
@@ -5462,7 +5478,7 @@
       "Escribe y lee el texto."
      ],
      "wide": true,
-     "e": "«Copy and paste the text» significa «Copia y pega el texto.»."
+     "e": "«Copy and paste the text» significa «Copia y pega el texto»."
     },
     {
      "q": "Escucha y elige",
@@ -5594,7 +5610,7 @@
       "Los conductores no quieren coches."
      ],
      "wide": true,
-     "e": "«Cars won't need drivers» significa «Los coches no necesitarán conductores.»."
+     "e": "«Cars won't need drivers» significa «Los coches no necesitarán conductores»."
     },
     {
      "q": "Escucha y elige",
@@ -5770,7 +5786,7 @@
       "Gracias por usarlo."
      ],
      "wide": true,
-     "e": "«Sorry, I'm using it» significa «Lo siento, lo estoy usando.»."
+     "e": "«Sorry, I'm using it» significa «Lo siento, lo estoy usando»."
     },
     {
      "q": "Escucha y elige",
@@ -5796,7 +5812,23 @@
      "sep": " ",
      "e": "Can you help me please",
      "sayAfter": "Can you help me please",
-     "sayLang": "en"
+     "sayLang": "en",
+     "alt": [
+      [
+       "Can",
+       "you",
+       "please",
+       "help",
+       "me"
+      ],
+      [
+       "please",
+       "Can",
+       "you",
+       "help",
+       "me"
+      ]
+     ]
     },
     {
      "q": "In a shop. The most polite is…",
@@ -5923,7 +5955,7 @@
       "No llegues tarde."
      ],
      "wide": true,
-     "e": "«Don't be afraid» significa «No tengas miedo.»."
+     "e": "«Don't be afraid» significa «No tengas miedo»."
     },
     {
      "t": "tf",

@@ -47,8 +47,8 @@
     "kind": "ficha",
     "title": "El método científico",
     "emoji": "📘",
-    "text": "1. Observo y me hago una pregunta.\n2. Pienso una respuesta posible: la hipótesis.\n3. Hago un experimento para comprobarla.\n4. Apunto los datos.\n5. Saco una conclusión y la cuento.\nSolo se cambia una cosa cada vez. Así se sabe qué la causa.",
-    "voz": "Primero: Observo y me hago una pregunta.\nSegundo: Pienso una respuesta posible: la hipótesis.\nTercero: Hago un experimento para comprobarla.\nCuarto: Apunto los datos.\nQuinto: Saco una conclusión y la cuento.\nSolo se cambia una cosa cada vez. Así se sabe qué la causa."
+    "text": "1. Observo y me hago una pregunta.\n2. Pienso una respuesta posible: la hipótesis.\n3. Hago un experimento para comprobarla.\n4. Apunto los datos.\n5. Saco una conclusión y la cuento.\nSolo se cambia una cosa cada vez. Así se sabe qué ha causado el cambio.",
+    "voz": "Primero: Observo y me hago una pregunta.\nSegundo: Pienso una respuesta posible: la hipótesis.\nTercero: Hago un experimento para comprobarla.\nCuarto: Apunto los datos.\nQuinto: Saco una conclusión y la cuento.\nSolo se cambia una cosa cada vez. Así se sabe qué ha causado el cambio."
    },
    "items": [
     {
@@ -391,7 +391,7 @@
       "reciclar",
       "reducir"
      ],
-     "e": "Le doy otra vida sin transformarlo en fábrica.",
+     "e": "Le doy otra vida sin llevarlo a una fábrica.",
      "pic": "✏️"
     },
     {

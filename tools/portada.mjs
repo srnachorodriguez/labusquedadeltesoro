@@ -98,13 +98,16 @@ const visitasPrivacidad = codigo ? `    <h3>Visitas de la web</h3>
 const escapar = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const opiniones = JSON.parse(readFileSync(join(root, 'web', 'opiniones.json'), 'utf8')).opiniones;
 for (const o of opiniones) if (!o.texto || !o.quien || o.permiso !== true) { console.error(`❌ web/opiniones.json: a una opinión le falta el texto, quién la escribe o el permiso: «${String(o.texto).slice(0, 40)}»`); process.exit(1); }
+for (const o of opiniones) if (o.destacado && !o.texto.includes(o.destacado)) { console.error(`❌ web/opiniones.json: el trozo destacado no está en el texto de la opinión: «${o.destacado}»`); process.exit(1); }
+const textoOpinion = o => o.destacado ? escapar(o.texto).replace(escapar(o.destacado), t => `<mark>${t}</mark>`) : escapar(o.texto);
 const seccionOpiniones = D => {
   const l = opiniones.filter(o => !D || !o.curso || o.curso === D.curso).slice(0, 6);
   return l.length ? `  <section class="wrap" id="opiniones">
-    <div class="card">
-      <h2>💬 Lo que cuentan las familias y los profes</h2>
+    <div class="tablon">
+      ${(D ? [D] : lista).map(x => `<span class="tb tb${x.curso}"></span>`).join('')}
+      <h2>Lo que cuentan las familias${l.some(o => /profe|maestr/i.test(o.quien)) ? ' y los profes' : ''}</h2>
       <div class="opiniones">
-${l.map(o => `        <figure><blockquote>${escapar(o.texto)}</blockquote><figcaption>${escapar(o.quien)}</figcaption></figure>\n`).join('')}      </div>
+${l.map(o => `        <figure><blockquote>${textoOpinion(o)}</blockquote><figcaption>${escapar(o.quien)}</figcaption></figure>\n`).join('')}      </div>
     </div>
   </section>
 ` : '';
@@ -132,7 +135,10 @@ function poner(html, pagina, ini, fin, nuevo) {
   if (a < 0 || b < 0) { console.error(`❌ docs/${pagina}: falta la marca ${ini.trim()}`); process.exit(1); }
   return html.slice(0, a + ini.length) + nuevo + html.slice(b);
 }
+// Windows no dibuja los emojis de banderas (enseña las letras «GB»), así que en la web la bandera es un dibujo (.bandera en estilo.css)
+const BANDERA = '<i class="bandera"></i>';
 function guardar(pagina, html) {
+  html = html.replaceAll('🇬🇧', BANDERA);
   const antes = existsSync(docs(pagina)) ? readFileSync(docs(pagina), 'utf8').replace(/\r\n/g, '\n') : '';
   if (html !== antes) writeFileSync(docs(pagina), html);
   console.log(`${html !== antes ? '✏️  Actualizada' : '✅ Al día'}: docs/${pagina}`);

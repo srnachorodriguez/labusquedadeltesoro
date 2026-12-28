@@ -813,15 +813,27 @@
      "wide": true
     },
     {
-     "t": "order",
-     "q": "¿Qué haces si te acosan por la red?",
-     "a": [
-      "no responder",
-      "guardar capturas",
-      "bloquear",
-      "contarlo"
+     "t": "sort",
+     "q": "Te acosan por la red. ¿Se hace o no?",
+     "g": [
+      [
+       "Sí",
+       [
+        "guardar capturas",
+        "bloquear",
+        "contarlo"
+       ]
+      ],
+      [
+       "No",
+       [
+        "insultar",
+        "callárselo",
+        "borrar las pruebas"
+       ]
+      ]
      ],
-     "e": "Las capturas son pruebas."
+     "e": "No respondas. Guarda las pruebas, bloquea y cuéntalo a un adulto."
     },
     {
      "q": "«¡Has ganado un móvil! Escribe aquí la tarjeta de tus padres.» Es…",
@@ -1934,7 +1946,7 @@
       "un hueso",
       "una herida"
      ],
-     "e": "Todos los mamíferos lo tienen."
+     "e": "Casi todos los mamíferos lo tienen."
     },
     {
      "q": "¿Qué protege al bebé de los golpes?",
@@ -2189,13 +2201,13 @@
      "e": "Llevan menos azúcar."
     },
     {
-     "q": "¿Qué se desaconseja a quien tiene celiaquía?",
+     "q": "¿Qué no puede comer una persona celíaca?",
      "a": "el pan de trigo",
      "o": [
       "el arroz",
       "el maíz"
      ],
-     "e": "No puede tomar gluten."
+     "e": "Lleva gluten. El arroz y el maíz no tienen."
     },
     {
      "q": "La dieta de nuestra tierra, patrimonio de la humanidad, es la…",
@@ -2549,7 +2561,7 @@
      "wide": true
     },
     {
-     "q": "Una avispa le pica y se le hincha la cara. ¿Qué haces?",
+     "q": "A un amigo le pica una avispa y se le hincha la cara. ¿Qué haces?",
      "a": "llamar al 112",
      "o": [
       "esperar a mañana"
