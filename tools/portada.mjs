@@ -135,7 +135,10 @@ function poner(html, pagina, ini, fin, nuevo) {
   if (a < 0 || b < 0) { console.error(`❌ docs/${pagina}: falta la marca ${ini.trim()}`); process.exit(1); }
   return html.slice(0, a + ini.length) + nuevo + html.slice(b);
 }
+// Windows no dibuja los emojis de banderas (enseña las letras «GB»), así que en la web la bandera es un dibujo (.bandera en estilo.css)
+const BANDERA = '<i class="bandera"></i>';
 function guardar(pagina, html) {
+  html = html.replaceAll('🇬🇧', BANDERA);
   const antes = existsSync(docs(pagina)) ? readFileSync(docs(pagina), 'utf8').replace(/\r\n/g, '\n') : '';
   if (html !== antes) writeFileSync(docs(pagina), html);
   console.log(`${html !== antes ? '✏️  Actualizada' : '✅ Al día'}: docs/${pagina}`);

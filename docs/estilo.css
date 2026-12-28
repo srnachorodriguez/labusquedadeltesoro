@@ -290,6 +290,7 @@ body.fondo4 .bar nav a:hover,body.fondo4 .bar nav a:focus-visible{color:#fff;bac
 .espacio .cb-k{color:#ffcf3a;letter-spacing:.1em}
 .cb-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px!important;opacity:1!important}
 .cb-chips span{padding:4px 12px;border-radius:99px;font:600 15px Fredoka,sans-serif;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,207,58,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.15)}
+.pirata .cb-chips span{background:#1679b8;border-color:#4a2810;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 3px 0 #4a2810}
 @media (max-width:900px){.cb-planeta{width:80px;height:80px;margin-top:-40px;opacity:.45}}
 @media (max-width:760px){.cb-chips{justify-content:center}.cb-planeta{top:30px;margin-top:0;right:-20px}}
 @media (prefers-reduced-motion:reduce){.cb-fugaz,.espacio .cb-in img{animation:none}}
@@ -332,6 +333,8 @@ details.guia{border:4px solid var(--wood);padding:clamp(18px,3.4vw,32px)}
 .grupo .faqh{margin:0}
 
 /* Contenidos de un curso */
+/* Bandera del Reino Unido, a la altura de los emojis que la acompañan */
+.bandera{display:inline-block;width:1.4em;height:.7em;vertical-align:-.02em;background:url(img/bandera-uk.svg) center/cover;-webkit-print-color-adjust:exact;print-color-adjust:exact;border-radius:.1em;box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .contenidos{text-align:center;color:#fff}
 .contenidos h1{font-size:clamp(32px,6vw,50px);font-weight:700;text-shadow:0 3px 0 var(--deep)}
 .contenidos p{max-width:38em;margin:14px auto;text-shadow:0 2px 6px rgba(0,0,0,.35)}
