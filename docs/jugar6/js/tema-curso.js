@@ -16,6 +16,7 @@ export default {
   coin: 'cristales del tiempo', coinEmoji: '💎', coinIco: 'crystal', coinsArt: '💎⏳💎',
   flagEmoji: '🚩', profileEmoji: '⏳',
   startIco: 'nave', go: '¡A volar! ⏳', play: '¡A jugar! ⏳', closeCredits: '¡A volar!',
+  invita: 'Ven a mi época', aTuGrupo: 'a tu época',
   shareHead: '⏳ ¡Soy {name} y juego a La Búsqueda del Tesoro Milenario!', shareTitle: 'Mi tesoro milenario', notOurQr: 'Ese QR no es un tesoro milenario.',
   curriculum: 'Contenidos basados en el currículo de 6.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Conocimiento del Medio (Ciencias de la Naturaleza y Ciencias Sociales) e Inglés.',
   say: {

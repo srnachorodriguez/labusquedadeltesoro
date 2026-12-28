@@ -16,6 +16,7 @@ export default {
   coin: 'gemas del Nilo', coinEmoji: '💎', coinIco: 'gema', coinsArt: '💎🏺💎',
   flagEmoji: '🚩', profileEmoji: '🏺',
   startIco: 'coche', go: '¡En marcha! 🚙', play: '¡A jugar! 🏺', closeCredits: '¡En marcha!',
+  invita: 'Ven a mi pirámide', aTuGrupo: 'a tu pirámide',
   shareHead: '🏺 ¡Soy {name} y juego a La Búsqueda del Tesoro Faraónico!', shareTitle: 'Mi tesoro faraónico', notOurQr: 'Ese QR no es un tesoro faraónico.',
   curriculum: 'Contenidos basados en el currículo de 5.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Conocimiento del Medio (Ciencias de la Naturaleza y Ciencias Sociales) e Inglés.',
   say: {
