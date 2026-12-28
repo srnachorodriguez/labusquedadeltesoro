@@ -19,6 +19,17 @@
   $('code').textContent = m[2];
   const enc = encodeURIComponent(payload);
 
+  // El mismo QR que enseña la app en «Compara tu tesoro con amigos»: se lee con «Escanear su QR» desde
+  // cualquier versión de la app. No es la dirección de esta página, porque las apps instaladas no la reconocen.
+  import('./qrcode.js').then(({ default: qrcode }) => {
+    const qr = qrcode(0, 'M'); qr.addData(m[0]); qr.make();
+    const n = qr.getModuleCount(), b = 2;
+    let d = '';
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) d += `M${c + b} ${r + b}h1v1h-1z`;
+    $('qrimg').innerHTML = `<svg viewBox="0 0 ${n + 2 * b} ${n + 2 * b}" shape-rendering="crispEdges" aria-hidden="true"><path d="${d}" fill="#2a1606"/></svg>`;
+    $('qr').hidden = false;
+  }).catch(() => {});
+
   // La partida del navegador y la de la app instalada son distintas: solo se ofrece añadir al amigo
   // aquí si en este navegador ya hay una partida, y se dice de quién es.
   let jugador = '';
