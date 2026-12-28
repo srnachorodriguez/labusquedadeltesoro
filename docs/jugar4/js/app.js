@@ -205,13 +205,13 @@ function saveFriend(r, nickTyped = '', target = null) {
   if (f) Object.assign(f, { code: r.code, data: r.data, updated: today(), ...(r.id ? { id: r.id } : {}) });
   else save.friends.push({ nick: name, code: r.code, data: r.data, added: today(), ...(r.id ? { id: r.id } : {}) });
   persist();
-  return [true, f ? `¡Tesoro de ${f.nick} actualizado!` : `¡${name} se ha unido a tu tripulación!`];
+  return [true, f ? `¡Tesoro de ${f.nick} actualizado!` : `¡${name} se ha unido ${T.aTuGrupo}!`];
 }
 
 // Compartir mi código del tesoro (WhatsApp u otra app): el amigo toca el enlace, o mete el código en «Isla del Tesoro › Añadir con código»
 async function shareMyCode() {
   const name = save.profile.name;
-  const text = `${T.shareHead.replace('{name}', name)} Únete a mi tripulación y compara tu tesoro con el mío.\n\n` +
+  const text = `${T.shareHead.replace('{name}', name)} ${T.invita} y compara tu tesoro con el mío.\n\n` +
     `👉 Toca el enlace para añadirme: ${friendLink(C.manifest.friends?.linkBase || '')}\n\n` +
     `🔑 Mi código del tesoro: *${encode()}*\n\n` +
     `Si el enlace no funciona, abre la app, entra ${T.inTreasurePlace} y escribe el código en «Añadir con código».`;
@@ -320,7 +320,7 @@ function openFriendLink(url) {
   if (!r) return;
   const known = r.id && save.friends.find(x => x.id === r.id);
   const who = r.nick || known?.nick || T.aFriend;
-  ask(known ? `¿Actualizar el tesoro de ${who}?` : `¿Añadir a ${who} a tu tripulación?`, known ? 'Actualizar' : 'Añadir', 'Ahora no').then(yes => {
+  ask(known ? `¿Actualizar el tesoro de ${who}?` : `¿Añadir a ${who} ${T.aTuGrupo}?`, known ? 'Actualizar' : 'Añadir', 'Ahora no').then(yes => {
     if (!yes) return;
     const [ok, text] = saveFriend(r);
     sfx(ok ? 'unlock' : 'ko');

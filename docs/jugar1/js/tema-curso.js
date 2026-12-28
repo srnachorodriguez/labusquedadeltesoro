@@ -16,6 +16,7 @@ export default {
   coin: 'monedas de oro', coinEmoji: '💰', coinIco: 'coin', coinsArt: '💰👑💰',
   flagEmoji: '🚩', profileEmoji: '🏰',
   startIco: 'crown', go: '¡A volar! 🐉', play: '¡A jugar! 🏰', closeCredits: '¡A volar!',
+  invita: 'Ven a mi reino', aTuGrupo: 'a tu reino',
   shareHead: '🏰 ¡Soy {name} y juego a La Búsqueda del Tesoro Encantado!', shareTitle: 'Mi tesoro encantado', notOurQr: 'Ese QR no es un tesoro encantado.',
   curriculum: 'Contenidos basados en el currículo de 1.º de Primaria de Andalucía (LOMLOE): Lengua Castellana, Matemáticas, Conocimiento del Medio e Inglés.',
   say: {
